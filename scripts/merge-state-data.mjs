@@ -2,7 +2,8 @@
 // 检查 / 合并 staging/ 里整理好的数据（多人并行整理时先放 staging，避免写到一半把网站构建弄坏）。
 //
 // staging/species/<id>.yaml        新物种（完整物种文件）
-// staging/species-edits/<id>.yaml  已有物种的修改版（完整文件；不得改动 distribution.ca / regulations.ca）
+// staging/species-edits/<id>.yaml  已有物种的修改版（完整文件；只采用共用文字，distribution / regulations / image 以现有文件为准，
+//                                  所以里面已有各州的内容不能改，新州的分布和法规放 staging/<州>/species/）
 // staging/<州>/state.yaml          -> src/data/states/<州>.yaml
 // staging/<州>/temporary.yaml      -> src/data/temporary/<州>.yaml（可选）
 // staging/<州>/watch.json          -> 追加到 scripts/watch-sources.json（可选；[{ id, name, url, start, end }]，先用 watch-sources.mjs --dry-run --sources 核对）
@@ -12,12 +13,13 @@
 // 用法：
 //   node scripts/merge-state-data.mjs --check species|<州>   只检查
 //   node scripts/merge-state-data.mjs species|<州>           检查通过后合并
+//   node scripts/merge-state-data.mjs [--check] species --ids=a,b,c   只处理这几个物种（多人并行时各合并各的）
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
 import { parse } from 'yaml';
 import { locationSchema, speciesSchema, stateRegulation, stateSchema, temporarySchema } from '../src/lib/schema.ts';
-import { mergeSpeciesText } from './lib/merge-core.mjs';
+import { mergeEditText, mergeSpeciesText } from './lib/merge-core.mjs';
 
 const ROOT = join(import.meta.dirname, '..');
 const DATA = join(ROOT, 'src', 'data');
@@ -26,6 +28,12 @@ const WATCH = join(ROOT, 'scripts', 'watch-sources.json');
 const args = process.argv.slice(2);
 const check = args.includes('--check');
 const target = args.find((a) => !a.startsWith('--'));
+const idsArg = args.find((a) => a.startsWith('--ids='));
+const ids = idsArg ? new Set(idsArg.slice(6).split(',').filter(Boolean)) : null;
+if (ids && target !== 'species') {
+  console.log('--ids 只能和 species 一起用');
+  process.exit(2);
+}
 if (!target) {
   console.log('用法：node scripts/merge-state-data.mjs [--check] species|<州>');
   process.exit(2);
@@ -36,6 +44,8 @@ const err = (file, msg) => errors.push(`${file}: ${msg}`);
 const yamlIn = (dir) => (existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.yaml')).sort() : []);
 const load = (p) => parse(readFileSync(p, 'utf8'));
 const idOf = (f) => f.replace(/\.yaml$/, '');
+/** 只处理 --ids 指定的物种 */
+const picked = (files) => (ids ? files.filter((f) => ids.has(idOf(f))) : files);
 const KEBAB = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const zodMsg = (e) => e.issues.map((i) => `${i.path.join('.') || '(根)'}：${i.message}`).join('；');
 
@@ -47,7 +57,8 @@ function validate(schema, value, file) {
 
 const existingSpecies = new Set(yamlIn(join(DATA, 'species')).map(idOf));
 const newSpecies = new Set(yamlIn(join(STAGING, 'species')).map(idOf));
-const allSpecies = new Set([...existingSpecies, ...newSpecies]);
+// 只检查时可以引用 staging 里还没合并的新物种；真合并州数据时物种必须已经合并进来
+const allSpecies = check ? new Set([...existingSpecies, ...newSpecies]) : existingSpecies;
 /** 物种文件（新物种优先读 staging） */
 const speciesDoc = (id) => {
   const p = newSpecies.has(id) ? join(STAGING, 'species', `${id}.yaml`) : join(DATA, 'species', `${id}.yaml`);
@@ -55,20 +66,33 @@ const speciesDoc = (id) => {
 };
 
 function checkSpecies() {
-  for (const f of yamlIn(join(STAGING, 'species'))) {
+  if (ids) {
+    const staged = new Set([...yamlIn(join(STAGING, 'species')), ...yamlIn(join(STAGING, 'species-edits'))].map(idOf));
+    for (const id of ids) if (!staged.has(id)) err(`--ids ${id}`, 'staging/species 和 species-edits 里都没有');
+  }
+  // 引用只能指向合并后一定存在的物种
+  const known = new Set([...existingSpecies, ...picked(yamlIn(join(STAGING, 'species'))).map(idOf)]);
+  for (const f of picked(yamlIn(join(STAGING, 'species')))) {
     const file = `staging/species/${f}`;
     if (!KEBAB.test(idOf(f))) err(file, '文件名要用小写短横线');
     if (existingSpecies.has(idOf(f))) err(file, '这个物种已经存在，改已有物种请放 species-edits/');
     const d = validate(speciesSchema, load(join(STAGING, 'species', f)), file);
-    for (const l of d?.lookalikes ?? []) if (l.species && !allSpecies.has(l.species)) err(file, `lookalikes 引用了不存在的物种 ${l.species}`);
+    for (const l of d?.lookalikes ?? []) if (l.species && !known.has(l.species)) err(file, `lookalikes 引用了不存在（或这次没合并）的物种 ${l.species}`);
   }
-  for (const f of yamlIn(join(STAGING, 'species-edits'))) {
+  for (const f of picked(yamlIn(join(STAGING, 'species-edits')))) {
     const file = `staging/species-edits/${f}`;
     if (!existingSpecies.has(idOf(f))) { err(file, '物种不存在'); continue; }
     const d = validate(speciesSchema, load(join(STAGING, 'species-edits', f)), file);
-    const cur = load(join(DATA, 'species', f));
-    if (d && (!isDeepStrictEqual(d.regulations?.ca, speciesSchema.parse(cur).regulations?.ca) || !isDeepStrictEqual(d.distribution?.ca, cur.distribution?.ca)))
-      err(file, '不得改动 distribution.ca / regulations.ca');
+    if (!d) continue;
+    const cur = speciesSchema.parse(load(join(DATA, 'species', f)));
+    // 已有各州的分布和法规必须原样保留；别的州随后合并进来的可以不在这份副本里
+    for (const key of ['distribution', 'regulations'])
+      for (const st of Object.keys(d[key] ?? {})) {
+        if (!(st in (cur[key] ?? {}))) err(file, `${key}.${st} 是新加的，放 staging/${st}/species/${f}`);
+        else if (!isDeepStrictEqual(d[key][st], cur[key][st])) err(file, `不得改动 ${key}.${st}`);
+      }
+    if (!isDeepStrictEqual(d.image, cur.image)) console.log(`  提示：${file} 的 image 改动不会采用（图片以现有文件为准）`);
+    for (const l of d.lookalikes ?? []) if (l.species && !known.has(l.species)) err(file, `lookalikes 引用了不存在（或这次没合并）的物种 ${l.species}`);
   }
 }
 
@@ -162,9 +186,14 @@ function checkState(st) {
 
 function mergeSpecies() {
   mkdirSync(join(DATA, 'species'), { recursive: true });
-  for (const f of yamlIn(join(STAGING, 'species-edits'))) copyFileSync(join(STAGING, 'species-edits', f), join(DATA, 'species', f));
-  for (const f of yamlIn(join(STAGING, 'species'))) copyFileSync(join(STAGING, 'species', f), join(DATA, 'species', f));
-  console.log(`✓ 物种：改 ${yamlIn(join(STAGING, 'species-edits')).length} 个，新建 ${yamlIn(join(STAGING, 'species')).length} 个`);
+  const edits = picked(yamlIn(join(STAGING, 'species-edits')));
+  const added = picked(yamlIn(join(STAGING, 'species')));
+  for (const f of edits) {
+    const dest = join(DATA, 'species', f);
+    writeFileSync(dest, mergeEditText(readFileSync(dest, 'utf8'), readFileSync(join(STAGING, 'species-edits', f), 'utf8')));
+  }
+  for (const f of added) copyFileSync(join(STAGING, 'species', f), join(DATA, 'species', f));
+  console.log(`✓ 物种：改 ${edits.length} 个，新建 ${added.length} 个`);
 }
 
 function mergeState(st, dir) {

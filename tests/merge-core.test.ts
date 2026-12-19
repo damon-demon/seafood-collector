@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { parse } from 'yaml';
 // @ts-expect-error 纯 JS 模块，无类型声明
-import { mergeSpeciesText } from '../scripts/lib/merge-core.mjs';
+import { mergeEditText, mergeSpeciesText } from '../scripts/lib/merge-core.mjs';
 
 const base = `# 珍宝蟹
 name_zh: 珍宝蟹
@@ -48,5 +48,19 @@ describe('mergeSpeciesText 写法', () => {
     });
     expect(out).toContain('distribution:\n  or: [ north-coast, south-coast ]\n');
     expect(out).toContain('regulations:\n  or:\n    status: open\n');
+  });
+});
+
+describe('mergeEditText', () => {
+  it('只换共用文字，分布、法规、图片保留现有的', () => {
+    const cur = 'name_zh: 旧名\nsummary: 旧\ndistribution:\n  ca: [ a ]\n  or: [ b ]\nregulations:\n  ca:\n    status: open\n  or:\n    status: closed\nimage:\n  url: x\ntips: 删掉\n';
+    const edit = 'name_zh: 新名\nsummary: 新\ndistribution:\n  ca: [ a ]\nregulations:\n  ca:\n    status: open\n';
+    const out = parse(mergeEditText(cur, edit));
+    expect(out.name_zh).toBe('新名');
+    expect(out.summary).toBe('新');
+    expect(out.distribution).toEqual({ ca: ['a'], or: ['b'] });
+    expect(out.regulations.or.status).toBe('closed');
+    expect(out.image.url).toBe('x');
+    expect(out.tips).toBeUndefined();
   });
 });
