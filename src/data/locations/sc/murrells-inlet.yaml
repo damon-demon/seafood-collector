@@ -68,6 +68,18 @@ species:
     activities:
       - shore
     note: 夏秋用手抛网撒白虾；12/16–4/30 每人最多 12 打。
+  - id: vermilion-snapper
+    activities:
+      - boat
+    note: 8 小时大陆架航次的主要渔获之一（当地叫 beeliner）；≥12 英寸、每人每日 5 条。
+  - id: red-porgy
+    activities:
+      - boat
+    note: 大陆架和湾流航次会钓到；联邦水域只有 5/1–6/30 能留，≥14 英寸、每人 1 条。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 4 小时鲨鱼航次主要钓这种，离岸 3–5 英里；不限尺寸、每人每日 1 条。
 best_time: headboat 全年都有班次（冬季看天气）；秋季（9–11 月）潮沟钓鱼最好；采牡蛎 10 月到次年 5 月中，挑大退潮的日子。
 access: 从 US-17 Business 进 Murrells Inlet，MarshWalk 在镇上的沼泽边，Crazy Sister Marina 在 MarshWalk 南段。贝类区在渔港南边的沼泽里，大多要坐船或划船才能到，位置看 SCDNR 贝类区地图。Myrtle Beach 机场开车约 25 分钟。
 mpa:
@@ -99,6 +111,7 @@ operators:
           - black-sea-bass
           - gray-triggerfish
           - greater-amberjack
+          - vermilion-snapper
       - type: full-day
         name: 11 Hr "Gulf Stream" Deep Sea
         duration: 约 11 小时
@@ -121,6 +134,13 @@ operators:
         targets:
           - red-snapper
         season: 只在联邦公布的红鲷季
+      - type: specialty
+        name: 4 Hr "Shark" Fishing
+        duration: 约 4 小时（单程约 1 小时）
+        targets:
+          - atlantic-sharpnose-shark
+          - black-sea-bass
+        note: 离岸 3–5 英里、水深 30–50 英尺；官网说主要钓到 2.5–3 英尺的大西洋尖吻鲨，也会钓到黑鲈、石鲈等。
 sources:
   - title: Crazy Sister Marina：Head Boat Fishing（航次列表）
     url: https://crazysistermarina.com/fishing/head-boat/
@@ -130,5 +150,9 @@ sources:
     url: https://www.dnr.sc.gov/marine/shellfish/regs.html
   - title: 南卡 2026–27 鱼类尺寸和限额
     url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+  - title: Crazy Sister Marina：4 小时鲨鱼航次（Shark Fishing）
+    url: https://crazysistermarina.com/fishing/head-boat/shark-fishing/
+  - title: Crazy Sister Marina：8 小时大陆架航次（Continental Shelf，渔获含 Vermilion Snapper）
+    url: https://crazysistermarina.com/fishing/head-boat/continental-shelf-fishing/
 verified: 2026-12-19
 tide_station: { id: "8661529", name: "Captain Alex's Marina, Parsonage Creek", distance_km: 0.8 }

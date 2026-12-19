@@ -41,6 +41,9 @@ species:
     activities:
       - shore
     note: 抛网撒虾作饵；Vermilion 湾、Cote Blanche 湾日落后半小时到日出前半小时禁止捕虾，公园旁的小湾（Blue Point 到 Cypremort Point 一线以内）全年禁拖网。
+  - id: hardhead-catfish
+    activities: [ shore, boat ]
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 春秋最好（3–5 月、9–11 月）；夏季清晨和傍晚；南风大时湾里浪大水浑，北风后水清。Atchafalaya 河春季涨水时湾里偏淡，咸水鱼少。
 access: 从 New Iberia 走 LA-83 转 LA-319 到半岛尽头。州立公园（州立公园网站对脚本不开放，门票和开放时间未能核实）有沙滩和钓鱼码头；半岛上有私营码头和下水坡道。
 mpa:

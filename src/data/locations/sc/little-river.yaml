@@ -54,6 +54,18 @@ species:
     activities:
       - shore
     note: 码头边手线抓；≥5 英寸。
+  - id: vermilion-snapper
+    activities:
+      - boat
+    note: 湾流航次的常见渔获（船方叫 BeeLiners）；≥12 英寸、每人每日 5 条。
+  - id: red-porgy
+    activities:
+      - boat
+    note: 远海底钓会钓到；联邦水域只有 5/1–6/30 能留，≥14 英寸、每人 1 条。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 近岸鲨鱼与底栖鱼航次最常见的鲨鱼；不限尺寸、每人每日 1 条。
 best_time: headboat 4–10 月班次最多，冬季看天气；湾流航次 5–10 月鬼头刀、刺鲅最好；Intracoastal 潮沟秋冬钓红鼓和斑点海鳟。
 access: 从 US-17 进 Little River，码头区在 Intracoastal Waterway 边。Little River Fishing Fleet 说明上船地点在 marina、不在它的门市，具体哪个码头按船和航次不同，订票时确认。没有公共交通，Myrtle Beach 国际机场（MYR）开车约 40 分钟。
 mpa:
@@ -87,12 +99,14 @@ operators:
           - gray-triggerfish
           - greater-amberjack
           - king-mackerel
+          - vermilion-snapper
         note: 离岸 35–50 英里；石斑和红鲷要看联邦当时是否开放。
       - type: specialty
         name: Shark & Bottom / 4–11 小时特别航次
         duration: 4、6、8 或 11 小时
         targets:
           - black-sea-bass
+          - atlantic-sharpnose-shark
         note: 船方另有鲨鱼与底栖鱼航次和近岸包船（inshore charter），航次和季节看官网。
 sources:
   - title: Little River Fishing Fleet 官网（航次说明）
@@ -101,5 +115,9 @@ sources:
     url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
   - title: 南卡 2026–27 一般规定（SMZ、海洋保护区）
     url: https://www.eregulations.com/southcarolina/fishing/general-information
+  - title: Little River Fishing Fleet：Gulf Stream Fishing（渔获含 BeeLiners）
+    url: https://littleriverfleet.com/gulf-stream-fishing/
+  - title: Little River Fishing Fleet：Specialty Fishing Trips（鲨鱼与底栖鱼航次）
+    url: https://littleriverfleet.com/specialty-fishing-trips/
 verified: 2026-12-19
 tide_station: { id: "8660121", name: Little River (town), distance_km: 0.9 }

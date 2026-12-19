@@ -34,6 +34,9 @@ species:
   - id: penaeid-shrimp
     activities: [ boat ]
     note: 拖虾季内可用 25 英尺以下休闲拖网（每船每天 250 磅）；抛网全年可用。
+  - id: hardhead-catfish
+    activities: [ boat ]
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 秋季（10–12 月）最好，水清、红鼓和海鳟都在沼泽里；春季 3–5 月也好。夏季清晨出发、中午前回来避开雷暴和高温。
 access: 从新奥尔良西岸（West Bank）走 LA-45 往南到 Jean Lafitte、Lafitte、Barataria 一带，沿路有多家私营码头和下水坡道（多数收费）。
 mpa:

@@ -52,6 +52,14 @@ species:
     activities:
       - shore
     note: 撒网抓来当饵（海水里撒网抓的非游钓鱼只能当饵）；10–1 月不准拿超过 12 英寸的。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季浅水草滩和沙洲边；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季常见，不限尺寸数量；硬棘有毒。湾侧属 Galveston 湾，DSHS 建议所有鲶鱼成人每月最多 1 餐，孕妇和儿童不要吃。
 best_time: 春季（3–5 月）和秋季（9–11 月）湾侧涉水最好，清晨风小时海鳟咬口多；夏季冲浪带清晨钓王鱼、黄鱼。冬季北风后水位很低，湾侧浅滩会露出来。
 access: 地址 14901 FM 3005, Galveston，从 Seawall 大道西端沿 FM 3005 往西。收门票（成人按天，12 岁以下免），湾侧和海滩侧都有露营地，要预订；有独木舟下水点和洗鱼台。电话 (409) 737-1222。
 mpa:

@@ -1,0 +1,187 @@
+name_zh: 黑鳍金枪鱼
+name_en: Blackfin Tuna
+scientific: Thunnus atlanticus
+aliases: [ 黑鳍鲔, 大西洋黑鳍金枪鱼, blackfin, blackfin tuna ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 赤身深红、脂肪少，新鲜时做刺身、炙烤都很好；钓上要马上放血冰镇，否则肉很快"烧"掉变酸。
+activities: [ boat ]
+summary: 大西洋最小的一种 Thunnus 属金枪鱼，一般 5–20 磅，北卡哈特拉斯角以南的湾流边、佛州礁岛群外的海脊（hump）和墨西哥湾的石油平台附近成群出没；离岸不太远就能钓到，是美东南和墨西哥湾最"平民"的金枪鱼。
+identification: |
+  纺锤形，背部深蓝到近黑色，腹部银白，体侧常有一条模糊的金黄到古铜色纵带（死后很快变暗）。
+  背鳍和臀鳍后方的一排小鳍（finlets）是暗色的，最多带一点点黄（黄鳍金枪鱼的小鳍是鲜黄色、带黑边）；第二背鳍和臀鳍不会像大黄鳍那样拉得很长，也不是鲜黄色。胸鳍中等长，末端大约到第二背鳍起点下方。
+  常见 5–20 磅（约 2–9 kg），很少超过 30 磅，世界纪录约 49 磅。腹部没有鲣鱼那样的黑色纵纹，背上也没有小鲔（false albacore）那样的蠕虫状花纹。
+lookalikes:
+  - name: 黄鳍金枪鱼（Yellowfin Tuna）
+    species: yellowfin-tuna
+    note: 小黄鳍最容易混：小鳍鲜黄带黑边，体侧金黄带更鲜明，腹部常有白色竖纹和斑点。黄鳍是联邦 HMS 管理的金枪鱼，有最小尺寸和限额、要 HMS 许可，认清楚再留。
+  - name: 鲣鱼（Skipjack Tuna）
+    species: skipjack-tuna
+    note: 腹部有 4–6 条黑色纵纹，背上没有花纹，个头小；也是联邦 HMS 管理物种。
+  - name: 小鲔（False Albacore / Little Tunny）
+    species: false-albacore
+    note: 背部后半有蠕虫状深色花纹，胸鳍下方有几个黑点；肉色深、血合多。
+habitat: |
+  西大西洋特有：从美国东北外海（偶见）到巴西，北卡哈特拉斯角以南的大西洋沿岸、佛州海峡、墨西哥湾和加勒比海最多。
+  暖水性、偏近海的金枪鱼：常在大陆架外缘、湾流西缘、礁石陡坡和海脊、沉船和人工鱼礁、墨西哥湾的石油天然气平台附近成群活动，多在水面到 150 英尺（约 50 m）水层。主食小鱼、鱿鱼和虾类；墨西哥湾北部夜里常跟着拖虾船吃被丢弃的副渔获。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    拖钓：小号羽毛钩、雪松木塞（cedar plug）、小型拖钓假饵，在鸟群、浮藻（sargassum）线、水温断层和礁石陡坡附近来回拖。
+    找到鱼群后：用活饵（pilchard、小沙丁鱼等）飘钓，或撒碎饵（chunking）后把鱼块随碎饵放下去；也可以用小型铁板（jig）垂直抽。墨西哥湾北部夜里在拖虾船后面钓被副渔获引来的鱼群是传统钓法，石油平台附近也常用铁板和飘钓。
+  gear: 中型到中重型旋压竿或鼓轮竿、20–40 磅线；前导 30–50 磅氟碳线（黑鳍眼睛好，线细咬口多）；小号圆钩或 J 钩、40–80 克铁板。
+  best_time: 墨西哥湾北部和佛州礁岛群基本全年都有，礁岛群冬春（约 12 月–4 月）在海脊一带最集中；北卡外海以冬春为主，常和黄鳍混群。清晨和黄昏咬口最好。
+  tips: |
+    上鱼后尽快收进船，鲨鱼常在平台和鱼群附近"抢鱼"。
+    联邦法规不把黑鳍金枪鱼列为 HMS 管理的大西洋金枪鱼，只钓黑鳍一般不需要联邦 HMS 许可；但同一趟出海要钓或留黄鳍、鲣鱼、枪鱼、剑鱼、鲨鱼等 HMS 物种就要。各州的尺寸、限额见法规。
+eating:
+  taste: 赤身深红、口感细，味道比黄鳍浓一些、带一点铁味；新鲜时做刺身很好。
+  prep: 钓上立刻敲晕、切鳃放血，泡在冰加海水（slush）里降温；去掉中间颜色很深的血合肉（bloodline），否则腥味重。
+  recipes: [ 黑鳍金枪鱼刺身, 金枪鱼 poke, 炙烤金枪鱼（tataki）, 香煎芝麻金枪鱼排, 金枪鱼沙拉 ]
+safety:
+  level: caution
+  notes:
+    - 金枪鱼保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），加热也破坏不了；钓上必须马上冰镇。
+    - 金枪鱼都含一定的汞，孕妇、哺乳期女性和儿童参考所在州卫生部门和 FDA 的建议控制分量。
+    - 平台和鱼群附近鲨鱼多，起鱼、放血时手不要伸进水里。
+regulations:
+  nc:
+    status: open
+    status_note: 北卡和联邦都没有给黑鳍金枪鱼设尺寸和限额；它也不在联邦 HMS 许可的范围内。主要在离岸湾流（Gulf Stream）一带，和黄鳍金枪鱼、鬼头刀一起钓到。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的出租船除外）；只钓黑鳍金枪鱼不需要联邦 HMS Angling 许可，但同船钓黄鳍、蓝鳍金枪鱼或旗鱼、剑鱼就要。
+    min_size: 不限。
+    bag_limit: 不限（量力而留）。
+    other:
+      - 小个的黑鳍金枪鱼容易和小黄鳍金枪鱼混：黄鳍有 27 英寸曲叉长、每人每日 3 条的限制，认不准就按黄鳍的规定处理。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（注释 G：HMS 许可不含黑鳍金枪鱼；金枪鱼只列蓝鳍、大眼、黄鳍）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 南卡把黑鳍金枪鱼和鲣（bonito）、小鲔（little tunny）一起列为"其他金枪鱼"，没有尺寸和限额；联邦也不管。主要在离岸 40–60 英里以外的湾流一带。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）；只钓"其他金枪鱼"不需要联邦 HMS 许可，同船钓黄鳍、大眼、蓝鳍金枪鱼或旗鱼、剑鱼就要。
+    min_size: 不限。
+    bag_limit: 不限（量力而留）。
+    other:
+      - 小个的黑鳍金枪鱼容易和小黄鳍金枪鱼混：黄鳍有 27 英寸曲叉长、每人每日 3 条的限制，认不准就按黄鳍的规定处理。
+      - 本节的鱼都要带头带尾上岸。
+    sources:
+      - title: 南卡 2026–27 旗鱼和大西洋金枪鱼尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/billfish-atlantic-tunas-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 佐治亚州限额表没有列黑鳍金枪鱼，联邦也不管，没有尺寸和限额。佐治亚的湾流离岸 60 英里以上，基本只有出租船和大船去得了。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）；只钓黑鳍金枪鱼不需要联邦 HMS 许可，同船钓黄鳍、大眼、蓝鳍金枪鱼或旗鱼、剑鱼就要。
+    min_size: 不限。
+    bag_limit: 不限（量力而留）。
+    other:
+      - 小个的黑鳍金枪鱼容易和小黄鳍金枪鱼混：黄鳍是联邦管的（27 英寸曲叉长、每人每日 3 条），认不准就按黄鳍的规定处理。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: 佐治亚 CRD：Highly Migratory Species（联邦 HMS 规定链接）
+        url: https://coastalgadnr.org/HMS
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋、州和联邦水域规定相同。黑鳍金枪鱼不归联邦 HMS 管，不需要 HMS 许可。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）。FWC 写明钓黑鳍金枪鱼在州水域和联邦水域都不需要联邦 HMS Angling Permit。
+    min_size: 不限。
+    bag_limit: 每人每日 2 条或每船 10 条，取两者中较多的（例如船上 3 个人也可以留到 10 条）。
+    other:
+      - 同一次出海如果也钓黄鳍、大眼、长鳍、鲣鱼（skipjack）等联邦管理的金枪鱼，船上要有联邦 HMS Angling Permit（州水域也要）；小个黄鳍和黑鳍很像，留鱼前认清，黄鳍有联邦尺寸和限额。
+    sources:
+      - title: FWC Billfish, Tuna, and Swordfish（黑鳍金枪鱼限额、HMS 许可）
+        url: https://myfwc.com/fishing/saltwater/recreational/billfish-tuna/
+    verified: 2026-12-19
+  al:
+    status: open
+    status_note: 亚拉巴马和联邦都没有黑鳍金枪鱼的尺寸、限额和季节，全年可留。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。黑鳍金枪鱼不属于联邦 HMS 管理的金枪鱼（联邦的 Atlantic tunas 只含蓝鳍、长鳍、大眼、鲣、黄鳍），单钓它不需要 HMS Angling 许可；同一趟要留黄鳍、大眼金枪鱼、旗鱼、剑鱼或鲨鱼时，船上才要有 HMS 许可。
+    min_size: 不限（州法规 r. 220-3-.30 和 ADCNR 2026 限额表都没有列黑鳍金枪鱼）。
+    bag_limit: 不限。
+    other:
+      - 亚拉巴马"≥27 英寸弯叉长、每人每日 3 条"只管黄鳍金枪鱼（大眼金枪鱼 27 英寸、不限数量）。小黄鳍和黑鳍很像，留 27 英寸以下的金枪鱼前要认准是黑鳍（黑鳍的小鳍暗色、只带一点黄，胸鳍较短；黄鳍的小鳍亮黄色），认不准按黄鳍处理。
+      - 多在离岸几十英里以外的深水油气平台一带，一般是长航次或多日航次才去得到。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag, Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: eCFR 50 CFR 600.10（联邦定义：Atlantic tunas 只含蓝鳍、长鳍、大眼、鲣、黄鳍）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-600/subpart-A/section-600.10
+    verified: 2026-12-19
+  ms:
+    status: open
+    status_note: 密西西比和联邦都没有黑鳍金枪鱼的尺寸、限额和季节，全年可留。
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。黑鳍金枪鱼不属于联邦 HMS 管理的金枪鱼（联邦的 Atlantic tunas 只含蓝鳍、长鳍、大眼、鲣、黄鳍），单钓它不需要 HMS Angling 许可；同一趟要留黄鳍、大眼金枪鱼、旗鱼、剑鱼或鲨鱼时，船上才要有 HMS 许可。
+    min_size: 不限（州法规 Title 22 Part 3 Rule 7.1 和 DMR 限额表都没有列黑鳍金枪鱼）。
+    bag_limit: 不限。
+    other:
+      - 密西西比"≥27 英寸弯叉长、每人 3 条"只管黄鳍金枪鱼（大眼金枪鱼 27 英寸、不限数量）。小黄鳍和黑鳍很像，留 27 英寸以下的金枪鱼前要认准是黑鳍，认不准按黄鳍处理。
+      - 密西西比外海离深水平台远（一般要跑 60 英里以上），黑鳍金枪鱼多是长航次的渔获。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: eCFR 50 CFR 600.10（联邦定义：Atlantic tunas 只含蓝鳍、长鳍、大眼、鲣、黄鳍）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-600/subpart-A/section-600.10
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那州法规（LAC 76:VII.361）只给黄鳍、大眼、蓝鳍金枪鱼定了尺寸和限额，黑鳍金枪鱼没有州尺寸和数量限制；联邦也不把黑鳍列为大西洋高度洄游鱼类（HMS），联邦水域同样没有限额。但自己出海留黑鳍要有免费的 ROLP。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留黑鳍金枪鱼还要免费的 ROLP（Recreational Offshore Landing Permit，LAC 76:VII.377 明确列出 blackfin），包船由船长的 Charter ROLP 覆盖。只钓黑鳍不需要联邦 HMS Angling Permit；同一趟要钓或留黄鳍等 HMS 金枪鱼、剑鱼、旗鱼、鲨鱼时船上就要有（包船由船家负责）。
+    min_size: 不限（州和联邦都没有尺寸限制）。
+    bag_limit: 不限（州和联邦都没有数量限制）。
+    methods: 钓竿、手线（平台边抛投或垂直抽铁板、放流活饵、拖钓小羽毛钩）。
+    other:
+      - 黑鳍常和小黄鳍混群，外形很像（黑鳍的小鳍是暗色、带白边，黄鳍的小鳍是黄色）：黄鳍要弯叉长 ≥27 英寸、每人每日 3 条，认不准就按黄鳍处理。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅）。
+      - 船上留了双髻鲨（scalloped、smooth、great hammerhead）时，持联邦 HMS 许可的船不能再留黄鳍等 HMS 金枪鱼（黑鳍不受这条限制），反过来也一样。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（金枪鱼、ROLP 注释，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII（§361 金枪鱼、§377 ROLP 物种名单）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+      - title: eCFR 50 CFR 635.2（HMS 定义：金枪鱼只含蓝鳍、大眼、黄鳍、长鳍、鲣鱼）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-A/section-635.2
+    verified: 2026-12-19
+  tx:
+    status: open
+    status_note: 得州没有黑鳍金枪鱼的尺寸和数量限制（TPWD 限额表没有列出，未列出的鱼不限）；联邦也不把黑鳍列为大西洋高度洄游鱼类（HMS），联邦水域同样没有限额。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。只钓黑鳍不需要联邦 HMS Angling Permit；同一趟要钓或留黄鳍等 HMS 金枪鱼、剑鱼、旗鱼、鲨鱼时船上就要有（坐出租船由船家负责）。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 竿钓（拖钓、平台边抛投或抽铁板）；得州的黑鳍多在离岸几十英里的深水平台和大陆坡一带，基本坐长途出租船去。
+    other:
+      - 黑鳍常和小黄鳍混群，外形很像（黑鳍的小鳍是暗色、带白边，黄鳍的小鳍是黄色）：黄鳍要弯叉长 ≥27 英寸、每人每日 3 条，认不准就按黄鳍处理。
+      - 得州规定：鱼在最终上岸（大陆、半岛或障壁岛，不含防波堤和码头）之前不能去头去尾、不能切片。
+      - DSHS 汞食用建议（黑鳍金枪鱼）（全得州沿海）：成年人（过了孕龄）每月最多 2 餐（每餐 8 盎司），12 岁以下儿童和孕龄女性不要吃。
+    sources:
+      - title: TPWD 海水鱼限额总表（Bag & Length Limits by Species，未列出黑鳍金枪鱼）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: TPWD 一般钓鱼规定（上岸前不准切鱼）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+      - title: eCFR 50 CFR 635.2（HMS 定义：金枪鱼只含蓝鳍、大眼、黄鳍、长鳍、鲣鱼）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-A/section-635.2
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/29240099/medium.jpeg
+  credit: (c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/29240099

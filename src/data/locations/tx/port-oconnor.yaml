@@ -55,6 +55,16 @@ species:
     activities:
       - tidepool
     note: 只在 DSHS 开放分区（截至 2026-12-06 Matagorda 湾开放 TX-13、19、20）、离岸 300 英尺以外、11/1–4/30 周一到周六；一般要坐船去礁上。
+  - id: bonnethead
+    activities:
+      - shore
+      - boat
+    note: 夏季湾里浅滩；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+      - boat
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 3–6 月和 9–11 月是涉水钓海鳟和红鼓的旺季；夏季清晨风小时最好，下午常起南风。冬季北风天后水位低，鱼集中在深一点的沟里。
 access: 从 Port Lavaca 走 TX-185 往南到底就是 Port O'Connor。King Fisher Beach 在 Hwy 185（Adams St.）尽头的 Park St.，有带烧烤架的凉棚、淋浴、洗手间和钓鱼码头。商会说明：大防波堤、Pass Cavallo 和外海冲浪带都要有船才能去。
 mpa:

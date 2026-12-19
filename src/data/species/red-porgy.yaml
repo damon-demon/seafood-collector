@@ -1,0 +1,169 @@
+name_zh: 赤鲷
+name_en: Red Porgy
+scientific: Pagrus pagrus
+aliases: [ 红加吉, red porgy, silver snapper, pink snapper, porgy ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 肉白、细嫩、带甜味，和亚洲的真鲷（Pagrus major）是同属近亲，华人钓友也常叫它红加吉，清蒸、煮汤都很好；大西洋一侧资源偏低，季节短、限额少。
+activities: [ boat, dive ]
+summary: 大西洋南部外海礁石和硬底上的粉红色鲷鱼，长得和亚洲的真鲷几乎一样，北卡到佛州东北部的礁石底钓常见，当地船家常叫它 silver snapper 或 pink snapper。资源偏低，南大西洋的季节和限额都很严，留鱼前先看各州规定。
+identification: |
+  身体高、侧扁，椭圆形，头部前缘轮廓陡；全身粉红到银红色，体侧上半部散布许多蓝色小点，尾鳍粉红。前排牙齿是犬齿状，后面是磨碎贝壳用的臼齿。
+  常见 12–18 英寸、1–3 磅，大的可到 2 英尺、6 磅以上。
+lookalikes:
+  - name: 朱笛鲷（Vermilion Snapper）
+    species: vermilion-snapper
+    note: 同一片礁石常一起上钩；朱笛鲷身体更细长、朱红色，下颌突出，嘴里没有臼齿，背上是蓝点连成的斜线。
+  - name: 红鲷（Red Snapper）
+    species: red-snapper
+    note: 鲜红色、眼睛红、身体更长，嘴里有犬齿但没有臼齿；季节管理更严，不要搞混。
+  - name: 大西洋鲷（Scup）
+    species: scup
+    note: 银灰色、个头小（多在 1 磅以下），没有明显的粉红色和蓝点；主要在美东北。
+  - name: 瘤头鲷（Knobbed Porgy）
+    scientific: Calamus nodosus
+    note: 前额隆起，眼前有蓝色斑纹，身体银色带紫铜色；同样在大西洋南部和墨西哥湾东部的礁石上。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/95854257/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/95854257
+habitat: |
+  大西洋两岸：西大西洋从北卡（偶见更北）到阿根廷，美国以北卡到佛州东北部外海最多，墨西哥湾东部也有少量；东大西洋和地中海也有。
+  多在 60–600 英尺（约 18–180 m）深的礁石、岩脊、硬底和沉船附近，成鱼偏深水。冬春季在外海产卵；幼鱼先是雌鱼，部分长大后变成雄鱼。
+distribution:
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: 船钓底钓：在礁石、硬底上用高低钩（chicken rig）挂鱿鱼条、鱼块或虾，沉到底再稍往上收；常和黑鲈、朱笛鲷、灰鳞鲀一起上钩。
+  gear: 中型船钓竿、20–30 磅线、2/0–4/0 圆钩、4–16 盎司铅坠（看水深和水流）。
+  best_time: 全年都在，能不能留看所在水域的开放季节；风小、水流适中时最好。
+  tips: 南大西洋联邦水域钓礁鱼（snapper-grouper）船上必须带下沉放流器（descending device）；从深水拉上来的赤鲷放生时用它送回水底，存活率高很多。
+eating:
+  taste: 肉白、细嫩、微甜，鲜度好时清蒸最能吃出味道。
+  prep: 去鳞、去内脏，整条清蒸或煮汤；大的片成鱼排，鱼头鱼骨熬汤。
+  recipes: [ 清蒸赤鲷, 鲷鱼汤, 盐烤鲷鱼, 鲷鱼饭, 红烧鱼 ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘锋利，处理时戴手套。
+regulations:
+  nc:
+    status: restricted
+    status_note: 每年只有 5/1–6/30 可以留，其余时间钓到要放回（北卡州水域和联邦水域相同）。主要在离岸 20 英里以外的礁盘和沉船上，派对船底钓常钓到。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥14 英寸全长（约 36 cm）。
+    bag_limit: 每人每日 1 条（或每人每趟 1 条，取较严的）；多日派对船也只能留 1 份限额。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 06-30
+        note: 每年固定季节（FF-45-2026 和 2027 年的 FF-6-2027 相同）。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器（≥16 盎司重物、≥60 英尺绳）和摘钩器。
+    other:
+      - 鱼要保留头和鳍。北卡州水域和联邦水域（SAFMC）规定相同。
+      - 其他小型 porgy（whitebone、jolthead、knobbed 等）算在每人 20 条礁鱼合计里，和 red porgy 分开管理，留鱼前分清种类。
+    sources:
+      - title: NCDMF 公告 FF-45-2026（2026 礁区鱼休闲规定，第 XI 节 Red Porgy）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: SAFMC：Red Porgy
+        url: https://safmc.net/species/porgy-red/
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 联邦水域每年只有 5/1–6/30 可以留（1/1–4/30、7/1–12/31 关闭）；州水域（3 海里内）礁鱼没有关闭季，但 red porgy 基本都在离岸 20 英里以外的礁盘上。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 14 英寸（约 36 cm）。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 05-01
+            to: 06-30
+        note: 按联邦水域：每年 5/1–6/30 开放。州水域没有关闭季，但这种鱼很少在 3 海里内。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+      - 其他 porgy（whitebone、knobbed、jolthead 等）算在每人每日 20 条"其他礁鱼"合计里，和 red porgy 分开管理。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: SAFMC：Red Porgy 联邦规定
+        url: https://safmc.net/species/porgy-red/
+    verified: 2026-12-19
+  ga:
+    status: restricted
+    status_note: 联邦水域（3 海里外）每年只有 5/1–6/30 可以留，每人每日 1 条；佐治亚州水域全年开放、每人每日 3 条，但 red porgy 基本都在离岸 20 英里以外的礁盘上。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 总长 14 英寸（约 36 cm）（州和联邦相同）。
+    bag_limit: 州水域每人每日 3 条；联邦水域每人每日 1 条。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 05-01
+            to: 06-30
+        note: 按联邦水域：每年 5/1–6/30 开放（1/1–4/30、7/1–12/31 关闭）。佐治亚州水域（0–3 海里）全年开放，但这种鱼很少在 3 海里内。
+    other:
+      - 在联邦水域钓礁鱼（snapper-grouper 类）必须带随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），按 SAFMC 规定用去钩器和非不锈钢、不偏的圆钩（天然饵）。
+      - 鱼要带头带鳍上岸。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：Red Porgy 联邦规定
+        url: https://safmc.net/species/porgy-red/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 大西洋（州和联邦水域）只在 5/1–6/30 开放、每人每日 1 条、≥14 英寸；墨西哥湾州水域不单列，按"未单列物种"默认限额全年可留（联邦墨西哥湾礁鱼名单里也没有红加吉）。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。
+    min_size: 大西洋全长 14 英寸（约 36 cm）；墨西哥湾州水域不限。
+    bag_limit: 大西洋：每人每日 1 条（多日出海也不能带双倍限额）；墨西哥湾州水域：每人每日 2 条或 100 磅，取多者。
+    seasons:
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 05-01
+            to: 06-30
+        note: 大西洋州水域和联邦水域都是每年 1/1–4/30、7/1–12/31 禁止持有。礁岛群海洋一侧按大西洋规定。
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 墨西哥湾州水域全年可留（默认限额）。
+    methods: 钓竿/手线、鱼枪、鱼叉（gig）。
+    other:
+      - 红加吉算礁鱼，礁鱼装备规定适用：脱钩器；北纬 28° 以北大西洋和墨西哥湾用天然饵要用非不锈钢、无偏角圆钩；在佛州州水域和大西洋联邦水域，船上要有随时可用的下沉放流器（descending device；州水域也可以用放气针）。
+    sources:
+      - title: FWC Red Porgy（墨西哥湾与大西洋规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/red-porgy/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.0035 尺寸、68B-14.0036(5) 红加吉限额）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: eCFR 50 CFR 622.183（南大西洋红加吉休闲季节 5–6 月）
+        url: https://www.ecfr.gov/current/title-50/section-622.183
+      - title: FWC "Unregulated" Species（默认限额 2 条或 100 磅）
+        url: https://myfwc.com/fishing/saltwater/recreational/unregulated/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/25844058/medium.jpg
+  credit: (c) whodden, some rights reserved (CC BY-NC), uploaded by whodden
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/25844058

@@ -1,0 +1,193 @@
+name_zh: 剑鱼
+name_en: Swordfish
+scientific: Xiphias gladius
+aliases: [ 剑旗鱼, 箭鱼, broadbill, broadbill swordfish, sword ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 肉质紧实如肉排、色白到淡粉、油脂适中，切厚排煎烤是经典吃法；但剑鱼汞含量很高，见安全提醒。
+activities: [ boat ]
+summary: 体型巨大的远洋掠食鱼，又长又扁的"剑"是最大特征；白天在 1,000–2,000 英尺深处、夜里浮到上层，佛州东南外海（迈阿密到礁岛群）、墨西哥湾北部大陆坡（如路易斯安那 Venice 外海）都有专门的白天深钓（daytime deep drop）和夜钓航次。钓剑鱼要有联邦 HMS 许可，留下的鱼要按规定上报。
+identification: |
+  吻部延长成又长又扁、像刀一样的"剑"，横切面扁平，长度约占体长三分之一；枪鱼、旗鱼的吻是圆柱形的细长"矛"，短得多。
+  成鱼没有鳞片，也没有腹鳍；第一背鳍高而短、呈镰刀形，不能收折；尾柄两侧各有一条又大又明显的隆脊（keel），尾鳍大、呈新月形。眼睛很大（适应深海弱光）。
+  背部深褐、紫黑到灰黑，腹部浅褐到灰白。休闲钓常见 50–250 磅，大的可超过 500 磅，世界纪录超过 1,100 磅。
+lookalikes:
+  - name: 蓝枪鱼（Blue Marlin）
+    species: blue-marlin
+    note: 吻是圆而细的矛状，身上有鳞、有腹鳍，第一背鳍长、可以收进背沟，体侧常有浅蓝色竖纹。尺寸、限额和上报规定都跟剑鱼不同。
+  - name: 大西洋旗鱼（Sailfish）
+    scientific: Istiophorus platypterus
+    note: 第一背鳍像一面又高又长的帆，吻细圆，个头小得多；多在近海较浅的水层，休闲钓基本钓放。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/152543/medium.jpg
+      credit: (c) Robin Hughes, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/152543
+habitat: |
+  世界各大洋的温带到热带水域都有。美国这边主要在佛州东南外海的佛州海峡和湾流（迈阿密、劳德代尔堡到礁岛群离岸不远就有 1,000 英尺以上的深水）、墨西哥湾北部的大陆坡外缘（佛州狭长地带、亚拉巴马、路易斯安那、得州外海），以及北卡外海湾流边缘。
+  典型的昼夜垂直移动：白天在 1,000–2,000 英尺（约 300–600 m）深处、靠近海底或深水层，夜里浮到水面到几百英尺的上层觅食，主食鱿鱼和中层鱼类。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, panhandle ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    白天深钓（daytime deep drop）：在 1,200–2,000 英尺深的水域放流，用整条鱿鱼、鲣鱼腹肉或鲭鱼条做饵，配很重的铅坠（常用 6–12 磅）和闪光灯，让饵贴近海底慢慢漂，看竿尖轻微的跳动判断咬口。
+    夜钓：天黑后在深水边缘放流，几根竿分别放在不同水层（常见 50–300 英尺），饵旁挂荧光棒或水下灯，用浮球控制深度。
+    剑鱼力气大、搏斗时间长，起鱼要靠船长和船员配合，新手建议坐专门的剑鱼包船。
+  gear: 白天深钓多用电动绞轮或大型双速鼓轮、50–80 磅级重型竿、PE 主线加长段 200–400 磅尼龙前导、大号圆钩或 J 钩；夜钓用 50–80 磅级竿、浮球和灯。准备飞钩（flying gaff）或尾套、厚手套。包船一般提供全套装备。
+  best_time: 佛州东南外海全年都有，夏季风浪小时出海最多；墨西哥湾北部以夏秋天气稳定时为主。夜钓很多船长认为月暗的夜晚更好（月光太亮时鱼待得更深），白天深钓受月相影响小。
+  tips: |
+    留鱼前先量下颌叉长（下颌尖到尾叉），不够尺寸的在水里剪线放生。
+    休闲钓到并留下的剑鱼都要按 NOAA 规定上报（比赛中钓到的由比赛方上报），个别州要求到州报告站报告；各州的尺寸、限额、许可要求见法规。
+eating:
+  taste: 肉质紧实、颜色白到淡粉，脂肪适中、味道温和，没有细刺。
+  prep: 钓上立即放血、去内脏、冰镇；大鱼分割成大块带皮冰藏。剑鱼排切 1–1.5 英寸厚，大火煎或烤到刚熟最好，过熟会柴。
+  recipes: [ 香煎剑鱼排, 炭烤剑鱼, 柠檬黄油剑鱼, 剑鱼串烧, 照烧剑鱼 ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把剑鱼列为汞最高、应避免的一类（Choices to Avoid）：可能怀孕、孕期和哺乳期的女性和儿童不要吃，成年人也不宜常吃。
+    - 剑在船边甩动能刺伤、割伤人，曾有致命事故：靠船时人离开船舷，不要徒手抓剑，等鱼完全控制住再处理。
+    - 深钓用的重铅坠和电动绞轮有夹手、断线回弹的危险，听船员指挥。
+regulations:
+  nc:
+    status: open
+    status_note: 按联邦 HMS 规定管理；北卡另外要求剑鱼在鱼离船上岸之前到北卡 HMS 报告站（HMS reporting station）报告。多在湾流外的深水区白天深钓（daytime deep drop）或夜钓。
+    license: 16 岁及以上要 CRFL；船上要联邦 HMS Angling Permit（出租船由船方持 HMS Charter/Headboat 许可）。
+    min_size: 下颌叉长（LJFL）≥47 英寸（约 119 cm）；去了头的按 CK（cleithrum 到尾柄隆起，沿体表量）≥25 英寸（约 63 cm）。
+    bag_limit: 私人船（HMS Angling）每人 1 条、每船每趟最多 4 条；出租船（charter）每位付费乘客 1 条、每船每趟最多 6 条；派对船（headboat）每位付费乘客 1 条、每船每趟最多 15 条。
+    methods: 只准用钓竿（rod and reel）和手线（handline）。
+    other:
+      - 上岸前（鱼离开船之前）必须在北卡 HMS 报告站报告；联邦另外要求 24 小时内在 hmspermits.noaa.gov 或 HMS Catch Reporting App 上报（锦标赛的鱼由主办方报告），两项都要做。
+      - 海上可以去头去内脏，但不能切块；不留的剑鱼不要拉出水面，马上放回。休闲钓的剑鱼不准卖。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（注释 G：HMS 许可、剑鱼须到北卡 HMS 报告站报告）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NOAA：Atlantic HMS Recreational Compliance Guide 2026（PDF，剑鱼尺寸、限额、上报）
+        url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+      - title: eCFR 50 CFR 635.22（剑鱼休闲限额）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 南卡限额表单独列了剑鱼（和联邦规定一致）。都在离岸很远的湾流外深水区，一般白天深钓（daytime deep drop）或夜钓。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照；船上要联邦 HMS 许可（私人船 HMS Angling，出租船由船方持 HMS Charter/Headboat 许可），在州水域持有剑鱼也要。
+    min_size: 下颌叉长（LJFL）≥47 英寸（约 119 cm），或 cleithrum 到尾柄隆起（CK）≥25 英寸（约 63 cm）。
+    bag_limit: 每人每日 1 条、每船每趟最多 4 条；出租船和派对船的船限见 hmspermits.noaa.gov（联邦：charter 每船最多 6 条、headboat 最多 15 条，都是每位付费乘客 1 条）。
+    methods: 只准用钓竿和手线，手线必须一直系在船上或和船保持接触。
+    other:
+      - 联邦要求休闲钓留下的剑鱼 24 小时内在 hmspermits.noaa.gov 或 HMS Catch Reporting App 上报（锦标赛的鱼由主办方报告）。
+      - 海上可以去头去内脏，但不能切块；不留的剑鱼不要拉出水面，马上放回。休闲钓的剑鱼不准卖。
+    sources:
+      - title: 南卡 2026–27 旗鱼和大西洋金枪鱼尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/billfish-atlantic-tunas-size-catch-limits
+      - title: 南卡 2026–27 一般规定（HMS 许可）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+      - title: NOAA：Atlantic HMS Recreational Compliance Guide 2026（PDF，剑鱼尺寸、限额、上报）
+        url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放。几乎都在离岸 3 海里以外的联邦水域钓（南佛州白天深水钓剑鱼在几百米水深），所以实际都要有联邦 HMS Angling Permit，并在上岸后 24 小时内向 NOAA 报告。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。在联邦水域钓剑鱼，船上要有联邦 HMS Angling Permit（发给船，覆盖船上所有人；出租船要 HMS Charter/Headboat Permit），网上 hmspermits.noaa.gov 办；只在州水域钓时 FWC 不要求 HMS 许可，但船有 HMS 许可的在州水域也要守联邦规定。
+    min_size: 下颌叉长（LJFL）47 英寸（约 119 cm）；去头的按 cleithrum 到 keel（CK）25 英寸（约 63 cm）。被鲨鱼咬过的，剩下部分够这个尺寸才能留。
+    bag_limit: 每人每日 1 条；私人船每船每日最多 4 条，charter 船每船最多 6 条，headboat 每船最多 15 条（每位付费乘客 1 条）；出租船的船长和船员不能留。不论出海几天，船上最多只能有一天的限额。
+    methods: 只准用钩钓（钓竿、手线），不准用鱼枪。
+    other:
+      - 上岸（带回岸上）的剑鱼必须在 24 小时内向 NOAA 报告：电话 800-894-5528，或网上 hmspermits.noaa.gov / HMS Catch Reporting App；钓赛中的渔获由钓赛方报告。
+      - 佛州卫生部（FL DOH）建议育龄女性和幼儿不要吃剑鱼（汞含量高）。
+    sources:
+      - title: FWC Billfish, Tuna, and Swordfish（剑鱼尺寸、限额、上报）
+        url: https://myfwc.com/fishing/saltwater/recreational/billfish-tuna/
+      - title: eCFR 50 CFR 635.20（HMS 尺寸：剑鱼 47 英寸 LJFL）
+        url: https://www.ecfr.gov/current/title-50/section-635.20
+      - title: eCFR 50 CFR 635.22（HMS 休闲限额：剑鱼每人 1 条、每船 4/6/15 条）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+      - title: eCFR 50 CFR 635.5（剑鱼非钓赛渔获 24 小时上报）
+        url: https://www.ecfr.gov/current/title-50/section-635.5
+      - title: Florida Department of Health：Fish Consumption（汞与鲨鱼、剑鱼食用建议）
+        url: https://www.floridahealth.gov/individual-family-health/injury-prevention-wellness/fish-consumption/
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。船上必须有联邦 HMS Angling 许可（出租船是 HMS Charter/Headboat 许可），许可涵盖船上所有人。
+    min_size: ≥47 英寸（约 119 cm）下颌叉长（lower jaw fork length，下颌尖到尾叉；州和联邦相同）；去头的鱼联邦按 CK 长 ≥25 英寸。
+    bag_limit: 州法规不限数量；联邦限额（剑鱼都在联邦水域钓）：私人船每人 1 条、每船每趟最多 4 条；出租船（charter）每位付费乘客 1 条、每船每趟最多 6 条；headboat 每位付费乘客 1 条、每趟最多 15 条。
+    other:
+      - 非比赛留下的剑鱼，船主（或指定的人）要在上岸后 24 小时内向 NOAA 上报（HMS Catch Reporting App、网站或电话），拿到确认号才算报完。
+      - 休闲渔获不准卖。
+      - 剑鱼在离岸很远的深水（大陆坡以外）才有，多是夜钓或白天深投（deep drop）的专门航次。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Pelagic Fish）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1 C.28，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: eCFR 50 CFR 635.20（联邦剑鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+      - title: eCFR 50 CFR 635.22（联邦休闲剑鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.5（剑鱼休闲渔获 24 小时上报）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-A/section-635.5
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 州法规（LAC 76:VII.355）和联邦 HMS 规定一致：下颌叉长 ≥47 英寸，私人船每人 1 条、每船每趟最多 4 条，全年开放。所有休闲留下的剑鱼都要在上岸 24 小时内向 NOAA 报告。剑鱼在离岸几十英里、水深 1,200 英尺以上的大陆坡才有，基本都在联邦水域。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留剑鱼还要免费的 ROLP，包船由船长的 Charter ROLP 覆盖。在联邦水域钓或留剑鱼的船要 NOAA HMS Angling Permit（$24，按船办，当年 12/31 到期；包船由船家的 HMS Charter/Headboat Permit 覆盖）。
+    min_size: 下颌叉长（lower jaw fork length，从下颌尖量到尾叉）≥47 英寸（约 119 cm）；已经去头的量 cleithrum（鳃盖后缘的半圆骨）到尾柄隆起（CK）≥25 英寸（约 63 cm）。被鲨鱼咬过的，剩下部分也要够长。
+    bag_limit: 私人船每人 1 条、每船每趟最多 4 条；出租船（charter）每位付费乘客 1 条、每趟最多 6 条；headboat 每位付费乘客 1 条、每趟最多 15 条。
+    methods: 钓竿、手线（白天在 1,200–1,800 英尺深处用电动轮深投，或夜里漂钓）。
+    other:
+      - 休闲钓的剑鱼不准卖或交换；船与船之间不能转运剑鱼。
+      - 非比赛钓到的剑鱼，由船主（或代理人）在上岸 24 小时内向 NOAA 报告：HMS Catch Reporting App、网站或电话 (800) 894-5528，拿到确认号才算报完；比赛里钓的由比赛方报告。
+      - 持联邦 HMS 许可的船，船上留了双髻鲨（scalloped、smooth、great hammerhead）就不能再留剑鱼、金枪鱼、旗鱼，反过来也一样。
+      - 路易斯安那卫生部门：孕妇、哺乳期、可能怀孕的女性和幼儿不要吃剑鱼（汞含量高）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（剑鱼、HMS 许可注释，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII（§355 旗鱼和剑鱼、§377 ROLP）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+      - title: eCFR 50 CFR 635.20（剑鱼最小尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+      - title: eCFR 50 CFR 635.22（剑鱼休闲限额、双髻鲨同船规定）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.5（休闲剑鱼 24 小时上报）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-A/section-635.5
+      - title: eRegulations 路易斯安那：Fish Consumption Advisories（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  tx:
+    status: open
+    status_note: 得州没有另设剑鱼的尺寸和限额（TPWD 限额表没有列出），按联邦 HMS 规定：下颌叉长 ≥47 英寸，私人船每人 1 条、每船每趟最多 4 条，全年开放；所有休闲留下的剑鱼都要在上岸 24 小时内向 NOAA 报告。剑鱼在离岸很远、水深 1,000 英尺以上的大陆坡才有，基本都在联邦水域。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。钓或留剑鱼的船要联邦 HMS Angling Permit（按船办；坐出租船由船家的 HMS Charter/Headboat Permit 覆盖）。
+    min_size: 下颌叉长（lower jaw fork length，从下颌尖量到尾叉）≥47 英寸（约 119 cm）；已经去头的量 cleithrum（鳃盖后缘的半圆骨）到尾柄隆起（CK）≥25 英寸（约 63 cm）。
+    bag_limit: 私人船每人 1 条、每船每趟最多 4 条；出租船（charter）每位付费乘客 1 条、每趟最多 6 条；headboat 每位付费乘客 1 条、每趟最多 15 条。
+    methods: 竿钓（得州把 broadbill swordfish 列为游钓鱼 game fish，只能用竿和线钓）。
+    other:
+      - 得州规定：剑鱼在最终上岸前可以去头或去尾，但鱼身要保持完整，不能切片。
+      - 非比赛钓到的剑鱼，由船主（或代理人）在上岸 24 小时内向 NOAA 报告：HMS Catch Reporting App、网站或电话，拿到确认号才算报完；比赛里钓的由比赛方报告。休闲钓的剑鱼不准卖。
+      - 持联邦 HMS 许可的船，船上留了双髻鲨（scalloped、smooth、great hammerhead）就不能再留剑鱼、金枪鱼、旗鱼，反过来也一样。
+      - DSHS 汞食用建议（剑鱼）（全得州沿海）：成年人（过了孕龄）每月最多 2 餐（每餐 8 盎司），12 岁以下儿童和孕龄女性不要吃。
+    sources:
+      - title: TPWD 一般钓鱼规定（游钓鱼名单、剑鱼上岸前处理）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+      - title: TPWD 海水鱼限额总表（未列出剑鱼）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: eCFR 50 CFR 635.20（剑鱼最小尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+      - title: eCFR 50 CFR 635.22（剑鱼休闲限额、双髻鲨同船规定）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.5（休闲剑鱼 24 小时上报）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-A/section-635.5
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/441927444/medium.png
+  credit: (c) Rinaldi Gotama, some rights reserved (CC BY-NC), uploaded by Rinaldi Gotama
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/441927444

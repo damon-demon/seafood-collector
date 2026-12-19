@@ -48,6 +48,10 @@ species:
     activities:
       - tidepool
     note: 蟹网；硬壳蟹 ≥5 英寸、不限数量。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 码头上最常上钩的海鲶之一，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 4–11 月；涨潮、清晨和傍晚最好。
 access: 坐标在码头中段。Beach Park 地址 600 City Park St, Pascagoula（Beach Blvd 对面），这里没有船坡；要下水开船去西头的 Point Park（500 Beach Blvd）。市公园处电话 228-938-2356。
 mpa:

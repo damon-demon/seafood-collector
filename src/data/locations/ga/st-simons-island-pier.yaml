@@ -51,6 +51,18 @@ species:
     activities:
       - shore
     note: 夏秋在码头上撒网；食用虾只在食用虾季、网目 ≥⅝ 英寸。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季码头上最常见的小鲨鱼；佐治亚州水域 ≥30 英寸叉长才能留（和窄头双髻鲨合计每人 1 条），多数要放生。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季常见；佐治亚州水域 ≥30 英寸叉长才能留（和尖吻鲨合计每人 1 条），多数要放生。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 很常见，鳍棘有毒，用钳子摘钩；佐治亚不限数量。
 best_time: 全年都有鱼；春季（3–5 月）羊头鲷和黑鼓，夏秋蓝蟹和白虾，秋季（9–11 月）红鼓和斑点海鳟最好。
 access: 从 Brunswick 走 F.J. Torras Causeway 上 St. Simons 岛，开到岛南端的 Pier Village（灯塔旁），码头就在村子的海边。停车规定以现场为准，夏季周末车位紧张。
 mpa:

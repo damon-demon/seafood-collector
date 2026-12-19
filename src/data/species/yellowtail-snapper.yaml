@@ -16,13 +16,8 @@ lookalikes:
     species: yellowtail
     note: 英文都叫 yellowtail，但加州黄尾是鲹科的鰤鱼，个头大得多、身体是银色和橄榄绿、嘴里没有犬齿，生活在太平洋；两者完全不同。
   - name: 羊鲷（Mutton Snapper）
-    scientific: Lutjanus analis
     note: 常和黄尾笛鲷一起在礁石上被钓到，但身体偏橄榄绿带红、侧线上有一个黑色小斑，没有从头到尾的黄色纵带，尾鳍不是深叉。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/253644892/medium.jpeg
-      credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/253644892
+    species: mutton-snapper
 habitat: |
   大西洋西部的热带水域：佛州南部、礁岛群、巴哈马、加勒比到巴西；佛州东南沿海和礁岛群最多，墨西哥湾东南部（佛州西南外海）也有，往北数量明显减少。
   成鱼成群在礁石、岩脊和沉船上方的中层游动，一般 30–150 英尺深；幼鱼在海草床和浅礁上。
@@ -54,7 +49,7 @@ regulations:
     bag_limit: 每人每日最多 10 条，计入每人每日 10 条笛鲷合计（红鲷和 vermilion 另算）。
     methods: 钓竿、手线和鱼枪（按佛州鱼枪限制：Monroe 县 Long Key 以北、州立公园、公共海滩/码头/桥 100 码内等地不能用鱼枪）。
     other:
-      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；北纬 28° 以南的大西洋（礁岛群、东南沿海）用天然饵要用非不锈钢钩，墨西哥湾用非不锈钢、无偏角圆钩。
+      - 礁鱼装备规定：脱钩器；北纬 28° 以南的大西洋（礁岛群、东南沿海）用天然饵要用非不锈钢钩，墨西哥湾用非不锈钢、无偏角圆钩；下沉放流器：在佛州州水域（墨西哥湾离岸 9 海里、大西洋 3 海里以内），FWC 规定船上必须有绑好、随时可用的 descending device 或放气针，放有气压伤（胃翻出、鼓眼）的鱼时必须用上；大西洋联邦水域也必须带 descending device（50 CFR 622.188，放气针不能代替）；墨西哥湾联邦水域原来的联邦要求（DESCEND Act）已于 2026-01-14 到期、暂不强制，NOAA 正在走程序恢复，出海照样带上最稳妥。
       - Biscayne 国家公园对黄尾笛鲷有更严的规定；礁岛群国家海洋保护区（FKNMS）的保护区（SPA）内禁止钓鱼。
     sources:
       - title: FWC Snappers
@@ -65,6 +60,14 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
       - title: FKNMS Regulations（保护区与分区规定）
         url: https://floridakeys.noaa.gov/regs/
+      - title: F.A.C. 68B-14.005（州水域礁鱼装备：descending device 或放气针，2023-04-01 起）
+        url: https://www.flrules.org/gateway/ruleNo.asp?id=68B-14.005
+      - title: eCFR 50 CFR 622.188（南大西洋 snapper-grouper 必备装备：descending device）
+        url: https://www.ecfr.gov/current/title-50/section-622.188
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备；(c) DESCEND Act 条款有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（墨西哥湾 DESCEND 要求已到期、恢复中）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/151931477/medium.jpg

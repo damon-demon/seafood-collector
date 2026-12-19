@@ -29,6 +29,9 @@ species:
   - id: atlantic-croaker
     activities: [ shore ]
     note: 不限。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 岸边和码头最常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 春秋钓斑点海鳟、红鼓；Jubilee 一般在夏季清晨日出前，前一天阴天、微弱东风、湾面平静，加上涨潮，没法预报。
 access: 1 Pier Avenue（Fairhope Avenue 西头）。走码头免费，钓鱼要亚拉巴马海水执照（市政府网站这样写）。夏季旺季非 Fairhope 居民进公园要交门票。码头上有长椅、凉亭和洗手间；北边 North Beach 公园有沙滩、野餐桌和树木步道。
 mpa:

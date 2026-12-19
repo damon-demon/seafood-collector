@@ -52,6 +52,34 @@ species:
     activities:
       - boat
     note: 海峡深水和礁石处。州水域 ≥10 英寸 TL、每人 5 条。
+  - id: bull-shark
+    activities:
+      - boat
+    note: "4–7 月大海鲢季，海峡里的大公牛鲨（和禁捕的大双髻鲨）常跟着海鲢；≥54 英寸叉长，鲨鱼每人 1 条、每船 2 条。"
+  - id: blacktip-shark
+    activities:
+      - boat
+      - shore
+    note: "夏季海峡和海滩外常见；州水域不限尺寸，鲨鱼每人 1 条、每船 2 条；岸钓鲨鱼要 Shore-based Shark Fishing Permit。"
+  - id: bonnethead
+    activities:
+      - shore
+      - boat
+    note: "Charlotte Harbor 浅草滩很多；不限尺寸，算在鲨鱼每人 1 条里。"
+  - id: permit
+    activities:
+      - boat
+    note: "海峡和外海沉船；Special Permit Zone 外：叉长 11–22 英寸、每人 2 条（可含 1 条超过 22 英寸）。"
+  - id: gulf-flounder
+    activities:
+      - shore
+      - boat
+    note: "海峡边沙底和码头桩；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+      - boat
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 大海鲢 4–7 月（海峡内此时另有线数和断线钓具限制）；冲浪钓鲳鲹、whiting 冬春最好；snook 夏季在海滩。
 access: 从大陆走 Boca Grande Causeway 上 Gasparilla 岛，一直往南到岛尖的 Gasparilla Island State Park（灯塔）；公园开放时间和收费本次未能从州立公园官网核实。海峡内大海鲢一般要坐向导船或自己有船；岛上也可以从海滩岸钓。
 mpa:

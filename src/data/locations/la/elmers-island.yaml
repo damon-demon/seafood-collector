@@ -37,6 +37,15 @@ species:
   - id: blue-crab
     activities: [ shore ]
     note: 潟湖和水道边用蟹网。
+  - id: blacktip-shark
+    activities: [ shore ]
+    note: 夏季冲浪带；州规定不限尺寸数量。
+  - id: bonnethead
+    activities: [ shore ]
+    note: 夏季浅水和沙洲边；不限尺寸，每人每趟 1 条。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 夏季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 5–9 月清晨（开门就到）风小水清；秋季大红鼓。下雨后进出道路可能泥泞或积水。
 access: 从 LA-1 在 Caminada Pass 大桥西头转进 Elmer's Island 道路，开到海滩停车；车速不能超过 5 英里/小时，只能走开放的通道。
 mpa:

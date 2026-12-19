@@ -42,6 +42,7 @@ distribution:
   de: [ upper-bay, lower-bay, ocean-inland-bays ]
   md: [ upper-bay, middle-bay, lower-bay, coastal ]
   va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
 how_to:
   methods: |
     夜钓底钓：在码头、桥下、潮汐溪口、防波堤边，用钩挂蚯蚓、鱼块、蛤肉、鱿鱼条或虾放到底，等它吞饵。
@@ -262,6 +263,23 @@ regulations:
         url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter500/
       - title: VDH 鱼类食用建议
         url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+  nc:
+    status: restricted
+    status_note: 至少 9 英寸、每人每日 25 条。1/1–8/31 开放；9/1–12/31 只有用带饵的鳗鱼笼（baited pots）抓的可以留。截至 2026-12-19 钩钓不能留，2027-01-01 重开。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；联合水域（joint waters）也可以用 WRC 内陆执照。
+    min_size: 9 英寸（约 23 cm）全长。
+    bag_limit: 每人每日 25 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 08-31
+        note: 9/1–12/31 只有带饵鳗鱼笼抓的可以留，钩钓等其他方法抓到要放。
+    other:
+      - 这是 NCDMF 管的沿海和联合水域的规定；内陆水域（各河上游）归野生动物资源委员会（NC WRC）管，规定见 ncwildlife.org。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（注释 E：美洲鳗季节）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/9901094/medium.jpg

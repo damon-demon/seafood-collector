@@ -48,6 +48,18 @@ species:
     activities:
       - tidepool
     note: 海滩上捡贝壳；规定针对活螺：每人每日活螺合计 15 个，其中活闪电峨螺最多 2 个。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季冲浪带；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 春季和秋季；河口在涨潮和落潮流动时最好，大雨后河水下泄、水太浑时效果差。
 access: 从 Bay City 走 TX-60 往南到 Matagorda 镇，再沿 FM 2031 到河口。公园每天日出到日落开放，收门票（12 岁及以下免），有海滨 RV 营地、海滩小屋和皮划艇出租；可在 LCRA Parks 网站预订。
 mpa:

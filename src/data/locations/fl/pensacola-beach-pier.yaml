@@ -55,6 +55,14 @@ species:
     activities:
       - shore
     note: 冬季。14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "码头桩附近沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "夏季底钓常见；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 春季（4–5 月）军曹鱼洄游最热闹；春夏秋码头尾端钓王鲭、西班牙鲭、bonito；晚秋到冬季红鼓、羊头鲷、黑鼓。
 access: 码头在 41 Fort Pickens Rd, Pensacola Beach（Casino Beach 旁），电话 850-934-7200。从 Pensacola 市区过桥上 Santa Rosa 岛即到。官网目前写日出到日落开放；有钓鱼票和只看不钓的步行票（也有年票）。
 mpa:

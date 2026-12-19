@@ -37,6 +37,9 @@ species:
   - id: penaeid-shrimp
     activities: [ tidepool, shore ]
     note: 可以用抛网（半径 ≤8.5 英尺）撒虾作饵；这一段湖岸 1.25 英里内全年禁止拖网。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 夏秋湖水偏咸时多，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在堤岸台阶上。
 best_time: 春季（3–5 月）和秋季（9–11 月）海鳟最好；夏季清晨、傍晚，避开中午高温；冬季冷锋过后湖水变清时羊头鲷多。南风大时湖面浪大、水浑。
 access: Lakeshore Drive 沿线（West End 到 Seabrook 之间）路边停车，防波堤台阶直接下到水边。
 mpa:

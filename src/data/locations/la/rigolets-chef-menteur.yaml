@@ -34,6 +34,9 @@ species:
   - id: blue-crab
     activities: [ shore ]
     note: 岸边用蟹网；蟹笼不能放在航道里。
+  - id: hardhead-catfish
+    activities: [ shore, boat ]
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 秋季到初春最好（10 月—次年 3 月），冷锋过后湖里的鱼往海峡深水聚；一天里看潮流，转流前后一两个小时最好。夏季清晨。
 access: 从新奥尔良东区沿 US 90 往东。两座桥附近有路边停车处，石堤路面不平，有些岸边是私人地，看清标牌。Fort Pike 州立历史遗址在 Rigolets 南岸（州立公园网站对脚本不开放，开放时间未能核实）。
 mpa:

@@ -60,6 +60,18 @@ species:
     activities:
       - tidepool
     note: 沼泽水道用撒网（直径 ≤14 英尺）捞饵虾，每人每日 2 夸脱；只能在日出前半小时到日落后半小时之间。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季冲浪钓；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 春到秋（4–10 月）。冲浪钓等风小、浪清的日子，早晚最好；夏季鲨鱼和马鲛多。冬天北风天冷、水浑。
 access: 从 Port Arthur 走 TX-87 往西南到 Sabine Pass 再往西约 10 英里。公园收门票（成人按天收费，12 岁以下免），露营要预订；电话 (409) 971-2559。沼泽区（Marshlands Unit）只准日出到日落钓鱼，只能用竿、手线、蟹网、撒网等，船长不超过 18 英尺。
 mpa:

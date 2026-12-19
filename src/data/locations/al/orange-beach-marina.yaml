@@ -50,6 +50,12 @@ species:
   - id: dorado
     activities: [ boat ]
     note: 夏季离岸海草线、平台附近，不限。
+  - id: lane-snapper
+    activities: [ boat ]
+    note: 近岸天然底和人工鱼礁的底钓航次常顺带钓到；算在礁鱼合计每人 20 条里，要礁鱼附加许可。
+  - id: blackfin-tuna
+    activities: [ boat ]
+    note: 离岸几十英里外的深水平台一带，要长航次或多日航次；不限尺寸和数量，留之前和小黄鳍金枪鱼分清楚。
 best_time: 红鲷季（夏季到秋季）最热门；红鲷季外近岸航次主钓灰鳞鲀（3–5 月、8–12 月）、vermilion snapper 和灰笛鲷；9–10 月琥珀鱼、gag 季开放时适合全天航次。
 access: 27075 Marina Road, Orange Beach，码头电话 251-981-4207；有 Dock Store 码头商店。各船的集合时间和停车地点订船时问清楚。
 mpa:
@@ -70,7 +76,7 @@ operators:
       - type: half-day
         name: 6 Hour Family Fun Trip
         duration: 约 6 小时
-        targets: [ red-snapper, gray-triggerfish, vermilion-snapper, mangrove-snapper, king-mackerel, spanish-mackerel, false-albacore ]
+        targets: [ red-snapper, gray-triggerfish, vermilion-snapper, mangrove-snapper, lane-snapper, king-mackerel, spanish-mackerel, false-albacore ]
         note: 船家推荐给家庭和第一次出海的人；去离岸的天然底、人工鱼礁和沉船底钓，按季节和海况拖钓王鲭、西班牙马鲛、bonito。
       - type: three-quarter
         name: 8 Hour Offshore Trip

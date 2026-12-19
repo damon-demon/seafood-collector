@@ -59,6 +59,14 @@ species:
     activities:
       - shore
     note: 春秋过境，用亮片。≥12 英寸 FL、每人 15 条。
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "堤内沙底和潮水口；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 秋季（9–11 月）鲻鱼洄游时 snook、红鼓、大海鲢最热闹（snook 9/1–12/14 可留）；冬季（12–3 月）海滩鲳鲹、黑鼓、羊头鲷和 bluefish；春季 2/1 snook 重开、西班牙鲭过境。涨潮和刚开始退潮时最好。
 access: 公园在 A1A 上、横跨 Sebastian Inlet 大桥两岸，北岸堤边有饵料店和洗鱼台。州立公园按车收费，开放时间以 Florida State Parks 官网为准（官网本次未能抓取）。重要：Sebastian Inlet District 公告北堤改造工程第 2、3 期预计 2027 年 1 月动工，届时北堤对公众封闭，预计 2028 年 7 月完工；施工期间去南堤、T-Dock 和两侧海滩。T-Dock 修复中，目前只开放到末段之前。
 mpa:

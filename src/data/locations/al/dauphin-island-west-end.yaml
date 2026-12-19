@@ -29,6 +29,15 @@ species:
   - id: atlantic-sharpnose-shark
     activities: [ shore ]
     note: 夏季常见；州水域每人每日 1 条。离岸 300 英尺内不准撒窝、用血饵钓鲨，人多的海滩不准钓鲨。
+  - id: blacktip-shark
+    activities: [ shore ]
+    note: 夏季海滩外常见；州水域 ≥54 英寸叉长才能留（码头海滩钓到的多半不够，只能放）。离岸 300 英尺内不准撒窝、用血饵钓鲨，有游客的海滩不准钓鲨。
+  - id: bonnethead
+    activities: [ shore ]
+    note: 夏季沙滩外浅水常见；不限尺寸，每人每日 1 条。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 岸边和码头最常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 春季（3–5 月）和秋季（9–11 月）；夏季清晨和傍晚人少、鱼口好。
 access: 停车场在 3000 Bienville Blvd，用 ParkMobile（Zone 95202）收费（4/1–9/30 早 8 点到晚 7 点、10/1–3/31 早 8 点到下午 5 点），当天可在镇上各公共海滩通用。旁边几条小街只给本岛业主停车，没有许可会被锁车或拖走；有的街口写着"no access to beach"，不要穿过私人地。
 mpa:

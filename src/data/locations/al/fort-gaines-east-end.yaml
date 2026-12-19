@@ -32,6 +32,12 @@ species:
   - id: gafftopsail-catfish
     activities: [ shore ]
     note: 很常见；鳍棘有毒，用钳子摘钩。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 岸边和码头最常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
+  - id: gulf-flounder
+    activities: [ shore ]
+    note: 湾口沙底和靠墨西哥湾一侧，和南方牙鲆合用一套规定（≥14 英寸、合计每人 5 条、11 月禁捕）。
 best_time: 春季（3–4 月）钓佛州鲳鲹，秋季（9–11 月）红鼓、比目鱼出湾时最好；涨落潮潮水流动时比平潮好。
 access: 从 Dauphin Island Parkway（AL-193）过桥上岛，沿 Bienville Blvd 往东到 Fort Gaines，海滩在古堡后面。Dauphin 岛镇的公共海滩停车用 ParkMobile（Zone 95202）收费，4/1–9/30 早 8 点到晚 7 点、10/1–3/31 早 8 点到下午 5 点收费，当天有效、可以在镇上各公共海滩通用；违停会被锁车或拖走。古堡本身另收门票。
 mpa:

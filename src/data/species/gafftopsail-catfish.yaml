@@ -15,13 +15,8 @@ identification: |
   常见 1–5 磅（约 0.5–2.3 kg），大的可到 8–10 磅以上。夏季雄鱼会把受精卵含在嘴里孵化，这时钓上的雄鱼嘴里可能有一团卵或小鱼。
 lookalikes:
   - name: 硬头海鲶（Hardhead Catfish）
-    scientific: Ariopsis felis
     note: 最容易混的近亲，常在同一个码头一起上钩。硬头海鲶嘴边有 6 根细圆的须（下巴 4 根），鳍棘上没有长丝，个头小（多不到 1 磅）；黏液多、肉少，一般不留来吃。两种的背鳍、胸鳍硬棘都有毒，处理方法一样小心。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/301266724/medium.jpg
-      credit: (c) Austin D West, some rights reserved (CC BY-NC), uploaded by Austin D West
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/301266724
+    species: hardhead-catfish
 habitat: |
   西大西洋温暖水域：北卡罗来纳以南的大西洋沿岸（再往北偶见）、整个墨西哥湾，向南到加勒比海和南美洲。
   喜欢浑浊、温暖的近岸水：海湾、河口、潮汐通道、海滩冲浪带和码头附近，能耐较低盐度。春季水温回升后进入近岸和海湾，夏季最多，冬季退到较深、较暖的近海。常成群在中上层追食小鱼、虾和蟹。

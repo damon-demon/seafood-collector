@@ -59,6 +59,22 @@ species:
     activities:
       - shore
     note: 秋季鲻鱼洄游时沿海滩撒网，多作活饵。每人每日 50 条。
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "防波堤和河口沙底，和南方牙鲆一起钓；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: bonnethead
+    activities:
+      - shore
+    note: "夏季冲浪带和河口常见；不限尺寸，算在鲨鱼每人 1 条里；岸钓鲨鱼要 Shore-based Shark Fishing Permit。"
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: "夏季冲浪带；州水域不限尺寸，鲨鱼每人 1 条；岸钓鲨鱼要先上网课、领 Shore-based Shark Fishing Permit，海滩禁止撒窝。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 秋季（9–11 月）鲻鱼洄游带来红鼓、bluefish，最热闹；冬春（12–4 月）黑鼓、羊头鲷；春秋冲浪区鲳鲹；夏季蓝蟹、虾和 croaker。
 access: 公园地址 10980 Heckscher Drive（A1A 往 Mayport 渡轮方向）。全年每天开放，约 6:00 开门，冬令时 18:00、夏令时 19:00 关门（阵亡将士纪念日—劳动节周末到 20:00），入口提前 1 小时停止入园；行人和车辆分别收费。去大西洋海滩要开过很软的沙地，市府建议四驱，二驱车停 Family Beach 或指定停车场。涨潮太高、满员或天气危险时公园会整体封闭；海岸侵蚀冲坏了主路，目前走临时道路、露营暂停。
 mpa:

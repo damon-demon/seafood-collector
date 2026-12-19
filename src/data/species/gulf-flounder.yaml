@@ -1,0 +1,140 @@
+name_zh: 海湾牙鲆
+name_en: Gulf Flounder
+scientific: Paralichthys albigutta
+aliases: [ 海湾比目鱼, 三眼比目鱼, flounder, Gulf flounder, three-eyed flounder ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 肉白、细嫩、清甜，和南方牙鲆一样好吃；个头较小，多在 1–2 磅。
+activities: [ shore, boat, dive ]
+summary: 美东南和墨西哥湾近岸的中型比目鱼，背面有 3 个排成三角形的眼状斑，喜欢比南方牙鲆更咸、更硬的底质；防波堤、礁石边、海草床和湾口都能钓到。大多数州把它和南方牙鲆（有的州还加上夏牙鲆）合并管理，尺寸、限额、季节通用，留鱼前看所在州的规定。
+identification: |
+  身体扁平、卵圆形，两只眼睛都在左侧；朝上的一面褐色，带许多白色小斑点和深浅不一的斑块，最明显的是 3 个深色的眼状斑（ocellated spots）排成三角形：侧线上一个，侧线上方和下方各一个。朝下的一面白色。
+  嘴大，有一排尖牙。常见 12–16 英寸、1–2 磅，很少超过 5 磅。
+lookalikes:
+  - name: 南方牙鲆（Southern Flounder）
+    species: southern-flounder
+    note: 背面没有清楚的眼状斑，个头更大，更喜欢偏淡、泥底的河口；各州多和海湾牙鲆合并管理。
+  - name: 夏牙鲆（Summer Flounder / Fluke）
+    species: summer-flounder
+    note: 背面有 5 个以上的眼状斑（后半身常排成两排），北卡以北更多；有的州和南方的牙鲆分开规定。
+habitat: |
+  西大西洋：从北卡（偶见更北）沿大西洋南部到佛州，整个墨西哥湾到得州，以佛州最多（佛州南部的南方牙鲆反而少）。
+  近岸咸水：海湾口、潮汐通道、防波堤和礁石边的沙底、海草床、硬底，以及离岸不远的礁石和人工鱼礁（可到约 300 英尺深）；比南方牙鲆更喜欢高盐度、沙质和硬质底。秋冬季游到近海产卵。
+distribution:
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+how_to:
+  methods: |
+    用活鱼（mud minnow、小鲻鱼、小 pinfish）或活虾配卡罗来纳钓组（Carolina rig），在防波堤石头边、桥墩、沙洲边缘慢慢拖底；也可以用软虫配铅头 jig 贴底跳动。
+    潜水：沙底和礁石边能看到伏在底上的比目鱼，可以按所在州规定用鱼枪；夜里打灯叉鱼（gigging）各州规定不同。
+  gear: 轻到中型竿、10–20 磅线、1/0–3/0 钩，前导 20–30 磅氟碳线，1/2–1 盎司滑动铅坠或铅头钩。
+  best_time: 春夏在近岸、湾口和防波堤；秋季（约 9–11 月）随水温下降往近海移动时最集中（不少州秋季设禁捕期，留鱼前先看法规）。
+  tips: 比目鱼咬口常是轻轻一顿，先给几秒让它把饵吞进去再扬竿；起鱼用抄网，别直接提线。
+eating:
+  taste: 肉白、细嫩、清甜，几乎没有腥味。
+  prep: 去鳞后整条清蒸或炸；大的片成四片鱼柳（上下两面各两片），鱼骨熬汤。
+  recipes: [ 清蒸比目鱼, 葱油比目鱼, 香煎比目鱼柳, 整条香炸 ]
+safety:
+  level: low
+  notes:
+    - 嘴里有尖牙，摘钩时用钳子。
+regulations:
+  nc:
+    status: restricted
+    status_note: 北卡把所有牙鲆（南方牙鲆、夏牙鲆、海湾牙鲆）合并管理，季节之外禁止持有；2026 年休闲季只有 9/1–9/14（FF-27-2026），现在禁止持有。2027 年季节要等 DMF 公告。海湾牙鲆在北卡数量少，多在近海、入海口和防波堤一带。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；RCGL 工具不准留牙鲆。
+    min_size: ≥15 英寸全长（约 38 cm）。
+    bag_limit: 季节内每人每日 1 条（所有牙鲆合计）。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 09-14
+        note: 2026 年休闲季（FF-27-2026）；2027 年日期未公布，以 DMF 公告为准。
+    methods: 钩钓、gig 叉鱼等休闲方式都受同一季节限制；用 RCGL 商业工具不准留。
+    other:
+      - 留下的牙鲆要当天上报（Mandatory Harvest Reporting）。
+      - 三种牙鲆规定一样，DMF 仍提醒钓友分清种类（海湾牙鲆身上 3 个眼状斑排成三角形）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（牙鲆：UNLAWFUL TO POSSESS）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-27-2026（2026 年牙鲆休闲季，适用所有牙鲆）
+        url: https://files.nc.gov/deq/documents/2026-06/FF-27-2026_RecFlounderSeason_FINAL.pdf?VersionId=F2nydaCobu16NWf.Bv9FyLoOKdjMZ2ST
+      - title: NCDMF 休闲渔获强制上报
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/science-and-statistics/mandatory-harvest-reporting
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 南卡把南方、夏季、海湾三种比目鱼合在一个限额里；海湾比目鱼在南卡比南方比目鱼少，多在含盐高的入海口、防波堤和近岸礁区。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 16 英寸（约 41 cm）。
+    bag_limit: 南方、夏季、海湾比目鱼合计每人每日 5 条、每船每日不超过 10 条（钩钓和叉都算）。
+    methods: 钩钓或 gig；白天禁止叉比目鱼（水下鱼枪不算 gig）。Georgetown 县 North Island 北端到 Magnolia Beach 北端之间白天禁止叉任何鱼。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 一般规定（执照、钓法）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 佐治亚的比目鱼（flounder）不分种类，海湾比目鱼和南方、夏季比目鱼用同一套尺寸和限额；海湾比目鱼在佐治亚比南方比目鱼少，多在含盐高的海湾口、码头和近岸礁。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 12 英寸（约 30 cm）。
+    bag_limit: 比目鱼（各种合计）每人每日 15 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 和南方牙鲆、夏季牙鲆、fringed flounder 按同一套"牙鲆"规定管理：每年 10/15–11/30 秋季洄游期全州禁捕，其余时间开放；州和联邦水域、墨西哥湾和大西洋都一样。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 全长 14 英寸（约 36 cm）。
+    bag_limit: 每人每日 5 条（几种牙鲆合计）。
+    seasons:
+      - open:
+          - from: 12-01
+            to: 10-14
+        note: 每年 10/15–11/30 禁捕。
+    methods: 鱼枪、鱼叉（gig，夜里打灯叉牙鲆很常见）、钓竿/手线、拖网（seine）、手抛网；禁止多钩钓组配天然饵，禁止钩挂（snatching）。Volusia 县内陆水域只准用三叉以内带倒刺的鱼叉叉牙鲆和羊头鲷。
+    other:
+      - Biscayne 国家公园对牙鲆另有规定。
+    sources:
+      - title: FWC Flounder（Gulf、southern、summer、fringed flounder 合并规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/flounder/
+      - title: F.A.C. 68B-48 Flounder
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-48
+      - title: FWC Spearing（Volusia 县规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 亚拉巴马不分种，所有比目鱼（southern flounder、gulf flounder 等）合用一套规定：每年 11 月整月（11/1–11/30）禁止捕捞和持有，其余时间开放。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。用 gig 夜里戳比目鱼也要这张执照。
+    min_size: ≥14 英寸（约 36 cm）总长。
+    bag_limit: 和南方牙鲆等其他比目鱼合计每人每日 5 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 10-31
+          - from: 12-01
+            to: 12-31
+        note: 每年 11/1–11/30 禁捕（比目鱼秋季出湾产卵的高峰期），规定适用于所有比目鱼。
+    methods: 钩钓、gig（夜里打灯戳）都可以。
+    other:
+      - 认不准是 gulf flounder 还是 southern flounder 没关系，两种的尺寸、限额和禁捕月都一样；gulf flounder 在靠墨西哥湾一侧、水清盐度高的沙底和礁边更多。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag, Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/451655366/medium.jpeg
+  credit: (c) shmavin, some rights reserved (CC BY-NC), uploaded by shmavin
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/451655366

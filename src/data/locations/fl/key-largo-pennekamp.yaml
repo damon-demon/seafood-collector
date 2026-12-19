@@ -38,6 +38,18 @@ species:
     activities:
       - dive
     note: 入侵物种，不限量、全年可抓。但这里不能用鱼枪（州立公园水域、Monroe 县 Long Key 以北、Key Largo 管理区都禁止），只能用手抄网；SPA 内禁止任何采集。背鳍毒刺扎到用热水泡 30–90 分钟。
+  - id: mutton-snapper
+    activities:
+      - boat
+    note: "外礁以外的沙底和礁边钓（SPA 内禁钓，Key Largo 管理区禁止鱼枪）；≥18 英寸 TL、每人 5 条。"
+  - id: black-grouper
+    activities:
+      - boat
+    note: "SPA 以外的礁边钓；≥24 英寸 TL，1/1–4/30 禁留，gag/黑石斑合计每人 1 条、每船 2 条。"
+  - id: great-barracuda
+    activities:
+      - boat
+    note: "浮潜时礁上常见，一般不主动攻击人；钓的话叉长 15–36 英寸、每人 2 条。"
 best_time: 夏季（5–9 月）风平浪静、能见度最好，最适合浮潜；冬季北风后浪大、水凉，船可能取消。龙虾常规季 8/6 开始，季初最好抓。
 access: 公园在 Key Largo 的 US 1（Overseas Hwy）约 102.5 英里标海侧，按车收费。园内特许经营商（Pennekamp Park 官方 concession）出浮潜、潜水和玻璃底船；具体航次以公园官网为准（本次官网未能抓取）。自己开船去外礁要用 FKNMS 的系泊浮标，不能锚在活珊瑚上。
 mpa:

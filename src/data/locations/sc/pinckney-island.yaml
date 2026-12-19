@@ -52,6 +52,14 @@ species:
     activities:
       - tidepool
     note: 同季节；≥1 英寸厚。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 保护区说明这里能钓到鲨鱼，夏季最多；不限尺寸、每人每日 1 条，钓鲨鱼要用不偏、非不锈钢圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季常见的小鲨鱼；不限尺寸、每人每日 1 条。
 best_time: 钓鱼 3–11 月，秋季最好；采牡蛎 10 月到次年 5 月中的大退潮日。
 access: 从 Bluffton 走 US-278 往 Hilton Head 方向，过第一座桥后在 Pinckney 岛上按保护区入口指示进，船坡和码头在岛南端。保护区每天日出到日落开放、不收门票、禁止过夜，工作人员很少，有紧急情况打 911。
 mpa:

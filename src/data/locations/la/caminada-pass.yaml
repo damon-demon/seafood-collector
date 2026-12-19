@@ -49,6 +49,18 @@ species:
   - id: blue-crab
     activities: [ shore ]
     note: 码头上用蟹网。
+  - id: blacktip-shark
+    activities: [ shore, boat ]
+    note: 夏季潮汐通道里常见；州规定不限尺寸数量（持联邦 HMS 许可的船按联邦规定）。
+  - id: bull-shark
+    activities: [ shore, boat ]
+    note: 夏秋潮流急的时候有大个体；州规定不限尺寸数量。拉鱼摘钩注意安全。
+  - id: bonnethead
+    activities: [ shore, boat ]
+    note: 夏季；不限尺寸，每人每趟 1 条。
+  - id: hardhead-catfish
+    activities: [ shore, boat ]
+    note: 暖季到处都是，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 4–10 月；夏季夜钓最热闹，涨潮末到退潮初水流带饵最好。春季 4–5 月军曹鱼、秋季 9–11 月牙鲆和大红鼓。
 access: LA-1 上岛前就是大桥。Bridge Side Marina（岛西南端，大桥旁）有燃油码头、灯光钓鱼码头、杀鱼台、出租小屋和熟食店，营业时间以官网为准（周日—周四 5:30–19:00，周五周六 5:30–20:00）。
 mpa:

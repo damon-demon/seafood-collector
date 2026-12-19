@@ -59,6 +59,18 @@ species:
     activities:
       - shore
     note: 航道边用手线或抄网；≥5 英寸。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在石堤上。
 best_time: 4–11 月；潮水流动时最好。夏季清晨风小水清时外段能钓到西班牙马鲛和海鳟，秋季（9–11 月）红鼓和比目鱼。冬春钓羊头鲷和黑鼓。
 access: 地址 101 Parkview Road, Surfside, TX 77541（从 TX-332 过桥到 Surfside Beach）。公园日间开放早 8 点到天黑，有铺装停车场和洗手间；县网站说防波堤和航道边日夜都有人钓，夜里去先确认停车和开放规定。Surfside 村在 Thunder Road 边、海岸警卫队站旁边有免费的公共船坡。航道对面的 Quintana Beach 郡立公园（地址 Quintana）有灯光木码头和西防波堤，阵亡将士纪念日到劳动节收停车费。
 mpa:

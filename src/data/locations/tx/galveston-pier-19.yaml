@@ -55,6 +55,14 @@ species:
     activities:
       - boat
     note: 各航次都常见；带回得州要 ≥24 英寸，每人每日 1 条鲨鱼。
+  - id: lane-snapper
+    activities:
+      - boat
+    note: 8、12 小时航次底钓常见；≥8 英寸，得州不限数量，联邦水域计入礁鱼 20 条合计。
+  - id: blackfin-tuna
+    activities:
+      - boat
+    note: 30 小时航次去深水平台时有机会，常和黄鳍混群；不限尺寸数量。
 best_time: 深海航次 5–10 月班次最多、海况最好；红鲷只在联邦出租船季（6 月到 10 月下旬，按年公布）可留。冬季班次不定，看天气和订位。
 access: 从 I-45 过跨海大桥后走 Harborside Drive 往东到市中心，从 20th Street 进 Pier 19。对面有 Port of Galveston 管理的收费停车场，车位有限、要早到。至少提前 1 小时报到。
 mpa:
@@ -86,6 +94,7 @@ operators:
           - king-mackerel
           - atlantic-sharpnose-shark
           - mangrove-snapper
+          - lane-snapper
         note: 不定期加开，看船家日历；船家说明这个航次离好渔场远，渔获要看运气。
       - type: full-day
         name: 12-Hour Deep Sea
@@ -100,6 +109,7 @@ operators:
           - greater-amberjack
           - cobia
           - dorado
+          - lane-snapper
         note: 离岸 40–60 英里；红鲷、高体鰤、灰鳞鲀要看联邦季节。
       - type: overnight
         name: 30-Hour Trip
@@ -110,6 +120,7 @@ operators:
           - red-snapper
           - king-mackerel
           - greater-amberjack
+          - blackfin-tuna
         note: 离岸 60–80 英里，最多 38 人；钓金枪鱼的铁板、拟饵要自己带。可按联邦规定留 2 天的限额。
       - type: multi-day
         name: 56-Hour Tuna Trip

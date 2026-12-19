@@ -64,6 +64,34 @@ species:
     activities:
       - dive
     note: 常规季 8/6–3/31，每人每日 6 只，头胸甲 >3 英寸（水里量），只能徒手或用抄网、bully net；运动季（2027 年 7/28–29）Monroe 县每人 6 只、禁止夜潜。Islamorada 在 Long Key 以北，禁止任何鱼枪。SPA（如 Alligator Reef、Cheeca Rocks）内禁抓。
+  - id: mutton-snapper
+    activities:
+      - boat
+    note: "派对船和包船礁线底钓常见；≥18 英寸 TL、每人 5 条，计入笛鲷 10 条合计；私人船要登记 SRFS。"
+  - id: blackfin-tuna
+    activities:
+      - boat
+    note: "礁线外深水的海底山（the Hump）冬春最多，活饵撒窝钓；不限尺寸，每人 2 条或每船 10 条取多者，不要 HMS 许可。"
+  - id: black-grouper
+    activities:
+      - boat
+    note: "礁线和深礁；≥24 英寸 TL，1/1–4/30 禁留，gag/黑石斑合计每人 1 条、每船 2 条；出租船船长船员不能留。"
+  - id: great-barracuda
+    activities:
+      - boat
+    note: "浅滩和礁线都多；叉长 15–36 英寸、每人 2 条、每船 6 条（可留 1 条超过 36 英寸）；大鱼有雪卡毒风险。"
+  - id: permit
+    activities:
+      - boat
+    note: "浅滩向导和礁边沉船；属 Special Permit Zone：≥22 英寸叉长、每人 1 条、每船 2 条，4/1–7/31 禁止持有。"
+  - id: swordfish
+    activities:
+      - boat
+    note: "湾流深水白天深钓（daytime deep drop），要专门的包船；≥47 英寸 LJFL、每人 1 条，要 HMS Angling Permit，上岸 24 小时内报 NOAA。"
+  - id: lane-snapper
+    activities:
+      - boat
+    note: "礁边小鱼，常和黄尾笛鲷一起上钩；大西洋一侧 ≥8 英寸 TL。"
 best_time: 礁石底钓全年都行，冬季王鲭、西班牙鲭多，夏季风平浪静；春季（3–6 月）大海鲢、春夏鬼头刀；北梭鱼 3–10 月；龙虾常规季 8/6 开始。
 access: Bud N' Mary's Marina 在 Islamorada 的 79851 Overseas Hwy（US 1 约 79.8 英里标，大西洋一侧）。Miss Islamorada 每天 9:30 准时开船，9:00 到办公室签到领票、签免责书。码头也可以约私人包船（时间可商量）和浅滩向导。
 mpa:
@@ -97,6 +125,7 @@ operators:
           - gray-triggerfish
           - red-grouper
           - king-mackerel
+          - mutton-snapper
         season: 全年每天
         note: 65 英尺派对船，最多 35 人（平均 15–25 人），最少 10 人才开。含执照、饵和钓具，可自带竿但不能用编织线（braided line），回港后船员帮忙杀鱼切片。礁线约 3.5 英里外，渔获还有 mutton snapper、porgy（鲷）等。FareHarbor 上 2026-12-20 起可订。
     note: 不写价格。码头另有私人包船、浅滩向导（北梭鱼、大海鲢、permit）和外海拖钓船，电话 1-800-742-7945 或 305-664-2461。

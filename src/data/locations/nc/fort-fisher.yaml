@@ -33,6 +33,12 @@ species:
   - id: striped-mullet
     activities: [ shore ]
     note: 抛网抓鲻鱼当饵要 CRFL；每人每日 100 条。
+  - id: blacktip-shark
+    activities: [ shore ]
+    note: 夏季冲浪钓常上钩；≥54 英寸叉长才能留（岸钓每人每日 1 条），大多要在水边放生。钓鲨远离游泳的人。
+  - id: bonnethead
+    activities: [ shore ]
+    note: 夏季冲浪带；不限尺寸，每人每日 1 条。
 best_time: 9–11 月最好（红鼓、sea mullet、蓝鱼）；4–6 月蓝鱼和 sea mullet，夏季鲳鲹和西班牙鲅。
 access: 1000 Loggerhead Road, Kure Beach（US 421 南端），GPS 33.9534, -77.9290。白天进园免费，开车上四驱车海滩要按车付费，有单独的开放时间（看公园网站"Four-Wheel-Drive Beach"）；公园大门按季节时间关闭上锁（如 1–2 月 8:00–18:00）。没有露营。
 mpa:

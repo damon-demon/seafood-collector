@@ -51,6 +51,14 @@ species:
     activities:
       - shore
     note: whiting，靠岸一段的冲浪区。每人每日 2 条或 100 磅（取较多者）。
+  - id: permit
+    activities:
+      - shore
+    note: "冬春码头上偶尔能钓到，用活螃蟹或沙蟹；这里在 Special Permit Zone 外：叉长 11–22 英寸、每人 2 条（可含 1 条超过 22 英寸）。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "底钓常见杂鱼；不限尺寸，每人 2 条或 100 磅；鳍棘有毒，用钳子摘钩。"
 best_time: 冬季（12–3 月）鲳鲹、西班牙鲭、bluefish 最好；秋季（9–11 月）鲻鱼洄游时 snook、大海鲢、jack；夏季风浪小但鱼少，海龟筑巢季在附近海滩。
 access: 码头在 14776 U.S. Highway 1（A1A 海滩边），Juno Beach Park 入口 14775 U.S. Highway 1，公园日出到日落开放；码头收费，具体开放时间和收费以 Loggerhead Marinelife Center 公告为准。码头/钓鱼信息电话 561-855-6185，每日海滩状况 561-624-0065。
 mpa:

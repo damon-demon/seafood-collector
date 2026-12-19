@@ -13,7 +13,7 @@ identification: |
   小鱼（约 12 英寸以下）在背鳍软条部下方、侧线上有一个模糊的黑斑，长大后消失。常见 2–15 磅，最大可到约 40 英寸、50 磅；寿命可超过 50 年，大鱼多是母鱼（"sow snapper"）。
 lookalikes:
   - name: 朱笛鲷 / 线鲷（Vermilion Snapper，"beeliner"）
-    note: 个头小（多在 1–3 磅），身体更细长、嘴小、没有犬齿，侧面有几条断断续续的黄色细纹；限额和季节跟红鲷不同（大西洋联邦水域每人每日 5 条，见各州规定）。
+    note: 个头小（多在 1–3 磅），身体更细长、嘴小、没有犬齿，侧面有几条断断续续的黄色细纹；限额和季节跟红鲷不同，见各州规定。
     species: vermilion-snapper
   - name: 丝鲷（Silk Snapper）
     scientific: Lutjanus vivanus
@@ -50,11 +50,12 @@ how_to:
   methods: |
     船钓：在礁石、沉船或人工鱼礁正上方下锚或定位，用底钓钓组（carolina rig / 高低钩）挂整条或切块的饵：活的或冻的 cigar minnow、油鲱（menhaden）、鱿鱼、沙丁鱼；鱼群浮起来时也可以用较轻的钓组放流（free-line）。也会咬重铅头鱼（jig）。
     潜水：鱼枪打，适合有经验的潜水员（多在 60–120 英尺水深），是否允许、带多少以联邦和本州规定为准。
-    规定要点：南大西洋联邦水域钓 snapper-grouper 类时必须用不锈钢以外、无偏角（non-offset）的圆钩（circle hook，北纬 28° 以北），带好脱钩器和随时可用的 descending device；墨西哥湾也要求带 descending device 或放气针（venting tool）。
+    规定要点：南大西洋联邦水域钓 snapper-grouper 类时，用天然饵要用非不锈钢、无偏角（non-offset）的圆钩（circle hook，北纬 28° 以北），船上要有脱钩器和随时可用的 descending device（这条没有到期日）。墨西哥湾联邦水域用天然饵要用非不锈钢圆钩、带脱钩器；原来联邦 DESCEND Act 要求的 descending device 或放气针（venting tool）已于 2026-01-14 到期，NOAA 正在走程序恢复，有的州（如佛州、得州）州规定仍然要求。具体以各州法规为准，出海照样带上最稳妥。
   gear: 中重型船钓竿、30–80 磅线（编织线加 60–100 磅氟碳前导）、4/0–8/0 圆钩、4–16 盎司铅坠视水深和潮流；descending device（下沉放流器，至少配 16 盎司重物、60 英尺绳）、脱钩器。
   best_time: |
-    能留鱼的日子全看当年季节：南大西洋（北卡到佛州东岸）联邦季节极短——2025 年只开 2 天、2026 年联邦季节只有 10/9–10/11 三天，每人每日 1 条、不限尺寸；2026 年南卡、佐治亚、佛州另以联邦"实验捕捞许可"（EFP）开了 10/9–10/22 和 12/1–12/31 两段，要先登记、按州规定申报。
-    墨西哥湾：2020 年起由各州（得州、路易斯安那、密西西比、亚拉巴马、佛州）分别管理私人钓客的季节，州水域和联邦水域都按州定的日期；有联邦许可证的出租船另按联邦季节（一般 6 月 1 日开始）。联邦水域一般每人每日 2 条、最小 16 英寸全长。各州每年公布日期，以本州规定为准。
+    能留鱼的日子全看当年季节：南大西洋（北卡到佛州东岸）联邦季节极短，近几年每年只开几天，有的州另以联邦"实验捕捞许可"（EFP）加开试验季，要先登记、按州规定申报。
+    墨西哥湾：2020 年起由各州（得州、路易斯安那、密西西比、亚拉巴马、佛州）分别管理私人钓客的季节，州水域和联邦水域都按州定的日期；有联邦许可证的出租船另按联邦季节（一般 6 月 1 日开始）。
+    墨西哥湾一侧和南大西洋的尺寸、限额和季节都不同，限额和季节见各州规定（各州每年公布日期）。
     一天里平潮前后、水流适中的时候最好；风浪大时外海很危险。
   tips: |
     南大西洋大部分时间红鲷都不能留，钓到要尽快放回：从深水拉上来的鱼鱼鳔膨胀、胃从嘴里鼓出，要用 descending device 把鱼送回接近海底再放开，存活率高很多。鲨鱼抢鱼严重时换地方。
@@ -179,7 +180,7 @@ regulations:
         note: 2026 年 EFP 季节 10/9–10/22、12/1–12/31（这里填当前一段），出海前必须网上申报；季节外不能留，钓到要用 descending device 放回。2027 年是否继续待公布。礁岛群墨西哥湾一侧按墨西哥湾规定。
     methods: 钓竿/手线和鱼枪（按佛州鱼枪限制）。大西洋 EFP 季节：用天然饵时只能用单钩钓组，北纬 28° 以北用非不锈钢、无偏角圆钩，以南用非不锈钢钩。
     other:
-      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩。
+      - 礁鱼装备规定：脱钩器；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩；下沉放流器：在佛州州水域（墨西哥湾离岸 9 海里、大西洋 3 海里以内），FWC 规定船上必须有绑好、随时可用的 descending device 或放气针，放有气压伤（胃翻出、鼓眼）的鱼时必须用上；大西洋联邦水域也必须带 descending device（50 CFR 622.188，放气针不能代替）；墨西哥湾联邦水域原来的联邦要求（DESCEND Act）已于 2026-01-14 到期、暂不强制，NOAA 正在走程序恢复，出海照样带上最稳妥。
     sources:
       - title: FWC Snappers（2026 红鲷季节、墨西哥湾与大西洋规定）
         url: https://myfwc.com/fishing/saltwater/recreational/snappers/
@@ -189,6 +190,14 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
       - title: FWC State Reef Fish Survey
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: F.A.C. 68B-14.005（州水域礁鱼装备：descending device 或放气针，2023-04-01 起）
+        url: https://www.flrules.org/gateway/ruleNo.asp?id=68B-14.005
+      - title: eCFR 50 CFR 622.188（南大西洋 snapper-grouper 必备装备：descending device）
+        url: https://www.ecfr.gov/current/title-50/section-622.188
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备；(c) DESCEND Act 条款有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（墨西哥湾 DESCEND 要求已到期、恢复中）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
   al:
     status: restricted
@@ -201,7 +210,7 @@ regulations:
           - from: 05-22
             to: 11-15
         note: 2026 年亚拉巴马私人船季（5/22–11/15，每周 7 天）。季节每年由 MRD 按联邦分给亚拉巴马的配额（2026 年 664,552 磅，2027 年预计不变）定，2027 年日期春季公布。联邦出租船 2026 年是 6/1–10/26。
-    methods: 用天然饵钓礁鱼要用非偏口、非不锈钢圆钩；在联邦水域钓礁鱼船上要有装好的下沉放流器或放气针（DESCEND Act）。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩（州法规 r. 220-3-.30 和联邦都要求；钓鲨鱼才要求非偏口）；在联邦水域钓礁鱼船上要带去钩器（dehooking device）。联邦 DESCEND Act 要求的下沉放流器（descending device）/放气针已于 2026-01-14 到期，目前联邦水域不强制（NOAA 正在走恢复程序），亚拉巴马州水域也没有这项要求；放生深水鱼仍强烈建议用下沉器。
     other:
       - 亚拉巴马季节关闭时，州水域内不准持有红鲷。
       - 没有联邦礁鱼出租许可的亚拉巴马出租船，只能在 9 海里州水域线以内钓红鲷；有联邦许可的船在州水域也要守州、联邦两者中更严的规定。
@@ -216,6 +225,12 @@ regulations:
         url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
       - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼联邦限额）
         url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag, Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备渔具；下沉器条款标注有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（2026-07-30）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
   ms:
     status: restricted
@@ -228,7 +243,7 @@ regulations:
           - from: 05-22
             to: 07-05
         note: 2026 年私人船和州出租船季（DMR）；联邦出租船 2026 年是 6/1–10/26。2027 年日期未公布，红鲷季每年由 DMR 局长按配额定。
-    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；在联邦水域钓礁鱼船上要带去钩器（dehooking device）。联邦 DESCEND Act 要求的下沉放流器（descending device）/放气针已于 2026-01-14 到期，目前联邦水域不强制（NOAA 正在走恢复程序），密西西比州法规也没有这项要求；放生深水鱼仍强烈建议用下沉器把鱼送回水底。
     sources:
       - title: 密西西比 DMR：Red Snapper（2026 季、ROLP、DESCEND Act）
         url: https://dmr.ms.gov/snapper/
@@ -236,6 +251,10 @@ regulations:
         url: https://dmr.ms.gov/wp-content/uploads/2026/12/ROLP-Fact-Sheet-20261130.pdf
       - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America
         url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备渔具；下沉器条款标注有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（2026-07-30）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
   la:
     status: restricted
@@ -291,7 +310,7 @@ regulations:
         note: 这是 2026 年私人船（private angler）的联邦水域季：5/22 开放、11/20 晚 11:59 关闭（183 天）。季节由 TPWD 按和 NOAA 的州管理协议设定（以往一般 6/1 开放），按渔获配额监测决定关闭日；2027 年日期未公布。坐有联邦许可的出租船（party boat、charter）按联邦出租船季：2026 年 6/1–10/26 凌晨（即到 10/25）；出租船季关闭时，这些船上的人在州水域也不能留红鲷。
     methods: 竿钓；用天然饵钓红鲷必须用圆钩（circle hook）。TPWD 页面只写了可用竿和线钓红鲷，能不能用鱼枪打未能核实，打之前问 TPWD。
     other:
-      - 钓礁鱼时：州水域要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法要求船上备好减压下沉器或放气针，这一条在联邦法规里标注有效到 2026-01-14，之后是否延续未能核实（TPWD 手册仍写联邦水域有类似要求），照样带上最稳妥。
+      - 钓礁鱼时：得州法规（31 TAC §57.972(g)(13)）要求钓礁鱼的人带好装好、随时可用的减压下沉器（descending device）或放气针（venting tool），放生有气压伤（胃从嘴里翻出、鼓眼、腹胀）的礁鱼时必须使用；TPWD 说明在联邦水域钓礁鱼也要这样做。联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法"船上必备下沉器或放气针"的条款已于 2026-01-14 到期，NOAA 正在制定恢复这项要求的框架修正案（截至 2026-12 尚未生效），得州自己的规定照常有效。
       - NOAA：有联邦礁鱼出租许可的船（多数 party boat、charter）在州水域钓礁鱼时，也要按联邦和州规定中更严的那个执行。
       - 州水域钓红鲷时每人最多持有 4 条。
       - TPWD 鼓励（非强制）用 Texas Hunt & Fish App 报告州水域红鲷渔获。
@@ -314,6 +333,14 @@ regulations:
         url: https://www.ecfr.gov/current/title-50/section-622.38
       - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
         url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备渔具；DESCEND 条款注明有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.30
+      - title: NOAA 东南区：Continuation of Management Measures to Reduce Reef Fish Release Mortality（2026-07-30 更新，信息收集阶段）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
+      - title: 得州行政法典 31 TAC §57.972（(g)(13) 钓礁鱼须备下沉器或放气针，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/texas/31-Tex-Admin-Code-SS-57-972
+      - title: TPWD 在联邦水域钓鱼
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/fishing-in-federal-waters
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/477289574/medium.jpg

@@ -47,6 +47,10 @@ species:
     activities:
       - shore
     note: 公园盐沼一侧的潮沟边可以手线抓；≥5 英寸。
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: 防波堤边偶有，比南方比目鱼少；和南方、夏季比目鱼合计每人每日 5 条、≥16 英寸。
 best_time: 春季（3–5 月）羊头鲷和黑鼓，秋季（9–11 月）红鼓、比目鱼和冲浪钓；落潮转涨潮前后最好。
 access: 从 US-17 进 Huntington Beach 州立公园（Murrells Inlet 以南），开到北边海滩停车场（Jetty Drive 方向），再沿海滩往北走到防波堤。门票成人 $8、南卡 65 岁以上 $5、6–15 岁 $4、5 岁以下免费。大潮（king tide）时 Jetty Drive 和 Oyster Landing 一带会被淹、临时封路；周末节假日人多可能暂停入园。
 mpa:

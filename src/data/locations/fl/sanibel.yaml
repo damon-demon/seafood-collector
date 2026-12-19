@@ -47,6 +47,18 @@ species:
     activities:
       - shore
     note: Ding Darling 保护区的 Wildlife Drive 全年可以捕蟹（按州规定）。不限大小，每人每日 10 加仑（整蟹），抱卵的蟹禁留；2027 年 7/10–19 Broward 到 Pasco 各县禁用标准蟹笼（抄网、折叠笼仍可）。
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "码头和海滩沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: bonnethead
+    activities:
+      - shore
+    note: "浅水草滩常见；不限尺寸，算在鲨鱼每人 1 条里；岸钓鲨鱼要 Shore-based Shark Fishing Permit。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 码头全年可钓；冬春羊头鲷、黑鼓，春秋西班牙鲭，夏季 snook 和灰笛鲷。捡贝壳在冬季大风后、低潮时最好。
 access: 过 Sanibel Causeway 上岛，Lighthouse Beach Park 在岛的最东端，码头在公园靠 San Carlos Bay 一侧。停车、开放时间以现场标示为准。Ding Darling 保护区在岛北侧（1 Wildlife Drive）。
 mpa:

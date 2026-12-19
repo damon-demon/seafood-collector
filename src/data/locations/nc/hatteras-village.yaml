@@ -52,6 +52,10 @@ species:
     note: 2026 年 11 月湾内船有羊头鲷好渔获；≥14 英寸、5 条。
   - id: bluefish
     activities: [ boat ]
+  - id: blackfin-tuna
+    activities: [ boat ]
+    waters: []
+    note: 湾流航次常和鬼头刀、刺鲅一起上钩（船家渔获报告里常见）；北卡不限尺寸和数量。
 best_time: 湾流航次 4–11 月最好（鬼头刀、金枪鱼春夏，旗鱼和马林鱼夏秋）；冬季天气好时出海钓王鲭、黑鳍金枪鱼、琥珀鱼。湾内（Pamlico 湾）航次 4–11 月。
 access: 沿 NC 12 开到 Hatteras 岛最南端的 Hatteras 村；从 Nags Head 约 1.5 小时车程。Hatteras Landing 就在 Hatteras–Ocracoke 轮渡码头旁边。
 mpa:
@@ -71,7 +75,7 @@ operators:
     trips:
       - type: full-day
         name: Offshore（湾流）
-        targets: [ yellowfin-tuna, dorado, wahoo, king-mackerel ]
+        targets: [ yellowfin-tuna, dorado, wahoo, king-mackerel, blackfin-tuna ]
         note: 离湾流近，单程较短。
       - type: full-day
         name: Inshore / Nearshore（湾内和近岸）
@@ -95,5 +99,7 @@ sources:
     url: https://www.hatteraslanding.com/
   - title: NCDMF 休闲尺寸和限额表
     url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+  - title: Hatteras Harbor Marina 钓鱼报告（湾流航次的黑鳍金枪鱼渔获）
+    url: https://www.hatterasharbor.com/fishing-reports
 verified: 2026-12-19
 tide_station: { id: "8654467", name: Hatteras (ocean), distance_km: 1.3 }

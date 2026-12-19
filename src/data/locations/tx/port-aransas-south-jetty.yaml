@@ -55,6 +55,14 @@ species:
     activities:
       - shore
     note: 石缝里偶尔有；只能留右螯（≥2½ 英寸），蟹身马上放回水里。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在石堤上。
 best_time: 9–11 月大红鼓季最热闹；夏季清晨风小、水清时钓海鳟、马鲛和大海鲢；冬春羊头鲷。潮水流动时比平潮好。
 access: 从 Port Aransas 镇沿海滩往北走到海滩尽头（Horace Caldwell 码头北边），防波堤从海滩一直伸进海里。车停在海滩上要买 Port Aransas 海滩停车年贴。
 mpa:

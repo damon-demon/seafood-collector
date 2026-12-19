@@ -55,6 +55,18 @@ species:
     activities:
       - boat
     note: 夏季常见；≥25 英寸总长，小型鲨每人合计 4 条。
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: 夏季障壁岛一带很常见；州水域 ≥37 英寸总长，大型鲨每人每日 1 条、每船合计 3 条（联邦水域 ≥54 英寸叉长、每船 1 条）。
+  - id: bull-shark
+    activities:
+      - boat
+    note: Mississippi Sound 和障壁岛之间的水道里有大公牛鲨；规定同黑鳍鲨，大鱼力气大，起鱼放鱼注意安全。
+  - id: bonnethead
+    activities:
+      - boat
+    note: 夏季浅水草滩、沙洲边常见；州水域 ≥25 英寸总长，和尖吻鲨等小型鲨合计每人每日 4 条。
 best_time: 3–11 月；春季（4–5 月）军曹鱼和斑点海鳟，夏季西班牙马鲛、鲨鱼，秋季（9–11 月）红鼓和斑点海鳟最好。
 access: 坐标在 Gulfport 港码头。Ship 岛渡轮（Ship Island Excursions）每年 3 月中到 10 月从 Jones Park（1022 23rd Ave, Gulfport）出发，船程约 1 小时；渡轮官网写着 2027 年 3 月重新开航。Gulfport Fishing Charters 的上船地址是 2277 Jones Park Drive。
 mpa:

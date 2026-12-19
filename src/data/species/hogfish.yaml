@@ -88,7 +88,7 @@ regulations:
         note: 大西洋州水域和联邦水域、以及 Cape Sable 以南（礁岛群两侧）每年 5/1–10/31 开放。Biscayne 国家公园另有规定。
     methods: 可以用鱼枪、鱼叉（gig）、钓竿、拖网（seine）和手抛网。用鱼枪要遵守佛州限制：Monroe 县 Long Key 以北到 Miami-Dade 县界、州立公园水域、公共海滩/码头/可钓鱼的桥 100 码内、露出水面的防波堤 100 英尺内都不能用；禁止使用循环呼吸器（rebreather）、动力头（powerhead）打鱼。
     other:
-      - 大西洋礁鱼装备规定：脱钩器；州水域用非不锈钢钩，北纬 28° 以北用天然饵时要用无偏角圆钩。墨西哥湾也要带脱钩器和 descending device 或放气针。
+      - 大西洋礁鱼装备规定：脱钩器；州水域用非不锈钢钩，北纬 28° 以北用天然饵时要用无偏角圆钩。墨西哥湾也要带脱钩器。下沉放流器：在佛州州水域（墨西哥湾离岸 9 海里、大西洋 3 海里以内），FWC 规定船上必须有绑好、随时可用的 descending device 或放气针，放有气压伤（胃翻出、鼓眼）的鱼时必须用上；大西洋联邦水域也必须带 descending device（50 CFR 622.188，放气针不能代替）；墨西哥湾联邦水域原来的联邦要求（DESCEND Act）已于 2026-01-14 到期、暂不强制，NOAA 正在走程序恢复，出海照样带上最稳妥。
     sources:
       - title: FWC Hogfish
         url: https://myfwc.com/fishing/saltwater/recreational/hogfish/
@@ -98,6 +98,14 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
       - title: FWC State Reef Fish Survey
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: F.A.C. 68B-14.005（州水域礁鱼装备：descending device 或放气针，2023-04-01 起）
+        url: https://www.flrules.org/gateway/ruleNo.asp?id=68B-14.005
+      - title: eCFR 50 CFR 622.188（南大西洋 snapper-grouper 必备装备：descending device）
+        url: https://www.ecfr.gov/current/title-50/section-622.188
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备；(c) DESCEND Act 条款有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（墨西哥湾 DESCEND 要求已到期、恢复中）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/124637/medium.jpg

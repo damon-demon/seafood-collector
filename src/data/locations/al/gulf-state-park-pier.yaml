@@ -35,6 +35,12 @@ species:
   - id: blue-crab
     activities: [ tidepool ]
     note: 每人只准 1 个蟹网，不能离人，抓蟹和钓鱼不能同时进行；壳宽 ≥5 英寸。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 岸边和码头最常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
+  - id: gulf-flounder
+    activities: [ shore ]
+    note: 码头下沙底，和南方牙鲆合用一套规定（≥14 英寸、合计每人 5 条、11 月禁捕）。
 best_time: 4–10 月最热闹（西班牙马鲛、王鲭、军曹鱼）；春季（3–4 月）钓佛州鲳鲹、羊头鲷。
 access: 20800 East Beach Blvd, Gulf Shores，码头 24 小时开放，无人值守时用自助投钱箱付码头费。付全天停车费的车可以领 1 张当日码头钓鱼许可（2026 年停车费 $15），同车其他钓友另买当日许可；另有周、月、半年、年度码头许可。码头费不包括亚拉巴马海水执照（或码头执照）。电话 (251) 967-FISH。
 mpa:

@@ -71,6 +71,14 @@ species:
     activities:
       - boat
     note: 秋冬深海和金枪鱼航次。
+  - id: lane-snapper
+    activities:
+      - boat
+    note: 9、12 小时航次底钓常见；≥8 英寸，得州不限数量，联邦水域计入礁鱼 20 条合计。
+  - id: blackfin-tuna
+    activities:
+      - boat
+    note: 9、12 小时和 60 小时航次在深水平台常见；不限尺寸数量。
 best_time: 深海航次全年有，夏季（红鲷出租船季 6–10 月）最热闹；秋冬到春季（9–5 月）是 60 小时金枪鱼航次的季节。冬春 1–4 月 Deep Sea Headquarters 有州水域红鲷航次。
 access: 从 Aransas Pass 坐免费的 Port Aransas 渡轮或从 Corpus Christi 走 Padre 岛 SH 361 到 Port Aransas。Fisherman's Wharf 在 900 Tarpon St.（每天早 6 点到下午 6 点营业），Deep Sea Headquarters 在 440 W. Cotter Rd.。
 mpa:
@@ -116,6 +124,8 @@ operators:
           - dorado
           - cobia
           - gray-triggerfish
+          - lane-snapper
+          - blackfin-tuna
         note: 还有 lane snapper、黑鳍金枪鱼、小鲔等。
       - type: full-day
         name: 12-Hour Trip
@@ -127,6 +137,8 @@ operators:
           - king-mackerel
           - dorado
           - gray-triggerfish
+          - lane-snapper
+          - blackfin-tuna
       - type: multi-day
         name: 60-Hour Tuna Trip
         duration: 约 60 小时（海上过两夜）
@@ -135,6 +147,7 @@ operators:
           - yellowfin-tuna
           - wahoo
           - dorado
+          - blackfin-tuna
         note: 夜里在 4,000–10,000 英尺深水的钻井平台和钻井船附近灯下钓黄鳍金枪鱼；自带被褥、食物、饮料和冷藏箱，船家提供冰和饵，建议自带钓具。另有 60 小时深海底钓（Blue Water Deep Drop）航次。
     note: 另有 3 小时湾内航次（州水域，钓鲶鱼、王鱼、沙海鳟、羊头鲷、鲨鱼和红鼓），按州水域规定。
   - name: Deep Sea Headquarters

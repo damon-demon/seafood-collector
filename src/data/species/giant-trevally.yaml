@@ -32,6 +32,9 @@ lookalikes:
   - name: 高体鰤（Kahala，Greater Amberjack）
     note: 不是鲹属，身体更长、尾柄没有硬棱鳞，体侧从眼到背鳍前有一条暗色斜带；夏威夷的大 kahala 是出名的雪卡毒高风险鱼，很多人不吃。
     species: greater-amberjack
+  - name: 马鲹（Crevalle Jack）
+    species: crevalle-jack
+    note: 同属的大西洋近亲，美东南和墨西哥湾最常见的鲹，外形很像小号的浪人鲹；鳃盖上缘有明显黑斑，胸鳍下方靠基部（腋下）还有一个黑斑（浪人鲹没有），腹部和尾鳍下叶常带黄色，个头一般也小得多。浪人鲹只在印度–太平洋（如夏威夷），马鲹只在大西洋，两者不会在同一片海里遇到。
 habitat: 印度–太平洋热带、亚热带沿岸：礁岸、礁坡、海峡口、港口和河口都有，小鱼常进入浅水礁平台和半咸水，大鱼在礁外缘和陡坡、浪大的岬角巡游，夜间和晨昏会冲进浅水追鱼。
 distribution:
   hi: [ oahu, maui-nui, hawaii-island, kauai ]

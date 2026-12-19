@@ -34,6 +34,9 @@ species:
   - id: southern-flounder
     activities: [ shore ]
     note: 目前禁止持有，只在公告的短季可留。
+  - id: gulf-flounder
+    activities: [ shore ]
+    note: 入海口防波堤边偶有，比南方牙鲆少；和其他牙鲆同季同限额，目前禁止持有。
 best_time: 9–12 月最好（羊头鲷、红鼓、斑点海鳟、小鲔）；4–6 月黑鼓、蓝鱼；夏季西班牙鲅。
 access: 2303 E. Fort Macon Rd, Atlantic Beach（Bogue Banks 最东端），公园白天免费进入，圣诞节关闭；古堡和游客中心 9:00–17:00。从停车场走到入海口一侧的海滩和防波堤。
 mpa:

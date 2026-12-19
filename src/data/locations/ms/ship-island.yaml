@@ -39,6 +39,18 @@ species:
     activities:
       - shore
     note: 夏季；≥25 英寸总长、小型鲨每人合计 4 条。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季冲浪钓常见；州水域 ≥37 英寸总长，大型鲨每人每日 1 条。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季浅水常见；州水域 ≥25 英寸总长，和尖吻鲨等小型鲨合计每人每日 4 条。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 冲浪带和岸边常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 渡轮季（3 月中到 10 月）；钓鲳鲹和红鼓春秋最好，夏季早上第一班船去、避开午后雷暴。
 access: 坐标在 Ship 岛渡轮码头一带。Ship Island Excursions 渡轮从 Gulfport 的 Jones Park（1022 23rd Ave）出发，船程约 1 小时，只在 3 月中到 10 月开；渡轮官网写着 2027 年 3 月重新开航。11/1 到 2/28 岛上建筑和堡垒关闭；目前不准露营。自己开船去的，码头 500 英尺内船速不准超过 5 英里/小时、不准起浪。岛上不准带宠物（服务动物除外）和玻璃瓶；可以自带食物，岛上也有小卖部；手机信号很差。
 mpa:

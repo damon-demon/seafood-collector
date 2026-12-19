@@ -50,6 +50,27 @@ species:
       - boat
       - shore
     note: 不限大小，每人每日 10 加仑。国家公园内同样只能用有人看守的工具、最多 5 个笼。2027 年 7/10–19 Broward 到 Pasco 各县禁用标准蟹笼。
+  - id: bull-shark
+    activities:
+      - boat
+    note: "万岛群的河口和水道里常见，夏季多；≥54 英寸叉长。国家公园水域每人每日鱼的总数 20 条。"
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: "外侧岛群和海湾；州水域不限尺寸，鲨鱼每人 1 条、每船 2 条。"
+  - id: bonnethead
+    activities:
+      - boat
+    note: "浅滩和水道常见；不限尺寸，算在鲨鱼每人 1 条里。"
+  - id: gulf-flounder
+    activities:
+      - boat
+    note: "水道口和沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: hardhead-catfish
+    activities:
+      - boat
+      - shore
+    note: "到处都是的杂鱼；鳍棘有毒，用钳子摘钩。"
 best_time: 冬春（12–4 月）天气凉爽、蚊子少，羊头鲷、红鼓、海鳟好钓，也是石蟹季；snook 3–4 月和 10–11 月可留；大海鲢春夏。
 access: 走 FL-29 南下到 Everglades City，再往南过堤道到 Chokoloskee 岛。国家公园 Marjory Stoneman Douglas 游客中心（墨西哥湾海岸）在 Everglades City，2026 年新开，每天 9–17 点，有独木舟/皮艇下水点，但不卖公园门票（要网上买或去 Shark Valley、Homestead 入口）。商家都在公园外的镇上。
 mpa:

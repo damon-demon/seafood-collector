@@ -51,6 +51,14 @@ species:
     activities:
       - boat
     note: 夏季躲在浮标、漂浮物下；≥18 英寸、3 条。
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: 夏季障壁岛一带很常见；州水域 ≥37 英寸总长，大型鲨每人每日 1 条、每船合计 3 条（联邦水域 ≥54 英寸叉长、每船 1 条）。
+  - id: bull-shark
+    activities:
+      - boat
+    note: Mississippi Sound 和障壁岛之间的水道里有大公牛鲨；规定同黑鳍鲨，大鱼力气大，起鱼放鱼注意安全。
 best_time: 障壁岛航次 2–11 月（4 月起拖钓红鼓、马鲛）；红鲷航次只在红鲷季内（夏季）。
 access: 坐标在 Point Cadet 码头。地址 119 Beach Blvd, Biloxi（船家说在赌场后面），码头有鱼饵店、加油站、厕所和淋浴；码头电话 228-436-9312。Biloxi 市区另有 Small Craft Harbor（679 Beach Blvd）也停着出租船，有公共船坡。
 mpa:

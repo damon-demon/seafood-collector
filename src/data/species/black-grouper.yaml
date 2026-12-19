@@ -1,0 +1,102 @@
+name_zh: 大西洋黑石斑
+name_en: Black Grouper
+scientific: Mycteroperca bonaci
+aliases: [ 黑石斑（佛州华人叫法，和太平洋的黑石斑 black rockfish 不是一种）, 邦氏喙鲈, black grouper, black ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉白、厚实、蒜瓣大，和 gag 一样是佛州最好吃的石斑之一；礁岛群和加勒比的大个体有雪卡毒风险，见安全提醒。
+activities: [ boat, dive ]
+summary: 佛州礁岛群和东南外海礁石上的大型石斑，可以长到 100 磅以上；会把上钩的鱼拖进礁洞，钓起来很考力气，也是潜水员鱼枪的明星目标。各水域的季节、尺寸和"石斑合计限额"不同，留之前先认清是黑石斑还是 gag。
+identification: |
+  身体长、略侧扁，灰色到深灰色；体侧有一块块方形、长方形的深色斑块排成几列（像砖块），斑块之间布满黄铜色的小点，组成网纹。
+  背鳍、臀鳍和尾鳍软条部的边缘有一条黑色宽边（外缘常再带一线白色）；尾鳍后缘平直或略凹。
+  常见 10–40 磅，大的可超过 100 磅、长约 5 英尺。
+lookalikes:
+  - name: 褐石斑（Gag）
+    species: gag-grouper
+    note: 体侧是模糊的"蠕虫状"或吻痕状灰褐花纹，没有黑石斑那样排列成列的方块斑和黄铜色小点；鳍边多是白色或蓝白色。不少水域把两种合并计入限额，但尺寸和季节可能不同。
+  - name: 红石斑（Red Grouper）
+    species: red-grouper
+    note: 身体红褐色、带浅色斑点，背鳍硬棘部边缘平直，没有黑色方块斑。
+  - name: 黄鳍石斑（Yellowfin Grouper）
+    scientific: Mycteroperca venenosa
+    note: 胸鳍外缘鲜黄，身上的斑块较圆、常带红色调；大个体雪卡毒风险高。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/137989/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/137989
+habitat: |
+  西大西洋热带和亚热带：佛州（北卡、南卡和墨西哥湾北部偶见）到巴西，佛州礁岛群、东南外海、Dry Tortugas、巴哈马和加勒比最多。
+  小鱼在近岸海草床、礁石和红树林边；成鱼在珊瑚礁、岩脊、沉船和礁石陡坡，一般 30–200 英尺深，也到更深。冬季到早春在外礁边缘聚集产卵。
+distribution:
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf ]
+how_to:
+  methods: |
+    船钓：在礁石、岩脊和沉船上方锚船或定点，用活鱼（pinfish、grunt、小沙丁鱼、ballyhoo）或大块鱼肉底钓；上钩后要立刻用力把鱼从礁石上拉开，不能给线，否则马上钻洞断线。也有人在礁边慢速拖钓深潜型拖饵。
+    潜水：自由潜或水肺用鱼枪打，多在 30–100 英尺的礁石洞穴边；按所在水域规定。
+  gear: 重型鼓轮竿、50–80 磅线或更粗的 PE 线，前导 80–100 磅，6/0–9/0 圆钩，铅坠按水深和流速选；拉力调紧。
+  best_time: 全年都能钓（季节性关闭除外，见各州规定）；冬春水凉时咬口积极。黎明、黄昏和潮水流动时最好。
+  tips: 石斑从深水拉上来常有气压伤（鼓眼、胃翻出），要放生时用下沉放流器（descending device）送回水底。分清黑石斑和 gag 再算限额。
+eating:
+  taste: 肉白、厚实、蒜瓣大、味道清甜，熟后不散。
+  prep: 去鳞或去皮都可以；大鱼切成厚块，鱼头、鱼骨熬汤。
+  recipes: [ 清蒸石斑, 石斑鱼片粥, 炸石斑三明治（grouper sandwich）, 豉汁蒸鱼头, 石斑鱼汤 ]
+safety:
+  level: caution
+  notes:
+    - 雪卡毒（ciguatera）：佛州礁岛群和加勒比的大型黑石斑有雪卡毒记录，烹煮、冷冻都去不掉；大鱼别多吃，鱼头、内脏和鱼卵不要吃。
+    - 嘴大、牙多，鳃盖和鳍棘锋利，处理时戴手套。
+regulations:
+  fl:
+    status: restricted
+    status_note: 墨西哥湾和大西洋分开管理。大西洋和整个 Monroe 县州水域每年 1/1–4/30 禁捕，2026-10-28 起每人每日 1 条灰石斑或黑石斑、每船合计 2 条；墨西哥湾（不含 Monroe 县）州水域全年开放，但墨西哥湾联邦水域从 2027 年起每年 1/1–6/30 禁捕。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打黑石斑，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 全长 24 英寸（约 61 cm），两边一样。
+    bag_limit: 大西洋和整个 Monroe 县：灰石斑（gag）和黑石斑合计每人每日 1 条、每船每日 2 条（州和联邦水域，2026-10-28 起），计入每人 3 条石斑/方头鱼合计；墨西哥湾（不含 Monroe 县）：每人每日最多 4 条，计入每人 4 条石斑合计。出租船的船长和船员不能留。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 墨西哥湾州水域（离岸 9 海里内）全年开放。墨西哥湾联邦水域（9 海里外）从 2027 年起每年 1/1–6/30 禁捕（联邦"其他浅水石斑"季节，含黑石斑、scamp、yellowfin、yellowmouth，2027-01-01 生效）；联邦 20 英寻外 2/1–3/31 的浅水石斑关闭已由 Amendment 62 取消（2026-10-02 起）。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 05-01
+            to: 12-31
+        note: 大西洋州和联邦水域每年 1/1–4/30 禁捕（浅水石斑产卵期）。礁岛群（Monroe 县）州水域不论大西洋一侧还是佛罗里达湾/墨西哥湾一侧都按大西洋规定；Monroe 县外的墨西哥湾联邦水域按墨西哥湾联邦规定。
+    methods: 钓竿、手线和鱼枪（按佛州鱼枪限制：Monroe 县 Long Key 以北、州立公园、公共海滩/码头/桥 100 码内等地禁止用鱼枪）；禁止使用循环呼吸器（rebreather）打鱼。
+    other:
+      - 黑石斑和灰石斑（gag）长得很像，在大西洋两种合计限额；留鱼前认清，拿不准按更严的算。
+      - 礁鱼装备规定：脱钩器；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩；在佛州州水域（两边都算）和大西洋联邦水域，船上要有随时可用的下沉放流器（descending device；州水域也可以用放气针）。
+      - 上岸时鱼头和鳍要保持完整。Biscayne 国家公园对黑石斑另有更严规定；礁岛群国家海洋保护区（FKNMS）的保护区（SPA）内禁止钓鱼。
+    sources:
+      - title: FWC Groupers（墨西哥湾与大西洋规定、2026-10-28 大西洋新规、墨西哥湾联邦 1/1–6/30 关闭）
+        url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.0035 尺寸、68B-14.0036 限额、68B-14.0039 季节、68B-14.002 大西洋/墨西哥湾分界）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: Federal Register 2026-19801：South Atlantic Regulatory Amendment 36（gag/黑石斑每船 2 条，2026-10-28 生效）
+        url: https://www.federalregister.gov/documents/2026/09/28/2026-19801/fisheries-of-the-caribbean-gulf-of-america-and-south-atlantic-snapper-grouper-fishery-of-the-south
+      - title: Federal Register 2026-12175：Gulf Shallow-Water Grouper Management Measures（其他浅水石斑 1/1–6/30 关闭，2027-01-01 生效）
+        url: https://www.federalregister.gov/documents/2026/06/17/2026-12175/reef-fish-fishery-of-the-gulf-of-america-shallow-water-grouper-management-measures
+      - title: Federal Register 2026-20435：Gulf Reef Fish Amendment 62（取消 20 英寻外 2/1–3/31 关闭）
+        url: https://www.federalregister.gov/documents/2026/10/06/2026-20435/reef-fish-fishery-of-the-gulf-of-america-amendment-62
+      - title: FWC State Reef Fish Survey（SRFS 名单）
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/61367578/medium.jpg
+  credit: (c) Bernat Garrigós, some rights reserved (CC BY-NC), uploaded by Bernat Garrigós
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/61367578

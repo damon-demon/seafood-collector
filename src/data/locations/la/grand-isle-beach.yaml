@@ -43,6 +43,18 @@ species:
   - id: blue-crab
     activities: [ shore ]
     note: 湾侧（北岸）码头和桥边用蟹网。
+  - id: blacktip-shark
+    activities: [ shore ]
+    note: 夏季冲浪带常见，上钩会跃出水面；州规定不限尺寸数量（船上有联邦 HMS 许可时按联邦 ≥54 英寸叉长、每船 1 条）。
+  - id: bonnethead
+    activities: [ shore ]
+    note: 夏季浅水和沙洲边的小鲨鱼；不限尺寸，每人每趟 1 条（和尖吻鲨各算 1 条）。
+  - id: bull-shark
+    activities: [ shore ]
+    note: 夏秋夜里冲浪带偶有大个体；州规定不限尺寸数量。个体大、力气猛，拉鱼摘钩注意安全，有人游泳的地方别钓鲨。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 夏季最常上钩的海鲶，不限尺寸数量；背鳍、胸鳍硬棘有毒，用钳子摘钩，别扔在沙滩上。
 best_time: 5–9 月最好，水温高时海鳟、鲳鲹、马鲛都在浪区；清晨和傍晚风小水清。Grand Isle Tarpon Rodeo（1932 年起举办，号称美国最老的钓鱼比赛）一般在 7 月下旬，那几天岛上人最多（2025 年是 7/24–26，2026 年以后的日期看主办方）。冬季风大水浑，海滩钓鱼人少。
 access: 从 LA-1 过 Caminada Pass 大桥上岛。镇上沿海滩有多处过堤通道（crossover），每处都有停车。Grand Isle 州立公园在岛东端（州立公园网站对脚本不开放，门票、开放时间和码头状态未能核实）。
 mpa:

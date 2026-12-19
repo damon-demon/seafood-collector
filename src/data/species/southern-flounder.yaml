@@ -17,13 +17,8 @@ lookalikes:
     species: summer-flounder
     note: 背面有 5 个以上明显的眼状斑（后半身一般排成两排），多在外海和湾口较咸的水域；北卡以北更多。很多州把各种牙鲆合并管理，但也有州分开规定。
   - name: 海湾牙鲆（Gulf Flounder）
-    scientific: Paralichthys albigutta
     note: 个头较小，背面有 3 个排成三角形的眼状斑（两前一后），多在近岸礁石、硬底和咸水中。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/451655366/medium.jpeg
-      credit: (c) shmavin, some rights reserved (CC BY-NC), uploaded by shmavin
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/451655366
+    species: gulf-flounder
   - name: 窗斑鲆（Windowpane）
     scientific: Scophthalmus aquosus
     note: 身体薄得近乎半透明、几乎是圆形，背鳍前几根鳍条游离；个头小、肉少，不是钓友的目标鱼。

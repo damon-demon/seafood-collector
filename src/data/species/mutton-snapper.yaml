@@ -1,0 +1,83 @@
+name_zh: 羊鲷
+name_en: Mutton Snapper
+scientific: Lutjanus analis
+aliases: [ 羊肉鲷, mutton snapper, mutton, muttonfish ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉白、细嫩、带甜味，口感和红鲷不相上下，是佛州礁石区最受欢迎的食用鱼之一；南佛州和加勒比的大个体偶有雪卡毒风险。
+activities: [ shore, boat, dive ]
+summary: 佛州东南部和礁岛群礁石、沉船上最有名的大个笛鲷，常见 5–15 磅；初夏在礁岛群外大群产卵聚集，平时也在浅滩、海草床边和潮汐通道里觅食，船钓、潜水都是热门目标。
+identification: |
+  身体较高、侧扁，橄榄绿到灰绿色，下半身和腹部带粉红到红色；背鳍软条部下方、侧线上有一个黑色小圆斑（小鱼明显，大鱼变淡）；眼睛下方的脸颊上有两三条蓝色细线。臀鳍末端尖（很多笛鲷的臀鳍是圆的），腹鳍、臀鳍偏红。
+  常见 5–15 磅（约 2–7 kg），大的可到 20 磅以上、2 英尺多长。
+lookalikes:
+  - name: 灰笛鲷（Gray / Mangrove Snapper）
+    species: mangrove-snapper
+    note: 灰褐色、身上没有黑斑，上颌有明显的犬齿，臀鳍圆；常和小羊鲷在同一片礁石。
+  - name: 黄纹笛鲷（Lane Snapper）
+    species: lane-snapper
+    note: 个头小，粉红身体上有黄色纵纹，侧线上的黑斑比羊鲷的大且模糊，臀鳍圆。
+  - name: 红鲷（Red Snapper）
+    species: red-snapper
+    note: 全身鲜红、眼睛红，成鱼身上没有黑斑；佛州的季节和限额跟羊鲷完全不同。
+  - name: 狗鲷（Dog Snapper）
+    scientific: Lutjanus jocu
+    note: 眼睛下方到嘴角有一块白色三角斑，上颌犬齿特别大；大个体雪卡毒风险较高。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/153300212/medium.jpg
+      credit: (c) smithsonian_marinegeo, some rights reserved (CC BY-NC-SA), uploaded by smithsonian_marinegeo
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/153300212
+habitat: |
+  西大西洋热带和亚热带：从佛州（北卡、南卡偶见）到巴西，佛州东南部、礁岛群、巴哈马和加勒比最多，墨西哥湾北部较少。
+  小鱼在海草床、红树林边和浅滩；成鱼在珊瑚礁、礁石边缘、沉船、潮汐通道和较深的海草区，一般 20–300 英尺深。初夏（约 5–7 月，满月前后）在礁岛群外的固定礁点（如 Key West 外的 Western Dry Rocks、Dry Tortugas 的 Riley's Hump）大群产卵聚集。
+distribution:
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf ]
+how_to:
+  methods: |
+    船钓：在礁石边缘、沉船或礁石间的沙底锚船，撒碎饵（chum）把鱼引上来，用很轻的铅坠甚至不加铅，让饵随碎饵自然漂下去；活饵（pilchard、ballyhoo、小鱼）和新鲜鱼块都好用。
+    浅滩和桥：礁岛群的海草滩、潮汐通道和桥下也能用活虾、小螃蟹或鱼块钓到。
+    潜水：用鱼枪打，是佛州潜水员最常打的大鱼之一（按所在水域规定）。
+  gear: 中型旋压竿或鼓轮竿、15–30 磅线，前导 30–50 磅氟碳线 4–6 英尺长，2/0–5/0 圆钩；铅坠尽量轻。
+  best_time: 全年可钓，礁岛群在 5–7 月产卵季前后鱼最多（注意产卵聚集区的季节性禁钓，见各州规定）；水流适中、水色清的日子好，清晨和黄昏更好。
+  tips: 羊鲷很警觉，前导要细、隐蔽，饵要自然漂流；咬口后会往礁洞里钻，要立刻控制住鱼。从深水拉上来的鱼放生时用下沉放流器（descending device）送回水底。
+eating:
+  taste: 肉白、紧实细嫩、微甜，和红鲷相当。
+  prep: 钓上放血冰镇；鳞片较硬，用刮鳞器去鳞。中等大小的整条清蒸、整条炸，大鱼切鱼排。
+  recipes: [ 清蒸羊鲷, 整条香炸配酱汁, 椰汁咖喱鱼, 香煎鱼排, 鱼头豆腐汤 ]
+safety:
+  level: caution
+  notes:
+    - 雪卡毒（ciguatera）：南佛州、礁岛群和加勒比的大型礁鱼偶有雪卡毒，烹煮、冷冻都去不掉；特别大的个体少吃，鱼头、内脏和鱼卵不要吃。
+    - 背鳍硬棘和鳃盖边缘锋利，处理时戴手套。
+regulations:
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋、州和联邦水域规定相同。Key West 西南的 Western Dry Rocks 每年 4/1–7/31 产卵季禁止一切钓鱼。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打羊鲷，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 全长 18 英寸（约 46 cm）。
+    bag_limit: 每人每日 5 条，计入每人每日 10 条笛鲷合计（红鲷、vermilion，以及墨西哥湾州水域的 lane 笛鲷另算）。
+    methods: 钓竿、手线和鱼枪（按佛州鱼枪限制：Monroe 县 Long Key 以北、州立公园、公共海滩/码头/桥 100 码内等地不能用鱼枪）。
+    other:
+      - Western Dry Rocks（Key West 西南约 10 海里，FWC 公布四角坐标、现场有标志）每年 4/1–7/31 禁止钓鱼，保护羊鲷、permit、灰笛鲷、黄尾笛鲷产卵群；船只可以收好钓具、把鱼收进舱里直行通过。这条规定 2021 年起实施，带 7 年到期复审条款。
+      - 礁鱼装备规定：脱钩器；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋（礁岛群、东南沿海）用非不锈钢钩；在佛州州水域（两边都算）和大西洋联邦水域，船上要有随时可用的下沉放流器（descending device；州水域也可以用放气针）。
+      - Biscayne 国家公园对羊鲷有更严的尺寸和限额规定；礁岛群国家海洋保护区（FKNMS）的保护区（SPA）内禁止钓鱼。
+      - 联邦正在讨论的南大西洋 Snapper Grouper Amendment 44 / 墨西哥湾 Amendment 55 只调整羊鲷和黄尾笛鲷的配额分配，截至 2026-12-19 尚未生效，不影响上面的尺寸和限额。
+    sources:
+      - title: FWC Snappers（墨西哥湾与大西洋规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.0035 尺寸、68B-14.0036 限额、68B-14.005 装备）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: FWC Western Dry Rocks（4/1–7/31 禁钓）
+        url: https://myfwc.com/fishing/saltwater/recreational/wdr/
+      - title: FWC State Reef Fish Survey（SRFS 名单）
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/253644892/medium.jpeg
+  credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/253644892

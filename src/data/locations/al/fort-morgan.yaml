@@ -29,6 +29,15 @@ species:
   - id: tarpon
     activities: [ shore ]
     note: 夏季湾口偶见，一般钓了放；要留必须 ≥60 英寸并事先买大海鲢标签。
+  - id: blacktip-shark
+    activities: [ shore ]
+    note: 夏季沙滩外和湾口常见；≥54 英寸叉长才能留。离岸 300 英尺内不准撒窝、用血饵钓鲨，有游客的海滩不准钓鲨。
+  - id: bull-shark
+    activities: [ shore ]
+    note: 湾口深水潮道有大公牛鲨，夜里多；≥54 英寸叉长才能留，力气大，起鱼和放鱼都要注意安全。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 岸边和码头最常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 春季（3–4 月）和秋季（9–11 月）；夏季清晨。
 access: 从 Gulf Shores 沿 AL-180（Fort Morgan Rd）往西到底就是古堡；古堡由亚拉巴马历史委员会管理，参观要买门票。Mobile 湾渡轮从这里开往 Dauphin 岛。往东的 Bon Secour 国家野生动物保护区（12295 State Highway 180）有步道通到海滩，冲浪钓要亚拉巴马海水执照，也可以走 Jeff Friend 步道到 Little Lagoon 钓鱼。
 mpa:

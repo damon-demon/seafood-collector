@@ -24,13 +24,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/672640225
   - name: 大魣（Great Barracuda）
-    scientific: Sphyraena barracuda
     note: 同样长条、利齿，但两个背鳍短而分得很开，没有离鳍；体侧有不规则黑斑。大型魣鱼在很多热带地区有雪卡毒风险。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/463595824/medium.jpg
-      credit: (c) Zane Libke, some rights reserved (CC BY-NC), uploaded by Zane Libke
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/463595824
+    species: great-barracuda
 habitat: 全球热带、亚热带外海表层，喜欢暖水；常在大陆架边缘、海底陡坡、海山、岛屿外礁坡和人工浮台（FAD）、漂浮物附近单独或成小群活动，追食飞鱼、鲹鱼、鱿鱼。
 distribution:
   hi: [ oahu, maui-nui, hawaii-island, kauai ]

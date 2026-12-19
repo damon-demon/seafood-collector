@@ -45,6 +45,16 @@ species:
     activities:
       - shore
     note: 码头上用手线或抄网；≥5 英寸。公园周围的 Aransas 湾岸边水域基本不准放蟹笼（见 tips）。
+  - id: bonnethead
+    activities:
+      - shore
+      - boat
+    note: 夏季浅水草滩；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+      - boat
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 春季（3–5 月）和秋季（9–11 月）；夏季夜钓码头灯下的海鳟，冬季钓黑鼓和羊头鲷。11 月到次年 3 月是美洲鹤越冬期，顺便观鸟。
 access: 地址 202 S. Palmetto St., Rockport（从 Rockport 沿 TX-35 往北到 Lamar 半岛）。收门票（成人按天，12 岁以下免），有湾边营地、洗鱼台；电话 (361) 729-2858，营地要预订。
 mpa:

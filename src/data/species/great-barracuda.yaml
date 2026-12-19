@@ -1,0 +1,76 @@
+name_zh: 大魣
+name_en: Great Barracuda
+scientific: Sphyraena barracuda
+aliases: [ 梭鱼, 大梭鱼, 巴拉库达, barracuda, great barracuda, cuda ]
+category: fish
+fish_group: pelagic
+edibility: 2
+edibility_note: 小个体（约 3 英尺以下）肉白、味道不错，大西洋南部和墨西哥湾北部也有人吃；但它是雪卡毒风险最高的鱼之一，南佛州、礁岛群和加勒比的大鱼最好不吃。
+activities: [ shore, boat, dive ]
+summary: 长着獠牙、像鱼雷一样的掠食鱼，浅滩、礁石、沉船、码头、桥墩和航标下都能见到；冲刺极快、会跳出水面，是佛州浅滩和礁区很受欢迎的运动钓鱼。最大的问题是雪卡毒：大魣的肉可能有毒，煮熟、冷冻都去不掉。
+identification: |
+  身体细长、近圆柱形，头尖长、下颌突出，满嘴大小不一的尖牙（包括几颗很长的獠牙）。背部蓝灰到青绿色，体侧银白；体侧上半部常有 18–23 条深色竖带（活鱼时明显），下半身散布不规则的黑色斑点。尾鳍深叉、颜色深，两叶末端带白色。
+  两个背鳍相隔很远。常见 2–4 英尺、5–20 磅，大的超过 5 英尺、40 磅以上。
+lookalikes:
+  - name: 南方小魣（Southern Sennet）
+    scientific: Sphyraena picudilla
+    note: 外形像缩小版的大魣，多不到 1.5 英尺，下半身没有黑色斑点；常成群在码头和浅水。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/711852975/medium.jpg
+      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/711852975
+  - name: 王鲭（King Mackerel）
+    species: king-mackerel
+    note: 同样细长、满口利牙，但第一背鳍紧挨第二背鳍，侧线在第二背鳍下方急剧下弯，身上没有黑斑。
+  - name: 太平洋梭鱼（Pacific Barracuda）
+    species: pacific-barracuda
+    note: 只在美西太平洋，个头小、身上没有黑斑，雪卡毒风险低得多。
+habitat: |
+  世界热带和亚热带海域都有。美国大西洋一侧以佛州（尤其东南部和礁岛群）最多，夏季北到北卡和更北；墨西哥湾北部夏季在近岸礁石、石油平台和海湾口常见。
+  小鱼在红树林、海草床和港口里；成鱼在浅滩、珊瑚礁、沉船、人工鱼礁、码头、桥墩、航标和平台周围，从水面到 100 英尺以上都有，常单独或小群悬停在水中层伏击小鱼。
+distribution:
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    浅滩和礁石：抛投长管状假饵（tube lure，快速、不规则地收线）、表层假饵、亮片勺子，或者用活鱼（ballyhoo、pilchard、小鲻鱼）飘钓；拖钓王鲭、鬼头刀时也常上大魣。
+    码头和桥：用活鱼或亮片假饵在桥墩边、码头灯下钓。
+    潜水：按所在水域规定可以用鱼枪打，但被射中的大魣会挣扎反咬，要格外小心。
+  gear: 中型旋压竿、15–30 磅线，一定要用钢丝前导（40–60 磅，30–60 cm 长）防咬断；长嘴钳或长柄去钩器。
+  best_time: 南佛州全年都有，冬季浅滩上的大个体最多（水凉时进浅滩晒太阳）；墨西哥湾北部和大西洋南部以夏秋为主。
+  tips: 摘钩一定用长嘴钳或去钩器，鱼甩头时手远离嘴。不打算吃就尽快放生。
+eating:
+  taste: 肉白、略粗、味道清淡，新鲜的小鱼还不错。
+  prep: 如果决定吃，只留小个体（约 3 英尺以下），钓上放血冰镇，去皮切块；鱼头、内脏和鱼卵不要吃，一次不要吃太多。
+  recipes: [ 椒盐炸鱼块, 烤鱼排, 鱼块咖喱 ]
+safety:
+  level: danger
+  notes:
+    - 雪卡毒（ciguatera）：大魣是雪卡毒风险最高的鱼之一（FDA 把 barracuda 列为主要的雪卡毒风险鱼种）。毒素来自珊瑚礁上的藻类、沿食物链累积，煮熟、冷冻、腌制都破坏不了，鱼看起来、闻起来都正常。中毒后几小时内上吐下泻，随后手脚和嘴唇麻木刺痛、冷热感觉颠倒，有的持续几周到几个月，严重时影响心跳和血压。南佛州、礁岛群、巴哈马和加勒比的大鱼最好不吃；吃鱼后出现这些症状要尽快就医，并告诉医生吃了什么鱼。
+    - 牙齿极其锋利，咬伤会造成很深的割伤，摘钩一定用工具；潜水时被鱼枪射中的大魣会反咬。
+    - 大魣会被水里闪亮的东西吸引，浑水里涉水或潜水时别戴闪亮的首饰。
+regulations:
+  fl:
+    status: open
+    status_note: 全年开放。南佛州（墨西哥湾 Collier/Lee 县界以南、大西洋 Martin/St. Lucie 县界以南，含 Collier、Monroe、Miami-Dade、Broward、Palm Beach、Martin 县外的州和相邻联邦水域）有叉长 15–36 英寸的护幼护大尺寸和每人 2 条、每船 6 条的限额；佛州其他地方按"未单列物种"默认限额。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 南佛州（Collier 县到 Martin 县）：叉长 15–36 英寸（约 38–91 cm），另外每人或每船每日最多 1 条超过 36 英寸的（取少者）。佛州其他地方：不限尺寸。
+    bag_limit: 南佛州：每人每日 2 条、每船每日 6 条（超过 36 英寸的每船最多 1 条）。佛州其他地方：每人每日 2 条或 100 磅，取多者（未单列物种默认限额）。
+    other:
+      - 大梭鱼可能带雪卡毒（ciguatera），FWC 提醒吃大个梭鱼可能雪卡毒中毒；南佛州和礁岛群的大鱼风险更高，建议只吃小个的或干脆钓了放。
+      - Biscayne 国家公园对梭鱼另有更严规定；礁岛群国家海洋保护区的保护区（SPA）内禁止钓鱼。
+    sources:
+      - title: FWC Barracuda（南佛州和其他地区规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/barracuda/
+      - title: F.A.C. 68B-60 Barracuda（区域范围、尺寸、限额）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-60
+      - title: FWC "Unregulated" Species（默认限额 2 条或 100 磅）
+        url: https://myfwc.com/fishing/saltwater/recreational/unregulated/
+      - title: FWC 物种介绍：Great Barracuda（雪卡毒提醒）
+        url: https://myfwc.com/wildlifehabitats/profiles/saltwater/barracuda/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/463595824/medium.jpg
+  credit: (c) Zane Libke, some rights reserved (CC BY-NC), uploaded by Zane Libke
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/463595824

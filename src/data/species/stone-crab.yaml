@@ -1,25 +1,18 @@
 name_zh: 石头蟹
-name_en: Florida Stone Crab
-scientific: Menippe mercenaria
-aliases: [ 石蟹, 佛州石蟹, 石蟹钳, 黑钳蟹, stone crab, Florida stone crab, stone crab claws ]
+name_en: Stone Crab (Florida & Gulf)
+scientific: Menippe mercenaria, Menippe adina
+aliases: [ 石蟹, 佛州石蟹, 墨西哥湾石蟹, 石蟹钳, 黑钳蟹, stone crab, Florida stone crab, Gulf stone crab, stone crab claws ]
 category: crab
 edibility: 5
 edibility_note: 只吃一对大钳子：肉雪白、紧实、清甜，像龙虾和蟹肉之间；煮熟冰镇后蘸芥末酱（mustard sauce）吃是佛州冬天的招牌海鲜。蟹身放回海里，钳子能慢慢再长出来。
 activities: [ shore, boat ]
-summary: 佛罗里达的特产螃蟹，钳子又大又硬、尖端漆黑；只能掰下够尺寸的钳子、把蟹活着放回，蟹以后蜕壳时还能再长出新钳。佛州每年 10 月 15 日到 5 月 1 日开放，休闲钓客可以放少量蟹笼。
+summary: 美东南和墨西哥湾的大钳螃蟹，钳子又大又硬、尖端漆黑，以佛罗里达最出名；一般只能掰下够尺寸的钳子、把蟹活着放回，蟹以后蜕壳时还能再长出新钳。这里其实是两个近亲种：大西洋一侧和佛州半岛是佛州石蟹（Menippe mercenaria），墨西哥湾北部和得州主要是墨西哥湾石蟹（Menippe adina），各州法规都把两种当作"石蟹"一起管理，本站也合在一起。季节、尺寸和取钳规定见各州法规（佛州：每年 10 月 15 日到 5 月 1 日开放，休闲钓客可以放少量蟹笼）。
 identification: |
   头胸甲椭圆、很厚很硬、表面光滑，成蟹是深红褐色到紫褐色，上面有灰色斑点；小蟹偏紫蓝色带白斑。
   两只大钳一大一小（一只粗壮的"压碎钳"、一只较细的"剪切钳"），钳子尖端是醒目的黑色，钳上常有红黄色斑纹。步足比较短，没有游泳用的扁平桨足。
   头胸甲宽一般 4–5 英寸，大钳子的长度可以接近整个头胸甲宽。
+  两种石蟹的分别：佛州石蟹成蟹红褐到紫褐色、带明显的灰色斑点；墨西哥湾石蟹成蟹颜色更深、更均匀（深褐到近黑），几乎没有灰色斑点。两种在佛州西北部（狭长地带一带）会杂交，中间型很常见；钓客不用区分，规定一样。
 lookalikes:
-  - name: 墨西哥湾石蟹（Gulf Stone Crab）
-    scientific: Menippe adina
-    note: 同属近亲，主要在墨西哥湾北部和西部（佛州狭长地带往西）；成蟹颜色更深、几乎没有灰色斑点。两种在佛州西北部会杂交。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/27906226/medium.jpg
-      credit: (c) Maria Conchita, some rights reserved (CC BY-NC), uploaded by Maria Conchita
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/27906226
   - name: 蓝蟹（Blue Crab）
     species: blue-crab
     note: 头胸甲两侧有长长的尖刺，最后一对足是扁平的游泳桨，钳子偏蓝、细长；在同样的海湾和码头出现。
@@ -32,7 +25,7 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/212550817
 habitat: |
-  大西洋西部从北卡（偶尔更北）到伯利兹，佛州两岸都有，以佛州西南（Everglades、Florida Bay）和礁岛群最多。
+  佛州石蟹：大西洋西部从北卡（偶尔更北）到佛州两岸、礁岛群和加勒比西部，以佛州西南（Everglades、Florida Bay）和礁岛群最多。墨西哥湾石蟹：墨西哥湾北部和西部，从佛州狭长地带往西经亚拉巴马、密西西比、路易斯安那到得州和墨西哥东北部；得州沿岸的石蟹基本都是这一种。
   在海湾、河口、海草床、牡蛎礁、乱石堤和码头桥墩下挖洞或躲在石缝里，从潮间带浅水一直到约 200 英尺深的近岸硬底都有。主要吃牡蛎、蛤和其他贝类，用大钳子压碎壳。
 distribution:
   nc: [ crystal-coast, cape-fear, brunswick ]
@@ -46,7 +39,7 @@ how_to:
     捞网：在码头、乱石堤或浅水里看到石蟹时用手网（dip net / landing net）捞（以当地允许的工具为准）。
     取钳：把蟹按住，抓住钳子向下、向外弯到基部关节，钳子会在关节处自然断开；然后把蟹活着放回原处。不要硬拧或撕，会伤到蟹身导致死亡。
   gear: 石蟹笼（佛州有尺寸、可降解面板和浮标标记的要求）、浮标和绳、诱饵、钳子量规、厚手套、装钳子的冰桶。
-  best_time: 佛州开放季（10 月 15 日到 5 月 1 日）的头几周最多；秋冬季大潮前后、水温下降时蟹活动多。具体以当年规定为准。
+  best_time: 秋冬季大潮前后、水温下降时蟹活动多；佛州开放季（10 月 15 日到 5 月 1 日）的头几周最多。其他州的季节见各州法规，以当年规定为准。
   tips: |
     掰钳子前先量：钳子长度（从钳尖到下面第一个关节）要够最小尺寸，不够的整只放回。抱卵的母蟹（腹部下面挂着橘色或褐色卵团）连钳子都不能取，直接放回。
     虽然佛州允许两只钳都取，但只取一只、留一只给蟹自卫和觅食，它恢复得更快、存活率高很多（FWC 也这样建议）。

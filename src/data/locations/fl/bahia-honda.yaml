@@ -43,6 +43,26 @@ species:
     activities:
       - dive
     note: 入侵物种，不限量、全年可抓，用杆枪（pole spear）、夏威夷弹弓或手抄网抓狮子鱼不需要钓鱼执照。但州立公园水域和 Looe Key 管理区禁止鱼枪（只能用手抄网），SPA 内禁止任何采集。背鳍毒刺扎到用热水泡 30–90 分钟。
+  - id: great-barracuda
+    activities:
+      - boat
+    note: "Looe Key 一带礁上和浅滩很常见（Looe Key SPA 内禁钓）；南佛州规定叉长 15–36 英寸、每人 2 条、每船 6 条（可留 1 条超过 36 英寸）；大鱼有雪卡毒风险。"
+  - id: mutton-snapper
+    activities:
+      - boat
+    note: "礁线外沙底和沉船（SPA 内禁钓）；≥18 英寸 TL、每人 5 条，计入笛鲷 10 条合计；私人船要登记 SRFS。"
+  - id: black-grouper
+    activities:
+      - boat
+    note: "深礁和礁边；≥24 英寸 TL，1/1–4/30 禁留，gag/黑石斑合计每人 1 条、每船 2 条。"
+  - id: lane-snapper
+    activities:
+      - boat
+    note: "礁边沙底和海草；大西洋一侧 ≥8 英寸 TL，计入笛鲷 10 条合计。"
+  - id: permit
+    activities:
+      - boat
+    note: "Big Pine 一带浅滩和礁边；属 Special Permit Zone：≥22 英寸叉长、每人 1 条、每船 2 条，4/1–7/31 禁止持有，向导多是钓了放。"
 best_time: 夏季（5–9 月）风浪小、能见度好，最适合去 Looe Key 浮潜；龙虾运动季（7 月底）和常规季开头（8 月）最热闹；春季大海鲢；冬季北风大，浮潜船常取消。
 access: 公园在 US 1（Overseas Hwy）约 37 英里标，Marathon 的七英里桥以西，按车收费。园内有特许经营商的浮潜船去 Looe Key，具体时刻和是否运营以 Florida State Parks 官网为准（官网本次未能抓取）。Looe Key 离 Ramrod Key 约 6.3 英里，自己开船要系 FKNMS 的系泊浮标，不能锚在活珊瑚上。
 mpa:

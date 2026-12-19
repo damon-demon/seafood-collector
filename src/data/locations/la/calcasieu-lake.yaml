@@ -34,6 +34,9 @@ species:
   - id: penaeid-shrimp
     activities: [ tidepool, boat ]
     note: 抛网全年可用；卡梅伦区一侧的 Calcasieu 湖夜间禁止拖网。
+  - id: hardhead-catfish
+    activities: [ shore, boat ]
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 2 月中到 6 月钓大海鳟，6–11 月数量多；秋季牙鲆、红鼓。牡蛎季 10 月到次年 4 月。冬季北风大时湖面浪大。
 access: 西岸从 Sulphur 走 LA-27 到 Hackberry；东岸从 Lake Charles 走 LA-385/LA-384 到 Big Lake、Hebert's Marina 一带。湖边有私营码头和下水坡道（多数收费），岸边能钓的公共地方不多。
 mpa:

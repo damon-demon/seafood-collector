@@ -48,6 +48,10 @@ species:
     activities:
       - tidepool
     note: 秋季白虾；手抛网半径 ≤12 英尺、每人每天 ≤50 磅带头，不准在现场去头。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 码头上最常上钩的海鲶之一，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 全年可钓；3–5 月和 9–11 月最好，涨落潮转换前后、清晨和夜里桥灯下鱼口好。
 access: 坐标在 Biloxi 一侧的桥上。从 Biloxi 东端 Howard Ave（Palace 赌场东边）开上桥，桥上有流动厕所。对岸 Ocean Springs 一侧也有一段旧桥钓鱼码头。Biloxi 市港务处说所有码头 24 小时开放。
 mpa:

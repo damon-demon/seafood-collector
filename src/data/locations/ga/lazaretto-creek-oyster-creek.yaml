@@ -48,6 +48,18 @@ species:
     activities:
       - boat
     note: 蟹笼最多 6 个，荧光绿浮标写姓名地址；≥5 英寸。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 夏季 Tybee 一带湾口和近岸用鱼块底钓；佐治亚州水域 ≥30 英寸叉长才能留，多数要放生。
+  - id: bonnethead
+    activities:
+      - boat
+    note: 夏季浅滩和潮沟边；佐治亚州水域 ≥30 英寸叉长才能留（和尖吻鲨合计每人 1 条）。
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: 夏季常见；≥54 英寸叉长、每船 1 条才能留，多数要放生。
 best_time: 采牡蛎 10 月到次年 5 月（避开 6–9 月关闭期），挑大退潮日；钓鱼春秋最好，松鲷 6–9 月。
 access: 从萨凡纳走 US-80 往 Tybee 岛，过 Fort Pulaski 后在 Lazaretto Creek 桥边就是船坡（铺装坡道和停车场、有浮码头，CRD 资料列出的联系单位是 Fort Pulaski 国家纪念地）。Oyster Creek 采集区要坐船或划艇去，边界看 CRD 的 Chatham 县地图或网页地图。
 mpa:

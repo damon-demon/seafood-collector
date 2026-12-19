@@ -85,6 +85,27 @@ species:
     activities:
       - boat
     note: 春季北上洄游。≥36 英寸 FL、每人 1 条（每船 2 条）。
+  - id: red-porgy
+    activities:
+      - boat
+    note: "离岸礁区底钓；大西洋只在 5/1–6/30 开放、≥14 英寸 TL、每人 1 条。"
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "北堤和河口沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: bonnethead
+    activities:
+      - shore
+    note: "夏季河口和冲浪带；不限尺寸，算在鲨鱼每人 1 条里；岸钓鲨鱼要 Shore-based Shark Fishing Permit。"
+  - id: blacktip-shark
+    activities:
+      - shore
+      - boat
+    note: "New Smyrna/Ponce Inlet 一带夏秋很多；州水域不限尺寸，鲨鱼每人 1 条；岸钓要 Shore-based Shark Fishing Permit，海滩禁止撒窝。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 冬春（12–4 月）jetty 羊头鲷、黑鼓最好；秋季鲻鱼洄游时红鼓、bluefish、比目鱼多；派对船全年出海看天气，12 月有红鲷特别季。
 access: Lighthouse Point Park（5000 S. Atlantic Ave, Ponce Inlet）在河口北岸、Ponce 灯塔旁，县立公园，全年开放，开放时间随季节变：12/1–2/9 为 6:00–18:00，夏令时期间最晚到 21:00；按车收费，海滩停车证不能用于 inlet 公园。公园有高架木栈道、观景塔和 800 英尺的 jetty 步道；宠物只能在河口内侧沙滩，不能上大西洋海滩。派对船在镇上 Front St 的 Halifax 河边码头上船。
 mpa:

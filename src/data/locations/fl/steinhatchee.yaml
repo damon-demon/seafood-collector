@@ -52,6 +52,14 @@ species:
     activities:
       - boat
     note: 10/15–5/1 开放，只收 ≥2⅞ 英寸的蟹钳，每人 1 加仑或每船 2 加仑（取较少者）；最多 5 个笼，16 岁以上要先免费登记。
+  - id: bonnethead
+    activities:
+      - boat
+    note: "扇贝季草滩上常见；不限尺寸，算在鲨鱼每人 1 条里。"
+  - id: gulf-flounder
+    activities:
+      - boat
+    note: "河口外沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
 best_time: 扇贝 6 月中到 9 月初（7 月起限额放宽）；斑点海鳟、红鼓春秋最好，冬季海鳟集中在河里；羊头鲷 12–3 月。
 access: 小镇在 Taylor 县与 Dixie 县交界的 Steinhatchee 河口，沿 US-19/98 转 FL-51 往海边开。河边有几家 marina 出租船（带扇贝装备）、下水坡道和钓鱼向导；扇贝床在河口外的海草滩，必须坐船去。
 mpa:

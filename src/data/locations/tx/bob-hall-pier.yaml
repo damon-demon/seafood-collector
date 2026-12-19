@@ -51,6 +51,22 @@ species:
     activities:
       - shore
     note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季码头尾端常见，上钩会跃出水面；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bull-shark
+    activities:
+      - shore
+    note: 夏季夜里码头尾端偶有大个体；得州要 ≥64 英寸总长才能留，小的一律放生，拉鱼摘钩注意安全。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 最常上钩的海鲶，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在码头上。
 best_time: 夏季（5–9 月）码头尾端的马鲛、王鲭和鲨鱼最好；秋季红鼓；冬春黑鼓、羊头鲷和王鱼。
 access: 地址 15820 Park Road 22, Corpus Christi（Padre Balli 公园内，从 JFK Causeway 上岛后沿 Park Road 22 往南）。收步行门票和每根竿的钓鱼费（老人、现役军人和残障退伍军人有优惠），也有年票。
 mpa:

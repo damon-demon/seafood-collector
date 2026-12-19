@@ -36,6 +36,9 @@ species:
       - shore
       - boat
     note: 抛网全年可用（拖虾季关闭时每船或每车每天最多 50 磅）；休闲拖网只能在拖虾季开放的水域用。
+  - id: hardhead-catfish
+    activities: [ shore, boat ]
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩。
 best_time: 秋季（10–12 月）红鼓、海鳟最集中，水也最清；春季 4–6 月 Breton 湾外岛钓海鳟；夏季清晨出、中午前回。冬季北风大时水位被吹低，浅水沼泽船进不去。
 access: 从新奥尔良走 LA-46 往东南到 Shell Beach，或走 LA-46 转 LA-624 到 Hopedale；两地都有私营码头、下水坡道和鱼饵店（收费）。去 Breton 湾一带要自己的船或请向导。
 mpa:

@@ -19,13 +19,8 @@ lookalikes:
     note: 腹部有 4–6 条深色纵纹，背上没有蠕虫状斑纹；多在更外面的深蓝水域。
     species: skipjack-tuna
   - name: 黑鳍金枪鱼（Blackfin Tuna）
-    scientific: Thunnus atlanticus
     note: 背上没有花纹，体侧有一条金黄色纵带，小鳍暗色；属于金枪鱼属，部分州和联邦有单独的规定。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/29240099/medium.jpeg
-      credit: (c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/29240099
+    species: blackfin-tuna
 habitat: |
   大西洋热带和亚热带海域（含地中海、墨西哥湾和加勒比海）。美东从科德角到佛罗里达都有，夏末秋初北上到新英格兰；常在近岸、湾口、inlet、沙洲外和防波堤附近成群追逐银汉鱼、鳀鱼、小鲱鱼等饵鱼，也到外海礁石和沉船上方。
   北卡 Cape Lookout 一带每年 10–11 月有大群，是全美有名的秋季小鲔渔场。

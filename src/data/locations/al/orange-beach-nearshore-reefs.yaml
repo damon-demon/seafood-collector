@@ -32,6 +32,9 @@ species:
   - id: lionfish
     activities: [ dive ]
     note: 入侵种，不限，鼓励打掉；棘有毒，用防刺容器。
+  - id: lane-snapper
+    activities: [ boat, dive ]
+    note: 人工鱼礁上常见的小笛鲷；钓的、打的都算礁鱼合计每人 20 条。
 best_time: 夏秋（6–10 月）水清、浪小，适合潜水；钓鱼按各鱼季节，红鲷季最热闹。
 access: 从 Perdido Pass 出海，几海里就到。各礁的坐标在 ADCNR 近岸礁区页面下载（xls、kmz、gpx，2023-09-01 版）。9 海里内是亚拉巴马州水域，礁鱼按亚拉巴马规定；离岸 3 海里外，王鲭、西班牙马鲛、红鼓、鲨鱼等按联邦规定（红鼓禁止持有）。
 mpa:

@@ -51,6 +51,14 @@ species:
     activities:
       - shore
     note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季常见，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在石堤上。
 best_time: 4–10 月最好，涨潮和落潮流动时比平潮好；夏季清晨风小时钓斑点海鳟，秋季（9–11 月）红鼓和比目鱼随潮出湾，冬春钓黑鼓和羊头鲷。
 access: 从 Seawall 大道往东到尽头进 R.A. Apffel 公园（East Beach），公园收停车费（用 ParkMobile 付，也可买 East Beach 和 Stewart Beach 通用的季票）。防波堤从海滩往外延伸，石块大小不一。
 mpa:

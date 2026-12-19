@@ -52,6 +52,18 @@ species:
     activities:
       - tidepool
     note: 同季节；≥1 英寸厚、每人每日半蒲式耳。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 夏季湾口和深水潮沟用鱼块底钓；不限尺寸、每人每日 1 条。
+  - id: bonnethead
+    activities:
+      - boat
+    note: 夏季浅水滩和潮沟边；不限尺寸、每人每日 1 条。
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: 夏季常见，但 ≥54 英寸叉长才能留、每船每趟 1 条，多数要放生。
 best_time: 军曹鱼 4 月中到 6 月（5 月州水域禁止留，只能放生）；松鲷 6–9 月；红鼓、斑点海鳟秋冬；采牡蛎 10 月到次年 5 月中。
 access: Beaufort 在 I-95 以东约 30 分钟，坐标是市中心河边的 Henry C. Chambers Waterfront Park。Port Royal 湾和各贝类区基本要用船去，从附近公共船坡下水（位置可问 SCDNR 或当地渔具店）；没有船可以找有执照的钓鱼向导（本站未收录具体船家）。
 mpa:

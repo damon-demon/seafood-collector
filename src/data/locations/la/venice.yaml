@@ -46,6 +46,12 @@ species:
   - id: tripletail
     activities: [ boat ]
     note: 夏季在浮标、漂浮物下面。
+  - id: blackfin-tuna
+    activities: [ boat ]
+    note: 平台周围和大陆坡，常和黄鳍混群；州和联邦都不限尺寸数量，自己出海留鱼要 ROLP。
+  - id: swordfish
+    activities: [ boat ]
+    note: 白天在 1,200–1,800 英尺深的大陆坡用电动轮深投，全年都有、秋季最好；≥47 英寸下颌叉长，私人船每人 1 条、每船每趟最多 4 条，上岸 24 小时内向 NOAA 报告。
 best_time: 全年都能出海：冬春（12–4 月）金枪鱼最稳、刺鲅多，夏季（5–9 月）海况最好、红鲷季节内鱼种最多；秋季（9–11 月）沼泽红鼓、海鳟最好。冬季冷锋过后风浪大常取消航次。
 access: 23 号公路走到底；Venice Marina（Sports Marina Rd，电话 504-534-9357）是向导船集中的码头，可以预订船位（slip）；其他设施以码头公告为准。具体上船地点在预订确认里。
 mpa:
@@ -65,7 +71,7 @@ operators:
     trips:
       - type: full-day
         name: Tuna Fishing Charters（全日外海）
-        targets: [ yellowfin-tuna, wahoo, dorado ]
+        targets: [ yellowfin-tuna, wahoo, dorado, blackfin-tuna ]
         note: 主打深水平台和大陆坡的黄鳍金枪鱼，也拖钓刺鲅、鬼头刀和枪鱼；船是 41–42 英尺的定制双体船。
       - type: overnight
         name: Overnight Tuna Fishing Charters
@@ -76,6 +82,11 @@ operators:
         targets: [ red-snapper, greater-amberjack ]
         season: 只在红鲷季节内（持联邦许可的出租船按联邦季节）
         note: 另有白天钓剑鱼航次。
+      - type: specialty
+        name: Daytime Swordfish Charters
+        targets: [ swordfish ]
+        season: 全年，秋季最好
+        note: 白天在 1,600–1,800 英尺深处用电动轮和重铅深投，一天的目标是 1–3 条，当地白天钓到的剑鱼一般 100–200 磅。
     note: 在 Venice Marina 官网的外海向导名单里（2026）。不写价格。
   - name: Intensity Offshore Outfitters（Tuna Town Fishing）
     url: https://www.tunatownfishing.com/
@@ -84,7 +95,7 @@ operators:
     trips:
       - type: full-day
         name: Offshore / Tuna
-        targets: [ yellowfin-tuna, red-snapper, greater-amberjack ]
+        targets: [ yellowfin-tuna, red-snapper, greater-amberjack, swordfish ]
         note: 外海平台和深水区，以黄鳍金枪鱼为主。航次另收燃油费（官网说明）。
       - type: half-day
         name: Inshore / Coastal
@@ -102,7 +113,7 @@ operators:
         note: 沼泽钓红鼓、海鳟。
       - type: full-day
         name: Offshore Fishing
-        targets: [ yellowfin-tuna, red-snapper ]
+        targets: [ yellowfin-tuna, red-snapper, swordfish ]
         note: 另有近海（nearshore）航次钓红鲷等。
     note: 提供钓鱼加住宿套餐。
 sources:
@@ -114,6 +125,10 @@ sources:
     url: https://www.venicefishing.com/
   - title: Paradise Outfitters 过夜金枪鱼航次
     url: https://www.venicefishing.com/overnight-tuna-fishing-charters/
+  - title: Paradise Outfitters 全日金枪鱼航次（黄鳍、黑鳍、蓝鳍）
+    url: https://www.venicefishing.com/tuna-fishing-charters-venice-la/
+  - title: Paradise Outfitters 白天钓剑鱼航次
+    url: https://www.venicefishing.com/daytime-swordfish-charters-venice-la/
   - title: Intensity Offshore Outfitters / Tuna Town Fishing
     url: https://www.tunatownfishing.com/
   - title: FishNLA 首页

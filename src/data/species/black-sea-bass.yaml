@@ -313,12 +313,20 @@ regulations:
     bag_limit: 墨西哥湾州水域每人每日 100 磅；大西洋（州和联邦水域）每人每日 7 条。
     methods: 只能用钓竿/手线和鱼枪。
     other:
-      - 礁鱼装备规定：墨西哥湾用非不锈钢、无偏角圆钩和脱钩器；大西洋州水域用非不锈钢钩，北纬 28° 以北用天然饵时要用无偏角圆钩；两边船上都要带 descending device 或放气针。
+      - 礁鱼装备规定：墨西哥湾用非不锈钢、无偏角圆钩和脱钩器；大西洋州水域用非不锈钢钩，北纬 28° 以北用天然饵时要用无偏角圆钩；下沉放流器：在佛州州水域（墨西哥湾离岸 9 海里、大西洋 3 海里以内），FWC 规定船上必须有绑好、随时可用的 descending device 或放气针，放有气压伤（胃翻出、鼓眼）的鱼时必须用上；大西洋联邦水域也必须带 descending device（50 CFR 622.188，放气针不能代替）；墨西哥湾联邦水域原来的联邦要求（DESCEND Act）已于 2026-01-14 到期、暂不强制，NOAA 正在走程序恢复，出海照样带上最稳妥。
     sources:
       - title: FWC Black Sea Bass
         url: https://myfwc.com/fishing/saltwater/recreational/black-sea-bass/
       - title: FWC Reef Fish Gear Rules
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: F.A.C. 68B-14.005（州水域礁鱼装备：descending device 或放气针，2023-04-01 起）
+        url: https://www.flrules.org/gateway/ruleNo.asp?id=68B-14.005
+      - title: eCFR 50 CFR 622.188（南大西洋 snapper-grouper 必备装备：descending device）
+        url: https://www.ecfr.gov/current/title-50/section-622.188
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备；(c) DESCEND Act 条款有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（墨西哥湾 DESCEND 要求已到期、恢复中）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11662926/medium.jpg

@@ -1,0 +1,189 @@
+name_zh: 公牛鲨
+name_en: Bull Shark
+scientific: Carcharhinus leucas
+aliases: [ 低鳍真鲨, 牛鲨, bull shark, bull ]
+category: fish
+fish_group: shark-ray
+edibility: 2
+edibility_note: 能吃，但大鱼肉粗、氨味重、汞含量高，多数钓手钓放；小一些的个体处理得当，口感和其他鲨鱼差不多。
+activities: [ shore, boat ]
+summary: 体型粗壮、性情凶猛的大型鲨鱼，能游进咸淡水的河口、湖泊和河流，是美东南和墨西哥湾码头、桥下、海湾里钓到的大鲨鱼常客；也是无端咬人事件里最危险的鲨鱼之一，钓的时候要格外注意安全。
+identification: |
+  身体粗壮厚实，吻部很短、宽而圆钝（从上往下看近似半圆），眼睛小。背部灰色，腹部白色，鳍尖不黑（小鱼的鳍尖可能偏暗）。第一背鳍大、呈宽三角形，位置靠前；第二背鳍相对较大；两背鳍之间没有隆脊。
+  常见 5–8 英尺、100–300 磅，大母鲨可到 11 英尺、500 磅以上。
+lookalikes:
+  - name: 黑鳍鲨（Blacktip Shark）
+    species: blacktip-shark
+    note: 身体更修长、吻更尖，鳍尖是黑的，个头小。
+  - name: 沙洲鲨（Sandbar Shark）
+    scientific: Carcharhinus plumbeus
+    note: 第一背鳍特别高、两背鳍之间有隆脊；联邦和多数州禁捕，钓到必须放生。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/182239485/medium.jpg
+      credit: (c) Nicholas Hess, some rights reserved (CC BY-NC), uploaded by Nicholas Hess
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/182239485
+  - name: 柠檬鲨（Lemon Shark）
+    scientific: Negaprion brevirostris
+    note: 身体带黄褐色，两个背鳍几乎一样大；佛州禁止持有，其他州规定不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70552759/medium.jpg
+      credit: (c) Albert kok, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/70552759
+  - name: 暗色真鲨（Dusky Shark）
+    scientific: Carcharhinus obscurus
+    note: 吻较长、两背鳍之间有隆脊；联邦和各州禁捕。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/109191460/medium.jpg
+      credit: (c) Erik Schlögl, some rights reserved (CC BY-NC), uploaded by Erik Schlögl
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/109191460
+habitat: |
+  世界热带和亚热带近岸都有。美国大西洋一侧以佛州和大西洋南部为主（夏季北到北卡、弗吉尼亚），整个墨西哥湾很常见。
+  近岸浅水、浑水和河口：海湾、港口、运河、码头和桥下、河口和潮汐河，能耐低盐度甚至淡水（墨西哥湾沿岸的大河里曾在离海很远的上游发现），一般在 100 英尺以内。幼鲨在河口和低盐度海湾长大。什么都吃：鱼、别的鲨鱼和鳐、海龟、螃蟹等。
+distribution:
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    码头、桥和海滩：天黑后用大块鱼（鲻鱼、油鲱、jack 鱼块、鳐鱼翅）底钓，撒碎饵把鱼引来；大码头、桥下和湾口最常钓到。
+    船钓：近岸礁石、航道和河口锚船撒窝，用大块鱼饵钓。
+  gear: 重型竿和大号鼓轮、50–80 磅以上线，钢丝前导 4–6 英尺（再接一段粗尼龙防鲨鱼皮磨断），10/0–16/0 非偏、非不锈钢圆钩；长柄剪钳、去钩器和厚手套。
+  best_time: 夏秋水暖时近岸最多，夜里和清晨咬口最好。
+  tips: 起鱼和放生要靠几个人配合，不要一个人把大鲨鱼拖上岸；尽量在水里剪线放生，不要拖到干沙滩或码头上。
+eating:
+  taste: 肉白、偏粗、味道重，大鱼常带氨味。
+  prep: 只考虑留小一些、合法尺寸的个体；马上放血冰镇，去皮、去暗色肉，用牛奶或盐水浸泡去氨味。
+  recipes: [ 椒盐炸鲨鱼块, 咖喱鲨鱼, 烤鲨鱼排 ]
+safety:
+  level: danger
+  notes:
+    - 公牛鲨和大白鲨、虎鲨并列为无端咬人致死事件最多的三种鲨鱼，常在浑浊的浅水、河口、港口和运河活动：钓鲨、撒饵、清洗鱼的地方附近不要游泳或涉水，黄昏、夜里和浑水时尤其小心。
+    - 钓上后力量极大、会突然转身咬人：手不要靠近嘴和鳃，用长柄去钩器或直接剪线；大鱼留在水里放生。
+    - 大型鲨鱼汞含量高：孕妇、哺乳期女性和儿童不要吃，成人也要按所在州的建议限量。
+regulations:
+  fl:
+    status: open
+    status_note: 全年开放，州和联邦水域都要 ≥54 英寸叉长（FWC 第 2 组鲨鱼），算在"每人每日 1 条鲨鱼、每船 2 条"的鲨鱼总限额里。从岸上钓鲨鱼要领 Shore-based Shark Fishing Permit。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）。从岸上钓或留鲨鱼，16 岁及以上（包括免执照的 65 岁以上居民）还要完成 FWC 的 Shark-Smart 网课并领免费的 Shore-based Shark Fishing Permit，每年续；用超过 4 英尺的金属前导线、用搏鱼腰带/背带、或用划艇等方式把大钩（内宽 ≥1.5 英寸）送出去的，不管钓什么鱼也要这张许可。只在州水域从船上钓鲨鱼不需要联邦 HMS 许可；在联邦水域要 HMS Angling Permit 加 shark endorsement。
+    min_size: 叉长 ≥54 英寸（约 137 cm），州和联邦水域一样。
+    bag_limit: 州水域：所有鲨鱼合计每人每日 1 条、每船每日最多 2 条（不论船上几个人）。联邦水域（或船有 HMS 许可时）：公牛鲨属于"每船每趟只能留 1 条"的那一类鲨鱼。
+    methods: 只准钩钓；用活饵或死饵钓鲨鱼必须用非偏口、非不锈钢圆钩，禁止多钩（如三本钩）配天然饵；身上或船上要带能快速剪断钩子或前导线的工具（如钢丝钳、断线钳）。
+    other:
+      - 大公牛鲨力气大、会咬人：不要拖上干沙滩或码头，在浅水里尽快剪线放生；放不了的大鱼不要硬拉上船。
+      - 柠檬鲨（lemon）、虎鲨（tiger）、沙洲鲨（sandbar）、暗色真鲨（dusky）和三种大型双髻鲨在佛州州水域是禁捕种，钓到让鳃留在水里、马上放生。
+      - 留下的鲨鱼上岸前头、尾、鳍都要连在身上（可以去鳃、去内脏）。海滩上钓任何鱼都禁止撒窝（chumming）。
+      - 佛州卫生部（FL DOH）建议育龄女性和幼儿不要吃鲨鱼（汞含量高）。
+    sources:
+      - title: FWC Sharks（限额、尺寸分组、禁捕名单、岸钓鲨鱼许可、装备）
+        url: https://myfwc.com/fishing/saltwater/recreational/sharks/
+      - title: F.A.C. 68B-44 Sharks and Rays
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-44
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+      - title: eCFR 50 CFR 635.20（联邦鲨鱼尺寸 54 英寸叉长）
+        url: https://www.ecfr.gov/current/title-50/section-635.20
+      - title: Florida Department of Health：Fish Consumption（汞与鲨鱼、剑鱼食用建议）
+        url: https://www.floridahealth.gov/individual-family-health/injury-prevention-wellness/fish-consumption/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。在联邦水域钓鲨鱼，船上还要有带鲨鱼附加项（shark endorsement）的联邦 HMS Angling 或 Charter/Headboat 许可。
+    min_size: ≥54 英寸（约 137 cm）叉长（州水域"其他鲨鱼"和联邦水域相同）。
+    bag_limit: 州水域：大西洋尖吻鲨、窄头双髻鲨以外的其他鲨鱼每人每日 1 条。联邦水域：全船每趟只能留 1 条（公牛鲨、黑鳍鲨、虎鲨、双髻鲨等合计），另外每人可以再留 1 条尖吻鲨和 1 条窄头双髻鲨；持联邦 HMS 许可的船在州水域也要守联邦规定（州更严时按州）。
+    methods: 用天然饵钓鲨鱼要用非偏口、非不锈钢圆钩（州法规 r. 220-3-.30 和联邦都要求）。
+    other:
+      - 公牛鲨能进低盐度的海湾和河口，Mobile 湾里也有；离岸 300 英尺内、公共码头上、以及造成危险的私人码头上，不准撒窝（chumming）或用血饵（bloodbaiting）钓鲨，不准在有游客的海滩、码头上以危险方式钓鲨（Rule 220-3-.77）。
+      - 大公牛鲨力量大、会咬人，不留就在水里剪线放走；沙洲鲨（sandbar）、暗色真鲨（dusky）等禁捕种跟它很像，认不准就放。
+      - 联邦规定按休闲限额留的鲨鱼上岸时头、尾和鳍都要自然连在身上。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表，含 Rule 220-3-.77）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag, Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.20（联邦鲨鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。在联邦水域钓鲨要 HMS 许可（带 shark endorsement），用天然饵要非偏、可锈蚀（非不锈钢）圆钩。
+    min_size: 州水域 ≥37 英寸（约 94 cm）总长（大型沿岸鲨和远洋鲨）；联邦水域 ≥54 英寸（约 137 cm）叉长。
+    bag_limit: 州水域：公牛鲨、黑鳍鲨、飞旋鲨、虎鲨、双髻鲨等大型鲨每人每日 1 条，每船每日合计最多 3 条。联邦水域：全船每趟只能留 1 条（这些大型鲨合计），另外每人可以再留 1 条大西洋尖吻鲨和 1 条窄头双髻鲨；联邦限额不能和州限额叠加。
+    other:
+      - 全年开放。
+      - 公牛鲨能进低盐度的湾和河口，Mississippi Sound、St. Louis 湾、Biloxi 湾里都有；大鱼力量大、会咬人，不留就在水里剪线放走。
+      - 禁止割鳍弃身（finning）；沙洲鲨、暗色真鲨等 21 种鲨鱼禁止持有，认不准就放。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Sharks）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1 A.19、C.18，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.20（联邦鲨鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 州法规（LAC 76:VII.357）已取消公牛鲨和黑鳍鲨的尺寸和数量限制（2026 年版法规手册列为新规）；但在联邦水域钓、或者船上有联邦 HMS 许可时，要按联邦规定：≥54 英寸叉长、每船每趟只能留 1 条（和黑鳍鲨等其他鲨鱼合计）。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。在联邦水域钓或留鲨鱼的船还要 NOAA HMS Angling Permit（$24）加 shark endorsement。
+    min_size: 州规定不限；联邦水域（和持 HMS 许可的船）≥54 英寸（约 137 cm）叉长。
+    bag_limit: 州规定不限数量（岸钓和没有联邦 HMS 许可、只在州水域钓的船）；联邦水域每船每趟 1 条（黑鳍鲨、公牛鲨、飞旋鲨、虎鲨、锤头鲨等合计；另可每人留 1 条尖吻鲨、1 条窄头双髻鲨）。
+    methods: 钓竿、手线。
+    other:
+      - 持联邦 HMS 许可的船即使在州水域钓鲨，也要守联邦规定（用天然饵钓鲨要用非偏、可锈蚀的圆钩），州规定更严时按州。
+      - 禁止割鳍弃身（finning）；鲨鱼上岸前头和鳍都要连在身上，不能去皮。休闲钓的鲨鱼不准卖。
+      - 公牛鲨会进入半咸水的湖和河口（庞恰特雷恩湖、Rigolets、各条通海水道都有记录），个体大、力气猛，常在浑水里靠近岸边和码头；在这些地方游泳、涉水、清洗鱼获时要小心。
+      - 沙洲鲨（sandbar shark）背鳍高大、两背鳍之间有隆脊，常被认成公牛鲨，休闲一律不能留；暗色真鲨（dusky）、灰鲭鲨（mako）等 20 多种是禁捕种。认不准就放生。
+      - 州卫生部门：孕妇、哺乳期、可能怀孕的女性和幼儿不要吃鲨鱼（汞含量高）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026 年新规：黑鳍鲨、公牛鲨不限尺寸和数量，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.357 鲨鱼和锯鳐
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.20（联邦鲨鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+      - title: eCFR 50 CFR 635.4（持 HMS 许可的船在州水域也受联邦规定约束）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-A/section-635.4
+      - title: eRegulations 路易斯安那：Fish Consumption Advisories
+        url: https://www.eregulations.com/louisiana/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。在联邦水域钓鲨鱼要有带鲨鱼附加项（shark endorsement）的联邦 HMS Angling 许可。
+    min_size: 得州 64 英寸（约 163 cm）总长（公牛鲨属于"其他可留鲨鱼"）；联邦水域 ≥54 英寸（约 137 cm）叉长。在联邦水域钓、带回得州的，总长 64 英寸和叉长 54 英寸两条都要满足。
+    bag_limit: 得州所有可留鲨鱼合计每人每日 1 条；联邦水域每船每趟只能留 1 条（和黑鳍鲨、飞旋鲨、虎鲨、锤头鲨等合计）。
+    methods: 竿钓（鲨鱼是游钓鱼）；在州水域钓鲨鱼必须用非偏、非不锈钢圆钩。
+    other:
+      - 64 英寸以下的公牛鲨在得州不能留，码头、海滩钓到的多数是小鱼，一律放生。沙洲鲨（背鳍特别高大、两背鳍之间有隆脊）常被认成公牛鲨，它是禁捕种，认不准就放。
+      - 公牛鲨能进入半咸水的海湾和河口，个体大、力气猛，夜里常靠近码头和冲浪带；在钓鲨的码头和海滩附近游泳、涉水要小心。
+      - 得州规定上岸前只能去掉鲨鱼头，鱼身（连尾巴）要完整、不能切片；在联邦水域按 HMS 休闲限额留的鲨鱼，上岸时头、尾和鳍都要连在身上（联邦更严，按联邦）。
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+      - DSHS 汞食用建议（所有鲨鱼）（全得州沿海）：成年人（过了孕龄）每月最多 2 餐（每餐 8 盎司），12 岁以下儿童和孕龄女性不要吃。
+    sources:
+      - title: TPWD 鲨鱼限额与识别
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shark-regulations/shark-limits
+      - title: TPWD 禁捕鲨鱼名单
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shark-regulations/prohibited-shark-species
+      - title: TPWD 一般钓鱼规定（游钓鱼名单、上岸前不准切鱼）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+      - title: 联邦法规 50 CFR 635.22（HMS 休闲限额：鲨鱼）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+      - title: 联邦法规 50 CFR 635.20（HMS 尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-635.20
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/351417931/medium.jpg
+  credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/351417931

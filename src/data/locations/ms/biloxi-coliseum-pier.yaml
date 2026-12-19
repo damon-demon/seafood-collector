@@ -48,6 +48,10 @@ species:
     activities:
       - tidepool
     note: 夏秋用蟹网；硬壳蟹 ≥5 英寸、不限数量，抱卵母蟹放回。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 码头上最常上钩的海鲶之一，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
 best_time: 4–11 月；涨潮时段、清晨和傍晚最好，夏夜开灯钓 white trout 和斑点海鳟。
 access: 坐标在码头中段。码头在 US-90（Beach Blvd）南侧、Mississippi Coast Coliseum 正对面，码头旁沙滩上有公共厕所；Biloxi 市港务处说所有码头 24 小时开放。
 mpa:

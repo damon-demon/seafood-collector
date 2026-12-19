@@ -54,6 +54,21 @@ species:
       - shore
       - boat
     note: 不限大小，每人每日 10 加仑，抱卵的蟹禁留。2027 年 1/5–14 Franklin 县到阿拉巴马州界禁用标准蟹笼（抄网、折叠笼仍可）。
+  - id: gulf-flounder
+    activities:
+      - shore
+      - boat
+    note: "湾内草滩边沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: bonnethead
+    activities:
+      - shore
+      - boat
+    note: "清澈浅湾里常见；不限尺寸，算在鲨鱼每人 1 条里；岸钓鲨鱼要 Shore-based Shark Fishing Permit。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+      - boat
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 海鳟、红鼓春秋最好（2 月海鳟禁留）；冬季羊头鲷；扇贝季视 FWC 公告（常规 8/16–9/24）。
 access: Port St. Joe 市区海边有 Frank Pate Park 和 Port St. Joe Marina；湾的西侧是 St. Joseph 半岛，经 Cape San Blas 可到半岛尖的 T.H. Stone Memorial St. Joseph Peninsula 州立公园（州立公园官网本次拒绝访问，开放和收费请自行查 floridastateparks.org）。这里属于东部时间。
 mpa:

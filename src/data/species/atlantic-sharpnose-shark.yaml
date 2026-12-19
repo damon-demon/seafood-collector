@@ -17,13 +17,8 @@ lookalikes:
     scientific: Rhizoprionodon porosus
     note: 外形几乎一样，主要分布在加勒比海和南美；第二背鳍起点在臀鳍基部后段上方。美国联邦和墨西哥湾各州（如得州）都把它列为禁捕种，在南佛州、墨西哥湾南部拿不准时就放生。
   - name: 黑鳍鲨（Blacktip Shark）
-    scientific: Carcharhinus limbatus
     note: 码头和海滩上另一种常见鲨鱼，体型更大（常见 4–5 英尺），胸鳍、背鳍、尾鳍下叶鳍尖有黑色斑，体侧有一条浅色带，身上没有小白点。多数州可留但尺寸要求高得多。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/247619680/medium.jpg
-      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/247619680
+    species: blacktip-shark
   - name: 飞旋鲨（Spinner Shark）
     scientific: Carcharhinus brevipinna
     note: 跟黑鳍鲨很像、吻更尖，臀鳍尖也是黑的（黑鳍鲨的臀鳍尖一般没有黑斑），上钩后常跃出水面旋转。体型比尖吻鲨大得多。
@@ -41,13 +36,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/55917704
   - name: 窄头双髻鲨（Bonnethead）
-    scientific: Sphyrna tiburo
     note: 码头上同样常见的小鲨鱼，头部是铲形（扁平的半圆形），一眼就能分开。很多州单独规定它的限额。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/30458297/medium.jpg
-      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
-      license: CC-BY-NC-SA
-      source_url: https://www.inaturalist.org/photos/30458297
+    species: bonnethead
   - name: 沙洲鲨（Sandbar Shark）
     scientific: Carcharhinus plumbeus
     note: 联邦和大多数沿海州的禁捕种。第一背鳍特别高大、位置靠前，两背鳍之间有隆脊，身上没有白点。小沙洲鲨常和尖吻鲨一起上钩，认不准时一律放生。
@@ -64,6 +54,8 @@ distribution:
   ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
   la: [ east, delta, central, atchafalaya, southwest, offshore ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
 how_to:
   methods: |
     码头和海滩：用鱼块（油鲱 menhaden、鲻鱼、鲭鱼块）或整条小鱼做饵，底钓或在冲浪带外抛远等鱼。夏天在码头尾端、海滩的沟槽（trough）和沙洲边最容易遇到，常常是钓别的鱼时顺带上钩。
@@ -159,6 +151,41 @@ regulations:
         url: https://www.ecfr.gov/current/title-50/section-635.20
       - title: TPWD/DSHS 鱼类食用建议和禁令
         url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）；在联邦水域（3 海里外）钓、留、上岸鲨鱼要联邦 HMS 许可并带 shark endorsement，州水域钓鲨鱼不需要。
+    min_size: 不限。
+    bag_limit: 每人每日 1 条（和窄头双髻鲨各算各的，也不占"每船每趟 1 条其他鲨鱼"的名额）。联邦水域同样每人每趟 1 条、不限尺寸。
+    methods: 只准用钓竿或手线；钓鲨鱼必须用不偏、非不锈钢圆钩（用假饵、飞蝇钓除外）。禁止用 gig 叉鲨鱼、禁止用刺网抓鲨鱼。
+    other:
+      - 鲨鱼上岸时鳍、头、尾都要自然连在身上。
+      - 加勒比尖吻鲨（Caribbean sharpnose）、沙洲鲨、暗色真鲨、沙虎鲨等 20 多种是禁捕种，钓到要马上放回，不要拉出水面；认不准就放。
+    sources:
+      - title: 南卡 2026–27 鲨鱼尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/sharks-size-catch-limits
+      - title: 南卡 2026–27 一般规定（HMS 许可、禁止叉鲨）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）；在联邦水域从船上钓鲨鱼要联邦 HMS 许可并带 shark endorsement。
+    min_size: 佐治亚州水域叉长 30 英寸（约 76 cm）；联邦水域不限尺寸。
+    bag_limit: 佐治亚把大西洋尖吻鲨、窄头双髻鲨、白斑角鲨（spiny dogfish）合为"小型鲨鱼组"（small shark composite），三种合计每人每日 1 条。联邦水域每人每趟 1 条大西洋尖吻鲨（另可 1 条窄头双髻鲨）。
+    methods: 只准用钩钓；钓鲨鱼必须用不偏、可锈蚀的非不锈钢圆钩（用假饵、飞蝇钓除外）。
+    other:
+      - 佐治亚 30 英寸叉长的门槛比多数尖吻鲨的个头都大，州水域钓到的大多不能留，要马上放回。在联邦水域按联邦规定留下的鱼带回佐治亚上岸时适用哪个尺寸未能核实，可问 CRD (912) 264-7218。
+      - 加勒比尖吻鲨（Caribbean sharpnose）、沙洲鲨、暗色真鲨、沙虎鲨等 20 多种是禁捕种，钓到要马上放回；认不准就放。
+      - 鲨鱼要带头带鳍上岸。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes（Small Shark Composite）
+        url: https://coastalgadnr.org/Limits
+      - title: 佐治亚 2026 钓鱼规定（eRegulations，鲨鱼钩具、带头带鳍上岸）
+        url: https://www.eregulations.com/georgia/fishing/recreational-fishing
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/161395/medium.jpg

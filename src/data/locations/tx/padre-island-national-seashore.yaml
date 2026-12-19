@@ -47,6 +47,22 @@ species:
     activities:
       - shore
     note: 夏秋沿海滩追饵鱼群。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季冲浪钓最常见的鲨鱼之一；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季浅水；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bull-shark
+    activities:
+      - shore
+    note: 夏季冲浪带远投鱼块会钓到大个体；得州要 ≥64 英寸总长才能留，多数放生；在水边处理大鲨鱼注意安全。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 常见，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在沙滩上。
 best_time: 春季（3–5 月）和秋季（9–11 月）冲浪钓最好，秋季大红鼓洄游时最热闹；夏季清晨浪平、"绿水到岸"时有马鲛、海鳟和鲨鱼；Laguna Madre 一侧春秋涉水钓海鳟和红鼓。
 access: 从 Corpus Christi 走 SPID 和 John F. Kennedy Memorial Causeway 上 Padre 岛，沿 Park Road 22 到公园入口（导航输入"Malaquite Visitor Center"，地址 20420 Park Road 22）。全年都要国家公园门票（可买 Padre Island 年票或美国国家公园通票），露营和船坡另收费。南边的 Little Shell、Big Shell 和更远的沙滩要四驱车。
 mpa:

@@ -55,6 +55,30 @@ species:
       - shore
       - boat
     note: 春夏河口、桥下有大海鲢。只许钓放，超过 40 英寸必须留在水里。
+  - id: blackfin-tuna
+    activities:
+      - boat
+    note: "湾流边缘和礁外，常在漂流钓时上钩；不限尺寸，每人 2 条或每船 10 条取多者。"
+  - id: swordfish
+    activities:
+      - boat
+    note: "迈阿密外海是白天深钓剑鱼的发源地，要专门的包船；≥47 英寸 LJFL、每人 1 条，要 HMS Angling Permit，上岸 24 小时内报 NOAA。"
+  - id: great-barracuda
+    activities:
+      - boat
+    note: "礁上和沉船常见；Miami-Dade 县叉长 15–36 英寸、每人 2 条、每船 6 条；大鱼有雪卡毒风险。"
+  - id: mutton-snapper
+    activities:
+      - boat
+    note: "礁线底钓和夜船偶尔上钩；≥18 英寸 TL、每人 5 条，计入笛鲷 10 条合计。"
+  - id: black-grouper
+    activities:
+      - boat
+    note: "礁线和沉船；≥24 英寸 TL，1/1–4/30 禁留，gag/黑石斑合计每人 1 条、每船 2 条。"
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: "冬末春初大群沿岸洄游；州水域不限尺寸，联邦水域 ≥54 英寸叉长；鲨鱼每人 1 条、每船 2 条。"
 best_time: 冬春（12–4 月）北风后王鲭、bonito 最好；春夏（4–8 月）鬼头刀；夜船全年钓笛鲷，夏季最好。湾流离岸只有几英里，风浪大时派对船可能取消。
 access: Haulover 公园在 Collins Ave（A1A）上、Bal Harbour 以北，码头地址 10800 Collins Ave, Miami Beach，公园内停车。船家写"每天 7:00–20:00 营业"；派对船最少 12 人才开船。岸钓按公园现场开放区域和告示。
 mpa:

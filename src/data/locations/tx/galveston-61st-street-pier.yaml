@@ -59,6 +59,18 @@ species:
     activities:
       - shore
     note: 夏季夜里多；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季夜里码头尾端；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 暖季到处都是，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在码头上。
 best_time: 4–11 月最好：春季黑鼓和羊头鲷，夏季西班牙马鲛、鲨鱼和夜钓斑点海鳟，秋季大红鼓和比目鱼。冬季（12–2 月）开放时间看天气。
 access: 地址 6101 Seawall Blvd, Galveston，Seawall 路边停车。买当日腕带（从早 6 点到次日早 6 点有效），可租整套竿具、买活饵；电话 409-744-8365。每人最多 2 根竿、竿长不超过 10 英尺。
 mpa:

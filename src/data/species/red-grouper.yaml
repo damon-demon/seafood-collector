@@ -104,7 +104,7 @@ regulations:
         note: 每年 1/1–4/30 禁捕（68B-14.0039，同时禁的还有黑石斑、scamp、红棘鲈等多种浅水石斑）；礁岛群墨西哥湾一侧也按这条。Biscayne 国家公园另有规定。
     methods: 钓竿、手线和鱼枪（按佛州鱼枪限制）；禁止使用循环呼吸器打鱼。
     other:
-      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩。
+      - 礁鱼装备规定：脱钩器；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩；下沉放流器：在佛州州水域（墨西哥湾离岸 9 海里、大西洋 3 海里以内），FWC 规定船上必须有绑好、随时可用的 descending device 或放气针，放有气压伤（胃翻出、鼓眼）的鱼时必须用上；大西洋联邦水域也必须带 descending device（50 CFR 622.188，放气针不能代替）；墨西哥湾联邦水域原来的联邦要求（DESCEND Act）已于 2026-01-14 到期、暂不强制，NOAA 正在走程序恢复，出海照样带上最稳妥。
       - 上岸时鱼头和鳍要保持完整。
       - 拿骚石斑禁捕；巨石斑没有抽签许可不能留。
     sources:
@@ -116,6 +116,14 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
       - title: FWC State Reef Fish Survey
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: F.A.C. 68B-14.005（州水域礁鱼装备：descending device 或放气针，2023-04-01 起）
+        url: https://www.flrules.org/gateway/ruleNo.asp?id=68B-14.005
+      - title: eCFR 50 CFR 622.188（南大西洋 snapper-grouper 必备装备：descending device）
+        url: https://www.ecfr.gov/current/title-50/section-622.188
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备；(c) DESCEND Act 条款有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（墨西哥湾 DESCEND 要求已到期、恢复中）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
   al:
     status: open
@@ -123,7 +131,7 @@ regulations:
     license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。
     min_size: ≥20 英寸（约 51 cm）总长（州、联邦一样）。
     bag_limit: 每人每日 2 条，算在石斑合计 4 条里（其中 gag 也不超过 2 条）；在联邦水域，出租船的船长和船员不能留石斑。
-    methods: 用天然饵钓礁鱼要用非偏口、非不锈钢圆钩；联邦水域要带下沉放流器。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩（州法规 r. 220-3-.30 和联邦都要求；钓鲨鱼才要求非偏口）；在联邦水域钓礁鱼船上要带去钩器（dehooking device）。联邦 DESCEND Act 要求的下沉放流器（descending device）/放气针已于 2026-01-14 到期，目前联邦水域不强制（NOAA 正在走恢复程序），亚拉巴马州水域也没有这项要求；放生深水鱼仍强烈建议用下沉器。
     other:
       - 亚拉巴马近岸红石斑不多，多在 Orange Beach 和 Dauphin 岛以南较深的礁区、平台和更东边的佛罗里达海域。
     sources:
@@ -135,13 +143,19 @@ regulations:
         url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
       - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼联邦尺寸）
         url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.37
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag, Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备渔具；下沉器条款标注有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（2026-07-30）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
   ms:
     status: open
     license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有还要免费的 MS-ROLP（每年领，持终身执照的也要；出租船船长的 ROLP 涵盖付费乘客）。
     min_size: ≥20 英寸总长（州和联邦相同）。
     bag_limit: 州规定算在石斑合计每人每日 4 条以内；联邦水域每人每日最多 2 条红石斑（也在 4 条以内）。在联邦水域，出租船的船长和船员不能留。
-    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；在联邦水域钓礁鱼船上要带去钩器（dehooking device）。联邦 DESCEND Act 要求的下沉放流器（descending device）/放气针已于 2026-01-14 到期，目前联邦水域不强制（NOAA 正在走恢复程序），密西西比州法规也没有这项要求；放生深水鱼仍强烈建议用下沉器把鱼送回水底。
     other:
       - 全年开放。
       - 联邦 Amendment 62（2026-10-02 生效）取消了 20 英寻以外 2/1–3/31 的浅水石斑休闲关闭。
@@ -152,6 +166,10 @@ regulations:
         url: https://dmr.ms.gov/recreational-catch-limits/
       - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼限额）
         url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备渔具；下沉器条款标注有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.30
+      - title: NOAA Fisheries：Continuation of Management Measures to Reduce Reef Fish Release Mortality（2026-07-30）
+        url: https://www.fisheries.noaa.gov/action/continuation-management-measures-reduce-reef-fish-release-mortality
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/576163294/medium.jpg

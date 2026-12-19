@@ -56,6 +56,14 @@ species:
       - shore
       - boat
     note: 14–27 英寸、每日 5 条。
+  - id: bonnethead
+    activities:
+      - boat
+    note: 夏季湾里的浅滩和潮沟口；不限尺寸、每人每日 1 条。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 夏季湾口用鱼块底钓；不限尺寸、每人每日 1 条。
 best_time: 采牡蛎 10 月到次年 5 月中（大退潮日）；钓鱼 3–5 月和 9–11 月最好；诱饵捕虾 9 月中到 11 月初。
 access: 从 Charleston 走 US-17 往北到 Awendaw，按 Cape Romain 国家野生动物保护区和 Bulls Island 指示牌转进 Bulls Island Rd 到尽头就是 Garris Landing。保护区陆地只在白天开放。大部分贝类区要坐船或划船才能到；去 Bulls 岛的渡轮由保护区特许的船家运营，班次以保护区官网为准。
 mpa:

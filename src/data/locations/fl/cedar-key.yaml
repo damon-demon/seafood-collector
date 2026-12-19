@@ -66,6 +66,24 @@ species:
       - dive
       - boat
     note: 属 Levy–Citrus–Hernando 扇贝区，每年 7/1–9/24；每人 2 加仑带壳或 1 品脱去壳，每船 10 加仑带壳或半加仑去壳。
+  - id: gulf-flounder
+    activities:
+      - shore
+      - boat
+    note: "码头桩和牡蛎礁边沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: bonnethead
+    activities:
+      - boat
+    note: "浅草滩很多；不限尺寸，算在鲨鱼每人 1 条里。"
+  - id: blacktip-shark
+    activities:
+      - boat
+    note: "夏季浅湾；州水域不限尺寸，鲨鱼每人 1 条、每船 2 条。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+      - boat
+    note: "码头上最常见的杂鱼之一；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 春秋（3–5 月、9–11 月）海鳟、红鼓最好；冬季羊头鲷；夏季大海鲢、扇贝季。
 access: 走 FL-24 一直开到底就是 Cedar Key；Big Dock 在 Dock Street，City Park 和小沙滩旁边。市里的 marina 有下水坡道。去保护区小岛要自己有船、租船或坐向导船。镇外 No. 4 Bridge 钓鱼桥风暴后损坏，县里 2026 年仍在规划重建，没有确认重开。
 mpa:

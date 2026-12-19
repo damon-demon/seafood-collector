@@ -35,6 +35,12 @@ species:
   - id: tarpon
     activities: [ shore ]
     note: 夏季，一般钓了放；要留必须 ≥60 英寸并事先买大海鲢标签。
+  - id: hardhead-catfish
+    activities: [ shore ]
+    note: 岸边和码头最常上钩的海鲶，鳍棘有毒，摘钩用钳子；不限尺寸和数量。
+  - id: gulf-flounder
+    activities: [ shore ]
+    note: 防波堤边沙底和海峡口，和南方牙鲆合用一套规定（≥14 英寸、合计每人 5 条、11 月禁捕）。
 best_time: 冬末春初钓羊头鲷；4–10 月涨潮初期钓西班牙马鲛、灰笛鲷；秋季红鼓。
 access: Gulf State Park 的 Alabama Point East 海滩入口在 28100 Perdido Beach Blvd（Perdido Pass 桥边），停车用二维码或自助缴费机付费（Gulf State Park 各海滩入口和码头通用），禁止过夜停车。从停车场沿木栈道和海堤走到防波堤。
 mpa:

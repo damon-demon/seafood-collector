@@ -43,6 +43,12 @@ species:
   - id: spotted-seatrout
     activities: [ boat ]
     note: 沼泽、障壁岛。
+  - id: blackfin-tuna
+    activities: [ boat ]
+    note: 深水平台周围常见，常和黄鳍一起钓到；州和联邦都不限尺寸数量，自己出海留鱼要 ROLP。
+  - id: swordfish
+    activities: [ boat ]
+    note: 离港几十英里外的大陆坡，白天深投；≥47 英寸下颌叉长，私人船每人 1 条、每船每趟最多 4 条，上岸 24 小时内向 NOAA 报告。
 best_time: 夏季（5–9 月）海况最好、平台鱼最多；金枪鱼和刺鲅秋冬也有。冬季冷锋过后风浪大。
 access: 沿 LA-1 到 Fourchon。Moran's Marina & Motel（27900 Highway 1, Fourchon，985-396-2727）有码头、汽车旅馆、熟食店和酒吧餐厅。
 mpa:

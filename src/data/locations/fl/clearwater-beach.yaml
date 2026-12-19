@@ -54,6 +54,18 @@ species:
     activities:
       - shore
     note: 海滩冲浪区，用沙蟹（sand flea）。≥11 英寸 FL、每人 6 条。
+  - id: lane-snapper
+    activities:
+      - boat
+    note: "近岸礁和硬底；州水域 ≥10 英寸 TL、每人 20 条，联邦水域 ≥8 英寸、计入礁鱼 20 条合计。"
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "码头和沙洲边；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "常见杂鱼；每人 2 条或 100 磅；鳍棘有毒。"
 best_time: 派对船全年出航（12 月目前只在周四到周日）；春季（3–5 月）和秋季（9–11 月）岸边鱼最多，冬季羊头鲷最好。
 access: 派对船在 Clearwater Municipal Marina（25 Causeway Blvd, Clearwater, FL 33767），过 Memorial Causeway 就到海滩入口；码头停车在自助缴费机付费，船家提醒码头施工期间 11 点、17 点前后堵车，要提前到。Pier 60 在海滩中段，码头往南走几分钟。
 mpa:

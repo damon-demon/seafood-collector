@@ -47,6 +47,14 @@ species:
     activities:
       - shore
     note: 坦帕湾区只在 3/1–4/30、9/1–11/30 可留，28–33 英寸、每日 1 条，需 snook permit。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: "底钓最常见的杂鱼之一；每人 2 条或 100 磅；鳍棘有毒，用钳子摘钩。"
+  - id: gulf-flounder
+    activities:
+      - shore
+    note: "桥墩边沙底；≥14 英寸 TL、牙鲆合计每人 5 条，10/15–11/30 禁捕。"
 best_time: 春季（3–5 月）和秋季（9–11 月）鲭鱼过境最热闹；6–9 月灰笛鲷；12–3 月羊头鲷、黑鼓。
 access: 两个码头都从 I-275 进入：北码头在 Skyway 大桥北端（Pinellas 县、St. Petersburg 一侧），南码头在南端（Manatee 县一侧）。开放时间、门票和停车本次未能从州立公园官网核实，以现场和 floridastateparks.org 为准。
 mpa:

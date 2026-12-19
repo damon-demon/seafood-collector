@@ -47,6 +47,22 @@ species:
     activities:
       - shore
     note: 不限数量。
+  - id: blacktip-shark
+    activities:
+      - shore
+    note: 夏季夜里冲浪钓；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bonnethead
+    activities:
+      - shore
+    note: 夏季浅水；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+  - id: bull-shark
+    activities:
+      - shore
+    note: 夏季夜里冲浪带偶有大个体；得州要 ≥64 英寸总长才能留，小的一律放生。
+  - id: hardhead-catfish
+    activities:
+      - shore
+    note: 常见，不限尺寸数量；硬棘有毒，用钳子摘钩，别扔在沙滩上。
 best_time: 春季（3–5 月）和秋季（9–11 月）冲浪钓最好，夏季清晨浪平、水清的日子（"绿水到岸"）能钓到马鲛和海鳟；冬季北风天后钓王鱼和黑鼓。
 access: 地址 9394 SH 361, Corpus Christi（在 Port Aransas 和 Corpus Christi 的 Padre 岛之间）。收门票（成人按天，12 岁以下免），可以在海滩上扎帐篷露营；公园商店卖少量用品，可免费借沙滩轮椅。营地要预订。
 mpa:

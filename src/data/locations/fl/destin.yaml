@@ -47,6 +47,18 @@ species:
     activities:
       - boat
     note: 州水域 ≥10 英寸 TL、每人 5 条（联邦水域 12 英寸、10 条）。
+  - id: blackfin-tuna
+    activities:
+      - boat
+    note: "离岸深水和石油平台，包船拖钓或铁板；不限尺寸，每人 2 条或每船 10 条取多者。"
+  - id: swordfish
+    activities:
+      - boat
+    note: "DeSoto Canyon 一带深水，夜钓或白天深钓的专门包船；≥47 英寸 LJFL、每人 1 条，要 HMS Angling Permit，上岸 24 小时内报 NOAA。"
+  - id: lane-snapper
+    activities:
+      - boat
+    note: "近岸礁和人工鱼礁常见；墨西哥湾州水域 ≥10 英寸 TL、每人 20 条，联邦水域 ≥8 英寸。"
 best_time: 派对船全年出航，冬季航次少、只看天气；春夏航次最多，长航次（10–18 小时）只在旺季开。红鲷能不能留看季节（问船家）。
 access: 船从 Destin Harbor 的 Destin Fishing Fleet Marina（210 Harbor Blvd, Destin）出发，在 HarborWalk Village 一带；停车和上船说明在确认邮件里。
 mpa:
