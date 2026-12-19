@@ -24,7 +24,7 @@ species:
     activities: [ shore, boat ]
   - id: dungeness-crab
     activities: [ boat ]
-    note: Tomales 湾不属于旧金山湾禁捕范围；2026–27 季蟹笼暂时禁用，可用 hoop net。
+    note: Tomales 湾不属于旧金山湾禁捕范围；2026–27 季蟹笼暂禁到 2027-01-02 上午 8:01，可用 hoop net。
   - id: ghost-shrimp
     activities: [ tidepool ]
     note: Lawson's 这一侧（东岸）湾口泥滩有，退潮用吸泥枪抽，主要当饵；每日 50 只（与 blue mud shrimp 合计）。坐船去对岸 Tomales Point 一侧的泥滩属 Point Reyes 国家海岸，国家公园范围内禁止挖饵（私人土地除外）。

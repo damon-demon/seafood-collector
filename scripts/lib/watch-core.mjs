@@ -2,7 +2,15 @@
 
 const DROP = /<(script|style|noscript|svg|head|template)\b[^>]*>[\s\S]*?<\/\1>/gi;
 const BREAK = /<br\s*\/?>|<\/(p|div|li|h[1-6]|tr|td|th|section|article|ul|ol|table|dd|dt|header|footer|nav|main|aside)>/gi;
-const NAMED = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
+// 常见命名实体（官方页面里经度纬度、引号、破折号都用实体写）；先按原大小写查（&prime; ≠ &Prime;），再按小写查
+const NAMED = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ',
+  deg: '°', prime: '′', Prime: '″', ordm: 'º', ordf: 'ª', sect: '§', para: '¶', copy: '©', reg: '®', trade: '™',
+  lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', sbquo: '‚', bdquo: '„', laquo: '«', raquo: '»',
+  ndash: '–', mdash: '—', hellip: '…', middot: '·', bull: '•', times: '×', divide: '÷', plusmn: '±',
+  frac12: '½', frac14: '¼', frac34: '¾', cent: '¢', pound: '£', euro: '€',
+  aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', uuml: 'ü',
+};
 const ZERO_WIDTH = /[\u200b-\u200d\ufeff]/g;
 const VOLATILE = [/^page last updated/i, /^last updated/i, /^back to top$/i, /^-->$/];
 
@@ -12,7 +20,7 @@ export function decodeEntities(s) {
       const n = e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
       return Number.isFinite(n) ? String.fromCodePoint(n) : m;
     }
-    return NAMED[e.toLowerCase()] ?? m;
+    return NAMED[e] ?? NAMED[e.toLowerCase()] ?? m;
   });
 }
 

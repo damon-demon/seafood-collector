@@ -37,7 +37,7 @@ species:
     activities: [ boat ]
   - id: dungeness-crab
     activities: [ boat ]
-    note: 出租船 Crab & Cod 组合；Point Conception 以北休闲蟹笼至少禁用到 2027-01-01。
+    note: 出租船 Crab & Cod 组合；Point Conception 以北休闲蟹笼禁用到 2027-01-02 上午 8:01，之后解除。
   - id: pacific-bonito
     activities: [ boat ]
     note: 暖水年份夏秋。
@@ -83,7 +83,7 @@ operators:
         name: 8 hour Crab & Cod
         duration: 约 8 小时
         targets: [ rock-crab, dungeness-crab, vermilion-rockfish, lingcod ]
-        note: 官网价目表列有此组合，但 2026-12 时刻表上没有排班；开航日期以电话确认。Point Conception 以北休闲蟹笼至少禁用到 2027-01-01。
+        note: 官网价目表列有此组合，但 2026-12 时刻表上没有排班；开航日期以电话确认。Point Conception 以北休闲蟹笼禁用到 2027-01-02 上午 8:01，之后解除。
     note: 官网写"4 月 1 日开季"——中部管理区石斑船钓 1/1–3/31 关闭，冬季（12–3 月）主做观鲸。开船前 1 小时报到；船票须 100% 预付，船上只收现金。
 sources:
   - title: Port San Luis Harbor District

@@ -13,6 +13,11 @@ describe('htmlToLines', () => {
     expect(lines).toContain('Item A');
     expect(lines.join(' ')).not.toContain('var a');
   });
+
+  it('解码经纬度、引号、破折号等命名实体（CDFW 页面常用）', () => {
+    const lines = htmlToLines('<p>40&deg; 10&rsquo; N. &ndash; 34&deg;27&prime; &ldquo;hoop&rdquo; 5&Prime; &bogus;</p>');
+    expect(lines).toEqual(['40° 10’ N. – 34°27′ “hoop” 5″ &bogus;']);
+  });
 });
 
 describe('extract', () => {

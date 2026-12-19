@@ -10,7 +10,7 @@ summary: 湾区北边最全能的海港：出租船跑石斑/Lingcod、蟹组合
 species:
   - id: dungeness-crab
     activities: [ boat, shore ]
-    note: 2026–27 季 11 月 7 日开放，蟹笼暂时禁用，可用 hoop net 和蟹套（snare）；Spud Point 码头上捞蟹很热门。
+    note: 2026–27 季 11 月 7 日开放，蟹笼暂禁到 2027-01-02 上午 8:01，可用 hoop net 和蟹套（snare）；Spud Point 码头上捞蟹很热门。
   - id: rock-crab
     activities: [ shore, boat ]
   - id: black-rockfish
@@ -75,7 +75,7 @@ operators:
         name: Dungeness Crab and Rockcod/Lingcod Combo
         targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
         season: 11 月开季–12 月 31 日
-        note: 2026–27 季休闲蟹笼至少禁用到 2027-01-01，用 hoop net 等合规工具。
+        note: 2026–27 季休闲蟹笼禁用到 2027-01-02 上午 8:01，之后解除，用 hoop net 等合规工具。
       - type: specialty
         name: Salmon, Rockcod, Lingcod Combo
         targets: [ chinook-salmon, black-rockfish, lingcod ]

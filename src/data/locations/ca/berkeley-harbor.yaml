@@ -65,7 +65,7 @@ operators:
         name: Crab Combo
         targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
         season: 11 月第一个周六–12 月底
-        note: 外海钓石斑 + 收蟹网；2026–27 季休闲蟹笼至少禁用到 2027-01-01。
+        note: 外海钓石斑 + 收蟹网；2026–27 季休闲蟹笼禁用到 2027-01-02 上午 8:01，之后解除。
       - type: half-day
         name: Crab Only
         targets: [ dungeness-crab ]

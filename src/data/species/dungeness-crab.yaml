@@ -40,8 +40,8 @@ regulations:
   ca:
     status: restricted
     status_note: |
-      2026-27 季已于 2026-11-07 开季，但目前有两项限制（截至 2026-12-14）：
-      ① 鲸鱼缠绕风险：俄勒冈州界至 Point Conception（Fishing Zones 1–5）禁止使用休闲蟹笼，至少到 2027-01-01；hoop net、蟹套索（crab loop trap）和徒手不受影响。CDFW 预计 12 月 18 日前后再做风险评估，决定是否解除。
+      2026-27 季已于 2026-11-07 开季，但目前有两项限制（截至 2026-12-19）：
+      ① 鲸鱼缠绕风险：俄勒冈州界至 Point Conception（Fishing Zones 1–5）禁止使用休闲蟹笼；CDFW 12/18 风险评估后宣布 2027-01-02 上午 8:01 起 Zones 1–5 全部解除。在那之前 hoop net、蟹套索（crab loop trap）和徒手不受影响。
       ② 软骨藻酸：Reading Rock 州立海洋保护区南界（41°17.6′N）至 Cape Mendocino（40°10′N，Humboldt 县）仍延迟开季，禁止捕捞和持有珍宝蟹，直到 OEHHA 与 CDPH 认定风险解除；Cape Mendocino 至 Ten Mile SMR 一段已于 2026-12-14 开放。
     license: 16 岁以上需要加州钓鱼执照（公共码头免执照）。用蟹笼（crab trap）的人——包括 16 岁以下、免费钓鱼日、在岸上或码头放笼——都必须持有 Recreational Crab Trap Validation（2026 年 $2.98，自购买起 365 天有效）；只用 hoop net、蟹套索或徒手不需要。CPFV 乘客不需要个人 validation，由船方持 CPFV Crab Trap Validation。
     min_size: 5¾ 英寸（约 14.6 cm）背甲宽：在侧刺（lateral spines）正前方，从壳边到壳边量最短距离，侧刺不算。
@@ -51,12 +51,12 @@ regulations:
         area: Del Norte、Humboldt、Mendocino 三县海域（法规以 Mendocino/Sonoma 县界划分，县界在 Point Arena 以南的 Gualala River，所以 Point Arena 至 Gualala 这一段也按 7 月 30 日结束）
         open:
           - { from: "11-07", to: "07-30" }
-        note: 2026-27 季为 2026-11-07 至 2027-07-30。规则：11 月第一个周六开季，至 7 月 30 日结束。本季 41°17.6′N 至 39°33.3′N 之间因软骨藻酸延迟开季、目前禁捕；整段蟹笼至少禁用到 2027-01-01。
+        note: 2026-27 季为 2026-11-07 至 2027-07-30。规则：11 月第一个周六开季，至 7 月 30 日结束。本季 41°17.6′N 至 39°33.3′N 之间因软骨藻酸延迟开季、目前禁捕；整段蟹笼禁用到 2027-01-02 上午 8:01，之后解除。
       - zones: [ san-francisco, central, southern ]
         area: Sonoma 县及以南所有县
         open:
           - { from: "11-07", to: "06-30" }
-        note: 2026-27 季为 2026-11-07 至 2027-06-30。规则：11 月第一个周六开季，至 6 月 30 日结束。旧金山湾内全年禁捕（见下一条）。Point Conception 以北蟹笼至少禁用到 2027-01-01。
+        note: 2026-27 季为 2026-11-07 至 2027-06-30。规则：11 月第一个周六开季，至 6 月 30 日结束。旧金山湾内全年禁捕（见下一条）。Point Conception 以北蟹笼禁用到 2027-01-02 上午 8:01，之后解除。
       - zones: [ san-francisco ]
         waters: [ sf-bay ]
         area: 旧金山湾及 San Pablo 湾（Golden Gate Bridge 至 Carquinez Bridge 之间，含所有潮汐支湾、沼泽和河口）
@@ -89,7 +89,7 @@ regulations:
         url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
       - title: CDFW 钓鱼执照与费用（Crab Trap Validation）
         url: https://wildlife.ca.gov/Licensing/Fishing
-    verified: 2026-12-14
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/446850127/medium.jpg
   credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel

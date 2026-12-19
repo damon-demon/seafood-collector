@@ -19,7 +19,7 @@ species:
     activities: [ boat ]
   - id: dungeness-crab
     activities: [ boat, shore ]
-    note: 出租船 crab combo，或在港内钓鱼码头用 hoop net。2026–27 季蟹笼暂时禁用。
+    note: 出租船 crab combo，或在港内钓鱼码头用 hoop net。2026–27 季蟹笼暂禁到 2027-01-02 上午 8:01。
   - id: rock-crab
     activities: [ shore, boat ]
   - id: chinook-salmon
@@ -73,7 +73,7 @@ operators:
         duration: 约 8.5 小时
         targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
         season: 11 月开季–12 月 31 日
-        note: 2026–27 季休闲蟹笼至少禁用到 2027-01-01，用 hoop net 等合规工具；另有只捕蟹的 Dungeness Crab 船次。
+        note: 2026–27 季休闲蟹笼禁用到 2027-01-02 上午 8:01，之后解除，用 hoop net 等合规工具；另有只捕蟹的 Dungeness Crab 船次。
       - type: full-day
         name: Salmon
         depart: "06:00"

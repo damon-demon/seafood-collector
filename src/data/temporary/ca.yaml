@@ -7,11 +7,14 @@ rules:
     species: [dungeness-crab, rock-crab]
     effect: restricted
     from: 2026-10-30
+    to: 2027-01-02
     zones: [northern, mendocino, san-francisco, central]
     activities: [boat, shore]
     area: Fishing Zones 1–5：加州/俄勒冈州界至 Point Conception（北纬 34°27′），船上、码头、岸上放笼都包括
-    note: CDFW 局长 2026-10-30 声明：Fishing Zones 1–5 内任何休闲渔业都暂停投放和使用蟹笼（crab trap），所以石蟹等其他螃蟹也不能用蟹笼抓。声明写"直到另行修改"，Whale Safe Fisheries 页写至少持续到 2027-01-01。hoop net、crab snare（loop trap）、徒手、潜水徒手抓不受影响，hoop net 至少每 2 小时要起网检查一次。下一次鲸鱼缠绕风险评估：声明写"12 月 17 日或之前"，Whale Safe Fisheries 页写"12 月 18 日前后"，结果会决定新年前后是否解除，出发前先查 Whale Safe Fisheries 页。
+    note: CDFW 局长 2026-10-30 声明：Fishing Zones 1–5 内任何休闲渔业都暂停投放和使用蟹笼（crab trap），所以石蟹等其他螃蟹也不能用蟹笼抓。12/18 鲸鱼缠绕风险评估后，CDFW 宣布 2027-01-02 上午 8:01 起 Zones 1–5 全部解除；1/2 当天 8:01 之前仍然禁用。在那之前 hoop net、crab snare（loop trap）、徒手、潜水徒手抓不受影响，hoop net 至少每 2 小时要起网检查一次。
     sources:
+      - title: CDFW 2026-12-18 新闻：休闲蟹笼限制 1/2 解除，中部商业珍宝蟹 1/5 开季
+        url: https://wildlife.ca.gov/News/Archive/recreational-crab-trap-restrictions-lifting-jan-2-commercial-dungeness-crab-fishery-to-open-jan-5-in-a-portion-of-central-california
       - title: CDFW 局长声明 2026-10-30：商业珍宝蟹推迟开季及 Fishing Zones 1–5 休闲蟹笼暂禁
         url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247860&inline"
       - title: CDFW 2026-10-30 新闻：休闲珍宝蟹 11/7 在多数地区开季，蟹笼受限
@@ -20,7 +23,7 @@ rules:
         url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
       - title: CDFW 年内法规变更（In-Season Ocean Fishing Regulation Changes）
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
-    verified: 2026-12-14
+    verified: 2026-12-19
 
   - id: dungeness-domoic-delay-humboldt-2026
     title: Humboldt 县部分海域珍宝蟹推迟开季（软骨藻酸）

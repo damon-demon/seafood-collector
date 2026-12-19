@@ -6,7 +6,7 @@ name_en: Noyo Harbor, Fort Bragg
 kind: harbor
 activities: [ boat, shore ]
 coords: { lat: 39.4238, lng: -123.803 }
-summary: 门多西诺县最主要的出海港，出租船跑石斑/Lingcod、珍宝蟹组合和季节性三文鱼、长鳍金枪鱼；2026–27 季珍宝蟹已可捕（蟹笼暂时禁用）。
+summary: 门多西诺县最主要的出海港，出租船跑石斑/Lingcod、珍宝蟹组合和季节性三文鱼、长鳍金枪鱼；2026–27 季珍宝蟹已可捕（蟹笼暂禁到 2027-01-02 上午 8:01）。
 species:
   - id: black-rockfish
     activities: [ boat ]
@@ -27,7 +27,7 @@ species:
     note: 岸钓在 Noyo 河口防波堤和附近礁石。
   - id: dungeness-crab
     activities: [ boat ]
-    note: Fort Bragg（约 39°25′N）2026–27 季已开放；蟹笼至少禁用到 2027-01-01，只能 hoop net / loop trap。北边 Ten Mile SMR 到 Cape Mendocino 一段已于 2026-12-14 解除软骨藻酸暂缓，但 Cape Mendocino（40°10′N）以北仍关闭。
+    note: Fort Bragg（约 39°25′N）2026–27 季已开放；蟹笼禁用到 2027-01-02 上午 8:01，之后解除，只能 hoop net / loop trap。北边 Ten Mile SMR 到 Cape Mendocino 一段已于 2026-12-14 解除软骨藻酸暂缓，但 Cape Mendocino（40°10′N）以北仍关闭。
   - id: chinook-salmon
     activities: [ boat ]
     note: 2026 季（Fort Bragg 一带 6/13–7/19）已结束；2027 季要等 PFMC 春季会议决定。
@@ -63,7 +63,7 @@ operators:
         duration: 约 4–5 小时
         targets: [ dungeness-crab ]
         season: 蟹季内（11 月起）
-        note: 蟹笼至少禁用到 2027-01-01，期间用 hoop net 等合规工具。
+        note: 蟹笼禁用到 2027-01-02 上午 8:01，之后解除，期间用 hoop net 等合规工具。
       - type: specialty
         name: Rock Cod / Crab Combo
         duration: 约 7 小时

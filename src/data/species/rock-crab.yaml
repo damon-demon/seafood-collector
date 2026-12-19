@@ -28,7 +28,7 @@ habitat: 从潮间带礁石缝、海湾码头桩脚到 100 多米深的礁石和
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
-  methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（目前蟹笼暂禁，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：只能徒手。
+  methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（蟹笼暂禁到 2027-01-02 上午 8:01，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：只能徒手。
   gear: hoop net 和绳子（码头最多 2 个）、诱饵袋、石蟹量规（4 英寸）、厚手套、冰箱；船上放网需标有 GO ID 的浮标。
   best_time: 全年开放，夜间和涨潮时进食更积极；冬季常与珍宝蟹同时抓（限额分开算）。
   tips: 抓住蟹的后背或从后方压住，避开大钳——石蟹钳力很大，能夹伤手指。量好尺寸再放进桶，不够 4 英寸的立刻放回水里。
@@ -45,11 +45,11 @@ safety:
 regulations:
   ca:
     status: restricted
-    status_note: 季节全年开放；但自 2026-10-30 起 CDFW 局长声明暂时禁止在 Fishing Zones 1–5（加俄州界至 Point Conception）的任何休闲渔业中使用蟹笼（crab trap），至少到 2027-01-01，之后视鲸鱼缠绕风险评估再定（下次评估约在 12 月中旬）。hoop net、crab snare/loop trap、徒手、钓线不受影响。
+    status_note: 季节全年开放；但自 2026-10-30 起 CDFW 局长声明暂时禁止在 Fishing Zones 1–5（加俄州界至 Point Conception）的任何休闲渔业中使用蟹笼（crab trap）；CDFW 12/18 风险评估后宣布 2027-01-02 上午 8:01 起解除。hoop net、crab snare/loop trap、徒手、钓线不受影响。
     license: 16 岁及以上需加州钓鱼执照；在公共码头（public pier）上抓不需要执照。用蟹笼必须另有 Recreational Crab Trap Validation；用 hoop net、loop trap/snare 或徒手不需要 validation。
     min_size: 4 英寸（约 10.2 cm）背甲宽：在背甲最宽处，量壳边到壳边穿过身体的最短直线距离。Humboldt Bay（Fish and Game Districts 8、9）内无尺寸限制。
     bag_limit: 每人每日 35 只，黄石蟹、红石蟹、棕石蟹、slender crab 等除珍宝蟹外的 Cancer 属螃蟹合计；与珍宝蟹的 10 只限额分开计算，同一天可各抓各的限额
-    methods: 可徒手、钓线、hoop net（每 2 小时内至少起网检查一次；Point Arguello 以南每人最多 5 个、两人以上同船最多 10 个，以北不限；公共码头每人最多 2 个）、crab loop trap（最多 6 个圈，只能在 Point Arguello 以北用）。蟹笼只能在 Point Arguello 以北用，每人最多 10 个，至少每 9 天收一次，不得遗弃，珍宝蟹开季前 7 天内不得放笼——且目前 Zones 1–5 暂禁蟹笼（见上）。潜水（浮潜或水肺）只能徒手，潜水时不能携带带钩工具；Yankee Point 以北也允许用水肺抓 Cancer 属螃蟹。
+    methods: 可徒手、钓线、hoop net（每 2 小时内至少起网检查一次；Point Arguello 以南每人最多 5 个、两人以上同船最多 10 个，以北不限；公共码头每人最多 2 个）、crab loop trap（最多 6 个圈，只能在 Point Arguello 以北用）。蟹笼只能在 Point Arguello 以北用，每人最多 10 个，至少每 9 天收一次，不得遗弃，珍宝蟹开季前 7 天内不得放笼——且 Zones 1–5 蟹笼暂禁到 2027-01-02 上午 8:01（见上）。潜水（浮潜或水肺）只能徒手，潜水时不能携带带钩工具；Yankee Point 以北也允许用水肺抓 Cancer 属螃蟹。
     other:
       - 所有 Cancer 属螃蟹可以拉到水面量尺寸，但不够尺寸的不能放进任何容器或留在身边，必须立即放回水里；抓蟹时必须随身带量具。
       - 从船上或岸外放的 hoop net 要有标 GO ID 的主浮标；2026-01-01 起 Point Arguello 以北 hoop net 主浮标不超过 6×14 英寸，可加一个标 H 的橙色副浮标。从岸上或与岸相连的人工建筑（码头）放的不需要浮标。
@@ -81,7 +81,7 @@ regulations:
         url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
       - title: CDPH 2025-12-12 通告：不要食用北加石蟹内脏
         url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-030.aspx
-    verified: 2026-12-11
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/100280808/medium.jpeg
   credit: (c) Sara Thiebaud, some rights reserved (CC BY-NC), uploaded by Sara Thiebaud
