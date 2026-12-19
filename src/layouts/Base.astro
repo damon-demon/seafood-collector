@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import { href, getStates } from '../lib/data';
 import { US, alternates, type PageRef } from '../lib/views';
+import { COAST_LABEL } from '../lib/labels';
+import { COASTS } from '../lib/schema';
 
 interface Props {
   title: string;
@@ -19,7 +21,6 @@ const states = await getStates();
 const current = states.find((s) => s.id === view);
 const viewName = (v: string) => (v === US ? '全美' : (states.find((s) => s.id === v)?.name_zh ?? v));
 const alt = alternates(page, states.map((s) => s.id));
-const views = [US, ...states.map((s) => s.id)];
 
 const tabs = [
   { key: 'species', label: '物种', path: '' },
@@ -29,8 +30,6 @@ const tabs = [
   { key: 'dive', label: '潜水', path: 'dive/' },
   { key: 'map', label: '地图', path: 'map/' },
 ] as const;
-// 有警示的州（全美视图逐州列出官方公告）
-const noticeStates = current ? [current] : states;
 const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : null;
 ---
 
@@ -58,18 +57,33 @@ const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : 
           <summary aria-label={`当前：${viewName(view)}，切换州`}>
             {viewName(view)}{current && <span class="state-en"> {current.name_en}</span>}
           </summary>
-          <ul>
+          <div class="state-menu">
+            <ul>
+              <li>
+                <a href={href(alt[US])} aria-current={view === US ? 'true' : undefined}>
+                  全美<span class="muted-on-dark">所有州</span>
+                </a>
+              </li>
+            </ul>
             {
-              views.map((v) => (
-                <li>
-                  <a href={href(alt[v])} aria-current={v === view ? 'true' : undefined}>
-                    {viewName(v)}
-                    {v === US && <span class="muted-on-dark">所有州</span>}
-                  </a>
-                </li>
+              COASTS.filter((c) => states.some((s) => s.coast === c)).map((c) => (
+                <>
+                  <p class="state-menu-group">{COAST_LABEL[c]}</p>
+                  <ul>
+                    {states
+                      .filter((s) => s.coast === c)
+                      .map((s) => (
+                        <li>
+                          <a href={href(alt[s.id])} aria-current={s.id === view ? 'true' : undefined}>
+                            {s.name_zh}<span class="muted-on-dark">{s.name_en}</span>
+                          </a>
+                        </li>
+                      ))}
+                  </ul>
+                </>
               ))
             }
-          </ul>
+          </div>
         </details>
       </div>
       <nav class="wrap tabs" aria-label="主导航">
@@ -86,21 +100,20 @@ const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : 
     <aside class="notice">
       <div class="wrap">
         <strong>法规仅供参考，出发前以官方为准。</strong>
-        临时关闭（赤潮、开季推迟）不会自动更新：
         {
-          noticeStates.map((s, si) => (
+          current ? (
             <>
-              {si > 0 && '；'}
-              {!current && <b>{s.name_zh}</b>}
-              {!current && ' '}
-              {s.alerts.map((a, i) => (
+              临时关闭（赤潮、开季推迟）不会自动更新：
+              {current.alerts.map((a, i) => (
                 <>
                   {i > 0 && ' · '}
                   <a href={a.url} target="_blank" rel="noopener">{a.title}</a>
                 </>
               ))}
             </>
-          ))
+          ) : (
+            '各州规定不同，临时关闭（赤潮、开季推迟）不会自动更新；各州官方公告链接在各州页面顶部。'
+          )
         }
       </div>
     </aside>
@@ -119,13 +132,7 @@ const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : 
             </p>
           ) : (
             <p>
-              数据整理自各州渔业主管机构、州卫生部门、NOAA 等公开资料，每条法规附来源和核实日期。内容可能有误或已过期，请以各州官方为准：
-              {states.map((s, i) => (
-                <>
-                  {i > 0 && ' · '}
-                  <a href={s.agency.url} target="_blank" rel="noopener">{s.agency.name}</a>
-                </>
-              ))}
+              数据整理自各州渔业主管机构、州卫生部门、NOAA 等公开资料，每条法规附来源和核实日期。内容可能有误或已过期，请以各州官方为准（各州主管机构见各州页面底部）。
             </p>
           )
         }

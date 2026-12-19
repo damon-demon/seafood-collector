@@ -12,6 +12,8 @@ interface Payload {
   acts: Record<Activity, string>;
   /** 各州保护区边界文件；空 = 不显示保护区 */
   mpa: { url: string; source: string; page: string; state: string }[];
+  /** 保护区边界默认显示（全美地图默认不显示，勾选后才下载） */
+  mpaDefault: boolean;
 }
 const payload = JSON.parse(document.getElementById('map-data')!.textContent!) as Payload;
 const season = JSON.parse(document.getElementById('season-data')?.textContent || 'null') as SeasonRaw | null;
@@ -126,8 +128,12 @@ for (const s of payload.spots) {
 
 // 各州保护区边界放进同一个图层组，一起开关
 let mpaLayer: L.LayerGroup | null = null;
+let mpaLoading = false;
 async function loadMpa() {
-  if (!payload.mpa.length) return;
+  if (!payload.mpa.length || mpaLoading || mpaLayer) return;
+  mpaLoading = true;
+  mpaStatus.hidden = false;
+  mpaStatus.textContent = '正在加载保护区边界…';
   const group = L.layerGroup();
   const failed: string[] = [];
   await Promise.all(
@@ -155,10 +161,8 @@ async function loadMpa() {
   );
   mpaLayer = group;
   if (readFilters().mpa) mpaLayer.addTo(map);
-  if (failed.length) {
-    mpaStatus.hidden = false;
-    mpaStatus.textContent = `${failed.join('、')}的保护区边界暂时无法显示。`;
-  }
+  mpaStatus.hidden = !failed.length;
+  mpaStatus.textContent = failed.length ? `${failed.join('、')}的保护区边界暂时无法显示。` : '';
 }
 
 function apply(fit: boolean) {
@@ -173,6 +177,7 @@ function apply(fit: boolean) {
     shown.push(s);
   }
   count.textContent = `显示 ${shown.length} / ${payload.spots.length} 个地点`;
+  if (f.mpa && !mpaLayer) void loadMpa();
   if (mpaLayer) {
     if (f.mpa && !map.hasLayer(mpaLayer)) mpaLayer.addTo(map);
     if (!f.mpa && map.hasLayer(mpaLayer)) map.removeLayer(mpaLayer);
@@ -182,7 +187,7 @@ function apply(fit: boolean) {
   const params = new URLSearchParams();
   if (f.acts.length) params.set('act', f.acts.join(','));
   if (f.sp) params.set('sp', f.sp);
-  if (payload.mpa.length && !f.mpa) params.set('mpa', '0');
+  if (payload.mpa.length && f.mpa !== payload.mpaDefault) params.set('mpa', f.mpa ? '1' : '0');
   const qs = params.toString();
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 }
@@ -195,7 +200,7 @@ function restore() {
   const sel = form.querySelector<HTMLSelectElement>('select[name="sp"]')!;
   if (sp && [...sel.options].some((o) => o.value === sp)) sel.value = sp;
   const mpaBox = form.querySelector<HTMLInputElement>('input[name="mpa"]');
-  if (mpaBox) mpaBox.checked = p.get('mpa') !== '0';
+  if (mpaBox) mpaBox.checked = p.has('mpa') ? p.get('mpa') === '1' : payload.mpaDefault;
   return p.get('loc');
 }
 
@@ -206,8 +211,6 @@ if (focus) {
   map.setView([focus.lat, focus.lng], 13);
   markers.get(focus.id)!.openPopup();
 }
-void loadMpa();
-
 form.addEventListener('change', () => apply(true));
 form.addEventListener('submit', (e) => e.preventDefault());
 toggle.addEventListener('click', () => {

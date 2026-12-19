@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { bestState, pickSeason, type SeasonData } from '../src/scripts/status';
+import { bestState, pickSeason, summaryText, type SeasonData } from '../src/scripts/status';
 
 const sd = (tz: string): SeasonData => ({ zones: ['z'], tz, rules: [], species: {} });
 
@@ -27,5 +27,13 @@ describe('bestState', () => {
     expect(bestState(['banned', 'closed'])).toBe('closed');
     expect(bestState([])).toBe('unknown');
     expect(bestState(['weird'])).toBe('unknown');
+  });
+});
+
+describe('summaryText', () => {
+  it('一个州写州名，多个州写可捕州数', () => {
+    expect(summaryText(['加州'], ['open'])).toBe('加州 · 今日开放');
+    expect(summaryText(['加州', '俄勒冈', '华盛顿'], ['open', 'noeat', 'closed'])).toBe('2/3 州今日可捕');
+    expect(summaryText(['加州', '俄勒冈'], ['banned', 'closed'])).toBe('0/2 州今日可捕');
   });
 });

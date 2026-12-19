@@ -3,6 +3,8 @@
 import '../styles/global.css';
 import { getStates, href } from '../lib/data';
 import { US } from '../lib/views';
+import { COAST_LABEL } from '../lib/labels';
+import { COASTS } from '../lib/schema';
 
 const states = await getStates();
 const views = [{ id: US, name: '全美', sub: '所有州的物种和地点' }, ...states.map((s) => ({ id: s.id, name: s.name_zh, sub: s.name_en }))];
@@ -36,10 +38,18 @@ const valid = views.map((v) => v.id);
     <main id="main" class="wrap">
       <h1>选择地区</h1>
       <ul class="view-pick">
-        {views.map((v) => (
-          <li><a href={href(`${v.id}/`)}><b>{v.name}</b><span class="muted">{v.sub}</span></a></li>
-        ))}
+        <li><a href={href(`${US}/`)}><b>全美</b><span class="muted">所有州的物种和地点</span></a></li>
       </ul>
+      {COASTS.filter((c) => states.some((s) => s.coast === c)).map((c) => (
+        <>
+          <h2 class="view-pick-head">{COAST_LABEL[c]}</h2>
+          <ul class="view-pick">
+            {states.filter((s) => s.coast === c).map((s) => (
+              <li><a href={href(`${s.id}/`)}><b>{s.name_zh}</b><span class="muted">{s.name_en}</span></a></li>
+            ))}
+          </ul>
+        </>
+      ))}
     </main>
   </body>
 </html>

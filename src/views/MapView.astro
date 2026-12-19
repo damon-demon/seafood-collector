@@ -28,7 +28,7 @@ const spUrl = (s: (typeof species)[number]) => href(`${!isUs && inState(s.data, 
 const names = Object.fromEntries(usedSpecies.map((s) => [s.id, { zh: s.data.name_zh, url: spUrl(s) }]));
 const mpa = states.filter((s) => s.mpa).map((s) => ({ url: href(`data/${s.mpa!.file}`), source: s.mpa!.source, page: s.mpa!.url, state: s.name_zh }));
 const noMpa = states.filter((s) => !s.mpa).map((s) => s.name_zh);
-const payload = { spots, names, acts: ACTIVITY_LABEL, mpa };
+const payload = { spots, names, acts: ACTIVITY_LABEL, mpa, mpaDefault: !isUs };
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');
 const where = isUs ? states.map((s) => s.name_zh).join('、') : states[0].name_zh;
 const sources = [...new Set(mpa.map((m) => m.source))].join('、');
@@ -72,8 +72,8 @@ const sources = [...new Set(mpa.map((m) => m.source))].join('、');
         {
           mpa.length > 0 && (
             <label class="f-check">
-              <input type="checkbox" name="mpa" checked />
-              <span>显示海洋保护区边界</span>
+              <input type="checkbox" name="mpa" checked={!isUs} />
+              <span>显示海洋保护区边界{isUs && '（数据较大，勾选后加载）'}</span>
             </label>
           )
         }

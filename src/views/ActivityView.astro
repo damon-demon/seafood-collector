@@ -12,7 +12,6 @@ import {
   locationPath,
   mapsUrl,
   speciesMap,
-  usSeasonData,
 } from '../lib/data';
 import { ACTIVITY_LABEL, KIND_LABEL, TRIP_LABEL } from '../lib/labels';
 import { TRIP_TYPES } from '../lib/schema';
@@ -36,8 +35,9 @@ const sp = speciesMap(await getAllSpecies());
 const spHref = (id: string) => href(`${!isUs && inState(sp(id).data, view) ? view : US}/species/${id}/`);
 const locations = (await getLocations(isUs ? undefined : view)).filter((l) => l.data.activities.includes(activity));
 const activitySpecies = viewSpecies.filter((s) => s.data.activities.includes(activity));
+// 全美活动页只列地点名单，不需要"今天"数据
 const seasonData = isUs
-  ? await usSeasonData(viewSpecies)
+  ? undefined
   : buildSeasonData(viewSpecies, state!.zones.map((z) => z.id), { state: view, tz: state!.timezone, rules: await getTempRules(view) });
 const tideRegions = !isUs && activity === 'tidepool' ? state!.regions.filter((r) => r.tide_station) : [];
 
@@ -52,7 +52,6 @@ const blocks = shown
   }))
   .filter((b) => !isUs || b.groups.length > 0);
 const firstPara = (t: string) => t.split(/\n\s*\n/)[0];
-const RegionH = isUs ? 'h3' : 'h2';
 const description = isUs ? `全美${label}地点，按州和区域列出。` : state!.activities[activity].intro;
 ---
 
@@ -126,14 +125,31 @@ const description = isUs ? `全美${label}地点，按州和区域列出。` : s
             <h2>{b.state.name_zh}<span class="state-head-en">{b.state.name_en}</span></h2>
             <p class="prose">{firstPara(b.guide.intro)}</p>
             <p class="lede-links">
-              <a href={href(`${b.state.id}/${activity}/`)}>{b.state.name_zh}{label}完整规定 →</a>
+              <a href={href(`${b.state.id}/${activity}/`)}>{b.state.name_zh}{label}完整规定和地点详情 →</a>
             </p>
           </header>
         )}
-        {b.groups.map((g) => (
-          <section id={isUs ? `${b.state.id}-${g.region.id}` : g.region.id} class="region">
+        {isUs && (
+          <div class="us-loc-groups">
+            {b.groups.map((g) => (
+              <div>
+                <h3>{g.region.name_zh}</h3>
+                <ul class="loc-mini">
+                  {g.list.map((l) => (
+                    <li>
+                      <a href={href(locationPath(l))}>{l.data.name_zh}</a>
+                      <span class="muted"> · {KIND_LABEL[l.data.kind]}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        )}
+        {!isUs && b.groups.map((g) => (
+          <section id={g.region.id} class="region">
             <header class="region-head">
-              <RegionH>{g.region.name_zh}</RegionH>
+              <h2>{g.region.name_zh}</h2>
               <p class="muted">{g.region.description}</p>
             </header>
             <div class="loc-grid">
@@ -183,5 +199,5 @@ const description = isUs ? `全美${label}地点，按州和区域列出。` : s
       </div>
     ))
   }
-  <p class="muted legend-note">物种前的圆点：<i class="dot-key dot-open"></i>今日开放 <i class="dot-key dot-noeat"></i>禁食期 <i class="dot-key dot-closed"></i>今日关闭/禁捕（按该地点所在州和管理区计算）</p>
+  {!isUs && <p class="muted legend-note">物种前的圆点：<i class="dot-key dot-open"></i>今日开放 <i class="dot-key dot-noeat"></i>禁食期 <i class="dot-key dot-closed"></i>今日关闭/禁捕（按该地点所在管理区计算）</p>}
 </Base>

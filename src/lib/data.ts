@@ -112,6 +112,24 @@ export function seasonSegments(
 
 export const MONTH_START_DAYS = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
 
+/** 浏览器端只需要判断"今天"用的字段：去掉来源、说明文字，页面数据小很多 */
+export function slimReg(reg: StateRegulation | undefined) {
+  if (!reg) return undefined;
+  return {
+    status: reg.status,
+    ...(reg.seasons
+      ? {
+          seasons: reg.seasons.map((x) => ({
+            open: x.open,
+            ...(x.zones ? { zones: x.zones } : {}),
+            ...(x.activities ? { activities: x.activities } : {}),
+            ...(x.waters ? { waters: x.waters } : {}),
+          })),
+        }
+      : {}),
+  } as StateRegulation;
+}
+
 /** 浏览器端"今日状态"计算所需数据（只放用到的物种和相关临时规定） */
 export function buildSeasonData(
   species: SpeciesEntry[],
@@ -131,7 +149,7 @@ export function buildSeasonData(
     species: Object.fromEntries(
       species.map((s) => [
         s.id,
-        { reg: s.data.regulations[state], noEat: s.data.regulations[state]?.no_eat_periods, acts: s.data.activities },
+        { reg: slimReg(s.data.regulations[state]), noEat: s.data.regulations[state]?.no_eat_periods, acts: s.data.activities },
       ]),
     ),
   };

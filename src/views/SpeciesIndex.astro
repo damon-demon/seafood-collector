@@ -3,9 +3,9 @@ import Base from '../layouts/Base.astro';
 import SpeciesCard from '../components/SpeciesCard.astro';
 import TempRules from '../components/TempRules.astro';
 import { getAllSpecies, getState, getStates, getTempRules, href, stateSeasonData, usSeasonData } from '../lib/data';
-import { ACTIVITY_LABEL, EDIBILITY_LABEL } from '../lib/labels';
+import { ACTIVITY_LABEL, COAST_LABEL, EDIBILITY_LABEL } from '../lib/labels';
 import { groupByCategory } from '../lib/groups';
-import { ACTIVITIES } from '../lib/schema';
+import { ACTIVITIES, COASTS } from '../lib/schema';
 import { US, inState } from '../lib/views';
 
 interface Props {
@@ -40,8 +40,7 @@ const count = (st: string) => species.filter((s) => inState(s.data, st)).length;
         </p>
       ) : (
         <p class="lede">
-          全美已收录的 {species.length} 种海鲜（{states.map((s, i) => `${i > 0 ? '、' : ''}${s.name_zh} ${count(s.id)} 种`).join('')}）。
-          卡片上的小方块是各州今天的状态（<span data-today-label></span>），颜色含义见下；点进去看各州对照，季节和法规细节在各州页面。
+          全美 {states.length} 个沿海州已收录的 {species.length} 种海鲜。卡片上标出有几个州今天能抓（<span data-today-label></span>，按各州当地日期），鼠标悬停看各州；选一个州再勾"只看今天能抓的"就按那个州算。点进去看各州对照，季节和法规细节在各州页面。
         </p>
       )
     }
@@ -57,18 +56,21 @@ const count = (st: string) => species.filter((s) => inState(s.data, st)).length;
   {
     isUs ? (
       ruleSets.some((r) => r.rules.length > 0) && (
-        <p class="temp-summary">
-          <b>当前临时变更</b>（赤潮、推迟开季、禁用蟹笼等）：
-          {ruleSets
-            .filter((r) => r.rules.length > 0)
-            .map((r, i) => (
-              <>
-                {i > 0 && ' · '}
-                <a href={href(`${r.state.id}/#temp`)}>{r.state.name_zh} {r.rules.length} 条</a>
-              </>
-            ))}
-          。各州对照表里的"今天"已按这些变更计算。
-        </p>
+        <details class="temp-summary">
+          <summary>
+            <b>当前临时变更</b>：{ruleSets.filter((r) => r.rules.length > 0).length} 个州共 {ruleSets.reduce((n, r) => n + r.rules.length, 0)} 条（赤潮、贝毒、推迟开季、紧急关闭等），"今天"已按这些变更计算。
+          </summary>
+          <p>
+            {ruleSets
+              .filter((r) => r.rules.length > 0)
+              .map((r, i) => (
+                <>
+                  {i > 0 && ' · '}
+                  <a href={href(`${r.state.id}/#temp`)}>{r.state.name_zh} {r.rules.length} 条</a>
+                </>
+              ))}
+          </p>
+        </details>
       )
     ) : (
       <div id="temp"><TempRules rules={ruleSets[0].rules} title="当前临时变更" speciesNames={names} compact view={view} /></div>
@@ -97,7 +99,13 @@ const count = (st: string) => species.filter((s) => inState(s.data, st)).length;
         <span>{state ? '区域' : '州'}</span>
         <select name="region">
           <option value="">{state ? '全部区域' : '全部州'}</option>
-          {(state ? state.regions : states).map((r) => <option value={r.id}>{r.name_zh}</option>)}
+          {state
+            ? state.regions.map((r) => <option value={r.id}>{r.name_zh}</option>)
+            : COASTS.map((c) => (
+                <optgroup label={COAST_LABEL[c]}>
+                  {states.filter((s) => s.coast === c).map((s) => <option value={s.id}>{s.name_zh}（{count(s.id)}）</option>)}
+                </optgroup>
+              ))}
         </select>
       </label>
       <label class="f-select">

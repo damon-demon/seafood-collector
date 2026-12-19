@@ -80,6 +80,13 @@ function dayOfYear(iso: string): number {
   return Math.round((Date.UTC(2025, m - 1, day) - Date.UTC(2025, 0, 1)) / 86400000);
 }
 
+const CATCHABLE = new Set(['open', 'partial', 'noeat']);
+/** 全美卡片的汇总文字：只有一个州时写州名和状态，多个州时写"几州今日可捕" */
+export function summaryText(names: string[], states: string[]): string {
+  if (states.length === 1) return `${names[0]} · ${LABEL[states[0]] ?? states[0]}`;
+  return `${states.filter((s) => CATCHABLE.has(s)).length}/${states.length} 州今日可捕`;
+}
+
 export function applyToday(now = new Date()) {
   const el = document.getElementById('season-data');
   const raw = el ? (JSON.parse(el.textContent || '{}') as SeasonRaw) : null;
@@ -125,8 +132,16 @@ export function applyToday(now = new Date()) {
   // 全美卡片：每个州一个小标签；"今天能抓"取最好的州，另记各州状态供按州筛选
   document.querySelectorAll<HTMLElement>('[data-card][data-multi]').forEach((card) => {
     const chips = [...card.querySelectorAll<HTMLElement>('[data-status][data-sd]')];
-    card.dataset.today = bestState(chips.map((c) => c.dataset.state ?? 'unknown'));
-    card.dataset.todayBy = chips.map((c) => `${c.dataset.sd}:${c.dataset.state ?? 'unknown'}`).join(' ');
+    const states = chips.map((c) => c.dataset.state ?? 'unknown');
+    const best = bestState(states);
+    card.dataset.today = best;
+    card.dataset.todayBy = chips.map((c, i) => `${c.dataset.sd}:${states[i]}`).join(' ');
+    const sum = card.querySelector<HTMLElement>('[data-sum]');
+    if (sum) {
+      sum.dataset.state = best;
+      sum.textContent = summaryText(chips.map((c) => (c.dataset.label ?? '').replace(/：$/, '')), states);
+      sum.title = chips.map((c) => c.title).join('\n');
+    }
   });
 
   // 临时规定条目：过期隐藏，未开始标"即将生效"

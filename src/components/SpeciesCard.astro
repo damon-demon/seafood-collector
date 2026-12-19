@@ -2,7 +2,7 @@
 import Edibility from './Edibility.astro';
 import SeasonStrip from './SeasonStrip.astro';
 import SpeciesImage from './SpeciesImage.astro';
-import { href, seasonSegments, stateShort, type SpeciesEntry } from '../lib/data';
+import { href, seasonSegments, type SpeciesEntry } from '../lib/data';
 import { ACTIVITY_LABEL } from '../lib/labels';
 import { US, inState } from '../lib/views';
 
@@ -42,12 +42,13 @@ const searchText = [d.name_zh, d.name_en, d.scientific, ...(d.aliases ?? [])].jo
       <div class="sp-card-top">
         {
           isUs ? (
-            <span class="st-chips" aria-label="各州今天">
-              {here.map((s) => (
-                <span class="badge st-chip" data-status={species.id} data-sd={s.id} data-keep data-label={`${s.name_zh}：`}>
-                  {stateShort(s.name_zh)}
-                </span>
-              ))}
+            <span class="st-sum-wrap">
+              <span class="badge st-sum" data-sum>{here.length} 州</span>
+              <span hidden>
+                {here.map((s) => (
+                  <span data-status={species.id} data-sd={s.id} data-keep data-label={`${s.name_zh}：`} />
+                ))}
+              </span>
             </span>
           ) : (
             <span class="badge" data-status={species.id}>…</span>
