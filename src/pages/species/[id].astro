@@ -2,7 +2,7 @@
 // 旧网址 /species/<id>/（原来只有加州）→ /ca/species/<id>/；加州没有的物种去全美页
 import Redirect from '../../components/Redirect.astro';
 import { getAllSpecies, type SpeciesEntry } from '../../lib/data';
-import { US, inState } from '../../lib/views';
+import { inState, legacyTarget } from '../../lib/views';
 
 export async function getStaticPaths() {
   return (await getAllSpecies()).map((s) => ({ params: { id: s.id }, props: { species: s } }));
@@ -13,4 +13,4 @@ interface Props {
 const { species } = Astro.props;
 ---
 
-<Redirect to={`${inState(species.data, 'ca') ? 'ca' : US}/species/${species.id}/`} />
+<Redirect to={legacyTarget(`species/${species.id}/`, () => inState(species.data, 'ca'))!} />

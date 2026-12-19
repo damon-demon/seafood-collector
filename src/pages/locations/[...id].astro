@@ -2,7 +2,7 @@
 // 旧网址 /locations/<州>/<slug>/ → /<州>/locations/<slug>/
 import Redirect from '../../components/Redirect.astro';
 import { getLocations } from '../../lib/data';
-import { locationPathOf } from '../../lib/views';
+import { legacyTarget } from '../../lib/views';
 
 export async function getStaticPaths() {
   return (await getLocations()).map((l) => ({ params: { id: l.id } }));
@@ -10,4 +10,4 @@ export async function getStaticPaths() {
 const { id } = Astro.params;
 ---
 
-<Redirect to={locationPathOf(id)} />
+<Redirect to={legacyTarget(`locations/${id}/`, () => false)!} />

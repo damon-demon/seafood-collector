@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { alternates, inState, locationPathOf, locationSlug, statesOf, US } from '../src/lib/views';
+import { alternates, inState, legacyTarget, locationPathOf, locationSlug, statesOf, US } from '../src/lib/views';
 
 const STATES = ['ca', 'or', 'wa'];
 const crab = { distribution: { ca: ['norcal'], or: ['north'] }, regulations: { ca: {}, or: {} } };
@@ -41,5 +41,20 @@ describe('alternates', () => {
   it('地点页：本州是自己，其他州去首页，全美去地图并定位', () => {
     const a = alternates({ kind: 'location', id: 'or/newport' }, STATES);
     expect(a).toEqual({ us: 'us/map/?loc=or%2Fnewport', ca: 'ca/', or: 'or/locations/newport/', wa: 'wa/' });
+  });
+});
+
+describe('legacyTarget', () => {
+  const ca = (id: string) => id !== 'manila-clam';
+  it('旧的加州网址跳到 /ca/ 下', () => {
+    expect(legacyTarget('/map/', ca)).toBe('ca/map/');
+    expect(legacyTarget('tidepool/', ca)).toBe('ca/tidepool/');
+    expect(legacyTarget('/species/lingcod/', ca)).toBe('ca/species/lingcod/');
+    expect(legacyTarget('/locations/ca/point-loma-san-diego/', ca)).toBe('ca/locations/point-loma-san-diego/');
+  });
+  it('加州没有的物种去全美页；不认识的网址不处理', () => {
+    expect(legacyTarget('/species/manila-clam/', ca)).toBe('us/species/manila-clam/');
+    expect(legacyTarget('/ca/', ca)).toBeUndefined();
+    expect(legacyTarget('/locations/ca/', ca)).toBeUndefined();
   });
 });

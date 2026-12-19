@@ -52,3 +52,14 @@ export function alternates(page: PageRef, states: string[]): Record<View, string
   };
   return Object.fromEntries(views.map((v) => [v, pick(v)]));
 }
+
+/** 旧网址（只有加州时的结构）对应的新网址；不认识的返回 undefined */
+export function legacyTarget(path: string, caSpecies: (id: string) => boolean): string | undefined {
+  const p = path.replace(/^\/+/, '');
+  if (p === 'map/' || /^(tidepool|shore|boat|dive)\/$/.test(p)) return `ca/${p}`;
+  let m = p.match(/^species\/([^/]+)\/$/);
+  if (m) return `${caSpecies(m[1]) ? 'ca' : US}/species/${m[1]}/`;
+  m = p.match(/^locations\/([^/]+\/[^/]+)\/$/);
+  if (m) return locationPathOf(m[1]);
+  return undefined;
+}
