@@ -1,0 +1,128 @@
+state: la
+region: delta
+zone: zone-2
+name_zh: Venice（密西西比河口出海港）
+name_en: Venice, Plaquemines Parish
+kind: harbor
+activities: [ boat ]
+coords:
+  lat: 29.2389
+  lng: -89.3649
+summary: 新奥尔良往南沿 23 号公路约两小时、公路尽头的渔港，号称"世界钓鱼之都"。这里离大陆坡最近，出河口几十英里就到上千英尺深的蓝水，石油平台密布，黄鳍金枪鱼一年到头都有；河口两岸的沼泽红鼓多得出名。几乎所有人都从 Venice Marina 一带坐向导船出海或进沼泽，没有像样的岸钓点。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 全年都有，深水平台和大陆坡；弯叉长 27 英寸、每人 3 条，船上要有 HMS Angling Permit（包船由船家办）。
+  - id: red-snapper
+    activities: [ boat ]
+    note: 平台和礁石底钓；2026 年私人船季已于 9/7 结束，持联邦许可的出租船 6/1–10/25。2027 年季节待公布。
+  - id: greater-amberjack
+    activities: [ boat ]
+    note: 平台下；叉长 34 英寸、每人 1 条，2026 季已于 10/13 结束，关闭到 2027-09-01。
+  - id: mangrove-snapper
+    activities: [ boat ]
+    note: 夏季平台下层，全长 12 英寸，计入每人 10 条笛鲷合计。
+  - id: vermilion-snapper
+    activities: [ boat ]
+    note: 较深的平台和礁石；全长 10 英寸、每人最多 10 条（计入 20 条合计）。
+  - id: wahoo
+    activities: [ boat ]
+    note: 秋冬到春季最好；2026 年起每人每日 5 条。
+  - id: dorado
+    activities: [ boat ]
+    note: 春夏跟着漂浮海藻线（weed line）。
+  - id: cobia
+    activities: [ boat ]
+    note: 春夏平台和浮标附近；叉长 36 英寸、每人 1 条、每船 2 条。
+  - id: king-mackerel
+    activities: [ boat ]
+    note: 夏秋拖钓；叉长 24 英寸、每人 3 条。LDH 建议不吃超过 39 英寸的王鲭。
+  - id: red-drum
+    activities: [ boat ]
+    note: 河口沼泽全年都有，秋冬最好；全长 18–27 英寸、每人 4 条。离岸 3 海里以外的联邦水域禁止持有。
+  - id: spotted-seatrout
+    activities: [ boat ]
+    note: 河口外侧的岛礁和沼泽；全长 13–20 英寸、每人 15 条。
+  - id: tripletail
+    activities: [ boat ]
+    note: 夏季在浮标、漂浮物下面。
+best_time: 全年都能出海：冬春（12–4 月）金枪鱼最稳、刺鲅多，夏季（5–9 月）海况最好、红鲷季节内鱼种最多；秋季（9–11 月）沼泽红鼓、海鳟最好。冬季冷锋过后风浪大常取消航次。
+access: 23 号公路走到底；Venice Marina（Sports Marina Rd，电话 504-534-9357）是向导船集中的码头，可以预订船位（slip）；其他设施以码头公告为准。具体上船地点在预订确认里。
+mpa:
+  status: none
+  note: 港口和常去的平台不在海洋保护区；Delta 国家野生动物保护区和 Pass a Loutre WMA 在河口一带，进 WMA 要 WMA Access Permit 和 Self-Clearing Permit。
+hazards:
+  - 密西西比河主航道大船很多、水流急，河里漂流木多，夜航危险。
+  - 外海航程远（单程常 1–2 小时以上），注意天气预报，带救生衣和 VHF 无线电。
+tips:
+  - 包船乘客不用自己领 ROLP 和 HMS 许可，由船长负责；自己的船出海 18 岁以上每人要先领免费 ROLP。
+  - 金枪鱼、剑鱼上岸前不能去皮刮鳞；够尺寸的金枪鱼可以去头。
+operators:
+  - name: Paradise Outfitters
+    url: https://www.venicefishing.com/
+    phone: "(504) 610-1686"
+    landing: Venice Marina 一带，Venice, LA 70091（具体见预订确认）
+    trips:
+      - type: full-day
+        name: Tuna Fishing Charters（全日外海）
+        targets: [ yellowfin-tuna, wahoo, dorado ]
+        note: 主打深水平台和大陆坡的黄鳍金枪鱼，也拖钓刺鲅、鬼头刀和枪鱼；船是 41–42 英尺的定制双体船。
+      - type: overnight
+        name: Overnight Tuna Fishing Charters
+        targets: [ yellowfin-tuna ]
+        note: 过夜在深水平台钓金枪鱼。
+      - type: full-day
+        name: Red Snapper Fishing Charters
+        targets: [ red-snapper, greater-amberjack ]
+        season: 只在红鲷季节内（持联邦许可的出租船按联邦季节）
+        note: 另有白天钓剑鱼航次。
+    note: 在 Venice Marina 官网的外海向导名单里（2026）。不写价格。
+  - name: Intensity Offshore Outfitters（Tuna Town Fishing）
+    url: https://www.tunatownfishing.com/
+    phone: "(504) 235-5319"
+    landing: Venice, LA（具体见预订确认）
+    trips:
+      - type: full-day
+        name: Offshore / Tuna
+        targets: [ yellowfin-tuna, red-snapper, greater-amberjack ]
+        note: 外海平台和深水区，以黄鳍金枪鱼为主。航次另收燃油费（官网说明）。
+      - type: half-day
+        name: Inshore / Coastal
+        duration: 平均约 6 小时
+        targets: [ red-drum, spotted-seatrout ]
+        note: 河口三角洲沼泽钓红鼓、海鳟。
+  - name: FishNLA
+    url: https://fishnla.com/
+    phone: "(504) 732-7822"
+    landing: Venice, LA（提供住宿）
+    trips:
+      - type: full-day
+        name: Inshore Fishing
+        targets: [ red-drum, spotted-seatrout ]
+        note: 沼泽钓红鼓、海鳟。
+      - type: full-day
+        name: Offshore Fishing
+        targets: [ yellowfin-tuna, red-snapper ]
+        note: 另有近海（nearshore）航次钓红鲷等。
+    note: 提供钓鱼加住宿套餐。
+sources:
+  - title: Venice Marina 官网（2026）
+    url: https://www.venicemarina.com/
+  - title: Venice Marina 外海向导名单
+    url: https://venicemarina.com/offshore
+  - title: Paradise Outfitters 首页
+    url: https://www.venicefishing.com/
+  - title: Paradise Outfitters 过夜金枪鱼航次
+    url: https://www.venicefishing.com/overnight-tuna-fishing-charters/
+  - title: Intensity Offshore Outfitters / Tuna Town Fishing
+    url: https://www.tunatownfishing.com/
+  - title: FishNLA 首页
+    url: https://fishnla.com/
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: 路易斯安那州公报紧急规定 2609#013：2026 红鲷季重开与关闭
+    url: https://www.doa.la.gov/media/0q1pklep/2609emr013.docx
+  - title: NOAA FB26-014：2026 墨西哥湾联邦许可出租船红鲷季
+    url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+verified: 2026-12-19
+tide_station: { id: "8760721", name: Pilottown, distance_km: 12.2 }

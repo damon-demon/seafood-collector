@@ -1,0 +1,59 @@
+state: al
+region: orange-beach
+zone: inside-waters
+name_zh: Perdido Pass 海峡口与 Alabama Point 防波堤（Orange Beach）
+name_en: Perdido Pass & Alabama Point jetty, Orange Beach
+kind: jetty
+activities: [ shore ]
+coords: { lat: 30.2745, lng: -87.5525 }
+summary: Orange Beach 东头的 Perdido Pass 是 Perdido 湾、Wolf 湾通墨西哥湾的出口，西岸的 Alabama Point 有海堤、木栈道和伸进海里的石头防波堤，旁边是 Gulf State Park 的 Alabama Point East 海滩入口。潮水进出很急，岸钓羊头鲷、红鼓、斑点海鳟、灰笛鲷、西班牙马鲛和黑鼓，夏季能看到大海鲢和马鲹在海峡口追饵。
+species:
+  - id: sheepshead
+    activities: [ shore ]
+    note: 冬末春初（2–4 月）贴石头和桥墩用活虾、招潮蟹钓；≥12 英寸叉长、每人 8 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季最好；16–26 英寸、每人 3 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 15–22 英寸、每人 6 条。
+  - id: mangrove-snapper
+    activities: [ shore ]
+    note: 夏季石头缝里；≥12 英寸、每人 10 条。岸钓留灰笛鲷也要礁鱼附加许可。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 4–10 月涨潮时；每人 15 条。
+  - id: black-drum
+    activities: [ shore ]
+    note: 冬春，不限。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋在海峡口两侧的冲浪带；≥12 英寸、每人 3 条。
+  - id: crevalle-jack
+    activities: [ shore ]
+    note: 夏秋成群，一般放流。
+  - id: tarpon
+    activities: [ shore ]
+    note: 夏季，一般钓了放；要留必须 ≥60 英寸并事先买大海鲢标签。
+best_time: 冬末春初钓羊头鲷；4–10 月涨潮初期钓西班牙马鲛、灰笛鲷；秋季红鼓。
+access: Gulf State Park 的 Alabama Point East 海滩入口在 28100 Perdido Beach Blvd（Perdido Pass 桥边），停车用二维码或自助缴费机付费（Gulf State Park 各海滩入口和码头通用），禁止过夜停车。从停车场沿木栈道和海堤走到防波堤。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 海峡里潮流非常急，船来船往，不要下水游泳；防波堤石头湿滑、有缝，穿防滑鞋。
+  - 风浪大时浪会打上防波堤。
+tips:
+  - Perdido Pass（1、2 号航标以北到 Terry Cove 12 号航标）是永久禁止捕虾的区域，用任何方法捕的虾都不准留。
+  - 要亚拉巴马海水执照；留灰笛鲷等礁鱼还要礁鱼附加许可。
+sources:
+  - title: Alabama State Parks：Gulf State Park Beaches（Alabama Point East）
+    url: https://www.alapark.com/parks/gulf-state-park/beaches
+  - title: Orange Beach 市：State Beach Access Parking
+    url: https://www.orangebeachal.gov/243/State-Beach-Access-Parking
+  - title: ADCNR：Recreational Shrimping Regulations（永久关闭区）
+    url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/recreational-shrimping-regulations
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8730667", name: Alabama Point, distance_km: 0.5 }

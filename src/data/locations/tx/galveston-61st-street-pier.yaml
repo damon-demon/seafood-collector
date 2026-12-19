@@ -1,0 +1,83 @@
+state: tx
+region: upper-coast
+zone: state
+name_zh: Galveston 61st Street 钓鱼码头
+name_en: 61st Street Fishing Pier (Galveston)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 29.26469
+  lng: -94.82505
+summary: Galveston 岛 Seawall 大道中段伸进墨西哥湾的收费钓鱼码头，3 月到 12 月 24 小时开放，有饵料店、租竿和酒吧，是休斯顿一带最方便的码头夜钓去处。码头尾端能钓到红鼓、黑鼓、西班牙马鲛和鲨鱼，桩柱边钓羊头鲷，冬季主要是黑鼓、大西洋黄鱼和王鱼。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季过码头的大红鼓多；20–28 英寸、每日 3 条，超过 28 英寸的要用红鼓标签。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 夜里码头灯下用活虾；15–20 英寸、每日 3 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春桩柱边用虾或蓝蟹块底钓；14–30 英寸、每日 5 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬末春初贴着桩柱用小钩挂虾或招潮蟹；≥15 英寸、每日 5 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季；11/1–12/14 禁留。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季水清时码头尾端快收亮片；≥14 英寸、每日 15 条。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋追饵鱼群时出现，力气大，多为放流。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 不限数量，码头上最常见的渔获之一。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 不限数量。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 本地叫 whiting，冬春多，不限数量。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季很多，≥14 英寸；鳍棘有毒，用钳子去钩。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季夜里多；≥24 英寸、所有鲨鱼合计每日 1 条、必须用圆钩。
+best_time: 4–11 月最好：春季黑鼓和羊头鲷，夏季西班牙马鲛、鲨鱼和夜钓斑点海鳟，秋季大红鼓和比目鱼。冬季（12–2 月）开放时间看天气。
+access: 地址 6101 Seawall Blvd, Galveston，Seawall 路边停车。买当日腕带（从早 6 点到次日早 6 点有效），可租整套竿具、买活饵；电话 409-744-8365。每人最多 2 根竿、竿长不超过 10 英尺。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夏季有大量游客和夜钓者，抛竿注意身后。
+  - 鲶鱼（gafftopsail、hardhead）和魟鱼常上钩，鳍棘和尾刺有毒，不要用手抓。
+  - 雷雨天码头上不要停留。
+tips:
+  - 码头不卖执照，也不包执照：17 岁及以上自己要有得州钓鱼执照和海水附加证，出发前买好。
+  - 不准带玻璃瓶，不准带宠物（服务犬除外），不准在码头上睡觉。
+  - 码头网站有实时码头摄像头（Pier Cam），出门前看看风浪。
+sources:
+  - title: 61st Street Fishing Pier 官网
+    url: https://www.61stpier.com/
+  - title: 61st Street Fishing Pier 价格与规定
+    url: https://www.61stpier.com/prices
+  - title: TPWD 海水鱼限额（2026–27）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+verified: 2026-12-19
+tide_station: { id: "8771510", name: Galveston Pleasure Pier, distance_km: 4.1 }

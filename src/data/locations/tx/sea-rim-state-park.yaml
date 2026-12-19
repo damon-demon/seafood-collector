@@ -1,0 +1,84 @@
+state: tx
+region: upper-coast
+zone: state
+name_zh: Sea Rim 州立公园
+name_en: Sea Rim State Park
+kind: beach
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 29.676156
+  lng: -94.044008
+summary: 得州最东南角、Sabine Pass 西边的偏远州立公园，约 2 英里墨西哥湾沙滩加 4,000 英亩沼泽，"沼泽草一直长到浪边"。可以冲浪钓红鼓、斑点海鳟和比目鱼，夏天钓鲨鱼和西班牙马鲛，沼泽水道里抓蓝蟹；在州立公园里从岸边钓鱼不用执照。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 冲浪带和沼泽水道全年都有；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 春夏秋冲浪带和沼泽湖；15–20 英寸、每日 3 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 沼泽水道出口；11/1–12/14 禁留，≥15 英寸。
+  - id: black-drum
+    activities:
+      - shore
+    note: 全年；14–30 英寸。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 春夏冲浪带，不限数量，适合带小孩钓。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 本地叫 whiting，冬春冲浪带，不限数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 全年，不限数量。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 冲浪带和沼泽都有，≥14 英寸；背鳍和胸鳍硬棘有毒，去钩小心。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 春夏浪清时冲浪带外缘；≥14 英寸、每日 15 条。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季冲浪钓；≥24 英寸，所有鲨鱼合计每日 1 条，必须用圆钩。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 沼泽水道春夏秋最多；壳宽 ≥5 英寸，不限数量。
+  - id: penaeid-shrimp
+    activities:
+      - tidepool
+    note: 沼泽水道用撒网（直径 ≤14 英尺）捞饵虾，每人每日 2 夸脱；只能在日出前半小时到日落后半小时之间。
+best_time: 春到秋（4–10 月）。冲浪钓等风小、浪清的日子，早晚最好；夏季鲨鱼和马鲛多。冬天北风天冷、水浑。
+access: 从 Port Arthur 走 TX-87 往西南到 Sabine Pass 再往西约 10 英里。公园收门票（成人按天收费，12 岁以下免），露营要预订；电话 (409) 971-2559。沼泽区（Marshlands Unit）只准日出到日落钓鱼，只能用竿、手线、蟹网、撒网等，船长不超过 18 英尺。
+mpa:
+  status: nearby
+  note: 不在海洋保护区内。公园东西两边分别是 Texas Point 和 McFaddin 国家野生动物保护区（陆地和沼泽为主，有各自的使用规定）。
+hazards:
+  - 沙滩没有救生员；冲浪带有离岸流。
+  - 沼泽里全年有蚊子，夏天很多；有短吻鳄。
+  - 夏季飓风季（6–11 月）注意天气，TX-87 部分路段会被淹。
+tips:
+  - 在州立公园内从岸边钓鱼免执照，但所有尺寸和限额照样适用；坐船钓要执照。
+  - 鱼具、线、船和网都不准无人看管。
+  - 10 月到 1 月不准在公共水域拿超过 12 英寸的鲻鱼当饵。
+sources:
+  - title: TPWD Sea Rim 州立公园
+    url: https://tpwd.texas.gov/state-parks/sea-rim
+  - title: TPWD Sea Rim 州立公园钓鱼提示单（PDF）
+    url: https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_p4504_0055i.pdf
+  - title: TPWD 州立公园里钓鱼
+    url: https://tpwd.texas.gov/state-parks/parks/things-to-do/fishing-in-state-parks
+verified: 2026-12-19
+tide_station: { id: "8770570", name: Sabine Pass, distance_km: 17.8 }

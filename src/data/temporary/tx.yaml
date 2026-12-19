@@ -1,0 +1,37 @@
+# 得克萨斯临时法规变更（牡蛎分区开关、2 月禁放蟹笼）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: tx
+rules:
+  - id: tx-oyster-areas-2026-27
+    title: 2026–27 牡蛎季只开放部分分区（TX-5 已于 11/23 关闭）
+    species: [eastern-oyster]
+    effect: restricted
+    from: 2026-11-02
+    to: 2027-04-30
+    zones: [state]
+    area: 截至 DSHS 2026-12-06 状态表，公共采收区只开 TX-1（Galveston 湾）、TX-13、TX-19、TX-20（Matagorda 湾）、TX-29、TX-30、TX-32（Aransas 湾）、TX-33（Corpus Christi 湾）和 TX-34（下 Laguna Madre）；其余公共采收区（包括 Galveston 湾的 TX-5）全部关闭。
+    note: TPWD 2026-11-02 凌晨 12:01 起只开放上述分区和 TX-5，其余公共采收区一律关闭；TX-5 因合法尺寸牡蛎太少，2026-11-23 凌晨 12:01 起关闭。TPWD 会持续抽样，达标的分区会重开，不达标的也可能再关；DSHS 也可能因卫生原因临时关闭。去之前当天看 DSHS 贝类采收区地图和状态表，或打 DSHS 贝类热线 (800) 685-0361。休闲采牡蛎的其他规定（周一到周六、日出到下午 3:30，每人 2 袋，≥3 英寸，岸线 300 英尺内禁采）照常适用。
+    sources:
+      - title: TPWD 新闻 2026-10-23：牡蛎季 11/2 开放的分区
+        url: https://tpwd.texas.gov/newsmedia/releases/?req=20261023b
+      - title: TPWD 新闻 2026-11-19：Galveston 湾 TX-5 关闭
+        url: https://tpwd.texas.gov/newsmedia/releases/?req=20261119a
+      - title: DSHS 贝类采收区地图和状态
+        url: https://www.dshs.texas.gov/seafood-aquatic-life-group/information-on-consumption-advisories-possession-bans-rescinded-orders-seafood-aquatic-life/shellfish-harvest-map
+      - title: DSHS 贝类采收区状态表（2026-12-06）
+        url: https://www.dshs.texas.gov/sites/default/files/seafood/PDF2/StatusofShellfishHarvestAreas/12-06-2026-status-of-shellfish-harvesting-areas.pdf
+    verified: 2026-12-19
+
+  - id: tx-crab-trap-closure-2027
+    title: 2027 年 2/19–2/28 全州海水禁放蟹笼
+    species: [blue-crab, stone-crab]
+    effect: restricted
+    from: 2027-02-19
+    to: 2027-02-28
+    zones: [state]
+    area: 得州所有沿海水域
+    note: TPWD 规定 2027-02-19 到 02-28 不准在沿海水域放置、使用或留下任何蟹笼或蟹笼部件，蟹笼要在 2/19 前收回。用蟹线、抄网、伞网等其他方法抓蟹不受影响。
+    sources:
+      - title: TPWD 蟹和鬼虾规定（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/crab-and-ghost-shrimp-legal-devices-and-restrictions
+    verified: 2026-12-19

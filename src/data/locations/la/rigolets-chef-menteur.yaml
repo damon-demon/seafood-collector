@@ -1,0 +1,60 @@
+state: la
+region: east
+zone: zone-1
+name_zh: Rigolets 与 Chef Menteur 海峡
+name_en: The Rigolets and Chef Menteur Pass
+kind: bay-shore
+activities: [ shore, boat ]
+coords:
+  lat: 30.1667
+  lng: -89.7367
+summary: 庞恰特雷恩湖通往博恩湖和墨西哥湾的两条天然水道，潮水进出时水流很急，是新奥尔良周边最有名的海鳟、红鼓和羊头鲷钓点。US 90 号公路的 Rigolets 桥和 Chef Menteur 桥下、两侧的石堤和沼泽岸边都有人岸钓；有船的人在海峡里、桥墩旁漂钓。秋冬南方牙鲆、白海鳟从湖里往外游时会经过这里。
+species:
+  - id: spotted-seatrout
+    activities: [ shore, boat ]
+    note: 秋冬（10–2 月）在海峡深水和桥墩附近最多，涨退潮转流前后咬口最好。
+  - id: red-drum
+    activities: [ shore, boat ]
+    note: 石堤、桥墩和沼泽出水口全年都有。
+  - id: sheepshead
+    activities: [ shore, boat ]
+    note: 冬末春初贴着桥墩，用活虾、藤壶小钩钓。
+  - id: black-drum
+    activities: [ shore, boat ]
+    note: 桥墩下底钓，冬春有大鱼（超过 27 英寸的每人最多留 1 条）。
+  - id: southern-flounder
+    activities: [ shore, boat ]
+    note: 秋季往外海洄游时经过；10/15–11/30 禁止持有，只能钓放。
+  - id: sand-seatrout
+    activities: [ shore, boat ]
+    note: 冬季成群，不限尺寸数量。
+  - id: atlantic-croaker
+    activities: [ shore, boat ]
+    note: 春夏底钓。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 岸边用蟹网；蟹笼不能放在航道里。
+best_time: 秋季到初春最好（10 月—次年 3 月），冷锋过后湖里的鱼往海峡深水聚；一天里看潮流，转流前后一两个小时最好。夏季清晨。
+access: 从新奥尔良东区沿 US 90 往东。两座桥附近有路边停车处，石堤路面不平，有些岸边是私人地，看清标牌。Fort Pike 州立历史遗址在 Rigolets 南岸（州立公园网站对脚本不开放，开放时间未能核实）。
+mpa:
+  status: none
+  note: 海峡本身不在保护区。北岸和东边有 Big Branch Marsh、Bayou Sauvage 等联邦野生动物保护区，各有自己的规定（联邦保护区不需要 LDWF 的 WMA Access Permit）。
+hazards:
+  - 海峡水流很急、船来往多，桥下和石堤边不要下水；钓鱼时注意过往船只的尾浪。
+  - 夏季午后常有雷暴，听到雷声立即离开桥和堤。
+tips:
+  - Rigolets 和 Chef Menteur 海峡在法规上算咸水区，要 Saltwater License。
+  - 2026 秋季拖虾季 12/21 关闭时，Rigolets、Chef Menteur 海峡和博恩湖例外继续开放（以 LDWF 公告为准）。
+sources:
+  - title: eRegulations 路易斯安那：General Information（Rigolets、Chef Menteur 属咸水区）
+    url: https://www.eregulations.com/louisiana/fishing/general-information
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：WMAs, Refuges & Federal Lands
+    url: https://www.eregulations.com/louisiana/fishing/wm-as-refuges-federal-lands
+  - title: 路易斯安那州公报紧急规定 2701#001：2026 秋季内陆拖虾季关闭
+    url: https://www.doa.la.gov/media/2nmj0kfi/2701emr001.docx
+  - title: NOAA 潮汐站 8761402 The Rigolets
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8761402
+verified: 2026-12-19
+tide_station: { id: "8761402", name: "The Rigolets, U.S. Highway 90", distance_km: 0 }

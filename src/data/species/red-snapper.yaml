@@ -13,13 +13,8 @@ identification: |
   小鱼（约 12 英寸以下）在背鳍软条部下方、侧线上有一个模糊的黑斑，长大后消失。常见 2–15 磅，最大可到约 40 英寸、50 磅；寿命可超过 50 年，大鱼多是母鱼（"sow snapper"）。
 lookalikes:
   - name: 朱笛鲷 / 线鲷（Vermilion Snapper，"beeliner"）
-    scientific: Rhomboplites aurorubens
     note: 个头小（多在 1–3 磅），身体更细长、嘴小、没有犬齿，侧面有几条断断续续的黄色细纹；限额和季节跟红鲷不同（大西洋联邦水域每人每日 5 条，见各州规定）。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/395302668/medium.jpg
-      credit: (c) IHUNTA, some rights reserved (CC BY-NC), uploaded by IHUNTA
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/395302668
+    species: vermilion-snapper
   - name: 丝鲷（Silk Snapper）
     scientific: Lutjanus vivanus
     note: 很像红鲷，但眼睛是黄色的，尾鳍后缘有一条黑边；多在更深的水域（300 英尺以下）。
@@ -47,6 +42,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     船钓：在礁石、沉船或人工鱼礁正上方下锚或定位，用底钓钓组（carolina rig / 高低钩）挂整条或切块的饵：活的或冻的 cigar minnow、油鲱（menhaden）、鱿鱼、沙丁鱼；鱼群浮起来时也可以用较轻的钓组放流（free-line）。也会咬重铅头鱼（jig）。
@@ -190,6 +189,131 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
       - title: FWC State Reef Fish Survey
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 只在亚拉巴马红鲷季内可留。2026 年私人船季（含岸钓、码头和没有联邦许可的州出租船）5/22 开放、11/16 凌晨 0:01 关闭，已结束；州水域和联邦水域相同。2027 年日期 MRD 春季公布。持联邦礁鱼出租许可的船按联邦出租季（2026 年 6/1–10/26，已结束，2027 年未公布）。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。在亚拉巴马上岸前要报 Snapper Check（每船每趟一次）。
+    min_size: ≥16 英寸（约 41 cm）总长。
+    bag_limit: 每人每日 2 条（州水域和联邦水域）；在联邦水域，出租船的船长和船员不能留；亚拉巴马商业出租船（party boat）的船长和船员在州水域也不能留。
+    seasons:
+      - open:
+          - from: 05-22
+            to: 11-15
+        note: 2026 年亚拉巴马私人船季（5/22–11/15，每周 7 天）。季节每年由 MRD 按联邦分给亚拉巴马的配额（2026 年 664,552 磅，2027 年预计不变）定，2027 年日期春季公布。联邦出租船 2026 年是 6/1–10/26。
+    methods: 用天然饵钓礁鱼要用非偏口、非不锈钢圆钩；在联邦水域钓礁鱼船上要有装好的下沉放流器或放气针（DESCEND Act）。
+    other:
+      - 亚拉巴马季节关闭时，州水域内不准持有红鲷。
+      - 没有联邦礁鱼出租许可的亚拉巴马出租船，只能在 9 海里州水域线以内钓红鲷；有联邦许可的船在州水域也要守州、联邦两者中更严的规定。
+    sources:
+      - title: ADCNR：Snapper Check Information（红鲷季节、强制上报）
+        url: https://www.outdooralabama.com/mrd-fisheries-section/red-snapper-faqs
+      - title: ADCNR：Alabama's Red Snapper Season Closes November 16（2026）
+        url: https://www.outdooralabama.com/articles/alabamas-red-snapper-season-closes-november-16
+      - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates
+        url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼联邦限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+    verified: 2026-12-19
+  ms:
+    status: restricted
+    status_note: 红鲷只在 DMR 公布的季节内可留，季节外不准在密西西比上岸（不论在哪里钓的）。2026 年私人船和州出租船季是 5/22–7/5，已结束；2027 年日期还没公布，等 DMR 公告。持联邦礁鱼出租许可的船按联邦出租季（2026 年 6/1–10/26，已结束）。
+    license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有还要免费的 MS-ROLP（每年领，持终身执照的也要；出租船船长的 ROLP 涵盖付费乘客）。 出海前船上至少一人要在 Tails n' Scales 取得行程授权号。
+    min_size: ≥16 英寸总长（不论在州水域、路易斯安那水域还是联邦水域钓的）。
+    bag_limit: 每人每日 2 条；在联邦水域，出租船的船长和船员不能留。
+    seasons:
+      - open:
+          - from: 05-22
+            to: 07-05
+        note: 2026 年私人船和州出租船季（DMR）；联邦出租船 2026 年是 6/1–10/26。2027 年日期未公布，红鲷季每年由 DMR 局长按配额定。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    sources:
+      - title: 密西西比 DMR：Red Snapper（2026 季、ROLP、DESCEND Act）
+        url: https://dmr.ms.gov/snapper/
+      - title: 密西西比 DMR：Red Snapper, Tails n' Scales, MS ROLP, and MS Creel Fact Sheet（PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/12/ROLP-Fact-Sheet-20261130.pdf
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    verified: 2026-12-19
+  la:
+    status: restricted
+    status_note: 路易斯安那私人钓客和州出租船的红鲷季节由州（LDWF）自定，在州水域和路易斯安那外的联邦水域通用，靠 LA Creel 渔获调查随时调整。2026 年季节 5/1 开始每天开放，8/9 晚关闭，8/27–8/30 和 9/4–9/7 两次重开后关闭至另行通知；2026-12-19 当天关闭，持有也不行。2027 年季节待 LDWF 公布。持联邦礁鱼许可的出租船按联邦季节（2026 年 6/1–10/25，每人 2 条）。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留这种鱼还要免费的 ROLP（Recreational Offshore Landing Permit），包船由船长的 Charter ROLP 覆盖。
+    min_size: 全长 16 英寸。
+    bag_limit: 2026 年每人每日 4 条（州定，季中可能调整；5 月阵亡将士纪念日周末和 7/2–7/5 曾临时放宽到 5 条）；包船船长和船员不能留。持联邦许可的出租船上按联邦每人 2 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 08-09
+          - from: 08-27
+            to: 08-30
+          - from: 09-04
+            to: 09-07
+        note: 这是 2026 年私人船和州出租船的实际开放日（州和联邦水域通用）。每年季节由 LDWF 按配额用量用紧急规定开关，常在 5 月前后开、夏末关、劳工节周末前后可能重开；2027 年日期待公布。持联邦许可的出租船 2026 年是 6/1–10/25，联邦季关闭时这些船在州水域也不能钓红鲷。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。
+    other:
+      - 州水域管礁鱼到离岸 9 海里；在联邦水域钓礁鱼，用天然饵要用非不锈钢圆钩，船上要有脱钩器（联邦 descending device / 放气针要求已于 2026-01-14 到期，放深水鱼时仍建议用）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那州公报紧急规定 2603#013：2026 私人和州出租船红鲷季
+        url: https://www.doa.la.gov/media/do4penxn/2603emr013.docx
+      - title: 路易斯安那州公报紧急规定 2608#045：2026 红鲷季调整与关闭
+        url: https://www.doa.la.gov/media/katbvh4j/2608emr045.docx
+      - title: 路易斯安那州公报紧急规定 2609#013：2026 红鲷季重开与关闭
+        url: https://www.doa.la.gov/media/0q1pklep/2609emr013.docx
+      - title: NOAA FB26-014：2026 墨西哥湾联邦许可出租船红鲷季
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+      - title: NOAA：Recreational Red Snapper Management in the Gulf of America（州管理说明）
+        url: https://www.fisheries.noaa.gov/southeast/sustainable-fisheries/recreational-red-snapper-management-gulf-america
+    verified: 2026-12-19
+  tx:
+    status: restricted
+    status_note: 州水域（9 海里内）全年开放；联邦水域私人钓季由 TPWD 设定，2026 年 5/22–11/20 已结束；有联邦许可的出租船 2026 年季节是 6/1–10/25。2027 年季节未公布。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。
+    min_size: 州水域 15 英寸（约 38 cm）总长；联邦水域 16 英寸（约 41 cm）总长。
+    bag_limit: 州水域每人每日 4 条；联邦水域每人每日 2 条（出租船船长和船员 0 条）。
+    seasons:
+      - zones:
+          - state
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 州水域全年开放，每人 4 条、≥15 英寸。
+      - zones:
+          - federal
+        open:
+          - from: 05-22
+            to: 11-20
+        note: 这是 2026 年私人船（private angler）的联邦水域季：5/22 开放、11/20 晚 11:59 关闭（183 天）。季节由 TPWD 按和 NOAA 的州管理协议设定（以往一般 6/1 开放），按渔获配额监测决定关闭日；2027 年日期未公布。坐有联邦许可的出租船（party boat、charter）按联邦出租船季：2026 年 6/1–10/26 凌晨（即到 10/25）；出租船季关闭时，这些船上的人在州水域也不能留红鲷。
+    methods: 竿钓；用天然饵钓红鲷必须用圆钩（circle hook）。TPWD 页面只写了可用竿和线钓红鲷，能不能用鱼枪打未能核实，打之前问 TPWD。
+    other:
+      - 钓礁鱼时：州水域要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法要求船上备好减压下沉器或放气针，这一条在联邦法规里标注有效到 2026-01-14，之后是否延续未能核实（TPWD 手册仍写联邦水域有类似要求），照样带上最稳妥。
+      - NOAA：有联邦礁鱼出租许可的船（多数 party boat、charter）在州水域钓礁鱼时，也要按联邦和州规定中更严的那个执行。
+      - 州水域钓红鲷时每人最多持有 4 条。
+      - TPWD 鼓励（非强制）用 Texas Hunt & Fish App 报告州水域红鲷渔获。
+    sources:
+      - title: TPWD 红鲷规定（州水域和联邦水域私人钓季）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/red-snapper
+      - title: TPWD 笛鲷（lane、vermilion、红鲷）限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/snapper-bag-length-limits
+      - title: TPWD 新闻：2026 联邦水域红鲷私人钓季 11/20 关闭
+        url: https://tpwd.texas.gov/newsmedia/releases/?req=20261112a
+      - title: NOAA 渔业公告 FB26-014：2026 墨西哥湾红鲷联邦出租船季
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+      - title: 联邦法规 50 CFR 622.30（墨西哥湾礁鱼渔具：圆钩、去钩器）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: 联邦法规 50 CFR 622.34（墨西哥湾季节性关闭）
+        url: https://www.ecfr.gov/current/title-50/section-622.34
+      - title: 联邦法规 50 CFR 622.37（墨西哥湾礁鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: 联邦法规 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+      - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/477289574/medium.jpg

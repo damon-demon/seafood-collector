@@ -46,6 +46,9 @@ distribution:
   va: [ virginia-beach, eastern-shore-seaside ]
   nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: 只能出船：拖钓羽毛钩、拖饵找鱼群，看鸟群、海豚群和水面翻水（foamer）；停船后用活饵鱼飘钓（fly-line），或抛投、垂直抽铁板。大鱼也会用风筝或气球挂活饵。夏威夷还常在人工浮台（FAD）附近拖钓，传统上也有夜里用鱿鱼饵手线钓（ika-shibi）和白天撒碎饵手线钓（palu-ahi）。
   gear: 20–40 磅的鱼用 25–40 磅线配中重型竿；长途船追 100 磅以上的大鱼需 60–130 磅线、双速渔轮和腰托（fighting belt/harness）。船家通常可租借装备。
@@ -226,6 +229,53 @@ regulations:
         url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bigeye-albacore-yellowfin-and-skipjack-tuna
       - title: NOAA Fisheries 2026 Atlantic HMS Recreational Compliance Guide（PDF）
         url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。船要有联邦 HMS Angling 许可（出租船是 HMS Charter/Headboat 许可），许可涵盖船上所有人。
+    min_size: ≥27 英寸（约 69 cm）弯叉长（curved fork length）。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 联邦限额相同（≥27 英寸弯叉长、每人每日或每趟 3 条）；船上留了双髻鲨或远洋白鳍鲨时不能再留金枪鱼。
+      - 多在离岸很远的深水油气平台一带，通常是多日航次的目标鱼。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: NOAA：Recreational Atlantic Bigeye, Albacore, Yellowfin, and Skipjack Tuna
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bigeye-albacore-yellowfin-and-skipjack-tuna
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留这种鱼还要免费的 ROLP（Recreational Offshore Landing Permit），包船由船长的 Charter ROLP 覆盖。 在联邦水域钓或留金枪鱼的船要 NOAA HMS Angling Permit（2026 年 ，按船办；包船由船家的 Charter/Headboat Permit 覆盖）。
+    min_size: 弯叉长（curved fork length）27 英寸。
+    bag_limit: 每人每日 3 条。
+    methods: 钓竿、手线（拖钓、放流活饵、jig、popper）。
+    other:
+      - 金枪鱼在州内外水域同时受州和联邦规定管，联邦规定（尤其蓝鳍金枪鱼）经常变，出海前查 NOAA HMS。
+      - 金枪鱼上岸前不能去皮刮鳞；够尺寸的可以去头，但剩下的鱼身长度要超过最小尺寸。
+      - 大眼金枪鱼同样弯叉长 27 英寸、州法规不限数量；蓝鳍金枪鱼弯叉长 73 英寸、持相应联邦许可在开放期间每船每年最多 1 条，上岸 24 小时内必须向 NOAA 报告。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（金枪鱼，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（HMS 许可、带鱼上岸规定）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。在联邦水域钓还要联邦 HMS Angling 船只许可（坐持牌出租船时由船家负责）。
+    min_size: 27 英寸（约 69 cm）弯叉长（联邦 HMS 规定）。
+    bag_limit: 每人每日 3 条（联邦 HMS 规定）。
+    methods: 竿钓；得州的黄鳍金枪鱼基本在离岸很远的深水区（联邦水域），多是坐长途出租船去。
+    other:
+      - 得州没有另设黄鳍金枪鱼限额，按联邦规定。
+      - DSHS 对黑鳍金枪鱼（blackfin tuna）有汞食用建议，对黄鳍金枪鱼没有单列。
+    sources:
+      - title: 联邦法规 50 CFR 635.22（HMS 休闲限额：鲨鱼、金枪鱼）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+      - title: 联邦法规 50 CFR 635.20（HMS 尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-635.20
+      - title: TPWD 在联邦水域钓鱼
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/fishing-in-federal-waters
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/207078977/medium.jpg

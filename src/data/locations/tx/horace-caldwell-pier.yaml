@@ -1,0 +1,71 @@
+state: tx
+region: coastal-bend
+zone: state
+name_zh: Port Aransas Horace Caldwell 码头
+name_en: Horace Caldwell Pier (Port Aransas)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 27.82703
+  lng: -97.05202
+summary: Port Aransas 镇海滩上伸进墨西哥湾的市营钓鱼码头，在南防波堤南边不远，码头尾端水深、潮流好，能钓到西班牙马鲛、王鲭、鲨鱼、杰克鱼，夏季偶尔有大海鲢经过；码头中段和桩柱边钓红鼓、黑鼓、羊头鲷、王鱼和佛州鲳鲹。有管理员，收门票和竿费。
+species:
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季码头尾端快收亮片；≥14 英寸、每日 15 条。
+  - id: king-mackerel
+    activities:
+      - shore
+    note: 夏季码头尾端用活饵吊钓（kingfish rig）；得州 ≥27 英寸、每日 3 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季大红鼓沿海滩洄游；20–28 英寸、每日 3 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；14–30 英寸。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春桩柱；≥15 英寸。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋冲浪带，用沙蟹或虾；得州不限。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，冬春多，不限数量。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋追饵鱼群。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏季偶尔经过；每日 1 条、≥85 英寸，几乎都放生，别拖上码头。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+best_time: 夏季（5–9 月）码头尾端的马鲛、王鲭和鲨鱼最多，清晨最好；秋季红鼓洄游；冬春羊头鲷、黑鼓和王鱼。
+access: 在 Port Aransas 镇海滩上（Marker D 附近）。码头有管理员，收成人门票加每根竿的费用（12 岁及以下免门票），门票可以用到凌晨 5 点；码头不卖执照。把车停在海滩上要买 Port Aransas 海滩停车年贴。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 码头附近有游泳和冲浪的人，抛竿和吊大鱼注意下方。
+  - 码头南北的海滩有离岸流，海滩救生员只在 Marker D 到 Marker 9 之间值勤。
+tips:
+  - 码头不卖执照：17 岁及以上提前买好得州钓鱼执照和海水附加证。
+  - 镇上还有几个免费码头：Roberts Point Park、Station St. 的 Ancel Brundrett 码头和 Charlie's Pasture 自然保护区的航道边码头。
+sources:
+  - title: Port Aransas 旅游局：钓鱼（码头、防波堤）
+    url: https://www.portaransas.org/things-to-do/fishing/
+  - title: City of Port Aransas：海滩（停车贴、救生员范围）
+    url: https://cityofportaransas.org/departments/parks-and-recreation/port-aransas-beach/
+verified: 2026-12-19
+tide_station: { id: "8775270", name: Port Aransas (H. Caldwell Pier), distance_km: 0.2 }

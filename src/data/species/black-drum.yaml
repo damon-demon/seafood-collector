@@ -33,6 +33,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     底钓：用新鲜的大西洋浪蛤（surf clam）、硬壳蛤肉、蓝蟹块（去壳切半）、peeler 蟹或虾，fish-finder 滑动铅钓组贴底放，鱼咬饵很慢很稳，等竿子明显压下再收线。
@@ -129,6 +133,56 @@ regulations:
     sources:
       - title: FWC Black Drum
         url: https://myfwc.com/fishing/saltwater/recreational/black-drum/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有黑鼓的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有黑鼓的数量限制；联邦也不管理黑鼓。
+    other:
+      - 冬末春初大黑鼓（bull drum）在 Mobile 湾口、Dauphin 岛桥和 Perdido Pass 一带产卵聚集；超过 15 磅的大鱼肉粗、常有寄生虫，多数人放生。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: 不限尺寸（DMR 列为 No Limit）。
+    bag_limit: 不限数量。
+    other:
+      - 全年开放。
+      - 大黑鼓肉粗，一般建议放流、留中小个体。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 全长 16–27 英寸；每人可以有 1 条超过 27 英寸。
+    bag_limit: 每人每日 5 条（日限额即持有限额），其中最多 1 条超过 27 英寸。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。禁止刺网、snagging。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.331 黑鼓
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 14–30 英寸（约 36–76 cm）总长；每人每天可以留 1 条超过 52 英寸（约 132 cm）的，算在每日限额里。
+    bag_limit: 每人每日 5 条；持有量为每日限额的 2 倍。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    sources:
+      - title: TPWD 鼓鱼（红鼓、黑鼓）限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/320937853/medium.jpeg

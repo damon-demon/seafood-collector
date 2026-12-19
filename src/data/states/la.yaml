@@ -1,0 +1,219 @@
+name_zh: 路易斯安那
+name_en: Louisiana
+coast: gulf
+order: 3
+timezone: America/Chicago
+agency:
+  name: 路易斯安那野生动物与渔业局（Louisiana Department of Wildlife and Fisheries，LDWF）
+  url: https://www.wlf.louisiana.gov/
+license_summary: |
+  路易斯安那 18 岁及以上钓鱼、抓蟹、拖虾、采牡蛎都要执照，17 岁及以下免。在"咸水线"（saltwater line，大致沿沿海内陆航道 Intracoastal Waterway 划定；庞恰特雷恩湖、莫雷帕湖、Rigolets、Chef Menteur 和 Calcasieu 航道也算咸水区）以南钓海水鱼，要 Basic Fishing License 加 Saltwater License：居民 $17 + $15，非居民 $68 + $60，非居民 5 日证各 $30，年证从购买日起一年有效。居民只用没有卷线器的竿或手线（不用假饵）、抄网、蟹网、蟹线时，可以只买 $5 的 Hook and Line License。坐持证向导船的乘客可以买 3 日 Charter Passenger Saltwater License（$20）。居民年满 60 岁（1940-06-01 以后出生）买 $5 的 Senior Hunt/Fish，1940-06-01 以前出生的要领免费的 Senior 执照。在 LouisianaOutdoors.com 网上买，可以存进 LA Wallet App，也可以在渔具店买。
+  · 免费附加许可：18 岁以上自己出海（不是包船）要保留金枪鱼、旗鱼、剑鱼、琥珀鱼、石斑、笛鲷（含红鲷）、鬼头刀、刺鲅、军曹鱼、灰鳞鲀，必须先在 LDWF 网上领免费的 ROLP（Recreational Offshore Landing Permit），每年续；包船乘客由船长的 Charter ROLP 覆盖。18 岁以上在咸水线以南弓钓要免费的 Saltwater Bowfishing Permit。
+  · 联邦：在联邦水域钓或留金枪鱼、旗鱼、剑鱼、鲨鱼的船要 NOAA 的 HMS Angling Permit（2026 年 $24，按船办；留鲨鱼要加 shark endorsement）。
+  · 进 LDWF 管理的野生动物管理区（WMA）、州立保护区（refuge）要 WMA Access Permit（年 $20 或 5 日 $5；17 岁及以下免；Sportsman's Paradise、Senior 和终身执照已含），在里面任何活动还要填免费的 Self-Clearing Permit（Rockefeller、Marsh Island 两个保护区除外）。
+  · 免费钓鱼周末：每年 6 月第一个完整周的周末（2026 年是 6/6–6/7），当天居民和非居民都不用买钓鱼执照。
+  · 得州/路易斯安那互惠：两州居民持本州居民执照，可以在 Sabine Lake、Sabine Pass、Sabine River 等边界水域钓鱼，不用另买对方的执照。
+zones:
+  - id: zone-1
+    name_zh: 1 区（东部：密西西比州界—South Pass）
+    short_zh: 1 区（东部）
+    name_en: Shrimp Management Zone 1 (MS/LA state line to South Pass)
+    range: 密西西比州界到密西西比河 South Pass 东岸：庞恰特雷恩湖（Lake Pontchartrain）、莫雷帕湖、博恩湖（Lake Borgne）、Rigolets 和 Chef Menteur 海峡、圣伯纳德区（Hopedale、Shell Beach）、Breton 湾和 Chandeleur 湾、普拉克明区密西西比河东岸。LDWF 的拖虾季按 1/2/3 区分别开关，牡蛎公共渔场也按区定季节；鱼类的尺寸和限额全州相同。
+  - id: zone-2
+    name_zh: 2 区（中部：South Pass—Freshwater Bayou）
+    short_zh: 2 区（中部）
+    name_en: Shrimp Management Zone 2 (South Pass to Freshwater Bayou Canal)
+    range: South Pass 以西到 Freshwater Bayou 运河西岸：普拉克明区河西岸（Venice、Buras、Port Sulphur）、Barataria 湾（Lafitte、Grand Isle）、Port Fourchon、Terrebonne 湾（Cocodrie）、Atchafalaya 湾、Cote Blanche 湾、Vermilion 湾（Cypremort Point）。秋季拖虾季常以 Atchafalaya 河航道 Eugene Island 浮标线为界，东西两段分别开放。
+  - id: zone-3
+    name_zh: 3 区（西部：Freshwater Bayou—得州界）
+    short_zh: 3 区（西部）
+    name_en: Shrimp Management Zone 3 (Freshwater Bayou Canal to TX state line)
+    range: Freshwater Bayou 运河到得克萨斯州界（Sabine River）：卡梅伦区（Cameron、Holly Beach、Rutherford Beach）、Calcasieu 湖（Big Lake）、White Lake、Sabine Lake 路易斯安那一侧。
+  - id: federal
+    name_zh: 墨西哥湾联邦水域（EEZ）
+    short_zh: 联邦水域
+    name_en: Gulf of America federal waters (EEZ)
+    range: 州水域以外到离岸 200 海里。路易斯安那管礁鱼（笛鲷、石斑、琥珀鱼、灰鳞鲀等）的州水域到离岸 9 海里，其他鱼（如红鼓、鲭鱼、金枪鱼）的州水域只到离岸 3 海里。联邦水域由墨西哥湾渔业管理委员会（Gulf Council）和 NOAA 管，规定不完全跟州一样，例如红鼓在联邦水域禁止捕捞和持有。路易斯安那私人钓客和州出租船的红鲷季节由州统一定，州水域和联邦水域通用。
+regions:
+  - id: east
+    name_zh: 庞恰特雷恩湖与圣伯纳德（新奥尔良周边）
+    description: 新奥尔良北面的庞恰特雷恩湖（咸淡水）、Rigolets 和 Chef Menteur 两条通海水道、博恩湖，以及圣伯纳德区 Hopedale、Shell Beach 一带的沼泽和 Breton 湾。湖边防波堤、桥下钓斑点海鳟、红鼓、羊头鲷，码头用蟹网抓蓝蟹；沼泽出船钓红鼓、海鳟，开车一小时内就能到。
+    zones: [ zone-1 ]
+    tide_station: { id: "8761305", name: "Shell Beach, Lake Borgne", lat: 29.86811, lng: -89.67325 }
+  - id: delta
+    name_zh: 密西西比河口三角洲（Venice、Buras）
+    description: 23 号公路走到尽头的 Venice 号称"世界钓鱼之都"：河口淡水带来大量饵鱼，沼泽里红鼓多得出名，出海离深水（大陆坡）最近，几十英里内就能拖钓黄鳍金枪鱼、刺鲅、鬼头刀，石油平台下钓红鲷、琥珀鱼。基本只能坐船，几乎没有岸钓点。
+    zones: [ zone-1, zone-2 ]
+    tide_station: { id: "8760721", name: "Pilottown", lat: 29.17931, lng: -89.25883 }
+  - id: central
+    name_zh: Barataria 与 Terrebonne 湾（Grand Isle、Port Fourchon、Cocodrie）
+    description: 新奥尔良以南的大片沼泽和障壁岛。Grand Isle 是路易斯安那唯一有人住的障壁岛，有海滩冲浪钓和码头；对面的 Elmer's Island 保护区可以涉水钓斑点海鳟；Lafitte 进 Barataria 沼泽，Port Fourchon、Cocodrie 是去近海石油平台和外海的出海港。
+    zones: [ zone-2 ]
+    tide_station: { id: "8761724", name: "East Point, Grand Isle", lat: 29.2633, lng: -89.9567 }
+  - id: atchafalaya
+    name_zh: Atchafalaya 与 Vermilion 湾（Cypremort Point）
+    description: Morgan City 以西的 Atchafalaya 湾、Cote Blanche 湾和 Vermilion 湾，Atchafalaya 河的淡水让湾里水色浑、盐度低，红鼓、黑鼓、斑点海鳟、蓝蟹是主角。Cypremort Point 州立公园有码头和小沙滩，是这一带少有的岸钓抓蟹点。
+    zones: [ zone-2 ]
+    tide_station: { id: "8765251", name: "Cypremort Point", lat: 29.71336, lng: -91.88 }
+  - id: southwest
+    name_zh: 卡梅伦与 Calcasieu 湖（西南，Creole Nature Trail）
+    description: Lake Charles 往南的卡梅伦区：Calcasieu 湖（Big Lake）以大个斑点海鳟和红鼓出名，Cameron 的 Calcasieu Pass 防波堤秋季钓南方牙鲆，Holly Beach、Rutherford Beach 是可以开车上去的乡野海滩，冲浪钓、抓蟹都行。Calcasieu 湖还有路易斯安那少见的公共牡蛎礁可以手采。
+    zones: [ zone-3 ]
+    tide_station: { id: "8768094", name: "Calcasieu Pass", lat: 29.76817, lng: -93.34289 }
+  - id: offshore
+    name_zh: 墨西哥湾外海（联邦水域）
+    description: 离岸 3 海里（礁鱼 9 海里）以外的联邦水域，有几千座石油天然气平台和人工鱼礁，是钓红鲷、琥珀鱼、军曹鱼和潜水打鱼的主要地方；再往外的大陆坡（Venice 外几十英里）有黄鳍金枪鱼、刺鲅、鬼头刀和旗鱼。从 Venice、Port Fourchon、Grand Isle、Cocodrie、Cameron 出海，只有州规定不够，还要守联邦规定。
+    zones: [ federal ]
+    tide_station: { id: "8760922", name: "Pilots Station East, S.W. Pass", lat: 28.9322, lng: -89.4075 }
+alerts:
+  - title: LDWF 休闲海水鱼季节与限额（Recreational Saltwater Finfish）
+    url: https://www.wlf.louisiana.gov/page/recreational-saltwater-finfish
+    note: 红鲷、琥珀鱼、石斑、灰鳞鲀的季节和临时变更以这里为准（法规手册指定的官方页；本站脚本打不开 LDWF 网站，内容按州公报紧急规定和 eRegulations 手册核对）。截至 2026-12-19：红鲷私人船季 9/7 起关闭、琥珀鱼 10/14 起关闭到 2027-09-01、gag 石斑关闭到 2027-09-01。
+  - title: 路易斯安那州公报：紧急规定（Emergency Rules）
+    url: https://www.doa.la.gov/doa/osr/emergency-rules/
+    note: LDWF 用紧急规定开关拖虾季、红鲷季和牡蛎季，这里按月列出全文（Word 文件）。最新一条：2026 秋季内陆（inside waters）拖虾季 12/21 18:00 关闭，1 区的 Rigolets、Chef Menteur、博恩湖、密西西比湾、Breton 和 Chandeleur 湾等水域除外。
+  - title: 路易斯安那卫生局 LDH 贝类采收区开关（Molluscan Shellfish Program）
+    url: https://ldh.la.gov/page/molluscan-shellfish-program
+    note: 牡蛎渔场即使在 LDWF 季节内，也可能因大雨、河水上涨或水质被 LDH 临时关闭，采牡蛎前一定先查（本站脚本打不开 LDH 网站，没有收录每日开关状态）。Calcasieu 湖 West Cove 等"有条件管理区"的状态可打 1-800-256-2775。
+  - title: LDWF 牡蛎季节（Oyster Season）
+    url: https://www.wlf.louisiana.gov/page/oyster-season
+    note: 各公共牡蛎渔场 2026/2027 季的开放日期。休闲采牡蛎每人每日 2 袋（Calcasieu 湖 1 袋），只能徒手或用牡蛎钳（tongs），日落后半小时到日出前半小时禁止采。
+activities:
+  tidepool:
+    intro: |
+      路易斯安那几乎没有礁石潮池，潮差也小（多数地方一天一涨一落、只有 1 英尺上下），这里的"赶海"主要是在码头、桥边和沼泽岸边用蟹网（crab net）、蟹线抓蓝蟹，用抛网撒白虾和褐虾，以及在开放的公共牡蛎礁徒手采牡蛎。蓝蟹全年都能抓，夏秋最多；虾跟着季节走，春季拖虾季（5–7 月）和秋季（8–12 月）近岸虾最多。
+      牡蛎只在 LDWF 公布开放的公共渔场、季节内、而且 LDH 没有因水质关闭时才能采，大部分地方要坐船才能到；Calcasieu 湖是少数能涉水手采的地方。夏天沼泽蚊虫多、天气热，带足水和防晒。
+    rules:
+      - 18 岁及以上要执照。居民只用蟹网、蟹线（不用蟹笼）可以只买 $5 的 Hook and Line License；用抛网撒虾要 Basic Fishing License，在咸水区还要 Saltwater License；采牡蛎（徒手或牡蛎钳）要 Basic + Saltwater。进 WMA 或州立保护区还要 WMA Access Permit 和 Self-Clearing Permit。
+      - 蓝蟹没有休闲最小尺寸，每人每日 12 打（144 只），持有也是 12 打；抱卵的母蟹（berried，腹部挂着橙色或黑色卵团）一律立即放回。
+      - 抛网半径不超过 8.5 英尺；抄网框直径不超过 3 英尺；饵网（bait seine）长不超过 30 英尺、网目不超过 1/4 英寸，只能徒步手拉。用抛网、抄网、饵网捞虾每船或每车合计：拖虾季开放时每天最多 100 磅，关闭时每天最多 50 磅，只能自己吃或作饵，不能卖。
+      - 牡蛎：只能在 LDWF 开放的公共牡蛎区，或经租户书面同意的私人租区采；LDH 关闭的区域任何时候都不能采。公共区牡蛎壳长（铰合部到壳口）至少 3 英寸，小的和空壳要在礁上就地挑出放回；每人每日 2 袋（Calcasieu 湖 1 袋）；日落后半小时到日出前半小时禁止采；采的牡蛎要在路易斯安那上岸。
+      - 2026/2027 公共牡蛎季（LDWF 紧急规定）：密西西比河以东、MRGO 航道以北和 Hackberry Bay、Little Lake 是 2026-11-02 到 2027-04-02；MRGO 以南 11/2–11/27 已结束；Vermilion、Cote Blanche、Atchafalaya 湾 10/12 到 2027-04-02；Calcasieu 湖 West Cove 10/19、东岸 11/1 起到 2027-04-30；Sister Lake 2027-03-01 到 03-20。Bay Gardene、Sabine Lake、人工鱼礁等全季关闭。
+      - 食品安全：生吃牡蛎有感染创伤弧菌（Vibrio vulnificus）的风险，夏季更高；肝病、免疫力低的人不要生吃，伤口别泡海水。
+    gear:
+      - 蟹网（crab net / drop net）或蟹线、鸡脖子或鱼头作饵、长柄抄网
+      - 抛网（半径不超过 8.5 英尺）、桶和充气泵（留活虾作饵）
+      - 牡蛎钳或厚手套、牡蛎刀、量壳尺（3 英寸）、网袋
+      - 防水靴、防蚊液、帽子和防晒
+      - 冷藏箱和冰（蓝蟹要活着带回，别泡在冰水里）
+    sources:
+      - title: LDWF 2026 路易斯安那钓鱼法规手册（eRegulations 官方合作版 PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26LAFW_LR7.pdf
+      - title: eRegulations 路易斯安那：Crabbing（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/crabbing
+      - title: eRegulations 路易斯安那：Shrimping（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/shrimping
+      - title: eRegulations 路易斯安那：Oystering（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/oystering
+      - title: 路易斯安那州公报紧急规定 2609#027：2026/2027 公共区牡蛎季
+        url: https://www.doa.la.gov/media/t1ycovew/2609emr027.docx
+      - title: eRegulations 路易斯安那：Licenses & Fees（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/licenses-fees
+  shore:
+    intro: |
+      路易斯安那岸钓的主角是斑点海鳟（当地叫 speckled trout、speck）、红鼓（redfish）、黑鼓、羊头鲷和南方牙鲆（flounder），都在咸淡水交界的湖岸、桥墩、防波堤和障壁岛海滩。新奥尔良的庞恰特雷恩湖岸、Rigolets 和 Chef Menteur 海峡开车就到；Grand Isle 和 Elmer's Island 海滩夏季涉水钓海鳟；西南的 Cameron 防波堤秋季钓牙鲆洄游，Holly Beach、Rutherford Beach 冲浪钓。
+      全年都能钓：春秋最好，夏季清晨和傍晚、冬季冷锋过后的深水道里海鳟聚集。很多岸边是私人土地或保护区，进 WMA、州立保护区要买 WMA Access Permit。
+    rules:
+      - 18 岁及以上要 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）。17 岁及以下免；6 月第一个完整周的周末是免费钓鱼周末。
+      - 常见鱼限额：红鼓全长 18–27 英寸、每人每日 4 条，不能留超过 27 英寸的；斑点海鳟全长 13–20 英寸、每人 15 条，其中最多 2 条可以超过 20 英寸；黑鼓全长 16–27 英寸、每人 5 条，最多 1 条超过 27 英寸；南方牙鲆不限尺寸、每人 10 条，每年 10/15–11/30 禁止持有；西班牙马鲛叉长 12 英寸、15 条；鲻鱼每天 100 磅。羊头鲷、黄鱼、白海鳟、王鱼、鲳鲹、杰克鱼等表里没列的鱼不限尺寸。
+      - 持有：上岸离开水后最多持有 2 天的限额，但人在水上或正在钓鱼时不能超过 1 天的限额。在美国 90 号公路以南的公共下水点出发、连续在水上（或只能坐船到的营地）2 天以上，凭下水收据红鼓和海鳟可以持有 3 天限额，要整条或去内脏、按种分袋并标日期和姓名执照号。
+      - 所有海水鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的除外；90 号公路以南多日行程的红鼓、海鳟、牙鲆有例外，要留皮便于识别、分袋标记）。
+      - 合法钓法：钓竿、手线、拖钓、飞钓、弓箭（18 岁以上要免费 Bowfishing Permit）、抄网。南方牙鲆可以用无倒刺鱼叉或多齿倒刺叉（gig）夜间照灯叉；其他鱼不能用叉。禁止刺网、snagging（拉钩）、电鱼、毒鱼。
+      - 抓蟹用蟹笼：每个持证人最多 10 个，笼顶中央挂写有执照号的不锈钢锁扣牌（或塑料饵盒标记），系直径至少 6 英寸的实心浮标（路易斯安那 70 号公路以西免标），每笼至少 3 个内径 2⅜ 英寸的逃生环；日落后半小时到日出前半小时不能收放蟹笼；不能放在航道和河口入口；Tchefuncte 河禁止蟹笼。
+      - 2027 年 2 月有几片水域为清理废弃蟹笼临时禁止放蟹笼（见临时规定），期间留在里面的笼子算废弃物会被清走。
+      - 禁止捕捞、立即放回：大石斑鱼（goliath grouper）、拿骚石斑、海龟、锯鳐、海湾鲟（Gulf sturgeon）、海豚、海牛，以及禁捕鲨鱼名单上的鲨鱼。
+      - 食用：州卫生局对部分水域的鱼有汞或化学物质食用建议，墨西哥湾王鲭、军曹鱼、黑鳍金枪鱼、琥珀鱼有专门限量建议，详见 LDEQ 鱼类食用建议页。
+    gear:
+      - 7 英尺左右中轻型旋转竿、10–20 磅编织线加 20–30 磅碳线前导
+      - popping cork（响漂）配活虾或软虾饵——钓海鳟和红鼓最常用
+      - jig 头配软饵（paddle tail）、小勺形亮片（gold spoon，钓红鼓）
+      - 底钓：carolina rig、圆钩、鲜虾或切块鱼（钓黑鼓、羊头鲷、黄鱼）
+      - 量鱼尺（红鼓、海鳟有上下限）、钳子、冷藏箱
+      - 涉水钓：涉水裤或防刺鞋、拖鱼绳（stringer）——注意黄貂鱼，拖着脚走
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法钓法、带鱼上岸规定、禁捕物种）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+      - title: eRegulations 路易斯安那：License Information（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/license-information
+      - title: eRegulations 路易斯安那：Crabbing（蟹笼规定）
+        url: https://www.eregulations.com/louisiana/fishing/crabbing
+      - title: 路易斯安那行政法典 LAC 第 76 编（野生动物与渔业，含 §363 红鼓、§341 海鳟、§367 废弃蟹笼清理）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+      - title: LDEQ 鱼类食用与游泳建议（2026-09-24 更新）
+        url: https://deq.louisiana.gov/page/fishing-consumption-and-swimming-advisories
+  boat:
+    intro: |
+      路易斯安那是全美休闲海钓最发达的州之一：沼泽里坐向导的平底湾船（bay boat）钓红鼓、斑点海鳟几乎天天能钓到；出海从 Venice、Port Fourchon、Grand Isle、Cocodrie、Cameron 出发，近海石油平台下钓红鲷、灰笛鲷、军曹鱼、琥珀鱼，Venice 外的深水区以黄鳍金枪鱼闻名。红鲷、琥珀鱼、石斑、灰鳞鲀季节短，而且年内常靠紧急规定改动，出海前一定要查当时开没开。
+      墨西哥湾冬季冷锋多、风浪大，夏秋是飓风季；沼泽水道复杂、浅滩多，新手建议坐持证向导船。
+    rules:
+      - 船上 18 岁及以上每人要 Basic + Saltwater 执照（包船乘客可以买 3 日 Charter Passenger License，$20）。自己的船要保留金枪鱼、旗鱼、剑鱼、琥珀鱼、石斑、笛鲷、鬼头刀、刺鲅、军曹鱼、灰鳞鲀，18 岁以上每人要免费 ROLP；钓金枪鱼、旗鱼、剑鱼、鲨鱼还要联邦 HMS Angling Permit（按船，$24）。
+      - 州水域范围：礁鱼（笛鲷、石斑、琥珀鱼、灰鳞鲀等）到离岸 9 海里，其他鱼到 3 海里，再往外是联邦水域。红鼓在联邦水域禁止捕捞和持有（离岸 3 海里以外的大红鼓只能钓放）。
+      - 红鲷：全长至少 16 英寸，2026 年每人每日 4 条（州定季节，州和联邦水域通用）。2026 年私人船和州出租船季节：5/1–8/9 每天开放，8/27–8/30、9/4–9/7 重开，之后关闭至另行通知；持联邦礁鱼许可的出租船按联邦季节（2026 年 6/1–10/25），联邦季关闭时这些船在州水域也不能钓红鲷。包船的船长和船员不能留红鲷、琥珀鱼和石斑。2027 年季节待公布。
+      - 其他礁鱼：灰笛鲷（mangrove）、黄尾、cubera 笛鲷全长 12 英寸，与其他笛鲷合计每人 10 条（不含红鲷、朱笛鲷、lane 笛鲷）；朱笛鲷（vermilion）全长 10 英寸、lane 笛鲷 8 英寸，与 almaco 杰克、灰鳞鲀、方头鱼合计每人 20 条，其中朱笛鲷最多 10 条、灰鳞鲀最多 1 条；灰鳞鲀叉长 15 英寸，1–2 月和 6–7 月禁留；高体鰤（greater amberjack）叉长 34 英寸、每人 1 条，2026 季 9/1–10/13，之后关闭到 2027-09-01；石斑合计每人 4 条（gag 最多 2 条，全长 24 英寸，2026 年只开 9 月，之后关闭到 2027-09-01；红石斑最多 2 条，20 英寸）。
+      - 远洋鱼：黄鳍金枪鱼弯叉长 27 英寸、每人 3 条；大眼金枪鱼 27 英寸、不限数量；刺鲅每人 5 条（2026 年新规）；王鲭叉长 24 英寸、3 条；军曹鱼叉长 36 英寸、每人 1 条、每船最多 2 条；鬼头刀州法规表没有列出（不限尺寸和数量）；剑鱼下颌叉长 47 英寸、每人 1 条、每船 4 条；蓝枪鱼、白枪鱼、旗鱼按最小尺寸、不限数量，钓到剑鱼、枪鱼、蓝鳍金枪鱼要在上岸 24 小时内向 NOAA 报告。
+      - 鲨鱼：大西洋尖吻鲨（sharpnose）、双髻鲨（bonnethead）不限尺寸，每人每趟各最多 1 条（不论出海多久）；黑鳍鲨（blacktip）、公牛鲨 2026 年起州水域不限尺寸和数量，但联邦水域有尺寸和数量限制；其他可留的鲨鱼叉长至少 54 英寸、每船每趟合计 1 条；灰鲭鲨（shortfin mako）2026 年起禁留；禁止割鳍弃身。
+      - 联邦水域钓礁鱼：用天然饵要用非不锈钢圆钩，船上要有脱钩器（dehooking device）。联邦要求的 descending device / 放气针在 2026-01-14 之后已不再是硬性规定，但从深水拉上来的鱼放生时仍建议用。
+      - 鱼上岸前保留头尾；金枪鱼、剑鱼、鲨鱼上岸前不能去皮刮鳞（够尺寸的金枪鱼可以去头）。在水上不能持有鱼片，船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅。
+      - 拖虾：休闲拖网（不超过 25 英尺）只能在拖虾季开放的州水域用，每船每天最多 250 磅（带头），要 Basic + Saltwater；拖网不能无人看管；Grand Isle 海滩外 500 英尺内 5/1–9/15 禁拖；庞恰特雷恩湖部分水域、莫雷帕湖全年禁拖。在联邦水域拖虾要联邦许可和海龟逃生装置（TED）。
+      - 食用建议（LDH）：育龄女性和 7 岁以下儿童不吃墨西哥湾王鲭，军曹鱼、黑鳍金枪鱼、琥珀鱼每月最多 1 餐；其他人不吃全长超过 39 英寸的王鲭，较小的王鲭每月最多 2 餐，军曹鱼、黑鳍金枪鱼、琥珀鱼合计每月最多 4 餐。
+    gear:
+      - 救生衣、VHF 无线电、GPS（沼泽水道容易迷路）
+      - 湾船钓：中轻型竿、popping cork、软饵、活虾
+      - 平台底钓：中重型竿、50–80 磅编织线、圆钩（非不锈钢）、脱钩器、量鱼尺
+      - 金枪鱼：重型拖钓竿和卷线器、活饵或 popper，按船办好 HMS Angling Permit
+      - 冷藏箱和大量冰、晕船药、防晒
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（ROLP、联邦许可、联邦水域装备要求）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+      - title: 路易斯安那州公报紧急规定 2609#013：2026 红鲷季重开与关闭
+        url: https://www.doa.la.gov/media/0q1pklep/2609emr013.docx
+      - title: 路易斯安那州公报紧急规定 2611#001：2026 高体鰤休闲季关闭
+        url: https://www.doa.la.gov/media/rnund3op/2611emr001.docx
+      - title: 路易斯安那州公报紧急规定 2606#017：2026 gag 石斑休闲季调整
+        url: https://www.doa.la.gov/media/4fdirhg3/2606emr017.docx
+      - title: NOAA FB26-014：2026 墨西哥湾联邦许可出租船红鲷季（6/1–10/25）
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+      - title: NOAA FB26-029：2026 墨西哥湾联邦水域高体鰤休闲季
+        url: https://www.fisheries.noaa.gov/bulletin/recreational-fishing-season-length-announcement-greater-amberjack-federal-waters-gulf
+      - title: NOAA FB26-024：2026 墨西哥湾联邦水域 gag 休闲季
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gag-recreational-season-federal-waters-gulf
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: eRegulations 路易斯安那：Shrimping（休闲拖网规定）
+        url: https://www.eregulations.com/louisiana/fishing/shrimping
+      - title: LDEQ 2026 汞食用建议表（含墨西哥湾王鲭、军曹鱼、琥珀鱼）
+        url: https://www.deq.louisiana.gov/assets/docs/Water/Mercury/2026-ADVISORIES_TABLE_includes-Sept_2026_updates.pdf
+  dive:
+    intro: |
+      路易斯安那的潜水几乎都是在外海石油天然气平台（rig）下打鱼：平台腿上长满藤壶和珊瑚，聚集红鲷、灰笛鲷、羊头鲷、军曹鱼、琥珀鱼、刺鲅和入侵的狮子鱼。密西西比河和 Atchafalaya 河的泥水让近岸能见度很差，一般要到离岸 15–30 英里以外的"蓝水"才看得清，所以基本都是有经验的潜水员坐船去，没有岸潜点。
+      夏季（5–9 月）海况最好、能见度最高；平台周围水流急、有船只往来，务必结伴潜水、挂潜水旗，有的平台禁止靠近（以作业方标示为准）。
+    rules:
+      - 18 岁及以上要 Basic + Saltwater 执照；用水肺（scuba）抓鱼也要执照。自己的船要保留礁鱼和远洋鱼，18 岁以上每人要免费 ROLP。
+      - 潜水员（skin diver）在海水里唯一合法的取鱼方法是：人在水下时用标准鱼枪或鱼叉（standard spearing equipment）。红鼓可以用鱼枪；旗鱼、枪鱼不能用鱼枪。水面上用叉只允许叉南方牙鲆。
+      - 鱼枪打的鱼同样要守尺寸、限额和季节（红鲷、琥珀鱼、石斑、灰鳞鲀季节外不能留）；州水域礁鱼到离岸 9 海里，外面按联邦规定。联邦"受压区"（stressed area，墨西哥湾近岸一带）禁止用 powerhead（爆炸式鱼枪头）打礁鱼。
+      - 狮子鱼是入侵物种，没有尺寸和数量限制，鼓励多打；毒刺被刺伤要立刻用尽量热（不烫伤）的水泡伤口并就医。
+      - 鱼上岸前保留头尾，在水上不能持有鱼片。
+    gear:
+      - 鱼枪（反手 band gun 或 pneumatic），平台底下用中长枪
+      - 潜水刀、手套、浮标和潜水旗（dive flag）
+      - 狮子鱼：三叉矛（pole spear）和防刺容器（ZooKeeper 之类）
+      - 防寒衣（冬季水温约 18–20 °C）、潜水电脑表
+      - 船上：救生衣、VHF 无线电、急救箱
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法取鱼方法、潜水员规定）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+      - title: eRegulations 路易斯安那：Definitions（海水游钓鱼 game fish 定义）
+        url: https://www.eregulations.com/louisiana/fishing/definitions
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eCFR 50 CFR 622.35（墨西哥湾受压区等限制区）
+        url: https://www.ecfr.gov/current/title-50/section-622.35
+mpa:
+  file: mpa-la.geojson
+  source: LDWF / NOAA
+  url: https://flowergarden.noaa.gov/management/regulations.html
+verified: 2026-12-19

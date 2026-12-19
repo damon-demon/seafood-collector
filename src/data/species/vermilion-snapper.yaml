@@ -1,0 +1,135 @@
+name_zh: 朱笛鲷
+name_en: Vermilion Snapper
+scientific: Rhomboplites aurorubens
+aliases: [ 红鲷仔, 线鲷, vermilion snapper, beeliner, B-liner, mingo, mingo snapper ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 个头不大但肉白细嫩、味道清甜，和红鲷很像，整条清蒸或煎都好；是墨西哥湾和美东南派对船上最常带回家的底鱼之一。
+activities: [ boat, dive ]
+summary: 美东南和墨西哥湾大陆架礁石上成群的小型红色笛鲷，1–3 磅居多，常在红鲷不开放的时候当派对船的主角；限额比红鲷宽松，好钓又好吃。
+identification: |
+  身体细长、侧扁，鲜红到朱红色，背部颜色较深，腹部偏白；体侧上半部有几条断断续续、斜向的蓝色细纹，侧线以下有几条黄色细纵纹。嘴小、上颌没有明显的犬齿；眼睛大；尾鳍深凹；背鳍连续，前部硬棘、后部软条。
+  常见 10–16 英寸、1–3 磅，最大约 24 英寸。和红鲷混在一起时，看嘴小、身体细长、身上有黄纹这几点。
+lookalikes:
+  - name: 红鲷（Red Snapper）
+    species: red-snapper
+    note: 头更大更尖、嘴大、上颌有犬齿，身体高、没有黄色细纹，个头常大得多；季节和限额管得严得多，一定要分清。
+  - name: Lane 笛鲷（Lane Snapper）
+    scientific: Lutjanus synagris
+    note: 粉红色，体侧有几条明显的黄色纵纹，侧线下方背鳍软条下有一个黑斑；多在较浅的沙底和礁边。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11926604/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/11926604
+  - name: 红加吉（Red Porgy）
+    scientific: Pagrus pagrus
+    note: 鲷科，身体更高、额头圆，体侧有很多蓝色小点，没有黄纹；美东南底钓时常一起上钩，规定不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/25844058/medium.jpg
+      credit: (c) whodden, some rights reserved (CC BY-NC), uploaded by whodden
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/25844058
+habitat: 北卡到巴西的大西洋西岸和整个墨西哥湾，以美东南和墨西哥湾北部最多。成群生活在大陆架外缘的礁石、岩脊、沉船、人工鱼礁和石油平台附近，一般水深 80–400 英尺（约 25–120 m），常离底几米到十几米成群游动，比红鲷更喜欢往上层浮。
+distribution:
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    船钓：在礁石或平台上方定位，用高低钩（chicken rig，2–3 个小钩）挂切成小块的鱿鱼、沙丁鱼或 cigar minnow，沉到底再往上收几圈，鱼常在离底一段的水层。小钩比大钩好，大钩容易只钓到红鲷和其他大鱼。
+    潜水：成群在礁石上方游，有经验的潜水员可以用鱼枪打，以本州规定为准。
+  gear: 中型船钓竿、20–40 磅线、2/0–4/0 小圆钩、4–12 盎司铅坠视水深和流速；脱钩器，深水放鱼时用 descending device。
+  best_time: 全年都能钓，天气好就出海；派对船常在冬春红鲷不开放时专门钓它。一天里水流适中时咬口最好。
+  tips: 鱼群往往很集中，钓到一条就在原地多放几次。墨西哥湾和南大西洋各州、联邦水域的尺寸和限额不同（常和其他笛鲷、灰鳞鲀等算在一个合计限额里），出海前看本州页面。
+eating:
+  taste: 肉白、细嫩、带甜味，和红鲷相近，个小刺也好挑。
+  prep: 上船后冰镇；刮鳞去内脏后整条清蒸、煎或烤，大一点的取鱼排。头骨熬汤很鲜。
+  recipes: [ 清蒸朱笛鲷, 香煎鱼, 红烧鱼, 椒盐鱼, 鱼头豆腐汤, 美式黑椒烤鱼（blackened snapper） ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘和鳃盖边缘锋利，摘钩时小心。
+    - 从深水拉上来的鱼鱼鳔会膨胀，不留的鱼尽快用 descending device 送回深处放生，存活率高很多。
+    - 外海航程远，注意天气和海况；新手建议坐出租船或派对船（party boat / headboat）。
+regulations:
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。
+    min_size: ≥10 英寸（约 25 cm）总长。
+    bag_limit: 每人每日 10 条（联邦水域这 10 条算在礁鱼合计 20 条里）。
+    other:
+      - 联邦尺寸也是 ≥10 英寸总长。
+      - 当地叫 beeliner，红鲷季外出租船常主钓这个。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Saltwater Reef Fish Endorsement（礁鱼名单 Rule 220-3-.46）
+        url: https://www.outdooralabama.com/saltwater-fishing/saltwater-reef-fish-endorsement
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼联邦尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.37
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼联邦限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有还要免费的 MS-ROLP（每年领，持终身执照的也要；出租船船长的 ROLP 涵盖付费乘客）。
+    min_size: ≥10 英寸总长（州和联邦相同）。
+    bag_limit: 每人每日 10 条，算在礁鱼合计 20 条以内（州和联邦相同）。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    other:
+      - 全年开放；离岸礁盘和平台。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Reef Fish）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留这种鱼还要免费的 ROLP（Recreational Offshore Landing Permit），包船由船长的 Charter ROLP 覆盖。
+    min_size: 全长 10 英寸（州和联邦水域相同）。
+    bag_limit: 每人每日最多 10 条，计入每人 20 条礁鱼合计（朱笛鲷、lane 笛鲷、almaco 杰克、灰鳞鲀、方头鱼类；其中灰鳞鲀最多 1 条）。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。
+    other:
+      - 州水域管礁鱼到离岸 9 海里；在联邦水域钓礁鱼，用天然饵要用非不锈钢圆钩，船上要有脱钩器（联邦 descending device / 放气针要求已于 2026-01-14 到期，放深水鱼时仍建议用）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼最小尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。
+    min_size: 10 英寸（约 25 cm）总长（得州和联邦一样）。
+    bag_limit: 得州不限数量；联邦水域每人每日最多 10 条，算在礁鱼合计 20 条里。
+    methods: 竿钓；非游钓鱼，也可以用鱼枪。
+    other:
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+      - 钓礁鱼时：州水域要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法要求船上备好减压下沉器或放气针，这一条在联邦法规里标注有效到 2026-01-14，之后是否延续未能核实（TPWD 手册仍写联邦水域有类似要求），照样带上最稳妥。
+      - NOAA：有联邦礁鱼出租许可的船（多数 party boat、charter）在州水域钓礁鱼时，也要按联邦和州规定中更严的那个执行。
+      - 联邦水域全年没有关闭季。
+      - Flower Garden Banks 保护区采样：2013 年采的梭鱼、Warsaw 石斑、高体鰤和 vermilion 笛鲷中 48% 测出雪卡毒素，19% 达到致病水平；DSHS 对 Flower Garden Banks 发有雪卡毒素食用警示，那一带的大型掠食鱼尽量少吃。
+    sources:
+      - title: TPWD 笛鲷（lane、vermilion、红鲷）限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/snapper-bag-length-limits
+      - title: 联邦法规 50 CFR 622.37（墨西哥湾礁鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: 联邦法规 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+      - title: Flower Garden Banks 国家海洋保护区：雪卡毒素
+        url: https://flowergarden.noaa.gov/visiting/ciguatera.html
+      - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/395302668/medium.jpg
+  credit: (c) IHUNTA, some rights reserved (CC BY-NC), uploaded by IHUNTA
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/395302668

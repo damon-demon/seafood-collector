@@ -558,5 +558,109 @@
     "url": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
     "start": "Groupers",
     "end": "Additional Grouper Resources"
+  },
+  {
+    "id": "al-adcnr-season-closures",
+    "state": "al",
+    "name": "亚拉巴马海水季节关闭和公告（ADCNR MRD：红鲷、灰鳞鲀、琥珀鱼、gag、牡蛎）",
+    "url": "https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates",
+    "start": "Alabama Saltwater Season Closures, Notices, and Updates",
+    "end": "Main navigation"
+  },
+  {
+    "id": "al-adcnr-size-creel",
+    "state": "al",
+    "name": "亚拉巴马海水鱼类尺寸和限额（ADCNR MRD）",
+    "url": "https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits",
+    "start": "Saltwater Recreational Size & Creel Limits",
+    "end": "Purchase Licenses"
+  },
+  {
+    "id": "al-adcnr-snapper-check",
+    "state": "al",
+    "name": "亚拉巴马红鲷季和 Snapper Check（ADCNR MRD）",
+    "url": "https://www.outdooralabama.com/mrd-fisheries-section/red-snapper-faqs",
+    "start": "Snapper Check Information",
+    "end": "Purchase Licenses"
+  },
+  {
+    "id": "ms-dmr-public-notices",
+    "state": "ms",
+    "name": "密西西比 DMR 公告（捕虾季开关、牡蛎、临时变通令、法规修订）",
+    "url": "https://dmr.ms.gov/category/public-notices/",
+    "start": "PUBLIC NOTICES",
+    "end": "« Previous"
+  },
+  {
+    "id": "ms-dmr-rec-limits",
+    "state": "ms",
+    "name": "密西西比海水鱼类尺寸和限额（DMR）",
+    "url": "https://dmr.ms.gov/recreational-catch-limits/",
+    "start": "RECREATIONAL SIZE AND POSSESSION LIMITS",
+    "end": "RELATED LINKS"
+  },
+  {
+    "id": "ms-dmr-snapper",
+    "state": "ms",
+    "name": "密西西比红鲷季（DMR Red Snapper 页）",
+    "url": "https://dmr.ms.gov/snapper/",
+    "start": "RED SNAPPER",
+    "end": "9 NAUTICAL MILE LINE FOR REEF FISH ONLY"
+  },
+  {
+    "id": "ms-dmr-shrimp-status",
+    "state": "ms",
+    "name": "密西西比捕虾季状态（DMR Shrimp & Crab 页）",
+    "url": "https://dmr.ms.gov/shrimp-crab/",
+    "start": "SHRIMP SEASON STATUS",
+    "end": "SHRIMP & CRAB NEWS"
+  },
+  {
+    "id": "la-ereg-saltwater-creel",
+    "state": "la",
+    "name": "路易斯安那海水鱼尺寸和限额（eRegulations 官方合作版手册，含当年新规定表）",
+    "url": "https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits",
+    "start": "Last Updated:",
+    "end": "PDF Downloads"
+  },
+  {
+    "id": "la-louisiana-register",
+    "state": "la",
+    "name": "路易斯安那州公报（Louisiana Register）每月一期（LDWF 正式规则和拟议规则，如废弃蟹笼清理、限额修改）",
+    "url": "https://www.doa.la.gov/doa/osr/louisiana-register/",
+    "start": "Louisiana Register Volumes",
+    "end": "Link To Top Of Screen"
+  },
+  {
+    "id": "tx-tpwd-red-snapper",
+    "state": "tx",
+    "name": "得州 TPWD 红鲷季节（州水域和联邦水域私人钓季开关、顶部公告）",
+    "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/red-snapper",
+    "start": "Red Snapper",
+    "end": "Limits and Restrictions"
+  },
+  {
+    "id": "tx-dshs-shellfish-status",
+    "state": "tx",
+    "name": "得州 DSHS 贝类采收区状态（牡蛎分区开关，TPWD 和卫生原因关闭都在这里）",
+    "url": "https://www.dshs.texas.gov/seafood-aquatic-life-group/information-on-consumption-advisories-possession-bans-rescinded-orders-seafood-aquatic-life/shellfish-harvest-map",
+    "start": "Status of Shellfish Harvesting Areas",
+    "end": "Shellfish Status Information"
+  },
+  {
+    "id": "tx-noaa-gulf-closures",
+    "state": "tx",
+    "name": "NOAA 墨西哥湾联邦水域季节性关闭和当前状态（红鲷出租船季、高体鰤、灰石斑、灰鳞鲀）",
+    "url": "https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america",
+    "start": "NOTE: Fishing for certain species may be closed",
+    "end": "NOTES"
+  },
+  {
+    "id": "tx-tpwd-red-tide",
+    "state": "tx",
+    "name": "得州 TPWD 赤潮状态（有赤潮时才更新，按沿海四个片区报告死鱼和藻浓度）",
+    "url": "https://tpwd.texas.gov/landwater/water/environconcerns/hab/redtide/status.phtml",
+    "start": "Current Status",
+    "end": "Back to Top"
   }
 ]

@@ -40,6 +40,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     底钓：用 Carolina rig（滑动铅坠 + 转环 + 30–50 cm 前导 + 钩）挂活泥鳅鱼（mud minnow）、小鲻鱼或活虾，在码头桩、桥墩、潮沟口、牡蛎礁边慢慢拖。
@@ -122,6 +126,82 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/flounder/
       - title: FWC Spearing（Volusia 县规定）
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 每年 11 月整月（11/1–11/30）禁止捕捞和持有比目鱼，其余时间开放。亚拉巴马的比目鱼规定适用于所有比目鱼（southern flounder、gulf flounder 等）。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。用 gig 夜里戳比目鱼也要这张执照。
+    min_size: ≥14 英寸（约 36 cm）总长。
+    bag_limit: 每人每日 5 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 10-31
+          - from: 12-01
+            to: 12-31
+        note: 每年 11/1–11/30 禁捕（秋季比目鱼出湾产卵的高峰期）。
+    methods: 钩钓、gig（夜里打灯戳）都可以；Mobile 湾东岸夏季"Jubilee"时在岸边捡到的比目鱼同样要守尺寸、限额和执照规定。
+    other:
+      - MRD 和南亚拉巴马大学在持续做斑点海鳟、比目鱼的资源评估，规定可能再变，出发前看 ADCNR 限额页。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: ADCNR：Saltwater Recreational Licenses
+        url: https://www.outdooralabama.com/licenses/saltwater-recreational-licenses
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: ≥12 英寸总长（Paralichthys 属所有比目鱼）。
+    bag_limit: 每人每日 10 条（Paralichthys 属合计）。
+    other:
+      - 全年开放。
+      - 鱼送到最终目的地前要保留头尾（可以去内脏）。
+      - 用鱼叉（gig）叉比目鱼的具体规定本站未能核实，问 DMR (228) 374-5000。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 每年 10/15–11/30 禁止持有（秋季洄游产卵期），其余时间开放。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 不限。
+    bag_limit: 每人每日 10 条。
+    seasons:
+      - open:
+          - from: 12-01
+            to: 10-14
+        note: 10/15–11/30 不论在哪里钓到都不能持有，只能放回。
+    methods: 钓竿、手线；牙鲆是唯一可以在水面上用无倒刺鱼叉或多齿倒刺叉（gig）取的海水鱼（夜间照灯叉牙鲆很常见），潜水时也可以用标准鱼枪。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（90 号公路以南多日行程例外）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（牙鲆可以用无倒刺叉或多齿叉）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+      - title: 路易斯安那行政法典 LAC 76:VII.353 南方牙鲆
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 15 英寸（约 38 cm）总长，所有比目鱼种都一样。
+    bag_limit: 每人每日 5 条（所有比目鱼合计）；持有量等于每日限额。
+    seasons:
+      - open:
+          - from: 12-15
+            to: 10-31
+        note: 每年 11/1–12/14 全面禁留（限额为 0），州水域和联邦水域带回得州都一样。
+    methods: 竿钓或夜里在浅滩打灯用鱼叉刺（gigging）都可以；非游钓鱼也可以用鱼枪。
+    sources:
+      - title: TPWD 比目鱼限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/70711277/medium.jpg

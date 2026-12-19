@@ -147,6 +147,7 @@ function checkState(st) {
     for (const s of l.species) {
       if (!allSpecies.has(s.id)) { err(file, `物种 ${s.id} 不存在`); continue; }
       if (!regionsOf(s.id).has(l.region)) err(file, `物种 ${s.id} 在该州的 distribution 里没有区域 ${l.region}`);
+      for (const a of s.activities) if (!l.activities.includes(a)) err(file, `物种 ${s.id} 的活动 ${a} 不在地点 activities 里`);
       for (const w of s.waters ?? []) if (!waters.has(w)) err(file, `物种 ${s.id} 的水域 ${w} 不存在`);
     }
     if (l.operators?.length && !l.activities.includes('boat')) err(file, '有船家（operators）的地点 activities 要包含 boat；只是摆渡/接送的船写进 access');

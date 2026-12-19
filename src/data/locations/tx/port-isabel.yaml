@@ -1,0 +1,95 @@
+state: tx
+region: lower-coast
+zone: federal
+name_zh: Port Isabel（Pirate's Landing 出海船）
+name_en: Port Isabel – Pirate's Landing (party boats)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 26.078322
+  lng: -97.206633
+summary: South Padre 岛大桥西端的 Port Isabel 小镇，Pirate's Landing 码头是 Osprey Cruises 的出发地：Osprey II 每天跑 8 小时深海航次，暖季漂流钓王鲭、鲨鱼、鬼头刀、高体鰤和军曹鱼，水凉后底钓红鲷和石斑；Galloping Clam 在 Laguna Madre 跑湾内航次。这里列的是 9 海里外联邦水域的鱼。
+species:
+  - id: red-snapper
+    activities:
+      - boat
+    note: 联邦水域只在出租船季可留（船家写明从 6/1 开始；2026 年出租船季 6/1–10/25），每人 2 条、≥16 英寸。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 暖季漂流钓；得州 ≥27 英寸、每日 3 条。
+  - id: dorado
+    activities:
+      - boat
+    note: 暖季。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 联邦水域 2026 年 9/1–10/13，现在关闭到 2027-09-01。
+  - id: cobia
+    activities:
+      - boat
+    note: 本地叫 ling；得州 ≥40 英寸、每日 1 条。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 联邦水域 2026 年只开 9/1–9/30。
+  - id: crevalle-jack
+    activities:
+      - boat
+    note: 船家把杰克鱼当"不食用鱼"放流或当饵。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 带回得州要 ≥24 英寸、每人每日 1 条鲨鱼。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 暖季偶尔有；每人每日 3 条、≥27 英寸弯叉长。
+best_time: 暖季（5–10 月）漂流钓王鲭、鬼头刀和高体鰤，红鲷要等联邦出租船季（6 月开始）；冬季水凉时以底钓为主。
+access: Osprey Cruises 在 501 E. Maxan St., Port Isabel（Pirate's Landing），从 Brownsville 走 TX-48 或从 Harlingen 走 TX-100 到 Port Isabel。SPI 和 Port Isabel 都有执照代售点，但外国游客只能带护照和签证到现场买，最好提前办好。
+mpa:
+  status: none
+  note: 港口不在海洋保护区内。
+hazards:
+  - 墨西哥湾风浪大时船家会取消航次；容易晕船的人提前吃药。
+  - 夏季日晒强。
+tips:
+  - 17 岁及以上要得州钓鱼执照（含海水附加证），船票不包。
+  - 船家鼓励放流：旗鱼、大海鲢、灰鲭鲨等游钓鱼一律放，杰克鱼、小鲔等不食用鱼在船边放生。
+operators:
+  - name: Osprey Cruises
+    url: https://www.ospreycruises.com/
+    booking_url: https://fareharbor.com/ospreycruises/
+    phone: "956-943-6283"
+    landing: Pirate's Landing, 501 E. Maxan St., Port Isabel
+    boats:
+      - Osprey II（深海钓鱼船，执照可到离岸 100 英里）
+      - Galloping Clam（50 英尺浅水湾钓船）
+    trips:
+      - type: three-quarter
+        name: Deep Sea Fishing（Osprey II）
+        duration: 约 8 小时
+        targets:
+          - red-snapper
+          - king-mackerel
+          - dorado
+          - greater-amberjack
+          - cobia
+          - gag-grouper
+          - atlantic-sharpnose-shark
+        season: 全年每天（看天气）
+        note: 暖季漂流钓王鲭、鲨鱼、鬼头刀、高体鰤、金枪鱼和军曹鱼，水凉后底钓红鲷和石斑；含饵和钓具。红鲷只在联邦出租船季可留。
+    note: 另有 Galloping Clam 湾内航次，在 Laguna Madre 浅滩和草床钓斑点海鳟、红鼓、比目鱼、黑鼓、羊头鲷和王鱼，按州水域规定；还有观海豚、海盗船等观光航次。
+sources:
+  - title: Osprey Cruises：深海钓鱼
+    url: https://www.ospreycruises.com/deep-sea-fishing-south-padre-island/
+  - title: Osprey Cruises：湾内钓鱼
+    url: https://www.ospreycruises.com/bay-fishing-south-padre-island/
+  - title: Osprey Cruises：联系方式
+    url: https://www.ospreycruises.com/contact-us/
+  - title: NOAA Fisheries：2026 墨西哥湾红鲷联邦出租船季（FB26-014）
+    url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+verified: 2026-12-19
+tide_station: { id: "8779739", name: Queen Isabella Causeway (west end), distance_km: 1.7 }

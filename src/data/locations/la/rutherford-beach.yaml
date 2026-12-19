@@ -1,0 +1,62 @@
+state: la
+region: southwest
+zone: zone-3
+name_zh: Rutherford Beach（卡梅伦区 Creole）
+name_en: Rutherford Beach, Cameron Parish
+kind: beach
+activities: [ shore ]
+coords:
+  lat: 29.7539
+  lng: -93.1043
+summary: Creole Nature Trail 东段、Oak Grove 以南的一片乡野海滩，人少，是西南路易斯安那冲浪钓和抓蟹的好去处。夏季浪区有斑点海鳟、红鼓、王鱼、鲳鲹，秋季有大红鼓；海滩没有设施，自己带水和遮阳。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季（9–11 月）浪区大红鼓，超过 27 英寸的必须放回；能留的是 18–27 英寸、每人 4 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 夏季清晨涉水；全长 13–20 英寸、每人 15 条。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 冲浪区底钓，鲜虾饵。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋洄游。
+  - id: black-drum
+    activities: [ shore ]
+    note: 全长 16–27 英寸、每人 5 条。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: 不限尺寸数量。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 夏季常见，刺有毒。
+  - id: crevalle-jack
+    activities: [ shore ]
+    note: 夏秋。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 不限尺寸，每人每趟 1 条（另外可以留 1 条双髻鲨）。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 进海滩路旁的水道和沼泽边用蟹网。
+best_time: 4–10 月；夏季风小的清晨水最清。秋季冷锋前大红鼓沿岸洄游。冬季风大水浑。
+access: 从 Lake Charles 沿 Creole Nature Trail（LA-27）往南到 Creole，再沿 LA-82 往东到 Oak Grove，转 Rutherford Beach Rd 往南到海边。有没有允许开车上沙滩的地段以现场标牌为准，沙软的地方容易陷车。
+mpa:
+  status: none
+  note: 不在海洋保护区。东边的 Rockefeller 野生动物保护区由 LDWF 管理，有自己的季节和规定。
+hazards:
+  - 涉水防黄貂鱼；离岸流。
+  - 偏远，手机信号可能不好，没有救生员和商店。
+  - 夏秋飓风季注意天气预报，LA-82 在风暴潮时会被淹。
+tips:
+  - Lake Charles 旅游局介绍的西南路易斯安那两大海滩之一（另一个是 Holly Beach），也适合捡贝壳、观鸟。
+sources:
+  - title: Visit Lake Charles：Beaches（Rutherford、Holly Beach）
+    url: https://www.visitlakecharles.org/things-to-do/outdoors-recreation/beaches/
+  - title: Visit Lake Charles：Creole Nature Trail
+    url: https://www.visitlakecharles.org/plan-your-visit/trip-ideas/creole-nature-trail/
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+verified: 2026-12-19
+tide_station: { id: "8767403", name: "Mermentau River, Grand Chenier", distance_km: 9.6 }

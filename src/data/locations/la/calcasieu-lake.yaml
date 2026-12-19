@@ -1,0 +1,89 @@
+state: la
+region: southwest
+zone: zone-3
+name_zh: Calcasieu 湖（Big Lake）
+name_en: Calcasieu Lake (Big Lake), Cameron Parish
+kind: bay-shore
+activities: [ boat, shore, tidepool ]
+coords:
+  lat: 29.9457
+  lng: -93.2918
+summary: Lake Charles 以南约 30 分钟的大片咸淡水湖，经 Calcasieu Pass 通墨西哥湾，以大个（"trophy"）斑点海鳟出名，红鼓、南方牙鲆也多。多数人坐 Hackberry（西岸）或 Hebert's Marina（东岸）的向导船，在湖里的牡蛎礁上漂钓或涉水钓；湖里还有路易斯安那少有的、休闲钓客可以徒手或用牡蛎钳采牡蛎的公共牡蛎礁（季节内）。
+species:
+  - id: spotted-seatrout
+    activities: [ boat, shore ]
+    note: 2 月中到 6 月是钓大鱼的季节，6–11 月数量多；全长 13–20 英寸、每人 15 条，最多 2 条超过 20 英寸。
+  - id: red-drum
+    activities: [ boat, shore ]
+    note: 全年都有；全长 18–27 英寸、每人 4 条。
+  - id: southern-flounder
+    activities: [ boat ]
+    note: 秋季往湖口洄游；10/15–11/30 禁止持有。
+  - id: black-drum
+    activities: [ boat ]
+    note: 牡蛎礁周边。
+  - id: sheepshead
+    activities: [ boat ]
+    note: 牡蛎礁和石堤。
+  - id: blue-crab
+    activities: [ shore, boat ]
+    note: 湖边和水道；湖北面 Intracoastal 以北的 Calcasieu 河水系禁用金属蟹笼。2027-02-15 到 02-28 West Cove 一带禁放蟹笼。
+  - id: eastern-oyster
+    activities: [ tidepool ]
+    note: 2026/2027 季 West Cove 10/19 起、东岸 11/1 起，都到 2027-04-30；只能徒手或用牡蛎钳，壳长 ≥3 英寸，每人每日 1 袋（这里比全州其他地方少）。LDH 随时可能因水质关闭，先打 1-800-256-2775 问 West Cove 等有条件管理区的状态。
+  - id: penaeid-shrimp
+    activities: [ tidepool, boat ]
+    note: 抛网全年可用；卡梅伦区一侧的 Calcasieu 湖夜间禁止拖网。
+best_time: 2 月中到 6 月钓大海鳟，6–11 月数量多；秋季牙鲆、红鼓。牡蛎季 10 月到次年 4 月。冬季北风大时湖面浪大。
+access: 西岸从 Sulphur 走 LA-27 到 Hackberry；东岸从 Lake Charles 走 LA-385/LA-384 到 Big Lake、Hebert's Marina 一带。湖边有私营码头和下水坡道（多数收费），岸边能钓的公共地方不多。
+mpa:
+  status: none
+  note: 湖本身不在海洋保护区。湖两侧的 Sabine、Cameron Prairie 国家野生动物保护区（联邦）有自己的规定；湖边几处水闸附近 ¼ 英里内禁止用渔网（抛网、蟹笼、落网除外）。
+hazards:
+  - 湖面开阔，起风时浪大，小船注意天气。
+  - 牡蛎礁很锋利，涉水穿厚底鞋。生吃牡蛎有创伤弧菌风险。
+tips:
+  - 向导船一般天一亮出发，钓 7–8 小时。
+  - 卡梅伦区一侧的 Calcasieu 湖夜间禁止拖虾；采牡蛎日落后半小时到日出前半小时禁止。
+operators:
+  - name: Calcasieu Charter Service
+    url: https://calcasieucharters.com/
+    phone: 337-598-4700
+    landing: Hebert's Marina（Calcasieu 湖东岸）的自家钓鱼小屋
+    trips:
+      - type: full-day
+        name: Standard Day Trip
+        duration: 约 7–8 小时，天一亮出发
+        targets: [ spotted-seatrout, red-drum, southern-flounder ]
+        note: 不含住宿和餐食；可自带竿。另有住宿套餐；9 月有钓鱼加打小水鸭（teal）套餐，11–2 月水禽季有钓鱼加打猎的 cast and blast 组合。
+  - name: Hackberry Rod & Gun
+    url: https://hackberryrodandgun.com/
+    phone: "(337) 762-3391"
+    landing: 485 Lake Breeze Dr, Hackberry, LA 70645（Calcasieu 湖西岸）
+    boats: [ 23 英尺中控船 ]
+    trips:
+      - type: full-day
+        name: Guided Inland Saltwater Fishing Trip
+        duration: 约 8 小时，天一亮出发
+        targets: [ spotted-seatrout, red-drum, southern-flounder ]
+        season: 钓鱼季 3 月中到 10/31（11 月起以打猎为主，只给打猎客人安排钓鱼）
+        note: 含竿、假饵、活饵、燃油和冰；另有含晚餐、住宿、早餐的套餐。湖里和近岸墨西哥湾。
+sources:
+  - title: Calcasieu Charter Service：Calcasieu Lake fishing charters
+    url: https://calcasieucharters.com/calcasieu-lake-fishing-charters-lake-charles-fishing-guides/
+  - title: Hackberry Rod & Gun：Fishing Information（2026-03-04 更新）
+    url: https://hackberryrodandgun.com/fishing/
+  - title: eRegulations 路易斯安那：Oystering（Calcasieu 湖每人 1 袋）
+    url: https://www.eregulations.com/louisiana/fishing/oystering
+  - title: 路易斯安那州公报紧急规定 2609#027：2026/2027 公共区牡蛎季（Calcasieu 湖）
+    url: https://www.doa.la.gov/media/t1ycovew/2609emr027.docx
+  - title: eRegulations 路易斯安那：Shrimping（Calcasieu 湖夜间禁拖）
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+  - title: eRegulations 路易斯安那：Crabbing
+    url: https://www.eregulations.com/louisiana/fishing/crabbing
+  - title: 路易斯安那州公报 2026 年 11 月：废弃蟹笼清理（LAC 76:VII.367）
+    url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+  - title: NOAA 潮汐站 8767911 East Calcasieu Lake
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8767911
+verified: 2026-12-19
+tide_station: { id: "8767911", name: East Calcasieu Lake, distance_km: 5.7 }

@@ -1,0 +1,133 @@
+state: tx
+region: upper-coast
+zone: federal
+name_zh: Galveston Pier 19（出海 party boat）
+name_en: Galveston Pier 19 (party boats)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 29.30989
+  lng: -94.79141
+summary: Galveston 老城区 Harborside 大道边的 Pier 19 渔港，是休斯顿一带唯一大型 party boat（按人买票的公共钓鱼船）的出发地。湾内短航次钓鼓鱼和鲶鱼，深海航次去离岸 40–80 英里的石油平台和礁区钓红鲷、王鲭、高体鰤，过夜航次去更远的深水钓金枪鱼。这里列的是 9 海里外联邦水域的鱼。
+species:
+  - id: red-snapper
+    activities:
+      - boat
+    note: 有联邦许可的出租船只在联邦出租船季可留（2026 年 6/1–10/25），每人 2 条、≥16 英寸；季外只能放生，船家这时主钓别的鱼。
+  - id: vermilion-snapper
+    activities:
+      - boat
+    note: 深海航次常见；得州 ≥10 英寸，联邦水域每人最多 10 条（算在礁鱼合计 20 条里）。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 石油平台周围；联邦水域 ≥12 英寸。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 联邦水域 1–2 月和 6–7 月关闭，开放时每人 1 条。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 联邦水域 2026 年 9/1–10/13 开放，现在关到 2027-09-01；得州要求 ≥38 英寸。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 得州 ≥27 英寸、每日 3 条；冷水月份更容易遇到。
+  - id: cobia
+    activities:
+      - boat
+    note: 本地叫 ling；得州 ≥40 英寸、每日 1 条。
+  - id: dorado
+    activities:
+      - boat
+    note: 夏季深海和过夜航次；得州不限。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 30 小时和 56 小时航次；每人每日 3 条、≥27 英寸弯叉长（联邦 HMS 规定，由船家持 HMS 许可）。
+  - id: wahoo
+    activities:
+      - boat
+    note: 过夜航次偶尔有；得州游钓鱼，只能竿钓。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 各航次都常见；带回得州要 ≥24 英寸，每人每日 1 条鲨鱼。
+best_time: 深海航次 5–10 月班次最多、海况最好；红鲷只在联邦出租船季（6 月到 10 月下旬，按年公布）可留。冬季班次不定，看天气和订位。
+access: 从 I-45 过跨海大桥后走 Harborside Drive 往东到市中心，从 20th Street 进 Pier 19。对面有 Port of Galveston 管理的收费停车场，车位有限、要早到。至少提前 1 小时报到。
+mpa:
+  status: none
+  note: 港口本身不在保护区内。离岸约 100 英里的 Flower Garden Banks 国家海洋保护区只准钩钓，不准下锚、不准用鱼枪。
+hazards:
+  - 墨西哥湾浪高常在 3–6 英尺，船家一般浪高超过 6 英尺就取消；容易晕船的人提前吃药。
+  - 夏季日晒强，船上遮阴有限。
+tips:
+  - 17 岁及以上要自己带得州钓鱼执照（含海水附加证）上船，船票不包执照、餐食和切鱼。
+  - 不钓鱼、只陪同上船的乘客（rider）不能留自己的那份限额。
+  - 红鲷季节由联邦公布，季外船家只钓其他鱼；订票前问清当天能留什么。
+operators:
+  - name: Galveston Party Boats
+    url: https://www.galvestonpartyboats.com/
+    booking_url: https://www.galvestonpartyboats.com/trips
+    phone: "(409) 763-5423"
+    landing: Pier 19, Galveston（Harborside Drive，20th Street 进）
+    boats:
+      - Cavalier（70 英尺双体船，主要跑湾内）
+      - New Buccaneer（85 英尺双体船，主要跑深海）
+    trips:
+      - type: three-quarter
+        name: 8-Hour Offshore
+        depart: "07:00"
+        duration: 约 8 小时
+        targets:
+          - red-snapper
+          - king-mackerel
+          - atlantic-sharpnose-shark
+          - mangrove-snapper
+        note: 不定期加开，看船家日历；船家说明这个航次离好渔场远，渔获要看运气。
+      - type: full-day
+        name: 12-Hour Deep Sea
+        depart: "07:30"
+        duration: 约 12 小时
+        targets:
+          - red-snapper
+          - vermilion-snapper
+          - mangrove-snapper
+          - gray-triggerfish
+          - king-mackerel
+          - greater-amberjack
+          - cobia
+          - dorado
+        note: 离岸 40–60 英里；红鲷、高体鰤、灰鳞鲀要看联邦季节。
+      - type: overnight
+        name: 30-Hour Trip
+        duration: 约 30 小时
+        targets:
+          - yellowfin-tuna
+          - wahoo
+          - red-snapper
+          - king-mackerel
+          - greater-amberjack
+        note: 离岸 60–80 英里，最多 38 人；钓金枪鱼的铁板、拟饵要自己带。可按联邦规定留 2 天的限额。
+      - type: multi-day
+        name: 56-Hour Tuna Trip
+        duration: 约 56 小时
+        targets:
+          - yellowfin-tuna
+          - wahoo
+          - dorado
+        note: 离岸 80–200 英里的深水；装备要求（纺车轮、80 磅编织线等）看船家说明。
+    note: 另有 4 小时湾内航次（8:00–12:00、13:30–17:30，在 Galveston 湾内州水域钓红鼓、黑鼓、黄鱼、沙海鳟、王鱼、鲶鱼和鲨鱼），这部分按州水域规定。票价含竿、卷线器和鱿鱼饵，执照、餐食、切鱼另付。
+sources:
+  - title: Galveston Party Boats 官网（航次）
+    url: https://www.galvestonpartyboats.com/
+  - title: Galveston Party Boats 常见问题
+    url: https://www.galvestonpartyboats.com/faqs
+  - title: Galveston Party Boats 联系与交通
+    url: https://www.galvestonpartyboats.com/contact
+  - title: NOAA Fisheries：2026 墨西哥湾红鲷联邦出租船季（FB26-014）
+    url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+verified: 2026-12-19
+tide_station: { id: "8771450", name: "GALVESTON, Galveston Channel", distance_km: 0.2 }

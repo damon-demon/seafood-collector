@@ -1,0 +1,187 @@
+name_zh: 亚拉巴马
+name_en: Alabama
+coast: gulf
+order: 1
+timezone: America/Chicago
+agency:
+  name: 亚拉巴马州自然资源保护部海洋资源处（ADCNR Marine Resources Division，MRD）
+  url: https://www.outdooralabama.com/fishing/saltwater-fishing
+license_summary: |
+  在海洋资源处（MRD）管辖的海水区钓鱼或持有海鱼都要亚拉巴马海水钓鱼执照（Saltwater Fishing License）；大致是 Mobile 县和 Baldwin 县沿海公路线（US-90、I-10、US-98 等）以南的水域，准确界线看 ADCNR 的海水/淡水执照分界图。用手抛网、gig（鱼叉戳比目鱼）、弓箭、休闲蟹笼和潜水打鱼也要这张执照。16 岁以下免执照；65 岁以上的居民免执照，但要做免费的海水钓客登记（Saltwater Angler Registry），持终身执照的居民、只在持照码头上钓的居民也要登记。居民在内水（inside waters）的持照公共钓鱼码头钓鱼不用买执照（要登记）。所有执照都在 8 月 31 日到期，不论哪天买的。
+  · 价格（ADCNR 2025-08-29 更新）：居民年度 $30.05、7 天 $12.35、码头执照 $7.65；佛罗里达居民 $48.20 / $30.20 / $14.15；路易斯安那居民 $129.20 / $33.75 / $14.15；其他州居民 $64.90 / $35.65 / $14.15（同一页面的另一张表写 $14.45，以购买系统为准）。潜水打鱼执照：居民 $6，非居民 $8.50（非居民另有 $3.50 短期潜水打鱼执照）。
+  · 礁鱼附加许可（Gulf Reef Fish Endorsement，$10/年，终身 $220）：16 岁以上的人持有、捕捞礁鱼（红鲷、灰笛鲷、vermilion snapper、石斑、琥珀鱼、灰鳞鲀、方头鱼等，名单见 Rule 220-3-.46）都要，65 岁以上、终身执照、码头执照、出租船乘客都不例外，买执照时勾选即可。
+  · Snapper Check：在亚拉巴马上岸的红鲷、灰鳞鲀、大琥珀鰤，每船每趟要在上岸前通过 Snapper Check（App、网站或电话）报一次。
+  · 免费钓鱼日：每年 6 月的一个星期六，全州公共水域（含海水）免执照和礁鱼附加许可（2026 年是 6/13）；2027 年日期未公布。码头和州立公园的门票、码头费照收。
+  · 钓金枪鱼、旗鱼、剑鱼和联邦水域的鲨鱼还要联邦 HMS Angling 许可（NOAA）。
+zones:
+  - id: inside-waters
+    name_zh: 内水（Mobile 湾、Mississippi Sound、Perdido 湾等）
+    short_zh: 内水
+    name_en: Inside waters of Alabama
+    range: 按 Rule 220-3-.04 的定义，"内水"是沿 Baldwin 县墨西哥湾海滩、跨 Mobile 湾口（Mobile Point 到 Dauphin 岛）、沿 Dauphin 岛海滩到密西西比州界这条线以北的全部水域，包括 Mobile 湾、Bon Secour 湾、Mississippi Sound 亚拉巴马段、Perdido 湾、Wolf 湾、Little Lagoon、各河口，以及 Perdido Pass、Little Lagoon Pass 这些海峡口。内水每年 5/1 早 6 点到 6/1 早 6 点禁止捕虾；公共牡蛎礁都在内水。鱼类尺寸和限额全州一样。
+  - id: gulf-state-waters
+    name_zh: 墨西哥湾州水域（海滩外 3 海里内，礁鱼到 9 海里）
+    short_zh: 湾外州水域
+    name_en: Alabama state waters of the Gulf (3 nm; 9 nm for Gulf reef fish)
+    range: 上面那条线以南的墨西哥湾州水域：Dauphin 岛、Fort Morgan、Gulf Shores、Orange Beach 的冲浪带、Gulf State Park 码头和近岸人工鱼礁。一般鱼类的州水域到岸外 3 海里；联邦礁鱼名单里的鱼（红鲷、灰笛鲷、vermilion snapper、石斑、琥珀鱼、灰鳞鲀等）州水域到岸外 9 海里（从海滩和 Pelican/Sand 岛量起），这些鱼在 9 海里内按亚拉巴马规定。王鲭、西班牙马鲛、红鼓、鲨鱼、军曹鱼等在 3–9 海里之间按联邦规定。
+  - id: federal-waters
+    name_zh: 墨西哥湾联邦水域
+    short_zh: 联邦水域
+    name_en: Federal waters of the Gulf (beyond state waters)
+    range: 州水域以外（一般鱼类 3 海里外，礁鱼 9 海里外）的墨西哥湾，按 Gulf Council 和 NOAA Fisheries 规定：红鼓禁止持有，gag 石斑、大琥珀鰤、灰鳞鲀有季节。私人船的红鲷归各州管理（亚拉巴马季节同时适用于联邦水域）。在亚拉巴马上岸的鱼，没有联邦尺寸和限额的也要守亚拉巴马规定。
+regions:
+  - id: dauphin-island
+    name_zh: Dauphin 岛与 Mobile 县沿岸（Mississippi Sound）
+    description: Mobile 湾口西侧的 Dauphin 岛和 Mobile 县沿岸：岛东头有 Fort Gaines 古堡和 East End 海滩，西头是 West End 海滩和沙嘴；岛北边是 Mississippi Sound，大陆一侧有 Cedar Point 码头、Heron 湾、Bayou La Batre 和 Coden 的渔港。MRD 在岛上有办公室（2 North Iberville Drive），Dauphin 岛海洋实验室也在岛上，2026 季开放的公共牡蛎礁区（Cedar Point East/West、Heron Bay）也在这一带。Dauphin 岛和 Fort Morgan 之间有汽车渡轮。
+    zones: [ inside-waters, gulf-state-waters, federal-waters ]
+    tide_station: { id: "8735180", name: "DAUPHIN ISLAND", lat: 30.25, lng: -88.075 }
+  - id: mobile-bay
+    name_zh: Mobile 湾（东岸 Fairhope、Daphne；西岸 Dauphin Island Parkway）
+    description: 长约 30 英里的 Mobile 湾，北头接 Mobile—Tensaw 三角洲，水浅、半咸。东岸 Daphne、Fairhope、Point Clear 一带有很多私人和市政长码头，Fairhope 市政码头是最有名的公共钓点；西岸沿 Dauphin Island Parkway 有 Mobile 县的 Bayfront 公园。湾里全年钓斑点海鳟、红鼓、比目鱼、羊头鲷，夏季东岸偶尔出现"Jubilee"（比目鱼、蓝蟹、虾被缺氧底层水赶到岸边）。湾北头 Battleship Parkway/I-10 以北禁止放蟹笼、禁止捕虾。
+    zones: [ inside-waters ]
+    tide_station: { id: "8733821", name: "Point Clear, Mobile Bay", lat: 30.4866, lng: -87.9345 }
+  - id: fort-morgan-gulf-shores
+    name_zh: Fort Morgan 半岛与 Gulf Shores
+    description: Mobile 湾口东侧的 Fort Morgan 半岛到 Gulf Shores 市区：半岛西端是 Fort Morgan 古堡，沿岸是连续的墨西哥湾沙滩和 Bon Secour 国家野生动物保护区，北侧是 Bon Secour 湾和 Little Lagoon。Gulf Shores 的 Gulf State Park 钓鱼码头伸进墨西哥湾，是亚拉巴马最受欢迎的码头钓点。春秋冲浪钓佛州鲳鲹、王鱼（whiting）、红鼓，夏季码头上钓西班牙马鲛、王鲭和军曹鱼。
+    zones: [ inside-waters, gulf-state-waters, federal-waters ]
+    tide_station: { id: "8731269", name: "Gulf State Park Pier", lat: 30.2483, lng: -87.6683 }
+  - id: orange-beach
+    name_zh: Orange Beach 与 Perdido Pass（Perdido 湾、Wolf 湾、离岸鱼礁）
+    description: 亚拉巴马最东边、紧挨佛罗里达的 Orange Beach：Perdido Pass 海峡口是 Perdido 湾、Wolf 湾通墨西哥湾的唯一出口，两侧有防波堤；Terry Cove、Cotton Bayou 一带的码头停着很多出租钓鱼船。离岸 3–9 海里有大片 MRD 人工鱼礁区（废船、坦克、桥梁构件、鱼礁模块），是红鲷、灰鳞鲀、vermilion snapper 和潜水的主要去处；再往外是天然礁、油气平台和深水。
+    zones: [ inside-waters, gulf-state-waters, federal-waters ]
+    tide_station: { id: "8730667", name: "Alabama Point", lat: 30.2786, lng: -87.555 }
+alerts:
+  - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates（季节关闭和公告）
+    url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+    note: 截至 2026-12-19：亚拉巴马私人船和州出租船的红鲷季 11/16 已关闭，2027 年日期春季公布；灰鳞鲀、大琥珀鰤、gag 石斑在州水域跟联邦同时开关：大琥珀鰤（10/14 起）和 gag（10/1 起）已关闭到 2027 年 9 月，灰鳞鲀开放到 12/31、2027 年 1–2 月关闭；公共牡蛎礁 11/18 下午 2 点起关闭，本季结束。
+  - title: ADCNR：Snapper Check（红鲷季节、强制上报）
+    url: https://www.outdooralabama.com/mrd-fisheries-section/red-snapper-faqs
+    note: 红鲷、灰鳞鲀、大琥珀鰤上岸前每船每趟要在 Snapper Check 报一次；钓礁鱼要海水执照（或登记）加礁鱼附加许可。2026 年私人船红鲷季 5/22 开、11/16 关；联邦出租船季 6/1–10/26。
+  - title: NOAA：墨西哥湾联邦水域休闲季节和关闭（gag、大琥珀鰤、灰鳞鲀等）
+    url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    note: 2026-10-28 更新：gag 2026 季 10/1 起关闭；大琥珀鰤 2026 季 10/14 起关闭；灰鳞鲀每年 1–2 月和 6–7 月关闭；2027-01-01 起其他浅水石斑（黑石斑、scamp 等）每年 1/1–6/30 禁捕。
+  - title: ADCNR：Oyster Harvest Information（牡蛎采集区地图和规定）
+    url: https://www.outdooralabama.com/oysterharvest
+    note: 公共牡蛎礁只在 MRD 公告的日子开放（10/1–4/30 之间，周一到周五早 7 点到下午 2 点）；卫生局（ADPH）也会按水质关闭采集区。2026 季只开了 11/2–11/18，现在关闭。
+activities:
+  tidepool:
+    intro: |
+      亚拉巴马没有礁石潮间带，潮差只有 1–2 英尺、多数日子一天一次涨落；这里的"赶海"是在码头、海堤和浅滩用蟹网、蟹笼抓蓝蟹，用手抛网撒虾和饵鱼，夏天夜里在 Mobile 湾东岸的浅水里打着灯戳比目鱼。蓝蟹全年可抓，夏秋最多。公共牡蛎礁只在 MRD 公告的日子开放，2026 季已结束。
+      Mobile 湾的"Jubilee"是这里独有的现象：夏季清晨，缺氧的底层水被推到东岸（Daphne 到 Mullet Point 一带），比目鱼、蓝蟹、虾和别的底层鱼虾成群挤到岸边浅水，当地人拿着灯、鱼叉和网在海滩上捡。一般要前一天阴天、微弱东风、湾面平静，加上涨潮，没法预报，一个夏天通常有几次。Jubilee 时捡的鱼蟹照样要守尺寸和限额（比目鱼 14 英寸、每人 5 条，11 月禁捕；蓝蟹 5 英寸）。
+    rules:
+      - 蓝蟹：壳宽（两侧尖刺之间）≥5 英寸；软壳蟹和留着脱壳的 peeler 不受尺寸限制但要分开装、标 "peelers"。1/15–5/15 以外的时间抱卵母蟹必须马上放回。ADCNR 休闲蓝蟹规定没有写数量限额（本站未能核实是否另有规定，问 MRD (251) 861-2882）。
+      - 休闲蟹笼：要海水钓鱼执照（年度或 7 天），每人最多 5 个；笼子 ≤27 立方英尺，每个隔间至少 1 个、全笼至少 2 个内径 ≥2 5/16 英寸的逃生环；浮标是橙色、直径 ≥6 英寸，上面有 ≥2 英寸高的 "R"。不准从别人的笼里取蟹。
+      - 蟹笼禁放区：Mobile 三角洲 I-10 东行道/Battleship Parkway 以北全部禁放；Heron 湾的进出运河里，以及有航标的航道、公共船坡、公共码头、Heron Bay Cut-off、West Fowl River/Weeks 湾/Fish 河/Magnolia 河口和人工运河口 300 英尺内都不准放；不准挡住码头、船坡的进出。Dog River、Fowl River、Bayou La Batre、Dauphin 岛各运河等指定河道里只能拴在码头、桩子或岸边 10 英尺内，每处房产最多 5 个。
+      - 手抛网：直径 ≤30 英尺、要手抛；要海水钓鱼执照，在船上用来捕虾还要休闲捕虾船执照。不准用手抛网、弓箭、鱼叉捕红鼓、斑点海鳟、大海鲢这些"游钓鱼"（game fish），只能用钩钓。
+      - 捕虾：内水每年 5/1 早 6 点到 6/1 早 6 点禁止捕虾。允许商业捕虾的水域每人每天 5 加仑带头虾；专用饵虾区每船每天 1 加仑。Weeks 湾、Theodore 工业运河、Battleship Parkway 以北、Perdido Pass、Little Lagoon Pass 等永久关闭区，用任何方法捕的虾都不准留（Mobile 湾西北的一块关闭区例外：手抛网每人每天可留 1 加仑作饵）。8/15–10/1 May Day 码头外 0.5 海里一带只准用手抛网，每人每天 1 加仑。
+      - 牡蛎：公共牡蛎礁只在 MRD 公告的日子开放（10/1–4/30 之间，周一到周五 7:00–14:00），5/1–9/30 全部关闭；卫生局（ADPH）也会按水质关闭。休闲采集不用执照，每人每天最多 100 个、壳长 ≥3 英寸，只能用手或牡蛎钳，要在 MRD 牡蛎管理站（Coden，Jemison's 鱼饵店对面）登记并买休闲标签；休闲和商业牡蛎不能同船。2026 季只开了 11/2–11/18。
+      - 鱼、蟹的残骸不准扔在离岸 500 英尺内。
+    gear:
+      - 蟹网（crab ring）或折叠蟹笼、鸡脖子或鱼头做饵、5 英寸量蟹尺
+      - 手抛网、桶、冰
+      - 防滑鞋、手套、防蚊液（夏季蚊子和沙蝇多）
+      - 夜里戳比目鱼：强光手电或头灯、比目鱼叉（gig）、涉水鞋
+    sources:
+      - title: ADCNR：Recreational Blue Crab Regulations（2018-10）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/recreational-blue-crab-regulations
+      - title: Ala. Admin. Code r. 220-3-.31 Crabs（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.31
+      - title: ADCNR：Recreational Shrimping Regulations（2019-08）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/recreational-shrimping-regulations
+      - title: ADCNR：Cast Net Regulations（2018-06）
+        url: https://www.outdooralabama.com/regulations-and-enforcement/cast-net-regulations
+      - title: ADCNR：Oyster Harvest Information
+        url: https://www.outdooralabama.com/oysterharvest
+      - title: ADCNR：Oyster Season Closes November 18（2026）
+        url: https://www.outdooralabama.com/articles/oyster-season-closes-november-18
+      - title: Fairhope 市：Jubilee Information
+        url: https://www.fairhopeal.gov/276/Jubilee-Information
+  shore:
+    intro: |
+      亚拉巴马岸钓主要在 Gulf Shores 和 Orange Beach、Dauphin 岛、Fort Morgan 的墨西哥湾沙滩冲浪钓，Gulf State Park 钓鱼码头，Perdido Pass 海峡口的防波堤，以及 Mobile 湾里的 Fairhope 码头、Cedar Point 码头。常见的有斑点海鳟、红鼓、羊头鲷、佛州鲳鲹、南方王鱼（whiting）、比目鱼、西班牙马鲛和 white trout（沙海鳟）。要亚拉巴马海水执照，居民在内水的持照公共码头上免买（要登记）。
+      季节大致是：春季（3–4 月）冲浪钓佛州鲳鲹、码头和防波堤钓羊头鲷；夏季码头上钓西班牙马鲛、王鲭、军曹鱼，湾里钓斑点海鳟、white trout；秋季（9–11 月）红鼓、比目鱼洄游出湾最好，但 11 月比目鱼禁捕；冬季在深一些的河道和码头桩边钓斑点海鳟、羊头鲷、黑鼓。
+    rules:
+      - 斑点海鳟 15–22 英寸总长、每人每日 6 条，其中可以有 1 条超过 22 英寸；红鼓 16–26 英寸总长、每人每日 3 条（Rule 220-3-.30：其中 1 条可以超过 26 英寸）；羊头鲷 ≥12 英寸叉长、8 条；比目鱼 ≥14 英寸总长、5 条，每年 11 月整月禁捕；佛州鲳鲹 ≥12 英寸总长、3 条；松鲷 ≥18 英寸、3 条；军曹鱼 ≥36 英寸叉长、每人 1 条、每船最多 2 条；王鲭 ≥24 英寸叉长、3 条；西班牙马鲛不限尺寸、15 条。
+      - 黑鼓、white trout（沙海鳟）、南方王鱼、大西洋黄鱼、spot、海鲶、马鲹（crevalle jack）在 ADCNR 限额表里没有尺寸和数量限制。鲻鱼 10/24–12/31 期间岸上每人每日 25 条或每船 25 条。
+      - 红鼓、斑点海鳟、大海鲢是"游钓鱼"（game fish），只能用钩钓，不准卖，不准用网、弓箭、鱼叉捕。
+      - 鲨鱼：大西洋尖吻鲨、窄头双髻鲨（bonnethead）不限尺寸、每人每日各 1 条；双髻鲨类 ≥78 英寸叉长；其他鲨 ≥54 英寸叉长，每人每日 1 条；沙洲鲨、暗礁鲨、灰鲭鲨、沙虎鲨等禁止持有。离岸 300 英尺内、公共码头上不准撒窝（chumming）或用血饵钓鲨，也不准在有游客的海滩上以危险方式钓鲨。用天然饵钓鲨要用非偏口、非不锈钢圆钩。
+      - 鱼、蟹残骸和死鱼不准扔在离岸 500 英尺内。
+      - Gulf State Park 码头：每人只准 1 根竿在水里、不准离人；每人 1 个蟹网，抓蟹和钓鱼不能同时进行；Sabiki 钓组最多 6 个钩、只能低手抛；要码头门票和亚拉巴马海水执照（或码头执照）。
+    gear:
+      - 冲浪钓：10–12 英尺冲浪竿、高低钩钓组（pompano rig）、沙蟹（sand flea）、虾、Fishbites 人造饵
+      - 7 英尺中型竿、浮漂钓组（斑点海鳟、红鼓用活虾、活饵鱼或软饵）
+      - 羊头鲷用活虾、招潮蟹（fiddler crab）、藤壶，贴码头桩钓
+      - 码头网或长柄抄网（码头离水面高）
+      - 量鱼尺（总长、叉长两种量法）
+      - 防晒、帽子、防蚊液
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: ADCNR：Saltwater Recreational Licenses
+        url: https://www.outdooralabama.com/licenses/saltwater-recreational-licenses
+      - title: ADCNR：Cast Net Regulations
+        url: https://www.outdooralabama.com/regulations-and-enforcement/cast-net-regulations
+      - title: Alabama State Parks：Gulf State Park Fishing and Education Pier
+        url: https://www.alapark.com/parks/gulf-state-park/fishing-and-education-pier
+  boat:
+    intro: |
+      亚拉巴马出海以 Orange Beach（Perdido Pass）和 Dauphin 岛为主：湾里和 Mississippi Sound 钓斑点海鳟、红鼓；出海口外 3–9 海里是 MRD 的大片人工鱼礁区，红鲷季钓红鲷，其他时间钓灰鳞鲀、vermilion snapper、灰笛鲷，夏季拖钓王鲭、西班牙马鲛；再往外的天然礁、油气平台和深水区钓大琥珀鰤、石斑、鲯鳅、黄鳍金枪鱼和 wahoo。Orange Beach 的出租钓鱼船很多，从 4–6 小时的近岸鱼礁航次到两三天的深水航次都有。
+      钓礁鱼要海水执照加礁鱼附加许可，红鲷、灰鳞鲀、大琥珀鰤上岸前要报 Snapper Check。亚拉巴马的红鲷季由州决定，私人船的季节同时适用于州水域和联邦水域（2026 年 5/22–11/15，已结束，2027 年日期春季公布）；灰鳞鲀、大琥珀鰤、gag 石斑在州水域跟联邦同时开关。
+    rules:
+      - 红鲷：≥16 英寸总长，每人每日 2 条（州水域和联邦水域都一样）；只在亚拉巴马季节内可留。持联邦礁鱼出租许可的船按联邦出租季（2026 年 6/1–10/26），在州水域也要守州、联邦两者中更严的规定；没有联邦许可的亚拉巴马出租船只能在 9 海里州水域线以内钓礁鱼。
+      - 礁鱼（亚拉巴马限额表）：石斑合计每人 4 条（其中红石斑、gag 各不超过 2 条），gag 和黑石斑 ≥24 英寸、红石斑和黄鳍石斑 ≥20 英寸、scamp ≥16 英寸（均为总长）；大琥珀鰤 ≥34 英寸叉长、1 条；灰鳞鲀 ≥15 英寸叉长、1 条；灰笛鲷 ≥12 英寸、10 条；vermilion snapper ≥10 英寸、10 条；lane snapper ≥10 英寸；其他没有单独限额的礁鱼合计每人 20 条。goliath 和 Nassau 石斑禁止持有。
+      - 季节：灰鳞鲀每年 1–2 月和 6–7 月关闭；大琥珀鰤只在 9–10 月开放（2026 季 10/14 提前关闭）；gag 每年 9/1 开放到配额用完（2026 季 10/1 关闭）；红石斑全年可钓；2027 年起其他浅水石斑（黑石斑、scamp、黄鳍石斑、黄口石斑）每年 1/1–6/30 禁捕。红鼓在联邦水域禁止持有。
+      - 用天然饵钓礁鱼、钓鲨鱼要用非偏口、非不锈钢圆钩；在联邦水域钓礁鱼，船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act）。在联邦水域，出租船的船长和船员不能留红鲷、大琥珀鰤和石斑；亚拉巴马商业出租船（party boat）的船长和船员在州水域也不能留鱼。
+      - 黄鳍金枪鱼 ≥27 英寸弯叉长、每人每日 3 条；大眼金枪鱼 ≥27 英寸弯叉长、不限数量；蓝枪鱼 ≥99 英寸、白枪鱼 ≥66 英寸、旗鱼 ≥63 英寸（下颌叉长）；剑鱼 ≥47 英寸、每人 1 条、每船 4 条。钓这些鱼和在联邦水域钓鲨鱼还要联邦 HMS Angling 许可。
+      - 自己开船拖网捕虾要亚拉巴马休闲捕虾船执照，网长 ≤16 英尺；拖网里捞到的红鼓、斑点海鳟、大海鲢、条纹鲈不准留；不准在牡蛎礁上拖网。
+    gear:
+      - 晕船药（离岸红鲷、深水航次单程 1–3 小时）
+      - 中重型竿、非不锈钢圆钩、下沉放流器
+      - 量鱼尺（总长、叉长两种量法）
+      - 冷藏箱和冰、防晒
+      - 手机里装好 Snapper Check（Outdoor Alabama App）
+    sources:
+      - title: ADCNR：Snapper Check Information（红鲷季节、强制上报）
+        url: https://www.outdooralabama.com/mrd-fisheries-section/red-snapper-faqs
+      - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates
+        url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Nine Mile State Waters FAQs
+        url: https://www.outdooralabama.com/saltwater-fishing/nine-mile-state-waters-faqs
+      - title: ADCNR：Saltwater Reef Fish Endorsement
+        url: https://www.outdooralabama.com/saltwater-fishing/saltwater-reef-fish-endorsement
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+  dive:
+    intro: 亚拉巴马近岸海底大多是平坦的沙泥，几乎没有天然礁，潜水主要是坐船去 MRD 管理的人工鱼礁区：离岸 3–9 海里有大量鱼礁模块、桥梁构件、驳船和二战 Liberty 船残骸，更远处有人工沉船鱼礁（如 Perdido Pass 以南约 17 海里的 LuLu 号）和油气平台。夏秋水清时能见度较好，冬春常受河水影响浑浊。潜水打鱼要亚拉巴马潜水打鱼执照（spearfishing license），礁鱼还要礁鱼附加许可；红鼓、斑点海鳟、大海鲢不准用鱼叉打。狮子鱼是入侵种，鼓励清除。
+    rules:
+      - 潜水打鱼要亚拉巴马潜水打鱼执照（居民 $6，非居民 $8.50，非居民另有短期执照）；打礁鱼另要礁鱼附加许可，红鲷、灰鳞鲀、大琥珀鰤要报 Snapper Check。
+      - 游钓鱼（红鼓、斑点海鳟、大海鲢）只能用钩钓，不准用鱼叉、弓箭捕。
+      - 用弓箭、鱼叉、gig 打到的鳐和魟要全部留下（每人每日 3 条），放走的鳐、魟不准割尾。
+      - 礁鱼的尺寸、限额、季节同钓鱼（红鲷只在亚拉巴马季节内）；联邦近岸的"礁鱼脆弱区"（reef fish stressed area）禁止用带火药头（powerhead）的鱼枪打礁鱼。
+      - 狮子鱼不限尺寸和数量，背鳍、腹鳍、臀鳍棘有毒，用网兜或专用容器装。
+    gear:
+      - 3–5 mm 湿衣（夏季）、潜水旗和浮标
+      - 潜水电脑、潜水灯（鱼礁和沉船里暗）
+      - 鱼枪、量鱼尺、狮子鱼专用防刺容器和手套
+    sources:
+      - title: ADCNR：Artificial Reefs（人工鱼礁项目）
+        url: https://www.outdooralabama.com/saltwater-fishing/artificial-reefs
+      - title: ADCNR：Nearshore Reef Zone（0–9 海里鱼礁坐标）
+        url: https://www.outdooralabama.com/artificial-reefs/nearshore-reef-zone
+      - title: ADCNR：Offshore Reef Zone（离岸鱼礁坐标）
+        url: https://www.outdooralabama.com/artificial-reefs/offshore-reef-zone
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（执照、鳐魟和禁捕物种）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Saltwater Bow Fishing（游钓鱼不准用弓箭、鱼叉）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/saltwater-bow-fishing
+      - title: eCFR 50 CFR 622.35（墨西哥湾礁鱼脆弱区）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.35
+mpa:
+  file: mpa-al.geojson
+  source: Gulf Council
+  url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.35
+verified: 2026-12-19

@@ -43,6 +43,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     船钓：在礁石、沉船上方下锚或定点，用高低钩（hi-lo rig）挂小块鱿鱼、蛤肉或切鱼条，钩子要小而结实；它咬饵会先"啄"，感觉到连续轻敲后马上扬竿。
@@ -155,6 +159,111 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
       - title: FWC Spearing
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 亚拉巴马州水域跟联邦水域同时开关：每年 1–2 月和 6–7 月关闭，3–5 月和 8–12 月开放（配额用完会提前关闭，看 NOAA 公告）。截至 2026-12-19 开放中，2027-01-01 起关闭，3/1 重开。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。在亚拉巴马上岸前要报 Snapper Check（每船每趟一次）。
+    min_size: ≥15 英寸（约 38 cm）叉长。
+    bag_limit: 每人每日 1 条，算在礁鱼合计 20 条里。
+    seasons:
+      - open:
+          - from: 03-01
+            to: 05-31
+          - from: 08-01
+            to: 12-31
+        note: 联邦休闲关闭期每年 1/1–2 月底和 6/1–7/31；州水域同步。
+    methods: 用天然饵钓礁鱼要用非偏口、非不锈钢圆钩。
+    sources:
+      - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates
+        url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼联邦限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+    verified: 2026-12-19
+  ms:
+    status: open
+    status_note: 联邦水域每年 1–2 月和 6–7 月关闭。DMR 法规没有单独写州水域的灰鳞鲀季节，DMR 限额页让钓友看 Gulf Council 的开关通告；本站按联邦季节处理全部水域（州水域是否同步未能核实，出发前问 DMR (228) 374-5000）。
+    license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有还要免费的 MS-ROLP（每年领，持终身执照的也要；出租船船长的 ROLP 涵盖付费乘客）。
+    min_size: ≥15 英寸叉长（州和联邦相同）。
+    bag_limit: 每人每日 1 条，算在礁鱼合计 20 条以内。
+    seasons:
+      - open:
+          - from: 03-01
+            to: 05-31
+          - from: 08-01
+            to: 12-31
+        note: 联邦休闲季节性关闭为 1/1–2 月底和 6/1–7/31（NOAA 2026-10-28 更新）；配额用完会提前关闭，看 NOAA 公告。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    sources:
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Reef Fish）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 每年 1/1–2 月底和 6/1–7/31 禁留（州和联邦水域相同），2026-12-19 当天开放，2027-01-01 起关闭到 2 月底。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留这种鱼还要免费的 ROLP（Recreational Offshore Landing Permit），包船由船长的 Charter ROLP 覆盖。
+    min_size: 叉长 15 英寸。
+    bag_limit: 每人每日 1 条，计入每人 20 条礁鱼合计。
+    seasons:
+      - open:
+          - from: 03-01
+            to: 05-31
+          - from: 08-01
+            to: 12-31
+        note: 固定季节；联邦也可能因配额用完提前关闭，出海前查 LDWF 和 NOAA。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。
+    other:
+      - 州水域管礁鱼到离岸 9 海里；在联邦水域钓礁鱼，用天然饵要用非不锈钢圆钩，船上要有脱钩器（联邦 descending device / 放气针要求已于 2026-01-14 到期，放深水鱼时仍建议用）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（灰鳞鲀季节，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eCFR 50 CFR 622.34（墨西哥湾礁鱼季节关闭）
+        url: https://www.ecfr.gov/current/title-50/section-622.34
+    verified: 2026-12-19
+  tx:
+    status: restricted
+    status_note: 州水域全年开放；联邦水域每年 1–2 月和 6–7 月关闭。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。
+    min_size: 得州 16 英寸（约 41 cm）总长；联邦水域 15 英寸叉长。
+    bag_limit: 得州每人每日 20 条；联邦水域每人每日 1 条（算在礁鱼合计 20 条里）。在联邦水域钓的按 1 条。
+    seasons:
+      - zones:
+          - state
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 州水域全年开放。
+      - zones:
+          - federal
+        open:
+          - from: 03-01
+            to: 05-31
+          - from: 08-01
+            to: 12-31
+        note: 联邦水域每年 1/1–2 月底和 6/1–7/31 关闭。
+    methods: 竿钓；非游钓鱼，也可以用鱼枪。
+    other:
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+      - 钓礁鱼时：州水域要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法要求船上备好减压下沉器或放气针，这一条在联邦法规里标注有效到 2026-01-14，之后是否延续未能核实（TPWD 手册仍写联邦水域有类似要求），照样带上最稳妥。
+      - NOAA：有联邦礁鱼出租许可的船（多数 party boat、charter）在州水域钓礁鱼时，也要按联邦和州规定中更严的那个执行。
+    sources:
+      - title: TPWD 灰鳞鲀限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/triggerfish-bag-length-limits
+      - title: 联邦法规 50 CFR 622.34（墨西哥湾季节性关闭）
+        url: https://www.ecfr.gov/current/title-50/section-622.34
+      - title: 联邦法规 50 CFR 622.37（墨西哥湾礁鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: 联邦法规 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+      - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/274989805/medium.jpg

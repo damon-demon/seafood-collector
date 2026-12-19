@@ -1,0 +1,58 @@
+state: la
+region: central
+zone: zone-2
+name_zh: Lafitte 与 Barataria 沼泽
+name_en: Lafitte and the Barataria marshes
+kind: harbor
+activities: [ boat ]
+coords:
+  lat: 29.6661
+  lng: -90.1086
+summary: 新奥尔良往南约 40 分钟、Bayou Barataria 边的渔村，是离市区最近的大片咸淡水沼泽钓场，坐湾船沿水道去 Barataria 湾的各个小湖、池塘钓红鼓、斑点海鳟和黑鼓，向导服务和私营码头很多，适合半天到一天的内陆钓。
+species:
+  - id: red-drum
+    activities: [ boat ]
+    note: 沼泽池塘浅水看鱼抛饵，全年都有，秋冬最好；全长 18–27 英寸、每人 4 条。
+  - id: spotted-seatrout
+    activities: [ boat ]
+    note: 秋冬在深水道，春夏往南到 Barataria 湾外侧；全长 13–20 英寸、每人 15 条。
+  - id: black-drum
+    activities: [ boat ]
+    note: 全长 16–27 英寸、每人 5 条。
+  - id: sheepshead
+    activities: [ boat ]
+    note: 码头桩、石堤和沉船。
+  - id: southern-flounder
+    activities: [ boat ]
+    note: 10/15–11/30 禁止持有。
+  - id: atlantic-croaker
+    activities: [ boat ]
+    note: 夏季底钓。
+  - id: blue-crab
+    activities: [ boat ]
+    note: 自己放蟹笼每人最多 10 个，要挂执照号标牌和浮标。
+  - id: penaeid-shrimp
+    activities: [ boat ]
+    note: 拖虾季内可用 25 英尺以下休闲拖网（每船每天 250 磅）；抛网全年可用。
+best_time: 秋季（10–12 月）最好，水清、红鼓和海鳟都在沼泽里；春季 3–5 月也好。夏季清晨出发、中午前回来避开雷暴和高温。
+access: 从新奥尔良西岸（West Bank）走 LA-45 往南到 Jean Lafitte、Lafitte、Barataria 一带，沿路有多家私营码头和下水坡道（多数收费）。
+mpa:
+  status: nearby
+  note: 北边的 Jean Lafitte 国家历史公园 Barataria Preserve 是联邦国家公园，按国家公园规定，不在本页范围。
+hazards:
+  - 沼泽水道纵横，不熟的人容易迷路，带 GPS 和足够燃油，告诉别人你的路线。
+  - 有短吻鳄，不要在沼泽里下水，不要把鱼挂在船边。
+tips:
+  - Lafitte 在咸水线以南，钓鱼要 Basic + Saltwater 执照。
+  - 坐向导船通常是天一亮出发、中午左右回来。
+sources:
+  - title: eRegulations 路易斯安那：General Information（咸水线定义）
+    url: https://www.eregulations.com/louisiana/fishing/general-information
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：Shrimping
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+  - title: NOAA 潮汐站 8761899 Lafitte
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8761899
+verified: 2026-12-19
+tide_station: { id: "8761899", name: "Lafitte, Barataria Waterway", distance_km: 0.3 }

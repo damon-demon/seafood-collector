@@ -1,0 +1,68 @@
+state: tx
+region: freeport-matagorda
+zone: state
+name_zh: Matagorda Bay 自然公园（科罗拉多河口）
+name_en: Matagorda Bay Nature Park (LCRA)
+kind: beach
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 28.61811
+  lng: -95.95897
+summary: 下科罗拉多河管理局（LCRA）在 Matagorda 镇南边科罗拉多河入海口经营的公园，离休斯顿约 100 英里，三面是河口、海滩和湿地沼泽。有钓鱼码头，可以在河口和海滩冲浪带钓红鼓、斑点海鳟、比目鱼和黑鼓，也能租皮划艇进湿地钓鱼；在海滩上捡贝壳。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 河口和冲浪带；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 春夏秋；15–20 英寸、每日 3 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季河口；11/1–12/14 禁留。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；14–30 英寸。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 不限数量。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 海滩冲浪带的 whiting，不限数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 不限数量。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 河口和湿地边用手线；≥5 英寸。
+  - id: whelk
+    activities:
+      - tidepool
+    note: 海滩上捡贝壳；规定针对活螺：每人每日活螺合计 15 个，其中活闪电峨螺最多 2 个。
+best_time: 春季和秋季；河口在涨潮和落潮流动时最好，大雨后河水下泄、水太浑时效果差。
+access: 从 Bay City 走 TX-60 往南到 Matagorda 镇，再沿 FM 2031 到河口。公园每天日出到日落开放，收门票（12 岁及以下免），有海滨 RV 营地、海滩小屋和皮划艇出租；可在 LCRA Parks 网站预订。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 河口水流急，大雨后科罗拉多河泄洪时更危险；不要在河口游泳。
+  - 沼泽和湿地蚊子多，夏季很热。
+tips:
+  - 这里是 LCRA 的公园，不是州立公园：17 岁及以上要钓鱼执照和海水附加证。
+  - 公园所在的 Matagorda 县常有禁火令（burn ban），出发前看公园公告。
+sources:
+  - title: LCRA Parks：Matagorda Bay Nature Park
+    url: https://lcraparks.com/parks/matagorda-bay-nature-park
+  - title: TPWD 其他水生生物（螺）规定
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/other-aquatic-life-fresh-saltwaters
+verified: 2026-12-19
+tide_station: { id: "8773146", name: East Matagorda, distance_km: 11.1 }

@@ -1,0 +1,58 @@
+state: ms
+region: biloxi-bay
+zone: north-of-icw
+name_zh: Davis Bayou 钓鱼码头（海湾群岛国家海岸，Ocean Springs）
+name_en: Davis Bayou Fishing Pier, Gulf Islands National Seashore
+kind: pier
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 30.3914
+  lng: -88.7913
+summary: 海湾群岛国家海岸（Gulf Islands National Seashore）在密西西比本土的园区 Davis Bayou，在 Ocean Springs 市区以东 3 英里，William M. Colmer 游客中心旁有一座伸到盐沼潮沟上的钓鱼码头。这里是安静的河口盐沼，钓斑点海鳟、红鼓、南方牙鲆、羊头鲷，也可以放蟹网抓蓝蟹；园区里还有露营地、步道和船坡。
+species:
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 春秋；≥15 英寸、15 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: ≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季；≥12 英寸、10 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴码头桩；≥14 英寸、15 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏季；不限。
+  - id: blue-crab
+    activities:
+      - tidepool
+    note: 蟹网；硬壳蟹 ≥5 英寸、不限数量，抱卵母蟹放回。
+best_time: 3–5 月和 9–11 月；园区大门早上 8 点到日落开放，只能在这个时段钓。
+access: 坐标在游客中心旁的钓鱼码头。地址 3500 Park Rd, Ocean Springs（US-90 与 Park Rd 路口，I-10 走 50 或 57 出口）；园区大门 8:00 至日落（全年），游客中心 9:00–16:00，电话 228-230-4100。园区里没有商店，自带食物和饮水。
+mpa:
+  status: partial
+  note: 在国家公园（海湾群岛国家海岸）范围内，但允许按州规定钓鱼：只准在指定钓鱼码头钓（船坡码头不准），要密西西比海水执照；Davis Bayou 任何地方都不准游泳。
+  url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+hazards:
+  - 盐沼里蚊子和蠓虫多，夏季傍晚尤其。
+  - 潮沟里可能有短吻鳄，不要下水、不要在岸边清理鱼。
+tips:
+  - 渔获按州规定，鱼在带回家前要保留头尾（可以去内脏）。
+sources:
+  - title: 国家公园管理局：Davis Bayou Area（钓鱼码头、开放时间、地址）
+    url: https://www.nps.gov/guis/planyourvisit/davis-bayou-area.htm
+  - title: 国家公园管理局：Fishing in Mississippi
+    url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+verified: 2026-12-19
+tide_station: { id: "8743281", name: Ocean Springs, distance_km: 0.7 }

@@ -1,0 +1,210 @@
+name_zh: 得克萨斯
+name_en: Texas
+coast: gulf
+order: 4
+timezone: America/Chicago
+agency:
+  name: 得克萨斯州公园与野生动物局（Texas Parks and Wildlife Department, TPWD）
+  url: https://tpwd.texas.gov/fishboat/fish/
+license_summary: |
+  17 岁及以上在得州海水（海湾、潮汐通道、近岸墨西哥湾）钓鱼、抓蟹、捕虾、采牡蛎和贝类，都要得州钓鱼执照加海水附加证（Saltwater Fishing Endorsement）。2026–27 执照年到 2027-08-31 有效。常用的几种：居民海水套餐（Resident Saltwater Package）$35、65 岁以上居民 $17；非居民海水套餐 $63；单日全水域执照（One-Day All-Water，可连买多天）居民 $11、非居民 $16。海水附加证和套餐里自带 1 个红鼓标签（Red Drum Tag）和 1 个斑点海鳟标签（Spotted Seatrout Tag），用来各留 1 条超大鱼；另可加买 $3 的红鼓奖励标签。
+  · 2026-08-03 起买执照要验证件：17 岁以上必须本人到场（或网上做证件验证）。得州居民用得州驾照或身份证；外州居民可能要 REAL ID（加州、纽约、新泽西、华盛顿、俄勒冈、伊利诺伊等 19 个州和 DC 的普通驾照不够）；外国公民（含持签证在美的中国公民）只能现场买，要带有效护照加签证或绿卡，不能网上买。得州驾照上印着"Limited Term"（临时）的，也要再带护照和签证、到现场买。在得州连续住满 6 个月才算居民。
+  · 不用执照：17 岁以下；1931-01-01 前出生的得州居民；持有效路易斯安那执照的 65 岁以上路州居民、65 岁以上俄克拉荷马居民；在州立公园范围内从岸边或码头钓鱼（公园门票照付，坐船钓仍要执照）。每年 6 月第一个星期六是免费钓鱼日（下一个是 2027-06-05），全州免执照。
+  · 收费码头、出海 party boat 都不包执照：61st Street 码头、Galveston Fishing Pier 和各家 party boat 都写明 17 岁以上自己要有执照。
+  · 去联邦水域（9 海里外）钓金枪鱼、旗鱼、鲨鱼等高度洄游鱼类（HMS）还要联邦 HMS Angling 许可（船只许可，钓鲨鱼要有鲨鱼附加项）；坐持牌出租船时由船方负责。
+zones:
+  - id: state
+    name_zh: 得州州水域（海湾、通道和 9 海里内）
+    short_zh: 州水域
+    name_en: Texas state waters (bays, passes and the Gulf out to 9 nautical miles)
+    range: 所有海湾、潮汐河口、潮汐通道（pass）、防波堤和码头周围，以及墨西哥湾从海岸线向外 9 海里（约 16.7 km，3 marine leagues）以内。由 TPWD 管理；得州的州水域比大西洋各州（3 海里）宽得多，红鼓、斑点海鳟、比目鱼等近岸鱼的规定都只看这里。
+  - id: federal
+    name_zh: 墨西哥湾联邦水域（9–200 海里）
+    short_zh: 联邦水域
+    name_en: Federal waters of the Gulf (EEZ), 9 to 200 nautical miles off Texas
+    range: 离岸 9 海里到 200 海里的专属经济区（EEZ），由 NOAA Fisheries 和墨西哥湾渔业管理委员会（Gulf Council）管理；红鲷的私人钓季由 TPWD 按联邦协议设定，出租船（for-hire）跟联邦季。联邦水域禁止留红鼓。TPWD 的限额同样适用于在联邦水域钓到、带回得州上岸的鱼，所以两边规定都要守，以更严的为准。
+regions:
+  - id: upper-coast
+    name_zh: 上海岸（Sabine 到 Galveston）
+    description: 路易斯安那州界的 Sabine Pass 到 Galveston 岛和 Galveston 湾。Sea Rim 州立公园的沼泽和沙滩可以岸钓、抓蟹；Galveston 有 Seawall 上的几座收费长码头、East Beach 的南防波堤、州立公园的湾边涉水区，Pier 19 有 party boat 出湾和出海。Galveston 湾北部和 Houston 航道有鱼类食用限制（见 DSHS 公告）。
+    zones: [ state, federal ]
+    tide_station: { id: "8771450", name: "GALVESTON, Galveston Channel", lat: 29.31, lng: -94.7933 }
+  - id: freeport-matagorda
+    name_zh: Freeport 到 Matagorda
+    description: Brazoria 县的 Surfside 和 Quintana（Freeport 航道两侧防波堤）、San Luis Pass、Matagorda 镇和科罗拉多河口。Surfside 防波堤公园可以日夜钓鱼；Freeport 是去 Flower Garden Banks 国家海洋保护区潜水的出发港。
+    zones: [ state, federal ]
+    tide_station: { id: "8772440", name: "Freeport Harbor", lat: 28.9483, lng: -95.3083 }
+  - id: middle-coast
+    name_zh: 中海岸（Port O'Connor 到 Rockport）
+    description: Matagorda 湾南端的 Port O'Connor、Espiritu Santo 湾、San Antonio 湾，到 Aransas 湾边的 Rockport 和 Fulton。大片浅草滩和牡蛎礁，是涉水钓红鼓和斑点海鳟、请向导坐浅水船（flats boat）的地方；Goose Island 州立公园有 1,620 英尺长的免执照码头。冬季沿岸有美洲鹤（whooping crane）越冬。
+    zones: [ state, federal ]
+    tide_station: { id: "8774770", name: "Rockport", lat: 28.0216667, lng: -97.0466667 }
+  - id: coastal-bend
+    name_zh: Coastal Bend（Port Aransas 到 Padre 岛北部）
+    description: Mustang 岛的 Port Aransas、Corpus Christi 湾、Bob Hall Pier 和 Padre Island 国家海滨北部、上 Laguna Madre。Port Aransas 自称"得州钓鱼之都"，有 Horace Caldwell 码头、南北防波堤和多家 party boat；Padre Island 国家海滨有 60 多英里可以开车上沙滩的冲浪钓区。
+    zones: [ state, federal ]
+    tide_station: { id: "8775237", name: "Port Aransas", lat: 27.8397, lng: -97.0725 }
+  - id: lower-coast
+    name_zh: 下海岸（Port Mansfield 到 South Padre）
+    description: 下 Laguna Madre（全美最咸、最清的潟湖之一，水草滩上涉水钓红鼓和大斑点海鳟）、Port Mansfield，到 South Padre 岛、Port Isabel 和 Brazos Santiago Pass 的防波堤，南到墨西哥边界。这里水温最暖，锯盖鱼（snook）和大海鲢比北边多，Port Isabel 有 party boat 出海钓红鲷和王鲭。
+    zones: [ state, federal ]
+    tide_station: { id: "8779770", name: "Port Isabel", lat: 26.06117, lng: -97.21553 }
+alerts:
+  - title: TPWD 红鲷规定：州水域全年开放，联邦水域私人钓季 2026-11-20 已关闭
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/red-snapper
+    note: 州水域（9 海里内）全年可留红鲷，每人每日 4 条、≥15 英寸。联邦水域私人钓季由 TPWD 设定，2026 年 5/22 开到 11/20（183 天），每人每日 2 条、≥16 英寸；有联邦许可的出租船（party boat、charter）跟联邦出租船季，2026 年是 6/1–10/25。2027 年的季节还没公布，一般在春季宣布。
+  - title: DSHS 贝类采收区状态（牡蛎开放区）
+    url: https://www.dshs.texas.gov/seafood-aquatic-life-group/information-on-consumption-advisories-possession-bans-rescinded-orders-seafood-aquatic-life/shellfish-harvest-map
+    note: 休闲采牡蛎季每年 11/1–4/30，但只有 TPWD 和州卫生服务部（DSHS）都开放的分区可以采。截至 2026-12-06 只开 TX-1（Galveston 湾）、TX-13、19、20（Matagorda 湾）、TX-29、30、32（Aransas 湾）、TX-33（Corpus Christi 湾）和 TX-34（下 Laguna Madre）；Galveston 湾的 TX-5 已于 11/23 因合法尺寸牡蛎太少关闭。出发前看地图或打贝类热线 (800) 685-0361。
+  - title: TPWD：2026-08-03 起买执照必须验证身份
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/licenses/license-id-validation-faq
+    note: 17 岁以上买钓鱼执照要本人到场并出示证件（网上买要做证件验证）。外国公民只能到 TPWD 办公室或执照代售点现场买，要带有效护照加签证或绿卡；不少州的普通（非 REAL ID）驾照不够。出发前就要准备好，码头和 party boat 一般不卖执照。
+  - title: NOAA Fisheries：墨西哥湾联邦水域休闲钓规定和季节性关闭
+    url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    note: 联邦水域的季节和限额汇总：灰石斑 2026 年只开 9/1–9/30；高体鰤（greater amberjack）2026 年 9/1–10/13，之后到 2027-09-01 关闭；灰鳞鲀 1–2 月和 6–7 月关闭；联邦水域任何时候都不准留红鼓。季节临时调整用 NOAA 渔业公告（Fishery Bulletin）发布。
+activities:
+  tidepool:
+    intro: |
+      得州海岸没有礁石潮池，潮差也只有 1–2 英尺，这里的"赶海"是在海湾边和沙滩上抓蓝蟹、撒网捕虾和鲻鱼、用沙泵（sand pump）抽鬼虾当饵，冬季在开放的分区采牡蛎，在 Padre 岛和 Port O'Connor 的沙滩上捡贝壳。都要钓鱼执照加海水附加证（17 岁以下免）。
+      蓝蟹没有数量限制、壳宽 5 英寸以上可留，傍晚到夜里在码头和湾边用手线、抄网或蟹笼抓最多。牡蛎季 11/1–4/30，但离岸线 300 英尺以内全部禁采，只能在 DSHS 开放分区里涉水走远或坐船去礁上采，出发前一定查 DSHS 当天的开放状态。
+    rules:
+      - 17 岁及以上要得州钓鱼执照加海水附加证；蟹、虾、牡蛎、蛤、螺都算水生生物，都要执照。州立公园范围内从岸边免执照。
+      - 蓝蟹：不限数量，壳宽（两侧尖刺之间）至少 5 英寸；不准留抱卵（海绵状卵块）母蟹和腹甲被拆掉的母蟹；不足尺寸的蟹最多 5% 可以当饵，要另装一个容器。
+      - 蟹笼：每人最多 6 个休闲蟹笼，每个都要有效期 10 天的笼具标签、2 个直径至少 2⅜ 英寸的逃生环、可降解板，挂长宽高都至少 6 英寸的白色浮标，中间有一条 2 英寸宽的对比色条纹（不准用塑料瓶当浮标）；只准在日出前半小时到日落后半小时之间收笼。Aransas 县 Rockport–Fulton 岸边和 Houston 航道 SH 146 以北有额外限制，Cedar Bayou 禁止放笼。2027-02-19 至 02-28 全州海水禁止放置蟹笼（每年清理废弃蟹笼）。
+      - 石蟹：只能掰下右边的螯（从螯尖到不动指后的第一个关节至少 2½ 英寸），蟹身必须马上放回原处的水里。
+      - 鬼虾（沙泵抽）：每人每日 20 只。Padre Island 国家海滨内禁止挖饵。
+      - 牡蛎（休闲）：11/1–4/30 的周一到周六、日出到下午 3:30；只能在 DSHS 批准、且 TPWD 当前开放的分区；离岸线 300 英尺以内禁采；徒手、牡蛎钳或宽度不超过 14 英寸的小拖网；每人每日最多 2 袋（每袋 110 磅），≥3 英寸，不足尺寸的和死壳要就地筛回（最多 5%）。Christmas、Carancahua、South Bay、Powderhorn Lake、Hynes Bay、St. Charles Bay 等小海湾不开放。从船上用钳子或拖网要另买休闲牡蛎船执照。
+      - 蛤和贻贝：只能在 DSHS 批准的区域，每人每日带壳 25 磅（或去壳 12 磅）。
+      - 活螺：每人每日最多 15 个，其中闪电峨螺（lightning whelk）、马螺（horse conch）、佛州斗士凤螺、梨峨螺、带纹郁金香螺、佛州岩螺各最多 2 个（规定针对活螺）。South Padre 岛从 Brazos Santiago Pass 北防波堤到 West Marisol 路一带的湾侧和通道，每年 11/1–4/30 禁止拿带壳活螺贝、寄居蟹、海星和海胆。
+      - 捕虾：只能用直径不超过 14 英尺的撒网、手拉网（seine）或带标签的个人诱饵虾拖网；饵虾每人每日 2 夸脱（带头）；不准在潮汐通道里捕虾，保育区（nursery area）禁捕。只能用墨西哥湾本地虾当饵。
+      - 在海水里用撒网、手拉网抓的非游钓鱼（如鲻鱼、小油鲱）只能当饵用。
+      - 不准打扰海龟（误抓打 (866) 887-8535）、钻纹龟（diamondback terrapin）和海洋哺乳动物。
+    gear:
+      - 执照和身份证件（带在身上，执法人员会查）
+      - 手线（鸡脖子或鱼头做饵）、长柄抄网、蟹笼（标签、逃生环、浮标）
+      - 5 英寸量蟹尺、3 英寸量牡蛎卡
+      - 撒网（≤14 英尺）、沙泵、饵桶
+      - 防割手套、厚底水鞋或涉水靴（牡蛎壳很利）
+      - 头灯（夜里抓蟹、捞虾）
+      - 冷藏箱和冰
+      - 防蚊液（湾边沼泽蚊子和沙蝇多）
+    sources:
+      - title: TPWD 蟹和鬼虾规定（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/crab-and-ghost-shrimp-legal-devices-and-restrictions
+      - title: TPWD 牡蛎规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/oyster-regulations
+      - title: TPWD 其他水生生物（蛤、贻贝、螺）规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/other-aquatic-life-fresh-saltwaters
+      - title: TPWD 捕虾规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/shrimp-regulations
+      - title: TPWD 合法渔具（蟹笼规定）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
+      - title: DSHS 贝类采收区地图和状态
+        url: https://www.dshs.texas.gov/seafood-aquatic-life-group/information-on-consumption-advisories-possession-bans-rescinded-orders-seafood-aquatic-life/shellfish-harvest-map
+  shore:
+    intro: |
+      得州岸钓的主角是红鼓（redfish）和斑点海鳟（speckled trout）：在海湾的浅草滩和牡蛎礁边穿涉水裤走进齐腰深的水里抛假饵或活虾（wade fishing），是得州最有特色的钓法。不会涉水也可以去 Galveston、Port Aransas、Corpus Christi 的收费长码头，或者 Galveston、Surfside、Port Aransas、South Padre 伸进墨西哥湾的花岗岩防波堤，以及 Padre 岛几十英里的冲浪钓沙滩。
+      17 岁及以上要钓鱼执照加海水附加证；州立公园（Sea Rim、Galveston Island、Goose Island、Mustang Island）里从岸边和码头钓免执照。红鼓每日 3 条、20–28 英寸；斑点海鳟每日 3 条、15–20 英寸（2026–27 规定）；比目鱼每年 11/1–12/14 禁留。
+    rules:
+      - 红鼓：每人每日 3 条，20–28 英寸（总长）；每个执照年可以用红鼓标签和红鼓奖励标签各留 1 条超过 28 英寸的（不算在每日 3 条里），钓到后马上填标签或在 Texas Hunt & Fish App 里电子打标。
+      - 斑点海鳟（2026–27 规定）：每人每日 3 条，15–20 英寸；每个执照年用海鳟标签和奖励海鳟标签各可留 1 条超过 28 英寸的。
+      - 比目鱼（所有种）：每人每日 5 条、≥15 英寸；每年 11/1–12/14 全面禁留（限额 0）；持有量等于每日限额。
+      - 黑鼓每日 5 条、14–30 英寸（每天可留 1 条超过 52 英寸的，算在 5 条内）；羊头鲷每日 5 条、≥15 英寸；沙海鳟（sand trout）、大西洋黄鱼（croaker）、王鱼（whiting）不限。
+      - 鲨鱼：所有可留鲨鱼合计每人每日 1 条，大西洋尖吻鲨、黑鳍鲨、窄头双髻鲨 ≥24 英寸，其他可留鲨鱼 ≥64 英寸，双髻鲨（大双髻鲨、路氏双髻鲨、锤头双髻鲨）≥99 英寸；有 20 多种禁捕鲨鱼（如沙洲鲨、大白鲨、灰鲭鲨）。在州水域钓鲨鱼必须用非偏、非不锈钢的圆钩。认不准就放。
+      - 红鼓、斑点海鳟、军曹鱼、王鲭、锯盖鱼、大海鲢、鲨鱼等"游钓鱼"（game fish）只能用竿和线钓；鱼叉、鱼枪、鱼刺（gig）和弓箭只能用于非游钓鱼（比目鱼、黑鼓、羊头鲷等）。夜里打灯刺比目鱼（flounder gigging）是合法的。
+      - 鱼在带回大陆、半岛或堰洲岛之前（防波堤和码头上不算）不准切片、去头或去尾，以便执法人员量尺寸。
+      - 钓竿数量：州立公园码头和建筑物上每人最多 2 根；各收费码头另有规定（61st Street 2 根、Galveston Fishing Pier 3 根）；Padre Island 国家海滨冲浪区每人最多 6 根。
+      - 不准用螺旋桨在浅草滩上犁出海草（seagrass）；涉水时尽量走沙地，别踩草床。
+      - 食用建议（DSHS）：Galveston 湾北部的鲶鱼、斑点海鳟和蓝蟹每月最多 1 餐（孕妇、儿童不吃）；整个 Galveston 湾的鲶鱼每月最多 1 餐；Houston 航道 Fred Hartman 桥以北的鱼和蓝蟹都不能吃。
+    gear:
+      - 执照和身份证件（码头上执法人员常查）
+      - 7 英尺中型竿、10–20 磅编织线和 20–30 磅氟碳前导
+      - 软胶虾或软胶鱼配铅头钩、浮标（popping cork）、活虾和活鲻鱼
+      - 涉水裤或速干长裤、防刺鞋（踩到魟鱼是最常见的伤）
+      - 浮力腰带或救生衣（涉水和防波堤）
+      - 量鱼尺（红鼓、海鳟有上下限）
+      - 头灯、长柄抄网（码头用）
+      - 冷藏箱和冰
+    sources:
+      - title: TPWD 鼓鱼（红鼓、黑鼓）限额（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits
+      - title: TPWD 斑点海鳟限额（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits
+      - title: TPWD 比目鱼限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/flounder-bag-length-limits
+      - title: TPWD 鲨鱼限额和禁捕名单
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shark-regulations/shark-limits
+      - title: TPWD 一般钓鱼规定（游钓鱼、违法行为）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+      - title: TPWD 州立公园里钓鱼（免执照）
+        url: https://tpwd.texas.gov/state-parks/parks/things-to-do/fishing-in-state-parks
+      - title: TPWD 海水鱼食用建议（DSHS）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+  boat:
+    intro: |
+      得州船钓分两种：海湾里请向导坐浅水船，涉水或漂流钓红鼓、斑点海鳟和比目鱼；出墨西哥湾去石油平台、人工鱼礁和天然礁盘钓红鲷、王鲭、高体鰤和鬼头刀。Galveston、Port Aransas 和 Port Isabel 都有大型 party boat（按人买票的公共船），有 3–5 小时的湾内航次，也有 8–12 小时甚至过夜的深海航次。
+      离岸 9 海里内是州水域（红鲷全年开放，每日 4 条、≥15 英寸），9 海里外是联邦水域（红鲷只在公布的季节开放，2026 年私人船 5/22–11/20、出租船 6/1–10/25）。17 岁以上都要钓鱼执照加海水附加证，party boat 也不包。
+    rules:
+      - 两边规定都要守：TPWD 的限额也适用于在联邦水域钓到、带回得州上岸的鱼，联邦规定适用于 9 海里外；以更严的为准。联邦水域任何时候都不准留红鼓。
+      - 红鲷：州水域全年，每人每日 4 条、≥15 英寸；联邦水域只在私人钓季（2026 年 5/22–11/20）每人每日 2 条、≥16 英寸。坐有联邦许可的出租船时，联邦出租船季（2026 年 6/1–10/25）关闭后，在州水域也不能留红鲷。用天然饵钓红鲷必须用圆钩。
+      - 礁鱼（鲷、石斑、高体鰤、灰鳞鲀）：州水域和联邦水域都要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，并带去钩器。
+      - 联邦水域季节（2026）：灰石斑 9/1–9/30；高体鰤 9/1–10/13（每人 1 条，得州要求 ≥38 英寸总长）；灰鳞鲀 3–5 月和 8–12 月开放（联邦每人 1 条）。其余时间只能放生。
+      - 王鲭每日 3 条（得州 ≥27 英寸总长）；西班牙马鲛每日 15 条、≥14 英寸；军曹鱼每日 1 条、≥40 英寸；鬼头刀、刺鲅在得州不限。
+      - 金枪鱼、旗鱼、剑鱼、鲨鱼属于联邦高度洄游鱼类（HMS），在联邦水域钓要 HMS Angling 船只许可；黄鳍金枪鱼每人每日 3 条、≥27 英寸弯叉长。
+      - 联邦水域钓鲨鱼：每船每趟 1 条 ≥54 英寸叉长的可留鲨鱼，外加每人 1 条大西洋尖吻鲨和 1 条窄头双髻鲨；带回得州上岸还要符合得州每人每日 1 条、尺寸要求。
+      - 船上不准在上岸前把鱼切片或去头去尾（王鲭、剑鱼可去头或尾，鲨鱼只可去头）。
+      - 10–1 月不准在船上持有超过 12 英寸的鲻鱼。
+      - Flower Garden Banks 国家海洋保护区：只准用传统钩钓，不准用鱼枪和网，不准下锚（用系泊浮标）。
+    gear:
+      - 执照、身份证件（联邦 HMS 许可由船家负责）
+      - 晕船药（墨西哥湾风浪大，深海航次单程 2–4 小时）
+      - 防晒、帽子、偏光镜
+      - 冷藏箱和冰（带鱼回家用）
+      - 减压下沉器或放气针（自己开船去礁区时必须带）
+      - 圆钩（钓红鲷、钓鲨鱼必须）
+      - 救生衣（自己开船时）
+    sources:
+      - title: TPWD 红鲷规定（州水域和联邦水域私人钓季）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/red-snapper
+      - title: TPWD 联邦水域与州水域的关系
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/fishing-in-federal-waters
+      - title: NOAA Fisheries：墨西哥湾联邦水域休闲钓规定和季节性关闭
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: NOAA Fisheries：2026 墨西哥湾红鲷联邦出租船季（FB26-014）
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+      - title: 联邦法规 50 CFR 635.22（HMS 休闲限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: Flower Garden Banks 国家海洋保护区规定
+        url: https://flowergarden.noaa.gov/management/regulations.html
+  dive:
+    intro: |
+      得州潜水和打鱼主要在墨西哥湾的石油平台、退役平台改造的人工鱼礁和 Flower Garden Banks 珊瑚礁：近岸湾水浑，离岸 20 英里以上水才清。平台和人工鱼礁可以用鱼枪打红鲷、石斑、羊头鲷、高体鰤和外来入侵的狮子鱼；Flower Garden Banks 国家海洋保护区（离 Galveston、Freeport 约 100 英里）是墨西哥湾最北的珊瑚礁，只准观赏潜水，禁止用鱼枪和采集。
+      在得州，鱼枪和鱼叉只能打"非游钓鱼"（non-game fish），红鼓、斑点海鳟、军曹鱼、王鲭、刺鲅、鲨鱼等游钓鱼只能用竿钓，不准射。潜水打鱼也要钓鱼执照加海水附加证，限额和尺寸与钓鱼一样。
+    rules:
+      - 鱼枪、鱼叉、弓箭只能用于非游钓鱼；游钓鱼（军曹鱼、王鲭、西班牙马鲛、红鼓、斑点海鳟、锯盖鱼、大海鲢、松鲷、刺鲅、旗鱼、剑鱼和所有鲨鱼）不准射。
+      - 在码头、防波堤和游泳海滩附近用鱼枪是否另有地方限制，未能逐一核实；下水前问码头或当地管理方。
+      - 红鲷用鱼枪打时同样按州水域/联邦水域的季节和限额（州水域全年 4 条、≥15 英寸）。
+      - 狮子鱼是入侵种，不限数量，鼓励多打；背鳍、腹鳍、臀鳍硬棘有毒，用防刺手套和收集筒。
+      - Flower Garden Banks 国家海洋保护区：禁止鱼枪、网、长线，禁止采集或损伤珊瑚、无脊椎动物和贝壳；禁止下锚，只能系保护区的系泊浮标（100 英尺以上的船不准系泊）；魟鱼和鲸鲨受保护，不准抓或骚扰。
+      - 禁止触碰或骚扰海龟、海洋哺乳动物；锯鳐（sawfish）受联邦濒危物种法保护。
+    gear:
+      - 执照和身份证件
+      - 鱼枪（平台打红鲷、石斑常用 100 cm 以上的长枪）
+      - 潜水刀、水面浮标和潜水旗（diver-down flag）
+      - 防刺手套、狮子鱼收集筒
+      - 电脑表（平台和 Flower Garden 多在 20–40 米，水流大）
+      - 量鱼尺
+    sources:
+      - title: TPWD 合法渔具（鱼枪、鱼叉只用于非游钓鱼）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
+      - title: TPWD 一般钓鱼规定（游钓鱼名单）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+      - title: Flower Garden Banks 国家海洋保护区规定
+        url: https://flowergarden.noaa.gov/management/regulations.html
+      - title: TPWD 人工鱼礁项目
+        url: https://tpwd.texas.gov/landwater/water/habitats/artificial_reef/
+mpa:
+  file: mpa-tx.geojson
+  source: NOAA / TPWD
+  url: https://flowergarden.noaa.gov/management/regulations.html
+verified: 2026-12-19

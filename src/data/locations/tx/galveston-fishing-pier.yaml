@@ -1,0 +1,77 @@
+state: tx
+region: upper-coast
+zone: state
+name_zh: Galveston Fishing Pier（90 号街码头）
+name_en: Galveston Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 29.24968
+  lng: -94.85253
+summary: Seawall 大道西段 9001 号的老牌收费钓鱼码头，1971 年开业，飓风 Ike 后重建；有饵料店、租竿、餐厅，还有本地向导带新手钓。全年开放（冬季早 7 点到晚 11 点），春秋红鼓、黑鼓、比目鱼，夏季西班牙马鲛、鲨鱼和斑点海鳟。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 用活虾或鲻鱼块在码头沟槽底钓或浮标钓；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 清晨和黄昏用浮标挂活虾；15–20 英寸、每日 3 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 桩柱边用虾或蓝蟹块底钓；14–30 英寸。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 沙底拖钓小鲻鱼；11/1–12/14 禁留。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴桩柱钓；≥15 英寸。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季看到鸟群和饵鱼群时快收亮片。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋追饵鱼群，用大亮片或水面饵；在得州不限数量，汞含量高不建议多吃。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 码头尾端远投鱼块；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 不限数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 不限数量。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，冬春多，不限数量。
+best_time: 3–5 月黑鼓、羊头鲷和红鼓，6–9 月西班牙马鲛、鲨鱼、夜钓海鳟，10–11 月红鼓和比目鱼（11/1 起比目鱼禁留）。
+access: 地址 9001 Seawall Blvd, Galveston。码头收门票和每根竿的钓鱼费，可租竿、买饵；每人最多 3 根竿。冬季开放时间早 7 点到晚 11 点。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 魟鱼和鲶鱼的刺有毒，去钩用钳子。
+  - 冬季北风天码头上风大、浪大。
+tips:
+  - 码头写明执法人员经常上码头查执照：17 岁及以上自己要有得州钓鱼执照和海水附加证，码头不包。
+  - 网站有按月份的"What's Biting"渔获表，出发前看看当月主打什么鱼。
+sources:
+  - title: Galveston Fishing Pier 官网
+    url: https://galvestonfishingpier.com/
+  - title: Galveston Fishing Pier 简介
+    url: https://galvestonfishingpier.com/about
+  - title: Galveston Fishing Pier 按月渔获（What's Biting）
+    url: https://galvestonfishingpier.com/whats-biting
+verified: 2026-12-19
+tide_station: { id: "8771510", name: Galveston Pleasure Pier, distance_km: 7.3 }

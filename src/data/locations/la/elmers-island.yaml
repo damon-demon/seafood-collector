@@ -1,0 +1,65 @@
+state: la
+region: central
+zone: zone-2
+name_zh: Elmer's Island 野生动物保护区海滩
+name_en: Elmer's Island Wildlife Refuge
+kind: beach
+activities: [ shore ]
+coords:
+  lat: 29.179
+  lng: -90.07
+summary: Caminada Pass 对岸、Grand Isle 西边一片约 230 英亩的州立障壁岛海滩，由 LDWF 管理，开车可以到。保护区内允许休闲钓鱼和抓蟹，夏季清晨涉水钓斑点海鳟和红鼓很有名，人比 Grand Isle 少。只在白天开放（日出前 30 分钟到日落后 30 分钟），不能过夜。
+species:
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 5–8 月清晨涉水到沙洲边，活虾或软饵；全长 13–20 英寸、每人 15 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 浪区和水道口；超过 27 英寸的必须放回。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋沿海滩洄游。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 冲浪区底钓，鲜虾饵。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: 不限尺寸数量。
+  - id: crevalle-jack
+    activities: [ shore ]
+    note: 夏秋成群追饵鱼。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 夏季常见，刺有毒。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 不限尺寸，每人每趟 1 条（另外可以留 1 条双髻鲨）。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 潟湖和水道边用蟹网。
+best_time: 5–9 月清晨（开门就到）风小水清；秋季大红鼓。下雨后进出道路可能泥泞或积水。
+access: 从 LA-1 在 Caminada Pass 大桥西头转进 Elmer's Island 道路，开到海滩停车；车速不能超过 5 英里/小时，只能走开放的通道。
+mpa:
+  status: inside
+  note: 整个海滩在 Elmer's Island 州立野生动物保护区内，但法规明确允许"合法的休闲捕捞水生生物"，钓鱼、抓蟹照州普通规定；禁止商业捕捞、向导服务、打猎和惊扰野生动物，禁止开枪和弓箭（不能弓钓），立牌的限制区不能进。
+hazards:
+  - 涉水时拖着脚走，防黄貂鱼；沙洲外突然变深，水流急。
+  - 夏季鸟类繁殖季，立牌封闭的沙滩不要进。
+  - 没有遮阴和淡水，带足饮用水和防晒。
+tips:
+  - 18 岁及以上进 LDWF 管理的保护区要 WMA Access Permit（年 $20 或 5 日 $5；Sportsman's Paradise、Senior 和终身执照已含），还要填免费的 Self-Clearing Permit。
+  - 保护区内禁止携带任何玻璃瓶和玻璃容器。
+  - LDWF 局长可以因风暴等原因临时限制进入，去之前看 LDWF Elmer's Island 页面。
+sources:
+  - title: 路易斯安那行政法典 LAC 76:III.337 Elmer's Island Wildlife Refuge（见第 76 编全文）
+    url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+  - title: eRegulations 路易斯安那：WMAs, Refuges & Federal Lands
+    url: https://www.eregulations.com/louisiana/fishing/wm-as-refuges-federal-lands
+  - title: eRegulations 路易斯安那：Licenses & Fees（WMA Access Permit）
+    url: https://www.eregulations.com/louisiana/fishing/licenses-fees
+  - title: Town of Grand Isle：Beaches（Elmer's Island 简介）
+    url: https://townofgrandisle.com/beaches/
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+verified: 2026-12-19
+tide_station: { id: "8761826", name: Caminada Pass (bridge), distance_km: 4.5 }

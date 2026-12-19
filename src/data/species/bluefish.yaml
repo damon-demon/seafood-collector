@@ -40,6 +40,8 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     岸钓：海滩、防波堤、码头抛投金属勺（metal、Hopkins/Kastmaster 一类）、水面系（popper、pencil）、软胶鱼，看到海鸟扎堆、水面炸开（blitz）就往鱼群前方打；也可以用切块 bunker、鲭鱼、鱿鱼底钓。
@@ -241,6 +243,28 @@ regulations:
     sources:
       - title: FWC Bluefish
         url: https://myfwc.com/fishing/saltwater/recreational/bluefish/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有扁鲹（bluefish）的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有数量限制；墨西哥湾的扁鲹也没有联邦规定。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州不设尺寸限制。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+      - 得州沿海偶尔有，数量远不如美东。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/416590842/medium.jpg

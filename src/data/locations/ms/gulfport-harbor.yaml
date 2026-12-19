@@ -1,0 +1,110 @@
+state: ms
+region: harrison
+zone: north-of-icw
+name_zh: Gulfport 港与 Jones Park（Ship 岛渡轮码头）
+name_en: Gulfport Harbor & Jones Park
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 30.3563
+  lng: -89.0903
+summary: Gulfport 市中心南边的游艇港，旁边是 Jones Park；去 Ship 岛（海湾群岛国家海岸）的渡轮从这里出发，港里也有出租船。出租船在 Mississippi Sound 和障壁岛一带钓红鼓（slot 鱼和大"bull"红鼓）、斑点海鳟、南方牙鲆、西班牙马鲛、马鲹（jack crevalle）和鲨鱼，船程短，适合家庭和第一次出海的人。
+species:
+  - id: red-drum
+    activities:
+      - boat
+    note: 全年；18 英寸以上可留、每日 3 条，超过 30 英寸的最多 1 条（大红鼓多数放流）。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 春秋最好；≥15 英寸、每日 15 条。
+  - id: southern-flounder
+    activities:
+      - boat
+    note: 秋季；≥12 英寸、10 条。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 冬春在桥墩和鱼礁边；≥14 英寸、15 条。
+  - id: sand-seatrout
+    activities:
+      - boat
+    note: 当地叫 white trout，不限尺寸和数量。
+  - id: southern-kingfish
+    activities:
+      - boat
+    note: 当地叫 ground mullet，不限尺寸和数量。
+  - id: crevalle-jack
+    activities:
+      - boat
+    note: 夏秋成群，拉力大、一般放流。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: 4–10 月；≥12 英寸叉长、15 条。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 夏季在障壁岛外；≥24 英寸叉长、3 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春季洄游；≥36 英寸叉长、每人 2 条（联邦水域每人 1 条），要 MS-ROLP。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 夏季常见；≥25 英寸总长，小型鲨每人合计 4 条。
+best_time: 3–11 月；春季（4–5 月）军曹鱼和斑点海鳟，夏季西班牙马鲛、鲨鱼，秋季（9–11 月）红鼓和斑点海鳟最好。
+access: 坐标在 Gulfport 港码头。Ship 岛渡轮（Ship Island Excursions）每年 3 月中到 10 月从 Jones Park（1022 23rd Ave, Gulfport）出发，船程约 1 小时；渡轮官网写着 2027 年 3 月重新开航。Gulfport Fishing Charters 的上船地址是 2277 Jones Park Drive。
+mpa:
+  status: nearby
+  note: 港口本身不在保护区。Ship 岛外 1 英里内是海湾群岛国家海岸水域，钓鱼按州规定，但禁止商业捕鱼，Ship 岛码头和有救生员时的游泳海滩不准钓鱼。
+  url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+hazards:
+  - Mississippi Sound 水浅、风起来浪很碎，小船遇南风、冷锋要早回港。
+  - 夏季午后雷暴多。
+tips:
+  - 出租船上的执照由船长负责（Gulfport Fishing Charters 官网写明），自己开船要海水执照；留军曹鱼、礁鱼要 MS-ROLP。
+  - 去 Ship 岛要自带饮水和防晒，岛上遮阴的地方很少。
+operators:
+  - name: Gulfport Fishing Charters（Capt. Dustin McGill）
+    url: https://www.gulfportfishingcharters.com/
+    phone: 228-697-6350
+    landing: 2277 Jones Park Drive, Gulfport, MS（Gulfport 港）
+    trips:
+      - type: half-day
+        name: 障壁岛与近岸航次（"Fish Trap" 船）
+        duration: 4、5 或 6 小时
+        targets:
+          - red-drum
+          - atlantic-sharpnose-shark
+          - crevalle-jack
+          - spanish-mackerel
+          - king-mackerel
+          - sand-seatrout
+          - sheepshead
+          - southern-kingfish
+          - cobia
+        note: 底钓、轻竿和拖钓，目标随季节和天气；钓具、饵和执照都含在内，可以带走合法渔获。
+      - type: half-day
+        name: 湾内轻竿航次（中控艇）
+        duration: 4 或 6 小时
+        targets:
+          - spotted-seatrout
+          - southern-flounder
+          - red-drum
+          - spanish-mackerel
+          - crevalle-jack
+        note: 轻竿和底钓，以斑点海鳟、南方牙鲆、slot 红鼓为主。
+sources:
+  - title: 国家公园管理局：Ship Island（渡轮、码头和游泳海滩规定）
+    url: https://www.nps.gov/guis/planyourvisit/ship-island.htm
+  - title: Ship Island Excursions（渡轮官网）
+    url: https://msshipisland.com/
+  - title: Gulfport Fishing Charters（船家官网）
+    url: https://www.gulfportfishingcharters.com/
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+verified: 2026-12-19
+tide_station: { id: "8745557", name: "Gulfport Harbor, Mississippi Sound", distance_km: 0.9 }

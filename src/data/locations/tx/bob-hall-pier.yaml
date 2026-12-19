@@ -1,0 +1,73 @@
+state: tx
+region: coastal-bend
+zone: state
+name_zh: Bob Hall Pier（Corpus Christi）
+name_en: Bob Hall Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 27.58166
+  lng: -97.21818
+summary: Corpus Christi 的 Padre 岛北部、Padre Balli 郡立公园里伸进墨西哥湾的长码头，2020 年被飓风 Hanna 严重损坏，重建后 2026 年初重新开放，走道更宽、无障碍通道。码头尾端夏季钓西班牙马鲛、王鲭、鲨鱼和杰克鱼，中段钓红鼓、黑鼓、王鱼、佛州鲳鲹和羊头鲷。
+species:
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季码头尾端；≥14 英寸、每日 15 条。
+  - id: king-mackerel
+    activities:
+      - shore
+    note: 夏季码头尾端活饵吊钓；得州 ≥27 英寸、每日 3 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季大红鼓洄游；20–28 英寸、每日 3 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春桩柱边；14–30 英寸。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春桩柱；≥15 英寸。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，冬春多。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋追饵鱼群。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏季偶尔有；每日 1 条、≥85 英寸，几乎都放生。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+best_time: 夏季（5–9 月）码头尾端的马鲛、王鲭和鲨鱼最好；秋季红鼓；冬春黑鼓、羊头鲷和王鱼。
+access: 地址 15820 Park Road 22, Corpus Christi（Padre Balli 公园内，从 JFK Causeway 上岛后沿 Park Road 22 往南）。收步行门票和每根竿的钓鱼费（老人、现役军人和残障退伍军人有优惠），也有年票。
+mpa:
+  status: none
+  note: 不在海洋保护区内。沿 Park Road 22 往南不远就是 Padre Island 国家海滨。
+hazards:
+  - 码头两侧有冲浪和游泳的人，抛竿和吊鱼注意下方。
+  - 风大时码头尾端浪花会打上来，湿滑。
+tips:
+  - 这里是郡立公园，不是州立公园：17 岁及以上要得州钓鱼执照和海水附加证。
+  - 码头重新开放不久，开放时间和规定以 Nueces 县公园现场公告为准。
+sources:
+  - title: Visit Corpus Christi：Bob Hall Pier
+    url: https://www.visitcorpuschristi.com/listing/bob-hall-pier/1844/
+  - title: Visit Corpus Christi：码头钓鱼指南
+    url: https://www.visitcorpuschristi.com/blog/post/guide-to-pier-fishing-in-corpus-christi/
+  - title: TPWD 海水鱼限额（2026–27）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+verified: 2026-12-19
+tide_station: { id: "8775870", name: "Corpus Christi, Bob Hall Pier", distance_km: 0.2 }

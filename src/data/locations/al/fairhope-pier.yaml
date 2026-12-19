@@ -1,0 +1,51 @@
+state: al
+region: mobile-bay
+zone: inside-waters
+name_zh: Fairhope 市政码头（Mobile 湾东岸）
+name_en: Fairhope Municipal Pier
+kind: pier
+activities: [ shore, tidepool ]
+coords: { lat: 30.5251, lng: -87.9151 }
+summary: Fairhope Avenue 西头伸进 Mobile 湾的 1,448 英尺市政码头，2005 年被卡特里娜飓风毁掉后 2006 年重建，是 Fairhope 的"城市广场"，散步和钓鱼两用，码头边有游艇港、餐厅、玫瑰园和沙滩。湾里钓斑点海鳟、红鼓、比目鱼、羊头鲷和 white trout；夏季清晨东岸偶尔会有"Jubilee"。
+species:
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 春秋最好，夜里码头灯下也有；15–22 英寸、每人 6 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 16–26 英寸、每人 3 条。
+  - id: southern-flounder
+    activities: [ shore, tidepool ]
+    note: 码头上钓或夏夜在浅水打灯用 gig 戳；Jubilee 时岸边成群出现。≥14 英寸、每人 5 条，11 月禁捕，用 gig 也要执照。
+  - id: blue-crab
+    activities: [ tidepool ]
+    note: Jubilee 时在岸边浅水捡；壳宽 ≥5 英寸，抱卵母蟹只在 1/15–5/15 可留。公共码头 300 英尺内不准放蟹笼。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 冬末春初贴码头桩钓；≥12 英寸叉长、每人 8 条。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: white trout，夏秋常见，不限。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 不限。
+best_time: 春秋钓斑点海鳟、红鼓；Jubilee 一般在夏季清晨日出前，前一天阴天、微弱东风、湾面平静，加上涨潮，没法预报。
+access: 1 Pier Avenue（Fairhope Avenue 西头）。走码头免费，钓鱼要亚拉巴马海水执照（市政府网站这样写）。夏季旺季非 Fairhope 居民进公园要交门票。码头上有长椅、凉亭和洗手间；北边 North Beach 公园有沙滩、野餐桌和树木步道。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 夏季午后雷暴多，码头上没有避雷的地方。
+  - 夜里在浅水戳比目鱼注意牡蛎壳、魟鱼和船只。
+tips:
+  - Jubilee 时捡的比目鱼、蓝蟹同样要守尺寸、限额和执照规定；Jubilee 多发生在 Daphne 到 Mullet Point 的东岸，有时只有几百英尺长的一段海滩。
+  - Fairhope 市网站有码头实时摄像头（Piercam），出发前可以看天气和人流。
+sources:
+  - title: Fairhope 市：Community Parks & Trails（Fairhope Municipal Pier and Park）
+    url: https://www.fairhopeal.gov/257/Community-Parks-Trails
+  - title: Fairhope 市：Jubilee Information
+    url: https://www.fairhopeal.gov/276/Jubilee-Information
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8733502", name: "Fly Creek, Mobile Bay", distance_km: 2.4 }

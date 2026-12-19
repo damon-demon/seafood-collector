@@ -1,0 +1,78 @@
+state: tx
+region: coastal-bend
+zone: state
+name_zh: Port Aransas 南防波堤
+name_en: Port Aransas South Jetty
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 27.83196
+  lng: -97.03984
+summary: Aransas Pass 航道口南侧、从 Port Aransas 海滩北端伸进墨西哥湾的花岗岩防波堤，是 Corpus Christi 湾和外海之间的主要通道，大船进出、潮流强。旅游局称它是全天候岸钓的热门地点：秋季钓大红鼓，夏季钓大海鲢、西班牙马鲛、杰克鱼和斑点海鳟，冬春钓羊头鲷和黑鼓。航道对面是 San José 岛上的北防波堤（要坐渡船去）。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 9–11 月大红鼓（bull red）洄游出湾产卵，多数超过 28 英寸，只能用红鼓标签留 1 条，其余放生。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 夏季清晨航道一侧；15–20 英寸、每日 3 条。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏秋航道口；每日 1 条、≥85 英寸，几乎都放生。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春石缝边；≥15 英寸、每日 5 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；14–30 英寸。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季；≥14 英寸、每日 15 条。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋追饵鱼群。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季随潮出湾；11/1–12/14 禁留。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: snook
+    activities:
+      - shore
+    note: 偶尔有，夏秋航道边；只留 24–28 英寸、每日 1 条。
+  - id: stone-crab
+    activities:
+      - shore
+    note: 石缝里偶尔有；只能留右螯（≥2½ 英寸），蟹身马上放回水里。
+best_time: 9–11 月大红鼓季最热闹；夏季清晨风小、水清时钓海鳟、马鲛和大海鲢；冬春羊头鲷。潮水流动时比平潮好。
+access: 从 Port Aransas 镇沿海滩往北走到海滩尽头（Horace Caldwell 码头北边），防波堤从海滩一直伸进海里。车停在海滩上要买 Port Aransas 海滩停车年贴。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 石块湿滑、缝隙大，风浪大时浪会打上堤面；外段很危险，不要冒险走太远。
+  - 航道有大型油轮和货船，涌浪会突然拍上石堆。
+  - 航道口水流非常急，不要下水游泳。
+tips:
+  - 大红鼓季量好尺寸：超过 28 英寸的只能用红鼓标签或红鼓奖励标签各留 1 条（每个执照年），钓到后马上填标签或在 Texas Hunt & Fish App 电子打标。
+  - 防波堤上不准把鱼切片或去头去尾，回到岸上再处理。
+sources:
+  - title: Port Aransas 旅游局：钓鱼（码头、防波堤）
+    url: https://www.portaransas.org/things-to-do/fishing/
+  - title: TPWD 鼓鱼限额（红鼓标签）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits
+  - title: City of Port Aransas：海滩（停车贴）
+    url: https://cityofportaransas.org/departments/parks-and-recreation/port-aransas-beach/
+verified: 2026-12-19
+tide_station: { id: "8775241", name: "Aransas, Aransas Pass", distance_km: 0.5 }

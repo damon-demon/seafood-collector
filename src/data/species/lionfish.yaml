@@ -27,6 +27,10 @@ habitat: |
 distribution:
   nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ barrier-islands ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     潜水清除：最主要的方法。用手矛（pole spear）、夏威夷弹弓或专用的狮子鱼矛（ELF 等）刺鱼头部，再放进防刺的收集筒（containment unit，例如 ZooKeeper）里；也可以用两张手网从前后包抄捞进网。
@@ -84,6 +88,67 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/lionfish/
       - title: FWC Spearing
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: open
+    status_note: 入侵种，不限尺寸和数量，鼓励清除。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。用鱼叉、鱼枪潜水打要亚拉巴马潜水打鱼执照（spearfishing license）。
+    min_size: 不限。
+    bag_limit: 不限。
+    other:
+      - 背鳍、腹鳍、臀鳍的棘有毒，被刺后用 43–45°C 热水泡伤口止痛并就医；用防刺手套和专用容器装。
+      - 近岸和离岸人工鱼礁、沉船上都有，潜水打狮子鱼是当地常见活动。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Saltwater Recreational Licenses
+        url: https://www.outdooralabama.com/licenses/saltwater-recreational-licenses
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。
+    min_size: 不限尺寸（州法规 Rule 7.1 和 DMR 限额表都没有列狮子鱼）。
+    bag_limit: 不限数量。
+    methods: 主要在外海鱼礁和平台用鱼枪打；DMR 许可鱼礁（FH 4、FH 8、FH 9/11、FH 10、FH 14、Cat Island Reef）禁止用带 powerhead 的鱼枪。
+    other:
+      - 外来入侵种，鼓励多抓。
+      - 背鳍、腹鳍、臀鳍的棘有毒，用手套和专用容器处理。
+    sources:
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1、14.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册没有列出狮子鱼（不限尺寸和数量）。它是吃掉本地小鱼的入侵物种，打得越多越好。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 潜水时在水下用标准鱼枪、三叉矛；也会咬钩。
+    other:
+      - 背鳍、腹鳍、臀鳍的刺有毒，用防刺容器装，处理时戴厚手套；被刺伤立刻用尽量热（不烫伤）的水泡伤口并就医。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（未列出的鱼没有尺寸限制）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（潜水员合法取鱼方法）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 不设尺寸限制。
+    bag_limit: 不限数量；外来入侵种，鼓励多打。
+    methods: 非游钓鱼，可以竿钓，也可以用鱼枪、鱼叉或抄网。Flower Garden Banks 国家海洋保护区内只准用常规钩线（竿和卷线器）钓鱼，鱼枪、网等其他渔具不准用，也不准带进去（直接穿过除外），狮子鱼也一样；保护区不定期办狮子鱼清除活动，看保护区网站。
+    other:
+      - 背鳍、腹鳍和臀鳍硬棘有毒，处理时戴防刺手套。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: TPWD 合法渔具（蟹笼、撒网、鱼枪）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
+      - title: Flower Garden Banks 国家海洋保护区规定
+        url: https://flowergarden.noaa.gov/management/regulations.html
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/4675175/medium.jpg

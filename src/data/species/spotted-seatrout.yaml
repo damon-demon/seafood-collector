@@ -25,13 +25,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/196124705
   - name: 沙海鳟（Sand Seatrout）
-    scientific: Cynoscion arenarius
     note: 墨西哥湾常见，体色浅黄褐、没有清楚的圆斑；和银海鳟一样个头小。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/21986209/medium.jpeg
-      credit: (c) Ben, some rights reserved (CC BY-NC), uploaded by Ben
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/21986209
+    species: sand-seatrout
 habitat: |
   从切萨皮克湾（偶尔到纽约）沿美东南海岸到佛罗里达，再沿墨西哥湾到墨西哥，主要在河口、海湾和潮汐溪流：海草床、牡蛎礁、盐沼边的潮沟、码头和桥墩、深一点的航道边。一生大多留在出生的河口附近，不做长距离洄游。
   怕冷：冬天退到较深、较暖的潮沟和河道；寒潮时水温骤降会大量冻晕死亡（cold stun），有的州会因此临时关闭捕捞。夏季也会到近岸碎浪区和码头。
@@ -43,6 +38,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     浮标钓（popping cork）：浮标下挂活虾、小鲻鱼或软胶虾，在海草床、牡蛎礁边、潮沟口漂；用力抽浮标发出"啵"声能引鱼。
@@ -182,6 +181,72 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
       - title: FWC Spearing（禁止用鱼枪的物种）
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: 15–22 英寸（约 38–56 cm）总长；每人每天可以留 1 条超过 22 英寸的。
+    bag_limit: 每人每日 6 条（其中最多 1 条超过 22 英寸）。
+    methods: 斑点海鳟是游钓鱼（game fish），只能用钩钓，不准用网、弓箭、鱼叉、gig；拖网捕虾时捞到的不准留。
+    other:
+      - 斑点海鳟不准买卖。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: Ala. Admin. Code r. 220-3-.12 Red Drum and Spotted Sea Trout Game Fish Regulation（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.12
+      - title: ADCNR：Saltwater Bow Fishing（游钓鱼不准用弓箭、鱼叉）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/saltwater-bow-fishing
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: ≥15 英寸总长。
+    bag_limit: 每人每日 15 条（持有量同日限额）。
+    other:
+      - 全年开放。
+      - 鱼送到最终目的地前要保留头尾（可以去内脏）。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 全长 13–20 英寸（闭嘴量）；每人最多可以有 2 条超过 20 英寸。
+    bag_limit: 每人每日 15 条（持有也是 15 条），其中超过 20 英寸的最多 2 条；包船上船长和船员不能留。离水上岸后可以持有 2 天的限额。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。禁止刺网、snagging。
+    other:
+      - 持有：在美国 90 号公路以南的公共下水点出发、连续在水上（或只能坐船到的营地）2 天以上，凭下水收据可以持有 3 天限额，鱼要整条或去内脏、按种分袋并标日期、姓名和执照号。
+      - 现行 13–20 英寸、15 条的规定是为了恢复资源而收紧的。法规要求 LDWF 在 2027 年 4 月委员会例会前提交新的资源评估；委员会如果在 2028-01-01 前不另行决定，届时恢复为最小 12 英寸、每人 25 条（西南部 I-10 以南一带仍为 15 条）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（90 号公路以南多日行程例外）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.341 斑点海鳟（含 2027 评估、2028 恢复条款）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。超大海鳟要用随附加证附送的斑点海鳟标签（Spotted Seatrout Tag）。
+    min_size: 15–20 英寸（约 38–51 cm）总长；每个执照年可凭海鳟标签和奖励海鳟标签各留 1 条超过 28 英寸的。
+    bag_limit: 每人每日 3 条（用标签留的鱼不算在内）；持有量为每日限额的 2 倍。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    other:
+      - 超过 28 英寸的海鳟要马上填写标签系在鱼身上，电子执照在 Texas Hunt & Fish App 里报告。奖励海鳟标签（Bonus Spotted Seatrout Tag）在限额页有写，但标签页没有列出购买信息，怎么买未能核实，问 TPWD (800) 792-1112。
+      - DSHS 食用建议：Galveston 湾北部（Red Bluff Point–Five-Mile Cut–Houston Point 一线以北）的斑点海鳟，成年人每月最多 1 餐，12 岁以下儿童和孕龄女性不要吃。
+    sources:
+      - title: TPWD 斑点海鳟限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/seatrout-bag-length-limits
+      - title: TPWD 附加证和标签（红鼓、海鳟标签）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-endorsements-and-tags
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/743848224/medium.jpg

@@ -1,0 +1,128 @@
+state: al
+region: orange-beach
+zone: inside-waters
+name_zh: Orange Beach Marina（出租船码头）
+name_en: Orange Beach Marina
+kind: harbor
+activities: [ boat ]
+coords: { lat: 30.2837, lng: -87.5640 }
+summary: Perdido Pass 里面、Terry Cove 边的 Orange Beach Marina（27075 Marina Road），停着很多私人包船（charter）和深海钓鱼船，出 Perdido Pass 几英里就是 MRD 的大片人工鱼礁区。近岸鱼礁航次钓红鲷（季节内）、灰鳞鲀、vermilion snapper、灰笛鲷，夏季拖钓王鲭、西班牙马鲛；远程和多日航次去深水平台钓琥珀鱼、石斑、黄鳍金枪鱼、wahoo 和鲯鳅。
+species:
+  - id: red-snapper
+    activities: [ boat ]
+    note: 只在亚拉巴马季节内（2026 年私人船 5/22–11/15，联邦出租船 6/1–10/26，2027 年待公布）；≥16 英寸、每人 2 条，要礁鱼附加许可和 Snapper Check。
+  - id: gray-triggerfish
+    activities: [ boat ]
+    note: 每年 1–2 月和 6–7 月关闭；≥15 英寸叉长、每人 1 条。
+  - id: vermilion-snapper
+    activities: [ boat ]
+    note: beeliner，全年；≥10 英寸、每人 10 条。
+  - id: mangrove-snapper
+    activities: [ boat ]
+    note: 夏季鱼礁、平台；≥12 英寸、每人 10 条。
+  - id: greater-amberjack
+    activities: [ boat ]
+    note: 只在 9–10 月开放（2026 季 10/14 提前关闭）；≥34 英寸叉长、每人 1 条，出租船船长船员不能留。
+  - id: king-mackerel
+    activities: [ boat ]
+    note: 夏秋拖钓；≥24 英寸叉长、每人 3 条。
+  - id: spanish-mackerel
+    activities: [ boat ]
+    note: 4–10 月；每人 15 条。
+  - id: false-albacore
+    activities: [ boat ]
+    note: 当地叫 bonito，拖钓常见，不限。
+  - id: cobia
+    activities: [ boat ]
+    note: 春季洄游；≥36 英寸叉长、每人 1 条、每船 2 条。
+  - id: gag-grouper
+    activities: [ boat ]
+    note: 每年 9/1 开放到配额用完（2026 季 10/1 关闭）；≥24 英寸、每人 2 条。
+  - id: red-grouper
+    activities: [ boat ]
+    note: 全年；≥20 英寸、每人 2 条（石斑合计 4 条）。
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 多日深水航次；≥27 英寸弯叉长、每人 3 条，船要有 HMS 许可。
+  - id: wahoo
+    activities: [ boat ]
+    note: 远程和多日航次，不限。
+  - id: dorado
+    activities: [ boat ]
+    note: 夏季离岸海草线、平台附近，不限。
+best_time: 红鲷季（夏季到秋季）最热门；红鲷季外近岸航次主钓灰鳞鲀（3–5 月、8–12 月）、vermilion snapper 和灰笛鲷；9–10 月琥珀鱼、gag 季开放时适合全天航次。
+access: 27075 Marina Road, Orange Beach，码头电话 251-981-4207；有 Dock Store 码头商店。各船的集合时间和停车地点订船时问清楚。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 离岸航次单程 1 小时以上，容易晕船；冷锋过境后风浪大，船家会改期。
+  - 夏季午后雷暴多。
+tips:
+  - 坐出租船一般由船家的执照覆盖钓鱼执照（Distraction Charters 网站写明含执照）；礁鱼附加许可和 Snapper Check 是否由船家代办，订船时问清楚。
+  - 自己开船出海：钓礁鱼每人要礁鱼附加许可，船上要带下沉放流器；红鲷、灰鳞鲀、大琥珀鰤上岸前报 Snapper Check。
+operators:
+  - name: Distraction Charters
+    url: https://distractioncharters.com/
+    phone: "(251) 975-8111"
+    landing: Orange Beach Marina, 27075 Marina Road, Orange Beach, AL
+    trips:
+      - type: half-day
+        name: 6 Hour Family Fun Trip
+        duration: 约 6 小时
+        targets: [ red-snapper, gray-triggerfish, vermilion-snapper, mangrove-snapper, king-mackerel, spanish-mackerel, false-albacore ]
+        note: 船家推荐给家庭和第一次出海的人；去离岸的天然底、人工鱼礁和沉船底钓，按季节和海况拖钓王鲭、西班牙马鲛、bonito。
+      - type: three-quarter
+        name: 8 Hour Offshore Trip
+        duration: 约 8 小时
+        targets: [ red-snapper, gray-triggerfish, vermilion-snapper, greater-amberjack, king-mackerel ]
+        season: 只在春秋，指定日期
+      - type: full-day
+        name: 10 Hour Full Day Fishing Trip
+        duration: 约 10 小时
+        targets: [ red-snapper, greater-amberjack, gag-grouper, gray-triggerfish, vermilion-snapper, king-mackerel ]
+        note: 船家建议想钓大鱼可以选 9–10 月的全天航次（看哪些鱼开放）。
+    note: 6 人以下私人包船，船长 Troy；含竿、饵、渔具、钓鱼执照和洗鱼装袋。想钓红鲷、gag、大琥珀鰤的，订船前先问船长当时哪些鱼开放。
+  - name: Intimidator Sport Fishing
+    url: https://www.fishorangebeach.com/
+    phone: "(251) 747-2872"
+    landing: Orange Beach Marina, Orange Beach, AL
+    boats: [ Intimidator（65 英尺） ]
+    trips:
+      - type: half-day
+        name: 6 Hour Half-Day Trip
+        duration: 约 6 小时
+        targets: [ gray-triggerfish, vermilion-snapper, red-snapper, red-grouper, gag-grouper ]
+        note: 家庭入门航次，主钓灰鳞鲀、vermilion snapper 等礁鱼，红鲷和石斑按季节。
+      - type: full-day
+        name: Full Day Trip
+        targets: [ red-snapper, greater-amberjack, gray-triggerfish, vermilion-snapper ]
+        note: 跑得更远，在更好的结构上多钓一些时间；具体目标鱼按当时开放的季节。
+      - type: full-day
+        name: Premium Full Day Trip
+        targets: [ red-snapper, greater-amberjack, vermilion-snapper ]
+        note: 更快更远，去深水结构。
+      - type: multi-day
+        name: 2 Day Offshore Trip
+        duration: 早 6 点出发，第二天下午 3–4 点左右回港（海上过 1 夜）
+        targets: [ yellowfin-tuna, wahoo, dorado ]
+        note: 主钓黄鳍金枪鱼、蓝枪鱼、wahoo、鲯鳅等远洋鱼，也钓深水底层鱼；最多 10 人。
+      - type: multi-day
+        name: 3 Day Offshore Trip
+        duration: 早 6 点出发，第三天早上回港（海上过 2 夜）
+        targets: [ yellowfin-tuna, wahoo, dorado ]
+        note: 最远程的多日航次，最多 10 人。
+    note: 船长 Johnny Greene 1996 年创办的家族船，全年出海，每趟都是私人包船，船家直接接受预订。
+sources:
+  - title: Orange Beach Marina
+    url: https://orangebeachmarina.com/home/
+  - title: Orange Beach Marina：Charters（码头出租船名单）
+    url: https://orangebeachmarina.com/charters/
+  - title: Distraction Charters
+    url: https://distractioncharters.com/
+  - title: Intimidator Sport Fishing
+    url: https://www.fishorangebeach.com/
+  - title: ADCNR：Snapper Check Information
+    url: https://www.outdooralabama.com/mrd-fisheries-section/red-snapper-faqs
+verified: 2026-12-19
+tide_station: { id: "8730667", name: Alabama Point, distance_km: 1 }

@@ -1,0 +1,80 @@
+state: tx
+region: middle-coast
+zone: state
+name_zh: Port O'Connor 与 King Fisher Beach
+name_en: Port O'Connor & King Fisher Beach
+kind: bay-shore
+activities:
+  - shore
+  - boat
+  - tidepool
+coords:
+  lat: 28.45259
+  lng: -96.40434
+summary: Matagorda 湾南端的小渔村，被 Matagorda 岛和一串小岛挡着风浪，周围的 Espiritu Santo 湾、浅草滩和牡蛎礁是得州最有名的涉水钓红鼓、斑点海鳟的地方，向导船很多。镇上的 King Fisher Beach 是湾边小沙滩，有钓鱼码头，可以岸钓、抓蓝蟹、捡贝壳；Pass Cavallo、大防波堤（Matagorda Ship Channel jetties）和 Matagorda 岛冲浪带都要坐船去。
+species:
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: 草滩、牡蛎礁和沼泽边，全年；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 涉水用软胶饵或水面饵，春秋最好；15–20 英寸、每日 3 条。
+  - id: southern-flounder
+    activities:
+      - shore
+      - boat
+    note: 秋季随潮出湾，夜里打灯刺比目鱼也很流行；11/1–12/14 禁留。
+  - id: black-drum
+    activities:
+      - shore
+      - boat
+    note: 冬春；14–30 英寸。
+  - id: sheepshead
+    activities:
+      - shore
+      - boat
+    note: 码头桩柱和防波堤；≥15 英寸。
+  - id: tarpon
+    activities:
+      - boat
+    note: 夏季大防波堤和 Pass Cavallo 外；每日 1 条、≥85 英寸，几乎都放生。
+  - id: sand-seatrout
+    activities:
+      - shore
+      - boat
+    note: 不限数量。
+  - id: blue-crab
+    activities:
+      - shore
+    note: King Fisher Beach 码头和湾边；≥5 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在 DSHS 开放分区（截至 2026-12-06 Matagorda 湾开放 TX-13、19、20）、离岸 300 英尺以外、11/1–4/30 周一到周六；一般要坐船去礁上。
+best_time: 3–6 月和 9–11 月是涉水钓海鳟和红鼓的旺季；夏季清晨风小时最好，下午常起南风。冬季北风天后水位低，鱼集中在深一点的沟里。
+access: 从 Port Lavaca 走 TX-185 往南到底就是 Port O'Connor。King Fisher Beach 在 Hwy 185（Adams St.）尽头的 Park St.，有带烧烤架的凉棚、淋浴、洗手间和钓鱼码头。商会说明：大防波堤、Pass Cavallo 和外海冲浪带都要有船才能去。
+mpa:
+  status: none
+  note: 不在海洋保护区内。对面的 Matagorda 岛有国家野生动物保护区和州野生动物管理区，上岛规定另查。
+hazards:
+  - 涉水时用拖脚步防魟鱼；浅滩和牡蛎礁边有深沟，注意潮水和水深。
+  - 夏季雷雨来得快，看到闪电马上上岸，不要在水里高举钓竿。
+  - 湾里浅、船多，自己开船注意浅滩和海草（不准用螺旋桨犁出海草）。
+tips:
+  - 镇上有很多涉水钓向导和住宿，商会网站有名单；本站没有逐一核实向导的资质。
+  - King Fisher Beach 不准带玻璃容器；早上来捡贝壳最好。
+sources:
+  - title: Port O'Connor 商会：钓鱼
+    url: https://portoconnorchamber.com/community-guide/things-to-do/fishing/
+  - title: Port O'Connor 商会：King Fisher Beach
+    url: https://portoconnorchamber.com/community-guide/things-to-do/kingfisher-beach/
+  - title: DSHS 贝类采收区地图和状态
+    url: https://www.dshs.texas.gov/seafood-aquatic-life-group/information-on-consumption-advisories-possession-bans-rescinded-orders-seafood-aquatic-life/shellfish-harvest-map
+  - title: TPWD 牡蛎规定
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/oyster-regulations
+verified: 2026-12-19
+tide_station: { id: "8773701", name: "PORT O'CONNOR, MATAGORDA BAY", distance_km: 1.6 }

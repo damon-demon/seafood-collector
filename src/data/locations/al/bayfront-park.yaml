@@ -1,0 +1,50 @@
+state: al
+region: mobile-bay
+zone: inside-waters
+name_zh: Bayfront 公园（Mobile 湾西岸）
+name_en: Bayfront Park, Dauphin Island Parkway (Mobile Bay west shore)
+kind: bay-shore
+activities: [ shore, tidepool ]
+coords: { lat: 30.3562, lng: -88.1160 }
+summary: Mobile 湾西岸、Dauphin Island Parkway 边的县立公园，有一片 900 英尺长的人工小海滩，Mobile 县说可以钓鱼、抓蟹、划皮艇。湾里浅水平缓，夏秋用蟹网抓蓝蟹，岸钓斑点海鳟、红鼓、比目鱼和 white trout。
+species:
+  - id: blue-crab
+    activities: [ tidepool ]
+    note: 夏秋最多，用蟹网或折叠笼配鸡脖子；壳宽 ≥5 英寸，抱卵母蟹只在 1/15–5/15 可留。公共码头和船坡 300 英尺内不准放蟹笼。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 15–22 英寸、每人 6 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 16–26 英寸、每人 3 条。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: ≥14 英寸、每人 5 条；11 月禁捕。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: white trout，不限。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 不限。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 很常见；鳍棘有毒。
+best_time: 抓蟹 5–10 月；钓斑点海鳟、红鼓春秋最好。早上风小时湾面平。
+access: 15961 Dauphin Island Pkwy, Coden，早 6 点到晚 7 点开放（日落关门），免费。有野餐亭、洗手间、冲洗处和儿童游乐场；865 英尺的木栈道还在施工。可以带拴绳的狗，不准喝酒。公园电话 (251) 574-7275。
+mpa:
+  status: none
+  note: 不在海洋保护区；公园是亚拉巴马海岸观鸟步道的一站。
+hazards:
+  - 浅水里有魟鱼和牡蛎壳，涉水穿鞋、拖着脚走。
+  - 夏季蚊子、沙蝇多。
+tips:
+  - 在这里钓鱼要亚拉巴马海水执照（不是持照码头）；用蟹笼也要执照，用蟹网是否要执照问 MRD (251) 861-2882。
+sources:
+  - title: Mobile 县公园：Bayfront Park
+    url: https://www.mobilecountyparks.com/bayfront-park/
+  - title: ADCNR：Recreational Blue Crab Regulations
+    url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/recreational-blue-crab-regulations
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8738043", name: "West Fowl River, Hwy 188 bridge", distance_km: 4.7 }

@@ -1,0 +1,69 @@
+state: ms
+region: pascagoula
+zone: north-of-icw
+name_zh: Pascagoula Beach Boulevard 钓鱼码头（Beach Park）
+name_en: Beach Boulevard Fishing Pier at Beach Park, Pascagoula
+kind: pier
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 30.3425
+  lng: -88.535
+summary: Pascagoula 市 Beach Park 前面、伸进 Mississippi Sound 的 1,000 英尺海水钓鱼码头，也是散步码头。Beach Park 有沙滩、游乐场、凉亭、烧烤架和厕所，适合全家来。夏季码头上钓 white trout、大西洋黄鱼、南方王鱼、西班牙马鲛，春秋钓斑点海鳟和红鼓，也可以用蟹网抓蓝蟹。
+species:
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: white trout，春夏最多；不限。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏季；不限。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: ground mullet；不限。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 春秋；≥15 英寸、15 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季；≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季码头尽头；≥12 英寸叉长、15 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴码头桩；≥14 英寸、15 条。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季常上钩，鳍棘有毒。
+  - id: blue-crab
+    activities:
+      - tidepool
+    note: 蟹网；硬壳蟹 ≥5 英寸、不限数量。
+best_time: 4–11 月；涨潮、清晨和傍晚最好。
+access: 坐标在码头中段。Beach Park 地址 600 City Park St, Pascagoula（Beach Blvd 对面），这里没有船坡；要下水开船去西头的 Point Park（500 Beach Blvd）。市公园处电话 228-938-2356。
+mpa:
+  status: none
+  note: 不在海洋保护区，按普通州规定。
+hazards:
+  - 夏季午后雷暴，码头上无处躲避。
+  - 码头离水面有一段高度，大鱼要用码头网。
+tips:
+  - US-90 以南要密西西比海水执照。
+sources:
+  - title: Pascagoula 市：Fishing & Boating（Beach Boulevard Fishing Pier、Point Park）
+    url: https://www.cityofpascagoula.com/196/Fishing-Boating
+  - title: Pascagoula 市：City Parks（Beach Park）
+    url: https://www.cityofpascagoula.com/195/City-Parks
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+verified: 2026-12-19
+tide_station: { id: "8741196", name: "Pascagoula, Mississippi Sound", distance_km: 0.3 }

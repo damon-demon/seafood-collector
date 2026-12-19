@@ -31,6 +31,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     贴结构钓：用小而结实的钩（#1–2/0）挂招潮蟹（fiddler crab）、沙蟹、藤壶、牡蛎肉或蛤肉，铅坠刚好把饵带到底，垂直贴着码头桩、桥墩或防波堤的石头钓；可以先刮下柱子上的藤壶撒下去打窝。
@@ -130,6 +134,61 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/sheepshead/
       - title: FWC Spearing
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ≥12 英寸（约 30 cm）叉长。
+    bag_limit: 每人每日 8 条。
+    other:
+      - 冬末春初（2–4 月）在码头桩、桥墩、防波堤和近岸鱼礁产卵聚集，是最好钓的时候。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+    verified: 2026-12-19
+  ms:
+    status: open
+    status_note: 2026-12-15 起 CSX 铁路以北的密西西比水域禁止用手抛网捕羊头鲷，直到另行通知（DMR 变通令）；用竿钓不受影响。
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: ≥14 英寸总长。
+    bag_limit: 每人每日 15 条。
+    methods: CSX 铁路以北禁止用手抛网（2026-12-15 起）。
+    other:
+      - 全年开放。
+      - 鱼送到最终目的地前要保留头尾（可以去内脏）。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR 新闻 26-48-CWS：CSX 铁路以北禁止手抛网捕羊头鲷
+        url: https://dmr.ms.gov/mdmr-issues-variance-prohibiting-cast-net-harvest-of-sheepshead-north-of-the-csx-railroad/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表没有列出羊头鲷（sheepshead）：不限尺寸，也没有日限额。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 不限。
+    bag_limit: 州法规没有列出日限额。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。禁止 snagging。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 钓的量自己控制：羊头鲷冬春产卵季聚在桥墩、石堤，容易一次钓很多，只留够吃的。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法钓法）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 15 英寸（约 38 cm）总长。
+    bag_limit: 每人每日 5 条；持有量为每日限额的 2 倍。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    sources:
+      - title: TPWD 羊头鲷限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/sheepshead-bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/200273/medium.jpg

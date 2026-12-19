@@ -1,0 +1,77 @@
+state: la
+region: central
+zone: zone-2
+name_zh: Caminada Pass（Grand Isle 西端大桥）
+name_en: Caminada Pass, Grand Isle
+kind: pier
+activities: [ shore, boat ]
+coords:
+  lat: 29.21
+  lng: -90.04
+summary: Grand Isle 西端和 Elmer's Island 之间连通 Caminada 湾和墨西哥湾的水道，LA-1 大桥跨过去。潮水进出时饵鱼和虾大量经过，桥下、石堤和岛西端 Bridge Side Marina 的灯光钓鱼码头（付费）夜钓海鳟、红鼓、羊头鲷很有名；这里也是 Grand Isle 出船去近海平台和 Barataria 湾的下水点。
+species:
+  - id: spotted-seatrout
+    activities: [ shore, boat ]
+    note: 夜里在码头灯光下最多，活虾饵；全长 13–20 英寸、每人 15 条。
+  - id: red-drum
+    activities: [ shore, boat ]
+    note: 全长 18–27 英寸、每人 4 条。
+  - id: sheepshead
+    activities: [ shore, boat ]
+    note: 桥墩和石堤，冬春最多。
+  - id: black-drum
+    activities: [ shore, boat ]
+    note: 桥墩下底钓。
+  - id: southern-flounder
+    activities: [ shore, boat ]
+    note: 秋季往外游时经过水道；10/15–11/30 禁止持有。
+  - id: sand-seatrout
+    activities: [ shore, boat ]
+    note: 不限尺寸数量。
+  - id: tarpon
+    activities: [ boat ]
+    note: 夏季在水道口和近岸翻滚，基本钓放。
+  - id: crevalle-jack
+    activities: [ shore, boat ]
+    note: 夏秋追饵鱼。
+  - id: spanish-mackerel
+    activities: [ shore, boat ]
+    note: 夏季。
+  - id: tripletail
+    activities: [ boat ]
+    note: 夏季在浮标、蟹笼浮子下；全长 18 英寸、每人 5 条。
+  - id: cobia
+    activities: [ boat ]
+    note: 春季（4–5 月）沿岸洄游，近海平台和浮标；叉长 36 英寸、每人 1 条，自己的船 18 岁以上要 ROLP。
+  - id: red-snapper
+    activities: [ boat ]
+    note: 近海平台（州水域到离岸 9 海里）；只在州定季节内能留，2026 年私人船季已结束。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 码头上用蟹网。
+best_time: 4–10 月；夏季夜钓最热闹，涨潮末到退潮初水流带饵最好。春季 4–5 月军曹鱼、秋季 9–11 月牙鲆和大红鼓。
+access: LA-1 上岛前就是大桥。Bridge Side Marina（岛西南端，大桥旁）有燃油码头、灯光钓鱼码头、杀鱼台、出租小屋和熟食店，营业时间以官网为准（周日—周四 5:30–19:00，周五周六 5:30–20:00）。
+mpa:
+  status: nearby
+  note: 水道西岸是 Elmer's Island 州立野生动物保护区（日出前 30 分钟到日落后 30 分钟开放，见 Elmer's Island 地点）。
+hazards:
+  - 水道水流很急，不要在桥下游泳或涉水。
+  - 大桥上车速快，不要在桥面停车；夜钓注意来往车辆和船只。
+tips:
+  - 5/1–9/15 Grand Isle 南侧海滩离岸 500 英尺内（Caminada 大桥东南侧到 Barataria Pass）禁止拖虾。
+  - 鱼上岸前要保留头尾。
+sources:
+  - title: Bridge Side Marina（Grand Isle）官网
+    url: https://www.bridgesidegrandisle.com/
+  - title: Town of Grand Isle：Fishing
+    url: https://townofgrandisle.com/fishing/
+  - title: Town of Grand Isle：Beaches（Elmer's Island 在 Caminada Pass 对岸）
+    url: https://townofgrandisle.com/beaches/
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：Shrimping
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+  - title: NOAA 潮汐站 8761826 Caminada Pass
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8761826
+verified: 2026-12-19
+tide_station: { id: "8761826", name: Caminada Pass (bridge), distance_km: 0 }

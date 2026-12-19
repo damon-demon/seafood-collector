@@ -1,0 +1,50 @@
+state: al
+region: dauphin-island
+zone: gulf-state-waters
+name_zh: Dauphin 岛西端海滩（West End Beach）
+name_en: Dauphin Island West End Beach
+kind: beach
+activities: [ shore ]
+coords: { lat: 30.2475, lng: -88.1925 }
+summary: Dauphin 岛西段的公共海滩（3000 Bienville Blvd），再往西是长长的沙嘴和 West End 自然保护区。墨西哥湾一侧沙滩平缓，适合冲浪钓佛州鲳鲹、王鱼（whiting）、红鼓和西班牙马鲛；人比东端少。
+species:
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋最好，用沙蟹、虾或 Fishbites；≥12 英寸、每人 3 条。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: whiting，冲浪带第一道沙槽里多，不限。
+  - id: red-drum
+    activities: [ shore ]
+    note: 16–26 英寸、每人 3 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 夏季清晨涉水在冲浪带钓；15–22 英寸、每人 6 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季追饵鱼群时；每人 15 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋成群路过，不限。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 夏季常见；州水域每人每日 1 条。离岸 300 英尺内不准撒窝、用血饵钓鲨，人多的海滩不准钓鲨。
+best_time: 春季（3–5 月）和秋季（9–11 月）；夏季清晨和傍晚人少、鱼口好。
+access: 停车场在 3000 Bienville Blvd，用 ParkMobile（Zone 95202）收费（4/1–9/30 早 8 点到晚 7 点、10/1–3/31 早 8 点到下午 5 点），当天可在镇上各公共海滩通用。旁边几条小街只给本岛业主停车，没有许可会被锁车或拖走；有的街口写着"no access to beach"，不要穿过私人地。
+mpa:
+  status: nearby
+  note: 西端沙嘴有镇上的 West End 自然保护区和鸟类保护项目，沙丘和鸟类筑巢区不要进入；海滩钓鱼按州规定。
+hazards:
+  - 离岸流，注意海滩旗帜。
+  - 夏季午后雷暴多。
+tips:
+  - 要亚拉巴马海水执照；冲浪钓用高低钩钓组，鱼饵用沙蟹最好。
+sources:
+  - title: Dauphin 岛镇：Beach Access & Parking
+    url: https://www.townofdauphinisland.org/beach-access-parking
+  - title: Dauphin 岛镇：Parks & Recreation
+    url: https://www.townofdauphinisland.org/parks-and-recreation
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8735181", name: Dauphin Island Hydro, distance_km: 10.9 }

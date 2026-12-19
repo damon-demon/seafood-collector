@@ -1,0 +1,72 @@
+state: tx
+region: upper-coast
+zone: state
+name_zh: Galveston 南防波堤（East Beach）
+name_en: Galveston South Jetty at R.A. Apffel Park (East Beach)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 29.32973
+  lng: -94.70934
+summary: Galveston 岛最东端 East Beach（R.A. Apffel 公园）伸进 Bolivar Roads 航道口的花岗岩长防波堤，一边是 Galveston 湾进出的大船航道，一边是墨西哥湾海滩。潮水在石堆边流得急，是上海岸岸钓斑点海鳟、红鼓、羊头鲷和夏季西班牙马鲛的热门地点，公园写明可以在南防波堤和公园以东钓鱼。
+species:
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 夏季清晨在航道一侧用活虾浮标钓；15–20 英寸、每日 3 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季大红鼓随潮进出湾口；20–28 英寸、每日 3 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春石缝边用虾或招潮蟹；≥15 英寸、每日 5 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 2–4 月大黑鼓进湾产卵时多；14–30 英寸，超过 52 英寸的每天可留 1 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季随潮出湾；11/1–12/14 禁留。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季水清时；≥14 英寸、每日 15 条。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋在航道口追饵鱼群。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 不限数量。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季多；≥14 英寸。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+best_time: 4–10 月最好，涨潮和落潮流动时比平潮好；夏季清晨风小时钓斑点海鳟，秋季（9–11 月）红鼓和比目鱼随潮出湾，冬春钓黑鼓和羊头鲷。
+access: 从 Seawall 大道往东到尽头进 R.A. Apffel 公园（East Beach），公园收停车费（用 ParkMobile 付，也可买 East Beach 和 Stewart Beach 通用的季票）。防波堤从海滩往外延伸，石块大小不一。
+mpa:
+  status: nearby
+  note: 不在海洋保护区内。公园旁边的 East End Lagoon 自然保护区和海滩上的保育区不准打扰野生动物和海龟巢。
+hazards:
+  - 防波堤石块湿滑、缝隙大，长满藻类，穿防滑鞋，不要在风浪大时走到外端。
+  - 航道有大船经过，引起的涌浪会突然拍上石堆。
+  - 航道口水流急，不要下水游泳。
+tips:
+  - 防波堤和码头上不算"上岸"：在带回大陆或岛上之前不准把鱼切片或去头去尾。
+  - 公园可以租椅子和遮阳伞、有淋浴和洗手间，适合带家人一边玩海滩一边钓。
+sources:
+  - title: Galveston Park Board：R.A. Apffel（East Beach）
+    url: https://www.galvestonparkboard.org/161/RA-Apffel-East-Beach
+  - title: TPWD 一般钓鱼规定（上岸前不准切鱼）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8771416", name: "Galveston Bay Entrance, South Jetty", distance_km: 1.6 }

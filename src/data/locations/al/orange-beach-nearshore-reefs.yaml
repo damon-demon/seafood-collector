@@ -1,0 +1,56 @@
+state: al
+region: orange-beach
+zone: gulf-state-waters
+name_zh: Orange Beach 近岸人工鱼礁区（MRD 近岸礁区）
+name_en: Orange Beach nearshore artificial reefs (ADCNR Nearshore Reef Zone)
+kind: dive-site
+activities: [ dive, boat ]
+coords: { lat: 30.2345, lng: -87.5254 }
+summary: 亚拉巴马海底几乎没有天然硬底，MRD 在离岸 9 海里内投了大量鱼礁模块、桥梁构件、驳船、坦克和废船，Orange Beach 外面最密集。坐标点是离 Orange Beach 海滩约 2 海里的 Poseidon Playground 礁（MRD 近岸礁坐标表），往南还有 Three Mile Barge、Rookie Barge，以及 Perdido Pass 以南约 8 海里、1970 年代投放的二战 Liberty 船 Allen 号。小船就能到，是钓红鲷、灰鳞鲀、灰笛鲷、羊头鲷和潜水的热门去处。
+species:
+  - id: red-snapper
+    activities: [ boat, dive ]
+    note: 只在亚拉巴马季节内可留（2026 季已结束）；≥16 英寸、每人 2 条，要礁鱼附加许可和 Snapper Check。
+  - id: gray-triggerfish
+    activities: [ boat, dive ]
+    note: 每年 1–2 月和 6–7 月关闭；≥15 英寸叉长、每人 1 条。
+  - id: mangrove-snapper
+    activities: [ boat, dive ]
+    note: 夏季；≥12 英寸、每人 10 条。
+  - id: sheepshead
+    activities: [ boat, dive ]
+    note: 冬末春初在近岸礁产卵聚集；≥12 英寸叉长、每人 8 条。
+  - id: vermilion-snapper
+    activities: [ boat ]
+    note: ≥10 英寸、每人 10 条。
+  - id: atlantic-spadefish
+    activities: [ boat, dive ]
+    note: 夏季成群绕着礁游，不限。
+  - id: greater-amberjack
+    activities: [ boat, dive ]
+    note: 只在 9–10 月开放；≥34 英寸叉长、每人 1 条。
+  - id: lionfish
+    activities: [ dive ]
+    note: 入侵种，不限，鼓励打掉；棘有毒，用防刺容器。
+best_time: 夏秋（6–10 月）水清、浪小，适合潜水；钓鱼按各鱼季节，红鲷季最热闹。
+access: 从 Perdido Pass 出海，几海里就到。各礁的坐标在 ADCNR 近岸礁区页面下载（xls、kmz、gpx，2023-09-01 版）。9 海里内是亚拉巴马州水域，礁鱼按亚拉巴马规定；离岸 3 海里外，王鲭、西班牙马鲛、红鼓、鲨鱼等按联邦规定（红鼓禁止持有）。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 船来船往，潜水一定要挂潜水旗；鱼礁和沉船有钩线、渔网缠绕风险，带潜水刀。
+  - 夏季午后雷暴，冷锋过境后风浪大。
+tips:
+  - 潜水打鱼要亚拉巴马潜水打鱼执照；红鼓、斑点海鳟、大海鲢不准用鱼叉打。
+  - 钓礁鱼用非不锈钢圆钩，放流的鱼用下沉放流器送回水底。
+sources:
+  - title: ADCNR：Nearshore Reef Zone（0–9 海里鱼礁坐标）
+    url: https://www.outdooralabama.com/artificial-reefs/nearshore-reef-zone
+  - title: ADCNR：Offshore Reef Zone（Liberty 船等鱼礁历史）
+    url: https://www.outdooralabama.com/artificial-reefs/offshore-reef-zone
+  - title: ADCNR：Nine Mile State Waters FAQs
+    url: https://www.outdooralabama.com/saltwater-fishing/nine-mile-state-waters-faqs
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8730667", name: Alabama Point, distance_km: 5.7 }

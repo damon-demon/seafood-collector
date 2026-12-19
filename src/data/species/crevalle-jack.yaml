@@ -1,0 +1,123 @@
+name_zh: 马鲹
+name_en: Crevalle Jack
+scientific: Caranx hippos
+aliases: [ 杰克鱼, 杰克, 马鰺, crevalle jack, jack crevalle, jack, common jack, toro ]
+category: fish
+fish_group: pelagic
+edibility: 2
+edibility_note: 力气大、很好玩，但肉色深、血合肉多、味道重，多数钓客钓放；要吃的话钓上来立刻放血冰镇，去掉深色肉，做鱼饼、烟熏或重口味红烧。
+activities: [ shore, boat, dive ]
+summary: 美东南和墨西哥湾最常见、最能拉的鲹科鱼，常成群追着饵鱼在水面炸水，码头、防波堤、海滩和湾里都能碰上，几斤到二三十磅都有；钓起来过瘾，但一般不当好吃的鱼。
+identification: |
+  身体高而侧扁，头大、额头陡圆，眼睛大；背部蓝绿到橄榄灰，体侧银白到金黄，腹部和尾鳍下叶常带黄色。鳃盖上缘有一个明显的黑斑，胸鳍下方（腋下）也有一个黑斑；胸鳍长、镰刀形；尾柄两侧有一排硬棱鳞（scutes），摸上去像锯齿；尾鳍深叉。
+  胸部腹面中央有一小块没有鳞的裸露区（只在中间有一小片鳞），这是和相似种区分的要点。常见 3–15 磅，大的超过 30 磅、长约 1 米。
+lookalikes:
+  - name: 马眼鲹（Horse-eye Jack）
+    scientific: Caranx latus
+    note: 眼睛更大，胸部腹面全被鳞，胸鳍下方没有黑斑，尾柄棱鳞多呈黑色；多在礁石和平台附近。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/77541887/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/77541887
+  - name: 蓝鲹（Blue Runner）
+    scientific: Caranx crysos
+    note: 身体细长、个小（多在 1–2 磅），鳃盖黑斑较小，胸鳍下没有黑斑；常被当活饵用。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/68708086/medium.jpg
+      credit: (c) Thomas Menut, some rights reserved (CC BY-NC), uploaded by Thomas Menut
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/68708086
+  - name: 高体鰤（Greater Amberjack）
+    species: greater-amberjack
+    note: 身体更长、不那么高，从眼睛斜过头顶有一条深色斜带，尾柄没有棱鳞；有严格的季节和尺寸限制，分不清时按高体鰤处理。
+  - name: 浪人鲹（Giant Trevally）
+    species: giant-trevally
+    note: 印度–太平洋（夏威夷等）的近亲，个头大得多，鳃盖上的黑点不明显，胸部全被鳞；美东南和墨西哥湾没有。
+habitat: 大西洋西岸从北卡（夏季幼鱼可到新英格兰）到巴西，以及整个墨西哥湾。从咸淡水的河口、沼泽水道、海湾、码头桥墩、防波堤、海滩浪区，到近海平台和礁石都有；喜欢温暖的水，冬季往南或往深处去。幼鱼常进入低盐的河口甚至河里。
+distribution:
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    看到水面炸水的鱼群，从岸上或船上抛银色勺形亮片、铅笔型浮水饵（popper、walk-the-dog）、重铅头软饵快速回收，几乎一定会追；也会咬活的鲻鱼、油鲱等饵鱼。船钓时常在湾口、水道口和平台边遇到。潜水时也会成群绕人游。
+    中鱼后会侧着身子死命往下钻、拉很久，用适当的线组尽快拉上来，减轻鱼的消耗再放回。
+  gear: 中重型旋转竿或路亚竿、20–40 磅编织线加 30–50 磅碳线前导、1–3 盎司亮片或浮水饵、结实的单钩或三本钩；钓大鱼用更重的线组。
+  best_time: 水温高的季节（大约 4–11 月）最活跃，夏末秋初鱼群最多；清晨和傍晚饵鱼浮上来时最容易看到炸水。冷锋后水温下降就往南或往深水去。
+  tips: 鱼群速度很快，提前判断方向抛到鱼群前面。不打算吃就别拖上岸，在水里摘钩、扶着放走。
+eating:
+  taste: 肉色暗红、纤维粗，有明显的腥味和"血味"，小鱼比大鱼好一些。
+  prep: 钓上来立刻割鳃放血、冰镇；只取鱼排，把中间深色的血合肉整条切掉。适合腌渍后烟熏、做鱼饼鱼丸，或用重口味调料快炒、红烧。
+  recipes: [ 烟熏杰克鱼, 鱼饼, 椒盐鱼块, 豆豉辣椒炒鱼片, 咖喱鱼 ]
+safety:
+  level: low
+  notes:
+    - 尾柄的棱鳞像锯齿，背鳍和臀鳍前面有小硬棘，拿鱼时用毛巾或手套。
+    - 在加勒比海、佛罗里达礁岛等热带珊瑚礁区，大型鲹科鱼可能带雪卡毒（ciguatera），加热也去不掉；那一带的大鱼不建议吃。
+    - 力气很大，在码头和防波堤上拉大鱼时注意脚下和周围的人。
+regulations:
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有马鲹（crevalle jack）的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有数量限制。
+    other:
+      - 马鲹不在礁鱼名单里；注意别和礁鱼名单里的 almaco jack（每人 20 条、要礁鱼附加许可）、小琥珀鰤、banded rudderfish（14–22 英寸叉长）搞混。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Saltwater Reef Fish Endorsement（礁鱼名单 Rule 220-3-.46）
+        url: https://www.outdooralabama.com/saltwater-fishing/saltwater-reef-fish-endorsement
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。
+    min_size: 不限尺寸（州法规 Rule 7.1 和 DMR 限额表都没有列 jack crevalle）。
+    bag_limit: 不限数量。
+    other:
+      - 全年开放；联邦水域也没有限额。
+      - 肉色深、一般放流。
+    sources:
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表没有列出珍鲹（crevalle jack / jack crevalle）：不限尺寸，也没有日限额。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 不限。
+    bag_limit: 州法规没有列出日限额。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 注意和高体鰤、almaco 杰克区分：高体鰤（greater amberjack）有严格季节和尺寸，almaco 杰克计入每人 20 条礁鱼合计。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法钓法）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州不设尺寸限制。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+      - DSHS 汞食用建议（杰克鱼）（全得州沿海）：成年人（孕龄以后）每月最多 2 餐（每餐 8 盎司），12 岁以下儿童和孕龄女性不要吃。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/1800499/medium.JPG
+  credit: (c) James Bailey, some rights reserved (CC BY-NC), uploaded by James Bailey
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/1800499

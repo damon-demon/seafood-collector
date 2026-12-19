@@ -1,0 +1,68 @@
+state: ms
+region: harrison
+zone: north-of-icw
+name_zh: Biloxi Coliseum 码头
+name_en: Coliseum Pier (West Biloxi)
+kind: pier
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 30.3905
+  lng: -88.9738
+summary: Biloxi 西段海滨大道（US-90）上、正对密西西比海岸体育馆（Mississippi Coast Coliseum）的公共码头，原名 West Biloxi Pier，长 908 英尺，是 Harrison 县最长的海滨钓鱼码头。伸进 Mississippi Sound 的浅水里，夏季钓 white trout、大西洋黄鱼、南方王鱼、羊头鲷和西班牙马鲛，秋季钓斑点海鳟和红鼓，也常有人在码头上用蟹网抓蓝蟹。
+species:
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 当地叫 white trout，春夏晚上最多；不限尺寸和数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏季；不限。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 当地叫 ground mullet；不限。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 春秋清晨和傍晚；≥15 英寸、15 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季；≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴着码头桩钓；≥14 英寸、15 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季码头尽头；≥12 英寸叉长、15 条。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季常上钩；背鳍和胸鳍的硬棘有毒，摘钩要小心。
+  - id: blue-crab
+    activities:
+      - tidepool
+    note: 夏秋用蟹网；硬壳蟹 ≥5 英寸、不限数量，抱卵母蟹放回。
+best_time: 4–11 月；涨潮时段、清晨和傍晚最好，夏夜开灯钓 white trout 和斑点海鳟。
+access: 坐标在码头中段。码头在 US-90（Beach Blvd）南侧、Mississippi Coast Coliseum 正对面，码头旁沙滩上有公共厕所；Biloxi 市港务处说所有码头 24 小时开放。
+mpa:
+  status: none
+  note: 不在海洋保护区，按普通州规定。
+hazards:
+  - 码头面离水有一段高度，大鱼要用长柄网或码头网。
+  - 夏季午后雷暴，码头上无处躲避，看到闪电马上离开。
+tips:
+  - US-90 以南要密西西比海水执照（16 岁以下免）。
+  - Biloxi 另一处有名的岸钓点是东端 Point Cadet 的旧 Biloxi—Ocean Springs 钓鱼桥（见 Biloxi 湾）。
+sources:
+  - title: Biloxi 市：Harbors, Marinas, and Piers（Coliseum Pier）
+    url: https://biloxi.ms.us/harbors-marinas-and-piers/
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+verified: 2026-12-19
+tide_station: { id: "8745101", name: "Handsboro Bridge, Bernard Bayou", distance_km: 5.4 }

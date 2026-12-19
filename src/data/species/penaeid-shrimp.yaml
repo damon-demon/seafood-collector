@@ -39,6 +39,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     手抛网（cast net）：最常用。在潮沟口、码头和浮码头边、沙洲斜坡、海滩浅水区，看到水面有虾跳或小鱼溅水就撒；退潮后半段虾从盐沼里退出来，集中在潮沟和水道边，最好抓。各州对抛网网目有要求（如南卡诱饵捕虾要求不小于 ½ 英寸方形网目），以本州规定为准。
@@ -148,6 +152,130 @@ regulations:
     sources:
       - title: FWC Recreational Shrimping Regulations
         url: https://myfwc.com/fishing/saltwater/recreational/shrimp/
+    verified: 2026-12-19
+  al:
+    status: open
+    status_note: 内水每年 5/1 早 6 点到 6/1 早 6 点禁止所有捕虾；Weeks 湾、Theodore 工业运河、Battleship Parkway 以北、各河流溪沟、Perdido Pass、Little Lagoon Pass 等永久关闭区全年不准留虾。
+    license: 用手抛网捕虾要亚拉巴马海水钓鱼执照，从船上撒网还要休闲捕虾船执照；用拖网（≤16 英尺）要休闲捕虾船执照（非居民收费至少是居民的两倍）。
+    min_size: 没有尺寸限制。
+    bag_limit: 允许商业捕虾的水域每人每日 5 加仑带头虾；专用饵虾区（exclusive bait area）每船每日 1 加仑。
+    seasons:
+      - zones:
+          - inside-waters
+        open:
+          - from: 06-01
+            to: 04-30
+        note: 内水每年 5/1 早 6 点到 6/1 早 6 点关闭。Mobile 湾西北、Dog River 航道以北的关闭区里只准用手抛网，每人每日 1 加仑作饵；8/15–10/1 May Day 码头外 0.5 海里到 Point Clear 航道一带只准用手抛网、每人每日 1 加仑。
+      - zones:
+          - gulf-state-waters
+          - federal-waters
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 本站没找到墨西哥湾州水域的固定休闲捕虾关闭期；MRD 可以公告临时关闭，看 ADCNR 季节关闭公告页。
+    methods: 手抛网（直径 ≤30 英尺、手抛）、休闲拖网（每船 1 张，≤16 英尺）。Weeks 湾里只准用 12×12 英寸以内的抄网捞饵虾。
+    other:
+      - 拖网里捞到的红鼓、斑点海鳟、大海鲢、条纹鲈不准留；不准在牡蛎礁上拖网。
+      - 死鱼和其他死海产不准扔在离岸 500 英尺内，也不准扔进离墨西哥湾海滩 3 英里内的水里。
+    sources:
+      - title: ADCNR：Recreational Shrimping Regulations（2019-08）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/recreational-shrimping-regulations
+      - title: Ala. Admin. Code r. 220-3-.01 Shrimping（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.01
+      - title: ADCNR：Cast Net Regulations（2018-06）
+        url: https://www.outdooralabama.com/regulations-and-enforcement/cast-net-regulations
+      - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates
+        url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+    verified: 2026-12-19
+  ms:
+    status: open
+    status_note: 用手抛网（或 brill 网）捕虾不受捕虾季限制（DMR Part 2 Rule 4.5），但只能在 St. Louis 湾、Biloxi 湾和 Pascagoula 湾里。拖网只在 DMR 公布的季节和水域：2026–27 季 5/26 开放；ICW 以北 2027-01-01 凌晨 0:01 关闭；ICW 以南、Gulfport 航道以西 2027-05-01 关闭（活饵虾除外），以东全年开放。
+    license: DMR 休闲捕虾执照居民 $15，非居民 $40（路易斯安那居民 $125）。只用手抛网是否要这张执照（或海水钓鱼执照），本站未能核实，问 DMR (228) 374-5000 或捕虾热线 (866) 938-7295。
+    min_size: 船上的虾带头每磅不能超过 68 只（DMR 从船上随机抽 3 磅计数，超过就没收全部渔获）；岸上用手抛网捕的本站未发现尺寸规定。
+    bag_limit: 手抛网每人每天最多 50 磅（带头）；拖网的休闲限额本站未能核实。
+    seasons:
+      - zones:
+          - north-of-icw
+        activities:
+          - boat
+        open:
+          - from: 05-26
+            to: 12-31
+        note: 拖网季：2026–27 季 5/26 早上 6 点开放（离岸半英里以外的指定水域，Biloxi 湾条件区 10/16 起开放），2027-01-01 0:01 关闭。开放日期每年由 DMR 按虾的大小定（一般 5–6 月）。
+      - zones:
+          - south-of-icw
+        activities:
+          - boat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Gulfport 航道以东全年开放；以西 2027-05-01 0:01 起关闭（活饵虾除外），随下一季重新开放。Petit Bois、Horn、Ship 岛 1 英里内禁止拖网。
+      - zones:
+          - federal-waters
+        activities:
+          - boat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 密西西比外海联邦水域本站未发现休闲捕虾季节关闭；联邦水域拖网要遵守 NOAA 的海龟逃逸装置（TED）等规定，本站未核实休闲拖网细节。
+    methods: 手抛网、brill 网半径不超过 12 英尺，不准在现场去虾头。拖网的网具尺寸按 Part 2 Rule 4（障壁岛北岸一线以北、即 Mississippi Sound 里，单网头绳 ≤50 英尺、试网头绳 ≤12 英尺）。禁止在关闭水域拖网或持有拖网捕的虾。
+    sources:
+      - title: 密西西比 DMR：Shrimp & Crab（捕虾季状态）
+        url: https://dmr.ms.gov/shrimp-crab/
+      - title: 密西西比 DMR 公告：2026–2027 捕虾季开放令
+        url: https://dmr.ms.gov/legal-notice-opening-shrimp-20260626/
+      - title: 密西西比 DMR 公告：ICW 以北捕虾季 2027-01-01 关闭
+        url: https://dmr.ms.gov/legal-notice-closing-shrimp-20270101/
+      - title: 密西西比 DMR Title 22 Part 2（捕虾规定，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2024/11/Title-22-Part-02-20220501-linked.pdf
+      - title: 密西西比 DMR：Licensing（休闲捕虾执照价格）
+        url: https://dmr.ms.gov/licensing/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 用抛网、抄网、饵网捞虾全年都可以（限量不同）；休闲拖网（不超过 25 英尺）只能在拖虾季开放的水域用。2026 秋季内陆（inside waters）拖虾季 8 月中开放，12/21 18:00 全线关闭，只有 1 区的 Rigolets、Chef Menteur、博恩湖、密西西比湾、MRGO、Breton 和 Chandeleur 湾等水域例外（见临时规定）。外侧州水域（shrimp line 到离岸 3 海里）一般全年开放，冬末春初部分区段会关闭。
+    license: 18 岁及以上：用抛网（半径 ≤8.5 英尺）要 Basic Fishing License，在咸水区再加 Saltwater License；只用抄网、蟹网、诱虾笼（minnow trap）只要 Hook and Line License；用拖网要 Basic + Saltwater（Sportsman's Paradise 执照不含拖网）。在联邦水域拖虾的船要联邦虾船许可。17 岁及以下免执照。
+    min_size: 春季季节不限大小；褐虾和 seabob 任何开放期不限；白虾在船上持有要平均每磅不超过 100 只（100 count），但每年 10/15 到 12 月第三个星期一不受此限。
+    bag_limit: 抛网、抄网、饵网合计每船或每车每天：拖虾季开放时最多 100 磅，关闭时最多 50 磅（不论几个人）；休闲拖网每船每天最多 250 磅（带头）。只能作饵或自己吃，不能卖。
+    methods: 抛网、抄网（框直径 ≤3 英尺，一人手操作）、饵网（长 ≤30 英尺、网目 ≤1/4 英寸，只能徒步手拉）、诱虾笼；休闲拖网 ≤25 英尺、网目 ≥5/8 英寸（秋季 Atchafalaya 河到 Vermilion 湾一带 ≥3/4 英寸），不能无人看管。
+    other:
+      - 拖虾季每年春季（一般 5 月开到 6–7 月）和秋季（一般 8 月中开到 12 月）由 LDWF 按 1/2/3 区用紧急规定开关，2027 年春季日期待公布。2026 年：春季内陆季 5/13 开、7/6 关；秋季内陆季 8/17 开，12/21 关（部分 1 区水域例外）。
+      - 全年禁拖：莫雷帕湖；庞恰特雷恩湖 Jefferson/Orleans 区界以东 1.25 英里以内的岸边水域，以及铁路桥和 I-10 之间；Lac Des Allemands 和 LA-631 桥以北；Bayou Judge Perez；Cypremort Point 州立公园旁的小湾。5/1–9/15 Grand Isle 南侧海滩离岸 500 英尺内禁拖。
+      - 夜间禁止捕虾（日落后半小时到日出前半小时）：Vermilion 湾、东西 Cote Blanche 湾、Atchafalaya 湾一带；卡梅伦区一侧的 Calcasieu 湖、Black Lake、Grand Lake、White Lake 等夜间禁拖。
+      - 一些 WMA 和州立/联邦保护区有更严的规定（例如只准抛网、限量更低），去之前查各自规定。
+    sources:
+      - title: eRegulations 路易斯安那：Shrimping（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/shrimping
+      - title: 路易斯安那州公报紧急规定 2701#001：2026 秋季内陆拖虾季关闭（12/21）
+        url: https://www.doa.la.gov/media/2nmj0kfi/2701emr001.docx
+      - title: 路易斯安那州公报紧急规定 2608#024：2026 秋季内陆拖虾季开放
+        url: https://www.doa.la.gov/media/rm5l5hdj/2608emr024.docx
+      - title: 路易斯安那州公报紧急规定 2607#004：2026 春季内陆拖虾季关闭
+        url: https://www.doa.la.gov/media/i2lbaj3k/2607emr004.docx
+      - title: eRegulations 路易斯安那：Licenses & Fees（Sportsman's Paradise 不含休闲拖网）
+        url: https://www.eregulations.com/louisiana/fishing/licenses-fees
+    verified: 2026-12-19
+  tx:
+    status: restricted
+    status_note: 饵虾全年可捕；食用虾只能在主要海湾的春秋季（5/15–7/15、8/15–11/30）捕；外海（9 海里内）有季节关闭；保育区和潮汐通道禁止捕虾。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    bag_limit: 饵虾每人每日 2 夸脱（带头），用个人诱饵虾拖网的船每船 4 夸脱；主要海湾食用虾季每人每日 15 磅（带头）；外海每船每日 100 磅（带头）。
+    methods: 只能用撒网（直径 ≤14 英尺）、手拉网（seine）或带标签的个人诱饵虾拖网（Individual Bait-shrimp Trawl，标签 $37）。海湾里只准在日出前半小时到日落后半小时之间捕。
+    other:
+      - 海湾分类：主要海湾（Sabine Lake、Trinity、Galveston、East、Matagorda、East Matagorda、Tres Palacios、Espiritu Santo、Lavaca、San Antonio、Aransas、Corpus Christi 湾的指定部分）可捕饵虾和食用虾；诱饵海湾（Chocolate、West Bay 部分、上下 Laguna Madre、Baffin Bay、Intracoastal 航道等）只能捕饵虾；其余支流湾、河口、潮沟都是保育区，禁止捕虾。
+      - 外海以 Corpus Christi Fish Pass（北纬 27°40′34″）分南北区：5 海里内北区 2/16–5/15 和 7/16–11/30 开放、南区 7/16–11/30 开放；9 海里内每年 5/15–7/15 夏季关闭，NMFS 可能同时关闭得州外的联邦水域；5 海里外两区都是 12/1–5/15 和 7/16–11/30 开放。日期 TPWD 可提前公告调整。
+      - 不准在连通海湾和墨西哥湾的潮汐通道里捕虾。
+      - Nueces 县 Laguna Madre 北段（Whiteley Channel–Pita Island–Hap's Channel 一线以北）不准用拖网捕虾。
+      - 休闲执照捕的虾只能当饵或自己吃，不准卖。
+    sources:
+      - title: TPWD 捕虾规定（水域分类、合法渔具）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/shrimp-regulations
+      - title: TPWD 海湾捕虾季节
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/shrimping-seasons-in-bays
+      - title: TPWD 外海（9 海里内）捕虾季节
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/shrimping-seasons-in-outside-waters
+      - title: TPWD 合法渔具（蟹笼、撒网、鱼枪）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/43966917/medium.jpg

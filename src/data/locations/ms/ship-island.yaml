@@ -1,0 +1,65 @@
+state: ms
+region: barrier-islands
+zone: south-of-icw
+name_zh: Ship 岛（海湾群岛国家海岸）
+name_en: Ship Island, Gulf Islands National Seashore
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 30.2133
+  lng: -88.9717
+summary: 离密西西比海岸约 12 英里的障壁岛，属海湾群岛国家海岸，只能坐船去；3 月中到 10 月有从 Gulfport 出发的渡轮。岛上有历史上的 Massachusetts 堡、游泳海滩和白沙滩，南侧面对墨西哥湾，水比本土沿岸清得多。在游泳海滩和码头以外的沙滩上可以冲浪钓，夏秋钓佛州鲳鲹、红鼓、斑点海鳟、西班牙马鲛、南方王鱼和小鲨鱼。
+species:
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋在南侧沙滩的浪区，用沙蟹、虾做饵；不限尺寸和数量。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季大红鼓；≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 北侧（Sound 一侧）的草床和沙洲边；≥15 英寸、15 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季；≥12 英寸叉长、15 条。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 浪区；不限。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋追饵鱼群时上岸边；一般放流。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季；≥25 英寸总长、小型鲨每人合计 4 条。
+best_time: 渡轮季（3 月中到 10 月）；钓鲳鲹和红鼓春秋最好，夏季早上第一班船去、避开午后雷暴。
+access: 坐标在 Ship 岛渡轮码头一带。Ship Island Excursions 渡轮从 Gulfport 的 Jones Park（1022 23rd Ave）出发，船程约 1 小时，只在 3 月中到 10 月开；渡轮官网写着 2027 年 3 月重新开航。11/1 到 2/28 岛上建筑和堡垒关闭；目前不准露营。自己开船去的，码头 500 英尺内船速不准超过 5 英里/小时、不准起浪。岛上不准带宠物（服务动物除外）和玻璃瓶；可以自带食物，岛上也有小卖部；手机信号很差。
+mpa:
+  status: partial
+  note: 整个岛和岛外 1 英里水域属海湾群岛国家海岸，按州规定可以钓鱼（要密西西比海水执照），但 Ship 岛码头禁止钓鱼和撒网，有救生员值班时游泳海滩禁止钓鱼；国家海岸水域禁止商业捕鱼、捕虾、捕蟹。
+  url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+hazards:
+  - 离岸流：看游泳海滩的旗子，冲浪钓不要涉水太深。
+  - 岛上几乎没有遮阴，夏季暴晒、午后雷暴多；赶不上最后一班渡轮就回不去。
+  - 1 英里内禁止拖网，自己开船要注意岛周围的浅沙洲。
+tips:
+  - 带钓具上渡轮的规定（竿长、冷藏箱）出发前问渡轮公司。
+  - 要密西西比海水执照（16 岁以下免）。
+sources:
+  - title: 国家公园管理局：Ship Island（渡轮、开放时间、码头和海滩规定）
+    url: https://www.nps.gov/guis/planyourvisit/ship-island.htm
+  - title: 国家公园管理局：Fishing in Mississippi
+    url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+  - title: Ship Island Excursions（渡轮官网）
+    url: https://msshipisland.com/
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+verified: 2026-12-19
+tide_station: { id: "8744756", name: "Ship Island, Mississippi Sound", distance_km: 0 }

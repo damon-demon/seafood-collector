@@ -1,0 +1,71 @@
+state: tx
+region: coastal-bend
+zone: state
+name_zh: Mustang Island 州立公园
+name_en: Mustang Island State Park
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 27.672162
+  lng: -97.175309
+summary: Corpus Christi 和 Port Aransas 之间 Mustang 岛上的州立公园，有 5 英里多未开发的墨西哥湾沙滩，可以在海滩上扎帐篷露营；湾侧的 Corpus Christi 湾一边有 TPWD 的 Mustang Island 皮划艇钓鱼路线。冲浪带钓红鼓、王鱼、佛州鲳鲹、黑鼓和夏季的鲨鱼、西班牙马鲛，在公园范围内从岸边钓免执照。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 冲浪带第一、二道沙洲之间的沟里；秋季大红鼓洄游。20–28 英寸、每日 3 条。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，冬春最多，用虾或沙蟹；不限数量。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋浪小时；得州不限。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；14–30 英寸。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 夏季清晨浪平时在冲浪带抛假饵；15–20 英寸、每日 3 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季浪清时；≥14 英寸、每日 15 条。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季夜里冲浪钓；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季很多；≥14 英寸。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 不限数量。
+best_time: 春季（3–5 月）和秋季（9–11 月）冲浪钓最好，夏季清晨浪平、水清的日子（"绿水到岸"）能钓到马鲛和海鳟；冬季北风天后钓王鱼和黑鼓。
+access: 地址 9394 SH 361, Corpus Christi（在 Port Aransas 和 Corpus Christi 的 Padre 岛之间）。收门票（成人按天，12 岁以下免），可以在海滩上扎帐篷露营；公园商店卖少量用品，可免费借沙滩轮椅。营地要预订。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 冲浪带有离岸流，下水前看清浪况。
+  - 夏季常有僧帽水母（Portuguese man o' war）被冲上岸，不要用手碰。
+tips:
+  - 在州立公园范围内从岸边钓鱼免执照，但尺寸和限额照样适用。
+  - 冲浪钓用 10–12 英尺的长竿把饵抛过碎浪；活虾、鲻鱼和黄鱼都是好饵。
+sources:
+  - title: TPWD Mustang Island 州立公园
+    url: https://tpwd.texas.gov/state-parks/mustang-island
+  - title: TPWD Mustang Island 皮划艇钓鱼路线
+    url: https://tpwd.texas.gov/fishboat/boat/paddlingtrails/coastal/mustang_island/
+  - title: Port Aransas 旅游局：钓鱼（冲浪钓建议）
+    url: https://www.portaransas.org/things-to-do/fishing/
+  - title: TPWD 州立公园里钓鱼
+    url: https://tpwd.texas.gov/state-parks/parks/things-to-do/fishing-in-state-parks
+verified: 2026-12-19
+tide_station: { id: "8775792", name: Packery Channel, distance_km: 7.4 }

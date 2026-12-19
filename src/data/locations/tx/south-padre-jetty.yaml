@@ -1,0 +1,83 @@
+state: tx
+region: lower-coast
+zone: state
+name_zh: South Padre 防波堤（Brazos Santiago Pass 北堤）
+name_en: South Padre Island Jetty (Brazos Santiago Pass, Isla Blanca Park)
+kind: jetty
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 26.0676
+  lng: -97.14967
+summary: South Padre 岛最南端 Isla Blanca 郡立公园旁、Brazos Santiago Pass 航道北侧的花岗岩防波堤，是得州最南端、水最暖的岸钓点。SPI 旅游局列出这里和沿岸冲浪带可以钓红鼓、斑点海鳟、比目鱼、锯盖鱼和大海鲢；冬春有羊头鲷和黑鼓，夏季有西班牙马鲛和杰克鱼。航道南侧是 Boca Chica 的南防波堤。
+species:
+  - id: snook
+    activities:
+      - shore
+    note: 得州锯盖鱼最多的地方之一，夏秋航道边和石缝；只留 24–28 英寸、每日 1 条。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏秋航道口；每日 1 条、≥85 英寸，几乎都放生。
+  - id: red-drum
+    activities:
+      - shore
+    note: 全年，秋季大红鼓多；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 15–20 英寸、每日 3 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋冬随潮出湾；11/1–12/14 禁留。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春石缝；≥15 英寸、每日 5 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；14–30 英寸。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季；≥14 英寸、每日 15 条。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 航道口追饵鱼群。
+  - id: mangrove-snapper
+    activities:
+      - shore
+    note: 石缝里的小灰笛鲷；得州州水域没有尺寸和数量限制。
+  - id: stone-crab
+    activities:
+      - shore
+    note: 石缝里有；只能留右螯（≥2½ 英寸），蟹身马上放回。
+  - id: whelk
+    activities:
+      - tidepool
+    note: 11/1–4/30 从北防波堤东端到 West Marisol 路的湾侧和通道一侧 1,000 码内，禁止拿任何带壳活螺贝、寄居蟹、海星和海胆；其他时间活螺每人每日 15 个（闪电峨螺等最多 2 个）。
+best_time: 春季（3–5 月）和秋季（9–11 月）最好；夏季清晨钓锯盖鱼、大海鲢和马鲛，冬春北风后钓羊头鲷和黑鼓。潮水流动时比平潮好。
+access: 沿 Padre Boulevard 往南到岛的尽头进 Isla Blanca 郡立公园（Cameron 县管理，收入园费），防波堤从公园南端沿航道伸进海里。SPI 的执照代售点有 Blue Marlin 超市等。
+mpa:
+  status: none
+  note: 不在海洋保护区内。注意 SPI 湾侧和通道一侧每年 11/1–4/30 的带壳活贝、寄居蟹、海星、海胆禁采区。
+hazards:
+  - 石块湿滑、缝隙大，外段风浪大时浪会打上堤面。
+  - 航道有船只和大量游艇进出，水流急，不要下水游泳。
+tips:
+  - 17 岁及以上要得州钓鱼执照和海水附加证（郡立公园不免执照）。
+  - 锯盖鱼的上下限很窄（24–28 英寸），而且每天只能留 1 条，量准再留。
+  - 防波堤上不准把鱼切片或去头去尾。
+sources:
+  - title: Visit South Padre Island：钓鱼
+    url: https://visitsouthpadreisland.com/things-to-do/outdoors/fishing/
+  - title: TPWD 锯盖鱼限额
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/snook-bag-length-limits
+  - title: TPWD 其他水生生物（螺、SPI 冬季禁采区）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/other-aquatic-life-fresh-saltwaters
+verified: 2026-12-19
+tide_station: { id: "8779749", name: "South Padre Island, Brazos Santiago Pass", distance_km: 0.5 }

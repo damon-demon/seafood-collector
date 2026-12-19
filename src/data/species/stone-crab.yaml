@@ -1,7 +1,7 @@
-name_zh: 佛州石蟹
+name_zh: 石头蟹
 name_en: Florida Stone Crab
 scientific: Menippe mercenaria
-aliases: [ 石蟹, 石蟹钳, 黑钳蟹, stone crab, Florida stone crab, stone crab claws ]
+aliases: [ 石蟹, 佛州石蟹, 石蟹钳, 黑钳蟹, stone crab, Florida stone crab, stone crab claws ]
 category: crab
 edibility: 5
 edibility_note: 只吃一对大钳子：肉雪白、紧实、清甜，像龙虾和蟹肉之间；煮熟冰镇后蘸芥末酱（mustard sauce）吃是佛州冬天的招牌海鲜。蟹身放回海里，钳子能慢慢再长出来。
@@ -39,6 +39,7 @@ distribution:
   sc: [ charleston, edisto-beaufort, hilton-head ]
   ga: [ golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     蟹笼：在海草床边、牡蛎礁或岩堤附近放石蟹笼，用鱼头、鱼骨或其他油性诱饵；每天白天收笼一次。
@@ -127,6 +128,19 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/measurement/
       - title: FWC Recreational Saltwater Fishing Licenses & Permits
         url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 螯长 2½ 英寸（约 6.4 cm），从螯尖量到不动指后面的第一个关节。
+    bag_limit: 不限数量；只能留右边的螯。
+    methods: 蟹线、蟹笼、折叠蟹笼、抄网等合法捕蟹渔具；只留右螯，蟹身必须马上放回原处的水里。
+    other:
+      - 得州沿海的石蟹主要是海湾石蟹（Gulf stone crab），TPWD 的石蟹规定不分种。
+      - 每年 2 月全州海水有 10 天禁放蟹笼（2027 年为 2/19–2/28）。
+    sources:
+      - title: TPWD 蟹和鬼虾规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/crab-and-ghost-shrimp-legal-devices-and-restrictions
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/629257255/medium.jpg

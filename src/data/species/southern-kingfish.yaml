@@ -33,6 +33,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: 底钓：两钩"sea mullet 钓组"（高低钩）配小号圆钩或细长钩，挂沙蚕（bloodworm）、虾肉、沙蟹或人工鱼饵条（Fishbites 一类），抛到碎浪区的浅槽或码头下，绷紧线等待；咬口是一连串轻敲。
   gear: 海滩用 8–10 英尺冲浪竿配 2–4 盎司金字塔铅坠，码头用 7 英尺中轻型竿；钩子 4 号到 1 号，小一点上鱼率高。
@@ -101,6 +105,60 @@ regulations:
     sources:
       - title: FWC Unregulated Species（未单列物种默认限额）
         url: https://myfwc.com/fishing/saltwater/recreational/unregulated/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有王鱼（whiting）的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有数量限制。
+    other:
+      - 当地统称 whiting 或 ground mullet，南方王鱼和墨西哥湾王鱼（Gulf kingfish）在冲浪带都很常见，规定一样。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: 不限尺寸（DMR 列为 Kingfish / Ground Mullet，No Limit）。
+    bag_limit: 不限数量。
+    other:
+      - 全年开放。
+      - 当地叫 ground mullet，跟鲻鱼不是一类。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表没有列出南方王鱼（southern kingfish，本地叫 whiting 或 ground mullet）：不限尺寸，也没有日限额。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 不限。
+    bag_limit: 州法规没有列出日限额。
+    methods: 钓竿、手线。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 和斑点海鳟、白海鳟一样是冲浪区常见的小型石首鱼，注意区分有限额的种类。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法钓法）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州不设尺寸限制。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+      - 得州本地叫 whiting，冲浪带常见的还有海湾王鱼（Gulf kingfish），规定一样。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: TPWD Sea Rim 州立公园钓鱼提示单（含常见鱼限额表）
+        url: https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_p4504_0055i.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/460458795/medium.jpg

@@ -46,6 +46,10 @@ habitat: |
 distribution:
   nc: [ crystal-coast, cape-fear, brunswick ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     岸钓、码头和桥钓：用 knocker rig（小铅坠直接压在钩上）或不加铅的放流钓组，挂活虾、小块鲜鱼或活的小鱼，贴着桥墩、红树林根、海堤放下去；鱼很精，前导要细。
@@ -92,6 +96,76 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
       - title: FWC Recreational Saltwater Fishing Licenses & Permits
         url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。
+    min_size: ≥12 英寸（约 30 cm）总长（州、联邦一样）。
+    bag_limit: 每人每日 10 条（联邦水域是笛鲷合计 10 条，不含红鲷、lane snapper 和 vermilion snapper）。
+    other:
+      - 当地叫 gray snapper、black snapper；夏季在近岸鱼礁、油气平台和 Perdido Pass 防波堤一带。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Saltwater Reef Fish Endorsement（礁鱼名单 Rule 220-3-.46）
+        url: https://www.outdooralabama.com/saltwater-fishing/saltwater-reef-fish-endorsement
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼联邦尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.37
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼联邦限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。在沿海内航道（ICW）以北的岸边和内湾钓的不用 MS-ROLP；ICW 以南和外海持有要 MS-ROLP。
+    min_size: ≥12 英寸总长（州和联邦相同）。
+    bag_limit: 笛鲷合计每人每日 10 条（灰笛鲷、mutton、yellowtail 等，其中 mutton 最多 5 条；不含红鲷、vermilion、lane snapper），州和联邦相同。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    other:
+      - 全年开放；夏季在桥墩、鱼礁和平台最多。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Reef Fish）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR：MS-ROLP
+        url: https://dmr.ms.gov/rolp/
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留这种鱼还要免费的 ROLP（Recreational Offshore Landing Permit），包船由船长的 Charter ROLP 覆盖。
+    min_size: 全长 12 英寸（州和联邦水域相同）。
+    bag_limit: 每人每日 10 条笛鲷合计（灰笛鲷、mutton、黄尾、cubera、queen、blackfin、silk、wenchman；不含红鲷、朱笛鲷、lane 笛鲷），其中 mutton 最多 5 条。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。
+    other:
+      - 州水域管礁鱼到离岸 9 海里；在联邦水域钓礁鱼，用天然饵要用非不锈钢圆钩，船上要有脱钩器（联邦 descending device / 放气针要求已于 2026-01-14 到期，放深水鱼时仍建议用）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼最小尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。
+    min_size: 得州州水域不设尺寸限制；联邦水域 12 英寸（约 30 cm）总长。
+    bag_limit: 得州州水域不限数量；联邦水域算在笛鲷合计每人每日 10 条里（不含红鲷、lane 和 vermilion）。
+    methods: 竿钓；非游钓鱼，也可以用鱼枪。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+      - 钓礁鱼时：州水域要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法要求船上备好减压下沉器或放气针，这一条在联邦法规里标注有效到 2026-01-14，之后是否延续未能核实（TPWD 手册仍写联邦水域有类似要求），照样带上最稳妥。
+      - NOAA：有联邦礁鱼出租许可的船（多数 party boat、charter）在州水域钓礁鱼时，也要按联邦和州规定中更严的那个执行。
+      - 联邦水域全年没有关闭季。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: 联邦法规 50 CFR 622.37（墨西哥湾礁鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: 联邦法规 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+      - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/413518733/medium.jpg

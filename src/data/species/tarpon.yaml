@@ -33,6 +33,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     海口和海峡漂流：顺着潮水漂过海峡，用活的 pass crab（小游泳蟹）、pinfish、mullet、threadfin 挂圆钩，放在鱼群经过的水层。
@@ -111,6 +115,69 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
       - title: FWC Recreational Saltwater Fishing Licenses & Permits（Tarpon Tag）
         url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 一般只钓了放。要留（杀死或带走）一条大海鲢，必须事先买一个大海鲢标签（tarpon tag，每条一个），并且鱼 ≥60 英寸总长。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。留鱼另要大海鲢标签。
+    min_size: ≥60 英寸（约 152 cm）总长才可以留。
+    bag_limit: 每留一条要一个标签；标签要马上穿过下颌固定好，5 天内把附带的问卷交给 MRD。
+    methods: 大海鲢是游钓鱼（game fish），只能用钩钓，不准用网、弓箭、鱼叉。
+    other:
+      - 标签价格 ADCNR 网页写 $67，2026 限额表写 $61，以购买系统为准。
+      - 夏季（6–9 月）在 Mobile 湾口、Dauphin 岛和 Perdido Pass 一带洄游。
+    sources:
+      - title: ADCNR：Tarpon Regulations
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/tarpon-regulations
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Saltwater Bow Fishing（游钓鱼不准用弓箭、鱼叉）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/saltwater-bow-fishing
+    verified: 2026-12-19
+  ms:
+    status: restricted
+    status_note: 基本只钓放：要留必须 ≥75 英寸叉长，每船每日只能 1 条；超过 40 英寸的大海鲢不打算按限额留就不准拉出水面（拍照也要在水里）。
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。
+    min_size: ≥75 英寸叉长。
+    bag_limit: 每船每日 1 条。
+    other:
+      - 全年开放；夏季在障壁岛和河口一带。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1 A.21、C.29、F，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表和行政法典（LAC 第 76 编）都没有大海鲢的尺寸、限额规定（未在州法典 R.S. 56 中逐条核实，有疑问问 LDWF 执法办公室）。大海鲢基本只供钓放，比赛也多改为放生。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 法规手册没有列出（"未列出的鱼没有尺寸限制"）。
+    bag_limit: 法规手册没有列出日限额。
+    methods: 钓竿、手线。
+    other:
+      - 建议钓放：大鱼尽量留在水里摘钩、拍照，不要拖上岸或拎鳃，放回前在水里扶着让它恢复。
+      - 邻州对大海鲢各有规定，到别州水域钓或上岸前查清当地规定。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 第 76 编全文（无大海鲢专门规定）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 85 英寸（约 216 cm）总长。
+    bag_limit: 每人每日 1 条（绝大多数钓友都放生）。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    other:
+      - 2026–27 的 TPWD 大海鲢限额页和附加证、标签页都没有提到大海鲢标签（Tarpon Tag）；以前是否要求、现在还要不要，未能核实，真要留鱼前打 TPWD (800) 792-1112 问。
+      - 放生时尽量让鱼留在水里，不要拖上码头或船。
+    sources:
+      - title: TPWD 大海鲢限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/tarpon-bag-length-limits
+      - title: TPWD 附加证和标签（红鼓、海鳟标签）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-endorsements-and-tags
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/54532250/medium.jpeg

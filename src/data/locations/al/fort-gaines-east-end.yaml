@@ -1,0 +1,53 @@
+state: al
+region: dauphin-island
+zone: gulf-state-waters
+name_zh: Dauphin 岛东端海滩（Fort Gaines 旁）
+name_en: Dauphin Island East End Beach (Fort Gaines)
+kind: beach
+activities: [ shore ]
+coords: { lat: 30.2455, lng: -88.0862 }
+summary: Dauphin 岛最东头、Fort Gaines 古堡后面的 East End 海滩，靠近 Mobile 湾口，湾水和墨西哥湾海水在这一带交汇，潮流急。沿海滩冲浪钓红鼓、佛州鲳鲹、王鱼（whiting）、斑点海鳟和西班牙马鲛，秋季红鼓出湾时岸钓的人很多。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季（9–11 月）湾口最好；只留 16–26 英寸、每人 3 条（其中 1 条可超过 26 英寸）。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春季（3–4 月）和秋季沿冲浪带洄游；≥12 英寸、每人 3 条。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 当地叫 whiting，冲浪带全年常见，不限尺寸和数量。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 15–22 英寸、每人 6 条（可留 1 条超过 22 英寸）。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 4–10 月追饵鱼时可以抛小金属亮片；每人 15 条。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: white trout，夏秋常见，不限。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: ≥14 英寸、每人 5 条；11 月禁捕。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 很常见；鳍棘有毒，用钳子摘钩。
+best_time: 春季（3–4 月）钓佛州鲳鲹，秋季（9–11 月）红鼓、比目鱼出湾时最好；涨落潮潮水流动时比平潮好。
+access: 从 Dauphin Island Parkway（AL-193）过桥上岛，沿 Bienville Blvd 往东到 Fort Gaines，海滩在古堡后面。Dauphin 岛镇的公共海滩停车用 ParkMobile（Zone 95202）收费，4/1–9/30 早 8 点到晚 7 点、10/1–3/31 早 8 点到下午 5 点收费，当天有效、可以在镇上各公共海滩通用；违停会被锁车或拖走。古堡本身另收门票。
+mpa:
+  status: none
+  note: 不在海洋保护区；钓鱼按亚拉巴马州规定。
+hazards:
+  - 湾口潮流很急，不要下水游泳或涉水太远；离岸流常见。
+  - 浅水里有魟鱼，涉水时拖着脚走。
+  - 夏季午后雷暴多，海滩上没有遮挡。
+tips:
+  - 海滩冲浪钓要亚拉巴马海水执照（墨西哥湾一侧不是持照码头，居民也要买或登记）。
+  - 秋季北风天湾水外流，红鼓、比目鱼更集中在湾口。
+sources:
+  - title: Dauphin 岛镇：Beach Access & Parking
+    url: https://www.townofdauphinisland.org/beach-access-parking
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8735181", name: Dauphin Island Hydro, distance_km: 0.9 }

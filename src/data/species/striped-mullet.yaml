@@ -35,6 +35,10 @@ habitat: |
 distribution:
   nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     手抛网：最主要的方法。在码头、海堤、浅滩或船上看到鱼群（水面"冒泡"、鱼跳）时，把网撒到鱼群前方；用于食用或做活饵。
@@ -83,6 +87,67 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/mullet/
       - title: F.A.C. 68B-39 Mullet
         url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-39
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。用手抛网捕鲻鱼也要这张执照。
+    min_size: 没有尺寸限制。
+    bag_limit: 10/24–12/31 期间岸上每人每日 25 条，或每船每日 25 条；其他时间 ADCNR 限额表没有数量限制。
+    methods: 手抛网（直径 ≤30 英尺、手抛）或钩钓。
+    other:
+      - Theodore 工业运河、Dog River、Fowl River 和它们的支流，以及这三处河口（东、西入口）300 英尺内，禁止用手抛网捕鲻鱼，也不准用钩"拉鱼"（snagging）。
+      - 在禁止刺网的水域，持有鲻鱼不能超过 25 条。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Cast Net Regulations（2018-06）
+        url: https://www.outdooralabama.com/regulations-and-enforcement/cast-net-regulations
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: 不限尺寸（DMR 列为 No Limit）。
+    bag_limit: 不限数量。
+    methods: 多用手抛网捕；手抛网不受 Part 3 渔网限制（Rule 18.1）。刺网、三层网离大陆岸线半英里内禁止，且日落到日出禁用。
+    other:
+      - 全年开放。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 16、18 渔网规定，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 不限。
+    bag_limit: 每人每日 100 磅（日限额即持有限额）。
+    methods: 抛网（半径不超过 8.5 英尺）、钓竿；作饵也可以用饵网（长 ≤30 英尺、网目 ≤1/4 英寸，只能徒步手拉）。禁止刺网和 snagging。
+    other:
+      - 自用或作饵，休闲渔获不能出售。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.343 鲻鱼（休闲每人每日 100 磅）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法饵鱼工具）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: restricted
+    status_note: 每年 10 月到次年 1 月不准在公共水域拿超过 12 英寸的鲻鱼，也不准在船上持有；其他月份不限。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 10–1 月最大 12 英寸（约 30 cm）；2–9 月没有尺寸限制。
+    bag_limit: 不限数量。
+    methods: 多用撒网（直径不超过 14 英尺）抓来当饵；在海水里撒网、手拉网抓的非游钓鱼只能当饵用。
+    other:
+      - 得州规定适用于所有鲻鱼种。
+    sources:
+      - title: TPWD 鲻鱼限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/mullet-bag-length-limits
+      - title: TPWD 合法渔具（蟹笼、撒网、鱼枪）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11976021/medium.jpeg

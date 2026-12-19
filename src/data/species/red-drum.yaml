@@ -30,6 +30,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     浅滩看鱼（sight fishing）：涨潮淹进草滩或浅水平滩时，找翻尾、推水的红鼓，用金色勺子、软胶虾/鱼、铅头钩配软饵、小号表层饵或活虾、泥鳅（mud minnow）抛到鱼前方。
@@ -173,6 +177,129 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
       - title: F.A.C. 68B-22 Red Drum
         url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-22
+    verified: 2026-12-19
+  al:
+    status: open
+    status_note: 州水域全年开放；联邦水域（岸外 3 海里以外）禁止持有红鼓。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: 只留 16–26 英寸（约 41–66 cm）总长。
+    bag_limit: 每人每日 3 条；按 Rule 220-3-.30，这 3 条里可以有 1 条超过 26 英寸。
+    seasons:
+      - zones:
+          - inside-waters
+          - gulf-state-waters
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - federal-waters
+        open: []
+        note: 联邦水域（3 海里外，3–9 海里之间也算）禁止持有红鼓，钓到要放。
+    methods: 红鼓是游钓鱼（game fish），只能用钩钓（钩线、假饵、拖钓），不准用网、弓箭、鱼叉、gig；拖网捕虾时捞到的不准留。
+    other:
+      - 红鼓不准买卖。
+      - 大鱼放流时尽量留在水里、托住腹部，恢复好再放。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+      - title: Ala. Admin. Code r. 220-3-.12 Red Drum and Spotted Sea Trout Game Fish Regulation（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.12
+      - title: ADCNR：Saltwater Bow Fishing（游钓鱼不准用弓箭、鱼叉）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/saltwater-bow-fishing
+      - title: ADCNR：Nine Mile State Waters FAQs
+        url: https://www.outdooralabama.com/saltwater-fishing/nine-mile-state-waters-faqs
+    verified: 2026-12-19
+  ms:
+    status: open
+    status_note: 州水域全年可钓可留；墨西哥湾联邦水域（州水域以外）禁止持有红鼓，在那里钓到要立刻放回。
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: ≥18 英寸总长；超过 30 英寸的每日最多留 1 条。
+    bag_limit: 每人每日 3 条（持有量同日限额）。
+    seasons:
+      - zones:
+          - north-of-icw
+          - south-of-icw
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - federal-waters
+        open: []
+        note: 墨西哥湾联邦水域禁止捕获和持有红鼓（50 CFR 622.92）。
+    other:
+      - 鱼送到最终目的地前要保留头、尾和鱼身（可以去内脏、去鳞、去鳃）。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: eCFR 50 CFR 622.92（墨西哥湾联邦水域禁止持有红鼓）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-E/section-622.92
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 州水域全年开放；离岸 3 海里以外的联邦水域禁止捕捞和持有（红鼓不算礁鱼，州水域只到 3 海里）。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。弓钓的 18 岁以上还要免费的 Saltwater Bowfishing Permit。
+    min_size: 全长 18–27 英寸（闭嘴量），超过 27 英寸的一律不能留。
+    bag_limit: 每人每日 4 条，持有也是 4 条（离水上岸后可以持有 2 天的限额，见下）；包船（charter、headboat）上船长和船员不能留。
+    seasons:
+      - zones:
+          - zone-1
+          - zone-2
+          - zone-3
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - federal
+        open: []
+        note: 联邦水域（离岸 3 海里以外）全年禁止捕捞和持有红鼓，外海平台和浮标附近的大红鼓（bull red）只能钓放。
+    methods: 钓竿、手线；红鼓是少数可以用弓箭或潜水时在水下用标准鱼枪取的海水鱼。禁止刺网、snagging。
+    other:
+      - 持有：上岸离开水后最多持有 2 天的限额，但人在水上或正在钓鱼时不能超过 1 天的限额。在美国 90 号公路以南的公共下水点出发、连续在水上（或只能坐船到的营地）2 天以上，凭下水收据可以持有 3 天限额；鱼要整条或去内脏，按种分袋，标日期、姓名和执照号（也可以是留皮的鱼片，要按种分袋标记）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 红鼓属于州法规定义的"海水游钓鱼"（saltwater game fish），禁止买卖交换。
+      - 连续举办 5 年以上、设有大红鼓组别的比赛可以申请特别许可，让参赛者留超过 27 英寸的鱼；普通钓客不行。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（红鼓可用弓箭、鱼枪；联邦水域禁捕）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+      - title: 路易斯安那行政法典 LAC 76:VII.363 红鼓（2026 年 HCR 5 修订，LR 52:1075）
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。超大红鼓要用随附加证附送的红鼓标签（Red Drum Tag），免执照的人可以另买 Exempt Angler 红鼓标签。
+    min_size: 20–28 英寸（约 51–71 cm）总长；每个执照年可凭红鼓标签和红鼓奖励标签（Bonus Red Drum Tag）各留 1 条超过 28 英寸的。
+    bag_limit: 每人每日 3 条（用标签留的超大鱼不算在内）；持有量为每日限额的 2 倍。
+    seasons:
+      - zones:
+          - state
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 州水域（海湾、通道和 9 海里内）全年开放。
+      - zones:
+          - federal
+        open: []
+        note: 联邦法规（50 CFR 622.92）禁止在墨西哥湾联邦水域（9 海里外）留或持有红鼓，钓到要马上放生。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    other:
+      - 超过 28 英寸的红鼓要马上填写标签并系在鱼身上；买电子执照的人在 Texas Hunt & Fish App 里电子打标。
+      - 红鼓奖励标签每人每个执照年只能买 1 个（$3）。
+    sources:
+      - title: TPWD 鼓鱼（红鼓、黑鼓）限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits
+      - title: TPWD 附加证和标签（红鼓、海鳟标签）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/licenses/fishing-licenses-stamps-tags-packages/fishing-endorsements-and-tags
+      - title: TPWD 红鼓和斑点海鳟打标说明
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/tagging-red-drum
+      - title: 联邦法规 50 CFR 622.92（墨西哥湾联邦水域禁留红鼓）
+        url: https://www.ecfr.gov/current/title-50/section-622.92
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/66376342/medium.jpg

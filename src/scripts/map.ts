@@ -14,6 +14,7 @@ interface Payload {
   mpa: { url: string; source: string; page: string; state: string }[];
   /** 保护区边界默认显示（全美地图默认不显示，勾选后才下载） */
   mpaDefault: boolean;
+  mpaSource: string;
 }
 const payload = JSON.parse(document.getElementById('map-data')!.textContent!) as Payload;
 const season = JSON.parse(document.getElementById('season-data')?.textContent || 'null') as SeasonRaw | null;
@@ -63,7 +64,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 18,
   attribution:
     '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者' +
-    (payload.mpa.length ? ` · 保护区：${[...new Set(payload.mpa.map((m) => m.source))].join('、')}` : ''),
+    (payload.mpa.length ? ` · 保护区：${payload.mpaSource}` : ''),
 }).addTo(map);
 map.createPane('mpa').style.zIndex = '350';
 

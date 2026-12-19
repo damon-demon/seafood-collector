@@ -1,0 +1,64 @@
+state: la
+region: east
+zone: zone-1
+name_zh: Hopedale 与 Shell Beach（圣伯纳德沼泽）
+name_en: Hopedale and Shell Beach, St. Bernard Parish
+kind: harbor
+activities: [ boat, shore ]
+coords:
+  lat: 29.86811
+  lng: -89.67325
+summary: 新奥尔良东南约 40 分钟车程的两个沼泽渔村，是去博恩湖、Breton 湾和 Biloxi Marsh 钓红鼓、斑点海鳟的主要下水点，向导船很多。Shell Beach 在博恩湖边、旧 MRGO 航道旁，岸上也能钓；Hopedale 在 Bayou La Loutre 尽头，几乎都是坐船出去。
+species:
+  - id: red-drum
+    activities: [ boat, shore ]
+    note: 沼泽浅水看鱼抛饵（sight fishing）全年都行，秋冬水清时最好。
+  - id: spotted-seatrout
+    activities: [ boat ]
+    note: 春夏在 Breton 湾外岛和石堤，秋冬回到沼泽深水道。
+  - id: black-drum
+    activities: [ boat, shore ]
+    note: 全长 16–27 英寸、每人 5 条。
+  - id: sheepshead
+    activities: [ boat, shore ]
+    note: 码头桩、石堤、沉船附近。
+  - id: southern-flounder
+    activities: [ boat ]
+    note: 10/15–11/30 禁止持有。
+  - id: tripletail
+    activities: [ boat ]
+    note: 夏季在 Breton 湾的蟹笼浮标、漂浮物下面；全长 18 英寸、每人 5 条。
+  - id: blue-crab
+    activities: [ shore, boat ]
+    note: 码头边用蟹网；自己放蟹笼每人最多 10 个，要标牌和浮标。2027-02-15 到 02-28 这一带（River aux Chenes、Lake Campo 一片）禁放蟹笼清理废弃笼。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+      - boat
+    note: 抛网全年可用（拖虾季关闭时每船或每车每天最多 50 磅）；休闲拖网只能在拖虾季开放的水域用。
+best_time: 秋季（10–12 月）红鼓、海鳟最集中，水也最清；春季 4–6 月 Breton 湾外岛钓海鳟；夏季清晨出、中午前回。冬季北风大时水位被吹低，浅水沼泽船进不去。
+access: 从新奥尔良走 LA-46 往东南到 Shell Beach，或走 LA-46 转 LA-624 到 Hopedale；两地都有私营码头、下水坡道和鱼饵店（收费）。去 Breton 湾一带要自己的船或请向导。
+mpa:
+  status: nearby
+  note: 东边的 Chandeleur 群岛属 Breton 国家野生动物保护区（联邦），上岛和捕捞按联邦保护区规定。
+hazards:
+  - 沼泽水道纵横、退潮浅滩多，不熟的人容易迷路搁浅；一定带 GPS 和足够燃油。
+  - 夏季雷暴来得很快，Breton 湾开阔水面风浪大。
+tips:
+  - 2026 秋季拖虾季 12/21 关闭时，博恩湖、MRGO、Breton 和 Chandeleur 湾例外继续开放（以 LDWF 公告为准）。
+  - 鱼上岸前要保留头尾，在船上不能切鱼片。
+sources:
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：Shrimping
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+  - title: eRegulations 路易斯安那：Crabbing
+    url: https://www.eregulations.com/louisiana/fishing/crabbing
+  - title: 路易斯安那州公报 2026 年 11 月：废弃蟹笼清理（LAC 76:VII.367，2027 年 2 月关闭区）
+    url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+  - title: 路易斯安那州公报紧急规定 2701#001：2026 秋季内陆拖虾季关闭
+    url: https://www.doa.la.gov/media/2nmj0kfi/2701emr001.docx
+  - title: NOAA 潮汐站 8761305 Shell Beach
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8761305
+verified: 2026-12-19
+tide_station: { id: "8761305", name: "Shell Beach, Lake Borgne", distance_km: 0 }

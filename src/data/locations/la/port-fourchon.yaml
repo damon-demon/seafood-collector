@@ -1,0 +1,82 @@
+state: la
+region: central
+zone: zone-2
+name_zh: Port Fourchon（Lafourche 区出海港）
+name_en: Port Fourchon, Lafourche Parish
+kind: harbor
+activities: [ boat ]
+coords:
+  lat: 29.1142
+  lng: -90.1993
+summary: LA-1 尽头、墨西哥湾石油服务业的大港，也是休闲出海去近海和深水平台钓金枪鱼、红鲷、琥珀鱼的热门港口，出港不远就有成片平台。港区以工业为主，岸上能钓的地方不多，主要坐船出去；Bayou Lafourche 和 Belle Pass 周边的沼泽也能钓红鼓、海鳟。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 深水平台；弯叉长 27 英寸、每人 3 条。
+  - id: red-snapper
+    activities: [ boat ]
+    note: 近海平台；只在州定季节内能留（2026 年私人船季已结束）。
+  - id: greater-amberjack
+    activities: [ boat ]
+    note: 2026 季已结束，关闭到 2027-09-01。
+  - id: mangrove-snapper
+    activities: [ boat ]
+    note: 夏季平台；全长 12 英寸。
+  - id: cobia
+    activities: [ boat ]
+    note: 春夏；叉长 36 英寸、每人 1 条、每船 2 条。
+  - id: king-mackerel
+    activities: [ boat ]
+    note: 夏秋拖钓。
+  - id: dorado
+    activities: [ boat ]
+    note: 春夏外海。
+  - id: wahoo
+    activities: [ boat ]
+    note: 深水平台，每人 5 条。
+  - id: tripletail
+    activities: [ boat ]
+    note: 夏季浮标下。
+  - id: red-drum
+    activities: [ boat ]
+    note: 沼泽和 Belle Pass 石堤；联邦水域禁止持有。
+  - id: spotted-seatrout
+    activities: [ boat ]
+    note: 沼泽、障壁岛。
+best_time: 夏季（5–9 月）海况最好、平台鱼最多；金枪鱼和刺鲅秋冬也有。冬季冷锋过后风浪大。
+access: 沿 LA-1 到 Fourchon。Moran's Marina & Motel（27900 Highway 1, Fourchon，985-396-2727）有码头、汽车旅馆、熟食店和酒吧餐厅。
+mpa:
+  status: none
+  note: 港口和常去的平台不在海洋保护区。
+hazards:
+  - 港区和航道里大型工作船很多，船速快、尾浪大，小船要让行。
+  - 外海平台附近水流急，靠近平台系船要小心。
+tips:
+  - 自己的船出海 18 岁以上每人要先领免费 ROLP；钓金枪鱼的船要 HMS Angling Permit。
+operators:
+  - name: Cajun Made Charters
+    url: https://moransmarina.com/cajun-made-charters-1
+    phone: 985-396-2727
+    landing: Moran's Marina，27900 Highway 1, Fourchon, LA 70357
+    boats: [ Cajun Made（2024 年新造双体船） ]
+    trips:
+      - type: full-day
+        name: Tuna Trips
+        targets: [ yellowfin-tuna ]
+        note: 金枪鱼是主打。
+      - type: full-day
+        name: Mixed bag / 平台底钓
+        targets: [ red-snapper, greater-amberjack, dorado, wahoo ]
+        note: 船家写"去把冰箱装满"的混合航次，另有剑鱼航次；能留哪些鱼看当时季节。
+    note: Captain Chris 和 Captain Braden 带队。电话是 Moran's Marina 的。不写价格。
+sources:
+  - title: Moran's Marina：Cajun Made Charters
+    url: https://moransmarina.com/cajun-made-charters-1
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: 路易斯安那州公报紧急规定 2611#001：2026 高体鰤休闲季关闭
+    url: https://www.doa.la.gov/media/rnund3op/2611emr001.docx
+  - title: NOAA 潮汐站 8762075 Port Fourchon
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8762075
+verified: 2026-12-19
+tide_station: { id: "8762075", name: Port Fourchon, distance_km: 0 }

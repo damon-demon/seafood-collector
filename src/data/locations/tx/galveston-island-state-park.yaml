@@ -1,0 +1,75 @@
+state: tx
+region: upper-coast
+zone: state
+name_zh: Galveston Island 州立公园
+name_en: Galveston Island State Park
+kind: bay-shore
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 29.198755
+  lng: -94.956212
+summary: 离休斯顿约 1 小时、横跨 Galveston 岛的州立公园，一边是墨西哥湾海滩，一边是 West Bay 的盐沼、潮沟和浅湾。湾侧可以涉水钓红鼓、斑点海鳟和比目鱼，海滩一侧冲浪钓王鱼、黄鱼和红鼓；只准从岸边或涉水钓，在公园范围内不用执照。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 湾侧浅滩涉水、海滩冲浪带都有；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 湾侧草滩和潮沟口，清晨用浮标挂活虾或水面饵；15–20 英寸、每日 3 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 潮沟口和沼泽边，秋季最多；11/1–12/14 禁留。
+  - id: black-drum
+    activities:
+      - shore
+    note: 湾侧；14–30 英寸。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 海滩一侧，不限数量。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 海滩一侧冲浪带，不限数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 不限数量。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 湾侧潮沟和沼泽边用手线或抄网；≥5 英寸，抱卵母蟹必须放。
+  - id: penaeid-shrimp
+    activities:
+      - tidepool
+    note: 湾侧浅水用撒网（≤14 英尺）抓饵虾，每人每日 2 夸脱。
+  - id: striped-mullet
+    activities:
+      - shore
+    note: 撒网抓来当饵（海水里撒网抓的非游钓鱼只能当饵）；10–1 月不准拿超过 12 英寸的。
+best_time: 春季（3–5 月）和秋季（9–11 月）湾侧涉水最好，清晨风小时海鳟咬口多；夏季冲浪带清晨钓王鱼、黄鱼。冬季北风后水位很低，湾侧浅滩会露出来。
+access: 地址 14901 FM 3005, Galveston，从 Seawall 大道西端沿 FM 3005 往西。收门票（成人按天，12 岁以下免），湾侧和海滩侧都有露营地，要预订；有独木舟下水点和洗鱼台。电话 (409) 737-1222。
+mpa:
+  status: none
+  note: 不在海洋保护区内。湾侧沼泽是公园保护的湿地，不要踩踏盐沼植被。
+hazards:
+  - 涉水时拖着脚走（stingray shuffle），避免踩到魟鱼；带上防刺鞋。
+  - 湾底有牡蛎壳，很利。
+  - 夏季中午非常热，沼泽里蚊子多。
+tips:
+  - 只准从岸边或涉水钓，在公园范围内免执照；坐船钓要执照。在码头或其他人工建筑上每人最多 2 根竿。
+  - 公园自然中心周末上午 10 点到下午 2 点开放，可以借探索背包给孩子。
+sources:
+  - title: TPWD Galveston Island 州立公园
+    url: https://tpwd.texas.gov/state-parks/galveston-island
+  - title: TPWD Galveston Island 州立公园钓鱼提示单（PDF）
+    url: https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_p4504_0042h.pdf
+  - title: TPWD 合法渔具（撒网抓的鱼只能当饵）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
+verified: 2026-12-19
+tide_station: { id: "8771722", name: "Jamaica Beach, West Bay", distance_km: 3.1 }

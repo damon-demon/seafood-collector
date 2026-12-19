@@ -1,0 +1,106 @@
+state: ms
+region: biloxi-bay
+zone: north-of-icw
+name_zh: Biloxi Point Cadet 码头（出租船港）
+name_en: Point Cadet Marina, Biloxi
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 30.3898
+  lng: -88.8613
+summary: Biloxi 半岛最东端的 Point Cadet 码头（119 Beach Blvd）是 Biloxi 最大的游艇港，有很多近岸、离岸出租船和游船，也有鱼饵店和加油码头；Biloxi 的军曹鱼、王鲭和 billfish 比赛都在这里举行。出租船一般在离岸 10–15 英里的障壁岛一带拖钓、底钓红鼓、王鲭、西班牙马鲛、斑点海鳟和鲨鱼，红鲷季跑 30–50 英里去联邦水域的礁盘钓红鲷。
+species:
+  - id: red-drum
+    activities:
+      - boat
+    note: 障壁岛一带全年；≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 春秋；≥15 英寸、15 条。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: 4–10 月；≥12 英寸叉长、15 条。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 夏秋；≥24 英寸叉长、3 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春季（4–5 月）洄游；≥36 英寸叉长，州水域每人 2 条、联邦水域每人 1 条，要 MS-ROLP。
+  - id: crevalle-jack
+    activities:
+      - boat
+    note: 夏秋成群；一般放流。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 夏季常见；≥25 英寸总长、小型鲨每人合计 4 条。
+  - id: red-snapper
+    activities:
+      - boat
+    note: 只在密西西比红鲷季内（2026 年 5/22–7/5 已结束，2027 年待公布）；每人 2 条、≥16 英寸，要 MS-ROLP。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 夏季鱼礁和平台；≥12 英寸，笛鲷合计 10 条。
+  - id: tripletail
+    activities:
+      - boat
+    note: 夏季躲在浮标、漂浮物下；≥18 英寸、3 条。
+best_time: 障壁岛航次 2–11 月（4 月起拖钓红鼓、马鲛）；红鲷航次只在红鲷季内（夏季）。
+access: 坐标在 Point Cadet 码头。地址 119 Beach Blvd, Biloxi（船家说在赌场后面），码头有鱼饵店、加油站、厕所和淋浴；码头电话 228-436-9312。Biloxi 市区另有 Small Craft Harbor（679 Beach Blvd）也停着出租船，有公共船坡。
+mpa:
+  status: nearby
+  note: 码头不在保护区。Horn、Ship 岛外 1 英里内是海湾群岛国家海岸水域，钓鱼按州规定、禁止商业捕鱼。
+  url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+hazards:
+  - 离岸红鲷航次单程 1.5 小时以上，容易晕船；冷锋过境后风浪大。
+  - 夏季午后雷暴多。
+tips:
+  - 坐出租船：船长的 MS-ROLP 涵盖付费乘客；执照是否由船家代办，订船时问清楚。
+  - 自己开船出海留礁鱼、军曹鱼要每人的 MS-ROLP；钓红鲷要 Tails n' Scales 行程授权号。
+operators:
+  - name: Silver Dollar Charters（Silver Dollar III）
+    url: https://silverdollarcharters.com/
+    booking_url: https://book.vallypro.com/p/silver-dollar-charters
+    phone: "+1 (228) 234-0310"
+    landing: 119 Beach Blvd, Biloxi, MS（Point Cadet 码头，赌场后面）
+    boats:
+      - Silver Dollar III（52 英尺双体钓鱼船，最多 43 人）
+    trips:
+      - type: half-day
+        name: Barrier Islands 障壁岛航次
+        duration: 4–8 小时
+        targets:
+          - red-drum
+          - spotted-seatrout
+          - atlantic-sharpnose-shark
+          - king-mackerel
+          - spanish-mackerel
+          - crevalle-jack
+          - cobia
+        season: 2/1–11/15
+        note: 离港 10–15 英里，在障壁岛周围和近岸鱼礁钓；年初多下锚钓斑点海鳟和鲨鱼，4 月水暖后改拖钓红鼓、马鲛、马鲹，偶有军曹鱼。
+      - type: half-day
+        name: Red Snapper 红鲷航次
+        duration: 约 6 小时
+        targets:
+          - red-snapper
+        season: 只在红鲷季（夏季）
+        note: 跑 30–50 英里到联邦水域的天然礁、礁坎和人工鱼礁钓红鲷和其他礁鱼。
+    note: 船上有空调舱和洗手间；还有 2 小时日落游船（不钓鱼）。
+sources:
+  - title: Biloxi 市：Harbors, Marinas, and Piers（Point Cadet Marina）
+    url: https://biloxi.ms.us/harbors-marinas-and-piers/
+  - title: Silver Dollar Charters：Barrier Islands 航次
+    url: https://silverdollarcharters.com/gulf-coast-fishing-charters/
+  - title: Silver Dollar Charters：Red Snapper 航次
+    url: https://silverdollarcharters.com/red-snapper-charters/
+  - title: 密西西比 DMR：Red Snapper
+    url: https://dmr.ms.gov/snapper/
+verified: 2026-12-19
+tide_station: { id: "8743735", name: "Biloxi (Cadet Point), Biloxi Bay", distance_km: 0.4 }

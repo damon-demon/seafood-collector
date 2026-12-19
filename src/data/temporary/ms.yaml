@@ -1,0 +1,28 @@
+# 密西西比临时法规变更（牡蛎关闭、DMR 变通令）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: ms
+rules:
+  - id: oyster-all-areas-closed-rainfall-2026-12
+    title: 公共牡蛎礁全部关闭（降雨）
+    species: [eastern-oyster]
+    effect: closed
+    from: 2026-12-14
+    area: 密西西比所有公共牡蛎礁和采集区（西 Mississippi Sound 的 tonging 区、St. Stanislaus/Waveland、Pass Christian、Biloxi Bay Reef 等），商业和休闲采集都包括
+    note: DMR 2026–27 公共牡蛎季 10/1 开放；截至 12/14，因降雨过多，全部区域对商业和休闲的海底采集关闭，直到另行通知（降雨会让水里的细菌升高，属于有条件开放水域的例行关闭）。重新开放看 DMR 牡蛎季页面和开关令，或打牡蛎热线 1-228-374-5167 / 1-800-385-5902。重开后仍然星期天和圣诞（12/24 中午–12/27）、新年（12/31 中午–2027-01-03）关闭；休闲采集只限居民、用牡蛎钳，每 7 天 3 袋。
+    sources:
+      - title: 密西西比 DMR：2026–2027 公共牡蛎季（截至 12/14 全部关闭）
+        url: https://dmr.ms.gov/shellfish/2026-2027-public-oyster-season/
+    verified: 2026-12-19
+
+  - id: sheepshead-cast-net-north-of-csx-2026
+    title: CSX 铁路以北禁止用手抛网捕羊头鲷
+    species: [sheepshead]
+    effect: restricted
+    from: 2026-12-15
+    zones: [north-of-icw]
+    area: CSX 铁路线以北的密西西比水域（铁路沿海岸东西走向，跨 St. Louis 湾、Biloxi 湾和 Pascagoula 河口；以北是铁路桥以内的各湾、Back Bay 和河口）
+    note: DMR 局长根据海洋资源咨询委员会 12/14 会议的建议，对 Title 22 Part 3 发出变通令（variance），2026-12-15 起在 CSX 铁路以北禁止用手抛网（cast net）捕羊头鲷，直到另行通知（新闻 26-48-CWS）。用竿钓羊头鲷不受影响，仍然 ≥14 英寸、每人每日 15 条；铁路以南的水域（如 US-90 海滨沿线的码头）不受这条限制。
+    sources:
+      - title: 密西西比 DMR 新闻 26-48-CWS：CSX 铁路以北禁止手抛网捕羊头鲷
+        url: https://dmr.ms.gov/mdmr-issues-variance-prohibiting-cast-net-harvest-of-sheepshead-north-of-the-csx-railroad/
+    verified: 2026-12-19

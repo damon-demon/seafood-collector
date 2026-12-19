@@ -1,0 +1,99 @@
+state: la
+region: central
+zone: zone-2
+name_zh: Cocodrie（Terrebonne 湾渔港）
+name_en: Cocodrie, Terrebonne Parish
+kind: harbor
+activities: [ boat ]
+coords:
+  lat: 29.2469
+  lng: -90.6615
+summary: Houma 以南 LA-56 公路尽头的沼泽渔村，Terrebonne 湾和 Timbalier 湾的红鼓、斑点海鳟非常多，是路易斯安那最有名的内陆钓场之一；从这里出海也能到近海平台和深水区钓红鲷、金枪鱼。Coco Marina 是这里的综合码头，有船位、燃油、杂货店、餐厅、住宿和向导船。
+species:
+  - id: spotted-seatrout
+    activities: [ boat ]
+    note: 春季到初夏在湾外岛礁和平台残骸，秋冬回到沼泽深水；全长 13–20 英寸、每人 15 条。
+  - id: red-drum
+    activities: [ boat ]
+    note: 沼泽浅水、水道口全年都有；全长 18–27 英寸、每人 4 条。
+  - id: southern-flounder
+    activities: [ boat ]
+    note: 10/15–11/30 禁止持有。
+  - id: black-drum
+    activities: [ boat ]
+    note: 全长 16–27 英寸、每人 5 条。
+  - id: sheepshead
+    activities: [ boat ]
+    note: 码头桩、石堤和近岸平台。
+  - id: tripletail
+    activities: [ boat ]
+    note: 夏季浮标下。
+  - id: red-snapper
+    activities: [ boat ]
+    note: 近海平台和礁石；只在州定季节内能留（2026 年私人船季已结束）。
+  - id: mangrove-snapper
+    activities: [ boat ]
+    note: 夏季平台；全长 12 英寸。
+  - id: vermilion-snapper
+    activities: [ boat ]
+    note: 深水礁和平台；全长 10 英寸、每人最多 10 条。
+  - id: greater-amberjack
+    activities: [ boat ]
+    note: 2026 季已结束，关闭到 2027-09-01。
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 深水平台；弯叉长 27 英寸、每人 3 条。
+  - id: cobia
+    activities: [ boat ]
+    note: 春夏。
+  - id: blue-crab
+    activities: [ boat ]
+    note: 自己放蟹笼每人最多 10 个；2027-02-01 到 02-14 Bayou Dularge 以西一片（Terrebonne 区）禁放蟹笼。
+best_time: 内陆钓全年都行：春季（3–6 月）海鳟最好，秋季（9–12 月）红鼓、海鳟都多。出海以夏季海况最好。冬季北风大时水位低，浅水沼泽难进。
+access: 从 Houma 沿 LA-56 往南到底。Coco Marina 有燃油、杂货店（The Barge，鱼饵、冰、钓具）、餐厅酒吧和出租住宿；冬季营业时间看码头官网。
+mpa:
+  status: none
+  note: 港口和周边沼泽不在海洋保护区。
+hazards:
+  - 沼泽水道多，退潮浅滩多，带 GPS；夏季午后雷暴。
+  - 冬季风暴时码头可能临时关闭（2026 年 1 月曾因冬季风暴关闭两三天），出发前看码头公告。
+tips:
+  - 向导船提供竿、钓具和饵，乘客自带吃喝和有效的路易斯安那钓鱼执照（官网说明）。
+operators:
+  - name: Coco Charters
+    url: https://cococharters.com/
+    phone: 985-594-6626
+    landing: Coco Marina，Cocodrie, LA
+    trips:
+      - type: full-day
+        name: Inshore Fishing Trips
+        targets: [ spotted-seatrout, red-drum, southern-flounder ]
+        note: 湾船（bay boat）进沼泽和浅湾，最多 4 人；竿、钓具和饵都提供。时间按船长安排。
+      - type: full-day
+        name: Offshore Fishing Trips
+        depart: "06:00"
+        duration: 一般 6:00–17:00
+        targets: [ yellowfin-tuna, red-snapper, mangrove-snapper, greater-amberjack ]
+        note: 定制 Freeman 双体船，钓黄鳍、黑鳍金枪鱼、红鲷、灰笛鲷、琥珀鱼等，能留哪些鱼看当时季节。
+      - type: specialty
+        name: Deep Drop Offshore Trips
+        targets: [ vermilion-snapper ]
+        note: 用电动卷线器在 600–1,200 多英尺深钓深水石斑（Warsaw、yellowedge、snowy 等）、方头鱼和其他深水底鱼；石斑每人合计 4 条、Warsaw 每船 1 条。
+    note: Coco Marina 的向导船。不写价格。
+sources:
+  - title: Coco Marina 官网（2026 冬季营业时间、设施）
+    url: https://cocomarina.com/
+  - title: Coco Charters 首页
+    url: https://cococharters.com/
+  - title: Coco Charters：Offshore Fishing Trips（2026-11-12 更新）
+    url: https://cococharters.com/louisiana-offshore-fishing-trips/
+  - title: Coco Charters：Inshore Fishing Trips
+    url: https://cococharters.com/louisiana-inshore-fishing-trips/
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: 路易斯安那州公报 2026 年 11 月：废弃蟹笼清理（LAC 76:VII.367）
+    url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+  - title: NOAA 潮汐站 8762928 Cocodrie
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8762928
+verified: 2026-12-19
+tide_station: { id: "8762928", name: "Cocodrie, Terrebonne Bay", distance_km: 0.2 }

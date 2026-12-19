@@ -1,0 +1,70 @@
+state: ms
+region: biloxi-bay
+zone: north-of-icw
+name_zh: 旧 Biloxi—Ocean Springs 钓鱼桥
+name_en: Old Biloxi/Ocean Springs Drive-On Fishing Bridge
+kind: pier
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 30.4007
+  lng: -88.854
+summary: 旧 US-90 公路桥改成的钓鱼桥，从 Biloxi 东端 Point Cadet（Palace 赌场东边的 Howard Ave）伸进 Biloxi 湾，长 4,700 英尺，双车道可以把车开上桥停在钓位旁，人行道很宽，符合无障碍标准。桥下是 Biloxi 湾进出 Mississippi Sound 的水道，潮水一动鱼就多：斑点海鳟、红鼓、羊头鲷、黑鼓、南方牙鲆和 white trout，秋天也有人在桥上撒网捕虾、放蟹网。
+species:
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 春秋最好，夏夜在桥灯下；≥15 英寸、15 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季沿桥墩；≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴桥墩钓；≥14 英寸、15 条。2026-12-15 起 CSX 铁路以北的水域禁止用手抛网捕羊头鲷（钓竿不受影响），在桥北侧撒网前先确认位置。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；不限尺寸和数量（大鱼肉粗，建议放流）。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季；≥12 英寸、10 条。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: white trout；不限。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏季；不限。
+  - id: blue-crab
+    activities:
+      - tidepool
+    note: 蟹网；硬壳蟹 ≥5 英寸、不限数量。
+  - id: penaeid-shrimp
+    activities:
+      - tidepool
+    note: 秋季白虾；手抛网半径 ≤12 英尺、每人每天 ≤50 磅带头，不准在现场去头。
+best_time: 全年可钓；3–5 月和 9–11 月最好，涨落潮转换前后、清晨和夜里桥灯下鱼口好。
+access: 坐标在 Biloxi 一侧的桥上。从 Biloxi 东端 Howard Ave（Palace 赌场东边）开上桥，桥上有流动厕所。对岸 Ocean Springs 一侧也有一段旧桥钓鱼码头。Biloxi 市港务处说所有码头 24 小时开放。
+mpa:
+  status: none
+  note: 不在海洋保护区，按普通州规定。
+hazards:
+  - 桥上有车行驶，带小孩要看好；夜里穿浅色衣服或带灯。
+  - 桥下潮流急，大鱼容易缠桥墩。
+tips:
+  - US-90 以南要密西西比海水执照。
+  - 桥离水面高，准备码头网或长柄网。
+sources:
+  - title: Biloxi 市：Harbors, Marinas, and Piers（Old Biloxi/Ocean Springs Drive on Fishing Pier）
+    url: https://biloxi.ms.us/harbors-marinas-and-piers/
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+  - title: 密西西比 DMR Title 22 Part 2（手抛网捕虾规定，PDF）
+    url: https://dmr.ms.gov/wp-content/uploads/2024/11/Title-22-Part-02-20220501-linked.pdf
+verified: 2026-12-19
+tide_station: { id: "8743735", name: "Biloxi (Cadet Point), Biloxi Bay", distance_km: 1.2 }

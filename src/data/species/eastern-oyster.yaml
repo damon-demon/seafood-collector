@@ -37,6 +37,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay ]
+  ms: [ hancock, harrison, biloxi-bay ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     北方（新英格兰到中大西洋）：在开放季节涉水或浮潜，在浅水的石头、码头附近和老牡蛎礁上用手捡，或用蚝钳（oyster tongs）、蛤耙从底上夹起。
@@ -391,6 +395,128 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/shellfish/
       - title: FDACS Shellfish Harvesting Area Information（采收区当天状态）
         url: https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 公共牡蛎礁只在 MRD 公告的日子和区域开放（规定上限是 10/1–4/30 的周一到周五 7:00–14:00），5/1–9/30 全部关闭；卫生局（ADPH）也会按水质关闭。2026 季只开了 11/2–11/18（Cedar Point East、Cedar Point West、Heron Bay 三个区），11/18 下午 2 点起本季关闭。
+    license: 休闲采集不用执照；要在 MRD 牡蛎管理站（Coden，Jemison's 鱼饵店对面）登记上报并买休闲标签，标签马上挂在袋子上。
+    min_size: 壳长 ≥3 英寸。
+    bag_limit: 每人每日最多 100 个（超过 100 个就算商业采集，要商业执照）。
+    seasons:
+      - zones:
+          - inside-waters
+        open:
+          - from: 11-02
+            to: 11-18
+        note: 2026 季实际开放日（只在周一到周五 7:00–14:00，限 Cedar Point East/West、Heron Bay 网格）。每年开不开、开哪里、开多久都由 MRD 按调查结果公告，近年牡蛎数量很低（2026 季只开了 12 天）。
+      - zones:
+          - gulf-state-waters
+          - federal-waters
+        open: []
+        note: 墨西哥湾一侧没有公共牡蛎礁。
+    methods: 只能用手或牡蛎钳（tong）；休闲采集不能用耙（dredge）。
+    other:
+      - 休闲和商业牡蛎不能同船同趟；不准在关闭区采集，夜里也不准运着牡蛎穿过关闭区。
+      - 生吃牡蛎有创伤弧菌（Vibrio vulnificus）风险，肝病、糖尿病、免疫力低的人尤其要煮熟再吃；采集区开关看 ADPH 的贝类采集区划分图。
+    sources:
+      - title: ADCNR：Oyster Harvest Information
+        url: https://www.outdooralabama.com/oysterharvest
+      - title: Ala. Admin. Code r. 220-3-.15 Oyster Season And Harvest Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.15
+      - title: ADCNR：Limited Oyster Harvest Opens November 2（2026）
+        url: https://www.outdooralabama.com/articles/limited-oyster-harvest-opens-november-2
+      - title: ADCNR：Oyster Season Closes November 18（2026）
+        url: https://www.outdooralabama.com/articles/oyster-season-closes-november-18
+      - title: ADPH：Seafood and Shellfish Safety（贝类采集区划分图）
+        url: https://www.alabamapublichealth.gov/foodsafety/seafood-and-shellfish.html
+    verified: 2026-12-19
+  ms:
+    status: restricted
+    status_note: 只限密西西比居民、只能用牡蛎钳（tong），在 DMR 开放的公共牡蛎礁采；非居民不能采。2026–27 季 10/1 开放，但 2026-12-14 起全部区域因降雨关闭（商业和休闲都关），直到另行通知（见临时规定）。
+    license: 居民 $10 休闲牡蛎执照（tonging）+ DMR"牡蛎采集者教育"（MS Harvester Education）培训，5 年有效。
+    min_size: ≥3 英寸（壳铰到壳口）。
+    bag_limit: 每个持证居民每 7 天最多 3 袋（sack），用休闲记录卡；休闲用红色袋签，采收当天每袋交 $0.15 牡蛎壳回收费。
+    seasons:
+      - zones:
+          - north-of-icw
+          - south-of-icw
+        open:
+          - from: 10-01
+            to: 04-30
+        note: 每年开放日期和各区开关由 DMR 命令决定；2026–27 季 10/1 开放。本站未能核实季节结束日期（4/30 是按往年习惯填的），以 DMR 牡蛎季页面为准。季节内星期天和感恩节、圣诞（12/24 中午–12/27）、新年（12/31 中午–2027-01-03）关闭。
+    methods: 只准用牡蛎钳（tong）；tonging 专用区有 St. Stanislaus/Waveland（II B）、Biloxi Bay Reef（V A）和 Pass Christian tonging 区。进出都要在检查站登记：Bayou Caddy（5200 Shipyard Rd）、Pass Christian（104 S Market St）、Ocean Springs 港的 R/V Conservationist。
+    other:
+      - 开关状态打牡蛎热线 1-228-374-5167 或 1-800-385-5902；可以在 DMR 页面登记短信通知。
+      - 休闲采的牡蛎不准卖。
+    sources:
+      - title: 密西西比 DMR：2026–2027 公共牡蛎季（季节、限额、袋签、检查站）
+        url: https://dmr.ms.gov/shellfish/2026-2027-public-oyster-season/
+      - title: 密西西比 DMR：Licensing（休闲牡蛎执照）
+        url: https://dmr.ms.gov/licensing/
+    verified: 2026-12-19
+  la:
+    status: restricted
+    status_note: 只能在 LDWF 当季开放的公共牡蛎区（或经租户书面同意的私人租区）采，而且 LDH 没有因水质关闭时才行。2026/2027 季多数公共区 10 月到次年 4 月开放；LDH 每日开关状态本站未能核实，采之前一定查 LDH 贝类采收区页面。
+    license: 18 岁及以上要 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 公共区牡蛎壳长（铰合部到壳口）至少 3 英寸；私人租区不限。
+    bag_limit: 每人每日 2 袋（sack）自用，Calcasieu 湖公共区每人每日 1 袋；公共区和私人租区都受这个限额。
+    seasons:
+      - zones:
+          - zone-1
+        open:
+          - from: 11-02
+            to: 04-02
+        note: 2026/2027 季：密西西比河以东、MRGO 航道以北（LDH 第 1–4 区）2026-11-02 到 2027-04-02；MRGO 以南（LDH 第 5 区）只开 11/2–11/27，已结束。Bay Gardene 和河东 LDH 第 6、7 区全季关闭。每年季节由委员会按资源调查定，一般在 9 月公布。
+      - zones:
+          - zone-2
+        open:
+          - from: 10-12
+            to: 04-02
+        note: 2026/2027 季：Vermilion、东西 Cote Blanche、Atchafalaya 湾 2026-10-12 到 2027-04-02；Barataria 盆地的 Hackberry Bay、Little Lake 2026-11-02 到 2027-04-02；Bay Junop、Lake Mechant 10/12–10/31 已结束；Sister Lake 2027-03-01 到 03-20。Lake Tambour、Lake Chien、Lake Felicity、Deep Lake 全季关闭。
+      - zones:
+          - zone-3
+        open:
+          - from: 10-19
+            to: 04-30
+        note: 2026/2027 季：Calcasieu 湖 West Cove 2026-10-19 起、东岸 2026-11-01 起，都到 2027-04-30，只能徒手或用牡蛎钳；Sabine Lake 禁止采牡蛎。
+    methods: 只能徒手或用牡蛎钳（tongs）采，自家食用；休闲不能用耙（scraper / dredge）。
+    other:
+      - 日落后半小时到日出前半小时禁止采；小牡蛎和空壳要在礁上就地挑出放回；采的牡蛎要在路易斯安那上岸。
+      - 人工鱼礁和若干新铺的牡蛎苗床（cultch plant）全季禁止采。
+      - 生吃牡蛎有感染创伤弧菌（Vibrio vulnificus）的风险，夏季最高；肝病、糖尿病、免疫力低的人不要生吃。
+    sources:
+      - title: eRegulations 路易斯安那：Oystering（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/oystering
+      - title: 路易斯安那州公报紧急规定 2609#027：2026/2027 公共区牡蛎季
+        url: https://www.doa.la.gov/media/t1ycovew/2609emr027.docx
+      - title: LDH 贝类项目（Molluscan Shellfish Program，采收区开关）
+        url: https://ldh.la.gov/page/molluscan-shellfish-program
+    verified: 2026-12-19
+  tx:
+    status: restricted
+    status_note: 只能在 DSHS 批准、而且 TPWD 当前开放的分区采；截至 2026-12-06 只开 TX-1（Galveston 湾）、TX-13、19、20（Matagorda 湾）、TX-29、30、32（Aransas 湾）、TX-33（Corpus Christi 湾）和 TX-34（下 Laguna Madre）。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。从船上用牡蛎钳或拖网采，船还要买休闲牡蛎船执照（sport oyster boat license）。
+    min_size: 壳长 3 英寸（约 7.6 cm）。
+    bag_limit: 每人最多持有 2 袋（每袋连壳带袋 110 磅）；¾–3 英寸的小牡蛎和死壳要就地筛回礁上，最多占 5%。
+    seasons:
+      - open:
+          - from: 11-01
+            to: 04-30
+        note: 休闲季每年 11/1–4/30，只限周一到周六、日出到下午 3:30。各分区可能因资源或卫生原因随时开关，出发前当天再查。
+    methods: 徒手、牡蛎钳（tongs）或宽度不超过 14 英寸的牡蛎拖网（dredge）。
+    other:
+      - 所有岸线 300 英尺以内（以及 300 英尺内露出的牡蛎）一律禁采，所以基本要坐船或涉水走远。
+      - Christmas Bay、Carancahua Bay、Powderhorn Lake、Hynes Bay、St. Charles Bay、South Bay 这几个小海湾不开放。
+      - 标了界的私人牡蛎租约区，要有租户许可才能采。
+      - 休闲执照采的牡蛎只能自己吃，不准卖。
+      - 去之前看 DSHS 贝类采收区地图，或打 DSHS 贝类热线 (800) 685-0361；生吃牡蛎有弧菌等感染风险。
+    sources:
+      - title: TPWD 牡蛎规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/oyster-regulations
+      - title: DSHS 贝类采收区地图和状态
+        url: https://www.dshs.texas.gov/seafood-aquatic-life-group/information-on-consumption-advisories-possession-bans-rescinded-orders-seafood-aquatic-life/shellfish-harvest-map
+      - title: TPWD 新闻：2026–27 牡蛎季 11/2 开放的分区
+        url: https://tpwd.texas.gov/newsmedia/releases/?req=20261023b
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/96140344/medium.jpeg

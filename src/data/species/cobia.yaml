@@ -34,6 +34,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     看鱼抛投（sight casting）：晴天平静时在浅滩、浮标、航道标志周围慢船巡游，看到水面下的军曹鱼（或跟着鳐鱼群的鱼）后，把 bucktail 鹿毛钩、大号软胶鳗鱼、活鳗鱼抛到鱼前方。
@@ -180,6 +184,70 @@ regulations:
     sources:
       - title: FWC Cobia
         url: https://myfwc.com/fishing/saltwater/recreational/cobia/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ≥36 英寸（约 91 cm）叉长。
+    bag_limit: 每人每日 1 条，每船每日最多 2 条（州水域和联邦水域都一样）。
+    other:
+      - 春季（3–5 月）沿岸由东往西洄游，常在冲浪带外和码头边看到；夏季跟着鳐、海龟和浮标。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有军曹鱼还要免费的 MS-ROLP（出租船船长的 ROLP 涵盖付费乘客）。
+    min_size: ≥36 英寸叉长（州和联邦相同）。
+    bag_limit: 州水域每人每日 2 条；联邦水域每人每日 1 条、每船每趟最多 2 条。
+    other:
+      - 全年开放；春季（3–5 月）沿障壁岛洄游最多。
+      - 在密西西比上岸的军曹鱼不准买卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR：MS-ROLP
+        url: https://dmr.ms.gov/rolp/
+      - title: eCFR 50 CFR 622.382（联邦 CMP 限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-Q/section-622.382
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。自己出海（非包船）18 岁以上要保留军曹鱼，还要免费的 ROLP（Recreational Offshore Landing Permit）。
+    min_size: 叉长 36 英寸。
+    bag_limit: 每人每日 1 条，每船最多 2 条。
+    methods: 钓竿、手线（看鱼抛饵、底钓）；潜水时可以在水下用标准鱼枪。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 州卫生局（LDH）墨西哥湾汞食用建议：育龄女性和 7 岁以下儿童每月最多吃 1 餐军曹鱼、黑鳍金枪鱼、琥珀鱼（合计）；其他人这三种合计每月最多 4 餐。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（ROLP）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+      - title: LDEQ 2026 汞食用建议表
+        url: https://www.deq.louisiana.gov/assets/docs/Water/Mercury/2026-ADVISORIES_TABLE_includes-Sept_2026_updates.pdf
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。
+    min_size: 得州 40 英寸（约 102 cm）总长；联邦水域 36 英寸叉长。带回得州按 40 英寸总长。
+    bag_limit: 得州每人每日 1 条；联邦水域每人 1 条、每船 2 条。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    other:
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+    sources:
+      - title: TPWD 军曹鱼限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/cobia-bag-length-limits
+      - title: 联邦法规 50 CFR 622.380（墨西哥湾洄游鱼类尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.380
+      - title: 联邦法规 50 CFR 622.382（墨西哥湾洄游鱼类限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.382
+      - title: TPWD 在联邦水域钓鱼
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/fishing-in-federal-waters
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/19249056/medium.jpg

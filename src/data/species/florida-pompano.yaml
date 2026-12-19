@@ -42,6 +42,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     海滩冲浪钓：pompano 钓组（两三个小钩，前导上加彩色小浮子或小珠子），挂现挖的沙蟹（sand flea）、虾肉或人工鱼饵条，抛到第一道碎浪后的浅槽。
@@ -100,6 +104,58 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/permit/
       - title: FWC Spearing
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ≥12 英寸（约 30 cm）总长。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 春季（3–4 月）和秋季（10–11 月）沿冲浪带洄游，用沙蟹（sand flea）、虾钓。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。
+    min_size: 不限尺寸（DMR 列为 No Limit）。
+    bag_limit: 不限数量。
+    other:
+      - 全年开放；春秋在障壁岛和海滩的浪区最多。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表没有列出佛州鲳鲹（Florida pompano）：不限尺寸，也没有日限额。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 不限。
+    bag_limit: 州法规没有列出日限额。
+    methods: 钓竿、手线。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 邻州（如佛罗里达、亚拉巴马）对鲳鲹有各自的尺寸和数量限制，在别州水域钓或上岸按当地规定。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法钓法）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州不设尺寸限制。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/94619954/medium.jpg

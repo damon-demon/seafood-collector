@@ -1,0 +1,69 @@
+state: tx
+region: freeport-matagorda
+zone: federal
+name_zh: Flower Garden Banks 国家海洋保护区
+name_en: Flower Garden Banks National Marine Sanctuary
+kind: dive-site
+activities:
+  - dive
+  - boat
+coords:
+  lat: 27.91
+  lng: -93.6
+summary: 离 Galveston 和 Freeport 约 100 英里的墨西哥湾外海，海底盐丘顶上长出的珊瑚礁（East 和 West Flower Garden Bank 礁顶在水下约 17–20 米），是美国大陆架最北的热带珊瑚礁，水清、有蝠鲼、海龟和成群的鱼，8 月有珊瑚产卵。只准观赏潜水和传统钩钓，禁止鱼枪和采集；坐标是 East Flower Garden Bank 范围内的点。
+species:
+  - id: lionfish
+    activities:
+      - dive
+    no_take: true
+    note: 保护区内禁止用鱼枪和任何工具抓鱼（只有保护区组织的狮子鱼清除活动另有许可）；要打狮子鱼去保护区外的石油平台和人工鱼礁。
+  - id: red-snapper
+    activities:
+      - boat
+    note: 只能用传统钩钓；联邦水域季节限制（2026 年私人船 5/22–11/20、出租船 6/1–10/25）。
+  - id: vermilion-snapper
+    activities:
+      - boat
+    note: 钩钓；保护区抽样发现部分大型礁鱼含雪卡毒素，见 hazards。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 联邦水域 2026 年 9/1–10/13 开放；保护区抽检有高体鰤含雪卡毒素。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 联邦水域 1–2 月和 6–7 月关闭；开放时每人 1 条。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 钩钓或拖钓；得州 ≥27 英寸、每日 3 条。
+  - id: wahoo
+    activities:
+      - boat
+    note: 礁外深水拖钓；只能竿钓。
+best_time: 潜水季主要在 5–10 月，海况和能见度最好；珊瑚产卵一般在 8 月月圆后约一周的几个晚上（具体日期每年由保护区预测，潜水船会专门开产卵航次）。冬季风浪大、班次少。
+access: 只能坐船去，单程约 100 英里，一般是周末过夜的潜水船。保护区列出的潜水船是 Freeport 的 Texas Caribbean Charters（M/V Fling，周末 Flower Garden 之旅、Stetson Bank 和石油平台潜水）；钓鱼船在保护区网站有名单。自己开船只能系保护区的系泊浮标，禁止下锚。
+mpa:
+  status: inside
+  note: 整个地点在 Flower Garden Banks 国家海洋保护区内：可以用传统钩钓（竿和卷线器），但禁止鱼枪、网和其他渔具（路过时也不准带），禁止采集或损伤珊瑚、贝壳、海胆、龙虾等无脊椎动物，禁止下锚；魟鱼、鲸鲨、海龟和海洋哺乳动物不准触碰、骚扰或引诱。
+  url: https://flowergarden.noaa.gov/management/regulations.html
+hazards:
+  - 雪卡毒素（ciguatera）：NOAA 在保护区抽检到大理石石斑（marbled grouper）、大魣（great barracuda）、沙方头鱼（sand tilefish）和 scamp 石斑超标，后来的抽样在大魣、Warsaw 石斑、高体鰤和 vermilion snapper 里也测到毒素；FDA 建议海鲜商不收这一带的大型肉食礁鱼。自己钓到的大型礁鱼尽量少吃，内脏、鱼头和鱼卵不要吃。2007 年以后没有报告过中毒病例。
+  - 外海水深、流急，礁顶在 17 米以上，属于进阶潜水；离最近的岸边和医院很远。
+  - 潜水时船上必须挂 Alpha 旗或红底白斜杠潜水旗。
+tips:
+  - 100 英尺以上的船不准系保护区浮标。
+  - 保护区网站有当期海况、潜水船和钓鱼船名单、礁区礼仪说明，出发前看一下。
+sources:
+  - title: Flower Garden Banks 国家海洋保护区规定
+    url: https://flowergarden.noaa.gov/management/regulations.html
+  - title: Flower Garden Banks：雪卡毒素说明
+    url: https://flowergarden.noaa.gov/visiting/ciguatera.html
+  - title: Flower Garden Banks：潜水船名单
+    url: https://flowergarden.noaa.gov/visiting/divecharters.html
+  - title: Flower Garden Banks：保护区边界坐标
+    url: https://flowergarden.noaa.gov/visiting/boundaries.html
+  - title: Texas Caribbean Charters 官网
+    url: https://texascaribbean.com/
+verified: 2026-12-19
+tide_station: { id: "8771074", name: Fieldwood WC-289 Platform, distance_km: 159.8 }

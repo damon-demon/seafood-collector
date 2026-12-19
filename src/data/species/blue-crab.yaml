@@ -53,6 +53,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     码头、桥边、堤岸：手线（handline）绑一块鸡脖子或鸡腿沉底，感觉线被拖动时慢慢收线，蟹快出水时用长柄抄网（dip net）从下往上捞，这是最简单也最常抓到大蟹的方法。也可以放可折叠蟹笼（box trap、star trap、pyramid trap）或蟹圈（ring net），隔 10–20 分钟拉一次。
@@ -330,6 +334,86 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
       - title: F.A.C. 68B-45 Blue Crab
         url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-45
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 用蟹网、手线抓蟹是否要执照 ADCNR 没写清（本站未能核实，问 MRD (251) 861-2882）；用休闲蟹笼要亚拉巴马海水钓鱼执照（年度或 7 天），每人最多 5 个蟹笼。
+    min_size: 硬壳蟹壳宽（两侧尖刺之间）≥5 英寸；软壳蟹和留着脱壳的 peeler 不受尺寸限制，但要分开装、容器上标 "peelers" 或 "busters"。
+    bag_limit: ADCNR 休闲蓝蟹规定没有写数量限额（本站未能核实是否另有规定）；持休闲捕虾船执照的船在商业捕虾区每船最多 1 个 5 加仑容器的合法蟹。
+    methods: 蟹网、蟹笼、手线都可以。休闲蟹笼 ≤27 立方英尺、至少 2 个内径 ≥2 5/16 英寸的逃生环（每个隔间 1 个），挂橙色、直径 ≥6 英寸、写着 ≥2 英寸高 "R" 的浮标。
+    other:
+      - 抱卵母蟹（sponge crab）只在 1/15–5/15 可以留，其余时间必须马上放回。
+      - Mobile 三角洲 I-10 东行道/Battleship Parkway 以北全年禁止用蟹笼抓蟹。有航标的航道、公共船坡和码头 300 英尺内、几个河口和人工运河口 300 英尺内也不准放笼；Dog River、Fowl River、Bayou La Batre、Dauphin 岛各运河等指定河道里只能拴在码头或岸边 10 英尺内，每处房产最多 5 个。
+      - MRD 可以公告一天的"废弃蟹笼清理"关闭日（Rule 220-3-.52），那天内水离岸 500 码内不准放蟹笼；日期看 ADCNR 公告页。
+      - 不准从别人的蟹笼里取蟹；不用的蟹笼要收回。
+    sources:
+      - title: ADCNR：Recreational Blue Crab Regulations（2018-10）
+        url: https://www.outdooralabama.com/saltwater-regulations-and-enforcement/recreational-blue-crab-regulations
+      - title: Ala. Admin. Code r. 220-3-.31 Crabs（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.31
+      - title: Ala. Admin. Code r. 220-3-.34 Closed Crab Fishing Season（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.34
+      - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates
+        url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: 抓蟹要执照（Title 22 Part 4 Rule 2.1）：DMR 休闲抓蟹执照居民 $5，非居民 $5（路易斯安那居民 $125）；用蟹笼的 16–65 岁必须有休闲蟹笼执照，只在 I-10 以南有效。只用蟹网、手线是否也要这张执照，本站未能核实，问 DMR (228) 374-5000。
+    min_size: 硬壳蟹壳宽 ≥5 英寸（从一侧尖刺量到另一侧尖刺）；软壳蟹不限尺寸。
+    bag_limit: 不限数量（硬壳和软壳都是）。
+    methods: 蟹笼每条登记船最多 6 个；浮标直径 ≥6 英寸，写执照号和姓名（从船上放的还要写船号）；每个笼 2 个 ≥2⅜ 英寸逃生环（4/1–6/30 和 9/1–10/31 可以堵上留 peeler）；不准放在有航标的航道里和 I-10 以北；日落后 30 分钟到日出前 30 分钟不准起笼取蟹；不准动别人的笼。
+    other:
+      - 抱卵母蟹（sponge crab）不准留。
+      - Cat 岛冬季蓝蟹保护区每年 1/1–3/31 关闭（范围见 DMR 地图）。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Crustaceans）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 4（蓝蟹规定，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2025/03/Title-22-Part-04-20220501-linked.pdf
+      - title: 密西西比 DMR：Licensing（休闲抓蟹执照价格）
+        url: https://dmr.ms.gov/licensing/
+      - title: 密西西比 DMR：Cat 岛冬季蓝蟹保护区地图
+        url: https://dmr.ms.gov/wp-content/uploads/2019/10/MS-winter-crab-sanctuary-map.jpg
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要执照。只用蟹网（crab net / drop net）、蟹线：居民可以只买 $5 的 Hook and Line License（也可以用 Basic Fishing License）；在咸水区用蟹笼要 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）。17 岁及以下免。在 WMA、州立保护区抓蟹还要 WMA Access Permit 和 Self-Clearing Permit，有的 WMA 禁用蟹笼或另有限额。
+    min_size: 休闲没有最小尺寸。
+    bag_limit: 每人每日 12 打（144 只），持有也是 12 打。抱卵的母蟹（berried）一律立即放回。
+    methods: 蟹笼、落网（drop net）、蟹网、手线、延绳（trotline）、抄网、抛网都可以；内陆水域只有在拖虾季开放时、用合法网目的拖网才能顺带捕蟹。禁止用耙网（dredge）专门捕蟹。
+    other:
+      - 蟹笼：每个持证人最多 10 个；笼子是边长不超过 30 英寸的立方体，每个至少 3 个内径 2⅜ 英寸的逃生环（上层 2 个贴着隔板、下层 1 个离底不超过一个网眼，都要在离角一个网眼以内）；笼顶中央挂写有本人休闲执照号的 ½ 英寸不锈钢锁扣牌（或耐用塑料饵盒标记）；用直径 ≥¼ 英寸的沉绳系直径至少 6 英寸的实心浮标（路易斯安那 70 号公路以西免标浮标）。
+      - 日落后半小时到日出前半小时，不能下饵、查看或收取蟹笼；不能放在可通航水道和河口入口；不用的笼子要收回。别人的蟹笼不能动。
+      - Tchefuncte 河禁止蟹笼；Intracoastal 以北的 Calcasieu 河水系、Vermilion 湾 Cypremort Point 离岸 1 英里到 Blue Point 一带禁用金属蟹笼和金属钓具。
+      - 每年冬末 LDWF 会在几片水域临时禁止放蟹笼、清理废弃笼（2027 年 2 月的范围见临时规定），期间留在里面的笼子当废弃物处理。
+    sources:
+      - title: eRegulations 路易斯安那：Crabbing（2026-01-21 更新）
+        url: https://www.eregulations.com/louisiana/fishing/crabbing
+      - title: eRegulations 路易斯安那：License Information（蟹笼要 Saltwater License）
+        url: https://www.eregulations.com/louisiana/fishing/license-information
+      - title: 路易斯安那州公报 2026 年 11 月：废弃蟹笼清理（LAC 76:VII.367）
+        url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 壳宽 5 英寸（约 13 cm），量两侧尖刺之间最宽处。
+    bag_limit: 不限数量，持有量也不限；不足尺寸的最多 5%（按只数）可以当饵，要另装容器。
+    methods: 蟹线、抄网、折叠蟹笼、伞网和蟹笼；非商业捕蟹最多同时放 6 个蟹笼，笼与笼至少隔 100 英尺（系在码头上的除外），要有笼具标签（10 天有效）、2 个直径 ≥2⅜ 英寸的逃生环、可降解板和 6 英寸以上的白色浮标（中间有 2 英寸宽的对比色条纹），只能在日出前半小时到日落后半小时之间收笼。
+    other:
+      - 不准留抱卵（海绵状卵块）母蟹，也不准留腹甲被拆掉的母蟹。
+      - 每年 2 月有 10 天全州海水禁放蟹笼（2027 年为 2/19–2/28），见临时规定。
+      - Aransas 县：标示航道 200 英尺内，以及 Goose Island–Fulton–Rockport 一带岸边半英里内不准放蟹笼（系在码头等固定物上的最多 3 个）；Houston 航道 SH 146 以北以西、San Bernard 河 Bernard Acres 以北每人最多 3 个；Cedar Bayou 禁止放任何笼子。
+      - DSHS 食用建议：Galveston 湾北部（Red Bluff Point–Five-Mile Cut–Houston Point 一线以北）的蓝蟹成年人每月最多 1 餐，12 岁以下儿童和孕龄女性不要吃；Houston 航道 Fred Hartman 桥（SH 146）以北的蓝蟹和鱼都不要吃；上 Lavaca 湾部分水域禁止持有任何鱼蟹（只能钓了就放）。
+      - 休闲执照抓的蟹不准卖。
+    sources:
+      - title: TPWD 蟹和鬼虾规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/crab-and-ghost-shrimp-legal-devices-and-restrictions
+      - title: TPWD 合法渔具（蟹笼、撒网、鱼枪）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/712582855/medium.jpg

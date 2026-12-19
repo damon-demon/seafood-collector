@@ -1,0 +1,52 @@
+state: al
+region: fort-morgan-gulf-shores
+zone: gulf-state-waters
+name_zh: Fort Morgan 半岛海滩（Mobile Point）
+name_en: Fort Morgan beaches, Mobile Point
+kind: beach
+activities: [ shore ]
+coords: { lat: 30.2248, lng: -88.0200 }
+summary: Fort Morgan 半岛西端的 Mobile Point，1834 年建成的 Fort Morgan 古堡守着 Mobile 湾口，离 Gulf Shores 约 22 英里。古堡南边和东边是墨西哥湾沙滩，人少水清，冲浪钓佛州鲳鲹、王鱼（whiting）、红鼓、西班牙马鲛，秋季湾口一带红鼓多；往东 Bon Secour 国家野生动物保护区的海滩也可以冲浪钓。
+species:
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春季（3–4 月）和秋季沿冲浪带洄游；≥12 英寸、每人 3 条。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: whiting，冲浪带常见，不限。
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季湾口最好；16–26 英寸、每人 3 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 4–10 月；每人 15 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 15–22 英寸、每人 6 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋，不限。
+  - id: tarpon
+    activities: [ shore ]
+    note: 夏季湾口偶见，一般钓了放；要留必须 ≥60 英寸并事先买大海鲢标签。
+best_time: 春季（3–4 月）和秋季（9–11 月）；夏季清晨。
+access: 从 Gulf Shores 沿 AL-180（Fort Morgan Rd）往西到底就是古堡；古堡由亚拉巴马历史委员会管理，参观要买门票。Mobile 湾渡轮从这里开往 Dauphin 岛。往东的 Bon Secour 国家野生动物保护区（12295 State Highway 180）有步道通到海滩，冲浪钓要亚拉巴马海水执照，也可以走 Jeff Friend 步道到 Little Lagoon 钓鱼。
+mpa:
+  status: nearby
+  note: 不在海洋保护区。东边的 Bon Secour 国家野生动物保护区海滩允许钓鱼（按州规定），沙丘和海龟、鸟类筑巢区不要进入。
+  url: https://www.fws.gov/refuge/bon-secour/visit-us/activities/fishing
+hazards:
+  - 湾口潮流急、离岸流常见，不要在湾口游泳。
+  - 夏季午后雷暴多；海滩偏远，带足水和防晒。
+tips:
+  - 半岛上很多海滩前面是私人住宅，从公共入口（古堡、Bon Secour 保护区）下海滩。
+  - 夏季 5–10 月是海龟筑巢季，夜里不要在海滩上用强光。
+sources:
+  - title: 亚拉巴马历史委员会：Fort Morgan State Historic Site
+    url: https://ahc.alabama.gov/properties/ftmorgan/ftmorgan.aspx
+  - title: 美国鱼类及野生动物管理局：Bon Secour National Wildlife Refuge — Fishing
+    url: https://www.fws.gov/refuge/bon-secour/visit-us/activities/fishing
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8734635", name: Mobile Point (Fort Morgan), distance_km: 0.9 }

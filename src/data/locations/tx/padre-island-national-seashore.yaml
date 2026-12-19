@@ -1,0 +1,73 @@
+state: tx
+region: coastal-bend
+zone: state
+name_zh: Padre Island 国家海滨
+name_en: Padre Island National Seashore
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 27.42437
+  lng: -97.29901
+summary: Corpus Christi 南边、世界上最长的未开发堰洲岛上的国家公园单位，墨西哥湾一侧有 60 多英里沙滩（多数要四驱车），是得州冲浪钓和海滩露营的圣地；岛西侧的 Bird Island Basin 面对 Laguna Madre 潟湖，可以涉水和划艇钓红鼓、斑点海鳟。坐标是 Malaquite 游客中心。要国家公园门票，钓鱼按得州规定并要得州执照，另有公园自己的规定。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 冲浪带和 Laguna Madre 都有，秋季大红鼓沿海滩洄游；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: Bird Island Basin 的 Laguna Madre 草滩涉水，冲浪带夏季清晨也有；15–20 英寸、每日 3 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冲浪带和潟湖；14–30 英寸。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，冬春冲浪带最多。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋冲浪带。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: Laguna Madre 一侧，可以夜里打灯刺（gig）；11/1–12/14 禁留。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季浪清时。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季冲浪钓常见；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋沿海滩追饵鱼群。
+best_time: 春季（3–5 月）和秋季（9–11 月）冲浪钓最好，秋季大红鼓洄游时最热闹；夏季清晨浪平、"绿水到岸"时有马鲛、海鳟和鲨鱼；Laguna Madre 一侧春秋涉水钓海鳟和红鼓。
+access: 从 Corpus Christi 走 SPID 和 John F. Kennedy Memorial Causeway 上 Padre 岛，沿 Park Road 22 到公园入口（导航输入"Malaquite Visitor Center"，地址 20420 Park Road 22）。全年都要国家公园门票（可买 Padre Island 年票或美国国家公园通票），露营和船坡另收费。南边的 Little Shell、Big Shell 和更远的沙滩要四驱车。
+mpa:
+  status: partial
+  note: 整个地点是国家公园管理局的国家海滨，可以钓鱼，但有公园专门规定（见 tips）；Malaquite 游客中心木栈道两侧各 100 码内的海面禁止钓鱼。
+  url: https://www.nps.gov/pais/planyourvisit/fishing.htm
+hazards:
+  - 冲浪带有离岸流；沙滩开车注意软沙和涨潮，四驱车要带拖车绳、铁锹和足够的水。
+  - 夏季常有僧帽水母被冲上岸。
+  - 偏远沙滩没有手机信号，告诉别人行程。
+tips:
+  - 国家海滨里没有免执照钓鱼：17 岁及以上要得州钓鱼执照和海水附加证。
+  - 公园规定：禁止挖饵（不能用沙泵抽鬼虾）；钓竿每人最多 6 根，都要放在浪边；sail line 只准日落到日出使用；禁止手拉网（seine）、延绳和浮瓶钓；撒网直径不超过 14 英尺、抄网不超过 3 英尺，只能抓非游钓鱼当饵；禁止用压缩气体抛饵器（bait cannon）；可以刺（gig）非游钓鱼（比目鱼、黑鼓、王鱼、羊头鲷等）。
+  - 不准把钓饵和饵桶里的东西倒进公园水里。
+  - 王鲭、杰克鱼、刺鲅、鲨鱼和蓝枪鱼有汞食用建议：孕龄女性和 12 岁以下儿童不要吃。
+sources:
+  - title: NPS：Padre Island 国家海滨钓鱼规定
+    url: https://www.nps.gov/pais/planyourvisit/fishing.htm
+  - title: NPS：Padre Island 门票
+    url: https://www.nps.gov/pais/planyourvisit/fees.htm
+  - title: NPS：Padre Island 交通
+    url: https://www.nps.gov/pais/planyourvisit/directions.htm
+verified: 2026-12-19
+tide_station: { id: "8775870", name: "Corpus Christi, Bob Hall Pier", distance_km: 19.1 }

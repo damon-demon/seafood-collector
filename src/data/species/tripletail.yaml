@@ -26,6 +26,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     船上"看鱼钓"：天气好、水面平的时候，沿着一排蟹笼浮子、航标慢慢开过去，用偏光镜找浮在旁边的鱼；看到后在上流方向几米外停船，把活虾（挂在浮标 popping cork 下）或小软饵抛到鱼的上流，让饵随水漂到鱼面前。不要把船开太近，鱼一惊就沉下去。
@@ -74,6 +78,56 @@ regulations:
     sources:
       - title: FWC Tripletail
         url: https://myfwc.com/fishing/saltwater/recreational/tripletail/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ≥18 英寸（约 46 cm）总长。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 当地叫 blackfish，夏季躲在蟹笼浮标、航标桩和漂浮物下面；不准动别人的蟹笼。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: Ala. Admin. Code r. 220-3-.30 Saltwater Fish Creel, Bag Possession and Size Limits（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-220-3-.30
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。
+    min_size: ≥18 英寸总长。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 全年开放；夏季在浮标、蟹笼浮子和漂浮物下最多。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 全长 18 英寸。
+    bag_limit: 每人每日 5 条。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.379 松鲷
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 17 英寸（约 43 cm）总长。
+    bag_limit: 每人每日 3 条。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    sources:
+      - title: TPWD 松鲷限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/tripletail-bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/9645532/medium.jpg

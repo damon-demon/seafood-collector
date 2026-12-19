@@ -1,0 +1,70 @@
+state: la
+region: central
+zone: zone-2
+name_zh: Grand Isle 海滩与州立公园
+name_en: Grand Isle beaches and Grand Isle State Park
+kind: beach
+activities: [ shore ]
+coords:
+  lat: 29.26175
+  lng: -89.95388
+summary: 路易斯安那唯一有人住的障壁岛，面向墨西哥湾有约 7 英里公共海滩，可以涉水冲浪钓（wade fishing）斑点海鳟、红鼓、鲳鲹和王鱼。岛东端的 Grand Isle 州立公园有海滩、步道、露营地和一座约 400 英尺长的钓鱼码头；镇政府网站说码头 2025 年秋季开始施工，2026 年是否已重新开放未能核实，去之前先问公园。
+species:
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 夏季（5–8 月）清晨涉水到第一道沙洲外钓，活虾配 popping cork 或软饵；全长 13–20 英寸、每人 15 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季冲浪区有大红鼓（"bull red"），超过 27 英寸的必须放回。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋沿海滩洄游，沙虫或小螃蟹饵；州法规没有列出尺寸和限额。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 当地叫 whiting，冲浪区底钓，鲜虾饵。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季追饵鱼到浪区，银色勺形亮片；叉长 12 英寸、每人 15 条。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: 不限尺寸数量。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季很多。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 夏季常咬钩；背鳍和胸鳍硬刺有毒，用钳子摘钩。
+  - id: crevalle-jack
+    activities: [ shore ]
+    note: 夏秋成群追饵鱼，很能拉；肉色深，多数人钓放。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 夏季常见的小鲨鱼，不限尺寸，每人每趟 1 条（另外可以留 1 条双髻鲨）。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 湾侧（北岸）码头和桥边用蟹网。
+best_time: 5–9 月最好，水温高时海鳟、鲳鲹、马鲛都在浪区；清晨和傍晚风小水清。Grand Isle Tarpon Rodeo（1932 年起举办，号称美国最老的钓鱼比赛）一般在 7 月下旬，那几天岛上人最多（2025 年是 7/24–26，2026 年以后的日期看主办方）。冬季风大水浑，海滩钓鱼人少。
+access: 从 LA-1 过 Caminada Pass 大桥上岛。镇上沿海滩有多处过堤通道（crossover），每处都有停车。Grand Isle 州立公园在岛东端（州立公园网站对脚本不开放，门票、开放时间和码头状态未能核实）。
+mpa:
+  status: none
+  note: 海滩和州立公园不在海洋保护区。
+hazards:
+  - 涉水时拖着脚走（stingray shuffle）避免踩到黄貂鱼；夏季有水母。
+  - 离岸流（rip current）在沙洲缺口处，风浪大时不要涉水太远。
+  - 夏秋是飓风季，岛上只有一条公路进出，有风暴预警时尽早离开。
+tips:
+  - 18 岁及以上要 Basic + Saltwater 执照，17 岁及以下免；执照在 LouisianaOutdoors.com 网上买。
+  - 5/1–9/15 Grand Isle 南侧海滩（Caminada Pass 到 Barataria Pass）离岸 500 英尺内禁止拖虾。
+sources:
+  - title: Town of Grand Isle：Beaches（海滩通道、州立公园 400 英尺码头）
+    url: https://townofgrandisle.com/beaches/
+  - title: Town of Grand Isle：Fishing（州立公园码头 2025 年秋季施工）
+    url: https://townofgrandisle.com/fishing/
+  - title: Town of Grand Isle：Tarpon Rodeo
+    url: https://townofgrandisle.com/events/tarpoon-rodeo/
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：Shrimping（Grand Isle 海滩禁拖区）
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+verified: 2026-12-19
+tide_station: { id: "8761724", name: "EAST POINT, GRAND ISLE", distance_km: 0.3 }

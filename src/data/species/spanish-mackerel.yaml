@@ -37,6 +37,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     码头、防波堤：抛投 1/2–1 盎司的子弹形金属假饵（Got-Cha plug 一类）或金属勺，快速抽收；清晨鱼群靠近码头时最好。
@@ -143,6 +147,67 @@ regulations:
     sources:
       - title: FWC Spanish Mackerel
         url: https://myfwc.com/fishing/saltwater/recreational/spanish-mackerel/
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: 州水域没有尺寸限制；联邦水域（岸外 3 海里外）≥12 英寸叉长。
+    bag_limit: 每人每日 15 条（州、联邦一样）。
+    other:
+      - 西班牙马鲛不在 9 海里礁鱼州水域里，3–9 海里之间按联邦规定。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Nine Mile State Waters FAQs
+        url: https://www.outdooralabama.com/saltwater-fishing/nine-mile-state-waters-faqs
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。
+    min_size: ≥12 英寸叉长（州和联邦相同）。
+    bag_limit: 每人每日 15 条（州和联邦相同）。
+    other:
+      - 全年开放；4–10 月最多。
+      - 2027-01-06 起联邦 Framework 14 只调整捕捞配额，休闲限额不变。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: NOAA 公告：墨西哥湾西班牙马鲛配额调整（Framework 14）
+        url: https://www.fisheries.noaa.gov/bulletin/final-rule-modify-catch-limits-and-accountability-measure-gulf-america-spanish
+      - title: eCFR 50 CFR 622.382（联邦 CMP 限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-Q/section-622.382
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 叉长 12 英寸。
+    bag_limit: 每人每日 15 条。
+    methods: 钓竿、手线（拖钓、抛亮片）；潜水时可以在水下用标准鱼枪。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.323、327 鲭鱼和军曹鱼尺寸与限额
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州 14 英寸（约 36 cm）总长；联邦水域 12 英寸叉长。
+    bag_limit: 每人每日 15 条。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    other:
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+    sources:
+      - title: TPWD 鲭类（王鲭、西班牙马鲛）限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/mackerel-bag-length-limits
+      - title: 联邦法规 50 CFR 622.380（墨西哥湾洄游鱼类尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.380
+      - title: 联邦法规 50 CFR 622.382（墨西哥湾洄游鱼类限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.382
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/414572804/medium.jpg

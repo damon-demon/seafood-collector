@@ -1,0 +1,167 @@
+name_zh: 大西洋尖吻鲨
+name_en: Atlantic Sharpnose Shark
+scientific: Rhizoprionodon terraenovae
+aliases: [ 大西洋斜锯牙鲨, 尖吻鲨, 小鲨鱼, Atlantic sharpnose shark, sharpnose, sharpie ]
+category: fish
+fish_group: shark-ray
+edibility: 3
+edibility_note: 小鲨鱼肉白、无刺、纹理粗，鲜度好时味道清淡；鲨鱼血和肉里有尿素，钓上来不马上放血、冰镇，很快就有氨（尿骚）味。体型小，汞含量比大型鲨鱼低，但很多州的食用建议把所有鲨鱼放在一起限量。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾码头、海滩和船上最常钓到的小鲨鱼，一般 2–3 英尺，夏天成群进近岸和海湾，用鱼块就能钓到。各州允许留的鲨鱼种类、禁捕名单、最小尺寸和每日限额都不一样，留鱼之前一定要先认清是哪一种鲨鱼；禁捕种（如沙洲鲨 sandbar shark、大白鲨）钓到了一律在水里放生。
+identification: |
+  小型真鲨，成鱼一般 2–3 英尺（60–90 cm），最大约 3.5 英尺。吻部长而尖，从上往下看呈三角形；嘴角有明显的长唇沟（labial furrow）。背部灰褐色到灰色，腹部白色，成鱼体侧常有零星的小白点（最好认的特征之一）；背鳍和尾鳍后缘常带深色边，但鳍尖没有黑色或白色的大斑。
+  第二背鳍很小，起点位于臀鳍基部的中间上方（加勒比尖吻鲨的第二背鳍起点更靠后）；两个背鳍之间没有隆脊（interdorsal ridge），胸鳍较短。牙齿小而斜、边缘光滑或几乎光滑。
+  分辨要点：有小白点 + 长尖吻 + 鳍尖没有黑斑，基本就是尖吻鲨；如果鳍尖是黑的、背鳍高大、两背鳍之间有隆脊，或者头是铲形/锤形，就是别的鲨鱼，按别的规定处理。
+lookalikes:
+  - name: 加勒比尖吻鲨（Caribbean Sharpnose Shark）
+    scientific: Rhizoprionodon porosus
+    note: 外形几乎一样，主要分布在加勒比海和南美；第二背鳍起点在臀鳍基部后段上方。美国联邦和墨西哥湾各州（如得州）都把它列为禁捕种，在南佛州、墨西哥湾南部拿不准时就放生。
+  - name: 黑鳍鲨（Blacktip Shark）
+    scientific: Carcharhinus limbatus
+    note: 码头和海滩上另一种常见鲨鱼，体型更大（常见 4–5 英尺），胸鳍、背鳍、尾鳍下叶鳍尖有黑色斑，体侧有一条浅色带，身上没有小白点。多数州可留但尺寸要求高得多。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/247619680/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/247619680
+  - name: 飞旋鲨（Spinner Shark）
+    scientific: Carcharhinus brevipinna
+    note: 跟黑鳍鲨很像、吻更尖，臀鳍尖也是黑的（黑鳍鲨的臀鳍尖一般没有黑斑），上钩后常跃出水面旋转。体型比尖吻鲨大得多。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/82121942/medium.jpg
+      credit: (c) Albert Kang, some rights reserved (CC BY-NC), uploaded by Albert Kang
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/82121942
+  - name: 窄齿真鲨（Finetooth Shark）
+    scientific: Carcharhinus isodon
+    note: 灰色、鳍尖没有明显斑纹、体型也不大，容易和尖吻鲨混；没有尖吻鲨的小白点，吻较短圆，鳃裂较长。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/55917704/medium.jpeg
+      credit: (c) John C., some rights reserved (CC BY-NC), uploaded by John C.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/55917704
+  - name: 窄头双髻鲨（Bonnethead）
+    scientific: Sphyrna tiburo
+    note: 码头上同样常见的小鲨鱼，头部是铲形（扁平的半圆形），一眼就能分开。很多州单独规定它的限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/30458297/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/30458297
+  - name: 沙洲鲨（Sandbar Shark）
+    scientific: Carcharhinus plumbeus
+    note: 联邦和大多数沿海州的禁捕种。第一背鳍特别高大、位置靠前，两背鳍之间有隆脊，身上没有白点。小沙洲鲨常和尖吻鲨一起上钩，认不准时一律放生。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/182239485/medium.jpg
+      credit: (c) Nicholas Hess, some rights reserved (CC BY-NC), uploaded by Nicholas Hess
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/182239485
+habitat: |
+  大西洋西部的温带到热带近岸水域：美国东岸从弗吉尼亚、北卡往南到佛罗里达都很常见（夏季偶尔北到新英格兰），整个墨西哥湾也是数量最多的近岸小鲨鱼之一，一直到墨西哥尤卡坦。
+  生活在冲浪带、海滩外的浅水、海湾口、潮汐通道、河口和近岸礁区，一般在几米到几十米水深，也能到 200 多米。水温升高的春夏季成群游进近岸和海湾（雌鲨在浅水产仔，胎生），秋冬水冷后退到较深、较暖的外海。主食小鱼（如油鲱、鲻鱼、黄花类 croaker）、虾、蟹和鱿鱼。
+distribution:
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    码头和海滩：用鱼块（油鲱 menhaden、鲻鱼、鲭鱼块）或整条小鱼做饵，底钓或在冲浪带外抛远等鱼。夏天在码头尾端、海滩的沟槽（trough）和沙洲边最容易遇到，常常是钓别的鱼时顺带上钩。
+    船钓：近岸礁、沉船、航道和石油平台附近底钓或中层钓，打窝后会成群过来；很多半日船的渔获里都有它。
+    钓鲨鱼多数州（和联邦水域）要求用非偏的、非不锈钢圆钩（circle hook），用钢丝或粗的前导线防咬断。
+  gear: 中型竿配 15–30 磅线就够；前导线用 30–60 磅尼龙包钢丝（或 80–100 磅单丝），2/0–6/0 圆钩；底钓用鱼形或金字塔铅坠。带长柄去钩器或剪钳，方便在水里剪线放生。
+  best_time: 春末到秋初水温在 20°C（约 70°F）以上时最多，墨西哥湾和南佛州几乎全年都有。清晨、傍晚和夜里码头上的咬口最多；涨潮、潮水流动时比平潮好。
+  tips: 每个州允许留的鲨鱼名单不同，能留的鲨鱼往往还要满足各自的尺寸（很多州尖吻鲨的最小尺寸比别的鲨鱼小或不设尺寸），而且每人每日的鲨鱼总数常常只有 1 条。先在水里拍照认种，认不准、或者是禁捕种，就让鱼留在水里剪线放走；不要拎着尾巴提上码头，也不要把鲨鱼拖到干沙滩上。
+eating:
+  taste: 肉色白、质地紧、没有细刺，味道清淡，类似鲨鱼排（mako 排）但更嫩；处理不及时会有氨味。
+  prep: 钓上来、决定要留就马上剪断尾柄或割鳃放血，整条放进冰水里。回家后去皮（鲨鱼皮像砂纸），切掉中间的暗色肉；用牛奶或淡盐水泡 1–2 小时能去掉残留的氨味。适合切块油炸、烧烤、做鱼块咖喱或红烧。
+  recipes: [ 椒盐炸鲨鱼块, 烤鲨鱼排, 红烧鲨鱼肉, 咖喱鱼块, 鲨鱼肉鱼丸 ]
+safety:
+  level: caution
+  notes:
+    - 牙齿小但锋利，拿鱼时抓住背鳍后方或用湿毛巾按住，不要把手放到嘴边；去钩用长柄去钩器或直接剪线。
+    - 留鱼前先认清种类：各州和联邦水域都有一长串禁捕鲨鱼（如沙洲鲨、大白鲨、暗色真鲨 dusky shark、加勒比尖吻鲨），禁捕种钓上来必须马上放生，最好不要把它拉出水面。
+    - 鲨鱼处在食物链上层，可能含较多汞；多数州的食用建议对所有鲨鱼限量，孕妇、哺乳期女性和儿童最好不吃，按所在州的建议控制分量。
+    - 夏天在码头、海滩钓鲨鱼时，附近游泳的人可能会被吸引来的鲨鱼惊吓；很多地方禁止在游泳区附近钓鲨鱼或抛饵打窝，遵守当地规定。
+regulations:
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。在联邦水域钓鲨鱼还要联邦 HMS Angling 许可。
+    min_size: 州水域没有尺寸限制。
+    bag_limit: 州水域每人每日 1 条（窄头双髻鲨另算 1 条）。联邦水域每人每趟 1 条大西洋尖吻鲨、1 条窄头双髻鲨（不限尺寸），另外全船每趟只能留 1 条其他鲨鱼（≥54 英寸叉长，双髻鲨 ≥78 英寸）；持联邦 HMS 许可的船在州水域也要守联邦规定（州规定更严时按州）。
+    methods: 用天然饵钓鲨要用非偏口、非不锈钢圆钩。
+    other:
+      - 离岸 300 英尺内、公共码头上、以及造成危险的私人码头上，不准撒窝（chumming）或用血饵（bloodbaiting）钓鲨；不准在有游客的海滩、码头上以危险方式钓鲨。
+      - 联邦规定鲨鱼上岸时头、尾和所有鳍都要自然连在身上（可以去内脏、放血）。沙洲鲨、暗礁鲨、灰鲭鲨、沙虎鲨等 20 多种鲨鱼禁止持有，不认识就放。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: NOAA：Atlantic HMS Recreational Fishing Compliance Guide 2026（PDF，鲨鱼限额和上岸规定）
+        url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）。在联邦水域钓鲨要 HMS 许可（带 shark endorsement），用天然饵要非偏、可锈蚀圆钩。
+    min_size: 州水域 ≥25 英寸总长（小型沿岸鲨）；联邦水域不限尺寸。
+    bag_limit: 州水域：大西洋尖吻鲨、finetooth、blacknose、窄头双髻鲨合计每人每日 4 条。联邦水域：每人每趟 1 条大西洋尖吻鲨（不限尺寸）。
+    other:
+      - 全年开放。
+      - 禁止割鳍（finning）；沙洲鲨、沙虎鲨、暗礁鲨、Caribbean sharpnose 等 21 种鲨鱼禁止持有，认不准就放。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Sharks）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1 A.18、C.17，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: eCFR 50 CFR 635.22（联邦休闲鲨鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.22
+      - title: eCFR 50 CFR 635.20（联邦鲨鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-635/subpart-C/section-635.20
+    verified: 2026-12-19
+  la:
+    status: open
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。在联邦水域钓或留鲨鱼的船还要 NOAA HMS Angling Permit（$24）加 shark endorsement。
+    min_size: 不限（大西洋尖吻鲨、双髻鲨、黑鳍鲨、公牛鲨不受 54 英寸最小叉长限制）。
+    bag_limit: 每人每趟最多 1 条大西洋尖吻鲨（另外可以留 1 条双髻鲨 bonnethead）；这两种不占"每船每趟 1 条其他鲨鱼"的名额。
+    methods: 钓竿、手线。
+    other:
+      - 禁止割鳍弃身（finning）；鲨鱼上岸前不能去皮。
+      - 加勒比尖吻鲨（Caribbean sharpnose）是禁捕种，样子很像，分不清就放回。沙洲鲨（sandbar）、丝鲨（silky）休闲一律不能留。
+      - 州卫生局建议育龄女性和儿童不要吃鲨鱼（汞含量高）。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（鲨鱼，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那行政法典 LAC 76:VII.357 鲨鱼和锯鳐
+        url: https://www.doa.la.gov/media/ln5kb5vu/76.docx
+      - title: eRegulations 路易斯安那：Fish Consumption Advisories
+        url: https://www.eregulations.com/louisiana/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。在联邦水域钓鲨鱼要有带鲨鱼附加项的联邦 HMS Angling 许可。
+    min_size: 得州 24 英寸（约 61 cm）总长；联邦水域不设尺寸。带回得州按 24 英寸。
+    bag_limit: 得州所有可留鲨鱼合计每人每日 1 条（尖吻鲨也算在内）；联邦水域每人每趟 1 条大西洋尖吻鲨。
+    methods: 竿钓（鲨鱼是游钓鱼）；在州水域钓鲨鱼必须用非偏、非不锈钢圆钩。
+    other:
+      - 认不准种类就放生；加勒比尖吻鲨、沙洲鲨、暗色真鲨、大白鲨等 23 种是禁捕种（限额 0），必须马上放回，不要拉出水面。
+      - 得州规定上岸前只能去掉鲨鱼头，鱼身要完整、不能切片；在联邦水域按 HMS 休闲限额留的鲨鱼，上岸时头、尾和鳍都要连在身上（联邦更严，按联邦）。
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+      - DSHS 汞食用建议（所有鲨鱼）（全得州沿海）：成年人（孕龄以后）每月最多 2 餐（每餐 8 盎司），12 岁以下儿童和孕龄女性不要吃。
+    sources:
+      - title: TPWD 鲨鱼限额与识别
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shark-regulations/shark-limits
+      - title: TPWD 禁捕鲨鱼名单
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shark-regulations/prohibited-shark-species
+      - title: TPWD 一般钓鱼规定（游钓鱼名单、上岸前不准切鱼）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/general-fishing-regulations
+      - title: 联邦法规 50 CFR 635.22（HMS 休闲限额：鲨鱼、金枪鱼）
+        url: https://www.ecfr.gov/current/title-50/section-635.22
+      - title: 联邦法规 50 CFR 635.20（HMS 尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-635.20
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/161395/medium.jpg
+  credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/161395

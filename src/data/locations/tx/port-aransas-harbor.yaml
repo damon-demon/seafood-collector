@@ -1,0 +1,182 @@
+state: tx
+region: coastal-bend
+zone: federal
+name_zh: Port Aransas 渔港（出海 party boat）
+name_en: Port Aransas Harbor (party boats)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 27.8397
+  lng: -97.0599
+summary: Mustang 岛北端、Aransas Pass 航道边的渔港，2025 年被州议会定为"得州钓鱼之都"。Fisherman's Wharf 和 Deep Sea Headquarters 两家都有大型 party boat，6–12 小时的深海航次去石油平台和礁区钓红鲷、王鲭、各种笛鲷和鲨鱼，秋冬有 60 小时金枪鱼航次；也有湾内短航次和冬春的州水域红鲷航次。这里列的是 9 海里外联邦水域的鱼。
+species:
+  - id: red-snapper
+    activities:
+      - boat
+    note: 联邦水域只在出租船季可留（2026 年 6/1–10/25），每人 2 条、≥16 英寸；没有联邦许可的船在 9 海里内的州水域全年可留（每人 4 条、≥15 英寸）。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 本地叫 kingfish；得州 ≥27 英寸总长、每日 3 条。
+  - id: vermilion-snapper
+    activities:
+      - boat
+    note: 9 小时以上航次；得州 ≥10 英寸。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 平台周围；联邦水域 ≥12 英寸。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 联邦水域 1–2 月和 6–7 月关闭；开放时每人 1 条。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 联邦水域 2026 年 9/1–10/13，现在关闭到 2027-09-01。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 联邦水域 2026 年只开 9/1–9/30；得州 ≥24 英寸、每日 2 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 本地叫 ling；得州 ≥40 英寸、每日 1 条。
+  - id: dorado
+    activities:
+      - boat
+    note: 夏季；得州不限。
+  - id: atlantic-spadefish
+    activities:
+      - boat
+    note: 平台周围成群；得州不限。
+  - id: crevalle-jack
+    activities:
+      - boat
+    note: 力气大的杰克鱼，多为放流。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: ≥14 英寸、每日 15 条。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - boat
+    note: 各航次都常见；带回得州要 ≥24 英寸、每人每日 1 条鲨鱼。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 60 小时航次（9 月到次年 5 月）；每人每日 3 条、≥27 英寸弯叉长。
+  - id: wahoo
+    activities:
+      - boat
+    note: 秋冬深海和金枪鱼航次。
+best_time: 深海航次全年有，夏季（红鲷出租船季 6–10 月）最热闹；秋冬到春季（9–5 月）是 60 小时金枪鱼航次的季节。冬春 1–4 月 Deep Sea Headquarters 有州水域红鲷航次。
+access: 从 Aransas Pass 坐免费的 Port Aransas 渡轮或从 Corpus Christi 走 Padre 岛 SH 361 到 Port Aransas。Fisherman's Wharf 在 900 Tarpon St.（每天早 6 点到下午 6 点营业），Deep Sea Headquarters 在 440 W. Cotter Rd.。
+mpa:
+  status: none
+  note: 港口不在海洋保护区内。
+hazards:
+  - 冬季北风过后外海浪大，船家会取消航次；容易晕船的人提前吃药。
+  - 甲板湿滑，鲨鱼和杰克鱼拉上船时让水手处理。
+tips:
+  - 17 岁及以上都要自己带得州海水钓鱼执照上船；2026-08-03 起买执照要本人带证件，外国游客只能现场买，提前办好。
+  - Deep Sea Headquarters 不准自带食物、饮料和冷藏箱（船上有售），回港后可以付费切鱼、请隔壁餐厅代烹。
+  - 坐联邦许可出租船时，联邦出租船季关闭期间在州水域也不能留红鲷；订票时问清楚这条船能不能留。
+operators:
+  - name: Fisherman's Wharf
+    url: https://www.fishermanswharfporta.com/
+    booking_url: https://fareharbor.com/embeds/book/pafw/?full-items=yes
+    phone: "(361) 749-5448"
+    landing: 900 Tarpon St., Port Aransas
+    boats:
+      - Wharf Cat（76 英尺铝合金双体船，载客 78 人）
+      - Scat Cat（76 英尺铝合金双体船，载客 78 人）
+    trips:
+      - type: half-day
+        name: 6-Hour Trip
+        duration: 约 6 小时
+        targets:
+          - king-mackerel
+          - red-snapper
+          - spanish-mackerel
+          - atlantic-sharpnose-shark
+          - cobia
+          - atlantic-spadefish
+          - gray-triggerfish
+        note: 红鲷看季节；含饵和钓具。
+      - type: three-quarter
+        name: 9-Hour Trip
+        duration: 约 9 小时
+        targets:
+          - king-mackerel
+          - red-snapper
+          - vermilion-snapper
+          - mangrove-snapper
+          - dorado
+          - cobia
+          - gray-triggerfish
+        note: 还有 lane snapper、黑鳍金枪鱼、小鲔等。
+      - type: full-day
+        name: 12-Hour Trip
+        duration: 约 12 小时
+        targets:
+          - red-snapper
+          - vermilion-snapper
+          - mangrove-snapper
+          - king-mackerel
+          - dorado
+          - gray-triggerfish
+      - type: multi-day
+        name: 60-Hour Tuna Trip
+        duration: 约 60 小时（海上过两夜）
+        season: 9 月到次年 5 月
+        targets:
+          - yellowfin-tuna
+          - wahoo
+          - dorado
+        note: 夜里在 4,000–10,000 英尺深水的钻井平台和钻井船附近灯下钓黄鳍金枪鱼；自带被褥、食物、饮料和冷藏箱，船家提供冰和饵，建议自带钓具。另有 60 小时深海底钓（Blue Water Deep Drop）航次。
+    note: 另有 3 小时湾内航次（州水域，钓鲶鱼、王鱼、沙海鳟、羊头鲷、鲨鱼和红鼓），按州水域规定。
+  - name: Deep Sea Headquarters
+    url: https://deepseaheadquarters.com/
+    booking_url: https://fareharbor.com/embeds/book/deepseaheadquarters/?full-items=yes
+    phone: "(361) 749-5597"
+    landing: 440 W. Cotter Rd., Port Aransas
+    trips:
+      - type: three-quarter
+        name: 8 Hour Tour
+        duration: 约 8 小时
+        targets:
+          - king-mackerel
+          - atlantic-sharpnose-shark
+          - dorado
+          - cobia
+          - red-snapper
+        note: 每天（周三除外）；红鲷看季节。
+      - type: full-day
+        name: 12 Hour Tour
+        duration: 约 12 小时
+        targets:
+          - king-mackerel
+          - atlantic-sharpnose-shark
+          - vermilion-snapper
+          - red-snapper
+          - greater-amberjack
+          - gag-grouper
+        note: 每周三；红鲷、高体鰤和石斑只在各自季节可留。
+    note: 另有 5 小时下午航次（防波堤和 9 英里内的石油平台，钓羊头鲷、鲨鱼、王鱼、黑鼓、红鼓、红鲷）、3.5 小时湾内航次（最多 39 人），以及 1–4 月每周四、周六的州水域红鲷航次（早 6 点出发，在 9 海里内的州水域按州规定留红鲷，日期以船家公布为准）；这些都按州水域规定。还有 24、36、60 小时的过夜航次。
+sources:
+  - title: Fisherman's Wharf：深海航次
+    url: https://www.fishermanswharfporta.com/trips/deep-sea-fishing/
+  - title: Fisherman's Wharf：湾内航次
+    url: https://www.fishermanswharfporta.com/trips/bay-fishing/
+  - title: Deep Sea Headquarters：深海航次
+    url: https://deepseaheadquarters.com/offshore-fishing-trips/
+  - title: Deep Sea Headquarters：州水域红鲷航次
+    url: https://deepseaheadquarters.com/state-water-red-snapper-trips/
+  - title: Port Aransas 旅游局：钓鱼
+    url: https://www.portaransas.org/things-to-do/fishing/
+  - title: NOAA Fisheries：2026 墨西哥湾红鲷联邦出租船季（FB26-014）
+    url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gulf-america-red-snapper-recreational-federal-hire
+verified: 2026-12-19
+tide_station: { id: "8775237", name: Port Aransas, distance_km: 1.2 }

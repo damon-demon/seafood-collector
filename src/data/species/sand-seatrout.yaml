@@ -1,0 +1,114 @@
+name_zh: 沙海鳟
+name_en: Sand Seatrout (White Trout)
+scientific: Cynoscion arenarius
+aliases: [ 白海鳟, 白鳟, 沙犬牙石首鱼, white trout, sand trout, sand weakfish, sugar trout ]
+category: fish
+fish_group: drum
+edibility: 3
+edibility_note: 和斑点海鳟同属，肉白、细嫩、味淡带甜，新鲜时炸、煎都很好吃；但肉比斑点海鳟更软、更不耐放，钓上要马上冰镇，冷冻后容易发糊。
+activities: [ shore, boat ]
+summary: 墨西哥湾沿岸当地人叫 white trout 的小型石首鱼，秋冬到早春在海湾深槽、航道、码头和桥边成群咬饵，用虾或小 jig 贴底钓，一钓一串，是家庭钓鱼最容易上手的鱼之一。
+identification: |
+  体形修长、略侧扁，像缩小版的斑点海鳟：背部浅黄褐到淡灰，体侧银白，没有清楚的黑色圆斑（最多背上有一些很模糊的小点）；鳍偏淡黄。
+  上颚前端有一两颗明显的犬牙，口内黄到橙色；下颌略突出，没有颏须。尾鳍后缘截形或微凹，臀鳍软条 10–12 根。
+  常见 10–14 英寸（约 25–35 cm），半磅到一磅多，少数到 20 英寸以上。
+lookalikes:
+  - name: 斑点海鳟（Spotted Seatrout）
+    species: spotted-seatrout
+    note: 背部、第二背鳍和尾鳍上布满清楚的黑色圆斑，个头更大；墨西哥湾各州都有尺寸和数量限制，沙海鳟多数州不限，一定要分清。
+  - name: 银海鳟（Silver Seatrout）
+    scientific: Cynoscion nothus
+    note: 体色更银白、个头更小（多不到 10 英寸），眼睛相对大，多在较深的近海；常和沙海鳟混在一起，法规上一般同样处理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/196124705/medium.jpg
+      credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/196124705
+  - name: 犬牙石首鱼（Weakfish）
+    species: weakfish
+    note: 大西洋的近亲，背上有许多细小斑点连成的斜纹；佛罗里达东北部一带两种会杂交。大西洋各州对 weakfish 限制很严，在大西洋一侧钓到要按 weakfish 的规定。
+habitat: |
+  主要分布在墨西哥湾，从佛罗里达西南部沿岸到得克萨斯和墨西哥湾南部，佛罗里达大西洋一侧偶见。
+  生活在海湾、河口、潮汐通道和近岸沙泥底，比斑点海鳟更偏咸、更偏深的水：夏季多在湾口、潮汐通道和近岸墨西哥湾里，秋冬水温下降后成群进入海湾里的深槽、航道、船坞和桥墩附近。春夏在湾口和近岸产卵。
+distribution:
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    贴底钓：双钩或"白鳟钓组"（tandem rig）挂活虾、冻虾、鱿鱼条或切块小鱼，放到航道、深槽、桥墩和码头桩边的底层；咬口密时一次能上两条。
+    小假饵：1/8–1/4 盎司 jig 头配软胶虾、软胶鱼或小号 speck rig（双钩亮片），在深水边缘慢抽。
+    夜钓：码头和桥上的灯光下有小虾小鱼时，沙海鳟会上来捕食。
+  gear: 6.5–7 英尺轻到中轻型直柄或纺车竿、8–12 磅线，1/0–2/0 小钩，½–1 盎司铅坠；咬口轻、嘴软，鱼上来用抄网或直接提，别硬拽。
+  best_time: 墨西哥湾北部一般秋末到早春（11 月–3 月）在湾里深水最集中，冷锋过后几天尤其好；夏季在湾口、近岸油气平台和鱼礁附近也有。潮水流动时比平潮好。
+  tips: 成群活动，钓到一条就在原地多试。嘴软易脱钩，收线别太猛。很多州不限量，但别留太多吃不完的——肉软不耐冻，现钓现吃最好。
+eating:
+  taste: 肉白、细嫩、蒜瓣状，味淡带甜，比斑点海鳟更软。
+  prep: 钓上立即放冰水；去鳞去内脏整条用，或切成两片去皮。肉软，煎炸前可用盐水略泡或拍粉定形。当天或隔天吃完，尽量不冷冻。
+  recipes: [ 椒盐炸白鳟, 干煎小黄鱼式白鳟, 糖醋鱼块, 雪菜黄鱼汤式鱼汤, 美南式炸鱼（fried white trout） ]
+safety:
+  level: low
+  notes:
+    - 上颚有尖犬牙，摘钩时用钳子，别把手指伸进嘴里。
+    - 和斑点海鳟一样，鱼肉里偶尔能看到白色细线状绦虫幼体，熟食无害，挑掉即可；不要生吃。
+    - 夏季离水后肉质变化很快，要尽快冰镇，避免变质。
+regulations:
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有沙海鳟（white trout）的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有数量限制。
+    other:
+      - 当地叫 white trout，夏秋在 Mobile 湾、Dauphin 岛桥、码头上常成群，夜里在灯下钓。
+      - 注意和斑点海鳟区分：斑点海鳟背上和尾鳍有清楚的黑点，有 15–22 英寸和每日 6 条的限制。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: 不限尺寸（DMR 列为 Sand Seatrout / White Trout，No Limit）。
+    bag_limit: 不限数量。
+    other:
+      - 全年开放。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表没有列出白海鳟（white trout / sand seatrout）：不限尺寸，也没有日限额。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免。
+    min_size: 不限。
+    bag_limit: 州法规没有列出日限额。
+    methods: 钓竿、手线。
+    other:
+      - 鱼上岸前要保留头和尾鳍。
+      - 注意和斑点海鳟区分：斑点海鳟身上有很多黑点、有尺寸和数量限制；白海鳟身上没有明显黑点，偏银白色。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州不设尺寸限制。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+      - 本地叫 sand trout；外海还有近缘的 silver seatrout（银海鳟），规定一样不限。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+      - title: TPWD Sea Rim 州立公园钓鱼提示单（含常见鱼限额表）
+        url: https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_p4504_0055i.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/21986209/medium.jpeg
+  credit: (c) Ben, some rights reserved (CC BY-NC), uploaded by Ben
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/21986209

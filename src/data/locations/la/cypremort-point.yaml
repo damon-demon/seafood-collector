@@ -1,0 +1,66 @@
+state: la
+region: atchafalaya
+zone: zone-2
+name_zh: Cypremort Point（Vermilion 湾）
+name_en: Cypremort Point, Vermilion Bay
+kind: pier
+activities: [ shore, boat ]
+coords:
+  lat: 29.7383
+  lng: -91.8537
+summary: New Iberia 以南、伸进 Vermilion 湾和 West Cote Blanche 湾之间的一个小半岛，州立公园有约半英里的人造沙滩和钓鱼码头，是 Atchafalaya–Vermilion 一带少有的能开车到水边岸钓、抓蟹的地方；半岛上的私营码头也是出船去 Vermilion 湾、Marsh Island 一带的下水点。湾水受 Atchafalaya 河影响偏淡、偏浑，红鼓、黑鼓、蓝蟹多。
+species:
+  - id: red-drum
+    activities: [ shore, boat ]
+    note: 全长 18–27 英寸、每人 4 条。
+  - id: spotted-seatrout
+    activities: [ shore, boat ]
+    note: 春秋水清、盐度高时最好；Atchafalaya 河涨水的春季湾里偏淡，海鳟会往外退到 Marsh Island 一带。
+  - id: black-drum
+    activities: [ shore, boat ]
+    note: 码头下底钓。
+  - id: sheepshead
+    activities: [ shore, boat ]
+    note: 码头桩和石堤。
+  - id: southern-flounder
+    activities: [ shore, boat ]
+    note: 10/15–11/30 禁止持有。
+  - id: atlantic-croaker
+    activities: [ shore, boat ]
+    note: 夏季很多。
+  - id: sand-seatrout
+    activities: [ shore, boat ]
+    note: 不限尺寸数量。
+  - id: gafftopsail-catfish
+    activities: [ shore, boat ]
+    note: 夏季常见，刺有毒。
+  - id: blue-crab
+    activities: [ shore, boat ]
+    note: 码头和岸边用蟹网，夏秋最多；Cypremort Point 离岸 1 英里到 Blue Point 一带禁用金属蟹笼和金属钓具。2027-02-01 到 02-14 Vermilion 湾一带（Iberia、Vermilion 区）禁放蟹笼。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+    note: 抛网撒虾作饵；Vermilion 湾、Cote Blanche 湾日落后半小时到日出前半小时禁止捕虾，公园旁的小湾（Blue Point 到 Cypremort Point 一线以内）全年禁拖网。
+best_time: 春秋最好（3–5 月、9–11 月）；夏季清晨和傍晚；南风大时湾里浪大水浑，北风后水清。Atchafalaya 河春季涨水时湾里偏淡，咸水鱼少。
+access: 从 New Iberia 走 LA-83 转 LA-319 到半岛尽头。州立公园（州立公园网站对脚本不开放，门票和开放时间未能核实）有沙滩和钓鱼码头；半岛上有私营码头和下水坡道。
+mpa:
+  status: none
+  note: 不在海洋保护区。往南的 Marsh Island 是州立野生动物保护区，有自己的规定（不需要 Self-Clearing Permit）。
+hazards:
+  - 湾里多浅滩和牡蛎礁，船要看清航道标志。
+  - 夏季午后雷暴来得快。
+tips:
+  - 鱼上岸前要保留头尾；岸钓也要 Basic + Saltwater 执照。
+sources:
+  - title: eRegulations 路易斯安那：Shrimping（Vermilion 湾夜间禁捕虾、Cypremort Point 小湾禁拖）
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+  - title: eRegulations 路易斯安那：Crabbing（Vermilion 湾禁用金属蟹笼）
+    url: https://www.eregulations.com/louisiana/fishing/crabbing
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: 路易斯安那州公报 2026 年 11 月：废弃蟹笼清理（LAC 76:VII.367）
+    url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+  - title: NOAA 潮汐站 8765251 Cypremort Point
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8765251
+verified: 2026-12-19
+tide_station: { id: "8765251", name: Cypremort Point, distance_km: 3.8 }

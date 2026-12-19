@@ -1,0 +1,69 @@
+state: la
+region: southwest
+zone: zone-3
+name_zh: Cameron 防波堤（Calcasieu Pass 出海口）
+name_en: Cameron jetties, Calcasieu Pass
+kind: jetty
+activities: [ shore, boat ]
+coords:
+  lat: 29.7638
+  lng: -93.3429
+summary: Calcasieu 湖经 Calcasieu Pass 通墨西哥湾的出海口，两侧石砌防波堤伸进海里，是西南路易斯安那最有名的岸钓点：秋季（10–11 月）南方牙鲆从湖里往外海洄游时集中经过，但那时正是牙鲆禁持期（10/15–11/30），只能钓放；平时钓斑点海鳟、红鼓、羊头鲷、黑鼓，夏季有西班牙马鲛和大海鲢。
+species:
+  - id: spotted-seatrout
+    activities: [ shore, boat ]
+    note: 春夏涨潮时沿石堤；全长 13–20 英寸、每人 15 条。
+  - id: red-drum
+    activities: [ shore, boat ]
+    note: 全年都有，秋季大红鼓；全长 18–27 英寸、每人 4 条。
+  - id: southern-flounder
+    activities: [ shore, boat ]
+    note: 秋季洄游最多，但 10/15–11/30 禁止持有，只能钓放；12 月起可留，每人 10 条。
+  - id: sheepshead
+    activities: [ shore, boat ]
+    note: 石堤缝里，冬春最多，用活虾或藤壶。
+  - id: black-drum
+    activities: [ shore, boat ]
+    note: 冬春大鱼。
+  - id: atlantic-croaker
+    activities: [ shore, boat ]
+    note: 夏季。
+  - id: sand-seatrout
+    activities: [ shore, boat ]
+    note: 冬季成群。
+  - id: spanish-mackerel
+    activities: [ shore, boat ]
+    note: 夏季追饵鱼进水道口。
+  - id: tarpon
+    activities: [ boat ]
+    note: 夏季在出海口外，基本钓放。
+  - id: crevalle-jack
+    activities: [ shore, boat ]
+    note: 夏秋。
+  - id: gafftopsail-catfish
+    activities: [ shore, boat ]
+    note: 夏季，刺有毒。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 用蟹网；蟹笼不能放在航道里。
+best_time: 春季（3–6 月）海鳟、羊头鲷；夏季马鲛、大海鲢；秋季（9–11 月）红鼓和牙鲆洄游（牙鲆 10/15–11/30 只能钓放）。涨潮和平潮前后最好，大风天石堤上浪大。
+access: Cameron 镇在 LA-27/LA-82 上，从镇里往西南到 Calcasieu Pass 东岸的防波堤一带（具体能停车、能上堤的位置以现场标牌为准）。东岸曾有一座 Jetty Pier 码头设施，2026 年是否开放、收不收费未能核实。西岸可以坐 Cameron 渡轮过去。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 石堤石头湿滑、有缝隙，穿防滑鞋，不要在浪大时走到堤头。
+  - Calcasieu 航道有大型油轮和 LNG 船进出，尾浪很大，小船远离航道。
+tips:
+  - Calcasieu 航道从内陆航道（Intracoastal）到墨西哥湾这一段算咸水区，要 Saltwater License。
+sources:
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：General Information（Calcasieu 航道属咸水区）
+    url: https://www.eregulations.com/louisiana/fishing/general-information
+  - title: Visit Lake Charles：Creole Nature Trail（Cameron 渡轮）
+    url: https://www.visitlakecharles.org/plan-your-visit/trip-ideas/creole-nature-trail/
+  - title: NOAA 潮汐站 8768094 Calcasieu Pass
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8768094
+verified: 2026-12-19
+tide_station: { id: "8768094", name: Calcasieu Pass, distance_km: 0.5 }

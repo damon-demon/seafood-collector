@@ -1,0 +1,57 @@
+state: al
+region: fort-morgan-gulf-shores
+zone: gulf-state-waters
+name_zh: Gulf State Park 钓鱼与教育码头（Gulf Shores）
+name_en: Gulf State Park Fishing and Education Pier
+kind: pier
+activities: [ shore, tidepool ]
+coords: { lat: 30.2478, lng: -87.6673 }
+summary: Gulf Shores 东边 Gulf State Park 伸进墨西哥湾的州立公园钓鱼码头，24 小时开放，有带顶座位、渔具店、洗手间和无障碍钓位。按季节能钓到羊头鲷、红鼓、西班牙马鲛、比目鱼、佛州鲳鲹、王鲭、whiting 等，夏季码头尾端有人用活饵钓王鲭。
+species:
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 4–10 月最多，用 Gotcha 假饵或小亮片；每人 15 条。Sabiki 钓组最多 6 个钩、只能低手抛。
+  - id: king-mackerel
+    activities: [ shore ]
+    note: 夏秋在码头尾端用活饵和单线滑轮（trolley，只准单线）钓；≥24 英寸叉长、每人 3 条。
+  - id: cobia
+    activities: [ shore ]
+    note: 春季（3–5 月）洄游经过时偶尔能钓到；≥36 英寸叉长、每人 1 条。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋；≥12 英寸、每人 3 条。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: whiting，不限。
+  - id: red-drum
+    activities: [ shore ]
+    note: 16–26 英寸、每人 3 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 冬末春初贴码头桩；≥12 英寸叉长、每人 8 条。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: ≥14 英寸、每人 5 条；11 月禁捕。
+  - id: blue-crab
+    activities: [ tidepool ]
+    note: 每人只准 1 个蟹网，不能离人，抓蟹和钓鱼不能同时进行；壳宽 ≥5 英寸。
+best_time: 4–10 月最热闹（西班牙马鲛、王鲭、军曹鱼）；春季（3–4 月）钓佛州鲳鲹、羊头鲷。
+access: 20800 East Beach Blvd, Gulf Shores，码头 24 小时开放，无人值守时用自助投钱箱付码头费。付全天停车费的车可以领 1 张当日码头钓鱼许可（2026 年停车费 $15），同车其他钓友另买当日许可；另有周、月、半年、年度码头许可。码头费不包括亚拉巴马海水执照（或码头执照）。电话 (251) 967-FISH。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 码头离水面高，风大时浪会打上码头，雷暴时码头可能关闭。
+  - 夏季码头人多，抛竿注意身后。
+tips:
+  - 码头规定：每人只准 1 根竿在水里、不准离人；钓到的鱼 10 分钟内放进容器；气球钓组要用可降解的；14 岁以下要有成人陪同；冷藏箱随时可能被检查。
+  - 这是墨西哥湾里的码头，居民也要海水执照或码头执照（不适用内水持照码头免执照的规定）。
+sources:
+  - title: Alabama State Parks：Gulf State Park Fishing and Education Pier
+    url: https://www.alapark.com/parks/gulf-state-park/fishing-and-education-pier
+  - title: Alabama State Parks：Gulf State Park Fishing
+    url: https://www.alapark.com/parks/gulf-state-park/fishing
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8731269", name: Gulf State Park Pier, distance_km: 0.1 }

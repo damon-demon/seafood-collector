@@ -1,0 +1,63 @@
+state: la
+region: east
+zone: zone-1
+name_zh: 新奥尔良湖滨（庞恰特雷恩湖南岸防波堤）
+name_en: New Orleans Lakefront seawall, Lake Pontchartrain
+kind: bay-shore
+activities: [ shore, tidepool ]
+coords:
+  lat: 30.0343
+  lng: -90.0521
+summary: 新奥尔良市区北边 Lakeshore Drive 沿庞恰特雷恩湖修的阶梯式防波堤（seawall），开车到了就能钓，是本地人下班钓鱼、抓蟹的地方。庞恰特雷恩湖是咸淡水湖，算法规上的"咸水区"，要买 Saltwater License。东边 Seabrook 桥（Industrial Canal 入湖口）水流急，斑点海鳟和红鼓更多。
+species:
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 春秋最好，傍晚到夜里在灯下和 Seabrook 桥附近；全长 13–20 英寸、每人 15 条（最多 2 条超过 20 英寸）。
+  - id: red-drum
+    activities: [ shore ]
+    note: 全长 18–27 英寸、每人 4 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 冬春贴着防波堤和桥墩，用小钩挂活虾或藤壶。
+  - id: black-drum
+    activities: [ shore ]
+    note: 全长 16–27 英寸、每人 5 条（最多 1 条超过 27 英寸）。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季底钓很多，不限尺寸数量。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: 当地叫 white trout，秋冬成群，不限尺寸数量。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: 每人 10 条，10/15–11/30 禁止持有。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 防波堤台阶上用蟹网或蟹线，夏秋最多；居民只用蟹网、蟹线可以只买 $5 Hook and Line License。每人每日 12 打，抱卵母蟹要放回。
+  - id: penaeid-shrimp
+    activities: [ tidepool, shore ]
+    note: 可以用抛网（半径 ≤8.5 英尺）撒虾作饵；这一段湖岸 1.25 英里内全年禁止拖网。
+best_time: 春季（3–5 月）和秋季（9–11 月）海鳟最好；夏季清晨、傍晚，避开中午高温；冬季冷锋过后湖水变清时羊头鲷多。南风大时湖面浪大、水浑。
+access: Lakeshore Drive 沿线（West End 到 Seabrook 之间）路边停车，防波堤台阶直接下到水边。
+mpa:
+  status: none
+  note: 不在保护区，按州普通规定。
+hazards:
+  - 防波堤台阶长满青苔，湿滑，带孩子注意。
+  - 大雨后城市排水口附近水质差，不要在排水口旁游泳或取水；州卫生局对部分内陆水域有鱼类食用建议，详见 LDEQ 食用建议页。
+tips:
+  - 晚上带灯照水面，饵鱼聚到灯下时海鳟跟着来。
+  - 庞恰特雷恩湖在铁路桥和 I-10 之间、以及南岸 1.25 英里以内全年禁止拖虾，抓虾只能用抛网、抄网。
+sources:
+  - title: eRegulations 路易斯安那：General Information（咸水线定义，庞恰特雷恩湖属咸水区）
+    url: https://www.eregulations.com/louisiana/fishing/general-information
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+  - title: eRegulations 路易斯安那：Shrimping（庞恰特雷恩湖禁拖范围）
+    url: https://www.eregulations.com/louisiana/fishing/shrimping
+  - title: eRegulations 路易斯安那：Crabbing
+    url: https://www.eregulations.com/louisiana/fishing/crabbing
+  - title: NOAA 潮汐站 8761927 New Canal Station
+    url: https://tidesandcurrents.noaa.gov/stationhome.html?id=8761927
+verified: 2026-12-19
+tide_station: { id: "8761927", name: "New Canal USCG station, Lake Pontchartrain", distance_km: 5.9 }

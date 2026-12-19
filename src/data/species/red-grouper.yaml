@@ -39,6 +39,8 @@ habitat: |
 distribution:
   nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
 how_to:
   methods: |
     底钓：在硬底、岩脊上方下锚或漂流，用卡罗来纳钓组或高低钩挂活的 pinfish、沙丁鱼、grunt，或冻的鱿鱼、沙丁鱼、切块鱼肉；红石斑比灰石斑更容易吃冻饵。
@@ -114,6 +116,42 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
       - title: FWC State Reef Fish Survey
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+    verified: 2026-12-19
+  al:
+    status: open
+    status_note: 全年可钓。联邦 Amendment 62（2026-10-02 生效）取消了 20 英寻以外浅水石斑 2/1–3/31 的休闲关闭期，红石斑现在没有季节限制。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。
+    min_size: ≥20 英寸（约 51 cm）总长（州、联邦一样）。
+    bag_limit: 每人每日 2 条，算在石斑合计 4 条里（其中 gag 也不超过 2 条）；在联邦水域，出租船的船长和船员不能留石斑。
+    methods: 用天然饵钓礁鱼要用非偏口、非不锈钢圆钩；联邦水域要带下沉放流器。
+    other:
+      - 亚拉巴马近岸红石斑不多，多在 Orange Beach 和 Dauphin 岛以南较深的礁区、平台和更东边的佛罗里达海域。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: NOAA Fishery Bulletin：Final Rule to Increase Gulf of America Red Grouper Catch Limits（Amendment 62，2026-10-02 生效）
+        url: https://www.fisheries.noaa.gov/bulletin/final-rule-increase-gulf-america-red-grouper-catch-limits-and-modify-management
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼联邦尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.37
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有还要免费的 MS-ROLP（每年领，持终身执照的也要；出租船船长的 ROLP 涵盖付费乘客）。
+    min_size: ≥20 英寸总长（州和联邦相同）。
+    bag_limit: 州规定算在石斑合计每人每日 4 条以内；联邦水域每人每日最多 2 条红石斑（也在 4 条以内）。在联邦水域，出租船的船长和船员不能留。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    other:
+      - 全年开放。
+      - 联邦 Amendment 62（2026-10-02 生效）取消了 20 英寻以外 2/1–3/31 的浅水石斑休闲关闭。
+    sources:
+      - title: NOAA 公告：Amendment 62 红石斑配额和管理调整（2026-10-02 生效）
+        url: https://www.fisheries.noaa.gov/bulletin/final-rule-increase-gulf-america-red-grouper-catch-limits-and-modify-management
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Reef Fish）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.38
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/576163294/medium.jpg

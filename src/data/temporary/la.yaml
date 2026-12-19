@@ -1,0 +1,77 @@
+# 路易斯安那临时法规变更（紧急规定的季节关闭、冬季清理废弃蟹笼）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: la
+rules:
+  - id: la-2026-fall-inshore-shrimp-closure
+    title: 2026 秋季内陆拖虾季 12/21 关闭（1 区部分水域除外）
+    species: [ penaeid-shrimp ]
+    effect: restricted
+    from: 2026-12-21
+    zones: [ zone-1, zone-2, zone-3 ]
+    area: 全州内陆水域（inside waters，shrimp line 以内）：1 区（密西西比州界到 South Pass 东岸）、2 区（South Pass 到 Freshwater Bayou 运河西岸）、3 区（Freshwater Bayou 到得州界）都在 2026-12-21（周一）18:00 关闭。1 区例外、继续开放的水域：Chef Menteur 和 Rigolets 水道、博恩湖（Lake Borgne）、密西西比湾（Mississippi Sound）、MRGO 航道、奥尔良区内 Intracoastal 航道（East Closure Sector Gate 到 Inner Harbor Navigation Canal 交汇处），以及 R.S. 56:495.1 双网线（double-rig line）以内的 Breton 湾和 Chandeleur 湾开阔水域。
+    note: LDWF 抽样发现这些水域白虾平均个头小于法定持有标准（每磅 100 只），为保护小虾提前关闭。关闭后这些水域不能用拖网（包括休闲拖网）捕虾，也不能用拖网顺带捕蟹；抛网、抄网、饵网、诱虾笼仍可以用，但合计每船或每车每天最多 50 磅（开季时是 100 磅）。外侧州水域（shrimp line 到离岸 3 海里）这次没有关闭。重开时间要等 2027 年春季内陆季的紧急规定（一般 5 月），LDWF 开关季至少提前 72 小时公告。
+    sources:
+      - title: 路易斯安那州公报紧急规定 2701#001：2026 秋季内陆拖虾季关闭
+        url: https://www.doa.la.gov/media/2nmj0kfi/2701emr001.docx
+      - title: 路易斯安那行政规则办公室 Emergency Rules 列表（生效日 2026-12-21）
+        url: https://www.doa.la.gov/doa/osr/emergency-rules/
+      - title: eRegulations 路易斯安那：Shrimping（关闭期间抛网等限量 50 磅）
+        url: https://www.eregulations.com/louisiana/fishing/shrimping
+    verified: 2026-12-19
+
+  - id: la-2027-crab-trap-cleanup-vermilion-terrebonne
+    title: 2027 年 2/1–2/14 Vermilion 湾西侧和 Terrebonne 西部禁放蟹笼（清理废弃笼）
+    species: [ blue-crab ]
+    effect: restricted
+    from: 2027-02-01
+    to: 2027-02-14
+    zones: [ zone-2 ]
+    area: 两片水域：① Iberia 和 Vermilion 区：Acadiana 航道与 Intracoastal 航道交汇处向西到 Freshwater Bayou 运河，南到 Vermilion 湾西岸和南岸（含 Redfish Point、Hell Hole、Southwest Point）、Marsh Island 旁的 Southwest Pass，东以 Acadiana 航道红色浮标线为界——大致是 Vermilion 湾里 Acadiana 航道以西的部分（在 Cypremort Point 附近放笼前对照原文边界）；② Terrebonne 区：Bayou Dularge 以西到 Four League Bay 东岸，北到 Bayou de Cade、Lost Lake 一带，南到内外侧捕虾线（inside-outside shrimp line），东到 Bayou Grand Caillou（Cocodrie 在范围以东）。精确边界看州公报原文的坐标。
+    note: 委员会按 LAC 76:VII.367 每年冬末临时关闭几片水域，让 LDWF 和志愿者清理废弃蟹笼。2027-02-01 00:00 到 02-14 23:59 禁止在范围内使用蟹笼，期间留在里面的蟹笼一律当废弃物处理、可以被清走，要在 1 月底前收回。用蟹网、落网、手线抓蟹不受影响。
+    sources:
+      - title: 路易斯安那州公报 2026 年 11 月（规则 2611#008：Derelict Crab Trap Removal Program，LAC 76:VII.367）
+        url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+    verified: 2026-12-19
+
+  - id: la-2027-crab-trap-cleanup-port-sulphur
+    title: 2027 年 2/10–2/23 Plaquemines 西岸 Port Sulphur 一带禁放蟹笼（清理废弃笼）
+    species: [ blue-crab ]
+    effect: restricted
+    from: 2027-02-10
+    to: 2027-02-23
+    zones: [ zone-2 ]
+    area: Plaquemines 区密西西比河西岸：Port Sulphur（23 号公路、区政府办公处以南约 0.15 英里）沿 Freeport Sulphur 运河北岸往西南，西以西经 89°46′ 为界，南到内外侧捕虾线，东以西经 89°35′14″ 为界、北回到 23 号公路。精确边界看州公报原文的坐标。
+    note: LAC 76:VII.367 冬季清理废弃蟹笼。2027-02-10 00:00 到 02-23 23:59 禁止在范围内使用蟹笼，留在里面的蟹笼当废弃物处理。用蟹网、落网、手线抓蟹不受影响。
+    sources:
+      - title: 路易斯安那州公报 2026 年 11 月（规则 2611#008：Derelict Crab Trap Removal Program，LAC 76:VII.367）
+        url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+    verified: 2026-12-19
+
+  - id: la-2027-crab-trap-cleanup-west-cove
+    title: 2027 年 2/15–2/28 Calcasieu 湖 West Cove 禁放蟹笼（清理废弃笼）
+    species: [ blue-crab ]
+    effect: restricted
+    from: 2027-02-15
+    to: 2027-02-28
+    zones: [ zone-3 ]
+    locations: [ la/calcasieu-lake ]
+    area: 卡梅伦区 Calcasieu 湖西南部的 West Cove：从 27 号公路与 West Cove Canal 交汇处起，沿 West Cove 西岸、南岸到 Calcasieu Pass West Fork，再到 Calcasieu 湖航道（Ship Channel）一带。湖的东岸和北部不在范围内。精确边界看州公报原文的坐标。
+    note: LAC 76:VII.367 冬季清理废弃蟹笼。2027-02-15 00:00 到 02-28 23:59 禁止在范围内使用蟹笼，留在里面的蟹笼当废弃物处理。用蟹网、落网、手线抓蟹不受影响。
+    sources:
+      - title: 路易斯安那州公报 2026 年 11 月（规则 2611#008：Derelict Crab Trap Removal Program，LAC 76:VII.367）
+        url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+    verified: 2026-12-19
+
+  - id: la-2027-crab-trap-cleanup-river-aux-chenes
+    title: 2027 年 2/15–2/28 St. Bernard 和 Plaquemines 的 River aux Chenes 一带禁放蟹笼（清理废弃笼）
+    species: [ blue-crab ]
+    effect: restricted
+    from: 2027-02-15
+    to: 2027-02-28
+    zones: [ zone-1 ]
+    area: St. Bernard 和 Plaquemines 区交界的沼泽水域：Bayou Terre aux Boeufs、Bayou Gentilly 以西，经 Petit Lake、Alligator Pass、Grand Lake、Orange Bayou 到 River aux Chenes 和 Bay of River aux Chenes，东到 Lake Campo Pass 一带（Hopedale、Shell Beach 在范围以北）。精确边界看州公报原文的坐标。
+    note: LAC 76:VII.367 冬季清理废弃蟹笼。2027-02-15 00:00 到 02-28 23:59 禁止在范围内使用蟹笼，留在里面的蟹笼当废弃物处理。用蟹网、落网、手线抓蟹不受影响。
+    sources:
+      - title: 路易斯安那州公报 2026 年 11 月（规则 2611#008：Derelict Crab Trap Removal Program，LAC 76:VII.367）
+        url: https://www.doa.la.gov/media/drnoxy11/2611.docx
+    verified: 2026-12-19

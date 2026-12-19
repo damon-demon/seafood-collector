@@ -43,6 +43,8 @@ distribution:
   nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: 底钓：两钩高低钩配小钩，挂一小段沙蚕（bloodworm）、虾肉、鱿鱼条或人工饵条（Fishbites 一类），沉底后轻轻拖动。码头、桥边、牡蛎礁和航道边最多。要做活饵的话放进充氧的活饵桶，用来钓条纹鲈、海鳟、红鼓、军曹鱼。
   gear: 6–7 英尺轻型竿、6–10 磅线、½–2 盎司铅坠、#6–#4 小钩（钩子一大就钓不到）。
@@ -137,6 +139,31 @@ regulations:
     sources:
       - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
         url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有 spot 的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有数量限制。
+    other:
+      - 当地常拿小 spot 做活饵钓斑点海鳟、比目鱼和军曹鱼。用网捕要守手抛网规定。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: ADCNR：Cast Net Regulations（2018-06）
+        url: https://www.outdooralabama.com/regulations-and-enforcement/cast-net-regulations
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 得州不设尺寸限制。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，多用来当饵（撒网、手拉网抓的只能当饵）。
+    other:
+      - TPWD：除手册列出的鱼以外，游钓鱼和非游钓鱼没有数量、持有量和尺寸限制。
+    sources:
+      - title: TPWD 海水鱼限额总表（2026–27）
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/21705644/medium.jpg

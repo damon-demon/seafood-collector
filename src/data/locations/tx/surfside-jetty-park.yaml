@@ -1,0 +1,81 @@
+state: tx
+region: freeport-matagorda
+zone: state
+name_zh: Surfside 防波堤公园（Freeport 航道口）
+name_en: Surfside Jetty Park (Freeport Harbor Channel)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 28.938026
+  lng: -95.295617
+summary: Brazoria 县 Freeport 航道口北侧的郡立日间公园，有一条铺了路面、约 0.6 英里长的防波堤，可以推车走到外段，一边是 Freeport 大船航道，一边是 Surfside 海滩。航道对面的 Quintana Beach 郡立公园有灯光木码头和西防波堤。航道边、防波堤上全年钓红鼓、斑点海鳟、羊头鲷和黑鼓，夏季钓西班牙马鲛、杰克鱼和鲨鱼。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 航道边和防波堤尖端，秋季大红鼓多；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 夏季清晨和夜里；15–20 英寸、每日 3 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴着石块钓；≥15 英寸、每日 5 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春；14–30 英寸。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季航道边；11/1–12/14 禁留。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: 不限数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 不限数量。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季水清时防波堤外段；≥14 英寸、每日 15 条。
+  - id: crevalle-jack
+    activities:
+      - shore
+    note: 夏秋在航道口追饵鱼群。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季很多；≥14 英寸。
+  - id: atlantic-sharpnose-shark
+    activities:
+      - shore
+    note: 夏季；≥24 英寸、每日 1 条鲨鱼、必须用圆钩。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 航道边用手线或抄网；≥5 英寸。
+best_time: 4–11 月；潮水流动时最好。夏季清晨风小水清时外段能钓到西班牙马鲛和海鳟，秋季（9–11 月）红鼓和比目鱼。冬春钓羊头鲷和黑鼓。
+access: 地址 101 Parkview Road, Surfside, TX 77541（从 TX-332 过桥到 Surfside Beach）。公园日间开放早 8 点到天黑，有铺装停车场和洗手间；县网站说防波堤和航道边日夜都有人钓，夜里去先确认停车和开放规定。Surfside 村在 Thunder Road 边、海岸警卫队站旁边有免费的公共船坡。航道对面的 Quintana Beach 郡立公园（地址 Quintana）有灯光木码头和西防波堤，阵亡将士纪念日到劳动节收停车费。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 防波堤外段石块湿滑，风浪大时浪会打上堤面。
+  - Freeport 航道有大型油轮和货船，引起的涌浪很大；航道口水流急，不要下水游泳。
+tips:
+  - 17 岁及以上要得州钓鱼执照和海水附加证（郡立公园不像州立公园那样免执照）；TPWD 网站可以查附近的执照代售点。
+  - 防波堤和码头上不准把鱼切片或去头去尾，回到岸上再处理。
+sources:
+  - title: Brazoria County：Surfside Jetty Park
+    url: https://www.brazoriacountytx.gov/parks/surfside_jetty.php
+  - title: Brazoria County：Quintana Beach County Park
+    url: https://www.brazoriacountytx.gov/departments/parks/quintana_beach_county_park/index.php
+  - title: TPWD 海水鱼限额（2026–27）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+verified: 2026-12-19
+tide_station: { id: "8772471", name: Freeport Harbor, distance_km: 0.3 }

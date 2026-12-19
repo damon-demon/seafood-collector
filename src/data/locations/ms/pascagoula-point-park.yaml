@@ -1,0 +1,73 @@
+state: ms
+region: pascagoula
+zone: north-of-icw
+name_zh: Pascagoula Point Park（船坡和钓鱼码头）
+name_en: Point Park ("The Point"), Pascagoula
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 30.3449
+  lng: -88.5619
+summary: Pascagoula 海滨大道西头、靠近 Pascagoula 河口的 Point Park，有 4 条船坡、2 座钓鱼码头、厕所和约 100 个车加拖车停车位，是 Jackson 县自己开船出 Mississippi Sound、去 Horn 岛和 Petit Bois 岛最方便的下水点之一。码头上钓斑点海鳟、红鼓、羊头鲷和 white trout；开船出去在河口、障壁岛一带钓红鼓、斑点海鳟、西班牙马鲛和军曹鱼。
+species:
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 春秋；≥15 英寸、15 条。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: ≥18 英寸、3 条，超过 30 英寸最多 1 条。
+  - id: sheepshead
+    activities:
+      - shore
+      - boat
+    note: 冬春；≥14 英寸、15 条。
+  - id: sand-seatrout
+    activities:
+      - shore
+    note: white trout；不限。
+  - id: southern-flounder
+    activities:
+      - shore
+      - boat
+    note: 秋季；≥12 英寸、10 条。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: 4–10 月；≥12 英寸叉长、15 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春季；≥36 英寸叉长、州水域每人 2 条，要 MS-ROLP。
+  - id: tripletail
+    activities:
+      - boat
+    note: 夏季找浮标和漂浮物；≥18 英寸、3 条。
+best_time: 3–11 月；春秋最好，夏季早出早回避开午后雷暴。
+access: 坐标在 Point Park。地址 500 Beach Blvd, Pascagoula（海滨大道西头），有厕所、野餐区和船坡停车位。附近还有 River Park（4100 Clark St，650 英尺钓鱼码头和船坡）和 Jackson 县的 Bayou Casotte 船坡与钓鱼码头（5303 Ladner Ave）。
+mpa:
+  status: nearby
+  note: 公园不在保护区。Horn、Petit Bois 岛外 1 英里内是海湾群岛国家海岸水域，钓鱼按州规定、禁止商业捕鱼；上岛要遵守国家公园规定。
+  url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+hazards:
+  - Pascagoula 河口有大船（造船厂、港口）进出，开船要让航道、注意尾浪。
+  - 去障壁岛要过开阔水面，南风和冷锋时浪大。
+tips:
+  - 自己开船留军曹鱼、礁鱼要每人的 MS-ROLP。
+  - Petit Bois、Horn 岛 1 英里内禁止拖网捕虾。
+sources:
+  - title: Pascagoula 市：Fishing & Boating（Point Park、River Park、Bayou Casotte）
+    url: https://www.cityofpascagoula.com/196/Fishing-Boating
+  - title: Pascagoula 市：City Parks（Point Park）
+    url: https://www.cityofpascagoula.com/195/City-Parks
+  - title: 国家公园管理局：Fishing in Mississippi
+    url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+  - title: 密西西比 DMR：Recreational Size and Possession Limits
+    url: https://dmr.ms.gov/recreational-catch-limits/
+verified: 2026-12-19
+tide_station: { id: "8741533", name: Pascagoula NOAA Lab, distance_km: 2.5 }

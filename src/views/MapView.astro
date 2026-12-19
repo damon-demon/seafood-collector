@@ -28,10 +28,12 @@ const spUrl = (s: (typeof species)[number]) => href(`${!isUs && inState(s.data, 
 const names = Object.fromEntries(usedSpecies.map((s) => [s.id, { zh: s.data.name_zh, url: spUrl(s) }]));
 const mpa = states.filter((s) => s.mpa).map((s) => ({ url: href(`data/${s.mpa!.file}`), source: s.mpa!.source, page: s.mpa!.url, state: s.name_zh }));
 const noMpa = states.filter((s) => !s.mpa).map((s) => s.name_zh);
-const payload = { spots, names, acts: ACTIVITY_LABEL, mpa, mpaDefault: !isUs };
+// 来源名去重（"NOAA / FWC" 拆开算）；州多时只写概括
+const srcList = [...new Set(mpa.flatMap((m) => m.source.split(/\s*\/\s*/)))];
+const sources = srcList.length > 6 ? '各州渔业部门和 NOAA' : srcList.join('、');
+const payload = { spots, names, acts: ACTIVITY_LABEL, mpa, mpaDefault: !isUs, mpaSource: sources };
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');
 const where = isUs ? states.map((s) => s.name_zh).join('、') : states[0].name_zh;
-const sources = [...new Set(mpa.map((m) => m.source))].join('、');
 ---
 
 

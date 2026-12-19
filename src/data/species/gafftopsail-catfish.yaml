@@ -1,0 +1,113 @@
+name_zh: 帆鳍海鲶
+name_en: Gafftopsail Catfish
+scientific: Bagre marinus
+aliases: [ 长须海鲶, 海鲶鱼, gafftop, gafftopsail, sail cat, gafftop catfish ]
+category: fish
+fish_group: nearshore
+edibility: 3
+edibility_note: 和硬头海鲶不同，帆鳍海鲶在墨西哥湾沿岸常被留来吃：肉白、紧实、刺少，去皮、切掉暗红肉后味道清淡。全身有厚黏液，处理麻烦；背鳍和胸鳍的硬棘有毒，处理要小心。
+activities: [ shore, boat ]
+summary: 夏季在墨西哥湾和大西洋南部的海滩、码头、湾口很常见的大个海鲶，背鳍和胸鳍上拖着长长的"帆"丝，嘴角一对扁带状长须；力气大、好钓，肉也能吃，但鳍棘有毒，抓的时候一定要避开。
+identification: |
+  身体前部粗圆、后部侧扁，头部扁平有硬骨板，没有鳞片，全身黏滑。背部蓝灰到深灰褐，体侧和腹部银白。
+  背鳍和两侧胸鳍各有一根粗硬的锯齿状硬棘，硬棘末端延长成一条长长的软丝（像船帆的帆角，名字由此而来）。
+  嘴边只有 4 根须：上颚两侧一对又长又扁、像带子的长须（常长过胸鳍），下巴一对短须。尾鳍深叉形。
+  常见 1–5 磅（约 0.5–2.3 kg），大的可到 8–10 磅以上。夏季雄鱼会把受精卵含在嘴里孵化，这时钓上的雄鱼嘴里可能有一团卵或小鱼。
+lookalikes:
+  - name: 硬头海鲶（Hardhead Catfish）
+    scientific: Ariopsis felis
+    note: 最容易混的近亲，常在同一个码头一起上钩。硬头海鲶嘴边有 6 根细圆的须（下巴 4 根），鳍棘上没有长丝，个头小（多不到 1 磅）；黏液多、肉少，一般不留来吃。两种的背鳍、胸鳍硬棘都有毒，处理方法一样小心。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/301266724/medium.jpg
+      credit: (c) Austin D West, some rights reserved (CC BY-NC), uploaded by Austin D West
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/301266724
+habitat: |
+  西大西洋温暖水域：北卡罗来纳以南的大西洋沿岸（再往北偶见）、整个墨西哥湾，向南到加勒比海和南美洲。
+  喜欢浑浊、温暖的近岸水：海湾、河口、潮汐通道、海滩冲浪带和码头附近，能耐较低盐度。春季水温回升后进入近岸和海湾，夏季最多，冬季退到较深、较暖的近海。常成群在中上层追食小鱼、虾和蟹。
+distribution:
+  al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ east, delta, central, atchafalaya, southwest ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+how_to:
+  methods: |
+    底钓或半底钓：用切块鲻鱼、油鲱、虾或活小鱼，在码头、海滩冲浪带、湾口和潮汐通道钓；它常在中层吃饵，饵不一定要贴底。
+    也会咬假饵：钓鲭鱼、红鼓时用的 jig、勺子、软饵经常意外钓上帆鳍海鲶。
+  gear: 中型竿、15–20 磅线、2/0–5/0 钩（圆钩更容易钩在嘴角、便于摘钩）；准备长嘴钳或摘钩器、鱼夹和厚手套。
+  best_time: 墨西哥湾北部一般 5 月–9 月最多，暖季的清晨、傍晚和浑水天常常咬口不断；冬季很少在岸边钓到。
+  tips: 钓上后用鱼夹夹住下颚，或用毛巾隔着从头后方压住，手始终避开背鳍和两侧胸鳍的硬棘。放生时尽量不离开水、用钳子摘钩；不要把钓到的海鲶扔在码头或沙滩上——死鱼的硬棘一样有毒，别人赤脚踩到会受伤。
+eating:
+  taste: 肉白、紧实、刺少，味道清淡，有一点类似淡水鲶鱼但更干净。
+  prep: 先用钳子剪掉三根硬棘再处理。全身黏液很厚，可以用粗盐或纸巾搓掉。剥皮（像处理淡水鲶鱼一样从头后切口，用钳子把皮往尾部扯），去掉腹部和侧线的暗红色肉，只取白肉。尽快冰镇，当天吃最好。
+  recipes: [ 卡津炸鲶鱼条（fried catfish）, 红烧鲶鱼块, 酸菜鱼, 豆瓣鱼, 鲶鱼炖豆腐 ]
+safety:
+  level: caution
+  notes:
+    - 背鳍和两侧胸鳍的硬棘有毒：硬棘带锯齿，刺入后外皮和黏液里的毒素会引起剧痛、红肿，有时持续数小时；硬棘断在伤口里还容易感染。帆鳍海鲶和硬头海鲶都一样，鱼死后硬棘仍然有毒。
+    - 被刺后：先离开水，把能看到的碎棘取出，用清水冲洗；把伤处泡在尽量热、但不会烫伤的热水里（约 110–113°F / 43–45°C，先用没受伤的手试温），常能明显止痛；之后消毒包扎。伤口持续红肿、发热、流脓，或硬棘断在里面，要尽快就医。
+    - 海水伤口有感染创伤弧菌（Vibrio vulnificus）的风险，夏季更常见；有肝病、糖尿病、免疫力低下的人被刺后要特别留意并及早就医。
+    - 黏液很滑，摘钩时用钳子和鱼夹，戴厚手套，别让鱼在甲板上乱甩时伸手去抓。
+regulations:
+  al:
+    status: open
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。
+    min_size: ADCNR 2026 限额表里没有海鲶的尺寸限制。
+    bag_limit: ADCNR 2026 限额表里没有数量限制。
+    other:
+      - 帆鳍海鲶和硬头海鲶（hardhead catfish）在码头、海湾里都很常见，背鳍和胸鳍的硬棘有毒，摘钩时用钳子或踩住鱼身，别用手抓。
+    sources:
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+    verified: 2026-12-19
+  ms:
+    status: open
+    license: US-90 以南要密西西比海水执照（16 岁以下免；US-90 与 I-10 之间淡水或海水执照都可以）。
+    min_size: 不限尺寸（州法规 Rule 7.1 和 DMR 限额表都没有列 gafftopsail catfish）。
+    bag_limit: 不限数量。
+    other:
+      - 全年开放。
+      - 背鳍和胸鳍的硬棘有毒、会刺伤，摘钩用钳子。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 密西西比 DMR Title 22 Part 3（Rule 7.1，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: open
+    status_note: 路易斯安那法规手册的海水鱼限额表没有列出帆鳍鲇（gafftopsail catfish）：不限尺寸，也没有日限额。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30）；17 岁及以下免，6 月第一个完整周的周末免费钓鱼。
+    min_size: 不限。
+    bag_limit: 州法规没有列出日限额。
+    methods: 钓竿、手线。
+    other:
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃除外）。
+      - 背鳍和胸鳍的硬刺有毒，被扎很痛，摘钩用钳子。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（"未列出的鱼没有尺寸限制"，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: eRegulations 路易斯安那：Saltwater Fishing（合法钓法）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-fishing
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 14 英寸（约 36 cm）。
+    bag_limit: 不限数量。
+    methods: 非游钓鱼，竿钓之外也可以用鱼枪、鱼叉（gig）等合法渔具；撒网、手拉网抓的只能当饵。
+    other:
+      - 背鳍和胸鳍硬棘有毒，去钩用钳子。
+      - DSHS 食用建议：整个 Galveston 湾（含 Chocolate、East、Trinity、West 湾）的所有鲶鱼，成年人每月最多 1 餐，孕妇、哺乳期和可能怀孕的女性及儿童不要吃；Sabine Lake 的 gafftopsail 成年人每月最多 3 餐，儿童和孕龄女性每月最多 1 份 4 盎司。
+    sources:
+      - title: TPWD 海水鲶鱼限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/catfish-bag-length-limits-saltwater
+      - title: TPWD/DSHS 鱼类食用建议和禁令
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/fish-consumption-bans-and-advisories
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/15194428/medium.jpeg
+  credit: (c) Zach Hawn, some rights reserved (CC BY-NC-SA), uploaded by Zach Hawn
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/15194428

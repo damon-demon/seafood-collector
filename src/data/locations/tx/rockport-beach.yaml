@@ -1,0 +1,61 @@
+state: tx
+region: middle-coast
+zone: state
+name_zh: Rockport Beach 公园
+name_en: Rockport Beach Park
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 28.02838
+  lng: -97.04264
+summary: Rockport 市中心旁、Aransas 湾边的海湾沙滩公园，由 Aransas 县航运区（ACND）管理，水浅浪小，是得州第一个"Blue Wave"认证海滩。公园有一座 800 英尺长的钓鱼码头，适合带家人一边玩水一边钓红鼓、斑点海鳟、黑鼓和羊头鲷；西侧是鸟类保护区。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 码头尾端和沙滩两侧的草滩；20–28 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 清晨和夜里；15–20 英寸、每日 3 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 码头桩柱边；14–30 英寸。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头桩柱；≥15 英寸。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 秋季；11/1–12/14 禁留。
+  - id: gafftopsail-catfish
+    activities:
+      - shore
+    note: 夏季；≥14 英寸。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上用手线；≥5 英寸。这一段 Aransas 湾岸边水域不准放一般蟹笼（只能在码头上系最多 3 个）。
+best_time: 春秋最好；夏季游客多，钓鱼宜早晚。
+access: 在 Rockport 市中心旁，夹在 Little Bay 和 Aransas 湾之间。开车进公园按车收停车费（日票或年票；步行或骑车进入免费）；有 65 个带烧烤架的野餐位、洗手间和游乐场。禁止带狗进海滩（入口外有一小块可牵狗的区域），禁止明火和烟花，不准过夜露营。ACND 电话 361-729-6661。
+mpa:
+  status: none
+  note: 不在海洋保护区内。公园西侧是鸟类保护区，不要进入标示的鸟区。
+hazards:
+  - 夏季游泳的人多，码头附近抛竿注意游客。
+  - 夏季中午很热，湾边没有太多遮阴。
+tips:
+  - 这里不是州立公园：17 岁及以上要钓鱼执照和海水附加证。
+  - 镇上的 Rockport–Fulton 港口有很多湾内钓鱼向导，可以请向导坐浅水船去 Aransas 湾、Copano 湾的草滩。
+sources:
+  - title: Rockport Beach（ACND）官网
+    url: https://www.rockportbeach-texas.com/
+  - title: Rockport Beach 常见问题（停车费、规定）
+    url: https://www.rockportbeach-texas.com/about
+  - title: TPWD 合法渔具（Aransas 县蟹笼限制）
+    url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/general-rules-regulations/legal-devices-for-fish
+verified: 2026-12-19
+tide_station: { id: "8774770", name: Rockport, distance_km: 0.8 }

@@ -39,6 +39,7 @@ habitat: |
   喜欢有结构、有水流的地方：红树林根、码头和桥墩、海堤、海口和堤坝的乱石、河口和淡水运河；夏季产卵期（大约 5–9 月）大批游到海口和海滩浅槽附近，秋冬天冷时退回河道、运河和温排水口等较暖的水里。
 distribution:
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend ]
+  tx: [ coastal-bend, lower-coast ]
 how_to:
   methods: |
     活饵：用活的小鱼（白饵 whitebait、pilchard、pinfish、mullet）或活虾，挂在 1/0–4/0 圆钩上放流（free-line）到红树林边、桥墩阴影边或海口的水流里。
@@ -114,6 +115,20 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
       - title: FWC Recreational Saltwater Fishing Licenses & Permits
         url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    min_size: 24–28 英寸（约 61–71 cm）总长，只能留这个区间内的。
+    bag_limit: 每人每日 1 条；持有量为每日限额的 2 倍。
+    methods: 游钓鱼（game fish），只能用竿和线钓，不准用鱼枪、鱼叉、网。
+    other:
+      - 锯盖鱼怕冷。沿海水温预计低于 40°F（约 4.4°C）时，TPWD 可以临时关闭一批鱼类避寒的深水点禁止钓鱼，名单和关闭通知见 TPWD 寒潮关闭页面。
+    sources:
+      - title: TPWD 锯盖鱼限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/snook-bag-length-limits
+      - title: TPWD 寒潮期间可能关闭的海水钓点
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/saltwater-freeze-events
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/101681567/medium.jpg

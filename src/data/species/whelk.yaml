@@ -43,6 +43,7 @@ distribution:
   ny: [ south-shore, north-shore, east-end ]
   de: [ lower-bay, ocean-inland-bays ]
   nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     徒手捡：退大潮时在海湾的沙泥滩、潮沟边找半埋在沙里的螺（沙面上一道拖痕的尽头常有一只），或者在浅水里涉水、浮潜捡。
@@ -151,6 +152,18 @@ regulations:
         url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
       - title: NC 渔业规则 15A NCAC 03K .0105（休闲贝类限额）
         url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+    verified: 2026-12-19
+  tx:
+    status: open
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在州立公园内从岸边或码头钓鱼免执照。
+    bag_limit: 活螺（单壳螺）每人每日合计最多 15 个，其中闪电峨螺（lightning whelk）、梨峨螺（pear whelk）、马螺（horse conch）、佛州斗士凤螺、带纹郁金香螺和佛州岩螺各最多 2 个。
+    methods: 徒手。
+    other:
+      - South Padre 岛：每年 11/1–4/30，从 Brazos Santiago Pass 北防波堤东端到 South Padre 镇 West Marisol 路西端、湾侧和通道一侧离平均高潮线 1,000 码内，禁止拿或杀死任何带壳软体动物、寄居蟹、海星和海胆。
+      - 这个数量限制针对活螺。
+    sources:
+      - title: TPWD 其他水生生物（螺、蛤）规定
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/shellfish-regulations/other-aquatic-life-fresh-saltwaters
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/126787091/medium.jpg

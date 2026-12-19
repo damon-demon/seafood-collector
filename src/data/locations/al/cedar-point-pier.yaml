@@ -1,0 +1,52 @@
+state: al
+region: dauphin-island
+zone: inside-waters
+name_zh: Cedar Point 钓鱼码头（Mobile 县公园）
+name_en: Cedar Point Pier (Mobile County Parks)
+kind: pier
+activities: [ shore ]
+coords: { lat: 30.3110, lng: -88.1380 }
+summary: Dauphin Island Parkway（AL-193）通往 Dauphin 岛的桥北头、Mississippi Sound 和 Mobile 湾交汇处的县立钓鱼码头，长 880 多英尺，24 小时开放、免费。Mobile 县说这里亚拉巴马居民钓鱼不用买海水执照。全年钓斑点海鳟、红鼓、羊头鲷、比目鱼、white trout 和黄鱼。
+species:
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 春秋最好，夜里在灯下也有；15–22 英寸、每人 6 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 16–26 英寸、每人 3 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 冬末春初贴码头桩钓；≥12 英寸叉长、每人 8 条。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: ≥14 英寸、每人 5 条；11 月禁捕。
+  - id: sand-seatrout
+    activities: [ shore ]
+    note: white trout，夏秋成群，不限。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季常见，不限。
+  - id: black-drum
+    activities: [ shore ]
+    note: 冬春，用虾、蟹块贴底钓，不限。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 很常见；鳍棘有毒。
+best_time: 春季（3–5 月）和秋季（9–11 月）斑点海鳟、红鼓最好；冬末春初钓羊头鲷。
+access: 18250 Dauphin Island Pkwy, Coden，24 小时开放（圣诞节关闭），免费，夜里有保安；铺装和碎石停车场共 80 多个车位，有洗手间和洗鱼台。码头不提供鱼饵渔具，附近有鱼饵店。公园电话 (251) 574-7275。路对面在建新的 Cedar Point 船坡。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 码头离水面有一段高度，大鱼要用码头网或长柄抄网。
+  - 夏季雷暴多，码头上没有避雷的地方，看到闪电就撤。
+tips:
+  - 码头规定：每人最多 2 根竿；不准用手抛网，不准抓蟹；不准带宠物（服务犬除外）、不准喝酒。
+  - 亚拉巴马居民免买执照但 16 岁以上要做免费海水钓客登记；非居民要买亚拉巴马海水执照。
+sources:
+  - title: Mobile 县公园：Cedar Point Pier
+    url: https://www.mobilecountyparks.com/cedar-point-pier/
+  - title: ADCNR：Saltwater Recreational Size & Creel Limits
+    url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8738043", name: "West Fowl River, Hwy 188 bridge", distance_km: 7.6 }

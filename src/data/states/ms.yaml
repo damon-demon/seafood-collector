@@ -1,0 +1,180 @@
+name_zh: 密西西比
+name_en: Mississippi
+coast: gulf
+order: 2
+timezone: America/Chicago
+agency:
+  name: 密西西比州海洋资源局（Mississippi Department of Marine Resources，MDMR）
+  url: https://dmr.ms.gov/
+license_summary: |
+  在 US-90 公路（海滨大道 Beach Blvd）以南的海水钓鱼要密西西比海水钓鱼执照（Saltwater Fishing License）；US-90 和 I-10 之间淡水或海水执照都可以，I-10 以北要淡水执照。16 岁以下免执照；65 岁以上的居民要买一次性的终身海水执照（Senior Lifetime Saltwater）；视障、截瘫、多肢截肢、被社会保障局认定完全残障或退伍军人事务部认定完全服役伤残的居民也免执照（钓鱼时要带年龄、居住和残障证明）。执照从购买之日起 1 年有效，在 MDWFP 网上执照系统、DMR Biloxi 执照办公室（1141 Bayview Ave）或代理点买。在码头和桥上钓鱼同样要执照。
+  · 价格（MDWFP，另加 $1–3 代理费和 $2.49–4.42 手续费）：居民海水执照 $10、65 岁以上终身海水执照 $5（DMR 列含费总价 $8.49）；非居民海水执照 1 年 $30、3 天 $15。路易斯安那居民要同时买非居民淡水执照和"LA 非居民海水执照"（$60）才能在密西西比海水钓鱼。
+  · 捕虾、抓蟹、采牡蛎的休闲执照由 DMR 另发：居民捕虾 $15、抓蟹 $5、牡蛎 $10；非居民捕虾 $40（路易斯安那居民 $125）、抓蟹 $5（路易斯安那居民 $125）；非居民不能采牡蛎。用蟹笼的 16–65 岁要休闲蟹笼执照。用手抛网捕虾、用蟹网和手线抓蟹是否还要这些执照，本站未能核实，问 DMR (228) 374-5000。
+  · 休闲离岸上岸许可（MS-ROLP）：在密西西比水域持有任何笛鲷（红鲷、灰笛鲷、vermilion snapper 等）、琥珀鱼、石斑、hind、灰鳞鲀和军曹鱼，船上每个要执照的钓友都要有这张免费许可，在 DMR 网站登记，按日历年发放、12/31 到期，持终身执照的人也要每年领；16 岁以下和残障免执照者不用。在沿海内航道（ICW）以北岸边钓灰笛鲷不用 ROLP。出租船船长的 ROLP 涵盖付费乘客。钓红鲷还要船上至少一人在 Tails n' Scales 取得行程授权号。
+  · 免费钓鱼日：DMR 以往公告是每年 6 月全国钓鱼划船周（National Fishing and Boating Week）的第一个周末和 7 月 4 日免执照钓海水鱼；本站未能核实 2027 年日期，到时看 DMR 公告。
+zones:
+  - id: north-of-icw
+    name_zh: 沿海内航道以北（大陆沿岸和各湾）
+    short_zh: ICW 以北
+    name_en: Mississippi waters north of the Gulf Intracoastal Waterway
+    range: 密西西比湾（Mississippi Sound）里沿海内航道（Gulf Intracoastal Waterway，ICW）以北的水域，包括 St. Louis 湾、Biloxi 湾和 Back Bay、Pascagoula 河口和大陆沿岸所有码头、桥和港口。DMR 的捕虾季按 ICW 以北、以南分开开关；鱼类尺寸和限额全州一样。
+  - id: south-of-icw
+    name_zh: 沿海内航道以南到州水域外界（障壁岛一带）
+    short_zh: ICW 以南
+    name_en: Mississippi waters south of the Intracoastal Waterway (barrier islands and nearshore Gulf)
+    range: ICW 以南的密西西比湾、Cat、Ship、Horn、Petit Bois 等障壁岛周围，以及岛外的州水域。礁鱼（红鲷、石斑、琥珀鱼、灰鳞鲀等）的州管理水域延伸到障壁岛外的 9 海里线（坐标见 DMR 红鲷页）。捕虾季：ICW 以南、Gulfport 航道（Gulfport Ship Channel）以东全年开放，以西每年 5/1 关闭（活饵虾除外）。
+  - id: federal-waters
+    name_zh: 墨西哥湾联邦水域
+    short_zh: 联邦水域
+    name_en: Federal waters of the Gulf (beyond state waters)
+    range: 州水域以外的墨西哥湾（礁鱼是 9 海里线以外），按 Gulf Council 和 NOAA Fisheries 规定（红鼓禁止持有，gag 石斑、大琥珀鰤、灰鳞鲀有季节）。在密西西比上岸的鱼还要守州规定：红鲷只在密西西比季节内才能在密西西比上岸，不论在哪里钓的。
+regions:
+  - id: hancock
+    name_zh: Hancock 县（Waveland、Bay St. Louis、St. Louis 湾）
+    description: 密西西比最西边的 Hancock 县：Waveland 和 Bay St. Louis 的沙滩、St. Louis 湾、Jourdan 河口，以及西边连着 Pearl 河口和路易斯安那的大片盐沼。CSX 铁路桥以北的 St. Louis 湾禁止商业捕鱼（三个沿海县的各湾都一样），湾里和桥边钓斑点海鳟、红鼓、比目鱼，也是捕虾、抓蟹的地方。牡蛎检查站在 Bayou Caddy（Lakeshore）。
+    zones: [ north-of-icw, south-of-icw ]
+    tide_station: { id: "8747437", name: "Bay Waveland Yacht Club", lat: 30.3263, lng: -89.3258 }
+  - id: harrison
+    name_zh: Harrison 县海滨（Pass Christian、Long Beach、Gulfport、西 Biloxi）
+    description: US-90 海滨大道旁连续二十多英里的人工沙滩，从 Pass Christian、Long Beach、Gulfport 一直到 Biloxi 西段，沿线有好几个公共码头和小港；Biloxi 的 Coliseum 码头（908 英尺）是 Harrison 县最长的海滨钓鱼码头。Gulfport 港是去 Ship 岛的渡轮码头，也有出租船。水浅、一天一次涨落，夏季码头上钓 white trout、大西洋黄鱼、羊头鲷和西班牙马鲛。
+    zones: [ north-of-icw, south-of-icw, federal-waters ]
+    tide_station: { id: "8745557", name: "Gulfport Harbor", lat: 30.36, lng: -89.0817 }
+  - id: biloxi-bay
+    name_zh: Biloxi 东端与 Ocean Springs（Biloxi 湾、Back Bay、Deer 岛）
+    description: Biloxi 半岛东端的 Point Cadet 和对岸的 Ocean Springs，中间是 Biloxi 湾，北边是 Back Bay。Point Cadet 码头是 Biloxi 最大的游艇港、出租船很多，旧 US-90 桥改成的 4,700 英尺钓鱼桥可以开车上去，是这一带最受欢迎的岸钓点之一；Ocean Springs 东边有海湾群岛国家海岸的 Davis Bayou 钓鱼码头。
+    zones: [ north-of-icw, south-of-icw, federal-waters ]
+    tide_station: { id: "8744117", name: "Biloxi", lat: 30.4117, lng: -88.9033 }
+  - id: pascagoula
+    name_zh: Pascagoula 与 Jackson 县东部（Gautier、Pascagoula、Moss Point）
+    description: 密西西比最东边的 Jackson 县：Pascagoula 河口、Bayou Casotte、Grand Bay 盐沼一直到阿拉巴马州界。Pascagoula 市海滨有 1,000 英尺的 Beach Boulevard 钓鱼码头，西头的 Point Park 有船坡和两个钓鱼码头，离 Horn、Petit Bois 岛较近。河口一带有造船厂和工业港，岸钓地点以市政码头为主。
+    zones: [ north-of-icw, south-of-icw, federal-waters ]
+    tide_station: { id: "8741196", name: "Pascagoula Point", lat: 30.34, lng: -88.5333 }
+  - id: barrier-islands
+    name_zh: 障壁岛与外海（Cat、Ship、Horn、Petit Bois）
+    description: 离岸 8–12 英里的一串障壁岛，Ship、Horn、Petit Bois 属海湾群岛国家海岸（Gulf Islands National Seashore，岛外 1 英里内是公园水域），Cat 岛不归国家公园管水域。岛的南侧是清一些的墨西哥湾水，夏秋沿岛冲浪钓红鼓、佛州鲳鲹、西班牙马鲛，岛外有 DMR 的人工鱼礁和"钻井平台变鱼礁"（Rigs to Reef），再往外 30–50 英里是红鲷、琥珀鱼、石斑的天然礁和平台。Ship 岛 3 月中到 10 月有渡轮。
+    zones: [ south-of-icw, federal-waters ]
+    tide_station: { id: "8744756", name: "Ship Island, Mississippi Sound", lat: 30.2133, lng: -88.9717 }
+alerts:
+  - title: 密西西比 DMR 公告（捕虾季开关、牡蛎、临时变通令、法规修订）
+    url: https://dmr.ms.gov/category/public-notices/
+    note: 截至 2026-12-19：ICW 以北捕虾季 2027-01-01 凌晨 0:01 关闭，ICW 以南继续开放（Gulfport 航道以西 2027-05-01 关闭，以东全年开放）；2026-12-15 起 CSX 铁路以北禁止用手抛网捕羊头鲷；全部公共牡蛎礁 12/14 起因降雨关闭。
+  - title: 密西西比 2026–2027 公共牡蛎季（开关状态、检查站、热线）
+    url: https://dmr.ms.gov/shellfish/2026-2027-public-oyster-season/
+    note: 休闲采牡蛎只限密西西比居民、只能用牡蛎钳（tong），要休闲牡蛎执照和"牡蛎采集者教育"培训；每人每 7 天最多 3 袋，进出都要在检查站登记。降雨或水质原因会临时关闭，出发前打牡蛎热线 1-228-374-5167 或 1-800-385-5902。
+  - title: 密西西比红鲷季（2026 季已结束，2027 季待公布）
+    url: https://dmr.ms.gov/snapper/
+    note: 2026 年私人船和州出租船红鲷季是 5/22–7/5，每人每日 2 条、≥16 英寸总长；要 ROLP 和 Tails n' Scales 行程授权号。2027 年日期还没公布。持联邦礁鱼出租许可的船按联邦出租季（2026 年 6/1–10/26）。
+  - title: NOAA：墨西哥湾联邦水域休闲季节和关闭（gag、大琥珀鰤、灰鳞鲀等）
+    url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    note: 2026-10-28 更新：gag 2026 季 10/1 起关闭；大琥珀鰤 2026 季 10/14 起关闭；灰鳞鲀每年 1–2 月和 6–7 月关闭；2027-01-01 起其他浅水石斑（黑石斑、scamp 等）每年 1/1–6/30 禁捕。DMR 法规没有单独写这些鱼的州水域季节，DMR 限额页让钓友看 Gulf Council 的开关通告。
+activities:
+  tidepool:
+    intro: |
+      密西西比没有礁石潮间带，潮差只有 1–2 英尺、一天一次涨落；这里的"赶海"是在码头、桥和浅滩用蟹网、蟹笼抓蓝蟹，用手抛网撒虾，以及密西西比居民坐船用牡蛎钳（tong）采公共牡蛎礁上的牡蛎。蓝蟹全年可抓，夏秋最多；牡蛎季从 10 月开始，但经常因降雨、水质临时关闭（2026-12-14 起全部关闭）。
+      手抛网撒虾一般在 St. Louis 湾、Biloxi 湾、Pascagoula 湾的码头和岸边，秋天白虾最好。非居民不能采牡蛎，可以抓蟹、撒虾（按 DMR 规定买对应执照）。
+    rules:
+      - 蓝蟹：硬壳蟹壳宽（两侧尖刺之间）≥5 英寸，不限数量；软壳蟹不限尺寸和数量；抱卵母蟹（sponge crab）不准留。休闲渔获不准卖。
+      - 蟹笼：16–65 岁要休闲蟹笼执照（居民 $5），只在 I-10 以南有效；每条登记船最多 6 个；浮标直径 ≥6 英寸，写执照号和姓名（从船上放的还要写船号）；不准放在有航标的航道里；日落后 30 分钟到日出前 30 分钟不准起笼、取蟹；每个笼要 2 个 ≥2⅜ 英寸的逃生环（4/1–6/30 和 9/1–10/31 可以堵上留 peeler）。
+      - Cat 岛冬季蓝蟹保护区每年 1/1–3/31 关闭（范围见 DMR 地图）。
+      - 手抛网捕虾：在 St. Louis 湾、Biloxi 湾和 Pascagoula 湾里，手抛网（或 brill 网）半径不超过 12 英尺，每人每天最多 50 磅（带头），不准在现场去虾头。DMR 规定捕虾季关闭只管拖网，用手抛网捕虾不受季节限制（Part 2 Rule 4.5）。
+      - 牡蛎：只限密西西比居民，只能用牡蛎钳，要 $10 休闲牡蛎执照和 DMR"牡蛎采集者教育"培训（5 年有效）；每个持证居民每 7 天最多 3 袋，用休闲记录卡、红色袋签；牡蛎从壳铰到壳口 ≥3 英寸；进出都要在检查站（Bayou Caddy、Pass Christian、Ocean Springs 港 R/V Conservationist）登记；星期天和节假日关闭。
+      - 2026-12-15 起 CSX 铁路以北的水域禁止用手抛网捕羊头鲷，直到另行通知（见临时规定）。
+    gear:
+      - 蟹网（ring net）或折叠蟹笼、鸡脖子或鱼头做饵、5 英寸量蟹尺
+      - 手抛网（半径 ≤12 英尺）、桶、冰
+      - 防滑鞋、手套、防蚊液
+      - 执照（手机里有电子版也可）
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（含蓝蟹）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 4（蓝蟹规定，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2025/03/Title-22-Part-04-20220501-linked.pdf
+      - title: 密西西比 DMR Title 22 Part 2（捕虾规定，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2024/11/Title-22-Part-02-20220501-linked.pdf
+      - title: 密西西比 DMR：2026–2027 公共牡蛎季
+        url: https://dmr.ms.gov/shellfish/2026-2027-public-oyster-season/
+      - title: 密西西比 DMR：Licensing（休闲执照价格）
+        url: https://dmr.ms.gov/licensing/
+  shore:
+    intro: |
+      密西西比岸钓主要在码头和桥上：Biloxi 的旧 Biloxi—Ocean Springs 钓鱼桥（4,700 英尺，可以开车上去）和 Coliseum 码头、Pascagoula 的 Beach Boulevard 码头和 Point Park、Ocean Springs 的 Davis Bayou 国家海岸码头，钓斑点海鳟、红鼓、羊头鲷、南方牙鲆、white trout 和大西洋黄鱼。在 US-90 以南钓鱼要海水执照。
+      季节大致是：春季（3–5 月）斑点海鳟、羊头鲷；夏季 white trout、大西洋黄鱼、西班牙马鲛、鲨鱼；秋季（9–11 月）红鼓、斑点海鳟、比目鱼最好；冬季在深一些的河口和桥墩边钓斑点海鳟、羊头鲷、黑鼓。水浅、潮差小，涨潮时段和风向对鱼口影响很大。
+    rules:
+      - US-90 以南要密西西比海水执照；16 岁以下免。
+      - 斑点海鳟 ≥15 英寸总长、每日 15 条；红鼓 ≥18 英寸总长、每日 3 条，其中超过 30 英寸的最多 1 条；比目鱼（南方牙鲆等）≥12 英寸、10 条；羊头鲷 ≥14 英寸、15 条；灰笛鲷 ≥12 英寸、10 条（笛鲷合计）；松鲷 ≥18 英寸、3 条；军曹鱼 ≥36 英寸叉长、2 条；西班牙马鲛 ≥12 英寸叉长、15 条；王鲭 ≥24 英寸叉长、3 条。
+      - 黑鼓、white trout（sand seatrout）、南方王鱼（当地叫 ground mullet）、佛州鲳鲹、鲻鱼不限尺寸和数量。
+      - 大海鲢 ≥75 英寸叉长、每船每日 1 条；超过 40 英寸的大海鲢不打算留就不准拉出水面。
+      - 鲨鱼：小型沿岸鲨（大西洋尖吻鲨、finetooth、blacknose、窄头双髻鲨）≥25 英寸总长、每人每日合计 4 条；大型沿岸鲨和大洋性鲨（黑鳍鲨、牛鲨、虎鲨、双髻鲨等）≥37 英寸总长、每人 1 条、每船最多 3 条；沙洲鲨、沙虎鲨、暗礁鲨等 21 种禁止持有；禁止割鳍。
+      - 鱼在送到最终目的地前要保留头、尾和鱼身（可以去内脏、去鳞、去鳃），不准在码头上切成鱼片。休闲渔获不准卖。
+      - 定置竿（set pole）每根只准 1 个钩，每人在 I-10 以南最多 10 根，人要在 50 英尺以内看着；I-10 以南用 trotline（排钩）每年要向 DMR 登记、两头挂标签。
+      - 海湾群岛国家海岸：Davis Bayou 只准在指定钓鱼码头钓（船坡码头不准）；Ship 岛码头和有救生员时的游泳海滩不准钓鱼。
+    gear:
+      - 7 英尺中型竿、浮漂钓组（斑点海鳟、红鼓用活虾、活饵鱼或软饵）
+      - 高低钩钓组和虾、乌贼（white trout、黄鱼）
+      - 羊头鲷用活虾、藤壶、招潮蟹，钓桥墩
+      - 量鱼尺（红鼓 ≥18 英寸，超过 30 英寸的每天只能留 1 条）
+      - 码头网或长柄抄网（码头离水面高）
+      - 防晒、防蚊液、手电（夜钓 white trout 和斑点海鳟）
+    sources:
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（鱼类尺寸、限额和渔具，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: MDWFP：Fishing License Requirements
+        url: https://www.mdwfp.com/fishing-license-requirements
+      - title: 国家公园管理局：Fishing in Mississippi（海湾群岛国家海岸）
+        url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+  boat:
+    intro: |
+      密西西比出海分三层：Mississippi Sound 里和障壁岛（Cat、Ship、Horn、Petit Bois）周围钓红鼓、斑点海鳟、西班牙马鲛、军曹鱼和松鲷；岛外的 DMR 人工鱼礁和"钻井平台变鱼礁"钓羊头鲷、灰笛鲷、灰鳞鲀；离岸 30–50 英里的天然礁和油气平台在红鲷季钓红鲷、琥珀鱼和石斑。Biloxi 的 Point Cadet 港和 Gulfport 港出租船最多。
+      持有或上岸红鲷、其他笛鲷、琥珀鱼、石斑、灰鳞鲀、军曹鱼都要免费的 MS-ROLP。红鲷只能在密西西比季节内上岸（2026 年 5/22–7/5 已结束，2027 年待公布）；联邦水域的 gag、大琥珀鰤和灰鳞鲀有季节，2026 年都已关闭。
+    rules:
+      - 自己开船钓鱼要海水执照，持有或上岸礁鱼和军曹鱼每人还要 MS-ROLP（出租船船长的 ROLP 涵盖付费乘客）。钓红鲷要船上至少一人在 Tails n' Scales 取得行程授权号。
+      - 红鲷：州规定每人每日 2 条、≥16 英寸总长，不论在哪里钓的；密西西比季节关闭时不准在密西西比上岸。
+      - 州水域礁鱼限额：大琥珀鰤 ≥34 英寸叉长、1 条；石斑合计 4 条（其中 gag 最多 2 条，gag 和黑石斑 ≥24 英寸、红石斑和黄鳍石斑 ≥20 英寸、scamp ≥16 英寸）；speckled hind、warsaw 石斑每船 1 条；礁鱼合计 20 条（其中灰鳞鲀 1 条 ≥15 英寸叉长、vermilion snapper 10 条 ≥10 英寸、lane snapper ≥8 英寸）；笛鲷合计 10 条（灰笛鲷 ≥12 英寸）；hogfish ≥14 英寸叉长、5 条；goliath 和 Nassau 石斑禁止持有。
+      - 联邦水域（NOAA）：gag 每年 1/1–8/31 关闭，9/1 开放到配额用完（2026 季 10/1 关闭）；大琥珀鰤休闲季只在 9–10 月（2026 季 10/14 关闭）；灰鳞鲀每年 1–2 月和 6–7 月关闭；红石斑全年可钓、每人 2 条；红鼓禁止持有；军曹鱼每人 1 条、每船 2 条。DMR 法规没有单独写州水域的 gag、琥珀鱼、灰鳞鲀季节，本站按联邦季节保守处理（未能核实州水域是否同步），出发前问 DMR (228) 374-5000。
+      - 用天然饵钓任何礁鱼都要用非不锈钢圆钩；船上要有下沉放流器（descending device）或放气针，装好随时可用（联邦 DESCEND Act）。在联邦水域，出租船（charter、headboat）的船长和船员不能留红鲷、大琥珀鰤和石斑。
+      - DMR 许可鱼礁 FH 4、FH 8、FH 9/11、FH 10、FH 14 和 Cat Island Reef 每根线最多 3 个钩，禁止用带 powerhead 的鱼枪。
+      - 拖网捕虾按 DMR 季节：ICW 以北 2027-01-01 关闭；Petit Bois、Horn、Ship 岛 1 英里内禁止拖网。国家海岸水域禁止商业捕鱼、捕虾、捕蟹。
+      - 超过 24 小时的出海，出发前在 DMR 办公时间提交行程计划（float plan）并带上船，才可以带鱼片回来。
+    gear:
+      - 晕船药（离岸红鲷航次单程 1.5–3 小时）
+      - 中重型竿、非不锈钢圆钩、下沉放流器（自己开船钓礁鱼必须有）
+      - 量鱼尺（总长、叉长两种量法）
+      - 冷藏箱和冰、防晒
+      - 手机里装好 MS-ROLP 和 Tails n' Scales 信息
+    sources:
+      - title: 密西西比 DMR：Red Snapper（2026 季、ROLP、DESCEND Act、9 海里线）
+        url: https://dmr.ms.gov/snapper/
+      - title: 密西西比 DMR：Recreational Offshore Landing Permit（MS-ROLP）
+        url: https://dmr.ms.gov/rolp/
+      - title: 密西西比 DMR：Recreational Size and Possession Limits
+        url: https://dmr.ms.gov/recreational-catch-limits/
+      - title: 密西西比 DMR Title 22 Part 3（鱼类尺寸、限额和渔具，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: 国家公园管理局：Fishing in Mississippi（海湾群岛国家海岸）
+        url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+  dive:
+    intro: 密西西比近岸受河水影响很浑，障壁岛附近能见度通常很低，不适合休闲潜水；潜水主要是坐船去岛外的 DMR 人工鱼礁（15 个许可离岸礁区，Horn 岛南边有二战 Liberty 船残骸）、8 处"钻井平台变鱼礁"和更远的油气平台，夏秋能见度较好。DMR 鱼类法规（Title 22 Part 3）只在许可鱼礁限制 powerhead 鱼枪，本站没找到其他鱼枪规定，也未能核实，下水前问 DMR。
+    rules:
+      - DMR 许可鱼礁 FH 4、FH 8、FH 9/11、FH 10、FH 14 和 Cat Island Reef 禁止用带 powerhead（火药头）的鱼枪。
+      - 联邦水域近岸的"礁鱼脆弱区"（reef fish stressed area，50 CFR 622.35）禁止用 powerhead 打礁鱼。
+      - 礁鱼的尺寸、限额、季节和 MS-ROLP 要求同钓鱼；红鲷只在密西西比季节内上岸。
+      - 海湾群岛国家海岸水域（Petit Bois、Horn、Ship 岛外 1 英里内）钓鱼规定跟州规定一致；国家公园建议鱼枪规定看 MDWFP 网站。
+      - 其他鱼的鱼枪规定本站未能核实，打之前问 DMR (228) 374-5000。
+    gear:
+      - 3–5 mm 湿衣（夏季）
+      - 潜水旗和浮标、潜水灯（平台下面暗）
+      - 鱼枪（不带 powerhead）、量鱼尺
+    sources:
+      - title: 密西西比 DMR：Artificial Reef Bureau（人工鱼礁、Rigs to Reef 坐标）
+        url: https://dmr.ms.gov/artificial-reef/
+      - title: 密西西比 DMR Title 22 Part 3（Rule 14.1 鱼礁渔具限制，PDF）
+        url: https://dmr.ms.gov/wp-content/uploads/2026/06/Title-22-Part-03-20260605.pdf
+      - title: eCFR 50 CFR 622.35（墨西哥湾礁鱼脆弱区）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.35
+      - title: 国家公园管理局：Fishing in Mississippi（海湾群岛国家海岸）
+        url: https://www.nps.gov/guis/planyourvisit/fishing-in-mississippi.htm
+verified: 2026-12-19

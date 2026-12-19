@@ -48,6 +48,10 @@ distribution:
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+  al: [ dauphin-island, fort-morgan-gulf-shores, orange-beach ]
+  ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
+  la: [ delta, central, offshore ]
+  tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
 how_to:
   methods: |
     底钓：在岩脊、礁石、沉船上方下锚或定位，用重铅卡罗来纳钓组挂活的 pinfish、grunt、沙丁鱼、cigar minnow，或冻的整条鱼、鱿鱼；中鱼后马上收紧拉离海底。
@@ -180,6 +184,114 @@ regulations:
         url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
       - title: FWC Spearing
         url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+  al:
+    status: restricted
+    status_note: 亚拉巴马州水域跟联邦水域同时开关。联邦规定每年 1/1–8/31 关闭，9/1 开放到配额用完；2026 季 10/1 起已关闭，2027 年 9/1 再开。
+    license: 要亚拉巴马海水钓鱼执照（16 岁以下免；65 岁以上居民、持终身执照者免买但要做免费海水钓客登记）；居民在内水的持照公共钓鱼码头上免买（要登记）。另要礁鱼附加许可（Gulf Reef Fish Endorsement，16 岁以上都要，65 岁以上、终身执照、码头执照也不例外）。
+    min_size: ≥24 英寸（约 61 cm）总长。
+    bag_limit: 每人每日 2 条，算在石斑合计 4 条里（其中红石斑也不超过 2 条）；在联邦水域，出租船的船长和船员不能留石斑。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 09-30
+        note: 2026 年实际季节（9/1 开、10/1 关闭）。规则是每年 9/1 开放、配额用完关闭；2027 季的关闭日期看 NOAA 公告。
+    methods: 用天然饵钓礁鱼要用非偏口、非不锈钢圆钩；联邦水域要带下沉放流器。
+    sources:
+      - title: ADCNR：Alabama Saltwater Season Closures, Notices, and Updates
+        url: https://www.outdooralabama.com/alabama-saltwater-season-closures-notices-and-updates
+      - title: ADCNR：Saltwater Recreational Size & Creel Limits（2026 夏季修订表）
+        url: https://www.outdooralabama.com/fishing/saltwater-recreational-size-creel-limits
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America（2026-10-28 更新）
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼联邦尺寸）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-622/subpart-B/section-622.37
+    verified: 2026-12-19
+  ms:
+    status: restricted
+    status_note: 联邦水域每年 1/1–8/31 关闭，9/1 开放到配额用完；2026 季 10/1 起已关闭。DMR 法规没有单独写州水域的 gag 季节，本站按联邦季节处理全部水域（州水域是否同步未能核实，问 DMR (228) 374-5000）。
+    license: US-90 以南要密西西比海水执照（16 岁以下免）；在密西西比水域持有还要免费的 MS-ROLP（每年领，持终身执照的也要；出租船船长的 ROLP 涵盖付费乘客）。
+    min_size: ≥24 英寸总长（州和联邦相同）。
+    bag_limit: 每人每日 2 条，算在石斑合计 4 条以内；在联邦水域，出租船的船长和船员不能留。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 09-30
+        note: 2026 年实际开放 9/1–9/30（10/1 起关闭）；每年 9/1 开放，关闭日期按配额由 NOAA 公告。
+    methods: 用天然饵钓礁鱼要用非不锈钢圆钩；船上要有装好的下沉放流器（descending device）或放气针（联邦 DESCEND Act），放流的鱼用它送回水底。
+    sources:
+      - title: NOAA：Fishing Regulations and Seasonal Closures, Gulf of America
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+      - title: 密西西比 DMR：Recreational Size and Possession Limits（Reef Fish）
+        url: https://dmr.ms.gov/recreational-catch-limits/
+    verified: 2026-12-19
+  la:
+    status: restricted
+    status_note: 2026 年 gag 休闲季只有 9/1–9/30（州水域按 LDWF 紧急规定，联邦水域按 NOAA，都是 10/1 关闭），之后关闭到 2027-09-01（2026-12-19 当天关闭）。固定规则是每年 1/1–8/31 关闭。
+    license: 18 岁及以上要路易斯安那 Basic Fishing License 加 Saltwater License（居民 $17 + $15；非居民 $68 + $60，或非居民 5 日证各 $30；包船乘客可买 3 日 Charter Passenger License）；17 岁及以下免。自己出海（非包船）18 岁以上要保留这种鱼还要免费的 ROLP（Recreational Offshore Landing Permit），包船由船长的 Charter ROLP 覆盖。
+    min_size: 全长 24 英寸。
+    bag_limit: 石斑合计每人每日 4 条，其中 gag 最多 2 条、红石斑最多 2 条；speckled hind 和 Warsaw 石斑每船各最多 1 条；包船船长和船员不能留任何石斑。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 09-30
+        note: 2026 年实际季节；2027 年日期待公布（最早 9/1）。
+    methods: 钓竿、手线；潜水时可以在水下用标准鱼枪（联邦"受压区"禁止用 powerhead）。
+    other:
+      - 州水域管礁鱼到离岸 9 海里；在联邦水域钓礁鱼，用天然饵要用非不锈钢圆钩，船上要有脱钩器（联邦 descending device / 放气针要求已于 2026-01-14 到期，放深水鱼时仍建议用）。
+      - 鱼上岸前要保留头和尾鳍；在水上不能持有鱼片（船上现做现吃的州水域每人最多 2 磅、联邦水域 1.5 磅）。
+      - 大石斑鱼（goliath grouper）和拿骚石斑禁止捕捞，钓到立即放回。
+      - 其他石斑：州法规手册还写着黑石斑、红石斑、黄鳍石斑、黄口石斑和 scamp 每年 2/1–3/31 在 20 英寻（120 英尺）等深线以外禁捕。联邦水域的这条规定已由 2026-10-02 生效的修正案 62 取消；同时联邦从 2027 年起黑石斑、黄鳍石斑、scamp、黄口石斑每年 1–6 月关闭。州规定是否跟着改未能核实，出海前查 LDWF 和 NOAA。
+    sources:
+      - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（石斑，2026-10-05 更新）
+        url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+      - title: 路易斯安那州公报紧急规定 2606#017：2026 gag 休闲季调整
+        url: https://www.doa.la.gov/media/4fdirhg3/2606emr017.docx
+      - title: NOAA FB26-024：2026 墨西哥湾联邦水域 gag 休闲季
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gag-recreational-season-federal-waters-gulf
+      - title: NOAA：红石斑捕捞上限与管理调整最终规则（修正案 62）
+        url: https://www.fisheries.noaa.gov/bulletin/final-rule-increase-gulf-america-red-grouper-catch-limits-and-modify-management
+    verified: 2026-12-19
+  tx:
+    status: restricted
+    status_note: 州水域全年开放；联邦水域 2026 年只开 9/1–9/30。
+    license: 17 岁及以上要得州钓鱼执照加海水附加证（17 岁以下免）；在联邦水域钓到、带回得州上岸也要。
+    min_size: 24 英寸（约 61 cm）总长（得州和联邦一样）。
+    bag_limit: 得州每人每日 2 条；联邦水域每人每日最多 2 条，算在石斑合计 4 条里（出租船船长和船员 0 条）。
+    seasons:
+      - zones:
+          - state
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 州水域全年开放。
+      - zones:
+          - federal
+        open:
+          - from: 09-01
+            to: 09-30
+        note: 联邦规定每年 1/1–8/31 关闭，9 月 1 日开放，到达捕捞目标就关闭；2026 年 9/1 开放、10/1 凌晨关闭。2027 年季节看 NOAA 公告。
+    methods: 竿钓；非游钓鱼，也可以用鱼枪。
+    other:
+      - TPWD 的限额同样适用于在联邦水域（9–200 海里）钓到、带回得州上岸的鱼；联邦规定也适用，两者都要守。
+      - 钓礁鱼时：州水域要求对有气压伤（鼓眼、胃翻出）的鱼使用放气针或减压下沉器；联邦水域用天然饵钓礁鱼必须用非不锈钢圆钩，船上要带去钩器。联邦 DESCEND 法要求船上备好减压下沉器或放气针，这一条在联邦法规里标注有效到 2026-01-14，之后是否延续未能核实（TPWD 手册仍写联邦水域有类似要求），照样带上最稳妥。
+      - NOAA：有联邦礁鱼出租许可的船（多数 party boat、charter）在州水域钓礁鱼时，也要按联邦和州规定中更严的那个执行。
+      - 2007 年 FDA 确认一例雪卡中毒，起因是吃了在 Flower Garden Banks 保护区钓的灰石斑；保护区之后的采样在多种大型礁鱼里测出过雪卡毒素，那一带的大石斑尽量少吃。
+    sources:
+      - title: TPWD 石斑限额
+        url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/grouper-bag-length-limits
+      - title: NOAA 渔业公告 FB26-024：2026 墨西哥湾灰石斑休闲季
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-gag-recreational-season-federal-waters-gulf
+      - title: 联邦法规 50 CFR 622.34（墨西哥湾季节性关闭）
+        url: https://www.ecfr.gov/current/title-50/section-622.34
+      - title: 联邦法规 50 CFR 622.37（墨西哥湾礁鱼尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: 联邦法规 50 CFR 622.38（墨西哥湾礁鱼限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+      - title: Flower Garden Banks 国家海洋保护区：雪卡毒素
+        url: https://flowergarden.noaa.gov/visiting/ciguatera.html
+      - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
+        url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/423220135/medium.jpeg

@@ -1,0 +1,63 @@
+state: la
+region: southwest
+zone: zone-3
+name_zh: Holly Beach（"卡津里维埃拉"）
+name_en: Holly Beach ("Cajun Riviera"), Cameron Parish
+kind: beach
+activities: [ shore ]
+coords:
+  lat: 29.7694
+  lng: -93.462
+summary: Cameron 以西沿 LA-82 的海滨小村和一长条沙滩，人称"Cajun Riviera"，离得州 Sabine Pass 不远。冲浪钓斑点海鳟、红鼓、王鱼，夏季在近岸防浪石堤（breakwater）一带钓鱼的人多；路边水沟和沼泽边可以用蟹网抓蓝蟹。
+species:
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 夏季清晨涉水到石堤附近；全长 13–20 英寸、每人 15 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季大红鼓沿岸洄游；超过 27 英寸的必须放回。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 冲浪区底钓。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 春秋。
+  - id: black-drum
+    activities: [ shore ]
+    note: 全长 16–27 英寸、每人 5 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 防浪石堤附近。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季。
+  - id: gafftopsail-catfish
+    activities: [ shore ]
+    note: 刺有毒。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 不限尺寸，每人每趟 1 条（另外可以留 1 条双髻鲨）。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 用蟹网或蟹线，每人每日 12 打。
+best_time: 4–10 月；夏季清晨风小。秋季冷锋前后大红鼓。
+access: 从 Sulphur / Lake Charles 走 Creole Nature Trail 西段（LA-27 经 Hackberry 一直往南），到与 LA-82 交口一带就是 Holly Beach；或从 Cameron 坐 Calcasieu 航道渡轮过河后往西。沿海滩有多处停车。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 涉水防黄貂鱼；石堤之间水流急。
+  - 设施很少，带足水和防晒；夏秋飓风季注意天气。
+tips:
+  - 得州居民持得州居民执照在 Sabine Lake、Sabine Pass 等边界水域钓鱼不用买路易斯安那执照，但 Holly Beach 不算边界水域，要买路易斯安那执照。
+sources:
+  - title: Visit Lake Charles：Beaches（Holly Beach / Cajun Riviera）
+    url: https://www.visitlakecharles.org/things-to-do/outdoors-recreation/beaches/
+  - title: Visit Lake Charles：Creole Nature Trail
+    url: https://www.visitlakecharles.org/plan-your-visit/trip-ideas/creole-nature-trail/
+  - title: eRegulations 路易斯安那：License Information（得州/路易斯安那互惠范围）
+    url: https://www.eregulations.com/louisiana/fishing/license-information
+  - title: eRegulations 路易斯安那：Saltwater Creel & Size Limits（2026-10-05 更新）
+    url: https://www.eregulations.com/louisiana/fishing/saltwater-creel-size-limits
+verified: 2026-12-19
+tide_station: { id: "8768094", name: Calcasieu Pass, distance_km: 11.5 }
