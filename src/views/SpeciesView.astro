@@ -224,7 +224,7 @@ const viewName = state?.name_zh ?? '全美';
     {isUs ? <a href="#states">各州对照</a> : <a href="#season">季节</a>}<a href="#id">识别</a><a href="#where">在哪里</a><a href="#how">怎么抓</a>{!isUs && <a href="#rules">法规</a>}<a href="#eat">食用</a><a href="#safety">安全</a>
   </nav>
 
-  {ruleSets.map((r) => <TempRules rules={r.rules} title="临时变更" view={r.state.id} stateName={isUs ? r.state.name_zh : undefined} />)}
+  {!isUs && ruleSets.map((r) => <TempRules rules={r.rules} title="临时变更" view={r.state.id} />)}
 
   {
     isUs && (
@@ -260,6 +260,7 @@ const viewName = state?.name_zh ?? '全美';
       </section>
     )
   }
+  {isUs && ruleSets.map((r) => <TempRules rules={r.rules} title="临时变更" view={r.state.id} stateName={r.state.name_zh} />)}
 
   {
     !isUs && (
