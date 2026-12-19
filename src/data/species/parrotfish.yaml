@@ -1,0 +1,79 @@
+name_zh: 鹦嘴鱼
+name_en: Parrotfish (Uhu)
+scientific: Scarus rubroviolaceus, Chlorurus perspicillatus, Chlorurus spilurus, Scarus psittacus, Scarus dubius 等（鹦嘴鱼科 Scaridae）
+aliases: [ uhu, 鹦哥鱼, 青衣, 红唇鹦嘴鱼, 眼镜鹦嘴鱼, uhu pālukaluka, uhu ʻeleʻele, uhu ʻahuʻula, uhu uliuli, parrotfish ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 肉白、细嫩、带甜味，夏威夷传统是整条清蒸或生吃；但鹦嘴鱼对珊瑚礁健康很重要，很多地方限制严格。
+activities: [ dive ]
+summary: 珊瑚礁上用"鸟嘴"啃藻的彩色大鱼，帮珊瑚清理藻类，也会把礁石啃成白沙；几乎只能靠潜水鱼枪捕，各地限制普遍较严。夏威夷叫 uhu，大型种有 14 英寸尺寸和每日 2 条限制，茂宜岛更严。
+identification: |
+  牙齿愈合成像鹦鹉喙一样的"嘴"，鳞片大，身体长椭圆形。同一种鱼的雌鱼/初期型和雄鱼/终期型颜色完全不同：初期型多是红褐、灰褐，终期型（大雄鱼）多是鲜艳的蓝绿色。
+  夏威夷常见大型种：
+  - 红唇鹦嘴鱼（Scarus rubroviolaceus）：初期型叫 uhu pālukaluka（前半身红褐、后半身突然变成黄灰色，鳞上有许多小黑点和不规则线纹）；终期雄鱼叫 uhu ʻeleʻele（绿色，嘴周到眼睛有深蓝色纹）。两者都是方形、几乎垂直隆起的吻部，尾鳍新月形、末端有丝状延长。
+  - 眼镜鹦嘴鱼（Chlorurus perspicillatus，夏威夷特有）：初期型叫 uhu ʻahuʻula（深红褐色、鳞边更暗，鳍红色，尾鳍基部有一条宽白带）；终期雄鱼叫 uhu uliuli（蓝绿色，眼前、吻部上方有一条显眼的蓝边暗带，胸鳍基部有亮黄斑）。
+  - 小型常见种：子弹头鹦嘴鱼（Chlorurus spilurus）、淡鼻鹦嘴鱼（Scarus psittacus）、帝王鹦嘴鱼（Scarus dubius）等，体长多在 30 cm 以下。
+lookalikes:
+  - name: 隆头鱼（Wrasse，如 ʻaʻawa、hīnālea）
+    note: 同样颜色鲜艳，但嘴里是分开的单颗牙（常露出犬齿），不是愈合的"鸟嘴"；身体较细长，多用胸鳍"划"着游。
+  - name: 加州羊头鲷（California Sheephead）
+    species: california-sheephead
+    note: 美西的大型隆头鱼，雄鱼黑红白三段色、有突出的犬齿，不是鹦嘴鱼。
+habitat: 热带珊瑚礁和礁岩区，水深 1–30 m 最多，白天在礁上啃食藻类，夜里躲进礁洞并分泌黏液"睡袋"休息。夏威夷各岛都有，人少、保护得好的礁区大鱼更多。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    鹦嘴鱼吃藻、很少咬钩，几乎只能靠自由潜鱼枪（三叉矛、夏威夷弹弓矛 Hawaiian sling 或鱼枪）在礁上找。看清种类和大小再开枪：大型种的初期和终期型规定不同，看不清就别打。
+    夏威夷：有些地方禁止水肺（SCUBA）鱼枪或夜间打鱼（例如西夏威夷区域禁止水肺鱼枪，部分社区管理区禁止夜间打 uhu），出发前查当地规定。
+  gear: 面镜、呼吸管、长脚蹼、配重带、鱼枪或弹弓矛、鱼串或浮筒、量鱼尺（14 英寸和 10 英寸）、潜水旗和浮球。
+  best_time: 全年；风浪小、水清的白天最好。夏威夷：夏季北岸通常较平静，冬季北岸浪大、南岸和背风面较好（视当年浪况）。
+  tips: 鹦嘴鱼多是先雌后雄，终期大雄鱼数量少、负责繁殖，很多潜水打鱼的人主张少打大雄鱼。夏威夷：全州每人每天最多 2 条（所有鹦嘴鱼合计）。
+eating:
+  taste: 肉白、细嫩、带甜味，鳞大、皮薄。
+  prep: 刮鳞去内脏后整条清蒸最常见；也可以去皮切片做生鱼片、拌 poke 或油煎。不吃头和内脏。
+  recipes: [ 清蒸鹦嘴鱼（姜葱豉油）, uhu 生鱼片, 香煎鹦嘴鱼, 鹦嘴鱼椰奶汤 ]
+safety:
+  level: caution
+  notes:
+    - 鹦嘴鱼是吃礁藻的鱼，夏威夷属于雪卡毒高风险地区；夏威夷卫生局建议不要吃任何礁鱼的头、内脏、肝和鱼卵，烹调和冷冻都去不掉雪卡毒。
+    - 潜水打鱼要挂潜水旗、在旗子附近上浮，渔获放进浮筒或尽快上岸，以免招来鲨鱼。
+regulations:
+  hi:
+    status: restricted
+    status_note: 全州所有鹦嘴鱼合计每人每日 2 条；两种大型鹦嘴鱼（红唇鹦嘴鱼 Scarus rubroviolaceus 和眼镜鹦嘴鱼 Chlorurus perspicillatus）至少 14 英寸，其他至少 10 英寸（HAR 13-95-16）。茂宜岛禁捕这两种的终期大雄鱼（uhu ʻeleʻele、uhu uliuli），Kahekili 全年禁捕一切鹦嘴鱼，Miloliʻi 另有季节和限额。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: uhu pālukaluka、uhu ʻeleʻele（红唇鹦嘴鱼初期型和终期雄鱼）、uhu ʻahuʻula、uhu uliuli（眼镜鹦嘴鱼初期型和终期雄鱼）叉长至少 14 英寸；其他鹦嘴鱼至少 10 英寸（茂宜岛也是 10 英寸以上）。
+    bag_limit: 所有鹦嘴鱼合计每人每日 2 条、任何时候持有不超过 2 条（全州和茂宜岛都一样）。Miloliʻi 见其他。
+    seasons:
+      - waters:
+          - kahekili
+        area: Kahekili 草食鱼渔业管理区（茂宜 Kāʻanapali，HAR 13-60.7）
+        open: []
+        note: 全年禁止捕捉、伤害、持有任何鹦嘴鱼。
+    methods: 一般用鱼枪或手矛（自由潜）；西夏威夷禁止水肺叉鱼；Hāʻena 只准 8 英尺以内手矛、禁夜间叉鱼。
+    other:
+      - 茂宜岛（海岸 3 海里内，不含 Kahoʻolawe 周围）：任何时候禁捕和持有 uhu ʻeleʻele 和 uhu uliuli（HAR 13-95.1-21）；uhu pālukaluka 和 uhu ʻahuʻula 至少 14 英寸。
+      - Miloliʻi CBSFA（大岛南 Kona）：uhu ʻeleʻele 和 uhu uliuli 禁捕；uhu ʻahuʻula 和 pālukaluka 3–5 月禁捕，其他月份 14–20 英寸、每日 1 条；其他鹦嘴鱼每日 3 条、最多 1 条终期型；禁止夜间叉鹦嘴鱼；Puakaiʻa 分区禁止叉鹦嘴鱼。
+      - 休闲渔获不能卖；只有持商业鹦嘴鱼许可证的人可以卖 uhu pālukaluka 和 uhu ʻeleʻele（商业年度上限 30,000 磅）。
+      - 分辨大型鹦嘴鱼见 DAR "How to identify regulated large uhu species"。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（Uhu）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-16）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: HAR 13-95.1 Maui 岛渔业规则（§13-95.1-21 Uhu）
+        url: https://dlnr.hawaii.gov/dar/files/2021/11/ch95-1rev.pdf
+      - title: DAR How to identify regulated large uhu species（PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2024/03/large-uhu-ID.pdf
+      - title: DAR 茂宜郡管理区（Kahekili Herbivore FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 夏威夷大岛管理区（Miloliʻi CBSFA、West Hawaiʻi FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/58070748/medium.jpg
+  credit: (c) Programa Marino del Golfo de California, some rights reserved (CC BY-NC-SA), uploaded by Programa Marino del Golfo de California
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/58070748

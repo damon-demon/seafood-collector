@@ -1,0 +1,74 @@
+name_zh: 日章鱼
+name_en: Day Octopus (Heʻe)
+scientific: Octopus cyanea, Octopus ornatus
+aliases: [ heʻe, he'e, tako, 大蓝章鱼, 白天章鱼, 夜章鱼, pūloa, heʻe mauli, big blue octopus, day octopus, ornate octopus, night octopus ]
+category: cephalopod
+edibility: 5
+edibility_note: 夏威夷最受欢迎的海鲜之一，tako poke 和 lūʻau 椰奶章鱼的主角；新鲜的处理好后脆嫩甘甜。
+activities: [ tidepool, shore, dive, boat ]
+summary: 热带珊瑚礁上的大章鱼，白天出来觅食，退潮在礁平台、潜水在礁石间都能找到；本地叫 heʻe 或 tako，是做 poke 的上等食材。
+identification: |
+  日章鱼（O. cyanea，heʻe mauli）：热带最常见的大型浅水章鱼，腕展常见 60–90 cm、体重 0.5–3 kg（大的可超过 5 kg）。体色能在几秒内从灰白、褐色变到斑驳的红褐色，常在两眼下方各显出一个深色椭圆眼斑；白天在礁平台和浅礁间游走觅食。
+  装饰章鱼（O. ornatus，pūloa，"夜章鱼"）：腕更细长、身体偏红褐色带白色纵纹和白点，夜里出来，在礁平台上较常见。
+  找窝的诀窍：洞口外堆着新鲜的空贝壳、蟹壳碎片，或者洞口的石块被"摆"得特别整齐，里面多半有章鱼。
+lookalikes:
+  - name: 加州章鱼（双斑章鱼、红章鱼）
+    species: octopus
+    note: 美西冷水的章鱼，个头一般较小，双斑章鱼有带蓝环的假眼斑；不在夏威夷。
+  - name: 蓝环章鱼（Blue-ringed Octopus）
+    scientific: Hapalochlaena spp.
+    note: 西太平洋和澳洲的小型剧毒章鱼，身上有亮蓝色圆环，被咬可能致命；夏威夷没有记录，但到西太平洋其他岛屿时千万别徒手抓带蓝环的小章鱼。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6024676/medium.jpg
+      credit: (c) Kimberly Tripp Randal, some rights reserved (CC BY-NC), uploaded by Kimberly Tripp Randal
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/6024676
+habitat: 印度–太平洋热带浅水珊瑚礁和礁平台，水深 0–30 m 最常见，窝在礁石洞、珊瑚缝和碎石堆里。夏威夷各主要岛屿沿岸都有。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    赶海（礁平台）：大退潮时在礁平台的浅水里慢慢走，盯住洞口和颜色"不对劲"的石头；发现后用手或短棍把它引出洞，或用矛（三叉或单叉）。
+    潜水：浮潜或自由潜水沿礁石找，用夏威夷传统的三叉短矛（tako spear）或徒手。
+    船钓：传统的 lūheʻe（宝螺壳做的章鱼拟饵）或现代章鱼拟饵，在沙底和碎石底上慢慢拖或上下逗。
+  gear: 礁鞋或潜水靴、面镜呼吸管、手套、三叉短矛或钩棍、网袋；量重的小秤（1 磅以上才能留）。
+  best_time: 退潮的早晨和白天（日章鱼白天活动）；夜章鱼在夜间退潮时出来。全年都有，风浪小、水清的日子最好找。
+  tips: 章鱼被抓后会紧紧吸在手臂上，把它翻成"内翻"（将头套翻过来）或捏住两眼之间能让它很快松开并死亡；小于 1 磅的放回洞里。
+eating:
+  taste: 新鲜的脆、甜，有淡淡海味；处理不好会很韧。
+  prep: 先用粗盐反复揉搓去掉黏液、冲净，再按摩或冷冻一夜让肉松弛；整只放入沸水焯 1–3 分钟（看大小）至腕卷起变红，冰水浸凉后切片。夏威夷传统也有直接搓盐后晒干、炭烤（dried tako）。
+  recipes: [ tako poke（夏威夷生鱼拌章鱼）, 椰奶芋叶章鱼（heʻe lūʻau）, 辣酱炒章鱼, 日式章鱼烧, 碳烤章鱼腕 ]
+safety:
+  level: low
+  notes:
+    - 章鱼的喙能咬破皮肤，唾液有轻微毒性，被咬后会肿痛；抓的时候别让它爬到脸上和颈部。
+    - 礁平台上的海胆刺、锋利珊瑚和湿滑海藻很容易让人受伤，伤口在海水里容易感染弧菌，务必穿礁鞋、及时清洗伤口。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放、全州没有每日限额，只有 1 磅的最小重量（HAR 13-95-55，日章鱼 Octopus cyanea 和夜章鱼 O. ornatus 都算 heʻe）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 每只至少 1 磅（约 450 g）。
+    bag_limit: 全州无每日限额；Hāʻena（考艾）每人每日 2 只。
+    methods: 徒手、矛（三叉手矛、鱼枪）、钩钓和章鱼拟饵（lūheʻe）都可以；Hāʻena 只能徒手或用不超过 2 英尺的棍子。
+    other:
+      - Hāʻena CBSFA（考艾北岸）：每人每日 2 只，只能徒手或用 2 英尺以内的棍子；渔获不能卖。
+      - 西夏威夷（大岛西岸）禁止水肺（SCUBA）叉鱼，用矛抓章鱼只能自由潜或在岸边。
+      - MLCD 保护区内禁捕；Kahekili（茂宜）草食鱼管理区允许抓章鱼。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（Heʻe 1 磅）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-55）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 夏威夷大岛管理区（West Hawaiʻi FMA 禁水肺叉鱼）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: DAR 茂宜郡管理区（Kahekili Herbivore FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/462969278/medium.jpg
+  credit: (c) Doug Finney, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/462969278

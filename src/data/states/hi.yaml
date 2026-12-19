@@ -1,0 +1,249 @@
+name_zh: 夏威夷
+name_en: Hawaii
+coast: pacific
+order: 5
+timezone: Pacific/Honolulu
+agency:
+  name: 夏威夷州土地与自然资源部水产资源处（DLNR Division of Aquatic Resources，DAR）
+  url: https://dlnr.hawaii.gov/dar/
+license_summary: |
+  夏威夷居民在海里钓鱼、赶海、潜水捕捞都免费，不需要执照，也不用登记（DAR 原话："Recreational fishing for residents is still free and has no registration requirements"）。用夏威夷驾照、州 ID 或 30 天内寄到本州地址的官方信件证明居民身份。
+  · 非居民：2024-05-02 起，15 岁及以上的非居民在海里钓、抓、采任何海洋生物（含赶海、鱼枪）都要先在网上（fishing.hawaii.gov）买 Nonresident Recreational Marine Fishing License（NRMFL）：1 日 $20、7 日 $40、1 年 $70（另收网上手续费）。14 岁及以下不用；驻夏威夷的现役军人及其配偶、未成年子女免。坐包船也要自己有——包船的商业执照不覆盖乘客，DAR 建议同船不钓鱼的非居民也买。手机截图、PDF 或打印件都可以。DAR 资料里没有免费钓鱼日。
+  · Deep 7 底层鱼（ʻōpakapaka 等）：船主要在 DAR 免费登记船只（Bottomfish Fishing Vessel Registration，每年 9/1–8/31 有效，船身标 BF 号）；在联邦水域（离岸 3–200 海里）非商业钓还要 NOAA 的 MHI 非商业底层鱼许可证，包船乘客除外。
+  · 其他：刺网（lay net）要许可证（居民免费、非居民 $25）；淡水钓 bass 等引进鱼要淡水执照；卖任何渔获都要商业执照（Commercial Marine License），休闲渔获不能卖。
+  · 联邦登记：夏威夷不在 NOAA 国家海钓登记（NSAR）的豁免州名单里。16 岁以上的美国居民从私人船或租来的船到联邦水域钓鱼，如果没有其他州（不含夏威夷）的海钓执照，要在 NSAR 登记（$12，部分美洲原住民和西太平洋岛民后裔免费）；坐持照包船不用。
+zones:
+  - id: general
+    name_zh: 全州一般规定
+    short_zh: 全州
+    name_en: Statewide rules (HAR 13-95 etc.)
+    range: 除茂宜岛和西夏威夷以外的全部州水域：欧胡岛、考艾岛、莫洛凯岛、拉奈岛，以及夏威夷大岛东岸和南岸（Hilo、Puna、Kaʻū 东段、Hāmākua）。季节、尺寸、限额全州统一（如龙虾 5–8 月、Kona crab 5–9 月、moi 6–8 月、ʻamaʻama 乌鱼 12–3 月禁捕），另有各 MLCD 保护区、港湾渔业管理区（FMA）和社区维生渔区（CBSFA）的单独规定。
+  - id: maui
+    name_zh: 茂宜岛（Maui 岛规则）
+    short_zh: 茂宜岛
+    name_en: Maui Island (HAR 13-95.1)
+    range: 茂宜岛海岸 3 海里内（不含 Kahoʻolawe 2 海里内；莫洛凯、拉奈按全州规定）。这里羊鱼和鹦嘴鱼比全州严：kūmū ≥12 英寸且每日 1 条、moano kea ≥12 英寸每日 2 条、munu 每日 2 条、weke ≥8 英寸、ʻoama 只能钓；uhu ʻeleʻele 和 uhu uliuli（两种大型鹦嘴鱼的蓝绿色雄鱼）禁捕。limu 在茂宜岛只能家用、不能商业采。全岛海岸 3 英里内禁用刺网（lay net）。
+  - id: west-hawaii
+    name_zh: 西夏威夷区域渔业管理区
+    short_zh: 西夏威夷
+    name_en: West Hawaiʻi Regional Fishery Management Area (HAR 13-60.4)
+    range: 夏威夷大岛西岸 Ka Lae（South Point）至 ʻUpolu Point（North Kohala），从高潮线到州管辖界：Kona、Kailua-Kona、Honokōhau、Kawaihae、Puakō、Kohala。在全州规定之外：禁止水肺（SCUBA）鱼枪（不能同时带水肺和鱼枪/打到的鱼）；黑鳍、白鳍、灰礁鲨、虎鲨、鲸鲨、几种魟和鹞鲼、horned helmet 和 Triton's trumpet 两种大海螺禁捕；刺网有更严格的规定；鱼类补充区（FRA）内禁止水族采集和投喂。Kaʻūpūlehu 海洋保护区（约 3.6 英里海岸、20 英寻以内）自 2016 年起禁止一切捕捞，DAR 说要等新的 Kaʻūpūlehu 渔业管理区规则生效才重开。
+regions:
+  - id: oahu
+    name_zh: 欧胡岛
+    description: 檀香山所在的岛，人最多、钓点最集中。南岸 Kewalo Basin 和北岸 Haleʻiwa 出包船；Kaʻena Point 是 ulua 岸钓圣地；ʻEwa Beach 有限定月份的 limu 采集区；Kāneʻohe 湾钓 ʻōʻio（北梭鱼）；Hanauma 湾、Pūpūkea（Shark's Cove）是保护区，以看为主。
+    zones: [ general ]
+    tide_station: { id: "1612340", name: "HONOLULU", lat: 21.3033, lng: -157.8645 }
+  - id: maui-nui
+    name_zh: 茂宜郡（茂宜、莫洛凯、拉奈）
+    description: 茂宜岛按单独的 Maui 岛规则（羊鱼、鹦嘴鱼更严）；Māʻalaea 港出包船（Lāhainā 港 2023 年大火后只恢复有限商业作业）；Kahului 港防波堤岸钓；Kāʻanapali 的 Kahekili 是草食鱼保护区；莫洛凯 Kaunakakai 码头岸钓。Kahoʻolawe 及其 2 海里内未经许可禁止进入。
+    zones: [ maui, general ]
+    tide_station: { id: "1615680", name: "KAHULUI", lat: 20.8949, lng: -156.469 }
+  - id: hawaii-island
+    name_zh: 夏威夷大岛
+    description: 西岸 Kona 是世界有名的蓝枪鱼港（Honokōhau），全段属西夏威夷区域渔业管理区（禁水肺鱼枪）；Kealakekua 湾、Puakō 礁石潜水；South Point（Ka Lae）悬崖钓 ulua。东岸 Hilo 湾按全州规定，河口抓萨摩亚蟹。
+    zones: [ west-hawaii, general ]
+    tide_station: { id: "1617433", name: "Kawaihae", lat: 20.0366, lng: -155.8294 }
+  - id: kauai
+    name_zh: 考艾岛
+    description: 最老、最绿的岛。Nāwiliwili 港出包船（Port Allen 港 2026 年泊位仍关闭）；Ahukini 公共钓鱼码头岸钓；北岸 Hāʻena 社区维生渔区对 ʻopihi、龙虾、章鱼、海胆有单独限额，冬季北岸大浪。
+    zones: [ general ]
+    tide_station: { id: "1611400", name: "NAWILIWILI", lat: 21.9544, lng: -159.3561 }
+waters:
+  - id: kahekili
+    name_zh: Kahekili 草食鱼渔业管理区（茂宜 Kāʻanapali）
+    short_zh: Kahekili
+    zone: maui
+    description: 茂宜岛北 Kāʻanapali 外，北界 Honokōwai Beach Park 向西 1,292 码，南界 Hanakaʻōʻō Beach 向西 335 码（HAR 13-60.7）。禁止捕捉、伤害、持有任何鹦嘴鱼（uhu）、舵鱼（nenue）、刺尾鲷（含 manini、kala 等）和所有海胆；其他鱼和无脊椎动物按一般规定可以抓。
+  - id: kipahulu
+    name_zh: Kīpahulu 社区维生渔区（茂宜东南）
+    short_zh: Kīpahulu
+    zone: maui
+    description: 茂宜东南岸 Kālepa Gulch 至 Puaʻaluʻu Gulch、约 60 m 水深以内（HAR 13-60.11，2024 年设立）。每人每日鱼类合计 10 条（akule 和入侵种不算）、ʻōmilu 1 条、kala 2 条；moi 5–9 月禁捕、限 11–18 英寸；ula 和 ula pāpapa 5–9 月禁捕、合计每日 2 只；ʻopihi 每日 40 个、壳 1¼–2 英寸，ʻOpihi Rest Area（ʻOheʻo Gulch 至 Kaʻū Bay）和潜水时禁采；本地 limu 不能连根采；禁用水肺捕捞，夜间潜水禁带渔具和渔获；Kukui Bay Sanctuary 禁止一切捕捞。
+  - id: maunalua-bay
+    name_zh: Maunalua 湾渔业管理区（欧胡东南）
+    short_zh: Maunalua 湾
+    zone: general
+    description: 欧胡东南 Kawaihoa Point（Spitting Caves）至 Diamond Head 浮标、再到 Diamond Head 灯塔连线以内（HAR 13-48.5，2025 年设立，含 Hawaiʻi Kai、ʻĀina Haina、Kāhala）。禁止捕捉和持有 ula（龙虾）、ula pāpapa（扇虾）、ʻalakuma 蟹、horned helmet 和 Triton's trumpet；日落后半小时至日出前半小时潜水禁带鱼枪、禁止潜水装备和鱼枪（或打到的鱼）同时持有。
+  - id: waikiki-diamond-head
+    name_zh: Waikīkī–Diamond Head 海岸渔业管理区（欧胡）
+    short_zh: Waikīkī–钻石头
+    zone: general
+    description: Waikīkī War Memorial Natatorium 的 ewa 侧墙至 Diamond Head 灯塔，高潮线向外至少 500 码或到礁缘（HAR 13-48）。偶数年全年开放、奇数年全年关闭：2026 年开放，2027-01-01 至 12-31 禁止一切捕捞、水里不能带渔具。开放年也只能用钓线、手抛网、抄网（收钓到的鱼）、鱼枪和徒手，18:00–6:00 禁用鱼枪。紧邻的 Waikīkī MLCD（Kapahulu 防波堤至 Natatorium）永久禁捕。
+  - id: ewa-limu
+    name_zh: ʻEwa Limu 管理区（欧胡南岸 ʻEwa Beach）
+    short_zh: ʻEwa Limu 区
+    zone: general
+    description: 欧胡南岸 ʻEwa Beach 外，从 Puʻuloa 靶场（gunnery range）西缘到 Muʻumuʻu Place、离岸 150 英尺以内（HRS 188-22.8）。只在 7 月、11 月、12 月的 6:00–18:00 可以徒手采 limu，所有种类合计每人每日 1 磅；其他月份没有许可证不能采任何 limu（原住民传统采集权除外）。
+  - id: haena
+    name_zh: Hāʻena 社区维生渔区（考艾北岸）
+    short_zh: Hāʻena
+    zone: general
+    description: 考艾北岸 Hāʻena 州立公园/Nā Pali 界至 Hāʻena/Wainiha 界、离岸 1 英里以内（HAR 13-60.8）。ʻopihi、pipipi、kūpeʻe、pūpū 只能在 ʻOpihi Management Area（Kēʻē 海滩以西至公园界、离岸 300 英尺内）采，合计每日 20 个；龙虾每日 2 只、只能徒手；每种海胆每日 5 个；heʻe 每日 2 只、只能徒手或用不超过 2 英尺的棍子；只准用 8 英尺以内的手矛（pole spear），禁用鱼枪（speargun）和夜间（18:00–6:00）叉鱼；不能卖渔获；Makua（Tunnels）礁湖 Puʻuhonua 未经许可禁止进入。
+  - id: milolii
+    name_zh: Miloliʻi 社区维生渔区（大岛南 Kona）
+    short_zh: Miloliʻi
+    zone: west-hawaii
+    description: 大岛西南岸 Kīpāhoehoe 的 Paʻakai Point 至 Kaunā Point、100 英寻以内（HAR 13-60.10，2022 年设立）。ʻopihi kōʻele 禁采，其他 ʻopihi 每人每日不超过一个一加仑袋，四处 Puʻuhonua 内禁采 ʻopihi；带卵的 ʻaʻama 母蟹禁捕；ula 每日 2 只；uhu ʻeleʻele、uhu uliuli 禁捕，uhu ʻahuʻula、pālukaluka 3–5 月禁捕、其余月份 14–20 英寸每日 1 条，其他 uhu 每日 3 条（最多 1 条终期雄鱼），禁止夜间叉 uhu；还有 kole、pākuʻikuʻi、ʻūʻū、ʻōpelu 的单独规定。
+alerts:
+  - title: DAR 夏威夷钓鱼法规（2025 年 5 月版手册与在线规定）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/
+    note: 全州季节、尺寸、限额和各保护区、渔业管理区的规定都在这里，以 HAR 条文为准；手册 2025 年 5 月版仍是最新版。截至 2026-12-19 正在禁捕期的有：ʻamaʻama（乌鱼，12–3 月）。龙虾（5–8 月）、Kona crab（5–9 月）、moi（6–8 月）目前开放。
+  - title: DAR 公告（规则变更、听证会、保护区重开）
+    url: https://dlnr.hawaii.gov/dar/announcements/
+    note: 新规则和听证会在这里先发布。2026 年在进行的：Kaʻūpūlehu 海洋保护区（大岛）重开和新渔业管理区规则、茂宜岛和夏威夷大岛的 Holomua 近岸管理提案、水族采集新规则。Waikīkī–Diamond Head 渔业管理区 2027 年全年关闭（奇数年关闭）。
+  - title: 非居民休闲海钓执照（NRMFL）与各类许可证
+    url: https://dlnr.hawaii.gov/dar/fishing/licenses-and-permits/
+    note: 15 岁及以上非居民海钓必须有，只能在 fishing.hawaii.gov 网上买（1 日、7 日、1 年）。Deep 7 底层鱼船只登记、刺网许可证也在这里办。客服 (808) 587-0109。
+  - title: 夏威夷卫生局（DOH）海水水质警告（褐水、污水）
+    url: "https://eha-cloud.doh.hawaii.gov/cwb/#!/landing"
+    note: 大雨后的褐水警告（brown water advisory）和污水溢流警告期间不要下水，也不要在受影响海岸采 limu、ʻopihi、海胆。DOH 提醒北岸欧胡、考艾、茂宜、大岛等没接下水道的地区大雨后积水也可能带病菌。
+activities:
+  tidepool:
+    intro: 夏威夷的"赶海"和美西完全不同：潮差只有 2 英尺左右，州法规定蛤、牡蛎、珍珠贝、鲍鱼、马蹄螺全年禁采，所以没有挖蛤。主要玩法是退潮时在礁石海岸撬 ʻopihi（帽贝）、抓 ʻaʻama 礁石蟹、在浅礁平台上找 heʻe（章鱼），在潮间带采 limu（海藻）和 wana、hāʻukeʻuke 海胆。ʻopihi 长在浪花拍打的礁石上，是全州最危险的海上采集，每年都有人被浪卷走；很多潮池又在 MLCD 保护区里（Hanauma、Pūpūkea、Kealakekua 等）只能看。夏季风浪小时最好，冬季北岸、西北岸大浪别去。
+    rules:
+      - 居民免费、不用登记；15 岁及以上的非居民赶海也算"take any marine life"，要有 Nonresident Recreational Marine Fishing License（NRMFL）。
+      - ʻopihi：壳的最长直径至少 1¼ 英寸（约 3.2 cm），只带肉的肉直径至少 ½ 英寸；全州没有数量限额。Hāʻena（考艾）只能在 ʻOpihi Management Area 采、与 pipipi 等合计每日 20 个；Kīpahulu（茂宜）每日 40 个、壳 1¼–2 英寸，Rest Area 和潜水时禁采；Miloliʻi（大岛）ʻopihi kōʻele 禁采、其他每人每日一加仑袋。
+      - heʻe（章鱼，含日章鱼和夜章鱼）至少 1 磅（约 450 g）；Hāʻena 每日 2 只、只能徒手或用 2 英尺以内的棍子。
+      - ʻaʻama 礁石蟹全州没有尺寸和数量限制；Miloliʻi 禁捕带卵母蟹，Mānele–Hulopoʻe MLCD（拉奈）只准从岸上用竿钓。萨摩亚蟹至少 6 英寸宽、禁捕母蟹和带卵蟹、禁用矛。
+      - limu：所有 Gracilaria 属（ogo、manauea）不能连固着器（holdfast）采、长满生殖小疙瘩的不能采，每人每日 1 磅（约 450 g）。其他 limu 全州没有限量，但 ʻEwa Limu 管理区只在 7、11、12 月 6:00–18:00 徒手采、所有种合计每日 1 磅；Pūpūkea MLCD 只准徒手采 limu kohu 和 līpeʻepeʻe 合计 2 磅（挤干）、留下固着器。
+      - 海胆全州没有尺寸和数量限制；Hāʻena 每种每日 5 个；Kahekili（茂宜）禁采一切海胆；Old Kona Airport MLCD（大岛）只在 6/1–10/1 用手动工具、不用水肺采 wana、wana halula、hāʻukeʻuke。
+      - 任何时候都不能采：活珊瑚、live rock（任何长着海洋生物的天然硬底，翻石头后要放回原样）、沙子和珊瑚碎石，以及蛤、牡蛎、鲍鱼等被列为全年禁采的贝类。海参只能个人用、每人每日 10 只。
+      - MLCD（Hanauma、Waikīkī、Pūpūkea、Kealakekua A 区、Honolua–Mokulēʻia、Molokini、Mānele–Hulopoʻe 等）、ʻĀhihi-Kīnaʻu 自然保护区、Paikō 潟湖等禁止采集（个别有例外，见各地点）；Kahoʻolawe 岛及 2 海里内未经许可禁止进入。
+      - 海龟（honu）和夏威夷僧海豹（ʻīlioholoikauaua）受州和联邦保护，不能骚扰、触摸、喂食；NOAA 建议离海龟至少 10 英尺、离僧海豹至少 50 英尺（带幼崽的母海豹 150 英尺），岸上水里都一样。
+      - 很多海岸要穿过私人土地，没有公共通道时要先得到地主同意。
+    gear:
+      - 潮汐表和海浪预报（出发前看 NWS 高浪警报，冬季北岸、西北岸常有大浪）
+      - 防滑礁鞋（tabi，毡底防滑）——夏威夷礁石滑，别穿拖鞋
+      - 手套、ʻopihi 刀（钝头小刀或撬棒）
+      - 1¼ 英寸的量 ʻopihi 圈或尺
+      - 网袋、带冰的小冷藏箱
+      - 采 limu 的剪刀和袋子（ogo 要留下固着器）
+      - 结伴同行；采 ʻopihi 时有人专门盯浪
+    sources:
+      - title: DAR Marine Invertebrates and Limu（ʻopihi、heʻe、萨摩亚蟹、limu、海参、珊瑚和 live rock）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: HAR 13-93 Limu（Gracilaria 规定条文）
+        url: https://dlnr.hawaii.gov/dar/files/2014/05/ch93.pdf
+      - title: DAR 欧胡岛管理区（ʻEwa Limu 管理区、Pūpūkea MLCD、Hanauma MLCD 等）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 夏威夷大岛管理区（Old Kona Airport MLCD、Miloliʻi CBSFA 等）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: DAR 茂宜郡管理区（Kahekili、Kīpahulu、Mānele–Hulopoʻe 等）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 非居民休闲海钓执照 FAQ（2025-07-14）
+        url: https://dlnr.hawaii.gov/dar/files/2025/01/NRMFL-FAQs.pdf
+      - title: NOAA Fisheries Viewing Marine Wildlife in Hawaiʻi（海龟、僧海豹、海豚、座头鲸距离）
+        url: https://www.fisheries.noaa.gov/pacific-islands/marine-life-viewing-guidelines/viewing-marine-wildlife-hawaii
+  shore:
+    intro: 夏威夷岸钓的招牌是 ulua：夜里在礁石岸、悬崖用长竿挂整条鱼或章鱼当饵，竿梢挂铃铛等几十磅的浪人鲹（GT）咬口；白天用轻竿抛假饵（whipping）钓小 ulua，也就是 pāpio。港口和码头夜里打灯钓 akule（大眼凹肩鲹，小的叫 halalū），夏末秋初满港钓 ʻoama（羊鱼苗），沙滩浪区钓 moi（马鲅）和 ʻōʻio（北梭鱼）。欧胡 Kaʻena Point、大岛 South Point、茂宜 Kahului 港、考艾 Ahukini 码头都是老钓场。
+    rules:
+      - 居民免费；15 岁及以上非居民要 NRMFL（1 日、7 日或 1 年，网上买）。
+      - ulua 和 pāpio（所有 Caranx 属鲹和几种 Carangoides，含 ʻōmilu）至少 10 英寸（约 25 cm，叉长），每人每日合计 20 条（商业执照除外），卖鱼要 16 英寸以上。
+      - 其他常见岸钓鱼（叉长）：ʻōʻio ≥14 英寸；moi ≥11 英寸、每日 15 条、6–8 月禁捕；ʻamaʻama（乌鱼）≥11 英寸、12–3 月禁捕；āholehole ≥5 英寸；awa（虱目鱼）≥9 英寸；kūmū ≥10 英寸、moano ≥7 英寸；ʻoama（7 英寸以下的 weke）每日 50 条；manini ≥6 英寸；kala ≥14 英寸、每日 4 条；uhu ≥10 英寸（四种大型 uhu ≥14 英寸）、合计每日 2 条。茂宜岛羊鱼和鹦嘴鱼更严（见管理区说明）。
+      - 鲨鱼和魟/鹞鲼：在州水域故意捕捉、缠住或杀死任何鲨鱼或魟都违法（HRS 188-39.5、188-40.8）；钓到了不要拖上岸，尽量靠近钩子剪线放走。持有、买卖鱼翅也违法。
+      - 海龟、僧海豹：不要在海龟换气的地方下竿，DAR 建议用无倒刺圆形钩；钓到或缠住海龟、僧海豹不要硬拉，立刻打海洋动物救援热线 1-888-256-9840。
+      - 很多港口和码头是渔业管理区，线数和网具受限：Ala Wai 运河、Heʻeia Kea 码头、Pōkaʻī 湾、Haleʻiwa 港内每人 1 根线、最多 2 个钩，螃蟹网最多 10 个（直径 2 英尺以内）；Kahului 港最多 2 根竿、每人每日海洋生物合计 50 个；Nāwiliwili、Port Allen、Hanamāʻulu 湾每人每日 akule 75 条；多数港口禁止钩扎（snagging）。
+      - 网具：手抛网网目至少 2 英寸；抄网/手网（含柄）任何一边不超过 3 英尺；用刺网要许可证并遵守长度、看守时间等规定（茂宜岛海岸 3 英里内禁用）。
+      - 卖鱼要有商业执照；不要在游泳的人附近杀鱼、丢鱼内脏。
+    gear:
+      - ulua 夜钓：12–14 英尺重型冲浪竿、大型鼓轮、80–130 磅主线、滑动挂饵钓组、竿梢铃铛、竿架、长柄鱼钩（gaff）
+      - pāpio 白天：9–11 英尺中型竿、纺车轮、浮水或下沉假饵（whipping）
+      - akule 和 ʻoama：轻竿、小钩或 sabiki 钓组、虾肉饵、夜钓用的灯
+      - moi 和 ʻōʻio：沙滩竿、沙虫或虾、蟹饵
+      - 礁鞋（tabi）、头灯、钳子、剪线钳（放生鲨鱼和海龟）
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（全州鱼类尺寸、限额、鲨鱼和海龟）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: DAR Gear Restrictions（网具、鱼枪、潜水旗）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: HAR 13-95 Rules Regulating the Taking and Selling of Certain Marine Resources（2024-02-22 修订汇编）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: HAR 13-95.1 Island-Based Fisheries Rules（茂宜岛羊鱼和鹦嘴鱼）
+        url: https://dlnr.hawaii.gov/dar/files/2021/11/ch95-1rev.pdf
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；海龟、僧海豹安全钓法第 66 页）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: DAR Special Provisions, Licenses, and Permits（鲨鱼、鱼翅、投喂鲨鱼）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/special-provisions-licenses-and-permits/
+      - title: DAR Licenses and Permits（NRMFL、刺网许可证）
+        url: https://dlnr.hawaii.gov/dar/fishing/licenses-and-permits/
+  boat:
+    intro: 夏威夷离岸几英里就是几千英尺深的蓝水，出海主要是拖钓大型远洋鱼：太平洋蓝枪鱼（kajiki/aʻu）、黄鳍和大眼金枪鱼（ahi）、鲣鱼（aku）、鬼头刀（mahimahi）、刺鲅（ono）。大岛 Kona 的 Honokōhau 港风平浪静、是世界有名的蓝枪鱼港，欧胡 Kewalo 和 Haleʻiwa、茂宜 Māʻalaea、考艾 Nāwiliwili 都有包船，多数 4、6、8 小时可选。夏威夷包船的渔获通常归船家，乘客只分一部分鱼肉，订船前问清楚。另有船底钓 Deep 7 底层鱼（ʻōpakapaka 等）和用平网抓 Kona crab。
+    rules:
+      - 非居民（15 岁及以上）坐包船也要自己有 NRMFL——包船的商业执照只覆盖船员，不覆盖乘客；DAR 建议同船不钓鱼的非居民也买。
+      - 远洋鱼：州法对 mahimahi、ono、aku 和枪鱼没有尺寸和数量限制；ahi（黄鳍、大眼）不足 3 磅不能卖、不能用矛打。联邦 50 CFR 665 只对 Deep 7 设了非商业限额，远洋鱼没有休闲限额。
+      - Deep 7（onaga、ʻōpakapaka、ehu、kalekale、gindai、hāpuʻupuʻu、lehi）：无商业执照的每人每日合计 5 条（联邦：每人每趟合计 5 条，包船乘客也算）；船只要在 DAR 登记并在船身标 BF 号；在联邦水域还要 NOAA 的 MHI 非商业底层鱼许可证（包船乘客除外）；禁用笼、拖网、底延绳和网。年度捕捞上限（ACL）2026–27 渔季（9/1–8/31）为 493,000 磅，NOAA 最新统计已捕 2.4%、开放中；达到上限会宣布关闭到渔季结束。限制捕捞区（BRFA）目前全部开放。
+      - Kona crab（旭蟹）：5–9 月禁捕禁持有；背甲长至少 4 英寸；带卵的立即放回；禁用矛。ula（龙虾）5–8 月禁捕、禁用矛、禁捕母虾。
+      - 鲨鱼、魟、鹞鲼：州水域内禁止故意捕捉和杀死，钓到剪线放走；在 FAD（浮标集鱼器）上系船、登上、损坏都违法。
+      - 座头鲸冬季来夏威夷（包船常写 12–5 月），联邦法律禁止以任何方式（船、皮划艇、无人机、游泳）接近到 100 码以内；也禁止和长吻原海豚（spinner dolphin）游泳或接近到 50 码以内。
+      - 保护区：Molokini Shoal MLCD 只准在外圈 B 区拖钓；Honolua–Mokulēʻia、Hanauma 等 MLCD 禁捕（Hanauma 禁止驾船）；Kahoʻolawe 及 2 海里内未经许可禁止进入；西北夏威夷群岛（Papahānaumokuākea）属国家海洋保护区，没有许可不能去。
+      - 卖鱼要商业执照（包船船员的商业船只执照已涵盖船员）；从私人船到联邦水域钓鱼的 16 岁以上美国居民可能要在 NOAA NSAR 登记（见执照说明）。
+    gear:
+      - 晕船药（海峡风浪大，尤其茂宜–莫洛凯之间和冬季北岸）
+      - 防晒霜、帽子、偏光墨镜、薄长袖
+      - 带冰的冷藏箱装分到的鱼肉
+      - 私人船：救生衣、VHF 无线电、EPIRB；底钓要电动卷线器和 300 英尺以上的线
+      - 非居民执照截图
+    sources:
+      - title: DAR Bottom Fishing（Deep 7 限额、船只登记、BRFA 全部开放）
+        url: https://dlnr.hawaii.gov/dar/fishing/bottom-fishing/
+      - title: NOAA Fisheries Pacific Islands Annual Catch Limits（Deep 7 2026–27 ACL 与已捕比例）
+        url: https://www.fisheries.noaa.gov/pacific-islands/commercial-fishing/pacific-islands-annual-catch-limits
+      - title: 50 CFR 665.212 Deep 7 非商业限额（eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+      - title: 50 CFR 665.203 MHI 非商业底层鱼许可证（eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.203
+      - title: NOAA Fisheries Main Hawaiian Islands Deep 7 Bottomfish
+        url: https://www.fisheries.noaa.gov/species/main-hawaiian-islands-deep-7-bottomfish
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；商业船只执照不豁免乘客第 62 页）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: DAR Marine Invertebrates and Limu（Kona crab、龙虾）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR 茂宜郡管理区（Molokini、Honolua、Kahoʻolawe）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: NOAA National Saltwater Angler Registry（夏威夷不在豁免州名单）
+        url: https://www.fisheries.noaa.gov/recreational-fishing-data/national-saltwater-angler-registry
+      - title: NOAA Fisheries Viewing Marine Wildlife in Hawaiʻi（座头鲸 100 码、长吻原海豚 50 码）
+        url: https://www.fisheries.noaa.gov/pacific-islands/marine-life-viewing-guidelines/viewing-marine-wildlife-hawaii
+  dive:
+    intro: 夏威夷水暖（约 75–81°F / 24–27°C）、能见度好，自由潜叉鱼（spearfishing）是本地传统：在礁石上用手矛（三叉 pole spear）或鱼枪打 uhu（鹦嘴鱼）、weke 和 kūmū（羊鱼）、manini、pāpio，夜里潜水徒手抓 ula（龙虾），浅礁上找 heʻe（章鱼）。全州可以叉鱼，但龙虾和一切甲壳类绝不能用矛扎；大岛西岸（西夏威夷）禁止水肺叉鱼；MLCD 保护区内只能看。
+    rules:
+      - 居民免费；15 岁及以上非居民要 NRMFL。
+      - 鱼枪和手矛：所有鱼都可以叉，但要遵守尺寸和季节；任何时候都不能叉龙虾、螃蟹等甲壳类（引进的淡水虾除外）、海龟和海洋哺乳动物；禁止用枪械（只有已用 gaff 钩住的金枪鱼和枪鱼例外）。ʻōpakapaka、onaga、uku 叉到的不足 1 磅、ahi 不足 3 磅违法。
+      - 西夏威夷（Ka Lae 至 ʻUpolu Point）禁止水肺叉鱼，也不能同时持有水肺和鱼枪或叉到的鱼；Kīpahulu（茂宜）禁用水肺捕捞。Hāʻena（考艾）只准 8 英尺以内手矛、禁用鱼枪、18:00–6:00 禁叉鱼；Maunalua 湾和 Waikīkī–Diamond Head 夜间禁用鱼枪；Miloliʻi 禁止夜间叉 uhu。
+      - ula（龙虾）：背甲长至少 3¼ 英寸，5–8 月禁捕，禁捕母虾和带卵虾，禁用矛和鱼枪（一般徒手抓），必须整只带回、不能拆头去尾。ula pāpapa（扇虾）尾宽至少 2¾ 英寸、同样 5–8 月禁捕、禁捕带卵、禁用矛。Maunalua 湾全年禁捕两种龙虾。
+      - uhu（鹦嘴鱼）每人每日合计 2 条，一般 ≥10 英寸、uhu ʻeleʻele/pālukaluka/uliuli/ʻahuʻula ≥14 英寸；茂宜岛禁捕 uhu ʻeleʻele 和 uhu uliuli；Kahekili（茂宜）禁捕一切 uhu、刺尾鲷、nenue 和海胆。heʻe 至少 1 磅。
+      - 潜水旗：叉鱼和其他潜水者必须用潜水旗标示位置（水面旗至少 12×12 英寸，16 英尺以上船上挂至少 20×24 英寸并配蓝白 Alpha 旗），除紧急情况外不能在离旗 100 英尺以外浮出；不潜水时收旗；夜间旗要有灯，100 英尺外看得见。
+      - 禁止投喂鲨鱼；鲨鱼和魟受保护。DAR 建议渔获放在身边或装进水面的密封浮筒，别让僧海豹把潜水员和"免费午餐"联系起来；僧海豹来了先停下等它离开。
+      - 不要碰、站在珊瑚上；不能拿 live rock 和珊瑚；不要追赶、触摸海龟。休闲水族采集只能用 3 英尺以内的手网。
+    gear:
+      - 低容积面镜、长脚蹼、2–3 mm 湿衣或防晒衣、手套（抓龙虾）、潜水袜
+      - 三叉手矛（pole spear）或鱼枪
+      - 浮标加潜水旗（至少 12×12 英寸），可放渔获的密封浮筒
+      - 量龙虾背甲的量规（3¼ 英寸）、鱼尺
+      - 夜潜用的潜水灯
+      - 潜伴——夏威夷离岸流和浪涌很强，不要单独下水
+    sources:
+      - title: DAR Gear Restrictions（鱼枪、枪械、甲壳类禁叉）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: DAR Special Provisions, Licenses, and Permits（潜水旗 HAR 13-245-9、投喂鲨鱼）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/special-provisions-licenses-and-permits/
+      - title: DAR Marine Invertebrates and Limu（ula、ula pāpapa、heʻe）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR Marine Fishes and Other Vertebrates（uhu、羊鱼、manini）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: DAR 夏威夷大岛管理区（West Hawaiʻi Regional FMA 禁水肺叉鱼）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: HAR 13-60.4 West Hawaiʻi Regional Fishery Management Area（2025-01-02 修订）
+        url: https://dlnr.hawaii.gov/dar/files/2025/01/ch60.4rev2.pdf
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；僧海豹与潜水建议第 66 页）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+mpa:
+  file: mpa-hi.geojson
+  source: DAR
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/
+verified: 2026-12-19

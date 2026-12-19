@@ -1,0 +1,97 @@
+name_zh: 夏威夷龙虾
+name_en: Hawaiian Spiny Lobster (Ula)
+scientific: Panulirus marginatus, Panulirus penicillatus
+aliases: [ ula, 龙虾, 夏威夷刺龙虾, banded spiny lobster, pronghorn spiny lobster, green spiny lobster, ula poni, ula hiwa ]
+category: shrimp-lobster
+edibility: 5
+edibility_note: 尾肉厚实、甜而有弹性，和加州龙虾、日本伊势龙虾一个档次；头里的虾膏也很鲜。
+activities: [ dive, boat, shore ]
+summary: 夏威夷礁石洞里的刺龙虾，没有大钳、触角粗长；夜里潜水用手抓是本地经典玩法，但只有 9 月到次年 4 月能抓，母虾一律放回，任何时候都不能用矛扎。
+identification: |
+  典型的刺龙虾：没有大螯，两根粗壮带刺的长触角，头胸甲上布满向前的尖刺，眼睛上方有一对大角。背甲长（从两眼之间的角到头胸甲后缘）一般 3–5 英寸。
+  夏威夷有两种：ula（banded spiny lobster，P. marginatus，夏威夷特有）身体红褐到紫褐色，腹部每节后缘有白色横带，触角和脚有白色斑纹，多在稍深的礁石和岩洞；pronghorn spiny lobster（P. penicillatus，又叫 green spiny lobster）体色偏绿褐到黑褐，脚上有纵向浅色条纹，喜欢浪大的浅礁边。
+  分公母（夏威夷只能留公虾）：母虾最后一对步足末端是小钳子状，腹部下面的游泳足是双叉、较大（用来抱卵）；公虾最后一对步足和其他脚一样是尖的，游泳足只有一片叶状。
+lookalikes:
+  - name: 扇虾（Slipper Lobster，ula pāpapa）
+    scientific: Scyllarides squammosus
+    note: 夏威夷另一种常见"龙虾"：身体扁平，没有长触角，只有一对像铲子的扁平板。规定和刺龙虾不同：尾宽（第一、二腹节之间）至少 2¾ 英寸，5–8 月同样禁捕，可以留母虾但带卵的不能留，同样禁用矛。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/294603609/medium.jpg
+      credit: (c) max_forster, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/294603609
+  - name: 加州龙虾（California Spiny Lobster）
+    species: spiny-lobster
+    note: 同属的近亲，只在加州南部和墨西哥；外形几乎一样，规定按加州。
+habitat: 夏威夷各岛的礁石洞、岩缝、礁台边缘的凹槽和熔岩管，白天躲在洞里，只露出触角，晚上出来觅食。pronghorn 多在浪打的浅礁（几英尺到 30 英尺），banded 多在稍深处（可到 100 英尺以上）。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    夜潜徒手抓：夜里用潜水灯沿礁石边、洞口找露出来的触角，戴厚手套从虾身后方快速按住头胸甲，往外拉出来。白天也可以找洞，但虾会往里缩。
+    龙虾笼或网：在礁石边放带饵的笼子或网（笼子规格见当地法规）。任何时候都不能用矛、鱼枪扎——扎过的虾不能持有，也不能卖。
+    夏威夷规定只能留公虾、整只带回，抓到先翻过来看最后一对步足和游泳足分公母，再量背甲。
+  gear: 潜水灯（夜潜要两盏）、厚手套、量背甲的量规（3¼ 英寸）、网袋、潜水旗和浮标；船上放笼要合法的笼子和浮标。
+  best_time: 开放季（9 月至次年 4 月）的夜里，最好是无月或月亮小的晚上、浪小的时候。冬季北岸浪大，多去南岸、背风的海岸。
+  tips: 先找到洞口的两根触角，等确定大小再出手；虾被抓住尾巴时会猛弹，所以按住头胸甲。浪涌大的洞口不要把手伸进去太深，小心海鳗（puhi）。
+eating:
+  taste: 尾肉白、紧实、清甜，虾膏鲜香。
+  prep: 抓到后放在湿冷的地方保活，或冰镇；煮之前刷洗外壳。整只蒸或煮 8–12 分钟（看大小），也可以对半劈开烤。夏威夷规定虾在运输、持有时要整只，不能先拆头去尾。
+  recipes: [ 姜葱焗龙虾, 上汤龙虾伊面, 蒜蓉蒸龙虾, 黄油烤龙虾, 龙虾刺身 ]
+safety:
+  level: low
+  notes:
+    - 龙虾壳上的刺很尖，徒手抓一定要戴厚手套。
+    - 夜潜风险高：结伴、带两盏灯、打潜水旗（夜里要有灯），提前看好出入水点；夏威夷礁石区离岸流和浪涌很强。
+    - 海鳗常和龙虾住在同一个洞里，不要把手伸进看不清的洞。
+regulations:
+  hi:
+    status: restricted
+    status_note: 全州 5–8 月禁捕（HAR 13-95-53、HRS 188-57）；全年禁捕母虾和带卵虾；欧胡 Maunalua 湾渔业管理区 2025 年起全年禁捕。全州没有每日只数限额，几个社区维生渔区每日 2 只。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 背甲长（carapace length）至少 3¼ 英寸（约 8.3 cm），从两眼上方两根最大角刺之间的脊量到背甲后缘。
+    bag_limit: 全州无每日限额（只能留公虾）。Hāʻena（考艾）每日 2 只；Kīpahulu（茂宜）与扇虾合计每日 2 只；Miloliʻi（大岛）每日 2 只。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 04-30
+        note: 全州每年 5–8 月禁捕、禁持有；扇虾（ula pāpapa）同样 5–8 月禁捕。
+      - waters:
+          - kipahulu
+        area: Kīpahulu 社区维生渔区（茂宜东南）
+        open:
+          - from: 10-01
+            to: 04-30
+        note: Kīpahulu 5–9 月禁捕 ula 和 ula pāpapa，开放期两种合计每人每日 2 只。
+      - waters:
+          - maunalua-bay
+        area: Maunalua 湾渔业管理区（欧胡东南，HAR 13-48.5）
+        open: []
+        note: 全年禁止捕捉和持有 ula 和 ula pāpapa。
+    methods: 任何时候都不能用矛、鱼枪扎（全州所有甲壳类都禁叉）；一般徒手（戴手套）抓。必须整只带回，不能拆头去尾或弄残。Hāʻena 只能徒手。
+    other:
+      - 禁止捕捉、杀死母虾，带卵的虾不能持有；分辨公母见 DAR "How to Determine Sex of Regulated Invertebrates"。
+      - 扇虾 ula pāpapa（Scyllarides squammosus、S. haanii）：5–8 月禁捕，尾宽至少 2¾ 英寸，禁用矛，整只带回，带卵的不能留（母扇虾不带卵可以留）。
+      - Miloliʻi CBSFA（大岛）：ula 每人每日 2 只；Hāʻena CBSFA（考艾）：每人每日 2 只、只能徒手、不能卖。
+      - MLCD 保护区内禁捕。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（ula、ula pāpapa）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR How to Determine Sex of Regulated Invertebrates
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/how-to-determine-sex-of-regulated-invertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-53、§13-95-54）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 欧胡岛管理区（Maunalua Bay FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 夏威夷大岛管理区（Miloliʻi CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/165293041/medium.jpeg
+  credit: (c) David Rolla, some rights reserved (CC BY-NC), uploaded by David Rolla
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/165293041

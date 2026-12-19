@@ -1,0 +1,52 @@
+state: hi
+region: hawaii-island
+zone: west-hawaii
+name_zh: Puakō 礁（大岛 South Kohala）
+name_en: Puakō Bay & Puakō Reef (South Kohala)
+kind: dive-site
+activities: [ dive, shore, tidepool ]
+coords: { lat: 19.97409, lng: -155.83159 }
+summary: 大岛西北 South Kohala 的 Puakō 村外有一条长长的岸礁，礁平台浅、礁外缘陡，浮潜、自由潜叉鱼和礁石岸钓都很受欢迎。这里是 Puakō 湾渔业管理区和鱼类补充区，网具和水族采集受限制，全区禁止水肺叉鱼。
+species:
+  - id: parrotfish
+    activities: [ dive ]
+    note: 只能自由潜叉（西夏威夷禁止水肺叉鱼）；全州合计每日 2 条，大型种 ≥14 英寸。
+  - id: goatfish
+    activities: [ dive, shore ]
+    note: kūmū ≥10 英寸、moano ≥7 英寸。
+  - id: convict-tang
+    activities: [ dive, shore ]
+    note: manini ≥6 英寸；网具只准手抛网。
+  - id: giant-trevally
+    activities: [ shore, dive ]
+    note: 礁外缘清晨黄昏钓或叉 pāpio。
+  - id: day-octopus
+    activities: [ dive, tidepool ]
+    note: heʻe ≥1 磅。
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    note: 5–8 月禁捕；禁用矛、禁捕母虾。
+  - id: hawaiian-sea-urchin
+    activities: [ tidepool ]
+  - id: aama-crab
+    activities: [ tidepool ]
+best_time: 早上风小、水清；冬季偶有西北涌浪。礁平台大退潮时适合找章鱼。
+access: 从 Queen Kaʻahumanu Hwy 转 Puakō Beach Dr，沿路有多处公共海岸通道（标示 Shoreline Access）和小停车区；Puakō 船坡道在村子北端。不要在私人住宅前停车或穿越私人土地。
+mpa:
+  status: inside
+  note: Puakō Bay & Puakō Reef FMA（HAR 13-54，船坡道西缘至 Puakō Beach Rd 南端小湾、离岸至少 250 码或到礁缘）：只准用手抛网，禁止其他网具和喂鱼。又属 Puakō–ʻAnaehoʻomalu 鱼类补充区（禁止水族采集、禁止刺网）和西夏威夷区域渔业管理区（禁止水肺叉鱼，不能同时带水肺和鱼枪或叉到的鱼）。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+hazards:
+  - 礁外缘水流强，自由潜要有潜伴并挂潜水旗。
+  - 礁平台上珊瑚锋利，不要踩珊瑚。
+tips:
+  - 西夏威夷禁捕黑鳍、白鳍、灰礁鲨、虎鲨、鲸鲨和几种魟、鹞鲼；叉鱼时被鲨鱼跟上就收工上岸。
+sources:
+  - title: DAR 夏威夷大岛管理区（Puakō Bay & Reef FMA、West Hawaiʻi FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+  - title: HAR 13-60.4 West Hawaiʻi Regional FMA（2025-01-02 修订 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2025/01/ch60.4rev2.pdf
+  - title: DAR Marine Fishes and Other Vertebrates
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+verified: 2026-12-19
+tide_station: { id: "1617433", name: Kawaihae, distance_km: 7 }

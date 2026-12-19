@@ -1,0 +1,41 @@
+state: hi
+region: maui-nui
+zone: general
+name_zh: Kaunakakai 码头（莫洛凯岛）
+name_en: Kaunakakai Wharf & Harbor (Molokaʻi)
+kind: pier
+activities: [ shore ]
+coords: { lat: 21.084, lng: -157.0257 }
+summary: 莫洛凯岛南岸 Kaunakakai 小镇伸进海里的长码头，是全岛最方便的岸钓点：码头和小船港钓 pāpio、akule、ʻoama，周围是浅礁平台。莫洛凯按全州规定（不适用茂宜岛规则）。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 码头边钓 pāpio，≥10 英寸。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: 夜里码头灯光下钓 akule/halalū。
+  - id: goatfish
+    activities: [ shore ]
+    note: ʻoama 季用小钩钓；莫洛凯按全州规定（7 英寸以下每日 50 条）。
+  - id: bonefish
+    activities: [ shore ]
+    note: 南岸浅滩和码头两侧沙底有 ʻōʻio，≥14 英寸。
+best_time: 全年；南岸背风，清晨黄昏和夜间较好。下午贸易风大时码头上风很强。
+access: 码头在 Kaunakakai 镇南端（Kaunakakai Pl 尽头），按现场标示进入和停车；港口由 DOBOR 和州交通厅（DOT Harbors）共用（DOBOR 办公室 (808) 553-1742），有一条 12 英尺宽下水坡道。货船和渡轮作业区不要进入。
+mpa:
+  status: inside
+  note: Kaunakakai Harbor 港湾管理区：商业港 1A 区可用手抛网和竿钓（用网需许可和 DOT 同意），1B 区只准手抛网和竿钓；小船港 2 区只准竿钓和 3 英尺以内的手网（抓虾或收钓到的鱼）。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+hazards:
+  - 码头有车辆和货运作业，注意避让；夜钓带灯。
+tips:
+  - 莫洛凯岛很多海岸要经过私人土地，尊重当地社区，岸边不要乱停车。
+sources:
+  - title: DOBOR Kaunakakai Small Boat Harbor
+    url: https://dlnr.hawaii.gov/dobor/kaunakakai-small-boat-harbor/
+  - title: DAR 茂宜郡管理区（Kaunakakai Harbor）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+  - title: DAR Marine Fishes and Other Vertebrates
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+verified: 2026-12-19
+tide_station: { id: "1613198", name: Kaunakakai, distance_km: 0.7 }

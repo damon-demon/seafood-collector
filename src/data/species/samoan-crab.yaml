@@ -1,0 +1,72 @@
+name_zh: 青蟹
+name_en: Samoan Crab (Giant Mud Crab)
+scientific: Scylla serrata
+aliases: [ 萨摩亚蟹, 锯缘青蟹, 泥蟹, 膏蟹, 肉蟹, Samoan crab, mud crab, mangrove crab, 1926 年引进夏威夷 ]
+category: crab
+edibility: 5
+edibility_note: 就是华人熟悉的青蟹（膏蟹、肉蟹），螯大肉多、膏黄香浓；夏威夷只准留公蟹，所以都是"肉蟹"。
+activities: [ shore, tidepool ]
+summary: 华人熟悉的青蟹，夏威夷 1926 年从萨摩亚引进，现在住在各岛河口、红树林和泥底海湾里；用蟹网或蟹笼就能抓，但只能留 6 英寸以上的公蟹。
+identification: |
+  背甲宽而光滑、略呈横椭圆形，前侧缘各有 9 个锯齿状尖齿（"锯缘"），额前有 4 个钝齿。体色墨绿到褐绿，有时带细网纹；一对大螯非常粗壮，内侧常带橘色或蓝色。最后一对步足扁平成桨状，会游泳。成蟹背甲宽常见 6–8 英寸（约 15–20 cm），能长到 2 公斤以上。
+  分公母：翻过来看腹部（"脐"）——公蟹是窄长的倒 T 形或三角形，从基部到末端逐渐变尖；母蟹是宽圆的半圆形，前两节和身体差不多宽。夏威夷规定只能留公蟹。
+lookalikes:
+  - name: 白蟹（White Crab，pāpaʻi kūhonu）
+    scientific: Portunus sanguinolentus
+    note: 梭子蟹形，背甲两侧有一根长尖刺，背上三个深红圆斑，个头小，多在沙底海湾。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/43974213/medium.jpg
+      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/43974213
+  - name: 珍宝蟹（Dungeness Crab）
+    species: dungeness-crab
+    note: 美西冷水的大蟹，外形差别明显（背甲宽圆带细颗粒、螯末端白色），不在夏威夷。
+habitat: 河口、红树林、泥底或泥沙底的海湾和潟湖、鱼塘水道，常在半咸水里打洞。夏威夷各岛都有：欧胡 Pearl Harbor、Kāneʻohe 湾，大岛 Hilo 的 Wailoa 河口和 Waiākea 鱼塘，莫洛凯南岸红树林，考艾 Hanalei、Wailua 一带河口等。原产印度–西太平洋。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    蟹网（crab net，一种扁平的圆形网圈）或蟹笼：用鱼头、鸡肉、罐头鱼做饵，傍晚到夜间放在河口、码头边、红树林水道的泥底，每 15–30 分钟拉一次。也有人用长竿挂饵慢慢拉到岸边再用抄网抄。
+    夏威夷规定禁止用矛扎；抓上来先看脐，母蟹和带卵蟹立即放回，再量背甲宽（最宽处，含侧刺）。
+  gear: 蟹网（多数港湾渔业管理区要求直径不超过 2 英尺、最多 10 个，Hilo 湾最多 5 个）、饵、量蟹尺（6 英寸）、长柄抄网、厚手套、带盖的桶或冷藏箱。
+  best_time: 全年都能抓；涨潮和夜间较活跃，大雨后河口水太浑太淡时较差。
+  tips: 青蟹的大螯能夹断手指，抓的时候从后面按住背甲，用绳子或橡皮筋把螯绑起来。
+eating:
+  taste: 肉多结实、鲜甜，大螯肉最饱满；公蟹肉厚。
+  prep: 活蟹先放冰箱冷藏或冰水里 10–20 分钟让它"睡着"，再刷洗、绑好或去螯；蒸 12–18 分钟（看大小），或斩件炒。
+  recipes: [ 姜葱炒青蟹, 清蒸肉蟹, 咖喱炒蟹, 黑椒蟹, 青蟹砂锅粥 ]
+safety:
+  level: caution
+  notes:
+    - 大螯力气极大，抓蟹、解网时戴厚手套，别用手指去碰螯。
+    - 河口、港湾的蟹可能受污水和重金属污染；夏威夷卫生局建议大雨后的褐水期间远离受影响水域，不要在排水口附近抓来吃。
+    - 一定要煮熟再吃；死蟹容易变质，不要吃。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放；只能留背甲宽 6 英寸以上的公蟹（HAR 13-95-52）。全州没有每日只数限额，Hilo 湾和 Waiākea 每日 3 只。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 背甲宽（width across back）至少 6 英寸（约 15 cm）。
+    bag_limit: 全州无每日限额；Hilo 湾、Wailoa 河、Wailuku 河和 Waiākea 公共钓鱼区每人每日 3 只。
+    methods: 蟹网、蟹笼或挂饵的钓线，用抄网收；禁止用矛扎。港湾渔业管理区对蟹网数量和尺寸有限制（如 Ala Wai、Heʻeia Kea 等最多 10 个、直径 2 英尺以内；Hilo 湾最多 5 个、2 英尺以内、网目至少 2 英寸、要随时看守）。
+    other:
+      - 禁止捕捉、杀死母蟹；带卵的不能留。分辨公母见 DAR "How to Determine Sex of Regulated Invertebrates"（看腹部"脐"的形状）。
+      - Hilo 湾一带还禁止持有腹部缺损、被刺穿的蟹，Wailoa 河内禁用手抛网和矛。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（Samoan crab）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR How to Determine Sex of Regulated Invertebrates
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/how-to-determine-sex-of-regulated-invertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-52）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 夏威夷大岛管理区（Hilo Bay、Waiākea Public Fishing Area）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: DAR 欧胡岛管理区（Ala Wai、Heʻeia Kea 等港湾规定）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/5883138/medium.jpeg
+  credit: (c) Sascha Schulz, some rights reserved (CC BY-NC), uploaded by Sascha Schulz
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/5883138

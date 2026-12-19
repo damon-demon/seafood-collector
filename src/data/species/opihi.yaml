@@ -1,0 +1,74 @@
+name_zh: 夏威夷帽贝
+name_en: ʻOpihi (Hawaiian Limpets)
+scientific: Cellana exarata, Cellana sandwicensis, Cellana talcosa
+aliases: [ ʻopihi, opihi, 帽贝, 笠贝, ʻopihi makaiauli（黑脚）, ʻopihi ʻālinalina（黄脚）, ʻopihi kōʻele（大颗）, blackfoot opihi, yellowfoot opihi, limpet ]
+category: snail
+edibility: 5
+edibility_note: 夏威夷最珍贵的海味之一，生吃脆甜带海水的鲜味，聚会、婚礼上一小盒就很体面；市场价很高，也因为采集危险。
+activities: [ tidepool ]
+summary: 夏威夷特有的几种帽贝，紧紧吸在浪花拍打的玄武岩上，生吃、拌 poke 都是极品；但采 ʻopihi 是夏威夷最危险的海上采集，每年都有人被浪卷走。
+identification: |
+  圆锥形的单壳贝，像一顶扁斗笠扣在礁石上，壳顶偏前，壳面有放射状粗肋，边缘呈锯齿状；翻过来是一整块肌肉足，靠它吸住岩石。常见壳径 1–2 英寸（约 2.5–5 cm），大的可到 3–4 英寸。
+  三种都是夏威夷特有种：ʻopihi makaiauli（黑脚，C. exarata）壳黑灰、肋高、足部黑色，长在潮间带最高、浪最大的地方；ʻopihi ʻālinalina（黄脚，C. sandwicensis）壳较平、足部黄色，在潮间带偏低处，最受欢迎；ʻopihi kōʻele（C. talcosa，大颗）个头最大，多在低潮线以下、水深几英尺的地方，数量少。
+lookalikes:
+  - name: 假帽贝（Siphonaria，一种肺螺）
+    scientific: Siphonaria normalis
+    note: 外形很像小 ʻopihi，但壳更薄更小，壳一侧有一道凸起（呼吸孔的位置），常成片长在潮间带高处；不是 ʻopihi，也没人专门采来吃。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/626417818/medium.jpg
+      credit: (c) Hans Hillewaert, some rights reserved (CC BY-NC-SA), uploaded by Hans Hillewaert
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/626417818
+habitat: 夏威夷各岛的玄武岩礁石海岸，从浪花溅到的高潮带一直到低潮线下（kōʻele）。越是浪大、人少的悬崖海岸越多，靠近城市和好走的海岸早被采得差不多。只分布在夏威夷群岛。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    退潮、浪小的时候，在浪打得到的礁石上找 ʻopihi，用钝头刀或撬片趁它不注意从侧面一下子插进壳下撬起来——被惊动后它会吸得死紧，就很难撬了。只挑大的，壳径不到 1¼ 英寸的留下。
+    采的人一定要面朝大海，每撬一个都抬头看浪；最好两人一起，一人专门盯浪喊人。
+  gear: 钝头小刀或专用撬片、网袋或桶（挂在身上、两手空出来）、毡底防滑鞋（tabi）、手套；量壳的尺或 1¼ 英寸的圈。
+  best_time: 夏季风浪小的退潮日最好；冬季北岸、西北岸大浪期间千万别去。看当天潮汐和海浪预报，涨潮前提早撤。
+  tips: 夏威夷老人常说"不要背对大海"（never turn your back on the ocean）。不要为了一个 ʻopihi 往浪区再走一步。多数地方只有居民知道的偏远海岸才有大 ʻopihi，别擅自穿越私人土地。
+eating:
+  taste: 生吃时脆、弹、微甜，带浓浓的海水咸鲜；黄脚的更嫩，黑脚的更脆。
+  prep: 用海水或盐水洗净，可以连壳生吃（用勺子刮下来），或去壳后用盐、ʻinamona（烤石栗）和 limu 拌成 poke；也可以连壳烤、上面放一小块黄油和蒜。采后尽快冰镇，当天吃完。
+  recipes: [ ʻopihi 生吃配盐和 limu, ʻopihi poke, 黄油蒜烤 ʻopihi, ʻopihi 冷面（加在凉面上） ]
+safety:
+  level: danger
+  notes:
+    - 采 ʻopihi 被浪打落海中、撞上礁石是夏威夷海边意外死亡的常见原因之一。浪大不去，单独不去，不熟悉的海岸不去；落水后别往礁石上爬，先游离礁石等浪过去再找地方上岸。
+    - 生吃贝类可能感染弧菌（Vibrio）；肝病、免疫力低的人不要生吃。大雨后的褐水期间、排污口和河口附近不要采来吃（看 DOH 水质警告）。
+    - 夏威夷卫生局提醒：伤口接触海水或海鲜汁液也可能感染弧菌，晚春到初秋水温高时病例最多；被礁石割伤要马上用淡水冲洗、消毒，红肿发热就去看医生。
+regulations:
+  hi:
+    status: open
+    status_note: 全州全年开放、没有数量限额，只有尺寸限制（HAR 13-92）；几个社区维生渔区（CBSFA）另有限额或禁采，MLCD 保护区内禁采。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 壳的最长直径至少 1¼ 英寸（约 3.2 cm）；只带肉时，肉的直径至少 ½ 英寸（约 1.3 cm）。
+    bag_limit: 全州无每日限额。Hāʻena（考艾）与 pipipi、kūpeʻe、pūpū 合计每日 20 个；Kīpahulu（茂宜）每日 40 个；Miloliʻi（大岛）每人每日不超过一个一加仑袋。
+    methods: 徒手或用钝刀、撬棒从礁石上撬下。
+    other:
+      - Hāʻena CBSFA（考艾北岸）：只能在 ʻOpihi Management Area（Hāʻena/Nā Pali 界至 Kēʻē 海滩西缘、离岸 300 英尺内）采，CBSFA 其他地方禁采；渔获不能卖。
+      - Kīpahulu CBSFA（茂宜东南）：每人每日最多 40 个，壳径 1¼–2 英寸（超过 2 英寸的也不能拿）；ʻOpihi Rest Area（ʻOheʻo 至 Kaʻū Bay）和潜水时禁采。
+      - Miloliʻi CBSFA（大岛南 Kona）：ʻopihi kōʻele（Cellana talcosa）禁采；ʻopihi makaiauli 和 ʻālinalina（带壳）每人每日不超过一个一加仑袋；四处 Puʻuhonua 内禁采。
+      - MLCD 保护区（Hanauma、Pūpūkea、Waikīkī、Kealakekua A 区、Old Kona Airport、Honolua–Mokulēʻia 等）和 ʻĀhihi-Kīnaʻu 自然保护区内禁采。
+      - 卖任何渔获都要商业执照（Commercial Marine License）。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（ʻopihi 尺寸）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: HAR 13-92 ʻOpihi（条文 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2014/05/ch92.pdf
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA ʻOpihi Management Area）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 夏威夷大岛管理区（Miloliʻi CBSFA、Old Kona Airport MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/5680733/medium.jpeg
+  credit: no rights reserved, uploaded by Steve Wells
+  license: CC0
+  source_url: https://www.inaturalist.org/photos/5680733

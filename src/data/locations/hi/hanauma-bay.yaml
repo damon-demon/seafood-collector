@@ -1,0 +1,48 @@
+state: hi
+region: oahu
+zone: general
+name_zh: Hanauma 湾自然保护区（欧胡东南）
+name_en: Hanauma Bay Nature Preserve & MLCD
+kind: dive-site
+activities: [ dive, tidepool ]
+coords: { lat: 21.26962, lng: -157.69381 }
+summary: 火山口形成的海湾，夏威夷最有名的浮潜地，也是全州第一个海洋生物保护区（MLCD）：一切捕捞都禁止，只能看。可以近距离看到鹦嘴鱼、manini、章鱼和海龟。
+species:
+  - id: parrotfish
+    activities: [ dive ]
+    no_take: true
+    note: MLCD 全面禁捕，只能看；湾里大型鹦嘴鱼很多。
+  - id: convict-tang
+    activities: [ dive ]
+    no_take: true
+    note: 浅礁上成群的 manini，只能看。
+  - id: goatfish
+    activities: [ dive ]
+    no_take: true
+  - id: day-octopus
+    activities: [ dive, tidepool ]
+    no_take: true
+  - id: hawaiian-sea-urchin
+    activities: [ tidepool, dive ]
+    no_take: true
+  - id: opihi
+    activities: [ tidepool ]
+    no_take: true
+best_time: 开放日一早（6:45 入园）人少、水最清；风浪小的夏季最好。
+access: 由檀香山市公园局管理：周三至周日开放，6:45–13:30 入园，16:00 前必须离开（沙滩 15:00 关闭）；周一、周二关闭。夏威夷居民凭有效证件免费、不用预约；非居民要网上预约（提前 2 天开放）或现场买票（约四分之一名额留给现场），12 岁及以下免费但也要预约或领票。每次入园都要先看保育短片。停车另收费。
+mpa:
+  status: inside
+  note: Hanauma Bay MLCD（HAR 13-28）禁止捕捉、伤害、持有任何海洋生物，禁止拿沙子、珊瑚和石头，禁止喂鱼；湾内也禁止驾驶船只。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 湾口两侧（Toilet Bowl、Witch's Brew 一带）浪大、暗流强，不要游出礁区。
+  - 不要站在、踩在珊瑚上；离海龟至少 10 英尺。
+tips:
+  - 用对珊瑚礁安全的防晒霜；不要投喂鱼。
+sources:
+  - title: 檀香山市公园局 Hanauma Bay Nature Preserve（开放时间、预约）
+    url: https://www.honolulu.gov/dpr/hanauma-bay-nature-preserve/
+  - title: DAR 欧胡岛管理区（Hanauma Bay MLCD）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+verified: 2026-12-19
+tide_station: { id: "1612301", name: Hanauma Bay, distance_km: 0.7 }

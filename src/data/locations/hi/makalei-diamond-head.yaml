@@ -1,0 +1,45 @@
+state: hi
+region: oahu
+zone: general
+waters: [ waikiki-diamond-head ]
+name_zh: Diamond Head 海岸（Mākālei 海滩公园）
+name_en: Diamond Head Shoreline (Mākālei Beach Park)
+kind: rocky-intertidal
+activities: [ shore, dive, tidepool ]
+coords: { lat: 21.2573, lng: -157.8172 }
+summary: 钻石头山脚下、Waikīkī 东边的礁石海岸，属 Waikīkī–Diamond Head 海岸渔业管理区：偶数年全年开放、奇数年全年禁捕。2026 年可以钓鱼和叉鱼，2027 年全年关闭。
+species:
+  - id: giant-trevally
+    activities: [ shore, dive ]
+    note: 礁边岸钓或抛路亚钓 pāpio。开放年只能用钩钓、手抛网、抄网（收钓到的鱼）、鱼枪和徒手。
+  - id: parrotfish
+    activities: [ dive ]
+    note: 开放年可叉；18:00–6:00 禁用鱼枪。
+  - id: goatfish
+    activities: [ dive, shore ]
+  - id: convict-tang
+    activities: [ dive ]
+  - id: day-octopus
+    activities: [ dive, tidepool ]
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    note: 5–8 月禁捕；只能徒手（禁用矛）；夜间不能带鱼枪下水。
+  - id: aama-crab
+    activities: [ tidepool ]
+best_time: 只在偶数年（2026 年开放，2027 年关闭，2028 年再开放）；南岸夏季有南涌浪，冬季通常较平静。
+access: Mākālei 海滩公园在 Diamond Head Rd 旁（Kapiʻolani 公园东边），停车位很少；沿岸礁石要从公园或公共海滩通道下去。Diamond Head 灯塔以东（Kuilei Cliffs）不在这个管理区里。
+mpa:
+  status: inside
+  note: Waikīkī–Diamond Head 海岸渔业管理区（HAR 13-48，Natatorium ewa 侧墙至 Diamond Head 灯塔、离岸至少 500 码或到礁缘）：偶数年 1/1–12/31 开放，奇数年 1/1–12/31 禁止一切捕捞，水里也不能带渔具。紧邻西边的 Waikīkī MLCD（Kapahulu 防波堤至 Natatorium）永久禁捕。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 南涌浪大时礁石边很危险，冲浪者多，叉鱼要挂潜水旗、远离冲浪区。
+tips:
+  - 2027-01-01 起全年禁捕，2026 年最后几天想来要注意日期。
+sources:
+  - title: DAR 欧胡岛管理区（Waikīkī–Diamond Head Shoreline FMA、Waikīkī MLCD）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+  - title: HAR 13-48 Waikīkī–Diamond Head Shoreline FMA（条文 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2014/05/ch48.pdf
+verified: 2026-12-19
+tide_station: { id: "1612340", name: HONOLULU, distance_km: 7.1 }

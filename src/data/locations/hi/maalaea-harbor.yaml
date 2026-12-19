@@ -1,0 +1,123 @@
+state: hi
+region: maui-nui
+zone: maui
+name_zh: Māʻalaea 港（茂宜岛）
+name_en: Māʻalaea Small Boat Harbor (Maui)
+kind: harbor
+activities: [ boat ]
+coords: { lat: 20.79185, lng: -156.51164 }
+summary: 茂宜岛中部南岸的小船港。Lāhainā 港 2023 年大火后只恢复了有限的白天商业作业，Māʻalaea 是现在茂宜出海钓鱼最常用的港口：拖钓 ono、mahimahi、ahi 和枪鱼，也有在西南岸礁区底钓的拼船航次，适合新手和家庭。
+species:
+  - id: wahoo
+    activities: [ boat ]
+    note: ono，船家说夏季最好、全年都有（经验）。
+  - id: dorado
+    activities: [ boat ]
+    note: mahimahi，船家说 5–10 月较多（经验）。
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: ahi，船家说 4–10 月较多（经验）。
+  - id: giant-trevally
+    activities: [ boat ]
+    note: 底钓航次常上 pāpio 和其他鲹。
+  - id: goatfish
+    activities: [ boat ]
+    note: 底钓航次常见；茂宜岛羊鱼规定比全州严（kūmū ≥12 英寸、每日 1 条，其他羊鱼 ≥8 英寸）。
+best_time: 全年；早上风小，下午 Māʻalaea 一带常起强风（贸易风），所以多数航次一早出发。座头鲸季（约 12–4 月）路上常能看到鲸。
+access: 港口地址 101 Māʻalaea Boat Harbor Rd（DOBOR 办公室 (808) 243-5818），Maui Ocean Center 旁。港口前、97 号泊位前有少量收费停车位，Maui Ocean Center 一侧停车位较多。按船家通知的泊位集合。
+mpa:
+  status: nearby
+  note: 港口不在保护区。出海常经过 Molokini Shoal MLCD（只准在外圈 B 区拖钓）；Kahoʻolawe 岛及 2 海里内是 Kahoʻolawe Island Reserve，未经 KIRC 授权禁止进入、钓鱼和潜水（还有未爆弹药）。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+hazards:
+  - 下午强风和海峡浪大，容易晕船的提前吃药。
+  - 座头鲸季联邦规定任何船只不得接近鲸 100 码以内，船家会绕开。
+tips:
+  - 茂宜岛 3 英里内禁用刺网；茂宜岛的羊鱼和鹦嘴鱼规定比全州严（见管理区说明）。
+  - 15 岁及以上非居民坐包船也要自己买 NRMFL。
+operators:
+  - name: Strike Zone Fishing Charters
+    url: https://www.strikezonemaui.com/
+    phone: "(808) 879-4485"
+    landing: Māʻalaea 港 40 号泊位
+    boats: [ Strike Zone ]
+    trips:
+      - type: three-quarter
+        name: 6 Hour Combo Trip
+        depart: "06:30"
+        duration: 6 小时（周一、三、五 6:30–12:30）
+        targets: [ wahoo, dorado ]
+        note: 先拖钓 ono 和 mahimahi，再到茂宜西南岸礁区底钓本地礁鱼；拼船最多 16 人。
+      - type: half-day
+        name: 4 Hour Combo Trip
+        depart: "07:00"
+        duration: 4 小时（周日、二、四 7:00–11:00）
+        targets: [ wahoo, dorado ]
+      - type: three-quarter
+        name: 6 Hour Sport Fishing
+        duration: 6 小时
+        targets: [ wahoo, dorado, yellowfin-tuna ]
+        note: 最多 6 位钓客。
+      - type: specialty
+        name: Private Charter
+        duration: 4 或 6 小时
+        targets: [ wahoo, dorado ]
+    note: 不写价格。只接受电话预订。官网价格表写到 2026-12-31，2027-01-01 起更新。
+  - name: Steady Pressure Maui Sport Fishing
+    url: https://mauisportfishing.com/
+    phone: "(808) 830-3474"
+    landing: Māʻalaea 港：Jun Ken Po 在 41 号泊位，Musubi 在 22 号泊位
+    boats: [ Jun Ken Po, Musubi ]
+    trips:
+      - type: half-day
+        name: 4 Hour Afternoon
+        depart: "13:00"
+        duration: 4 小时（13:00–17:00）
+        targets: [ wahoo, dorado, yellowfin-tuna ]
+      - type: three-quarter
+        name: 6 Hour
+        depart: "06:00"
+        duration: 6 小时
+        targets: [ wahoo, dorado, yellowfin-tuna ]
+      - type: full-day
+        name: 8 Hour
+        depart: "06:00"
+        duration: 8 小时
+        targets: [ wahoo, dorado, yellowfin-tuna ]
+      - type: full-day
+        name: 10 Hour Exclusive
+        duration: 10 小时
+        targets: [ wahoo, dorado, yellowfin-tuna ]
+    note: 不写价格。目标鱼还有蓝枪鱼（船家说 5–9 月较多）。网上日期多为电话预订。
+  - name: Maui Fun Charters
+    url: https://www.mauifuncharters.com/
+    booking_url: https://fareharbor.com/embeds/book/sail-maui/?full-items=yes&flow=1418933
+    phone: "(808) 572-2345"
+    landing: Māʻalaea 港 97 号泊位
+    boats: [ Marjorie Ann ]
+    trips:
+      - type: half-day
+        name: Shared Bottom Fishing
+        depart: "07:30"
+        duration: 约 4 小时
+        targets: [ goatfish, giant-trevally ]
+        note: 停船漂流在约 100–300 英尺的礁区底钓笛鲷、鲹、隆头鱼、羊鱼等，适合新手和小孩。
+      - type: specialty
+        name: Private Bottom Fishing / Fishing & Snorkel Combo
+        targets: [ goatfish, giant-trevally ]
+    note: 不写价格。网上钓鱼航次多为电话预订或候补，出发前电话确认。
+sources:
+  - title: DOBOR Māʻalaea Small Boat Harbor
+    url: https://dlnr.hawaii.gov/dobor/maalaea-small-boat-harbor/
+  - title: Strike Zone Fishing Charters（Combo Trips、Private Charters）
+    url: https://www.strikezonemaui.com/
+  - title: Steady Pressure Maui Sport Fishing
+    url: https://mauisportfishing.com/
+  - title: Maui Fun Charters
+    url: https://www.mauifuncharters.com/
+  - title: DAR 茂宜郡管理区（Molokini Shoal MLCD、Kahoʻolawe Island Reserve）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+  - title: HAR 13-95.1 Maui 岛渔业规则
+    url: https://dlnr.hawaii.gov/dar/files/2021/11/ch95-1rev.pdf
+verified: 2026-12-19
+tide_station: { id: TPT2797, name: "Kihei, Maalaea Bay", distance_km: 4.8 }

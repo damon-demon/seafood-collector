@@ -1,0 +1,89 @@
+name_zh: 羊鱼
+name_en: Goatfish (Weke, Kūmū, Moano)
+scientific: Mulloidichthys flavolineatus, M. vanicolensis, M. pfluegeri, Parupeneus porphyreus, P. multifasciatus, P. cyclostomus, P. insularis 等（羊鱼科 Mullidae）
+aliases: [ weke, weke ʻā, weke ʻula, weke nono, ʻoama, kūmū, moano, moano kea, munu, 须鲷, 秋姑鱼, 白鬚鲷, goatfish ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 肉白、细嫩、味甜，夏威夷人很爱吃，kūmū 更是传统上的珍贵鱼；小 ʻoama 炸着吃最香，也是钓 pāpio 的活饵。
+activities: [ shore, dive, boat ]
+summary: 下巴有一对"胡须"的沙底礁鱼，用须子在沙里翻找小虾小蟹；岸钓、鱼枪都能抓。夏威夷叫 weke、kūmū、moano，秋天钓小 ʻoama 是传统玩法，各种都有尺寸规定，茂宜岛更严。
+identification: |
+  下颌有一对长须（chin barbels），觅食时在沙里不停扫动，平时收在喉部。身体长、略侧扁，两个分开的背鳍，尾鳍叉形。
+  夏威夷常见：
+  - Weke ʻā（黄带拟羊鱼 Mulloidichthys flavolineatus）：银白色、体侧一条黄色纵带，常带一个黑斑；成群在沙底。幼鱼叫 ʻoama，夏末秋初大量进入海滩和港湾。
+  - Weke ʻula（M. vanicolensis）：偏红到粉红、黄纵带，白天常成群停在礁边。
+  - Weke nono（M. pfluegeri）：较大、粉红色，常有几条模糊的暗横带。
+  - Kūmū（白鞍副绯鲤 Parupeneus porphyreus）：夏威夷特有，红到紫红色，尾柄前背上有一块白色"马鞍"斑。
+  - Moano（多带副绯鲤 P. multifasciatus）：体侧有黑白相间的横带。
+  - Moano kea（P. cyclostomus）：金黄色或蓝灰色带黄斑，吻长，常跟着鳗鱼、章鱼一起捕食。
+  - Munu（P. insularis）：体侧有两道暗横带。
+lookalikes:
+  - name: ʻŪʻū（锯鳞鱼，Soldierfish）
+    scientific: Myripristis spp.
+    note: 同样是红色礁鱼、常在礁边，但没有下巴"胡须"，眼睛特别大，鳞片粗硬带小刺，白天躲在礁洞里。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/2920655/medium.jpg
+      credit: (c) David R, some rights reserved (CC BY-NC), uploaded by David R
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/2920655
+  - name: 黄羊鱼（Yellow Goatfish，大西洋）
+    scientific: Mulloidichthys martinicus
+    note: 大西洋西部（佛州、加勒比）的同属种，外形和 weke ʻā 很像（银白身、黄纵带），不在夏威夷。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/151095227/medium.jpeg
+      credit: (c) Jay Brasher, some rights reserved (CC BY), uploaded by Jay Brasher
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/151095227
+habitat: 热带礁区周围的沙底、碎石底和沙礁交界处，水深 1–50 m 最多；幼鱼 ʻoama 在海滩、港湾浅水沙底成群。夏威夷各岛都有。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    岸钓：在沙底和沙礁交界用小钩挂虾、鱿鱼或面团饵底钓；夏末秋初 ʻoama 季用小钩轻线和小虾饵在海滩、港口浅水钓，钓到的 ʻoama 很多人当活饵钓 pāpio。
+    鱼枪：浮潜、自由潜在礁边沙底找；weke ʻula 白天常成群停在礁边。
+    船钓：在近岸礁区的沙底小钩底钓。
+  gear: 6–8 英尺轻竿、4–8 磅线、小号钩（#8–#12，钓 ʻoama 更小）；鱼枪或弹弓矛；量鱼尺（7、10、12 英寸）。
+  best_time: 全年；ʻoama 一般在夏末到秋季出现（每年早晚、多少不一）；清晨、黄昏和水较浑的日子 weke 较好钓。
+  tips: 夏威夷：茂宜岛的羊鱼规定比全州严得多（kūmū、moano kea、weke nono 至少 12 英寸，其他羊鱼至少 8 英寸，kūmū 每天 1 条等），在茂宜钓先看清种类。
+eating:
+  taste: 白肉、细嫩、味甜，皮下有一层香味；kūmū 被认为最好吃。
+  prep: 刮鳞去内脏，整条清蒸、油炸或盐烤；小 ʻoama 去内脏后整条裹粉油炸。不吃头和内脏。
+  recipes: [ 清蒸 kūmū, 炸 ʻoama, 盐烤 weke, 姜葱焗羊鱼 ]
+safety:
+  level: caution
+  notes:
+    - 夏威夷是雪卡毒高风险地区，卫生局建议不要吃任何礁鱼的头、内脏、肝和鱼卵；烹调、冷冻都去不掉毒素。
+    - 夏威夷一直流传某些季节 weke 的头会让人做噩梦、产生幻觉（"nightmare weke"），也是不吃鱼头的另一个理由（民间经验，未经卫生部门证实）。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放。全州（茂宜岛除外）：kūmū 至少 10 英寸、moano 至少 7 英寸、7 英寸以下的 weke ʻā（ʻoama）每日最多 50 条（HAR 13-95-6、-7、-24）。茂宜岛（HAR 13-95.1-20）所有羊鱼都有更大的尺寸和更严的限额。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 全州（茂宜岛除外）：kūmū 叉长 ≥10 英寸，moano ≥7 英寸，weke ʻā 出售须 ≥7 英寸，其他羊鱼无尺寸限制。茂宜岛：kūmū、moano kea、weke nono ≥12 英寸，其他所有羊鱼 ≥8 英寸（8 英寸以下的 weke ʻā、weke ʻula 幼鱼 ʻoama 例外，见限额）。
+    bag_limit: 全州（茂宜岛除外）：7 英寸以下的 weke ʻā（ʻoama）每人每日 50 条，其他羊鱼无每日限额。茂宜岛：kūmū 每日 1 条，moano kea 每日 2 条，munu 每日 2 条，ʻoama 每日 50 条且只能用钩钓、任何时候不能卖。
+    methods: 钓竿、手线、鱼枪和手矛、手抛网（网目至少 2 英寸）都可以；茂宜岛的 ʻoama 只能钩钓。
+    other:
+      - 茂宜岛规则适用于茂宜岛海岸 3 海里以内（不含 Kahoʻolawe 周围 2 海里）；莫洛凯和拉奈按全州规定。
+      - Kīpahulu CBSFA（茂宜东南）：所有鱼合计每人每日 10 条，禁止水肺捕捞。
+      - Miloliʻi CBSFA 的 Puakaiʻa 分区（大岛）禁止叉 weke ʻula 和 moano kea。
+      - Hāʻena CBSFA（考艾）：只准 8 英尺以内的手矛、禁用鱼枪和夜间叉鱼，渔获不能卖。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（Kūmū、Moano、Weke）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-6、-7、-24）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: HAR 13-95.1 Maui 岛渔业规则（§13-95.1-20 Goatfish）
+        url: https://dlnr.hawaii.gov/dar/files/2021/11/ch95-1rev.pdf
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 夏威夷大岛管理区（Miloliʻi CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/175636689/medium.jpg
+  credit: (c) Hubert Szczygieł, some rights reserved (CC BY-NC), uploaded by Hubert Szczygieł
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/175636689

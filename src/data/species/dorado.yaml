@@ -7,15 +7,15 @@ fish_group: pelagic
 edibility: 4
 edibility_note: 肉白细嫩、微甜少刺，煎、烤、做鱼塔可都好吃；属于容易产生组胺的鱼，钓上一定要马上冰鲜。
 activities: [ boat ]
-summary: 热带外海鱼，南加只有暖水年份才会较多地进入美国水域，喜欢躲在漂浮海藻（kelp paddy）下，颜色鲜艳、上钩后会连续跳跃；加州按一般限额每日 10 条。
+summary: 全球热带、亚热带外海鱼，喜欢躲在漂浮海藻、木头、浮标等漂浮物下，颜色鲜艳、上钩后会连续跳跃，是外海拖钓最常见的食用鱼之一。夏威夷叫 mahimahi，全年都有；大西洋和墨西哥湾一侧常沿湾流（Gulf Stream）和马尾藻带出现；南加只有暖水年份才较多进入美国水域。
 identification: |
   身体长而侧扁，头大、额头陡，成年公鱼额头几乎垂直、像一堵墙，母鱼额头较圆；背鳍从头顶一直延伸到尾柄前。
-  活体呈耀眼的蓝绿色和金黄色，体侧有蓝色小点；离水后颜色很快褪成灰银色。尾鳍深叉。加州钓获多为 5–25 磅。
+  活体呈耀眼的蓝绿色和金黄色，体侧有蓝色小点；离水后颜色很快褪成灰银色。尾鳍深叉。常见 5–30 磅，大公鱼可超过 50 磅。
   注意：英文 dolphinfish 和海豚（dolphin，哺乳动物）无关。
 lookalikes:
   - name: 棘鲯鳅（Pompano Dolphinfish）
     scientific: Coryphaena equiselis
-    note: 同属的小型种，身体较高、体长多不到 50 cm；在加州极少见。
+    note: 同属的小型种，身体较高、体长多不到 50 cm，偶尔混在鬼头刀群里；在加州极少见。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/593012566/medium.jpg
       credit: (c) Michael Falk, some rights reserved (CC BY-NC), uploaded by Michael Falk
@@ -23,20 +23,23 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/593012566
   - name: 黄尾鰤（Yellowtail）
     species: yellowtail
-    note: 也常聚在漂浮海藻下；体侧有黄色纵带、尾巴鲜黄，背鳍短，不会从头一直延伸到尾。有 24 英寸叉长尺寸规定，别混。
-habitat: 热带、亚热带外海表层，随暖水团移动；常聚在漂浮海藻、木头、浮标等漂浮物下，追食小鱼、飞鱼和鱿鱼。南加一般要表层水温明显偏高的年份才多。
+    note: 也常聚在漂浮海藻下；体侧有黄色纵带、尾巴鲜黄，背鳍短，不会从头一直延伸到尾。加州：黄尾有 24 英寸叉长尺寸规定，别混。
+habitat: 热带、亚热带外海表层，随暖水团移动；常聚在漂浮海藻、木头、浮标等漂浮物下，追食小鱼、飞鱼和鱿鱼。加州：南加一般要表层水温明显偏高的年份才多。夏威夷：岛屿周围外海全年都有。
 distribution:
   ca: [ socal ]
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
 how_to:
   methods: |
-    船家在外海找漂浮海藻（kelp paddy），停在海藻旁向下风处撒活饵，用活 sardine/anchovy 飘钓；也可拖钓羽毛钩、小型拖饵找鱼，或抛小铁板、软胶饵。
+    船家在外海找漂浮海藻（kelp paddy）、木头或人工浮台（FAD）等漂浮物，停在旁边向下风处撒活饵，用活饵鱼飘钓；也可拖钓羽毛钩、小型拖饵找鱼，或抛小铁板、软胶饵。夏威夷包船多以拖钓为主。
     中鱼后不急着拉上船，让一条鱼留在船边，鱼群常会跟着不散。
   gear: 中型竿配 20–30 磅线、1/0–2/0 活饵钩；鬼头刀会跳，全程保持线紧。
   best_time: |
-    只有暖水年份才好：大约 7–10 月，南加外海表层水温高时会进入美国水域；正常和冷水年份在加州水域很少，多数要到墨西哥水域才稳定。
-    出发港口：San Diego（Point Loma 的 H&M Landing、Fisherman's Landing、Point Loma Sportfishing，Mission Bay 的 Seaforth）为主，Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro 也有。
-    航次：一般是过夜船（overnight、1.5 日、2 日）到外海 bank 和漂浮海藻区；鱼近的暖水年份 3/4 日、一日船也可能碰到。San Diego 出发的多日长途船（long-range）去下加州墨西哥水域更稳定。
-  tips: 去墨西哥水域的行程需遵守墨西哥法规（通常需墨西哥钓鱼执照，船家一般代办）。小鬼头刀（peanut）长得快，放回去明年就是大鱼。
+    大西洋和墨西哥湾：沿湾流和漂浮的马尾藻带（weedline）找鱼，暖季较多；具体季节和港口见各州地点页。
+    夏威夷：全年都能钓到，很多船家认为春季到秋季较多；大岛 Kona（Honokōhau）、欧胡 Kewalo 和 Haleʻiwa、茂宜 Māʻalaea、考艾 Nāwiliwili 都有拖钓包船（多为 4、6、8 小时）。
+    加州：只有暖水年份才好：大约 7–10 月，南加外海表层水温高时会进入美国水域；正常和冷水年份在加州水域很少，多数要到墨西哥水域才稳定。
+    加州出发港口：San Diego（Point Loma 的 H&M Landing、Fisherman's Landing、Point Loma Sportfishing，Mission Bay 的 Seaforth）为主，Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro 也有。
+    加州航次：一般是过夜船（overnight、1.5 日、2 日）到外海 bank 和漂浮海藻区；鱼近的暖水年份 3/4 日、一日船也可能碰到。San Diego 出发的多日长途船（long-range）去下加州墨西哥水域更稳定。
+  tips: 小鬼头刀（peanut）长得快，放回去明年就是大鱼。加州：去墨西哥水域的行程需遵守墨西哥法规（通常需墨西哥钓鱼执照，船家一般代办）。
 eating:
   taste: 肉白偏粉、细嫩、微甜、少刺。
   prep: 钓上马上敲晕、切鳃放血、泡冰水（冰+海水）降温；剥皮切片，去掉中间的暗红色肉。
@@ -74,6 +77,30 @@ regulations:
       - title: FDA/EPA Advice about Eating Fish
         url: https://www.fda.gov/food/consumers/advice-about-eating-fish
     verified: 2026-12-14
+  hi:
+    status: open
+    status_note: 全年开放；夏威夷州法对 mahimahi（鬼头刀）没有尺寸和数量限制，联邦 50 CFR 665 对远洋鱼也没有休闲限额。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。从私人船到联邦水域钓鱼的 16 岁以上美国居民可能还要在 NOAA NSAR 登记（见州页执照说明）。
+    min_size: 无最小尺寸。
+    bag_limit: 无每日限额。
+    methods: 钓竿拖钓、飘钓、手线、鱼枪都可以；禁止用枪械（只有已用 gaff 钩住的金枪鱼和枪鱼例外）。
+    other:
+      - 包船的渔获通常归船家，乘客按船家规定分一部分鱼肉，订船前问清楚。
+      - Molokini Shoal MLCD（茂宜）只准在外圈 B 区拖钓；大岛 Kaʻūpūlehu 海洋保护区 20 英寻以外可以钩钓 mahimahi。
+      - 不能在 FAD（浮标集鱼器）上系船、登上或损坏 FAD。
+      - 夏威夷卫生局提醒：mahimahi 和 ahi、aku 等保存不当会引起组胺（scombroid）中毒，钓上马上冰鲜。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（全州鱼类规定，未列 mahimahi 限额）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: DAR Gear Restrictions（枪械、鱼枪）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: 50 CFR 665.212（联邦非商业限额只针对 Deep 7，eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；FAD 规定第 64 页）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: 夏威夷卫生局 Scombroid Fish Poisoning
+        url: https://health.hawaii.gov/docd/disease_listing/scrombroid/
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/361046671/medium.jpg
   credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.

@@ -1,0 +1,92 @@
+name_zh: 浪人鲹
+name_en: Giant Trevally (Ulua, Pāpio)
+scientific: Caranx ignobilis
+aliases: [ ulua, ulua aukea, white ulua, pāpio, papio, GT, 珍鲹, 牛港鲹, 白面鲹, 浪人 ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 小的 pāpio 肉白细嫩、好吃；大 ulua 肉粗、血合肉多，而且越大越有雪卡毒风险，很多人只留中小鱼吃。
+activities: [ shore, boat, dive ]
+summary: 热带礁岸最凶猛的掠食鱼之一，夏威夷叫 ulua（小的叫 pāpio），大的超过 100 磅；岸边用大竿挂饵等 ulua 是夏威夷最有名的钓法，小 pāpio 用路亚就能玩。
+identification: |
+  身体高而侧扁、头大、额头陡圆，成鱼体色银灰到暗灰黑，大鱼常整体发黑；鳃盖上缘有一个小黑点（不明显）。胸鳍长、镰刀形；尾柄两侧有一排硬棱鳞（scutes），摸上去像锯齿。
+  鹰钩状的大嘴、厚唇，鳍色偏灰暗（不像 ʻōmilu 那样亮蓝）。夏威夷习惯：一般 10 磅以下叫 pāpio，更大的叫 ulua；最大的超过 1.5 m、80 kg。
+  夏威夷法规里的 "ulua/pāpio" 不只这一种，还包括黑 ulua、ʻōmilu 等几种鲹（见法规）。
+lookalikes:
+  - name: 蓝鳍鲹（ʻŌmilu，Bluefin Trevally）
+    scientific: Caranx melampygus
+    note: 个头小一些（多在 20 磅以下），全身带蓝色光泽和蓝黑色小斑点，背鳍、臀鳍和尾鳍是亮电光蓝；在夏威夷同样算 ulua/pāpio，规定一样。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/20989833/medium.jpg
+      credit: (c) David Rolla, some rights reserved (CC BY-NC), uploaded by David Rolla
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/20989833
+  - name: 黑 Ulua（Black Trevally）
+    scientific: Caranx lugubris
+    note: 全身深灰黑到墨黑，额头更陡、几乎呈直角，多在较深的礁坡外缘；同样算 ulua/pāpio。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/189526306/medium.jpg
+      credit: (c) Kelly Drinnen, some rights reserved (CC BY-NC), uploaded by Kelly Drinnen
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/189526306
+  - name: 高体鰤（Kahala，Greater Amberjack）
+    scientific: Seriola dumerili
+    note: 不是鲹属，身体更长、尾柄没有硬棱鳞，体侧从眼到背鳍前有一条暗色斜带；夏威夷的大 kahala 是出名的雪卡毒高风险鱼，很多人不吃。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/300897123/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/300897123
+habitat: 印度–太平洋热带、亚热带沿岸：礁岸、礁坡、海峡口、港口和河口都有，小鱼常进入浅水礁平台和半咸水，大鱼在礁外缘和陡坡、浪大的岬角巡游，夜间和晨昏会冲进浅水追鱼。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    岸钓大 ulua（夏威夷"slide-bait"钓法）：在礁岸、岬角抛一根带重铅坠和爪钩的主线固定在礁底，再把挂着活饵或整条鱼饵（鳗鱼、章鱼、ʻaʻama 蟹、小鱼）的子线沿主线"滑"下去，竿上挂铃，常常一等一整夜。
+    pāpio：清晨黄昏在海滩、港口、礁边用小铁板、软饵、水面路亚（popper）或飞钓抛投（whipping）；船上沿礁坡拖钓或抛投；自由潜鱼枪也常打 pāpio 和 ulua。
+  gear: 大 ulua 用 12–14 英尺的硬竿、大型渔轮、60–100 磅以上主线和钢丝或粗碳前导、爪钩铅坠、竿架和铃；pāpio 用 7–9 英尺中轻型路亚竿、15–30 磅线。
+  best_time: 全年都有；黎明、黄昏和夜间最活跃，涨潮和潮水流动的时候较好；大 ulua 很多人认为夏季和满月前后夜里较多（经验之谈）。
+  tips: 大 ulua 力气极大，中鱼后马上会往礁石里钻，拉力和线的耐磨程度很重要；小 pāpio 多放回去让它长大。夜钓礁岸注意浪和湿滑礁石，最好结伴。
+eating:
+  taste: pāpio 白肉、细嫩微甜；大 ulua 肉较粗、血合肉多，味道重。
+  prep: 钓上放血冰鲜；去皮、切掉暗红色血合肉。只吃鱼肉，不吃头、内脏、肝和鱼卵（见安全）。
+  recipes: [ 香煎 pāpio, 清蒸 pāpio, 酱油姜汁烤鱼, pāpio 鱼汤 ]
+safety:
+  level: caution
+  notes:
+    - 雪卡毒（ciguatera）：夏威夷卫生局指出夏威夷各岛都是雪卡毒高风险地区，毒素来自礁区的藻类，越大的掠食鱼累积越多；卫生局的宣传图就用了 pāpio 和 kahala。烹调、晒干、盐腌、冷冻都去不掉。
+    - 夏威夷卫生局建议任何礁鱼都不要吃头、内脏、肝和鱼卵；同一条大鱼不要一次吃很多，吃后口唇手脚发麻、冷热感觉颠倒要马上就医。
+    - 夜里在礁岸钓 ulua 最大的风险是浪、滑倒和单独作业，带两个灯、穿防滑鞋、结伴。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放。夏威夷法规的 "ulua/pāpio" 包括浪人鲹（Caranx ignobilis）、黑 ulua（C. lugubris）、ʻōmilu（C. melampygus）、大眼鲹（C. sexfasciatus）和几种 Carangoides（C. equula、C. ferdau、C. orthogrammus），尺寸和限额合计计算（HAR 13-95-22）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。
+    min_size: 叉长至少 10 英寸（约 25 cm）；出售须 16 英寸以上（休闲渔获本来就不能卖）。
+    bag_limit: 10 英寸以上的 ulua/pāpio 各种合计每人每日 20 条（商业执照除外）。Kīpahulu（茂宜）ʻōmilu 每日 1 条；Hilo 湾一带 ulua、乌鱼、moi 合计每日 20 条。
+    methods: 钓竿、手线、鱼枪和手矛、手抛网（网目至少 2 英寸）都可以；西夏威夷禁止水肺叉鱼。
+    other:
+      - Kīpahulu CBSFA（茂宜东南）：ʻōmilu 每人每日 1 条，所有鱼合计每日 10 条（akule 和入侵种不算）；禁止用水肺捕捞。
+      - Hilo 湾、Wailoa 河、Wailuku 河（大岛）：ulua（含 pāpio、ʻōmilu）、乌鱼和 moi 合计每人每日 20 条；最多 2 根竿、每线 2 个钩；禁止钩扎（snagging）。
+      - Hāʻena CBSFA（考艾）：只准 8 英尺以内的手矛、禁用鱼枪和夜间叉鱼，最多 2 根竿，渔获不能卖。
+      - 港湾渔业管理区（Kahului 港、Heʻeia Kea 码头、Haleʻiwa 港等）对竿数、钩数有限制，见各地点。
+      - 雪卡毒：夏威夷卫生局提醒大型礁区掠食鱼（宣传图用的就是 pāpio 和 kahala）风险较高，不要吃头、内脏、肝和鱼卵。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（Ulua & pāpio）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-22 及定义）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；物种学名表）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA、Kahului Harbor）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 夏威夷大岛管理区（Hilo Bay、West Hawaiʻi FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: 夏威夷卫生局 Ciguatera Fish Poisoning
+        url: https://health.hawaii.gov/docd/disease_listing/ciguatera/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/11911542/medium.jpg
+  credit: (c) Nikolai Vladimirov, some rights reserved (CC BY-NC), uploaded by Nikolai Vladimirov
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/11911542

@@ -1,0 +1,75 @@
+name_zh: 旭蟹
+name_en: Kona Crab (Spanner Crab)
+scientific: Ranina ranina
+aliases: [ Kona crab, pāpaʻi kualoa, 蛙蟹, 红蟹, 青蛙蟹, spanner crab, frog crab ]
+category: crab
+edibility: 4
+edibility_note: 肉白甜细嫩，蟹黄（膏）浓郁，是夏威夷人过节、家宴的好东西；壳硬，要有耐心拆。
+activities: [ boat ]
+summary: 沙底上的"青蛙蟹"，橘红色、背甲长、脚像铲子，夏威夷人用平网在 60–300 英尺深的沙底抓；10 月到次年 4 月开放，5–9 月禁捕。
+identification: |
+  背甲长大于宽，前宽后窄，像一个前面带锯齿的长盾牌，表面有很多向前的细小刺状突起；活体橘红到砖红色，前缘白色小刺。
+  螯短而扁，形状像扳手（spanner），步足末端扁平像铲子，适合往后倒着挖沙子埋起来；腹部很短，不像一般螃蟹那样完全折到身体下面。
+  成蟹背甲长一般 3–6 英寸（约 8–15 cm）。夏威夷量法是背甲长：从额角（两眼之间的尖端）直线量到背甲后缘中点。
+lookalikes:
+  - name: 白蟹（White Crab，pāpaʻi kūhonu）
+    scientific: Portunus sanguinolentus
+    note: 也常在 Kona crab 网的沙底一起上来，是普通的梭子蟹形：背甲宽、两侧有长尖刺，背上有三个深红色圆斑，最后一对脚是桨状。夏威夷规定不同：卖的话至少 4 英寸（长或宽），带卵的不能留，禁用矛，没有禁捕季。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/43974213/medium.jpg
+      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/43974213
+habitat: 热带印度–太平洋的沙底，水深约 30–300 英尺（夏威夷常见 60–300 英尺），白天把自己埋进沙里只露出眼睛，伏击小鱼和底栖动物。夏威夷各岛都有，莫洛凯和欧胡之间的 Penguin Bank、大岛 Kona 沿岸是传统渔场。澳洲东岸叫 spanner crab，是大宗商业蟹。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    夏威夷传统用"Kona crab 网"：一块方形或圆形平网（约 2–3 英尺见方），中间绑鱼头鱼骨做饵，四角压铅，一串几张放到沙底，泡 20–60 分钟后拉上来，蟹的脚会缠在网目里。
+    要用船、在沙底找对水深；夏威夷规定不能用矛扎。拉上来先看腹部有没有卵，带卵的立即放回，再量背甲长。
+  gear: 船、Kona crab 平网（多张串在一根主绳上）、浮标、铅坠、饵（鱼头、鱼骨、鱼皮）、量背甲长的尺（4 英寸）、手套。
+  best_time: 夏威夷开放季 10 月至次年 4 月，入秋开季时最好；看风和水流，平潮时网更容易贴底。
+  tips: 网缠住的蟹要耐心把脚一根根解出来，别硬扯断脚。新手可以先跟熟悉沙底的本地船家去一次，找对沙地是关键。
+eating:
+  taste: 肉白、细嫩、清甜，蟹膏橙红浓香，比珍宝蟹的肉更细。
+  prep: 刷洗后整只蒸或用盐水煮 12–15 分钟；壳很硬，备好蟹钳和剪刀，从背甲后缘掀开。
+  recipes: [ 清蒸旭蟹, 姜葱炒蟹, 避风塘炒蟹, 旭蟹粥, 椒盐旭蟹 ]
+safety:
+  level: low
+  notes:
+    - 螯和背甲前缘的小刺会扎手，解网时戴手套。
+    - 蟹死后容易变质，最好活的带回、尽快冰镇，当天煮。
+regulations:
+  hi:
+    status: open
+    status_note: 全州 5–9 月禁捕（HAR 13-95-51）；现行规定允许留母蟹，但带卵的必须放回。联邦把主要岛屿 Kona crab 列为管理物种并设年度捕获上限（2026 年 30,802 磅，截至 2026-10-27 已捕约 9.1%、开放）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 背甲长（carapace length）至少 4 英寸（约 10 cm）。
+    bag_limit: 全州无每日限额。
+    seasons:
+      - open:
+          - from: 10-01
+            to: 04-30
+        note: 每年 5–9 月禁捕、禁持有。
+    methods: 一般用 Kona crab 平网（loop net）挂饵从船上放到沙底；禁止用矛扎。
+    other:
+      - 带卵（腹部抱卵）的必须立即放回，不能持有或卖。
+      - 大岛 Kaʻūpūlehu 海洋保护区：20 英寻等深线以外只能用 Kona crab 网抓，以内全面禁捕（保护区重开规则未生效前）。
+      - 联邦水域没有休闲每日限额；联邦年度捕获上限（ACL）用完时 NOAA 会公告关闭。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（Pāpaʻi kualoa / Kona crab）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-51）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: NOAA Fisheries Pacific Islands Annual Catch Limits（Kona crab 2026 ACL 与已捕比例）
+        url: https://www.fisheries.noaa.gov/pacific-islands/commercial-fishing/pacific-islands-annual-catch-limits
+      - title: DAR 夏威夷大岛管理区（West Hawaiʻi FMA / Kaʻūpūlehu）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/43974229/medium.jpg
+  credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/43974229

@@ -1,0 +1,48 @@
+state: hi
+region: oahu
+zone: general
+waters: [ ewa-limu ]
+name_zh: ʻEwa Beach（欧胡南岸 limu 海岸）
+name_en: ʻEwa Beach Park & ʻEwa Limu Management Area
+kind: beach
+activities: [ tidepool, shore ]
+coords: { lat: 21.3133, lng: -157.9922 }
+summary: 欧胡南岸 ʻEwa 的长沙滩和浅礁平台，传统上是全岛 limu（海藻）最出名的地方，现在是 ʻEwa Limu 管理区：只在 7、11、12 月准采；平时可以在沙滩钓 ʻōʻio、pāpio 和 moi。
+species:
+  - id: hawaiian-limu
+    activities: [ tidepool ]
+    note: ʻEwa Limu 管理区（Puʻuloa 靶场西缘至 Muʻumuʻu Place、离岸 150 英尺内）只在 7、11、12 月的 6:00–18:00 徒手采，所有 limu 合计每人每日 1 磅；ogo 要留下固着器。
+  - id: bonefish
+    activities: [ shore ]
+    note: 沙滩底钓 ʻōʻio，≥14 英寸。
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 清晨黄昏抛路亚钓 pāpio。
+  - id: pacific-threadfin
+    activities: [ shore ]
+    note: 浪区底钓 moi，6–8 月禁捕，≥11 英寸、每日 15 条。
+  - id: day-octopus
+    activities: [ tidepool ]
+    note: 浅礁平台退潮时找 heʻe，≥1 磅。
+best_time: limu 只能在 7、11、12 月采，大退潮的早晨最好；钓鱼全年，清晨黄昏较好。
+access: ʻEwa Beach Park 在 Fort Weaver Rd 南端（ʻEwa Beach 镇东侧，靠 Puʻuloa 靶场），有停车场；沿岸向西是住宅区，要走公共海滩通道，不要穿过私人住宅。
+mpa:
+  status: inside
+  note: 沙滩和浅礁在 ʻEwa Limu 管理区内（HRS 188-22.8）：管理区内 limu 只能在规定月份采，其他鱼类和无脊椎动物按全州规定。管理区东界是 Puʻuloa 靶场西缘。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 大雨后褐水期间（看卫生局警告）不要采 limu、不要下水。
+  - 浅礁平台上有海胆和锋利珊瑚，穿礁鞋。
+tips:
+  - 采 limu 用手指掐或剪顶部，ogo 留下贴在石头上的部分；带个小秤，1 磅（约 450 g）是湿重。
+sources:
+  - title: DAR 欧胡岛管理区（ʻEwa Limu Management Area）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+  - title: HAR 13-93 Limu（Gracilaria 规定条文 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2014/05/ch93.pdf
+  - title: DAR Marine Fishes and Other Vertebrates
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+  - title: 夏威夷卫生局 Clean Water Branch 海水水质警告
+    url: "https://eha-cloud.doh.hawaii.gov/cwb/#!/landing"
+verified: 2026-12-19
+tide_station: { id: "1612366", name: "Pearl Harbor Entrance, Bishop Point", distance_km: 3.2 }

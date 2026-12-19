@@ -1,0 +1,18 @@
+# 夏威夷临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+state: hi
+rules:
+  - id: waikiki-diamond-head-fma-closed-2027
+    title: Waikīkī–Diamond Head 海岸渔业管理区 2027 年全年禁捕（奇数年关闭）
+    species: [ giant-trevally, parrotfish, goatfish, convict-tang, day-octopus, hawaiian-spiny-lobster, aama-crab, opihi, hawaiian-sea-urchin, hawaiian-limu, bonefish, bigeye-scad, pacific-threadfin ]
+    effect: closed
+    from: 2027-01-01
+    to: 2027-12-31
+    waters: [ waikiki-diamond-head ]
+    area: 欧胡 Waikīkī War Memorial Natatorium 的 ewa 侧墙至 Diamond Head 灯塔，高潮线向外至少 500 码或到礁缘（HAR 13-48）
+    note: 这个管理区偶数年全年开放、奇数年全年关闭。2027-01-01 至 2027-12-31 禁止捕捉、伤害任何海洋生物（含卵），水里也不能带任何渔具；2028 年再开放。开放年（如 2026 年）只能用钩钓、手抛网、抄网（收钓到的鱼）、鱼枪和徒手，18:00–6:00 禁用鱼枪。
+    sources:
+      - title: DAR 欧胡岛管理区（Waikīkī–Diamond Head Shoreline FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+      - title: HAR 13-48 Waikīkī–Diamond Head Shoreline FMA（条文 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2014/05/ch48.pdf
+    verified: 2026-12-19

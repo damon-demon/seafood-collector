@@ -1,0 +1,42 @@
+state: hi
+region: maui-nui
+zone: maui
+name_zh: Kahului 港（茂宜北岸）
+name_en: Kahului Harbor (Maui)
+kind: jetty
+activities: [ shore ]
+coords: { lat: 20.8935, lng: -156.4672 }
+summary: 茂宜岛北岸的主要商港，港口东侧 Hoaloha Park 一带的岸边和海堤是茂宜岛老牌的岸钓点：钓 pāpio、ulua、akule 和 ʻoama。港内是渔业管理区，每人每日海洋生物合计不超过 50 个。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 港口岸边和海堤钓 pāpio、ulua；最多 2 根竿、每竿 2 个钩。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: 夜里钓 akule/halalū；禁止钩扎（snagging）。
+  - id: goatfish
+    activities: [ shore ]
+    note: 茂宜岛：ʻoama（8 英寸以下的 weke 幼鱼）每日 50 条、只能钩钓、不能卖；其他羊鱼 ≥8 英寸。
+  - id: bonefish
+    activities: [ shore ]
+    note: 港内沙底钓 ʻōʻio，≥14 英寸。
+best_time: 全年；冬季北涌浪大时港外很危险，港内相对可钓。清晨、黄昏和夜间较好。
+access: 港口东侧 Hoaloha Park（Kaʻahumanu Ave 旁）一带可以到岸边。Kahului 港是州交通厅（DOT Harbors）管理的商业港，码头和部分防波堤区域禁止进入，看现场标示；防波堤是否开放未能核实。
+mpa:
+  status: inside
+  note: Kahului Harbor 渔业管理区（港口两条防波堤外端连线以内）：网具只准用网目 2 英寸以上的抄网收鱼，岸上可用直径 8 英寸以内（柄 14 英寸以内）的手网抓虾等；每人每日海洋生物合计不超过 50 个；禁止钩扎；每人最多 2 根竿、每竿 1 线最多 2 个钩（路亚上可用双钩、三本钩）。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+hazards:
+  - 冬季北涌浪会越过防波堤，不要站在浪打得到的地方。
+  - 商港有大船进出，远离航道和作业区。
+tips:
+  - 茂宜岛 3 英里内禁用刺网；茂宜岛的羊鱼、鹦嘴鱼规定比全州严。
+sources:
+  - title: DAR 茂宜郡管理区（Kahului Harbor FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+  - title: HAR 13-95.1 Maui 岛渔业规则（羊鱼、鹦嘴鱼）
+    url: https://dlnr.hawaii.gov/dar/files/2021/11/ch95-1rev.pdf
+  - title: DAR Marine Fishes and Other Vertebrates
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+verified: 2026-12-19
+tide_station: { id: "1615680", name: KAHULUI, distance_km: 0.2 }

@@ -1,0 +1,114 @@
+state: hi
+region: kauai
+zone: general
+name_zh: Nāwiliwili 港（考艾岛 Līhuʻe）
+name_en: Nāwiliwili Small Boat Harbor (Līhuʻe, Kauaʻi)
+kind: harbor
+activities: [ boat ]
+coords: { lat: 21.95012, lng: -159.35934 }
+summary: 考艾岛东南 Līhuʻe 旁的小船港，是考艾现在出海钓鱼的主要港口（西南岸 Port Allen 港 2026-10 只重开了下水坡道，泊位和系泊仍关闭、正在重建）：拖钓 ahi、ono、mahimahi 和枪鱼，有的船家也做礁区和深水底钓。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+  - id: dorado
+    activities: [ boat ]
+  - id: wahoo
+    activities: [ boat ]
+  - id: giant-trevally
+    activities: [ boat ]
+    note: 船家航次目标里有 ulua。
+  - id: opakapaka
+    activities: [ boat ]
+    note: Imua 的私人包船可底钓；Deep 7 合计每人每日 5 条，自驾船要先做 DAR 船只登记。
+  - id: bigeye-scad
+    activities: [ boat ]
+    note: 常作活饵。
+best_time: 全年；冬季东北贸易风和北涌浪大时出海较颠簸，夏季通常更平静。上午风最小。
+access: 小船港在 Niumalu Rd 尽头（DOBOR 地址 2494 Niumalu Rd，办公室 (808) 241-3110），从 Līhuʻe 经 Nāwiliwili Rd 前往。按船家通知的泊位集合（如 Imua 在 201 号泊位）。
+mpa:
+  status: nearby
+  note: 隔壁的 Nāwiliwili 商港（西码头与 1 号码头之间）是渔业管理区：只准用 3 英尺以内的抄网收鱼、禁止钩扎、akule 每人每日 75 条。北岸 Hāʻena 社区维生渔区有单独规定。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+hazards:
+  - 港口外冬季涌浪大，容易晕船。
+tips:
+  - Kai Bear 官网写执照"已包含"——那只是船的执照，15 岁及以上非居民仍要自己买 NRMFL。
+  - 包船的渔获通常归船家，乘客按船家规定分鱼肉，订船前问清楚。
+operators:
+  - name: Kai Bear Sportfishing（Go Fish Kauai）
+    url: https://www.kaibear.com/
+    booking_url: https://fareharbor.com/embeds/book/gofishkauai/?full-items=yes
+    phone: "808-652-4556"
+    landing: Nāwiliwili 小船港
+    boats: [ Emma Nalani ]
+    trips:
+      - type: half-day
+        name: 4 Hour Shared / Private
+        duration: 4 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: three-quarter
+        name: 6 Hour Shared / Private
+        duration: 6 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: full-day
+        name: 8 Hour / 10–12 Hour Custom
+        duration: 8 小时或 10–12 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+    note: 不写价格。38 英尺 Bertram。目标鱼还有蓝、条纹枪鱼和 aku。
+  - name: Makai Sportfishing
+    url: https://makaisportfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/makaisportfishing/?full-items=yes
+    phone: "(808) 320-2335"
+    landing: Nāwiliwili 小船港
+    boats: [ Piʻikea ]
+    trips:
+      - type: half-day
+        name: 4 Hour Charter
+        depart: "06:15 / 11:15 / 13:15"
+        duration: 4 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: three-quarter
+        name: 6 Hour Charter
+        duration: 6 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: full-day
+        name: 8 / 10 Hour Charter
+        duration: 8 或 10 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+    note: 不写价格。目标鱼还有枪鱼和 aku。
+  - name: Imua Fishing Charters
+    url: https://www.imuafishingcharters.com/
+    booking_url: https://fareharbor.com/embeds/book/imua-fishing-charters-kauai/items/calendar/?flow=663500
+    phone: "808-652-3907"
+    landing: Nāwiliwili 小船港 201 号泊位（3070 Waapa Rd）
+    boats: [ Imua ]
+    trips:
+      - type: half-day
+        name: 4 Hour Shared / Private
+        duration: 4 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: three-quarter
+        name: 6 Hour Shared / Private
+        duration: 6 小时
+        targets: [ yellowfin-tuna, dorado, wahoo, giant-trevally ]
+      - type: full-day
+        name: 8 / 10 Hour Private
+        duration: 8 或 10 小时
+        targets: [ yellowfin-tuna, dorado, wahoo, opakapaka ]
+        note: 私人包船可以加底钓。
+    note: 不写价格。35 英尺 Cabo。目标鱼还有 aku、kawakawa、kahala、kaku（梭鱼）、ʻōpelu、akule、uku 和枪鱼。
+sources:
+  - title: DOBOR Nāwiliwili Small Boat Harbor
+    url: https://dlnr.hawaii.gov/dobor/nawiliwili-small-boat-harbor/
+  - title: Kai Bear Sportfishing
+    url: https://www.kaibear.com/
+  - title: Makai Sportfishing
+    url: https://makaisportfishing.com/
+  - title: Imua Fishing Charters（船、FAQ）
+    url: https://www.imuafishingcharters.com/
+  - title: DAR 考艾岛管理区（Nāwiliwili Harbor FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+  - title: DOBOR Port Allen Recovery（2026-10-02 下水坡道重开，泊位和系泊仍关闭；2026-11-16 更新重建时间表）
+    url: https://dlnr.hawaii.gov/dobor/port-allen-recovery/
+verified: 2026-12-19
+tide_station: { id: "1611400", name: NAWILIWILI, distance_km: 0.6 }

@@ -1,0 +1,104 @@
+name_zh: 夏威夷海藻
+name_en: Hawaiian Limu (Ogo, Manauea, Limu Kohu, etc.)
+scientific: Gracilaria parvispora, Gracilaria coronopifolia, Asparagopsis taxiformis, Laurencia spp., Codium edule, Dictyopteris spp. 等
+aliases: [ limu, ogo, 龙须菜, 江蓠, manauea, limu kohu, 海门冬, līpeʻepeʻe, wāwaeʻiole, līpoa, seaweed ]
+category: seaweed
+edibility: 4
+edibility_note: 本地人把 limu 当调味菜，拌 poke、配生鱼、做沙拉；ogo 爽脆，limu kohu 有碘味和微辣，līpoa 带独特香气。
+activities: [ tidepool, dive ]
+summary: 夏威夷人吃了上千年的海藻（limu），最常见的是做 poke 的 ogo（龙须菜）；在礁平台和浅水里采，只能剪顶部、留下根（holdfast），每人每天最多 1 磅。
+identification: |
+  夏威夷人常吃的几种：
+  - Ogo（Gracilaria parvispora）：细长的圆柱形枝条，一般长 10–30 cm、分枝较疏，褐红到黄褐色，口感爽脆，是 poke 里最常见的海藻。
+  - Manauea（G. coronopifolia）：和 ogo 同属，但更短、分枝更密，常呈一丛一丛的"小灌木"状，颜色偏红。
+  - Limu kohu（Asparagopsis taxiformis）：粉红到暗红、像小羽毛的柔软海藻，长在浪多的礁石上，味道浓（碘味、微辣），传统用盐腌着当调味料，用量少。
+  - Līpeʻepeʻe（Laurencia spp.）：小簇状、枝端圆钝，黄绿到紫红色，常和 limu kohu 混生。
+  - Wāwaeʻiole（Codium edule）：深绿色、海绵质的圆柱枝条，像"老鼠脚"。
+  - Līpoa（Dictyopteris spp.）：褐色扁平带状、有中肋，气味独特。
+  夏威夷法规里的 "limu"（HAR 13-93）专指全部 Gracilaria 属（含 ogo 和 manauea）。
+lookalikes:
+  - name: 大猩猩江蓠（Gorilla Ogo，入侵种）
+    scientific: Gracilaria salicornia
+    note: 入侵种，枝条粗、像一节节的肥香肠、易断，常成片铺满礁平台；口感较硬。它也是 Gracilaria 属，所以同样算在夏威夷 limu 规定（留根、每人每天 1 磅）里。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/22583/medium.JPG
+      credit: (c) Kyle Van Houtan, some rights reserved (CC BY), uploaded by Kyle Van Houtan
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/22583
+  - name: 刺枝鱼栖苔（入侵种）
+    scientific: Acanthophora spicifera
+    note: 入侵的红藻，枝条上布满小刺状短枝，口感差，不是传统食用的 limu。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11296042/medium.jpeg
+      credit: (c) Alison Young, some rights reserved (CC BY-NC), uploaded by Alison Young
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/11296042
+  - name: 美西可食海藻
+    species: edible-seaweed
+    note: 美西冷水的紫菜、海莴苣、翅藻等，种类和夏威夷完全不同。
+habitat: 夏威夷各岛的礁平台、潮间带礁石和浅水沙石底；ogo 和 manauea 多在有淡水渗入的浅水礁平台（如欧胡 ʻEwa 海岸），limu kohu 多在浪多的礁石边缘。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    退潮时在礁平台浅水里找成丛的海藻，用手指或小剪刀从中上部剪下，一定要留下贴在石头上的根部（holdfast），让它能重新长；看到枝条上布满小黑点或小疙瘩（生殖结节）的不要采。
+    采回后在海水里先把沙子和小动物涮掉，回家再用清水反复冲洗。
+  gear: 小剪刀、网袋或小桶、礁鞋、手套；一个小秤（1 磅约 450 克，湿重）。
+  best_time: 大退潮的早晨、风浪小的时候。大雨过后几天不要采（见安全）。
+  tips: 采 limu 讲究"拿一点留一点"，同一丛不要剪光；城市排水口和港口附近的不要采。
+eating:
+  taste: Ogo 爽脆、略带海腥；manauea 更嫩；limu kohu 味道浓烈、少量调味即可。
+  prep: 洗净后切段，用沸水快速焯几秒（变成翠绿色）再泡冰水，口感更脆、也更安全；传统也有生拌。limu kohu 用盐揉搓后搓成小球保存。
+  recipes: [ ogo 拌生鱼（ahi poke）, 凉拌龙须菜, ogo 腌黄瓜, limu 鱼汤, ogo 拌豆腐 ]
+safety:
+  level: caution
+  notes:
+    - 夏威夷卫生局建议大雨后看到褐色浑水（brown water）时远离受影响的海水；这期间和之后几天不要在排水口、河口附近采海藻。
+    - 海藻上常附着小螺、小虾和细沙，生吃前要彻底冲洗；免疫力低的人最好焯水后再吃。
+regulations:
+  hi:
+    status: open
+    status_note: HAR 13-93 只管 Gracilaria 属（ogo、manauea 等，含入侵的 gorilla ogo）：不能连固着器采、长满生殖小疙瘩的不能采、每人每日 1 磅。其他种类（limu kohu、līpeʻepeʻe、wāwaeʻiole、līpoa 等）全州没有限量，但几个保护区和管理区有单独规定。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 无最小尺寸；Gracilaria 不能带固着器（holdfast，贴在石头上的部分），枝条上长满深色生殖小疙瘩（reproductive nodes）的不能采。
+    bag_limit: Gracilaria（ogo、manauea）每人每日 1 磅（约 450 g，家用）；其他 limu 全州无限额。ʻEwa Limu 管理区所有种类合计每日 1 磅；Pūpūkea MLCD 只准 limu kohu 和 līpeʻepeʻe 合计 2 磅（挤干）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 全州全年开放。
+      - waters:
+          - ewa-limu
+        area: ʻEwa Limu 管理区（欧胡 ʻEwa Beach，Puʻuloa 靶场西缘至 Muʻumuʻu Place、离岸 150 英尺内）
+        open:
+          - from: 07-01
+            to: 07-31
+          - from: 11-01
+            to: 12-31
+        note: 只在 7、11、12 月的 6:00–18:00 徒手采，所有 limu 合计每人每日 1 磅；其他月份禁采。
+    methods: 徒手采或用小剪刀剪；ʻEwa Limu 管理区和 Hāʻena 只能徒手采。
+    other:
+      - 茂宜岛：Gracilaria 只能家用采集，不能商业采。
+      - Kīpahulu CBSFA（茂宜东南）：任何本地 limu 都不能连根（固着器）采。
+      - Pūpūkea MLCD（欧胡北岸）：只准徒手采 limu kohu 和 līpeʻepeʻe，合计每人每日 2 磅（挤干水后），要留下固着器；其他 limu 禁采。
+      - Old Kona Airport MLCD、Hanauma 等其他 MLCD 保护区内禁采 limu。
+      - 有商业执照的每人每日可采 Gracilaria 10 磅（茂宜岛除外）；休闲采集的不能卖。
+    sources:
+      - title: HAR 13-93 Limu（Gracilaria 规定条文 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2014/05/ch93.pdf
+      - title: DAR Marine Invertebrates and Limu（Limu ogo）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR 欧胡岛管理区（ʻEwa Limu Management Area、Pūpūkea MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA 只能徒手采 limu）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 夏威夷大岛管理区（Old Kona Airport MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/180232309/medium.jpg
+  credit: (c) Coughdrop12, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/180232309

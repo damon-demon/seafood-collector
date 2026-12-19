@@ -1,0 +1,62 @@
+state: hi
+region: oahu
+zone: general
+name_zh: Pūpūkea 保护区（Sharks Cove 至 Waimea 湾）
+name_en: Pūpūkea MLCD (Sharks Cove – Waimea Bay)
+kind: dive-site
+activities: [ dive, tidepool, shore ]
+coords: { lat: 21.65132, lng: -158.06237 }
+summary: 欧胡北岸最热门的浮潜点 Sharks Cove 和旁边的 Three Tables、Waimea 湾都在 Pūpūkea 海洋生物保护区里：基本只能看。唯一的例外是 Waimea 湾里可以从岸上钩钓鱼，以及徒手少量采两种 limu。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 只限 Waimea 湾内从岸上钩钓：每人最多 2 根竿、每竿 1 线、每线最多 2 个钩；禁止钩扎 akule。Sharks Cove 一带禁钓。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: 只限 Waimea 湾：岸上钩钓可以，11–12 月才能用合法网具捕 akule，禁止钩扎。
+  - id: goatfish
+    activities: [ shore ]
+    note: 只限 Waimea 湾岸上钩钓。
+  - id: hawaiian-limu
+    activities: [ tidepool ]
+    note: 整个保护区只准徒手采 limu kohu 和 līpeʻepeʻe 两种，合计每人每日 2 磅（挤干水后），留下固着器；其他 limu 禁采。
+  - id: parrotfish
+    activities: [ dive ]
+    no_take: true
+    note: 保护区内禁止叉鱼，只能看。
+  - id: convict-tang
+    activities: [ dive ]
+    no_take: true
+  - id: day-octopus
+    activities: [ dive, tidepool ]
+    no_take: true
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    no_take: true
+  - id: hawaiian-sea-urchin
+    activities: [ tidepool ]
+    no_take: true
+  - id: opihi
+    activities: [ tidepool ]
+    no_take: true
+  - id: aama-crab
+    activities: [ tidepool ]
+    no_take: true
+best_time: 只有夏季（约 5–9 月）北岸平静时才能下水；冬季（10–4 月）北涌浪很大，Sharks Cove 和 Waimea 湾都非常危险。
+access: Kamehameha Hwy 沿线，Pūpūkea Beach Park（Sharks Cove）对面和旁边有停车场，夏季很快停满；Waimea Bay Beach Park 有救生员和停车场。
+mpa:
+  status: inside
+  note: Pūpūkea MLCD（HAR 13-34）：禁止捕捉、伤害、持有任何海洋生物和拿石头珊瑚，水里不能带任何捕捞工具（防身小刀除外），禁止喂鱼。例外只有：全区徒手采 limu kohu 和 līpeʻepeʻe 合计 2 磅；Waimea 湾内岸上钩钓鱼，8–9 月可用网捕 ʻōpelu、11–12 月捕 akule。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 冬季大浪期间礁石平台会被整片浪覆盖，Sharks Cove 礁石上很多人被浪打倒、被礁石割伤。
+  - 熔岩礁石锋利湿滑，穿礁鞋下水。
+tips:
+  - 浮潜时常见海龟，离至少 10 英尺。
+sources:
+  - title: DAR 欧胡岛管理区（Pūpūkea MLCD）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+  - title: HAR 13-34 Pūpūkea MLCD（条文 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2021/11/ch34rev.pdf
+verified: 2026-12-19
+tide_station: { id: "1612668", name: "Haleiwa, Waialua Bay", distance_km: 7.6 }

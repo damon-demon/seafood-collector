@@ -1,0 +1,105 @@
+name_zh: 夏威夷红笛鲷
+name_en: Crimson Jobfish (ʻŌpakapaka, Hawaiian Pink Snapper)
+scientific: Pristipomoides filamentosus
+aliases: [ ʻōpakapaka, opakapaka, paka, 丝鳍紫鱼, 丝鳍姬鲷, 紫鱼, 粉红笛鲷, kinme himedai, crimson jobfish, Hawaiian pink snapper ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉色粉白、细嫩清甜，是夏威夷最有名的高级食用鱼，过年和节日餐桌上的"红鱼"；刺身、清蒸、香煎都好。
+activities: [ boat ]
+summary: 夏威夷最有名的深水底层鱼，属"Deep 7"底层鱼之一，住在 100–250 m 深的礁坡；要坐船用电动轮深水底钓，夏威夷对 Deep 7 有合计每日限额和登记要求。
+identification: |
+  身体纺锤形、略侧扁，粉红到淡紫红色、带金属光泽，背部偏淡紫，头部和背上常有淡蓝色细纹和斑点；眼大，尾鳍深叉、带淡黄或淡紫色，背鳍末端的鳍条延长成细丝（"丝鳍"）。
+  常见 1–8 磅，最大约 1 m。小鱼（约 1 磅以下，夏威夷俗称 "paka"）多在较浅的沙底。
+  所谓 "Deep 7"，是夏威夷主要岛屿底层渔业重点管理的 7 种深水鱼：onaga（丝尾红钻鱼 Etelis coruscans）、ʻōpakapaka、ehu（红钻鱼 Etelis carbunculus）、kalekale（Pristipomoides sieboldii）、gindai（P. zonatus）、hāpuʻupuʻu（夏威夷石斑 Hyporthodus quernus）和 lehi（Aphareus rutilans）。
+lookalikes:
+  - name: Kalekale（Lavender Jobfish）
+    scientific: Pristipomoides sieboldii
+    note: 同属的小型种，体型较小（多在 2 磅以下）、偏淡紫色，尾鳍没有那么长；同样是 Deep 7，合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/172533364/medium.jpg
+      credit: (c) Ken Graham, some rights reserved (CC BY-NC), uploaded by Ken Graham
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/172533364
+  - name: Gindai（Oblique-banded Snapper）
+    scientific: Pristipomoides zonatus
+    note: 身体有几条宽的黄褐色斜横带，尾鳍边缘带黄色；也是 Deep 7。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/27071851/medium.jpg
+      credit: (c) NOAA Photo Library, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/27071851
+  - name: Onaga（Longtail Red Snapper）
+    scientific: Etelis coruscans
+    note: 全身鲜红色，尾鳍上下叶延长得很长；更深（常在 250 m 以下），也是 Deep 7。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/216167536/medium.jpg
+      credit: (c) mscott, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/216167536
+  - name: Uku（Green Jobfish）
+    scientific: Aprion virescens
+    note: 灰绿到青灰色，体型更长、头钝，较浅水；不算 Deep 7，规定不同（夏威夷：鱼枪捕和出售须 1 磅以上，不计入 Deep 7 限额）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11971194/medium.jpg
+      credit: (c) Mark Rosenstein, some rights reserved (CC BY-NC), uploaded by Mark Rosenstein
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/11971194
+habitat: 印度–太平洋热带岛屿外围礁坡和海山，水深约 100–250 m 的岩礁、陡坡和沙礁交界处，夜间会游到较浅处觅食；幼鱼在较浅的沙底平台。夏威夷各主要岛屿周围的深水礁坡都有，Penguin Bank 等浅滩是传统渔场。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    深水底钓：在礁坡和海山上用 GPS 和测深仪找到底层鱼群，船停在上流处漂或下锚，放下一串 3–6 个钩的底钓钩组，挂鱿鱼或鱼块，钩组上方挂一个装满碎鱼饵的诱饵袋（chum bag），到底后抖开诱饵。一般用电动绞轮或大型手摇轮收线。
+    夏威夷：自驾船钓 Deep 7 需要先在州里免费登记船只（拿到 "BF" 编号），在联邦水域（离岸 3 海里外）还要有联邦的主要岛屿非商业底层鱼许可证；包船的乘客不用自己办（见法规）。
+  gear: 深水底钓竿配电动绞轮或大型渔轮、80 磅以上 PE 线、多钩底钓钩组、2–5 磅铅坠、诱饵袋；释放器（descending device）和放气针用来放回小鱼。
+  best_time: 全年都可以钓，夜间和晨昏较好；州法规定 Deep 7 只有在年度捕获上限（ACL）用完、官方宣布时才关闭，出发前看 DAR 和 NOAA 的公告。
+  tips: 深水鱼拉上来常有气压伤（眼睛突出、胃翻出嘴外），放回去存活率低；小鱼多的位置要换点，决定留几条前先想好（Deep 7 七种合计每人每天 5 条）。
+eating:
+  taste: 粉白色细嫩肉质，清甜、油脂适中，被认为是夏威夷最好吃的鱼之一。
+  prep: 钓上马上放血冰鲜；去鳞去内脏后整条清蒸，或切片做刺身、香煎带皮鱼排。
+  recipes: [ 清蒸 ʻōpakapaka（姜葱热油）, ʻōpakapaka 刺身, 香煎带皮鱼排配黄油酱, 红鱼味噌汤 ]
+safety:
+  level: low
+  notes:
+    - 深水底钓用的重铅坠和电动绞轮收线时力量很大，手指别靠近线和轮子。
+    - 夏威夷外海风浪变化快，小船出海前查好海况预报、带好救生衣和通信设备。
+regulations:
+  hi:
+    status: open
+    status_note: 2026–27 渔季（2026-09-01 至 2027-08-31）开放：Deep 7 年度捕获上限 493,000 磅，NOAA 最新统计已捕 11,590 磅（2.4%）。只有在上限用完、官方宣布时才关闭到渔季结束。限制捕捞区（BRFA）目前全部开放。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。自驾船钓 Deep 7：船主要在 DAR 免费登记 Bottomfish Fishing Vessel Registration（每年 9/1–8/31 有效，船身两侧标 BF 号）；在联邦水域（离岸 3 海里外）还要每个参与者有 NOAA 的 MHI 非商业底层鱼许可证（或州商业执照），包船乘客不用。
+    min_size: 休闲钓无最小尺寸；用矛打的或要卖的 ʻōpakapaka 必须 1 磅以上。
+    bag_limit: Deep 7 七种（onaga、ʻōpakapaka、ehu、kalekale、gindai、hāpuʻupuʻu、lehi）合计每人每日 5 条（州：无商业执照者；联邦：非商业船钓每人每趟合计 5 条，包船乘客也算）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 没有固定禁捕季；年度捕获上限（ACL）用完时 DAR 和 NOAA 会公告关闭到 8 月 31 日。
+    methods: 钩钓（一般是多钩深水底钓）。Deep 7 禁止用笼、拖网、底延绳（bottom longline）和任何网具；用矛打不足 1 磅的 ʻōpakapaka 违法。
+    other:
+      - Deep 7 是夏威夷主要岛屿重点管理的 7 种深水底层鱼：onaga（Etelis coruscans）、ʻōpakapaka（Pristipomoides filamentosus）、ehu（Etelis carbunculus）、kalekale（P. sieboldii）、gindai（P. zonatus）、hāpuʻupuʻu（Hyporthodus quernus）、lehi（Aphareus rutilans）。uku（Aprion virescens）不算 Deep 7，不计入 5 条。
+      - 用 DAR 登记船只后，船身两侧要清楚标出 BF 编号；钓 Deep 7 的私人船每年都要重新登记。
+      - 大岛 Kaʻūpūlehu 海洋保护区：20 英寻等深线以外可以钩钓 Deep 7，以内全面禁捕。
+      - 深水鱼拉上来常有气压伤，要放回的鱼尽量用释放器（descending device）放回深处。
+    sources:
+      - title: DAR Bottom Fishing（Deep 7 限额、船只登记、BRFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/bottom-fishing/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-13 ʻōpakapaka）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: NOAA Fisheries Pacific Islands Annual Catch Limits（Deep 7 2026–27 ACL 与已捕比例）
+        url: https://www.fisheries.noaa.gov/pacific-islands/commercial-fishing/pacific-islands-annual-catch-limits
+      - title: 50 CFR 665.212 Deep 7 非商业限额（eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+      - title: 50 CFR 665.203 MHI 非商业底层鱼许可证（eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.203
+      - title: NOAA Fisheries Main Hawaiian Islands Deep 7 Bottomfish
+        url: https://www.fisheries.noaa.gov/species/main-hawaiian-islands-deep-7-bottomfish
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；Deep 7 第 61 页）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/602374568/medium.jpg
+  credit: (c) Jiayuan Lin, some rights reserved (CC BY-NC), uploaded by Jiayuan Lin
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/602374568

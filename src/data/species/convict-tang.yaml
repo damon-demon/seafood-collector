@@ -1,0 +1,82 @@
+name_zh: 横带刺尾鱼
+name_en: Convict Tang (Manini)
+scientific: Acanthurus triostegus sandvicensis
+aliases: [ manini, 横带刺尾鲷, 条纹刺尾鱼, 番倒吊, 斑马吊, convict surgeonfish, convict tang ]
+category: fish
+fish_group: reef
+edibility: 3
+edibility_note: 个头小，肉白、味道清淡带点海藻香，夏威夷人常整条油炸或盐烤；内脏腥味重，要尽快去掉。
+activities: [ dive, shore, tidepool ]
+summary: 夏威夷礁平台和浅礁上最常见的小刺尾鱼，浅绿白色身体带黑色竖条纹，常成群啃藻；鱼枪、撒网和小钩都能抓，尾柄两侧有锋利的"手术刀"刺。
+identification: |
+  身体椭圆、很侧扁，浅绿白到淡黄绿色；体侧有 6 条细窄的黑色竖条纹（其中一条穿过眼睛），尾柄上下各有一小块黑斑。尾柄两侧各有一根可以竖起来的锋利骨刺（"手术刀"），常见体长 12–20 cm。
+  夏威夷的 manini 是一个特有亚种（sandvicensis），常几十到上百条成群在浅礁上吃藻。
+lookalikes:
+  - name: 夏威夷豆娘鱼（Mamo，Hawaiian Sergeant）
+    scientific: Abudefduf abdominalis
+    note: 同样黄绿白色带黑竖条，但只有 5 条较宽的黑带、眼睛上没有条纹，身体较厚、尾柄没有骨刺；属雀鲷，常在礁上方的水层里吃浮游生物。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/28944477/medium.jpg
+      credit: (c) Philip Thomas, some rights reserved (CC BY-NC), uploaded by Philip Thomas
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/28944477
+  - name: 黄高鳍刺尾鱼（Lāʻīpala，Yellow Tang）
+    scientific: Zebrasoma flavescens
+    note: 同科、全身亮黄色，是重要的观赏鱼；西夏威夷有专门的观赏鱼捕捞规定。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/257063740/medium.jpg
+      credit: (c) User:Amada44, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/257063740
+habitat: 印度–太平洋热带浅海：礁平台、潮池、浅礁和礁岩海岸，水深 0–10 m 最多，常成群在礁平台上啃食丝状藻。夏威夷各岛都很常见。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    鱼枪：浮潜或自由潜在浅礁、礁平台边缘找鱼群，用三叉短矛或弹弓矛。
+    撒网：传统方法，在礁平台和浅水看到鱼群时抛网（夏威夷撒网网目至少 2 英寸）。
+    钩钓：用很小的钩挂海藻、面包或小虾，在浅礁和码头边钓（manini 嘴小，吃口轻）。
+  gear: 三叉短矛或弹弓矛、面镜呼吸管、礁鞋；撒网；轻竿 4–6 磅线和 #10–#14 小钩；量鱼尺（6 英寸）。
+  best_time: 全年；白天风浪小、水清时最好，涨潮时鱼群会游上礁平台吃藻。
+  tips: 抓鱼和解钩时从头部方向握，避开尾柄两侧的骨刺；放进鱼串或桶里时也要小心它乱甩。
+eating:
+  taste: 白肉、清淡，带一点海藻香；皮薄、骨多。
+  prep: 抓到后尽快去内脏（腹腔里的藻类内容物腥味重）；整条抹盐炭烤或裹粉油炸，骨头炸酥了也能吃。
+  recipes: [ 炸 manini, 盐烤 manini, manini 鱼汤 ]
+safety:
+  level: caution
+  notes:
+    - 尾柄两侧的骨刺像手术刀一样锋利，能划出很深的伤口，伤口在海水里容易感染，处理时戴手套。
+    - 吃藻的礁鱼也可能累积雪卡毒；夏威夷卫生局建议不要吃任何礁鱼的头、内脏、肝和鱼卵。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放；叉长至少 6 英寸，没有每日限额（HAR 13-95-5）。茂宜 Kahekili 草食鱼管理区全年禁捕一切刺尾鲷（含 manini）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 叉长至少 6 英寸（约 15 cm）。
+    bag_limit: 全州无每日限额。
+    seasons:
+      - waters:
+          - kahekili
+        area: Kahekili 草食鱼渔业管理区（茂宜 Kāʻanapali，HAR 13-60.7）
+        open: []
+        note: 全年禁止捕捉、伤害、持有任何刺尾鲷（surgeonfish，含 manini）、鹦嘴鱼和 nenue。
+    methods: 鱼枪和手矛、手抛网（网目至少 2 英寸）、钓竿都可以；西夏威夷禁止水肺叉鱼。
+    other:
+      - 休闲水族采集（养在自家鱼缸）：只能用含柄任何一边不超过 3 英尺的细网目手网或抄网；西夏威夷的 FRA、MLCD 和渔业管理区内禁止水族采集。
+      - Kīpahulu CBSFA（茂宜东南）：所有鱼合计每人每日 10 条。Hāʻena CBSFA（考艾）：禁用鱼枪和夜间叉鱼，渔获不能卖。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（Manini）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-5）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 茂宜郡管理区（Kahekili Herbivore FMA、Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR Gear Restrictions（休闲水族采集网具）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/1573822/medium.jpg
+  credit: (c) Brocken Inaglory, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/1573822

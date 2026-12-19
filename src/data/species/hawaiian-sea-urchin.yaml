@@ -1,0 +1,79 @@
+name_zh: 夏威夷海胆
+name_en: Hawaiian Sea Urchins (Wana, Hāʻukeʻuke, ʻIna)
+scientific: Echinothrix diadema, Diadema paucispinum, Colobocentrotus atratus, Echinometra mathaei 等
+aliases: [ wana, wana halula, hāʻukeʻuke, ʻina, 冠海胆, 长刺海胆, 石笔海胆, 头盔海胆, 梅氏长海胆, shingle urchin, helmet urchin, rock-boring urchin, long-spined urchin ]
+category: urchin-cucumber
+edibility: 3
+edibility_note: 夏威夷的海胆个头小、卵黄少，主要是本地人的传统小吃（生吃或拌盐）；hāʻukeʻuke 的卵黄被认为最鲜甜。
+activities: [ tidepool, dive ]
+summary: 夏威夷礁石上的几种热带海胆——长黑刺的 wana、像一块块瓦片贴在浪打礁石上的 hāʻukeʻuke 和钻在石窝里的小 ʻina；本地人用来生吃，但 wana 的刺很容易扎进脚里，要小心。
+identification: |
+  - Wana（冠海胆 Echinothrix diadema）：黑色或带蓝绿光泽的长刺海胆，刺长、中空、易断；常在浅礁石缝里。
+  - Wana halula（长刺海胆 Diadema paucispinum）：刺更长更细（可比壳长两三倍），刺尖极锋利。
+  - Hāʻukeʻuke（石笔海胆/头盔海胆 Colobocentrotus atratus）：深紫黑色，顶面是一块块紧密排列的扁平小"瓦片"，边缘一圈扁刺，像头盔一样紧贴在浪最大的礁石上，抗浪能力极强。
+  - ʻIna（梅氏长海胆 Echinometra mathaei 等）：小型、刺短而粗，颜色从绿褐到紫红，钻在礁石的小窝里，礁平台上最常见。
+lookalikes:
+  - name: 喇叭毒棘海胆（Flower Urchin）
+    scientific: Toxopneustes pileolus
+    note: 短刺之间布满像小花一样的叉棘（pedicellariae），有毒，被夹或刺到会剧痛，严重时会出现麻痹，不要碰。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70522275/medium.jpg
+      credit: (c) Nhobgood, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/70522275
+  - name: 加州紫海胆
+    species: purple-sea-urchin
+    note: 美西冷水海胆，紫色短刺，和夏威夷的种类不同。
+habitat: 夏威夷各岛的礁平台、潮间带礁石和浅水礁区；hāʻukeʻuke 专挑浪花猛打的玄武岩礁石，wana 和 ʻina 在浅水礁石缝和小窝里。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    退潮时在礁平台和礁石上找；hāʻukeʻuke 要用扁铲或钝刀从侧面撬下来，只能在风浪很小的日子去浪区。wana 用钳子或厚手套夹住刺的根部从缝里取出。
+    很多传统采集者只取够当天吃的量，并且保留大的留种个体。
+  gear: 厚手套、钝刀或扁铲、长柄钳、网袋或桶、厚底礁鞋（防 wana 刺）。
+  best_time: 大退潮、风浪小的白天；hāʻukeʻuke 只在浪很小的时候才安全。
+  tips: 被 wana 刺扎到后，断在皮肤里的刺多半会慢慢被身体吸收，别用力挖；伤口红肿、发热就要看医生。
+eating:
+  taste: 卵黄（生殖腺）少而鲜甜、带海味，hāʻukeʻuke 的口感最细腻。
+  prep: 用剪刀从口面（底面中央）剪开一圈，倒掉内脏和海水，用小勺挑出黄色或橘色的卵黄，在海水里轻轻涮净即可生吃，或拌少许海盐。
+  recipes: [ 海胆刺身, 海胆拌盐（传统吃法）, 海胆拌饭, 海胆炒蛋 ]
+safety:
+  level: caution
+  notes:
+    - Wana 的刺有轻微毒性，扎进脚或手里会很痛，常断在皮肤里；穿厚底礁鞋、不要在礁石上光脚走。
+    - 喇叭毒棘海胆（flower urchin）有毒，不要碰。
+    - 大雨后的褐色浑水期间和排水口附近的海胆不要采来生吃。
+regulations:
+  hi:
+    status: open
+    status_note: 全州没有海胆（wana、wana halula、hāʻukeʻuke、ʻina）的尺寸、季节和限额规定；Kahekili（茂宜）全年禁采一切海胆，Hāʻena（考艾）每种每日 5 个，Old Kona Airport MLCD（大岛）只在 6/1–10/1 准采。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 全州无最小尺寸。
+    bag_limit: 全州无每日限额；Hāʻena 每种海胆每人每日 5 个。
+    seasons:
+      - waters:
+          - kahekili
+        area: Kahekili 草食鱼渔业管理区（茂宜 Kāʻanapali，HAR 13-60.7）
+        open: []
+        note: 全年禁止捕捉、伤害、持有任何海胆。
+    methods: 徒手、钝刀、扁铲或钳子。
+    other:
+      - Old Kona Airport MLCD（大岛 Kailua-Kona）：只在 6/1–10/1 用手动工具、不用水肺采 wana、wana halula 和 hāʻukeʻuke，其他时间禁采。
+      - Hāʻena CBSFA（考艾北岸）：每种海胆每人每日 5 个，渔获不能卖。
+      - 其他 MLCD 保护区内禁采；采的时候不要翻动或损坏珊瑚和 live rock。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（全州受管理的无脊椎动物，未列海胆限额）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR 茂宜郡管理区（Kahekili Herbivore FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 夏威夷大岛管理区（Old Kona Airport MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/72528/medium.jpg
+  credit: (c) DavidR.808, some rights reserved (CC BY-NC), uploaded by DavidR.808
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/72528

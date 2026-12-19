@@ -1,0 +1,55 @@
+state: hi
+region: maui-nui
+zone: maui
+waters: [ kahekili ]
+name_zh: Kahekili 海滩（茂宜 Kāʻanapali 草食鱼保护区）
+name_en: Kahekili Beach Park (Kahekili Herbivore FMA, Kāʻanapali)
+kind: dive-site
+activities: [ dive, shore ]
+coords: { lat: 20.93587, lng: -156.69275 }
+summary: 茂宜西岸 Kāʻanapali 北边的海滩和珊瑚礁，浮潜很受欢迎。这里是 Kahekili 草食鱼渔业管理区：吃藻的鹦嘴鱼、刺尾鲷（含 manini）、舵鱼和所有海胆全年禁捕，用来帮珊瑚礁恢复；其他鱼和无脊椎动物可以按茂宜岛规定抓。
+species:
+  - id: parrotfish
+    activities: [ dive ]
+    no_take: true
+    note: Kahekili 全年禁止捕捉、伤害、持有任何鹦嘴鱼。
+  - id: convict-tang
+    activities: [ dive ]
+    no_take: true
+    note: manini 等所有刺尾鲷全年禁捕。
+  - id: hawaiian-sea-urchin
+    activities: [ dive ]
+    no_take: true
+    note: 所有海胆全年禁捕。
+  - id: goatfish
+    activities: [ dive, shore ]
+    note: 可以抓，按茂宜岛规则：kūmū、moano kea、weke nono ≥12 英寸，其他羊鱼 ≥8 英寸，kūmū 每日 1 条。
+  - id: day-octopus
+    activities: [ dive ]
+    note: heʻe ≥1 磅。
+  - id: giant-trevally
+    activities: [ shore, dive ]
+    note: 岸钓或叉 pāpio，≥10 英寸。
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    note: 5–8 月禁捕；禁用矛，只能徒手。
+best_time: 早上风小、水清，下午常起风；冬季西北涌浪偶尔影响。
+access: Kahekili Beach Park 在 Kāʻanapali 北段（Honokōwai 以南），有停车场；从沙滩下水，礁区就在岸边不远。
+mpa:
+  status: inside
+  note: Kahekili Herbivore FMA（HAR 13-60.7；北界 Honokōwai Beach Park 向西 1,292 码，南界 Hanakaʻōʻō Beach 向西 335 码）：禁止捕捉、伤害、持有任何鹦嘴鱼（uhu）、舵鱼（nenue）、刺尾鲷（surgeonfish）和海胆；除钓允许的鱼外禁止喂鱼。其他鱼和无脊椎动物可抓。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+hazards:
+  - 浮潜和游泳的人很多，叉鱼要挂潜水旗并远离游客。
+  - 下午风浪起来后能见度变差，水流变强。
+tips:
+  - 茂宜岛 3 英里内禁用刺网；茂宜岛禁捕 uhu ʻeleʻele 和 uhu uliuli（这里反正所有鹦嘴鱼都禁捕）。
+sources:
+  - title: DAR 茂宜郡管理区（Kahekili Herbivore FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+  - title: HAR 13-60.7 Kahekili Herbivore FMA（条文 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2014/05/ch60.7.pdf
+  - title: HAR 13-95.1 Maui 岛渔业规则
+    url: https://dlnr.hawaii.gov/dar/files/2021/11/ch95-1rev.pdf
+verified: 2026-12-19
+tide_station: { id: TPT2799, name: Lahaina, distance_km: 5.9 }

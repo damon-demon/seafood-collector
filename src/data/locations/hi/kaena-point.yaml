@@ -1,0 +1,64 @@
+state: hi
+region: oahu
+zone: general
+name_zh: Kaʻena Point 州立公园（欧胡西北角）
+name_en: Kaʻena Point State Park (Keawaʻula & Mokulēʻia Sections)
+kind: rocky-intertidal
+activities: [ shore, tidepool, dive ]
+coords: { lat: 21.54776, lng: -158.24116 }
+summary: 欧胡最西北角的荒野海岸，路的尽头就是熔岩礁石岸，是欧胡最有名的 ulua 岸钓场之一；礁石上有 ʻopihi、ʻaʻama，浪小时可以浮潜叉鱼。没有救生员、没有遮阴，冬季北涌浪和西北涌浪极危险。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 夜里在礁石岸用长竿挂整条饵（鳗鱼、章鱼、ʻaʻama）等大 ulua，白天抛路亚钓 pāpio。ulua/pāpio 合计每日 20 条、≥10 英寸。
+  - id: parrotfish
+    activities: [ dive ]
+    note: 浪小、水清时自由潜叉鱼；合计每日 2 条，大型种 ≥14 英寸。
+  - id: goatfish
+    activities: [ dive, shore ]
+    note: kūmū ≥10 英寸、moano ≥7 英寸。
+  - id: convict-tang
+    activities: [ dive ]
+    note: manini ≥6 英寸。
+  - id: day-octopus
+    activities: [ dive, tidepool ]
+    note: heʻe ≥1 磅。
+  - id: opihi
+    activities: [ tidepool ]
+    note: 只在浪很小的日子去，壳径 ≥1¼ 英寸；这里每年都有人在礁石上被浪卷走。
+  - id: aama-crab
+    activities: [ tidepool, shore ]
+    note: 夜里打手电在礁石上抓，常当 ulua 饵。
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    note: 5–8 月禁捕；≥3¼ 英寸背甲、禁捕母虾、禁用矛，一般夜潜徒手。
+best_time: 夏季（约 5–9 月）北岸和西岸浪小时最好；ulua 多在夜间和晨昏。冬季（10–4 月）常有大浪，海岸和路都可能关闭。
+access: |
+  公园分两段，都从路的尽头步行进入：Waiʻanae 侧的 Keawaʻula 段（Farrington Hwy 尽头、Yokohama 湾）和北岸的 Mokulēʻia 段（Farrington Hwy 北段尽头）。开车进入公园土路要申请 2026 年 Kaʻena Point 车辆通行许可（金色贴纸贴在车尾），Mokulēʻia 段车道 2026-10-06 已对持证车辆重开。
+  2026-12-16 和 12-18 DLNR 连续公告 Keawaʻula 段因大浪关闭（11 月底、12 月初也关过），Keawaʻula 步道因侵蚀关闭；冬季经常临时关闭，出发前看州立公园页面和 DLNR 新闻的最新公告。从任一段步行到最尖端的 Kaʻena 自然保护区（NAR）约 2.5 英里（单程）。
+mpa:
+  status: nearby
+  note: 海岸本身不是渔业保护区，按全州规定。最尖端是 Kaʻena 自然保护区（NAR，保护海鸟和沙丘）；常有夏威夷僧海豹上岸，离至少 50 英尺。
+  url: https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/
+hazards:
+  - 冬季北涌浪、西北涌浪能一下子打上礁石平台，州立公园因浪况关闭时不要进入；永远不要背对大海。
+  - 偏远、没有手机信号的地方多，没有救生员、没有淡水；结伴、带足水和头灯。
+  - 用完的钓线和钩子丢进公园里 NOAA 合作设置的钓线回收桶，别留在礁石上缠住僧海豹和海鸟。
+tips:
+  - 州立公园禁止露营、无人机和狗；车道下雨或高浪时可能锁门。
+  - 不要在海豚附近下水：联邦规定禁止接近长吻原海豚 50 码以内。
+sources:
+  - title: DLNR State Parks - Kaʻena Point State Park（公告、开放时间、车辆许可）
+    url: https://dlnr.hawaii.gov/dsp/parks/oahu/kaena-point-state-park/
+  - title: DLNR State Parks - 2026 Kaʻena Point Vehicle Access
+    url: https://dlnr.hawaii.gov/dsp/kaena-point-vehicle-access/
+  - title: DLNR 新闻 2026-12-18：Keawaʻula Section of Kaʻena Point State Park Closed Due to High Surf
+    url: https://dlnr.hawaii.gov/blog/2026/12/18/nr26-164/
+  - title: DAR Marine Fishes and Other Vertebrates
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+  - title: DAR Marine Invertebrates and Limu
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+  - title: NOAA Fisheries Viewing Marine Wildlife in Hawaiʻi
+    url: https://www.fisheries.noaa.gov/pacific-islands/marine-life-viewing-guidelines/viewing-marine-wildlife-hawaii
+verified: 2026-12-19
+tide_station: { id: "1612482", name: Waianae, distance_km: 12.5 }

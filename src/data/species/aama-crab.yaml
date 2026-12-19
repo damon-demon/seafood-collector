@@ -1,0 +1,72 @@
+name_zh: 礁石蟹
+name_en: ʻAʻama Crab (Thin-shelled Rock Crab)
+scientific: Grapsus tenuicrustatus
+aliases: [ ʻaʻama, aama, 礁石方蟹, 薄壳方蟹, 黑礁石蟹, thin-shelled rock crab, Natal lightfoot crab ]
+category: crab
+edibility: 3
+edibility_note: 个头不大、肉少，本地人主要腌生吃（ʻaʻama 盐渍）或炸来下酒；也是钓 ulua、ʻāweoweo 的上等活饵。
+activities: [ tidepool, shore ]
+summary: 夏威夷黑色熔岩礁石上跑得飞快的黑蟹，一靠近就钻进石缝；夜里打手电或用小钓竿逗出来抓，盐渍生吃是本地老味道，也是钓 ulua 的好饵。
+identification: |
+  方形背甲、扁平，宽约 2–3 英寸（大的可到 4 英寸），表面有细横纹；活体深墨绿到黑色，带浅色斑点和条纹，脚细长、跑得极快，在岩壁上几乎是"飞"着走。两只螯短小、对称，常带红色调。
+  属于方蟹科（Grapsidae），和美西海岸的岸蟹（shore crab）是远亲，但个头大得多、颜色更黑。
+lookalikes:
+  - name: ʻAlamihi 蟹（Black Crab）
+    scientific: Metopograpsus thukuhar
+    note: 小一号的黑色方蟹，多在河口、红树林和港湾泥石岸边，背甲更方、前缘更直；也被当饵，一般不吃。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/115686796/medium.jpg
+      credit: (c) smithsonian_marinegeo, some rights reserved (CC BY-NC-SA), uploaded by smithsonian_marinegeo
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/115686796
+  - name: 岸蟹（Shore Crab）
+    species: shore-crab
+    note: 美西海岸的近亲，个头小得多（背甲 1–2 英寸），在加州、俄勒冈、华盛顿的潮间带石头下。
+habitat: 夏威夷各岛浪花溅到的玄武岩礁石海岸，从浪花带到潮间带上部，白天躲在石缝和礁石背浪面，夜里大量出来觅食。印度–太平洋热带岛屿都有。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    夜里退潮、浪小时，打手电沿礁石找，灯光一照会愣一下，用手或小抄网快速按住；也可以用小竿挂一小块鱼肉或虾，放到石缝口，蟹夹住后慢慢提出来。
+    白天它们极警觉，一般只能用竿逗。做饵的话装进透气的桶或网袋保活。
+  gear: 头灯或手电、小抄网（含柄 3 英尺以内）、手套、带盖的桶、防滑礁鞋；钓的话用短竿、细线和一小块饵（不用钩，让蟹夹住）。
+  best_time: 夜间退潮、浪小的时候最多；夏季风浪小。
+  tips: 礁石湿滑又是浪区，夜里更要注意浪；不要只顾看石缝而背对大海。带卵的母蟹（腹部下面一团橘色或褐色的卵）放回去。
+eating:
+  taste: 肉少但很鲜，蟹膏香，盐渍后咸鲜带点海腥。
+  prep: 夏威夷传统做法是活蟹洗净去掉背甲和鳃，用海盐（ʻalaea 红盐）腌一两天当下酒菜（生食有寄生虫和细菌风险，见安全）；更稳妥的是整只油炸或做蟹汤。
+  recipes: [ 椒盐炸 ʻaʻama, ʻaʻama 蟹味噌汤, 盐渍 ʻaʻama（传统生腌）, 蟹膏拌饭 ]
+safety:
+  level: caution
+  notes:
+    - 生腌蟹可能带弧菌等细菌和寄生虫；肝病、孕妇、免疫力低的人只吃熟的。
+    - 夜里在浪区礁石上抓蟹，最大的危险是浪和滑倒，结伴、穿防滑鞋、带两个灯。
+    - 港口、排水口、河口附近的蟹可能受污染，大雨后的褐水期间不要采来吃。
+regulations:
+  hi:
+    status: open
+    status_note: 全州没有 ʻaʻama 的专门规定（DAR 无脊椎动物页和 HAR 13-95 都没有列出尺寸、季节和限额），按一般规定可以抓；个别保护区和社区维生渔区有限制。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 全州无最小尺寸。
+    bag_limit: 全州无每日限额。
+    methods: 徒手、小抄网（含柄任何一边不超过 3 英尺）、钓竿。全州所有甲壳类都禁止用矛扎。
+    other:
+      - Miloliʻi CBSFA（大岛南 Kona）：禁止捕捉和持有带卵的 ʻaʻama 母蟹。
+      - Mānele–Hulopoʻe MLCD（拉奈）：只准从岸上用竿钓（pole-and-line）抓 ʻaʻama 和鱼。
+      - 其他 MLCD 保护区内禁捕；港湾渔业管理区（如 Hilo 湾）对抓蟹的方法有限制，见各地点。
+      - 没有限额不等于可以多抓：带卵的母蟹建议一律放回。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（全州受管理的无脊椎动物，未列 ʻaʻama）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: DAR Gear Restrictions（矛不能用于甲壳类、手网尺寸）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: DAR 夏威夷大岛管理区（Miloliʻi CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: DAR 茂宜郡管理区（Mānele–Hulopoʻe MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/260144976/medium.jpeg
+  credit: (c) chemp, some rights reserved (CC BY-NC), uploaded by chemp
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/260144976

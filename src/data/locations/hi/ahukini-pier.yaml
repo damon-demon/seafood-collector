@@ -1,0 +1,39 @@
+state: hi
+region: kauai
+zone: general
+name_zh: Ahukini 休闲码头（考艾岛 Hanamāʻulu 湾）
+name_en: Ahukini State Recreational Pier (Hanamāʻulu Bay)
+kind: pier
+activities: [ shore ]
+coords: { lat: 21.99245, lng: -159.33192 }
+summary: 考艾岛 Līhuʻe 机场旁的州立钓鱼码头，在 Hanamāʻulu 河口：只准竿钓和蟹网，免费、白天开放，钓 pāpio、akule、ʻoama 的老地方。整个 Hanamāʻulu 湾是渔业管理区。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 码头上竿钓 pāpio；每人最多 2 根竿、每线 2 个钩；码头上禁止钩扎。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: akule 每人每日 75 条。
+  - id: goatfish
+    activities: [ shore ]
+    note: ʻoama 季用小钩钓，7 英寸以下每日 50 条。
+  - id: samoan-crab
+    activities: [ shore ]
+    note: 码头准用蟹网；萨摩亚蟹背甲宽 ≥6 英寸、只留公蟹、禁用矛。
+best_time: 全年；白天开放时间内，清晨和傍晚较好。冬季东北风浪大时码头上浪花大。
+access: 从 Līhuʻe 机场旁的 Ahukini Rd 往东到尽头。州立公园设施，免费；开放时间夏季（4/1 起）7:00–19:45、冬季（劳动节次日起）7:00–18:45，夜里关闭。
+mpa:
+  status: inside
+  note: Hanamāʻulu Bay FMA（HAR 13-49）：禁止游泳；网具只准手抛网和蟹网；码头 50 码以内和码头框架上禁止用手抛网和矛；码头上禁止钩扎、禁止带手抛网；akule 每人每日 75 条、乌鱼 5 条。码头本身只准竿钓和蟹网。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+hazards:
+  - 码头老旧、浪大时有浪花打上来，带小孩要看紧。
+tips:
+  - 这里不能游泳，也不能在码头附近叉鱼。
+sources:
+  - title: DLNR State Parks - Ahukini State Recreational Pier（开放时间、准许活动）
+    url: https://dlnr.hawaii.gov/dsp/parks/kauai/ahukini-state-recreational-pier/
+  - title: DAR 考艾岛管理区（Hanamāʻulu Bay and Ahukini Recreational Pier）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+verified: 2026-12-19
+tide_station: { id: "1611443", name: Hanamaulu Bay, distance_km: 0.4 }

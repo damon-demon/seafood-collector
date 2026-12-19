@@ -1,0 +1,100 @@
+state: hi
+region: hawaii-island
+zone: west-hawaii
+name_zh: Honokōhau 港（大岛 Kona）
+name_en: Honokōhau Small Boat Harbor (Kailua-Kona)
+kind: harbor
+activities: [ boat ]
+coords: { lat: 19.66885, lng: -156.0254 }
+summary: 大岛 Kona 海岸的小船港，世界有名的蓝枪鱼港：Kona 背风、海面常年平静，离港几英里就是几千英尺深的蓝水。包船拖钓蓝枪鱼、ahi、ono、mahimahi，冬季还有条纹四鳍旗鱼。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: ahi（黄鳍和大眼），常在浮台（FAD）和海豚群附近；不足 3 磅的不能卖、不能用矛打。
+  - id: dorado
+    activities: [ boat ]
+    note: mahimahi，船家 2026 年 12 月钓况写"Mahi Mahi are here"。
+  - id: wahoo
+    activities: [ boat ]
+    note: ono，沿陡坡拖钓。
+  - id: opakapaka
+    activities: [ boat ]
+    note: Kona 外海深水礁坡有 Deep 7；自驾船要先在 DAR 登记船只（BF 号），Deep 7 合计每人每日 5 条；Kaʻūpūlehu 保护区 20 英寻以内禁捕。
+best_time: 全年都能出海；很多船家认为夏季（约 5–9 月）是大蓝枪鱼旺季，条纹四鳍旗鱼和短吻四鳍旗鱼 12–3 月较好（经验）。上午风最小。
+access: 港口在 Kailua-Kona 以北、Kona 机场以南，从 Queen Kaʻahumanu Hwy 转 Kealakehe Pkwy 进入（DOBOR 地址 74-380 Kealakehe Pkwy，办公室 (808) 327-3685）。燃油码头在 74-381 Kealakehe Pkwy，很多包船在燃油码头或指定泊位接客。
+mpa:
+  status: nearby
+  note: 整个大岛西岸属西夏威夷区域渔业管理区（禁止水肺叉鱼等）。港口旁是 Kaloko–Honokōhau 鱼类补充区（FRA，禁止水族采集和投喂、刺网有限制）。北边 Kaʻūpūlehu 海洋保护区 20 英寻以内禁止一切捕捞，以外只准钩钓 Deep 7、uku、ahi、ono、mahimahi 等和用 Kona crab 网。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+hazards:
+  - 港口出口在浪大时有涌浪，小船出入注意。
+  - 冬季座头鲸多，联邦规定船只不得接近 100 码以内。
+tips:
+  - 夏威夷包船的渔获通常归船家，很多船家对枪鱼提倡标记放流；乘客按船家规定分鱼肉，订船前问清楚。
+  - 15 岁及以上非居民坐包船也要自己买 NRMFL。
+operators:
+  - name: Bite Me Sportfishing
+    url: https://bitemesportfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/bitemesportfishing/?full-items=yes
+    phone: "(808) 936-3442"
+    landing: Honokōhau 港（Bite Me 4 从燃油码头出发，其他船按通知）
+    boats: [ Bite Me 2, Bite Me 3, Bite Me 4, Bite Me 5, Bite Me 6 ]
+    trips:
+      - type: half-day
+        name: 1/2 Day Shared Charter
+        depart: "06:30 / 10:30 / 14:30"
+        duration: 4 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 拼船，最少 3 人成行。
+      - type: half-day
+        name: Private 4 Hour
+        duration: 4 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: three-quarter
+        name: Private 6 Hour
+        duration: 6 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: full-day
+        name: Private 8 Hour
+        duration: 8 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+    note: 不写价格。目标鱼还有蓝、黑、条纹枪鱼，短吻四鳍旗鱼，大眼金枪鱼，aku，纺锤鰤（rainbow runner）。FareHarbor 可订。
+  - name: Camelot Sportfishing
+    url: https://www.camelotsportfishing.com/
+    phone: "(808) 936-9515"
+    landing: Honokōhau 港
+    boats: [ Camelot ]
+    trips:
+      - type: specialty
+        name: Private Custom Charter
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        season: 条纹四鳍旗鱼、短吻四鳍旗鱼 12–3 月较好（船家）
+        note: 34 英尺包船，只做私人包船，时长按需安排；电话预订，没有网上预订。
+    note: 不写价格。船家网站有 2026 年 12 月 15 日的 Kona 钓况。目标鱼还有蓝、条纹枪鱼和短吻四鳍旗鱼。
+  - name: Marlin Magic
+    url: https://www.marlinmagic.com/
+    phone: "(808) 960-1713"
+    landing: Honokōhau 港 30 号泊位
+    boats: [ Marlin Magic ]
+    trips:
+      - type: full-day
+        name: Full Day Private Charter
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 57 英尺 Spencer，主打大蓝枪鱼；最多 6 人，10 岁以上。
+      - type: three-quarter
+        name: 3/4 Day Private Charter
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+    note: 不写价格。以蓝枪鱼为主，也钓条纹枪鱼、短吻四鳍旗鱼、ahi、ono、mahimahi；官网有 2026 年钓赛日程。
+sources:
+  - title: DOBOR Honokōhau Small Boat Harbor
+    url: https://dlnr.hawaii.gov/dobor/honokohau-small-boat-harbor/
+  - title: Bite Me Sportfishing（航次、FAQ、联系方式）
+    url: https://bitemesportfishing.com/
+  - title: Camelot Sportfishing（Kona 钓况、预订）
+    url: https://www.camelotsportfishing.com/
+  - title: Marlin Magic（船、FAQ、钓赛）
+    url: https://www.marlinmagic.com/
+  - title: DAR 夏威夷大岛管理区（West Hawaiʻi FMA、Kaʻūpūlehu）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+verified: 2026-12-19
+tide_station: { id: "1617846", name: Kailua Kona, distance_km: 3.9 }

@@ -1,0 +1,59 @@
+state: hi
+region: kauai
+zone: general
+waters: [ haena ]
+name_zh: Hāʻena（考艾北岸 Kēʻē 海滩）
+name_en: Hāʻena CBSFA & Kēʻē Beach (Hāʻena State Park)
+kind: rocky-intertidal
+activities: [ tidepool, dive, shore ]
+coords: { lat: 22.22206, lng: -159.58266 }
+summary: 考艾北岸公路尽头、Nā Pali 海岸起点的 Kēʻē 海滩和礁湖。这一带是全州第一个社区维生渔区（Hāʻena CBSFA），由社区按传统方式管理：ʻopihi 只能在 Kēʻē 以西的小段海岸采，龙虾、章鱼、海胆都有每日限额，只准手矛、不准鱼枪。
+species:
+  - id: opihi
+    activities: [ tidepool ]
+    note: 只能在 ʻOpihi Management Area（Kēʻē 海滩西缘至 Nā Pali 州立公园界、离岸 300 英尺内）采，与 pipipi、kūpeʻe、pūpū 合计每人每日 20 个；壳径 ≥1¼ 英寸。浪大时绝对不要去。
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    note: 每人每日 2 只、只能徒手；5–8 月禁捕，禁捕母虾。
+  - id: day-octopus
+    activities: [ tidepool, dive ]
+    note: 每人每日 2 只，只能徒手或用不超过 2 英尺的棍子；≥1 磅。
+  - id: hawaiian-sea-urchin
+    activities: [ tidepool ]
+    note: 每种海胆每人每日 5 个。
+  - id: hawaiian-limu
+    activities: [ tidepool ]
+    note: 只能徒手采；Gracilaria（ogo）每日 1 磅、留下固着器。
+  - id: parrotfish
+    activities: [ dive ]
+    note: 只准 8 英尺以内的手矛，禁用鱼枪（speargun），18:00–6:00 禁止叉鱼；全州合计每日 2 条。
+  - id: convict-tang
+    activities: [ dive ]
+    note: 只准手矛；manini ≥6 英寸。
+  - id: goatfish
+    activities: [ dive, shore ]
+    note: 每人最多 2 根竿、每线 2 个钩。
+  - id: giant-trevally
+    activities: [ shore ]
+best_time: 夏季（约 5–9 月）北岸浪小时；冬季北涌浪极大，礁湖外和礁石上非常危险。
+access: Kēʻē 海滩在 Hāʻena 州立公园内（Kūhiō Hwy 尽头）。非居民进园要提前在 gohaena.com 预约（入园 $5/人、停车 $10/车，或预约接驳车）；居民凭夏威夷驾照或州 ID 免费。开放时间夏季（4/1 起）7:00–19:45、冬季（劳动节次日起）7:00–18:45。
+mpa:
+  status: inside
+  note: Hāʻena CBSFA（HAR 13-60.8，Nā Pali 州立公园界至 Hāʻena/Wainiha 界、离岸 1 英里）：只准手矛（8 英尺以内）、竿钓（每人 2 根竿、每线 2 个钩）、手抛网等；禁用鱼枪、禁止夜间叉鱼、禁用刺网、禁止喂鱼、禁止拿活贝壳（用水肺潜水时连空贝壳也不能拿）；抄网夜间禁用、每日最多 3 个；渔获不能卖。Makua（Tunnels）礁湖内的 Makua Puʻuhonua 禁止进入和捕捞。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+hazards:
+  - 冬季北涌浪时 Kēʻē 礁湖外和礁石平台上的浪能把人卷走，ʻopihi 采集只在浪极小时考虑。
+  - 礁湖出口有离岸流，不要游出礁湖。
+tips:
+  - 这里的规则由当地社区提议、州政府制定，按传统的"取所需、留给下一代"来；出发前先看 DAR 的 Hāʻena 规定和地图。
+sources:
+  - title: DAR 考艾岛管理区（Hāʻena CBSFA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+  - title: HAR 13-60.8 Hāʻena CBSFA（条文 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2015/08/ch60.8.pdf
+  - title: DLNR State Parks - Hāʻena State Park（开放时间、费用、预约）
+    url: https://dlnr.hawaii.gov/dsp/parks/kauai/haena-state-park/
+  - title: Hāʻena State Park 预约（官方预约网站）
+    url: https://gohaena.com/
+verified: 2026-12-19
+tide_station: { id: "1611683", name: Hanalei Bay, distance_km: 8.3 }

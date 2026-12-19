@@ -1,0 +1,56 @@
+state: hi
+region: hawaii-island
+zone: west-hawaii
+name_zh: Kealakekua 湾（大岛南 Kona）
+name_en: Kealakekua Bay MLCD (Nāpōʻopoʻo)
+kind: dive-site
+activities: [ dive, shore ]
+coords: { lat: 19.4705, lng: -155.9216 }
+summary: 大岛 Kona 南边的历史海湾，北岸 Kaʻawaloa（库克船长纪念碑一带）是全州最好的浮潜点之一。整个湾是海洋生物保护区（MLCD）：北边 A 区完全禁捕，南边 Nāpōʻopoʻo 一侧的 B 区只准钩钓和手抛网抓鱼。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 只限 B 区（Nāpōʻopoʻo 一侧）用钩钓或手抛网；A 区禁捕。
+  - id: goatfish
+    activities: [ shore ]
+    note: 只限 B 区钩钓或手抛网。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: B 区可用笼以外的任何合法方法捕 akule 和 ʻōpelu。
+  - id: convict-tang
+    activities: [ shore ]
+    note: 只限 B 区用手抛网或钩钓；不能叉。
+  - id: hawaiian-spiny-lobster
+    activities: [ dive ]
+    note: B 区可用笼以外的合法方法抓甲壳类（龙虾本来就禁用矛，一般徒手）；5–8 月禁捕。
+  - id: parrotfish
+    activities: [ dive ]
+    no_take: true
+    note: 全湾禁止叉鱼；A 区禁止一切捕捞。
+  - id: day-octopus
+    activities: [ dive ]
+    no_take: true
+    note: 章鱼不是鱼也不是甲壳类，全湾禁捕。
+  - id: hawaiian-sea-urchin
+    activities: [ dive ]
+    no_take: true
+best_time: 上午风小、水最清；长吻原海豚白天常在湾里休息，不要追、不要靠近。
+access: 南岸 Nāpōʻopoʻo（Napoopoo Park）可以开车到，从岸边礁石下水或钓鱼。北岸 Kaʻawaloa 纪念碑一带要坐有许可证的游船、划皮划艇或走步道到达；皮划艇下水和上岸有州立公园和 DOBOR 的许可规定，出发前查清楚。
+mpa:
+  status: inside
+  note: Kealakekua Bay MLCD（HAR 13-29，Cook Point 至 Manini Beach Point 连线以内）：Cook Point 至 Nāpōʻopoʻo 海滩北端连线以北是 A 区，禁止一切捕捞；以南 B 区只准用钩钓和手抛网捕鱼，akule、ʻōpelu 和甲壳类可用笼以外的任何合法方法。全湾禁止拿沙子珊瑚、禁止喂鱼。另属西夏威夷区域渔业管理区（禁止水肺叉鱼）。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+hazards:
+  - 联邦规定禁止和长吻原海豚游泳、禁止接近 50 码以内（含皮划艇和游泳）。
+  - 岸边熔岩礁石锋利，涨潮和有涌浪时下水上岸都难。
+tips:
+  - 纪念碑一侧是 A 区，禁止一切捕捞，带鱼枪或鱼竿过去也不能用。
+sources:
+  - title: DAR 夏威夷大岛管理区（Kealakekua Bay MLCD、West Hawaiʻi FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+  - title: HAR 13-29 Kealakekua Bay MLCD（条文 PDF）
+    url: https://dlnr.hawaii.gov/dar/files/2014/05/ch29.pdf
+  - title: NOAA Fisheries Viewing Marine Wildlife in Hawaiʻi（长吻原海豚 50 码）
+    url: https://www.fisheries.noaa.gov/pacific-islands/marine-life-viewing-guidelines/viewing-marine-wildlife-hawaii
+verified: 2026-12-19
+tide_station: { id: "1618021", name: "Napoopoo, Kealakekua Bay", distance_km: 0.7 }

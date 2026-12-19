@@ -1,0 +1,40 @@
+state: hi
+region: hawaii-island
+zone: west-hawaii
+name_zh: Ka Lae（South Point，美国最南端）
+name_en: Ka Lae (South Point), Hawaiʻi Island
+kind: rocky-intertidal
+activities: [ shore, tidepool ]
+coords: { lat: 18.9136, lng: -155.6815 }
+summary: 大岛也是全美国的最南端，十几米高的熔岩悬崖下就是深水和强劲的海流，是夏威夷传说级的 ulua 悬崖钓点；风大浪急、没有任何设施，只适合有经验的钓友。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 悬崖上用长竿和滑动挂饵钓大 ulua，很多钓友过夜守竿；ulua/pāpio 合计每日 20 条、≥10 英寸。
+  - id: aama-crab
+    activities: [ tidepool, shore ]
+    note: 礁石上抓来当饵；浪区湿滑，夜里尤其小心。
+  - id: opihi
+    activities: [ tidepool ]
+    note: 只在浪极小的日子、结伴并有人看浪时才考虑；这里风浪和海流都极强，ʻopihi 采集风险很高。
+best_time: 风小、浪小的日子（多在夏季）；晨昏和夜间 ulua 较活跃。这里几乎天天有强风。
+access: 从 Hawaiʻi Belt Rd（11 号公路）转 South Point Rd 南行约 12 英里到尽头；土地属夏威夷原住民家园土地（Hawaiian Home Lands），尊重当地社区和文化遗址，按标示停车。没有厕所、淡水和遮阴，手机信号不稳定。
+mpa:
+  status: nearby
+  note: Ka Lae 是西夏威夷区域渔业管理区的南端起点（Ka Lae 至 ʻUpolu Point）：禁止水肺叉鱼、部分鲨鱼和魟禁捕等。附近没有 MLCD。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+hazards:
+  - 悬崖高、没有护栏，强风能把人和装备吹倒；不要在崖边跳水或站在浪打得到的礁台上。
+  - 离岸海流极强，掉进海里很难自己游回来；带上救生绳和手机，绝不单独去。
+  - 大鱼上钩时不要被线拖向崖边。
+tips:
+  - 钓到鲨鱼或魟要剪线放走（州水域故意捕杀违法）。
+sources:
+  - title: DAR 夏威夷大岛管理区（West Hawaiʻi Regional FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+  - title: DAR Marine Fishes and Other Vertebrates（Ulua & pāpio、鲨鱼和魟）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+  - title: DAR Marine Invertebrates and Limu（ʻopihi）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+verified: 2026-12-19
+tide_station: { id: "1618578", name: Honuapo, distance_km: 23.7 }

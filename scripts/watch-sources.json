@@ -78,5 +78,37 @@
     "url": "https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams",
     "start": "Razor clam seasons and beaches",
     "end": "Razor clam beaches"
+  },
+  {
+    "id": "hi-dar-announcements",
+    "state": "hi",
+    "name": "夏威夷 DAR 公告（新规生效、规则听证、Kaʻūpūlehu 重开、临时关闭等）",
+    "url": "https://dlnr.hawaii.gov/dar/announcements/",
+    "start": "Home » Announcements",
+    "end": "About Us"
+  },
+  {
+    "id": "hi-dar-bottomfish",
+    "state": "hi",
+    "name": "夏威夷 DAR Deep 7 底层鱼规定（关闭季、限额、船只登记、限制区）",
+    "url": "https://dlnr.hawaii.gov/dar/fishing/bottom-fishing/",
+    "start": "Home » Fishing » Bottom Fishing",
+    "end": "Bottomfish News"
+  },
+  {
+    "id": "hi-dar-invertebrates",
+    "state": "hi",
+    "name": "夏威夷 DAR 海洋无脊椎动物和 limu 规定（龙虾、蟹、heʻe、ʻopihi、海藻）",
+    "url": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/",
+    "start": "Home » Fishing » Regulations » Marine Invertebrates and Limu",
+    "end": "About Us"
+  },
+  {
+    "id": "hi-dar-marine-fishes",
+    "state": "hi",
+    "name": "夏威夷 DAR 海水鱼类规定（尺寸、季节、限额）",
+    "url": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/",
+    "start": "Home » Fishing » Regulations » Marine Fishes and Other Vertebrates",
+    "end": "About Us"
   }
 ]

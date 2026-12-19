@@ -1,0 +1,96 @@
+state: hi
+region: oahu
+zone: general
+name_zh: Kewalo Basin 港（檀香山）
+name_en: Kewalo Basin Harbor (Honolulu)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 21.29337, lng: -157.85533 }
+summary: 檀香山市区 Ala Moana 旁的小港，欧胡南岸出海拖钓的主要包船码头：离港十几分钟就是深水，跑蓝枪鱼、ahi、mahimahi、ono。港口外侧的 Kewalo Basin Park 海堤也有人钓 pāpio。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 包船拖钓主要目标之一（ahi），全年都有；不足 3 磅的不能卖、不能用矛打。
+  - id: dorado
+    activities: [ boat ]
+    note: mahimahi 全年都有，州法无尺寸和限额。
+  - id: wahoo
+    activities: [ boat ]
+    note: ono，拖钓常见。
+  - id: giant-trevally
+    activities: [ shore ]
+    note: Kewalo Basin Park 海堤和港口外侧礁边清晨黄昏抛路亚钓 pāpio，≥10 英寸、ulua/pāpio 合计每日 20 条。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: 夜里港边灯光下用串钩钓 akule/halalū（不要在船只进出的航道边钓）。
+best_time: 拖钓全年；包船多写夏季前后大鱼较多（经验）。冬季北风大时南岸相对平静，出海更舒服。
+access: Kewalo Basin 在 Ala Moana Blvd 旁（Ward Village 对面），包船码头在港内 F 排泊位（如 Maggie Joe 的 F9、Magic 的 F07），按船家通知的时间和泊位报到。港内停车位有限、多为收费，提前到。
+mpa:
+  status: nearby
+  note: 港口本身不在保护区。东边 Waikīkī MLCD（Kapahulu 防波堤至 Natatorium）永久禁捕；再往东是 Waikīkī–Diamond Head 渔业管理区（偶数年开放、2027 年全年关闭）。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 南岸夏季有南涌浪，出港后风浪变化快，容易晕船的提前吃药。
+  - 海堤和码头边湿滑，夜钓注意脚下和船只缆绳。
+tips:
+  - 15 岁及以上非居民坐包船也要自己买 NRMFL（网上 1 日 $20），包船执照不覆盖乘客。
+  - 夏威夷包船的渔获通常归船家，乘客按船家规定分一部分鱼肉，订船时问清楚。
+operators:
+  - name: Maggie Joe Sport Fishing
+    url: https://www.maggiejoe.com/
+    booking_url: https://fareharbor.com/embeds/book/maggiejoe/?full-items=yes
+    phone: "(808) 591-8888"
+    landing: Kewalo Basin F9 泊位（1025 Ala Moana Blvd）；官网联系页另写有大岛 Honokōhau 31 号泊位，出发前以订船确认为准
+    boats: [ Maggie Joe, Sea Hawk, Ruckus ]
+    trips:
+      - type: half-day
+        name: Half Day Shared / Private
+        depart: "06:00 / 12:00"
+        duration: 约 4–5 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 拖钓蓝枪鱼、ahi、mahimahi、ono、aku；可拼船或包船。
+      - type: three-quarter
+        name: 3/4 Day Shared / Private
+        depart: "06:00"
+        duration: 约 6–7 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: full-day
+        name: Full Day Shared / Private
+        depart: "06:00"
+        duration: 约 8–10 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: multi-day
+        name: Island Hopping
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 跨岛多日包船，需另询。
+    note: 不写价格。船家规定乘客可分最多一半 100 磅以下的渔获、上限 50 磅（以船家现行规定为准）。2026-12-20 起的日期在 FareHarbor 可订。
+  - name: Magic Sport Fishing
+    url: https://magicsportfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/magicsportfishing/?full-items=yes
+    phone: "(808) 596-2998"
+    landing: Kewalo Basin F07 泊位（1125 Ala Moana Blvd #7），5:15 报到
+    boats: [ Magic ]
+    trips:
+      - type: full-day
+        name: Full Day Exclusive
+        duration: 约 8 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 50 英尺 Pacifica 包船，最多 6 人；另有加 2 小时（10–12 小时）和 "Keep Your Catch"（8–10 小时）版本。
+      - type: full-day
+        name: Shared Full Day
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 拼船需凑满 4 人，目前多为候补。
+    note: 不写价格。没有半天航次。目标鱼还包括蓝枪鱼、条纹四鳍旗鱼（nairagi）、短吻四鳍旗鱼和 shibi（小黄鳍）。FareHarbor 上的日期多为电话预订。
+sources:
+  - title: Maggie Joe Sport Fishing（航次、船队、FAQ、联系方式）
+    url: https://www.maggiejoe.com/
+  - title: Maggie Joe FareHarbor 预订页
+    url: https://fareharbor.com/embeds/book/maggiejoe/?full-items=yes
+  - title: Magic Sport Fishing（航次、联系方式）
+    url: https://magicsportfishing.com/
+  - title: DAR 欧胡岛管理区（Waikīkī MLCD、Waikīkī–Diamond Head FMA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+  - title: DAR Marine Fishes and Other Vertebrates
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+verified: 2026-12-19
+tide_station: { id: "1612340", name: HONOLULU, distance_km: 1.5 }

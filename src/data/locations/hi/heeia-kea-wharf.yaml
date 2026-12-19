@@ -1,0 +1,45 @@
+state: hi
+region: oahu
+zone: general
+name_zh: Heʻeia Kea 码头（Kāneʻohe 湾）
+name_en: Heʻeia Kea Small Boat Harbor & Wharf (Kāneʻohe Bay)
+kind: pier
+activities: [ shore ]
+coords: { lat: 21.44323, lng: -157.81088 }
+summary: 欧胡东岸 Kāneʻohe 湾里的小船港和公共码头，湾内风浪小，码头上钓 pāpio、ʻōʻio、akule，也能用蟹网抓萨摩亚蟹；适合带家人的轻松岸钓点。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: 码头边抛小路亚或飘活饵钓 pāpio；每人 1 根线、最多 2 个钩。
+  - id: bonefish
+    activities: [ shore ]
+    note: 湾内沙泥底钓 ʻōʻio（≥14 英寸），虾和蟹饵。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: 夜里码头灯光下钓 akule/halalū。
+  - id: goatfish
+    activities: [ shore ]
+    note: 夏末秋初 ʻoama 季用小钩钓。
+  - id: samoan-crab
+    activities: [ shore ]
+    note: 最多 10 个蟹网（直径 2 英尺以内）；只留背甲宽 6 英寸以上的公蟹，禁用矛。
+best_time: 全年；湾内背风，冬季北岸大浪时这里仍可钓。清晨黄昏和夜间较好。
+access: 地址 46-499 Kamehameha Hwy（Heʻeia 州立公园旁），有停车场和 3 条下水坡道；码头属 DOBOR 管理（办公室 (808) 233-3603）。船只作业区域不要占用、不要挡住坡道。
+mpa:
+  status: inside
+  note: Heʻeia Kea 码头是港湾渔业管理区（HRS 188-35）：只能用 1 根线或 1 根竿、最多 2 个钩钓合法尺寸的鱼；蟹网最多 10 个（直径 2 英尺以内）；抓饵虾的手网 3 英尺以内；其他方式（包括叉鱼、撒网）都不行。湾里的 Moku o Loʻe（Coconut Island）周围是海洋实验室保护区，禁止捕捞。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 大雨后 Kāneʻohe 湾常有褐水警告，期间不要下水、不要吃附近抓的蟹。
+  - 码头边湿滑，有船只进出，注意缆绳和螺旋桨。
+tips:
+  - 码头上很多本地老钓友，礼貌问候、别占别人的钓位。
+sources:
+  - title: DOBOR Heʻeia Kea Small Boat Harbor
+    url: https://dlnr.hawaii.gov/dobor/heeia-kea-small-boat-harbor/
+  - title: DAR 欧胡岛管理区（Heʻeia Kea Wharf、Coconut Island）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+  - title: DAR Marine Invertebrates and Limu（Samoan crab）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+verified: 2026-12-19
+tide_station: { id: "1612480", name: MOKU O LOE, distance_km: 2.4 }

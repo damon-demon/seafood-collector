@@ -1,0 +1,47 @@
+state: hi
+region: hawaii-island
+zone: general
+name_zh: Hilo 湾与 Mokuola（椰子岛）
+name_en: Hilo Bay & Mokuola (Coconut Island)
+kind: bay-shore
+activities: [ shore ]
+coords: { lat: 19.72982, lng: -155.0686 }
+summary: 大岛东岸 Hilo 市区的海湾，防波堤内风浪较小。Mokuola（椰子岛）和 Liliʻuokalani 公园一带岸边钓 pāpio、moi、akule，Wailoa 河口和 Waiākea 鱼塘一带用蟹网抓萨摩亚蟹（青蟹）。东岸按全州规定，但 Hilo 湾另有港湾规定。
+species:
+  - id: giant-trevally
+    activities: [ shore ]
+    note: ulua/pāpio、乌鱼、moi 合计每人每日 20 条；最多 2 根竿、每线 2 个钩。
+  - id: pacific-threadfin
+    activities: [ shore ]
+    note: moi 6–8 月禁捕；合计 20 条里 moi 最多 15 条。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: Hilo 湾的 akule 很有名；禁止钩扎。
+  - id: samoan-crab
+    activities: [ shore ]
+    note: 用挂饵的钓线或最多 5 个蟹网（2 英尺以内、网目 ≥2 英寸、要随时看守），每人每日 3 只，背甲宽 ≥6 英寸、只留公蟹、禁用矛；不能留带卵、腹部缺损或被刺穿的蟹。
+  - id: bonefish
+    activities: [ shore ]
+    note: 湾内沙底钓 ʻōʻio，≥14 英寸。
+best_time: 全年；清晨黄昏和夜间较好。大雨后 Wailuku 河和 Wailoa 河的褐水会把整个湾染浑，期间不要下水、不要吃湾里抓的蟹。
+access: Mokuola 在 Banyan Dr 旁的 Liliʻuokalani 公园外，有步行桥相连，停车方便。Wailoa 河州立休闲区和 Waiākea 公共钓鱼区在市区东侧。
+mpa:
+  status: inside
+  note: Hilo 港（防波堤以内）、Wailoa 河、Wailuku 河是管理区（HAR 13-47、HRS 188-34）：只准用手抛网、3 英尺以内的虾网、50 英尺以内的 nehu 网（家用或做饵），其他网具禁止；鱼类见上；禁止用笼、禁止钩扎；Wailoa 河内禁止带手抛网和矛。Waiākea 公共钓鱼区（HAR 13-63）每人 1 线 1 钩（或 2 个间距 2 英寸以内的单钩），萨摩亚蟹每日 3 只、≥6 英寸，禁用矛、禁止游泳。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+hazards:
+  - 大雨后褐水警告期间湾内病菌多，伤口别碰海水。
+  - 防波堤和礁石湿滑，夜钓带灯。
+tips:
+  - 抓萨摩亚蟹翻过来看腹部：公蟹"脐"窄长尖，母蟹宽圆，母蟹一律放回。
+sources:
+  - title: DAR 夏威夷大岛管理区（Hilo Bay, Wailoa River, Wailuku River；Waiākea PFA）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+  - title: DAR Marine Invertebrates and Limu（Samoan crab）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+  - title: DAR Marine Fishes and Other Vertebrates（Moi、Ulua）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+  - title: 夏威夷卫生局 Clean Water Branch 海水水质警告
+    url: "https://eha-cloud.doh.hawaii.gov/cwb/#!/landing"
+verified: 2026-12-19
+tide_station: { id: "1617760", name: HILO, distance_km: 1.4 }

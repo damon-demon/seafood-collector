@@ -1,0 +1,88 @@
+name_zh: 马鲅
+name_en: Pacific Threadfin (Moi)
+scientific: Polydactylus sexfilis
+aliases: [ moi, moi liʻi（幼鱼）, 六丝马鲅, 六指马鲅, six-fingered threadfin, yellowthread threadfin, Pacific threadfin ]
+category: fish
+fish_group: nearshore
+edibility: 5
+edibility_note: 肉白、细嫩、油脂丰富，古夏威夷时代是专供酋长（aliʻi）的"贵族鱼"；清蒸、油煎都极好。
+activities: [ shore, dive ]
+summary: 夏威夷浪花带里的银色"贵族鱼"，胸鳍下有六根像手指的长丝，在白浪翻滚的沙滩和礁岸边觅食；清晨黄昏岸钓或撒网，季节和尺寸规定严格。
+identification: |
+  身体银灰色、略侧扁，背部偏青灰；吻部圆钝突出、嘴在下方，眼大带透明的脂眼睑。胸鳍下部分离出 6 根细长的游离鳍条（像"手指"或"胡须"），在沙底探找食物。两个分开的背鳍，尾鳍深叉，鳍色偏淡黄。
+  成鱼常见 1–3 磅，最大约 45 cm。moi 先雄后雌（小鱼多为雄鱼，长大后转为雌鱼）。
+lookalikes:
+  - name: 鲻鱼（ʻAmaʻama，Striped Mullet）
+    scientific: Mugil cephalus
+    note: 同样是浅水银色鱼，但嘴小、在吻端，没有胸鳍下的游离"手指"，身体更圆筒形、背上有暗纵纹；夏威夷 ʻamaʻama 的禁捕期（12–3 月）和 moi（6–8 月）不同，别搞混。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11976021/medium.jpeg
+      credit: (c) Ian Banks, some rights reserved (CC BY-NC), uploaded by Ian Banks
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/11976021
+  - name: 大西洋马鲅（Atlantic Threadfin）
+    scientific: Polydactylus octonemus
+    note: 大西洋西部和墨西哥湾沿岸的同属种，胸鳍下有 8 根游离鳍条，体型较小；不在夏威夷。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/703612235/medium.jpg
+      credit: (c) michael_zambardino, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/703612235
+habitat: 夏威夷和中太平洋岛屿浅海：沙滩浪花带、礁岸白浪区、海峡口和港湾口的沙底，常成小群在浪里翻找沙蟹、小虾。幼鱼（moi liʻi）夏秋在浅水沙滩成群出现。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    岸钓：清晨、黄昏和夜间在白浪翻滚的沙滩或礁边沙洞抛小钩挂虾、沙蟹（sand crab）或小鱼块底钓；也有人用小型路亚和软饵。
+    撒网（throw net）：传统的 moi 钓法之一，看到浪里鱼群闪光时抛网。
+    潜水：浅水白浪区能见度差，鱼枪较少，但礁边浪不大时也能遇到。
+  gear: 9–11 英尺岸钓竿、10–15 磅线、#4–#1 小钩、滑动铅坠；撒网（夏威夷规定网目至少 2 英寸）；量鱼尺（11 英寸）。
+  best_time: 夏威夷：开放季为 9 月至次年 5 月；清晨、黄昏、夜间和有一定白浪、水略浑的日子较好。
+  tips: 夏威夷：每年 6–8 月禁捕（保护夏季产卵期），期间不能钓、不能持有；钓 pāpio 时意外钓到 moi 要马上放回。
+eating:
+  taste: 白肉、细嫩、油润，带淡淡甜味，被认为是夏威夷最好吃的近岸鱼之一。
+  prep: 刮鳞去内脏，整条清蒸或盐烤最能吃出鲜味；也可以去骨切片做生鱼片、油煎。
+  recipes: [ 清蒸 moi（姜葱豉油）, 盐烤 moi, moi 生鱼片, 香煎 moi 配柠檬黄油 ]
+safety:
+  level: low
+  notes:
+    - 浪花带岸钓要随时看浪，夏威夷北岸冬季、南岸夏季常有大浪，涨潮时容易被浪卷倒。
+    - 夏威夷卫生局建议不要吃任何礁鱼的头、内脏、肝和鱼卵，以降低雪卡毒风险。
+regulations:
+  hi:
+    status: open
+    status_note: 每年 6–8 月禁捕、禁持有、禁卖；开放期叉长至少 11 英寸、每人每日 15 条（HAR 13-95-23）。茂宜东南 Kīpahulu 5–9 月禁捕、限 11–18 英寸。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 叉长至少 11 英寸（约 28 cm）；Kīpahulu 只能留 11–18 英寸。
+    bag_limit: 每人每日 15 条（9 月至次年 5 月）；Hilo 湾一带 moi、乌鱼、ulua 合计每日 20 条，其中 moi 最多 15 条。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 05-31
+        note: 每年 6、7、8 月禁捕、禁持有、禁卖。
+      - waters:
+          - kipahulu
+        area: Kīpahulu 社区维生渔区（茂宜东南）
+        open:
+          - from: 10-01
+            to: 04-30
+        note: Kīpahulu 5–9 月禁捕 moi；开放期只能留 11–18 英寸的。
+    methods: 钓竿、手线、手抛网（网目至少 2 英寸）、鱼枪和手矛都可以。
+    other:
+      - Hilo 湾、Wailoa 河、Wailuku 河（大岛）：moi、乌鱼、ulua 合计每人每日 20 条，其中 moi 不超过 15 条；禁捕期内同样不能抓。
+      - Kīpahulu CBSFA：所有鱼合计每人每日 10 条，手抛网网目至少 3 英寸。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（Moi）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-23）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 夏威夷大岛管理区（Hilo Bay）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/28165354/medium.jpeg
+  credit: (c) Alison Young, some rights reserved (CC BY-NC), uploaded by Alison Young
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/28165354

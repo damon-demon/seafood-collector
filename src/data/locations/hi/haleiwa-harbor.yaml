@@ -1,0 +1,117 @@
+state: hi
+region: oahu
+zone: general
+name_zh: Haleʻiwa 港（欧胡北岸）
+name_en: Haleʻiwa Small Boat Harbor (Waialua Bay)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 21.59384, lng: -158.1048 }
+summary: 欧胡北岸 Haleʻiwa 小镇的小船港，有几家拖钓包船，夏季北岸风平浪静时出海最舒服；港内和 Anahulu 河口岸钓 pāpio、akule，夏末秋初还有 ʻoama。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+  - id: dorado
+    activities: [ boat ]
+  - id: wahoo
+    activities: [ boat ]
+  - id: opakapaka
+    activities: [ boat ]
+    note: Go Fishing Hawaii 等有底钓；Deep 7 合计每人每日 5 条。
+  - id: giant-trevally
+    activities: [ shore, boat ]
+    note: 港口和河口清晨黄昏钓 pāpio；港内每人只能 1 根线、最多 2 个钩。
+  - id: bigeye-scad
+    activities: [ shore ]
+    note: 夜里港内灯光下钓 akule/halalū。
+  - id: goatfish
+    activities: [ shore ]
+    note: 夏末秋初 ʻoama（weke 幼鱼）进港时用小钩钓，7 英寸以下每日 50 条。
+best_time: 夏季（约 5–9 月）北岸浪小，出海和港边钓都好；冬季北岸常有大浪（Waimea、Pipeline 冲浪季），港口出入可能受影响。
+access: 港口地址 66-105 Haleʻiwa Rd（DOBOR 办公室 (808) 637-8246），Haleʻiwa 镇北端、Anahulu 河口旁，有下水坡道和停车场。包船在港内泊位集合，按船家通知。
+mpa:
+  status: nearby
+  note: 港口所在的 Waialua 湾（Haleʻiwa 港）属港湾渔业管理区：每人 1 根线、最多 2 个钩，螃蟹网最多 10 个（直径 2 英尺以内），抓虾手网 3 英尺以内。东边几公里的 Pūpūkea MLCD（Waimea 湾至 Sharks Cove）基本禁捕。
+  url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+hazards:
+  - 冬季北岸大浪时港口外浪涌极大，小船不要出港；港口防波堤上不要站在浪打得到的地方。
+  - 港内常有海龟，不要在海龟附近下竿，钓到海龟立刻打 1-888-256-9840。
+tips:
+  - Grand Slam Hawaii 官网写"不需要执照"——这只对居民成立，15 岁及以上非居民仍要 NRMFL。
+  - 包船的渔获通常归船家，乘客按船家规定分一部分（如 Go Fishing Hawaii 半天/3/4 天 25 磅、全天 50 磅），订船时问清楚。
+operators:
+  - name: Go Fishing Hawaii
+    url: https://www.gofishinghawaii.com/
+    booking_url: https://fareharbor.com/embeds/book/goadventurehawaii/items/375850/
+    phone: "(808) 637-9737"
+    landing: Haleʻiwa 港
+    boats: [ Ocean Addict, Kaʻala ]
+    trips:
+      - type: half-day
+        name: Half Day Private Charter
+        depart: "06:00 / 13:00"
+        duration: 约 4–5 小时
+        targets: [ yellowfin-tuna, dorado, wahoo, giant-trevally ]
+        note: 包船最多 6 人；拖钓为主，也会底钓。
+      - type: three-quarter
+        name: 3/4 Day Private Charter
+        depart: "06:00"
+        duration: 约 6 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+      - type: full-day
+        name: Full Day Private Charter
+        depart: "06:00"
+        duration: 约 8–9 小时
+        targets: [ yellowfin-tuna, dorado, wahoo, opakapaka ]
+    note: 不写价格。目标鱼还有蓝枪鱼、aku、kahala、kaku（梭鱼）、akule、lai。乘客可分渔获：半天/3/4 天 25 磅、全天 50 磅（以船家规定为准）。FareHarbor 2026 年 12 月可订。
+  - name: To The Max Charters
+    url: https://www.tothemaxcharters.com/
+    booking_url: https://fareharbor.com/embeds/book/tothemaxcharters/?full-items=yes
+    phone: "808-498-1444"
+    landing: Haleʻiwa 港
+    boats: [ To The Max ]
+    trips:
+      - type: half-day
+        name: Half Day
+        depart: "06:00"
+        duration: 约 5 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 30 英尺 Bertram；乘客可分 25 磅渔获。
+      - type: full-day
+        name: Full Day
+        depart: "05:30"
+        duration: 约 8 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 乘客可分 50 磅渔获。
+    note: 不写价格。官网写 "Now booking 2026 trips"。目标鱼还有蓝枪鱼。
+  - name: Grand Slam Hawaii
+    url: https://grandslamhawaii.com/
+    booking_url: https://fareharbor.com/embeds/book/grandslam/items/4535/
+    phone: "(808) 450-7601"
+    landing: Haleʻiwa 港后侧、靠 Anahulu 河的码头
+    boats: [ Grand Slam ]
+    trips:
+      - type: half-day
+        name: 2 / 4 Hour Exclusive
+        depart: "05:30 或 08:00"
+        duration: 2 或 4 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+        note: 47 英尺 Hatteras 包船，最多 6 人。
+      - type: full-day
+        name: 6 / 8 / 12 Hour Exclusive
+        depart: "05:30"
+        duration: 6、8 或 12 小时
+        targets: [ yellowfin-tuna, dorado, wahoo ]
+    note: 不写价格。目标鱼还有蓝枪鱼、条纹四鳍旗鱼、短吻四鳍旗鱼、aku。官网建议发短信联系。
+sources:
+  - title: DOBOR Haleʻiwa Small Boat Harbor
+    url: https://dlnr.hawaii.gov/dobor/haleiwa-harbor/
+  - title: Go Fishing Hawaii（船、航次）
+    url: https://www.gofishinghawaii.com/
+  - title: To The Max Charters
+    url: https://www.tothemaxcharters.com/
+  - title: Grand Slam Hawaii
+    url: https://grandslamhawaii.com/
+  - title: DAR 欧胡岛管理区（Waialua Bay / Haleʻiwa Harbor、Pūpūkea MLCD）
+    url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+verified: 2026-12-19
+tide_station: { id: "1612668", name: "Haleiwa, Waialua Bay", distance_km: 0.6 }

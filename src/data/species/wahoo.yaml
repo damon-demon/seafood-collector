@@ -1,0 +1,87 @@
+name_zh: 刺鲅
+name_en: Wahoo (Ono)
+scientific: Acanthocybium solandri
+aliases: [ ono, 沙氏刺鲅, 竹鲛, 棘鰆, 梭鲅, wahoo, hoo ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 肉白、细致、少刺，煎、烤、刺身都好吃；夏威夷语 ono 就是"好吃"的意思。
+activities: [ boat ]
+summary: 全球暖水外海速度最快的鱼之一，长条身体、满嘴利齿，拖钓时常一口切断钓线；肉白细嫩，是外海拖钓最受欢迎的食用鱼之一。
+identification: |
+  身体极修长、近圆柱形，吻部长而尖，像一支"鱼雷"；嘴里满是扁平的三角形利齿。背部深铁蓝色，体侧银蓝，有 20–30 条深蓝色的垂直横带（离水后会慢慢褪色）。
+  第一背鳍很长、低平，起点在胸鳍基部附近；第二背鳍和臀鳍后各有一排小离鳍（finlet），尾鳍新月形。和鲅鱼不同，上颌骨完全被眶前骨盖住（张嘴时看不到上颌骨后端）。常见 15–40 磅，最大可超过 150 磅。
+lookalikes:
+  - name: 大西洋大鲅（King Mackerel）
+    scientific: Scomberomorus cavalla
+    note: 大西洋西部和墨西哥湾常见，体侧没有明显的蓝色横带（成鱼银灰），侧线在第二背鳍下方急剧向下弯；吻部较短。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/253653518/medium.jpeg
+      credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/253653518
+  - name: 大鲅（Narrow-barred Spanish Mackerel）
+    scientific: Scomberomorus commerson
+    note: 印度–西太平洋的大鲅，体侧是细窄的波浪状横纹，第一背鳍较短，吻部较短；夏威夷不常见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/672640225/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/672640225
+  - name: 大魣（Great Barracuda）
+    scientific: Sphyraena barracuda
+    note: 同样长条、利齿，但两个背鳍短而分得很开，没有离鳍；体侧有不规则黑斑。大型魣鱼在很多热带地区有雪卡毒风险。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/463595824/medium.jpg
+      credit: (c) Zane Libke, some rights reserved (CC BY-NC), uploaded by Zane Libke
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/463595824
+habitat: 全球热带、亚热带外海表层，喜欢暖水；常在大陆架边缘、海底陡坡、海山、岛屿外礁坡和人工浮台（FAD）、漂浮物附近单独或成小群活动，追食飞鱼、鲹鱼、鱿鱼。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    拖钓为主：沿大陆架外缘、陡坡、海山和浮台附近高速拖钓（常见 8–15 节，有的船家用更高速），拖金属头拖饵、潜水板（diving plug）或带铅头的软饵；也会用整条饵鱼慢拖。
+    钓到其他鱼时如果看到 wahoo 在船边，也可以抛金属铁板快速收线。
+  gear: 30–80 磅拖钓竿和渔轮，必须用钢丝前导（wahoo 的牙能轻松切断尼龙和碳线）；水下潜行的拖饵或铅头增加深度。
+  best_time: 各地季节不同，通常和暖水、海流位置有关；夏威夷全年都有，很多船家认为夏秋较好。大西洋和墨西哥湾一带随暖水和海流变化，出发前看当地船家的近期钓况。
+  tips: 上船前用 gaff 或抄网控制好，wahoo 在甲板上乱甩时牙非常危险，不要把手伸进嘴里摘钩，用长嘴钳。
+eating:
+  taste: 白肉、细致、少刺，味道清淡带甜，油脂少。
+  prep: 放血冰鲜后切成鱼排；肉质瘦，煎烤别过头，七八分熟就好；新鲜时可做刺身或 poke。
+  recipes: [ 香煎 ono 鱼排, ono 鱼塔可, ono 刺身, 照烧 ono, 椒盐 ono ]
+safety:
+  level: caution
+  notes:
+    - 鲭科鱼类保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning：面红、头痛、心悸），加热也破坏不了；钓上必须马上冰鲜。
+    - Wahoo 的牙齿极锋利，解钩和处理时戴手套、用钳子。
+    - 胃里常见大型吸虫（俗称"胃虫"），只在胃里，不进鱼肉，去掉内脏即可。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放；夏威夷州法对 ono（刺鲅）没有尺寸和数量限制，联邦 50 CFR 665 对远洋鱼也没有休闲限额。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。从私人船到联邦水域钓鱼的 16 岁以上美国居民可能还要在 NOAA NSAR 登记（见州页执照说明）。
+    min_size: 无最小尺寸。
+    bag_limit: 无每日限额。
+    methods: 钓竿拖钓、手线、鱼枪都可以；禁止用枪械（只有已用 gaff 钩住的金枪鱼和枪鱼例外，ono 不在例外里）。
+    other:
+      - 包船的渔获通常归船家，乘客按船家规定分一部分鱼肉，订船前问清楚。
+      - Molokini Shoal MLCD（茂宜）只准在外圈 B 区拖钓；大岛 Kaʻūpūlehu 海洋保护区 20 英寻以外可以钩钓 ono。
+      - 不能在 FAD（浮标集鱼器）上系船、登上或损坏 FAD。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（全州鱼类规定，未列 ono 限额）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: DAR Gear Restrictions（枪械、鱼枪）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: DAR 夏威夷钓鱼法规手册（2025 年 5 月版 PDF；FAD 规定第 64 页）
+        url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
+      - title: 50 CFR 665.212（联邦非商业限额只针对 Deep 7，eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+      - title: DAR 茂宜郡管理区（Molokini Shoal MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/206402044/medium.jpeg
+  credit: (c) Pauline Fey, some rights reserved (CC BY-NC), uploaded by Pauline Fey
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/206402044

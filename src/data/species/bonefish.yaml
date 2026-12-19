@@ -1,0 +1,73 @@
+name_zh: 北梭鱼
+name_en: Bonefish (ʻŌʻio)
+scientific: Albula glossodonta, Albula virgata, Albula vulpes 等
+aliases: [ ʻōʻio, oio, 狐鳁, 硬骨鱼, 银狐, roundjaw bonefish, sharpjaw bonefish, gray ghost, bonefish ]
+category: fish
+fish_group: nearshore
+edibility: 3
+edibility_note: 肉嫩带甜味，但全身是细小的刺；夏威夷人把鱼肉刮下来做鱼饼（ʻōʻio fish cake）或生拌，很多人钓到放回。
+activities: [ shore, dive ]
+summary: 热带浅水沙滩和礁平台上的银色"幽灵"，力气大、跑线快，是世界有名的路亚和飞钓目标；夏威夷叫 ʻōʻio，常在海滩和港湾的沙底用虾饵钓。
+identification: |
+  身体长纺锤形、银白发亮，背部略带青灰或橄榄色，侧面常有几条淡暗色纵纹；吻部尖长圆锥形，嘴小、在下方（像在沙里"拱"东西）；尾鳍深叉，尾鳍基部和吻尖常带暗色。
+  夏威夷有两种：圆颌北梭鱼（A. glossodonta，较常见、较大）和尖颌北梭鱼（A. virgata，夏威夷特有，较深水）。大西洋西部和加勒比的是 A. vulpes。
+lookalikes:
+  - name: 遮目鱼（Awa，Milkfish）
+    scientific: Chanos chanos
+    note: 同样银色、在浅水，但嘴在吻端、没有向下突出的长吻，体型更侧扁、尾鳍更大；夏威夷 awa 最小 9 英寸。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/124520494/medium.jpeg
+      credit: (c) collmg9, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/124520494
+  - name: 夏威夷海鲢（Awaʻaua，Ladyfish）
+    scientific: Elops hawaiensis
+    note: 身体更细长扁，嘴大、在吻端，下颌突出；常在港湾和河口。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/359945961/medium.jpg
+      credit: (c) Yan, some rights reserved (CC BY-NC), uploaded by Yan
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/359945961
+habitat: 热带、亚热带浅海：沙滩、礁平台、潟湖、港湾和河口的沙底和泥沙底，涨潮时进入很浅的水里觅食螃蟹、虾和小贝类，退潮后退到较深的沟和礁边。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    夏威夷岸钓：在沙滩、港湾和礁边的沙底，用滑动铅坠和小钩挂虾、小螃蟹、章鱼肉或贝肉底钓，竿放在竿架上等，吃口时线会被猛拉。
+    浅滩路亚和飞钓：在涨潮的清水浅滩上看鱼（sight fishing），抛小型路亚、虾形软饵或飞钓毛钩到鱼前方慢慢拖。
+  gear: 9–12 英尺岸钓竿、12–20 磅线、#2–#1/0 钩；飞钓用 7–9 号竿和浅滩毛钩；偏光镜（看鱼必备）。
+  best_time: 全年；涨潮初期和潮水流动时最好，清晨、黄昏较活跃；看鱼钓要晴天、少风、水清。
+  tips: 北梭鱼中钩后第一下冲刺能跑掉几十米线，渔轮的泄力要调好。钓放时尽量让鱼留在水里解钩，很快放回。
+eating:
+  taste: 白肉、细嫩、带甜味，但细刺极多。
+  prep: 夏威夷传统做法是把鱼肉从皮上刮下来（细刺会留在皮和骨架上），再剁成鱼浆做鱼饼、鱼丸，或生拌。
+  recipes: [ ʻōʻio 鱼饼（fish cake）, ʻōʻio 鱼丸汤, 炸鱼饼 ]
+safety:
+  level: low
+  notes:
+    - 夏威夷卫生局建议不要吃任何礁区鱼的头、内脏、肝和鱼卵，以降低雪卡毒风险。
+    - 生拌鱼浆要用极新鲜的鱼，免疫力低的人最好吃熟的。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放；夏威夷的 ʻōʻio（Albula glossodonta 和 A. virgata）叉长至少 14 英寸，没有每日限额（HAR 13-95-10）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 叉长至少 14 英寸（约 36 cm）。
+    bag_limit: 全州无每日限额。
+    methods: 钓竿、手线、手抛网（网目至少 2 英寸）、鱼枪和手矛都可以。
+    other:
+      - 港湾渔业管理区（Heʻeia Kea 码头、Ala Wai 运河、Haleʻiwa 港等）每人 1 根线、最多 2 个钩；Hāʻena 最多 2 根竿、渔获不能卖。
+      - Kīpahulu CBSFA（茂宜东南）：所有鱼合计每人每日 10 条。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（ʻŌʻio）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-10 及定义）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 欧胡岛管理区（港湾渔业管理区规定）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/6093083/medium.jpg
+  credit: (c) David Rolla, some rights reserved (CC BY-NC), uploaded by David Rolla
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/6093083

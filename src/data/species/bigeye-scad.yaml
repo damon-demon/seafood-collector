@@ -1,0 +1,74 @@
+name_zh: 大眼凹肩鲹
+name_en: Bigeye Scad (Akule)
+scientific: Selar crumenophthalmus
+aliases: [ akule, halalū（幼鱼）, 脂眼凹肩鲹, 大目巴, 目孔, goggle-eye, purse-eyed scad, bigeye scad, aji ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 小型鲹鱼，肉味浓、油脂足，盐烤、油炸、晒鱼干都好吃；也是钓大 ulua、马林鱼和金枪鱼的头号活饵。
+activities: [ shore, boat ]
+summary: 热带、亚热带沿岸成群的小鲹鱼，眼睛特别大；夜里在码头灯光下、港口和海湾里用小钩就能连竿，自己吃或当大鱼活饵都很受欢迎。
+identification: |
+  身体纺锤形、略侧扁，背部蓝绿到青灰，腹部银白；体侧中线有一条模糊的黄色纵带。眼睛非常大，眼径约占头长的三分之一，前后有透明的脂眼睑；鳃盖后上缘有一个小黑点。
+  侧线后半段的棱鳞（scutes）一直延伸到尾柄。常见体长 15–25 cm，最大约 30 cm。夏威夷把成鱼叫 akule，幼鱼叫 halalū，夏秋常大群进入海湾和港口。
+lookalikes:
+  - name: ʻŌpelu（Mackerel Scad，颌圆鲹）
+    scientific: Decapterus macarellus
+    note: 身体更细长、更圆筒形，眼睛小得多，背鳍和臀鳍后各有一个分离的小鳍（finlet）；同样常当饵。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/188915/medium.jpg
+      credit: (c) BJ Stacey, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/188915
+  - name: 竹荚鱼（Jack Mackerel）
+    species: jack-mackerel
+    note: 美西冷水的近亲，侧线全长都有棱鳞、侧线在胸鳍后明显下弯，眼睛没那么大。
+habitat: 全球热带、亚热带沿岸：港湾、海湾、礁坡外缘和外海浮台附近，白天常成大群在较深处，夜里分散到浅水和灯光下觅食浮游生物和小虾。夏威夷各岛都有，Hilo、Kona 一带港口和海湾很有名。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: |
+    夜钓：在码头、防波堤和港口的灯光下，用一串带小亮片或小羽毛的串钩（sabiki 或夏威夷本地的 akule 小钩），挂一点鱼肉或虾，轻轻上下抖动；鱼群来时常一次上好几条。
+    船钓：夜里在海湾或浮台附近开灯诱鱼后用串钩钓；当饵的话放进打氧的活鱼舱。
+    商业渔民用围网捕 akule，休闲钓客以竿钓为主。
+  gear: 7–9 英尺轻竿、6–10 磅线、#8–#12 串钩（sabiki）、小铅坠；头灯、活鱼桶或打氧桶。
+  best_time: 夜间和晨昏，月黑、无月的夜晚灯光诱鱼效果更好；夏威夷的 halalū 多在夏季到秋季进入港湾（每年多少不一）。
+  tips: 当活饵用时动作要快、少碰鱼身，鱼鳞容易掉；一次别装太多。
+eating:
+  taste: 红肉偏多、味浓、油脂足，有鲹鱼特有的香味，新鲜时很鲜甜。
+  prep: 去鳞去内脏，抹盐整条炭烤或油炸；也可以开背晒成半干鱼干（夏威夷常见），或做南蛮渍、醋腌。
+  recipes: [ 盐烤 akule, 炸 akule 配酱油姜汁, 半干 akule 鱼干, 南蛮渍小鲹鱼 ]
+safety:
+  level: low
+  notes:
+    - 鲹鱼类保存不当会产生组胺（scombroid 鲭鱼毒素中毒），钓上马上放进冰水里。
+    - 夜里在码头钓鱼注意脚下湿滑和缆绳，不要在船只进出的航道边钓。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放、钓竿钓没有尺寸和数量限制。限制只针对网捕：7–10 月不能用网捕 8½ 英寸以下的 akule，这段时间每人每日持有或出售 8½ 英寸以下的 akule 不能超过 200 磅（HAR 13-95-19）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 钓竿钓无最小尺寸；7–10 月用网捕的必须 8½ 英寸（约 21.6 cm）以上。
+    bag_limit: 钓竿钓全州无每日限额；7–10 月 8½ 英寸以下的每人每日持有不超过 200 磅。Nāwiliwili、Port Allen 港和 Hanamāʻulu 湾（考艾）每人每日 75 条。
+    methods: 钓竿、手线、串钩（sabiki）都可以；围网等网具有专门规定，多数港湾渔业管理区禁止用网和钩扎（snagging）。
+    other:
+      - 考艾 Nāwiliwili 港、Port Allen 港和 Hanamāʻulu 湾（Ahukini 码头）：每人每日 akule 75 条，禁止钩扎。
+      - Pūpūkea MLCD 的 Waimea 湾：只准 11–12 月用合法网具捕 akule，禁止钩扎 akule（岸钓可以钓鱼）。
+      - Old Kona Airport MLCD（大岛）：夜间可用手线钓 akule。Kealakekua 湾 B 区可用笼以外的合法方法捕 akule。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（Akule & halalū）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-19）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 考艾岛管理区（Nāwiliwili、Port Allen、Hanamāʻulu Bay）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+      - title: DAR 欧胡岛管理区（Pūpūkea MLCD Waimea Bay）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+      - title: DAR 夏威夷大岛管理区（Old Kona Airport MLCD、Kealakekua Bay MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/89918827/medium.jpg
+  credit: (c) Bernd Dietrich, some rights reserved (CC BY-NC), uploaded by Bernd Dietrich
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/89918827
