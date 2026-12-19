@@ -31,6 +31,9 @@ distribution:
   ri: [ lower-bay, south-shore, block-island ]
   ct: [ west, east ]
   ny: [ south-shore, north-shore, east-end ]
+  va: [ eastern-shore-seaside ]
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  fl: [ big-bend, panhandle ]
 how_to:
   methods: |
     新英格兰南部（马萨诸塞、罗得岛、康州、纽约长岛）：秋冬开季，穿涉水裤在齐腰深的海草床里，用看水镜（view bucket，底部是玻璃的桶）看海底，看到扇贝就用长柄抄网捞起；或从小船上一边慢慢漂一边用抄网捞。有的州允许季后段用小型拖网（dredge）。
@@ -148,6 +151,101 @@ regulations:
         url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
       - title: DEC 贝类采集总页（认证区、地图和临时关闭）
         url: https://dec.ny.gov/things-to-do/shellfishing
+    verified: 2026-12-19
+  va:
+    status: closed
+    status_note: 弗吉尼亚全州禁止采捕和持有野生海湾扇贝（bay scallop），只有从养殖场来的孵化场扇贝可以持有。这条规定的目的是保护弗吉尼亚水域的扇贝床，直到资源能支撑可持续捕捞为止；在东岸海侧的海草床看到扇贝也不要捡。
+    license: 不适用（禁止采捕）。
+    sources:
+      - title: 4VAC20-1020 Pertaining to Bay Scallops
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1020/
+    verified: 2026-12-19
+  nc:
+    status: closed
+    status_note: 北卡海湾扇贝季节关闭，禁止持有。以后是否开放以 DMF 公告为准。
+    license: 不适用（禁止持有）。
+    bag_limit: 0（禁止持有）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（Bay Scallop：SEASON CLOSED）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 只能在墨西哥湾一侧 Gulf 县到 Pasco 县的几个扇贝采收区、各自的夏季季节里采，其他州水域全年禁采。2026 年 Gulf 县（St. Joseph 湾）因扇贝太少全季关闭，Pasco 区 8/6 因有毒藻类提前关闭。2026-12-19 当天所有采收区都不在季节内。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）。持免费 Shoreline License 的居民只有从岸边涉水（脚不离开水底、不浮潜不潜水、不坐船往返）时才能采。
+    min_size: 无。
+    bag_limit: 每人每日 2 加仑带壳扇贝或 1 品脱扇贝肉；每船最多 10 加仑带壳或 1/2 加仑（4 品脱）扇贝肉，船上限额不能让个人超过自己的限额。Fenholloway—Suwannee 河区 6/15–6/30 减半：每人 1 加仑带壳或 1 杯扇贝肉，每船 5 加仑带壳或 2 品脱扇贝肉。
+    seasons:
+      - zones:
+          - panhandle
+        area: Gulf 县采收区（Bay 县 Mexico Beach 运河到 Franklin 县 St. Vincent 岛西端，含 St. Joseph 湾）
+        open:
+          - from: 08-16
+            to: 09-24
+        note: 规章季节每年 8/16–9/24；2026 年 FWC 因调查发现 St. Joseph 湾扇贝数量很少，全季关闭（行政令 EO 26-28）。2027 年是否开放待 FWC 公布。
+      - zones:
+          - panhandle
+        area: Franklin 县 St. Vincent 岛西端以东（Apalachicola、Carrabelle、Lanark 一带）
+        open:
+          - from: 07-01
+            to: 09-24
+        note: 属于"Franklin 县到 Taylor 县西北部"采收区，每年 7/1–9/24。
+      - zones:
+          - panhandle
+        area: Mexico Beach 运河以西（Bay 县大部、Walton、Okaloosa、Santa Rosa、Escambia 县）
+        open: []
+        note: 不在采收区内，全年禁采。
+      - zones:
+          - big-bend
+        area: Wakulla、Jefferson 县和 Taylor 县西北部（St. Marks；到 Fenholloway 河口 Rock Island 为止）
+        open:
+          - from: 07-01
+            to: 09-24
+        note: 属于"Franklin 县到 Taylor 县西北部"采收区，每年 7/1–9/24。
+      - zones:
+          - big-bend
+        area: Fenholloway 河—Suwannee 河区（Keaton Beach、Steinhatchee；到 Suwannee 河口 Alligator Pass 4 号灯标为止）
+        open:
+          - from: 06-15
+            to: 09-06
+        note: 每年 6/15 到劳动节（2027 年劳动节是 9/6）；6/15–6/30 限额减半。
+      - zones:
+          - big-bend
+        area: Levy、Citrus、Hernando 县（Cedar Key、Crystal River、Homosassa）
+        open:
+          - from: 07-01
+            to: 09-24
+        note: 每年 7/1–9/24。
+      - zones:
+          - big-bend
+        area: Pasco 区（Hernando/Pasco 县界到 Pinellas 县北部 Anclote Key 灯塔，含 Anclote 河）
+        open:
+          - from: 07-10
+            to: 08-18
+        note: 规章季节每年 7/10–8/18；2026 年因检测到产毒藻类 Pyrodinium bahamense 超标，8/6 起提前关闭（EO 26-27）。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+        open: []
+        note: 不在采收区内，全年禁采。
+    methods: 只能用手或抄网（landing / dip net）采。
+    other:
+      - 禁止商业采捕。合法采到的扇贝可以直接穿过禁采水域运回。
+      - 不要把扇贝壳倒在 Homosassa 河、Crystal River 等游泳、玩水的近岸水域，会割伤人并破坏海草床；扔进垃圾桶或较大的开阔水域。
+      - 浮潜采扇贝要挂潜水旗（水中 12×12 英寸、船上 20×24 英寸），船只要和潜水旗保持距离。
+    sources:
+      - title: FWC Bay Scallop（采收区、季节、限额、2026 年关闭说明）
+        url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+      - title: F.A.C. 68B-18 Bay Scallops（68B-18.005 季节）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-18
+      - title: FWC Boating Regulations（潜水旗）
+        url: https://myfwc.com/boating/regulations/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/12456581/medium.jpg

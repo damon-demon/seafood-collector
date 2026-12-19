@@ -1,0 +1,122 @@
+name_zh: 红点石斑
+name_en: Red Grouper
+scientific: Epinephelus morio
+aliases: [ 红石斑, 红石斑鱼, red grouper, grouper, Gulf red grouper ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉白、紧实、大片，比灰石斑略软一点，味道清甜；炸、蒸、红烧都好，佛州餐馆的石斑料理也常用它。
+activities: [ boat, dive ]
+summary: 墨西哥湾东部（佛州西海岸外的大陆架）数量最多的石斑，个头中等、颜色红褐，底钓活饵和冻饵都容易上；比灰石斑开放时间长，但各海域的季节、限额都要先查。
+identification: |
+  身体粗壮、比灰石斑短胖，整体红褐色到暗红色，侧面散布着浅色（白或淡粉）的不规则斑块，眼睛周围有小黑点；腹部偏粉红。
+  背鳍硬棘部的上缘几乎是平直的（第二根硬棘最长），尾鳍后缘平直；嘴里（口腔内壁）是鲜艳的橘红色。
+  常见 5–15 磅，最大约 3 英尺、50 磅。和很多石斑一样"先雌后雄"。
+  红石斑会在硬底上用嘴和鳍挖出浅坑和洞穴，吸引别的鱼虾在里面藏身，对礁区生态很重要。
+lookalikes:
+  - name: 灰石斑（Gag）
+    species: gag-grouper
+    note: 身体更修长、灰色带虫纹斑，尾鳍后缘有白边，背鳍硬棘部上缘起伏；嘴里不是红色。
+  - name: 拿骚石斑（Nassau Grouper）
+    scientific: Epinephelus striatus
+    note: 身体有 5 条深色宽横带、尾柄上方有一个大黑斑，眼睛前到吻部有一条"音叉形"深色纹；佛州和联邦水域完全禁捕，钓到必须立刻放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/72175743/medium.jpg
+      credit: (c) gecco2001, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/72175743
+  - name: 红棘鲈（Red Hind）
+    scientific: Epinephelus guttatus
+    note: 个头小，浅色身体上布满红色小圆点，鳍边带黑缘；主要在礁岛群和加勒比。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/41089539/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/41089539
+habitat: |
+  大西洋从北卡到巴西，墨西哥湾东部（佛州西海岸外的 West Florida Shelf）和尤卡坦外最多。
+  成鱼在石灰岩硬底、岩脊、礁石、沉船和人工鱼礁上，水深大约 30–300 英尺；幼鱼在较浅的近岸硬底和海草区。墨西哥湾东部受赤潮影响时数量会明显下降。
+distribution:
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    底钓：在硬底、岩脊上方下锚或漂流，用卡罗来纳钓组或高低钩挂活的 pinfish、沙丁鱼、grunt，或冻的鱿鱼、沙丁鱼、切块鱼肉；红石斑比灰石斑更容易吃冻饵。
+    潜水：鱼枪打。
+  gear: 中重到重型船钓竿、40–65 磅编织线配 50–80 磅前导、5/0–8/0 圆钩、4–16 盎司铅坠；必须带脱钩器和 descending device 或放气针。
+  best_time: 全年都能钓，但留鱼看当地季节（例如佛州大西洋一侧每年 1–4 月禁捕）。墨西哥湾东部 40–120 英尺水深的硬底一年四季都有；平潮前后、潮流适中时最好。
+  tips: 红石斑多是"拉一下就往下钻"，中鱼后要快速收线拉离海底。墨西哥湾里经常一次拉上来好几条小于最小尺寸的鱼，放回的鱼胀气时用 descending device 送回海底附近，存活率高很多。
+eating:
+  taste: 白肉、紧实、片大，清甜无腥味。
+  prep: 上船放血、冰镇；剥皮切鱼排，或刮鳞整条清蒸；鱼头鱼骨熬汤。
+  recipes: [ 炸石斑三明治（grouper sandwich）, 清蒸石斑, 豉汁石斑鱼块, 石斑鱼片粥, 香煎鱼排配柠檬黄油 ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘和鳃盖棘锋利，摘钩用钳子。
+    - 在加勒比和佛州南部礁区，大型礁鱼偶有雪卡毒报道；墨西哥湾里很少见。
+regulations:
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥20 英寸全长（约 51 cm）。
+    bag_limit: 算在石斑/方头鱼每人每日 3 条合计里。
+    seasons:
+      - open:
+          - from: 06-01
+            to: 12-31
+        note: 每年 6/1–12/31（FF-6-2027 延续到 2027 年）。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器和摘钩器。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: NCDMF 公告 FF-45-2026（2026 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 墨西哥湾（不含 Monroe 县）全年开放；大西洋和整个礁岛群每年 1/1–4/30 禁捕。规定同时适用于州和联邦水域。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打红石斑，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 全长 20 英寸。
+    bag_limit: 墨西哥湾（不含 Monroe 县）：每人每日最多 2 条，计入每人 4 条石斑合计，出租船船长船员不能留（州规定）；大西洋和整个 Monroe 县：每人每日最多 3 条，计入每人 3 条石斑/方头鱼合计。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放；墨西哥湾联邦水域的 Madison-Swanson 和 Steamboat Lumps 全年禁、The Edges 每年 1/1–4/30 禁。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 05-01
+            to: 12-31
+        note: 每年 1/1–4/30 禁捕（68B-14.0039，同时禁的还有黑石斑、scamp、红棘鲈等多种浅水石斑）；礁岛群墨西哥湾一侧也按这条。Biscayne 国家公园另有规定。
+    methods: 钓竿、手线和鱼枪（按佛州鱼枪限制）；禁止使用循环呼吸器打鱼。
+    other:
+      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩。
+      - 上岸时鱼头和鳍要保持完整。
+      - 拿骚石斑禁捕；巨石斑没有抽签许可不能留。
+    sources:
+      - title: FWC Groupers
+        url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.0036、68B-14.0039）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC State Reef Fish Survey
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/576163294/medium.jpg
+  credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/576163294

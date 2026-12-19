@@ -1,0 +1,74 @@
+state: ga
+region: savannah-tybee
+zone: statewide
+name_zh: Tybee 岛钓鱼码头
+name_en: Tybee Island Pier & Pavilion
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 31.99175
+  lng: -80.84568
+summary: 萨凡纳以东约 30 分钟车程的 Tybee 岛南段海滩上的码头和凉亭（Pier & Pavilion），是佐治亚最热门的岸钓地点；码头上钓 whiting、croaker、spot、羊头鲷、红鼓、蓝鱼和西班牙鲅，夏秋可以用蟹网抓蓝蟹。
+species:
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 当地叫 whiting，春秋最多；州里没有尺寸和数量限制。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；每日 25 条、不限尺寸。
+  - id: spot
+    activities:
+      - shore
+    note: 秋季；每日 25 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头桩边，春季最好；≥10 英寸叉长、每日 15 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季；2026 年 14–23 英寸、5 条，2027-01-01 起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋冬；≥14 英寸、每日 15 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 春季；≥14 英寸、每日 15 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: ≥12 英寸、每日 15 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 3/1–4/30 关闭；≥12 英寸叉长、15 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季；≥12 英寸叉长、15 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上用蟹网；≥5 英寸。
+best_time: 4–11 月；春季（3–5 月）羊头鲷和 whiting，秋季（9–11 月）红鼓、斑点海鳟最好。
+access: 从萨凡纳走 US-80 一直往东上 Tybee 岛，码头在岛南段的海滩上（Tybrisa St 尽头）。岛上停车大多收费，规定以现场为准；夏季周末非常拥挤。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 萨凡纳河口一带潮流急，夏季雷雨多；码头附近海滩有游泳的人，不要在泳区抛竿。
+tips:
+  - 码头上钓鱼 16 岁以上也要佐治亚钓鱼执照和免费 SIP。
+  - 码头上的鱼和蟹有尺寸限制，带一把量尺。
+sources:
+  - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+    url: https://coastalgadnr.org/Limits
+  - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+    url: https://coastalgadnr.org/shrimpregs
+verified: 2026-12-19
+tide_station: { id: TEC3399, name: Tybee Creek entrance, distance_km: 1 }

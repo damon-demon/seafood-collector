@@ -1,0 +1,70 @@
+state: ga
+region: golden-isles
+zone: statewide
+name_zh: St. Simons 岛钓鱼码头
+name_en: St. Simons Island Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 31.13363
+  lng: -81.39685
+summary: St. Simons 岛南端 Pier Village、灯塔旁边的公共钓鱼码头，伸进 St. Simons Sound，对面就是 Jekyll 岛；四季都有人钓 whiting、croaker、spot、羊头鲷、红鼓、斑点海鳟和鲨鱼，夏秋码头上抓蓝蟹、撒网捕虾的人很多。
+species:
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，最常见；州里没有限额。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；每日 25 条。
+  - id: spot
+    activities:
+      - shore
+    note: 秋季；每日 25 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头桩边，春季；≥10 英寸叉长。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季；2027 年起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋冬；≥14 英寸。
+  - id: black-drum
+    activities:
+      - shore
+    note: 春季；≥14 英寸。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏末偶尔有，基本放生（留 1 条要 ≥68 英寸叉长）。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上用蟹网；≥5 英寸、每人每日 1 蒲式耳。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+    note: 夏秋在码头上撒网；食用虾只在食用虾季、网目 ≥⅝ 英寸。
+best_time: 全年都有鱼；春季（3–5 月）羊头鲷和黑鼓，夏秋蓝蟹和白虾，秋季（9–11 月）红鼓和斑点海鳟最好。
+access: 从 Brunswick 走 F.J. Torras Causeway 上 St. Simons 岛，开到岛南端的 Pier Village（灯塔旁），码头就在村子的海边。停车规定以现场为准，夏季周末车位紧张。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - St. Simons Sound 潮流非常急，要用重铅坠；大船进出 Brunswick 港时有浪。
+  - 码头上人多，抛竿和撒网注意身边的人。
+tips:
+  - 码头上钓鱼 16 岁以上也要佐治亚钓鱼执照和免费 SIP。
+sources:
+  - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+    url: https://coastalgadnr.org/Limits
+  - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+    url: https://coastalgadnr.org/shrimpregs
+verified: 2026-12-19
+tide_station: { id: "8677344", name: St. Simons Light, distance_km: 0.2 }

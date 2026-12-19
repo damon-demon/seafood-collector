@@ -1,0 +1,120 @@
+name_zh: 大西洋白鲳
+name_en: Atlantic Spadefish
+scientific: Chaetodipterus faber
+aliases: [ 燕鱼, 白鲳, spadefish, spades, angelfish（当地误称） ]
+category: fish
+fish_group: reef
+edibility: 3
+edibility_note: 肉白、紧实，切掉中间的红肉后味道不错；身体扁，出肉率低，鱼片不大。
+activities: [ boat, dive ]
+summary: 夏季成群绕着桥墩、沉船、海上平台游的"扁盘子"鱼，体侧有黑色竖带，力气比看起来大得多；用小钩挂蛤肉在结构物边打窝钓，也是东岸和墨西哥湾很受欢迎的鱼枪目标。
+identification: |
+  身体又高又扁，近乎圆盘状，像一只大号神仙鱼；银灰色，体侧有 4–6 条黑色竖带（第一条穿过眼睛），大鱼的竖带会变淡。
+  嘴小，在头部前端；第二背鳍和臀鳍前部延长成镰刀状的高尖叶，第一背鳍是一组短硬棘。幼鱼全身黑色，常侧躺在水面漂，装成枯叶或漂浮物。
+  常见 1–5 磅，大的超过 10 磅、2 英尺。
+lookalikes:
+  - name: 羊头鲷（Sheepshead）
+    species: sheepshead
+    note: 也有黑色竖带、也在桥墩码头边，但身体是正常的长椭圆形、不是圆盘，嘴里是门牙一样的大牙，背鳍棘又硬又尖。
+  - name: 灰神仙鱼（Gray Angelfish）
+    scientific: Pomacanthus arcuatus
+    note: 珊瑚礁上的神仙鱼，体形也扁圆，但灰黑色、没有清楚的竖带，鳃盖下角有一根长棘；多在佛州和加勒比海。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/229358667/medium.jpg
+      credit: (c) François Libert, some rights reserved (CC BY-NC), uploaded by François Libert
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/229358667
+habitat: 大西洋西部从马萨诸塞（少见）到巴西，包括整个墨西哥湾和加勒比海；美国以切萨皮克湾以南最多。成群在有结构的水域活动：桥墩（如切萨皮克湾跨海大桥隧道的人工岛和桥桩）、沉船、人工鱼礁、灯塔和海上石油平台、浮标，水深从几英尺到 100 英尺左右。主食水母（尤其是 cannonball 炮弹水母）、海绵、多毛虫和附着在结构物上的小型无脊椎动物。中大西洋夏季（约 5–9 月）出现，冬季南下或去较深较暖的水域。
+distribution:
+  de: [ lower-bay, ocean-inland-bays ]
+  va: [ hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+how_to:
+  methods: |
+    打窝钓：在桥墩、沉船或平台旁下锚，把蛤肉装进网袋挂在船边或放到水里慢慢散出碎屑，把鱼群引上来；用小钩挂指甲盖大小的蛤肉条，不加或只加很轻的铅，让饵随窝料慢慢漂下。用 cannonball 水母块当饵也很有效。
+    潜水：成群的白鲳会好奇地靠近潜水员，是鱼枪入门目标（是否允许、限额以本州规定为准）。
+  gear: 6.5–7 英尺中轻型竿、15–20 磅编织线加 20 磅氟碳前导，#1–#2 号小钩（鱼嘴小），铅坠尽量轻。
+  best_time: 中大西洋 6–9 月，7–8 月最旺；墨西哥湾和佛州近海平台周围从春到秋都有。平潮前后、水流不太急时打窝最好。
+  tips: 窝打起来以后整群鱼会浮到中上层，咬口很轻，用小饵小钩；上钩后侧着身子拼命兜圈，线要用够粗的前导，不要硬拉。
+eating:
+  taste: 肉白、紧实、略有嚼劲，味道清淡；中间的暗红色肉带有腥味。
+  prep: 皮厚，连皮切下两片鱼肉后去皮，再把中间暗红色的血肉切掉。出肉不多，适合煎、炸、烤或做鱼块。
+  recipes: [ 椒盐白鲳块, 香煎鱼片, 红烧鱼块, 炸鱼排 ]
+safety:
+  level: low
+  notes:
+    - 背鳍和臀鳍前部的硬棘很尖，抓鱼和去皮时戴手套。
+    - 加勒比海等热带珊瑚礁区的大型礁鱼可能有雪卡毒（ciguatera），当地有提醒的地区按当地建议。
+regulations:
+  de:
+    status: open
+    status_note: 特拉华 2026 年潮汐水域法规表没有单列 spadefish，即不限尺寸、不限数量，按一般规定（要执照和 FIN）。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 不限（特拉华未单列）。
+    bag_limit: 不限（特拉华未单列）。
+    other:
+      - DNREC 把 spadefish 列为人工鱼礁的常见鱼种之一，夏季在湾口和外海的鱼礁、沉船上，用小块蛤肉或水母条钓。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC Delaware Reef Guide（礁上鱼种）
+        url: https://documents.dnrec.delaware.gov/fw/Fisheries/Delaware-Reef-Guide.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 4 条。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Spadefish）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-970 Pertaining to Spadefish
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter970/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 不限尺寸。
+    bag_limit: 算在礁区"20 条杂鱼合计"里，每人每日合计 20 条，其中大西洋白鲳不超过 10 条。
+    methods: 钓礁区鱼用天然饵时必须用不偏、非不锈钢圆钩；船上必须备下沉放流器和摘钩器。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: SAFMC：Atlantic Spadefish
+        url: https://safmc.net/species/spadefish/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 州水域总长 14 英寸（约 36 cm）；联邦水域没有尺寸限制。
+    bag_limit: 每人每日最多 10 条，算在每人每日 20 条"其他礁鱼"合计里；州水域每船每日不超过 30 条。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: SAFMC：大西洋白鲳联邦规定
+        url: https://safmc.net/species/spadefish/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 没有尺寸限制。
+    bag_limit: 州水域没有限额；联邦水域每人每日 10 条，算在每人 20 条"其他礁鱼"合计里。
+    other:
+      - CRD 州水域限额表里没有列这种鱼；离岸 3 海里以外按 SAFMC 联邦规定，这种鱼主要在联邦水域钓到。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：大西洋白鲳联邦规定
+        url: https://safmc.net/species/spadefish/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/252611090/medium.jpg
+  credit: |-
+    (c) 
+    Brian Gratwicke, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/252611090

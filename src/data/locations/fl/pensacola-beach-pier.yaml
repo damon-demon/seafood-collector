@@ -1,0 +1,86 @@
+state: fl
+region: panhandle
+zone: panhandle
+name_zh: Pensacola Beach 墨西哥湾钓鱼码头
+name_en: Pensacola Beach Gulf Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 30.3293
+  lng: -87.14237
+summary: Pensacola Beach 中段伸进墨西哥湾 1,471 英尺（约 450 米）的长码头，越过两道沙洲直到深水。码头尾端春夏秋钓王鲭、西班牙鲭、bonito（小金枪鱼），春季在沙洲上看准了抛竿钓洄游的军曹鱼；码头中段沙洲之间钓鲳鲹，晚秋到冬季钓红鼓、羊头鲷、黑鼓。码头现场有饵、钓具、租竿和执照，按日买钓鱼票即可。用中部时间。
+species:
+  - id: king-mackerel
+    activities:
+      - shore
+    note: 码头尾端（后 1/4）放活饵或 cigar minnow，现场可要 "King Rig"。墨西哥湾 ≥24 英寸 FL、每人 3 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 码头 3/4 处到尾端，黎明和日落最好；码头建议用三本钩抛投钓组加约 3 英尺细钢丝前导，防咬线。≥12 英寸 FL、每人 15 条。
+  - id: false-albacore
+    activities:
+      - shore
+    note: 当地叫 bonito，和鲭鱼同在码头尾端。
+  - id: cobia
+    activities:
+      - shore
+    note: 春季洄游时沿沙洲游过，看到再抛（sight casting）。≥36 英寸 FL、每人 1 条。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 码头 1/4 到 2/3 处、两道沙洲之间，用沙蟹或 pompano jig。≥11 英寸 FL、每人 6 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 晚秋和冬季最多，沙洲之间钓 slot 大小的。Panhandle 区 18–27 英寸、每人 1 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 整条码头底钓，傍晚和夜里更好。≥14 英寸 TL、每人 5 条；每年 10/15–11/30 禁留。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 当地叫 whiting，码头常见渔获之一，底钓。
+  - id: bluefish
+    activities:
+      - shore
+    note: 墨西哥湾 ≥12 英寸 FL、每人 10 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬季水冷时在码头桩边，咬口很轻。≥12 英寸 TL、每人 8 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬季。14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+best_time: 春季（4–5 月）军曹鱼洄游最热闹；春夏秋码头尾端钓王鲭、西班牙鲭、bonito；晚秋到冬季红鼓、羊头鲷、黑鼓。
+access: 码头在 41 Fort Pickens Rd, Pensacola Beach（Casino Beach 旁），电话 850-934-7200。从 Pensacola 市区过桥上 Santa Rosa 岛即到。官网目前写日出到日落开放；有钓鱼票和只看不钓的步行票（也有年票）。
+mpa:
+  status: nearby
+  note: 码头不在海洋保护区。岛西端 Fort Pickens 一带属于 Gulf Islands 国家海岸（Gulf Islands National Seashore），去那边钓鱼另看国家海岸的规定。
+hazards:
+  - 码头周围的鹈鹕、鹭等海鸟在 Pensacola Beach 受保护，不要逗弄；钩到鸟不要剪线，慢慢收线后解钩。
+  - 春夏雷阵雨多，码头上没地方躲，看到闪电就回岸。
+tips:
+  - 官网说码头备好了"bait, tackle, license and fishing poles"——按日买钓鱼票就能钓，不用自带执照；不确定时在柜台问一句。
+  - 在码头专门钓鲨鱼（或留鲨鱼）要先上 FWC 网课并办免费的 Shore-based Shark Fishing permit，每年更新。
+  - FWC 不建议从码头钓大海鲢：超过 40 英寸必须留在水里，从码头上只能剪线。
+sources:
+  - title: Pensacola Beach Gulf Pier 首页
+    url: https://www.fishpensacolabeachpier.com/
+  - title: Pensacola Beach Gulf Pier 票价与服务
+    url: https://www.fishpensacolabeachpier.com/prices.html
+  - title: Pensacola Beach Gulf Pier 钓法说明（Catching Fish）
+    url: https://www.fishpensacolabeachpier.com/catching_fish.html
+  - title: Pensacola Beach Gulf Pier 渔获报告
+    url: https://www.fishpensacolabeachpier.com/fishingreports_events.php
+  - title: FWC Sharks 法规（岸钓鲨鱼许可）
+    url: https://myfwc.com/fishing/saltwater/recreational/sharks/
+  - title: FWC Tarpon 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Bluefish 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/bluefish/
+verified: 2026-12-19
+tide_station: { id: "8729807", name: Pensacola Beach Pier, distance_km: 0.2 }

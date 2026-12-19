@@ -1,0 +1,67 @@
+name_zh: 大西洋狐鲣
+name_en: Atlantic Bonito
+scientific: Sarda sarda
+aliases: [ 狐鲣, 大西洋鲣, bonito, Atlantic bonito, bones ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 比小鲔好吃得多：肉色浅红、细嫩，新鲜放血的可以做刺身、炙烤（tataki）或香煎；油脂多、不耐放，要当天冰镇处理。
+activities: [ shore, boat ]
+summary: 美东近海春秋两季成群出现的小型鲣类，嘴大牙尖、拉力足，常和小鲔混在一起；新鲜放血的比小鲔好吃很多，可以做刺身。
+identification: |
+  体形修长的纺锤形，背部钢蓝色，背上有 5–11 条深色平行斜条纹（从背部向前下方斜伸，越过侧线以上的大半个背部）；体侧和腹部银白、没有斑点。
+  嘴比小鲔大得多，上下颌有一排明显的锥形尖牙；第一背鳍长而低。常见 3–8 磅（约 45–65 cm），最大约 3 英尺、20 磅。
+lookalikes:
+  - name: 小鲔（Little Tunny / False Albacore）
+    species: false-albacore
+    note: 背上是弯曲的蠕虫状花纹（只在背鳍中段以后），胸鳍下有几个黑点；嘴小、牙齿不明显，肉色更深。
+  - name: 太平洋狐鲣（Pacific Bonito）
+    species: pacific-bonito
+    note: 同属，只在东太平洋（加州、墨西哥）；外形几乎一样，两者分布不重叠。
+  - name: 鲣鱼（Skipjack Tuna）
+    scientific: Katsuwonus pelamis
+    note: 条纹在腹部（4–6 条纵纹），背上没有斜条纹，牙齿很小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
+      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/31259311
+habitat: |
+  大西洋两岸、地中海和黑海的温暖海域。美东从缅因湾到佛罗里达都有，多在离岸几英里到大陆架上的较深水、清澈的水域，比小鲔更少进到湾里；春季（约 4–6 月）和秋季随水温沿岸迁移，追逐鳀鱼、银汉鱼、玉筋鱼等小鱼。墨西哥湾较少见。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+how_to:
+  methods: |
+    船上：6–8 节慢速拖钓小型勺子（Clark spoon、Drone spoon 一类）或小羽毛钩，配潜水板或拖钓铅；看到鱼群翻水时抛投小金属假饵快收。
+    岸上：鱼群靠近防波堤、码头末端时用小金属假饵；整体比小鲔更难从岸上钓到。
+  gear: 7 英尺中轻型旋转竿、10–20 磅线配 20–30 磅氟碳前导（牙尖，前导要粗一点）。
+  best_time: 美东中南部春季（4–5 月）和秋季（9–11 月）；新英格兰多在夏末秋初。清晨、潮水交汇和饵鱼多的地方。
+  tips: 想吃就立即切鳃放血、埋冰；不吃的尽快放回。各州规定差别大（有的州没有限额，有的州在讨论或刚设立限额），先查本州。
+eating:
+  taste: 肉色浅红、细嫩、带鲜甜，油脂较多。
+  prep: 钓上马上放血、冰镇；去皮取四片鱼柳，剔掉中间的血合肉。新鲜的可做刺身或表面炙烤。
+  recipes: [ 狐鲣刺身, 炙烤狐鲣（Tataki）, 香煎狐鲣, 照烧狐鲣 ]
+safety:
+  level: caution
+  notes:
+    - 鲭科鱼常温放置会产生组胺，引起鲭鱼毒素中毒（scombroid），加热破坏不了；钓上就冰镇。
+    - 牙齿尖利，摘钩用钳子。
+    - 生吃有寄生虫风险，做刺身请先按食品安全要求冷冻处理。
+regulations:
+  nc:
+    status: open
+    status_note: 目前没有休闲尺寸和限额。海洋渔业委员会 2026-11-20 通过了每人每日 5 条的休闲限额规则，最早 2027 年 3 月生效（还要经过州规则审查委员会和议会审查）。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；不需要联邦 HMS 许可。
+    min_size: 不限尺寸。
+    bag_limit: 目前不限数量；预计 2027 年 3 月起每人每日 5 条（以生效公告为准）。
+    sources:
+      - title: NCDEQ 新闻稿：海洋渔业委员会 2026 年 11 月季度会议（大西洋狐鲣 5 条限额）
+        url: https://www.deq.nc.gov/news/press-releases/2026/11/20/marine-fisheries-commission-takes-action-quarterly-meeting
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/237419701/medium.jpg
+  credit: (c) Koaw Nature, some rights reserved (CC BY-NC), uploaded by Koaw Nature
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/237419701

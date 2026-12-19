@@ -1,0 +1,70 @@
+state: nc
+region: northern-obx
+zone: north-of-hatteras
+name_zh: Jennette's Pier（Nags Head 州立水族馆码头）
+name_en: Jennette's Pier, Nags Head
+kind: pier
+activities: [ shore ]
+coords: { lat: 35.9105, lng: -75.5943 }
+summary: 北卡州立水族馆（NC Aquariums）经营的 1,000 英尺混凝土钓鱼码头，全年开放，码头有 blanket 执照，买钓鱼票就不用自己办 CRFL；设施新、有出租竿和饵，是外滩最适合新手和家庭的码头。夏季可以买 cobia/king 票在码头末端钓大鱼。
+species:
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: sea mullet，春秋最多，冬季温暖日子也有；沙蚕、虾肉、Fishbites 配小钩。
+  - id: northern-kingfish
+    activities: [ shore ]
+    note: 和南方王鱼一起算 sea mullet，北外滩比例更高。
+  - id: spot
+    activities: [ shore ]
+    note: 秋季（9–10 月）spot 大群过境；每人每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏秋；每人每日 50 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋迁徙时金属假饵或鱼块；每人每日 5 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 5–10 月清晨抛金属假饵；≥12 英寸叉长、15 条。
+  - id: king-mackerel
+    activities: [ shore ]
+    note: 夏秋在码头末端用活饵 king 钓（要另买 cobia/king 票）；≥24 英寸叉长、3 条。
+  - id: cobia
+    activities: [ shore ]
+    note: 5–6 月最多，码头上有人专门看鱼抛饵；5/1–12/31、≥36 英寸叉长、每人 1 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季大红鼓经过，只能留 18–27 英寸 1 条，大鱼放生。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 冬季偶尔有；大西洋只留 28–31 英寸、每日 1 条，用圆钩。
+  - id: weakfish
+    activities: [ shore ]
+    note: gray trout，≥12 英寸、每日 1 条。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏季偶有，码头边碎浪区用沙蟹。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: 码头桩边常钓到，但目前禁止持有；2026 年只开 9/1–9/14。
+best_time: 春季 4–5 月（蓝鱼、sea mullet）和秋季 9–11 月（spot 大群、sea mullet、红鼓）最好；夏季西班牙鲅、cobia 和 king。12 月以 sea mullet、dogfish、鳐鱼为主，冷天人少。
+access: 7223 S. Virginia Dare Trail, Nags Head（NC 12 海滩路边，Whalebone Junction 南边），有停车场。营业时间：5–10 月 6:00–22:00，4 月和 11 月 7:00–21:00，12–3 月 9:00–17:00；感恩节和圣诞节关闭。买全天钓鱼票，另有只散步的门票；可租竿、买饵。
+mpa:
+  status: none
+  note: 不在海洋保护区内。码头两侧是公共海滩，夏季游泳区附近注意避开游泳的人。
+hazards:
+  - 冬季风大浪大、气温低，码头上很冷；大风天码头可能临时关闭，出发前看官网钓鱼报告。
+  - 夏季码头人多，抛竿注意后面的人；king 钓的锚线和其他人的线不要缠。
+tips:
+  - 码头有 blanket 执照，钓鱼票即包含执照；码头上也能买北卡执照。
+  - 官网每天更新钓鱼报告（水温、潮汐、在钓什么），出发前看一下。
+  - 留下的红鼓、斑点海鳟、条纹鲈、犬牙石首鱼要当天上报（Mandatory Harvest Reporting）。
+sources:
+  - title: NC Aquariums：Jennette's Pier（营业时间、钓鱼报告 2026-12-19）
+    url: https://www.ncaquariums.com/jennettes-pier
+  - title: NC Aquariums：Jennette's Pier 收费与执照（blanket 执照说明）
+    url: https://www.ncaquariums.com/fees-and-licensing
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8652226", name: "Jennettes Pier, Nags Head (ocean)", distance_km: 0.2 }

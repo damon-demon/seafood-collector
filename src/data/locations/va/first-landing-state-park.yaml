@@ -1,0 +1,73 @@
+state: va
+region: hampton-roads
+zone: chesapeake-bay
+name_zh: First Landing 州立公园（湾口海滩与 Lynnhaven）
+name_en: First Landing State Park
+kind: beach
+activities:
+  - shore
+  - boat
+coords:
+  lat: 36.9228
+  lng: -76.05
+summary: Virginia Beach 北端 Cape Henry 旁的州立公园，有 1.5 英里面向切萨皮克湾的沙滩。夏秋在湾滩钓斑点鱼、黄花、比目鱼、kingfish，秋季有红鼓和斑点海鳟；公园南边 64th Street 的 Narrows 下水坡道通 Broad Bay 和 Lynnhaven 河，可以划船或开小船钓鱼、捕蓝蟹。
+species:
+  - id: spot
+    activities:
+      - shore
+      - boat
+    note: 8–10 月最旺；每日 50 条、不限尺寸。
+  - id: atlantic-croaker
+    activities:
+      - shore
+      - boat
+    note: 夏季；每日 50 条、不限尺寸。
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: Lynnhaven Inlet 和湾滩的沙槽；6–12 月 ≥17.5 英寸（1–5 月 ≥16 英寸）、每日 4 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 夏季湾滩；不限尺寸和数量。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: 秋季小红鼓（puppy drum）进 Lynnhaven；只留 18–26 英寸、每日 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 秋冬在 Lynnhaven 河和 Broad Bay；≥14 英寸、每日 5 条（只 1 条可超过 24 英寸）。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 湾内秋季季节 10/4–12/31，只留 19–24 英寸、每日 1 条；用饵必须用圆钩。
+  - id: blue-crab
+    activities:
+      - shore
+      - boat
+    note: 夏秋用鸡脖子手线或折叠蟹笼；每人每日 1 蒲式耳，硬壳公蟹 ≥5 英寸。
+best_time: 6–10 月最热闹（斑点鱼、黄花、比目鱼、蓝蟹）；10–12 月 Lynnhaven 的斑点海鳟、红鼓和条纹鲈。周末停车场常满，早到。
+access: 公园地址 2500 Shore Drive, Virginia Beach。日间区域 7 点开到黄昏，收停车费；海滩走游客中心后的沙丘步道（有无障碍垫）。小船从公园南部 64th Street 延伸路的 Narrows 坡道下水。海滩可以带狗（绳长 ≤6 英尺）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Lynnhaven 河是 VDH 雨后有条件开放的贝类区，周边有大量私人牡蛎养殖租地，不要在这里随便采蛤、牡蛎。
+hazards:
+  - 湾口海滩没有救生员；Narrows 水流很急，不要在那里游泳。
+  - 湾口船只多，开小船出 Lynnhaven Inlet 注意大船航道和风浪。
+tips:
+  - 公园页面写钓鱼和捕蟹都要有效的弗吉尼亚海水钓鱼执照；按州法，只用手线、抄网或 2 个以内蟹笼捕自家吃的蓝蟹本身不需要执照，钓鱼则 16–64 岁都要执照。
+  - 公园在 Virginia Beach 的湾侧，按切萨皮克湾规定（条纹鲈 19–24 英寸），和大西洋一侧的 Virginia Beach 海滨不同。
+sources:
+  - title: Virginia DCR First Landing 州立公园（开放时间、钓鱼捕蟹、Narrows 坡道）
+    url: https://www.dcr.virginia.gov/state-parks/first-landing
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+  - title: VMRC 休闲捕蟹规定
+    url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+verified: 2026-12-19
+tide_station: { id: "8638923", name: Broad Bay Canal, distance_km: 2.6 }

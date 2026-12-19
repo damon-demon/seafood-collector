@@ -1,0 +1,198 @@
+name_zh: 红鲷
+name_en: Red Snapper
+scientific: Lutjanus campechanus
+aliases: [ 红笛鲷, 红鲷鱼, 美洲红笛鲷, 墨西哥湾红鲷, red snapper, American red snapper, Gulf red snapper, sow snapper（大母鱼）, chicken snapper（小鱼） ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 美国南部最有名的海鱼之一，肉白、细嫩微甜、蒜瓣肉，清蒸、红烧、炸都好；餐馆标"red snapper"的鱼常被别的鱼冒充，自己钓的才保证是真货。
+activities: [ boat, dive ]
+summary: 美东南和墨西哥湾礁石、沉船、人工鱼礁和石油平台下的明星底层鱼，个大好钓、颜色鲜红、肉质一流；但管理极严，大西洋一年只开几天，墨西哥湾各州各定季节，出海前一定要查当年日期。
+identification: |
+  全身粉红到鲜红色，腹部偏白；眼睛红色，吻部长、头部轮廓呈尖三角形；背鳍连续一条，前部硬棘、后部软条；臀鳍后端尖（不是圆的）；尾鳍后缘微凹。上颌有一对明显的犬齿。
+  小鱼（约 12 英寸以下）在背鳍软条部下方、侧线上有一个模糊的黑斑，长大后消失。常见 2–15 磅，最大可到约 40 英寸、50 磅；寿命可超过 50 年，大鱼多是母鱼（"sow snapper"）。
+lookalikes:
+  - name: 朱笛鲷 / 线鲷（Vermilion Snapper，"beeliner"）
+    scientific: Rhomboplites aurorubens
+    note: 个头小（多在 1–3 磅），身体更细长、嘴小、没有犬齿，侧面有几条断断续续的黄色细纹；限额和季节跟红鲷不同（大西洋联邦水域每人每日 5 条，见各州规定）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/395302668/medium.jpg
+      credit: (c) IHUNTA, some rights reserved (CC BY-NC), uploaded by IHUNTA
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/395302668
+  - name: 丝鲷（Silk Snapper）
+    scientific: Lutjanus vivanus
+    note: 很像红鲷，但眼睛是黄色的，尾鳍后缘有一条黑边；多在更深的水域（300 英尺以下）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/395302799/medium.jpg
+      credit: (c) IHUNTA, some rights reserved (CC BY-NC), uploaded by IHUNTA
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/395302799
+  - name: 黑鳍笛鲷（Blackfin Snapper）
+    scientific: Lutjanus buccanella
+    note: 胸鳍基部有一个明显的黑色逗号状斑，鳍色偏黄。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/27453171/medium.jpeg
+      credit: (c) Scott Jones, some rights reserved (CC BY-NC), uploaded by Scott Jones
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/27453171
+  - name: 美西"red snapper"（实际是朱石斑等平鲉）
+    species: vermilion-rockfish
+    note: 加州、美西北市场和餐馆说的"red snapper"多是红色的平鲉（rockfish），不是笛鲷科；只有美东南和墨西哥湾的才是真正的红鲷。
+habitat: |
+  大西洋从北卡到佛罗里达东岸（向南到巴西）和整个墨西哥湾，以墨西哥湾北部最多。
+  成鱼贴近海底有结构的地方：天然礁石、岩脊、沉船、人工鱼礁、石油和天然气平台，一般水深 30–620 英尺（约 10–190 m），南大西洋多在离岸十几到几十英里的大陆架上；幼鱼在较浅的沙泥底。夏季（5–10 月）产卵。州水域以外是联邦水域（大西洋一侧一般是离岸 3 海里以外，墨西哥湾各州的界限不同），大部分红鲷都在联邦水域。
+distribution:
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    船钓：在礁石、沉船或人工鱼礁正上方下锚或定位，用底钓钓组（carolina rig / 高低钩）挂整条或切块的饵：活的或冻的 cigar minnow、油鲱（menhaden）、鱿鱼、沙丁鱼；鱼群浮起来时也可以用较轻的钓组放流（free-line）。也会咬重铅头鱼（jig）。
+    潜水：鱼枪打，适合有经验的潜水员（多在 60–120 英尺水深），是否允许、带多少以联邦和本州规定为准。
+    规定要点：南大西洋联邦水域钓 snapper-grouper 类时必须用不锈钢以外、无偏角（non-offset）的圆钩（circle hook，北纬 28° 以北），带好脱钩器和随时可用的 descending device；墨西哥湾也要求带 descending device 或放气针（venting tool）。
+  gear: 中重型船钓竿、30–80 磅线（编织线加 60–100 磅氟碳前导）、4/0–8/0 圆钩、4–16 盎司铅坠视水深和潮流；descending device（下沉放流器，至少配 16 盎司重物、60 英尺绳）、脱钩器。
+  best_time: |
+    能留鱼的日子全看当年季节：南大西洋（北卡到佛州东岸）联邦季节极短——2025 年只开 2 天、2026 年联邦季节只有 10/9–10/11 三天，每人每日 1 条、不限尺寸；2026 年南卡、佐治亚、佛州另以联邦"实验捕捞许可"（EFP）开了 10/9–10/22 和 12/1–12/31 两段，要先登记、按州规定申报。
+    墨西哥湾：2020 年起由各州（得州、路易斯安那、密西西比、亚拉巴马、佛州）分别管理私人钓客的季节，州水域和联邦水域都按州定的日期；有联邦许可证的出租船另按联邦季节（一般 6 月 1 日开始）。联邦水域一般每人每日 2 条、最小 16 英寸全长。各州每年公布日期，以本州规定为准。
+    一天里平潮前后、水流适中的时候最好；风浪大时外海很危险。
+  tips: |
+    南大西洋大部分时间红鲷都不能留，钓到要尽快放回：从深水拉上来的鱼鱼鳔膨胀、胃从嘴里鼓出，要用 descending device 把鱼送回接近海底再放开，存活率高很多。鲨鱼抢鱼严重时换地方。
+    能留的日子里，各州、联邦水域、私人船和出租船的规定可能都不一样（例如南卡 EFP 要求每个想留鱼的人先领许可、出海前在 VESL app 申报、回港 24 小时内报渔获），出发前查本州页面。
+eating:
+  taste: 肉白、细嫩、带一点甜味，蒜瓣状、刺少；鱼皮带一层薄脂，煎香很好吃。
+  prep: 上船后放血、冰镇；刮鳞、去鳃和内脏后整条清蒸或红烧，大鱼去皮切片或切块。头和骨架熬汤很鲜。
+  recipes: [ 清蒸红鲷鱼, 红烧红鲷鱼, 豆瓣酱烧鱼, 椒盐鱼块, 鱼头豆腐汤, 美式黑椒烤鱼（blackened snapper）, 墨西哥 Veracruz 番茄烧鱼 ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘和鳃盖边缘锋利，犬齿会咬伤人，摘钩时用脱钩器或钳子。
+    - 汞含量属于中等，孕妇和儿童参考各州卫生部门和 FDA 的鱼类食用建议适量吃。
+    - 外海航程远，注意天气和海况，带救生衣、VHF 无线电；新手建议坐出租船（charter / headboat）。
+regulations:
+  nc:
+    status: restricted
+    status_note: 北卡州水域和南大西洋联邦水域平时禁止持有红鲷，只在 NOAA 每年公布的几天休闲季内可留；2026 年季节只有 10/9–10/11（FF-40-2026），已结束。2027 年季节日期未公布，等 NOAA 和 DMF 公告。佛罗里达、佐治亚、南卡的州试点许可（EFP）不适用于北卡。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 不限尺寸（季节内）。
+    bag_limit: 季节内每人每日 1 条。
+    seasons:
+      - open:
+          - from: 10-09
+            to: 10-11
+        note: 2026 年休闲季（FF-40-2026、NOAA 公告）；2027 年日期未公布。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器（≥16 盎司重物、≥60 英尺绳）和摘钩器。季节外钓到要用下沉放流器放回水底。
+    sources:
+      - title: NCDMF 公告 FF-40-2026（2026 年红鲷休闲季）
+        url: https://files.nc.gov/deq/documents/2026-09/FF-40-2026%20Snapper-Grouper%20Recreational_RED%20SNAPPER%20Season%20Announcement_Final.pdf?VersionId=sCAXOpkUBb8aEW0FT7mnXv0XKinqu5HV
+      - title: NOAA Fisheries：2026 年联邦红鲷休闲季公告
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-federal-recreational-red-snapper-season-and-issuance
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼：红鲷禁止持有，除非另有季节公告）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 联邦水域只在公布的季节可留；2026 年第二季 12/1–12/31（州试验许可 EFP），每人每日 1 条、≥20 英寸，必须有免费红鲷试验许可并用 VESL 申报和报告。2027 年季节未公布。
+    license: 要南卡海水休闲钓鱼执照（16 岁以下免执照）加免费的红鲷试验许可（red snapper experimental permit，在 GoOutdoorsSC 申请，16 岁以下也要）；出租船按船方的 EFP 许可，由船方替乘客申报。
+    min_size: 总长 20 英寸（约 51 cm）——2026 年南卡 EFP 季和州水域都是这个尺寸。
+    bag_limit: 2026 年 EFP 季每人每日 1 条，不限每船数量；州水域（3 海里内）法律上是每人每日 2 条。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 10-09
+            to: 10-22
+          - from: 12-01
+            to: 12-31
+        note: 2026 年南卡 EFP 季：10/9–10/22（14 天）和 12/1–12/31（因 10 月天气只出海了几天而增加）。每年由 NOAA 和 SCDNR 公布，2027 年的季节等公告。州水域法律上没有关闭季（每人 2 条、≥20 英寸），但红鲷几乎都在离岸 3 海里以外的联邦水域。
+    methods: 钩钓或鱼枪。每趟出海前最多提前 5 天在 VESL App 申报，回港后 24 小时内报告（按 COMPLETE）；释放有气压伤（鼓眼、胃翻出）的红鲷必须用减压下沉器。出发和回港都必须在南卡。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+      - SCDNR 执法人员会在 EFP 期间登船检查，每趟出海都可能被查。
+    sources:
+      - title: SCDNR：2026 南卡休闲红鲷季
+        url: https://dnr.sc.gov/redsnapper/
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: NOAA Fisheries：2026 南大西洋休闲红鲷季和州试验许可（FB26-052）
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-federal-recreational-red-snapper-season-and-issuance
+    verified: 2026-12-19
+  ga:
+    status: restricted
+    status_note: 联邦水域只在公布的季节可留；2026 年第二季 12/1–12/31（州试验许可 EFP），每人每日 1 条、不限尺寸，私人船要用 VESL 申报和报告。2027 年季节未公布。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；参加 EFP 季的私人船钓手还要在 VESL App 申报，出租船和 headboat 要有相应许可。2027-01-01 起在佐治亚上岸红鲷（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 2026 年 EFP 季不限尺寸；州水域（0–3 海里）总长 20 英寸。
+    bag_limit: EFP 季每人每日 1 条，出租船船长和船员不能留；州水域每人每日 2 条（全年）。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 10-09
+            to: 10-22
+          - from: 12-01
+            to: 12-31
+        note: 2026 年佐治亚 EFP 季：10 月的 14 天季（因天气只出海了几天）和 12/1 凌晨 0:01 至 12/31 晚 11:59 的第二季。每年由 NOAA 和 CRD 公布，2027 年等公告。州水域法律上全年开放（每人 2 条、≥20 英寸），但红鲷几乎都在联邦水域。
+    methods: 私人船每位想留红鲷的钓手出海前都要在 VESL App 申报、拿到行程授权码（执法检查时要出示），回港后 24 小时内报告；出发和回港都必须在佐治亚。
+    other:
+      - 在联邦水域钓礁鱼（snapper-grouper 类）必须带随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），按 SAFMC 规定用去钩器和非不锈钢、不偏的圆钩（天然饵）。
+      - EFP 问题：GeorgiaRedSnapper.com、844-SNAP HELP、redsnapper@dnr.ga.gov。
+    sources:
+      - title: 佐治亚 CRD 公告：Georgia Secures 2nd Recreational Snapper Season
+        url: https://coastalgadnr.org/georgia-secures-2nd-recreational-red-snapper-season
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: NOAA Fisheries：2026 南大西洋休闲红鲷季和州试验许可（FB26-052）
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-federal-recreational-red-snapper-season-and-issuance
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: |
+      墨西哥湾（佛州管理）：2026 年季节分好几段（夏季 5/22–7/31 每天；秋季 9/1–10/4、10/9–22 每天，之后若干周末；12/1–12/31 每天，延长到 2027-01-04），2026-12-19 当天开放。这个季节适用于在佛州墨西哥湾州水域和联邦水域钓鱼的私人船，以及没有联邦礁鱼许可、只在州水域作业的出租船；持联邦许可的出租船按联邦季节。2027 年季节待 FWC 公布。
+      大西洋：佛州在联邦"实验捕捞许可"（EFP）下自管季节，2026 年开 10/9–10/22 和 12/1–12/31（州和联邦水域），2026-12-19 当天开放。对所有人开放，但 16 岁及以上的钓客每次出海前都要在 FWC Atlantic Red Snapper Reporting System 网上申报（付费出租船的乘客不用），钓鱼时随身带 EFP 文件副本；出租船要登记免费的 Atlantic For-Hire Reef Fish Registry。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓红鲷，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续。
+    min_size: 墨西哥湾全长 16 英寸；大西洋无最小尺寸。
+    bag_limit: 墨西哥湾每人每日 2 条（计入州水域每人 10 条笛鲷合计），出租船船长和船员不能留；大西洋 EFP 季节每人每日 1 条，出租船船长和船员不能留，申报了红鲷行程的人还要遵守每人 10 条 snapper-grouper 合计。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 12-01
+            to: 12-31
+          - from: 01-01
+            to: 01-04
+        note: 当前这一段：2026-12-01 到 2027-01-04 每天开放（FWC 宣布延长）。2026 年此前还开过 5/22–7/31、9/1–10/4、10/9–10/22 及 10 月下旬到 11 月的若干周末和感恩节周末。2027 年夏季季节日期待公布。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 12-01
+            to: 12-31
+        note: 2026 年 EFP 季节 10/9–10/22、12/1–12/31（这里填当前一段），出海前必须网上申报；季节外不能留，钓到要用 descending device 放回。2027 年是否继续待公布。礁岛群墨西哥湾一侧按墨西哥湾规定。
+    methods: 钓竿/手线和鱼枪（按佛州鱼枪限制）。大西洋 EFP 季节：用天然饵时只能用单钩钓组，北纬 28° 以北用非不锈钢、无偏角圆钩，以南用非不锈钢钩。
+    other:
+      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩。
+    sources:
+      - title: FWC Snappers（2026 红鲷季节、墨西哥湾与大西洋规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+      - title: FWC Atlantic Recreational Red Snapper State Management Season（EFP 季节、申报要求）
+        url: https://myfwc.com/fishing/saltwater/recreational/atlantic-red-snapper/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC State Reef Fish Survey
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/477289574/medium.jpg
+  credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/477289574

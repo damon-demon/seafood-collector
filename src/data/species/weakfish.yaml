@@ -14,13 +14,8 @@ identification: |
   英文名 weakfish 来自它的嘴很软、容易被鱼钩撕破，不是指力气小。
 lookalikes:
   - name: 斑点海鳟（Spotted Seatrout）
-    scientific: Cynoscion nebulosus
     note: 同属近亲，背部、背鳍和尾鳍上是清楚的圆形大黑斑，不是细碎的斜纹小点；主要在美东南和墨西哥湾，中大西洋偶见，规定通常不同。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/743848224/medium.jpg
-      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/743848224
+    species: spotted-seatrout
   - name: 银海鳟（Silver Seatrout）
     scientific: Cynoscion nothus
     note: 体色更银白、几乎没有斑点，个头小，多在较深的外海；美东南和墨西哥湾常见。
@@ -39,6 +34,12 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
 how_to:
   methods: 船上漂流或下锚，用 bucktail（鹿毛钩）或 jig 头配软胶鱼、鱿鱼条，贴底慢慢抽动；也可用活虾、沙蚕、鱿鱼条、新鲜油鲱块底钓。岸上在桥墩、码头灯光下、潮流交汇处抛小 jig 或软饵，夜间灯下效果好。
   gear: 6.5–7 英尺中轻型竿、10–15 磅线配 15–20 磅氟碳前导线，1/2–1 盎司 bucktail 或 jig 头配 3–4 英寸软胶鱼；必须带抄网——嘴软，硬拽出水容易脱钩。
@@ -115,6 +116,79 @@ regulations:
     sources:
       - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    verified: 2026-12-19
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 13 英寸（约 33 cm）全长。
+    bag_limit: 每人每日 1 条。
+    other:
+      - 资源量低，ASMFC 全海岸只准留 1 条；5–6 月特拉华湾里有产卵大鱼。
+      - 2026 年休闲刺网在 5–6 月多个指定时段必须撤出特拉华湾和大西洋，以减少犬牙石首鱼死亡（只影响持休闲刺网许可的人）。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（休闲刺网关闭时段）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放，但每人每日只能留 1 条（资源量低）。当地常叫 sea trout 或 gray trout，和斑点海鳟（speckled trout）不是同一种。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥13 英寸（约 33 cm）。
+    bag_limit: 每人每日 1 条。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 当地叫 grey trout（灰鳟）；种群低，只准留 1 条。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: ≥12 英寸（约 30 cm）全长。
+    bag_limit: 每人每日 1 条。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Grey Trout / Weakfish）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-380 Pertaining to Grey Trout (Weakfish)
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter380/
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 北卡叫 gray trout。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥12 英寸全长（约 30 cm）。
+    bag_limit: 每人每日 1 条。
+    other:
+      - 留下的犬牙石首鱼要当天上报（Mandatory Harvest Reporting）。
+      - 和斑点海鳟（speckled trout）常一起上钩，尺寸和限额不同，留之前分清楚。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-10-2024（犬牙石首鱼休闲限额）
+        url: https://files.nc.gov/deq/documents/2023-12/FF-10-2024_Rec_Weakfish-Final.pdf?VersionId=bbwNrh4046rWw29Z_XIOehZOz_djH4st
+      - title: NCDMF 休闲渔获强制上报
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/science-and-statistics/mandatory-harvest-reporting
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 12 英寸（约 30 cm）。
+    bag_limit: 每人每日 1 条。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 13 英寸（约 33 cm）。
+    bag_limit: 每人每日 1 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/770050824/medium.jpg

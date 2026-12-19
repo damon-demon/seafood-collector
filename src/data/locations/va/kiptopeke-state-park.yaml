@@ -1,0 +1,88 @@
+state: va
+region: eastern-shore-bayside
+zone: chesapeake-bay
+name_zh: Kiptopeke 州立公园钓鱼码头与混凝土沉船
+name_en: Kiptopeke State Park Fishing Pier & Concrete Ships
+kind: pier
+activities:
+  - shore
+  - boat
+coords:
+  lat: 37.1653
+  lng: -75.988
+summary: 东岸南端、CBBT 北口以北 3 英里的州立公园，有一座带灯的大钓鱼码头（不需要个人执照）和外面一排二战时期的混凝土船防波堤。码头夏季钓斑点鱼、黄花、比目鱼、kingfish，夜里灯下有斑点海鳟和小红鼓；混凝土船边坐船钓黑鲷、羊头鲷、黑鼓、军曹鱼。南滩可以冲浪钓和捕蟹。
+species:
+  - id: spot
+    activities:
+      - shore
+      - boat
+    note: 夏秋码头上最常见；每日 50 条、不限尺寸。
+  - id: atlantic-croaker
+    activities:
+      - shore
+      - boat
+    note: 5–9 月；每日 50 条、不限尺寸。
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 码头桩边和混凝土船附近；6–12 月 ≥17.5 英寸、每日 4 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 夏季沙底；不限尺寸和数量。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 秋季夜里灯下；≥14 英寸、每日 5 条（只 1 条可超过 24 英寸）。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: 秋季小红鼓；只留 18–26 英寸、每日 3 条。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏秋；不限尺寸、每日 5 条。
+  - id: tautog
+    activities:
+      - boat
+    note: 春秋在混凝土船边；≥16 英寸、每日 4 条，5/16–6/30 关闭。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 夏季贴着混凝土船；每人 4 条、不限尺寸。
+  - id: black-drum
+    activities:
+      - boat
+    note: 5–6 月湾口浅滩的大黑鼓；≥16 英寸、每日 1 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 6/15–9/20 在湾口看鱼抛投；≥43 英寸、每人 1 条、每船 2 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 南滩可以捕蟹（北边游泳海滩禁止）；每人每日 1 蒲式耳，硬壳公蟹 ≥5 英寸。
+best_time: 码头 4/1–12/31 开放（全天 24 小时），6–10 月最好；秋季夜钓斑点海鳟。1–3 月码头不开。
+access: 从 CBBT 北口沿 US-13 往北约 3 英里，左转 Route 704 进公园（3540 Kiptopeke Dr, Cape Charles）。码头按人收日费（13 岁以上、6–12 岁两档，5 岁以下免费）；公园 6 点到 22 点开放，码头 4–12 月 24 小时开。有下水坡道（低潮水深 4.5 英尺）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。北边游泳海滩禁止钓鱼、捕蟹和下船。
+hazards:
+  - 混凝土船是防波堤，船体破损、周围水下有碎块，小船别贴太近。
+  - 码头夜钓必须一直在钓，不准在码头或车里睡觉，码头和停车场禁止生火做饭。
+tips:
+  - 在码头上钓鱼不需要个人海水执照（16 岁以上要做 FIP 登记）；在南滩岸钓要有弗吉尼亚或马里兰海水执照并做 FIP 登记。
+  - 往北约 7 英里的 Cape Charles 镇有公共码头和港口坡道，也是湾口钓军曹鱼、红鼓的出发地（镇政府网站本站无法访问，码头规定未能核实）。
+sources:
+  - title: Virginia DCR Kiptopeke 州立公园（码头开放时间、执照、南滩、下水坡道）
+    url: https://www.dcr.virginia.gov/state-parks/kiptopeke
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+  - title: VMRC 休闲捕蟹规定
+    url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+verified: 2026-12-19
+tide_station: { id: "8632200", name: Kiptopeke Beach, distance_km: 0 }

@@ -1,0 +1,42 @@
+state: md
+region: coastal
+zone: atlantic-coastal
+name_zh: Ocean City Northside Park 码头（免执照钓鱼区）
+name_en: Northside Park Pier, Ocean City (125th Street)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 38.4312
+  lng: -75.0625
+summary: Ocean City 北段 125 街湾侧的市营公园，码头伸进 Assawoman 湾，是 DNR 指定的免执照钓鱼区，只要免费登记就能钓。水浅浪小，适合带孩子钓 fluke、spot 和 croaker，在后湾捕蓝蟹不要执照。
+species:
+  - id: summer-flounder
+    activities: [ shore ]
+    note: 5–9 月；6/1 起 ≥17½ 英寸、4 条，小的多，量准再留。
+  - id: spot
+    activities: [ shore ]
+    note: 夏秋，沙蚕或鲜虾；每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季；≥9 英寸、25 条。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 沿海湾 4/1–12/31，不要执照。硬壳 ≥5 英寸，成熟母蟹也可以留（抱卵的不行）；每人 1 蒲式耳。
+best_time: 5–10 月。
+access: 在 Ocean City 北段 125 街，Coastal Highway 往湾的一侧（西侧）进公园。停车和开放时间以现场告示为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夏季午后雷暴，码头上没有遮挡。
+tips:
+  - 免执照只限码头和公园范围，仍然要在 MD Outdoors 网站免费办 Maryland Saltwater Angler Registration。
+  - 沿海湾的蓝蟹规定和切萨皮克湾不同：不要执照，没有星期三禁捕，成熟母蟹可以留。
+sources:
+  - title: 马里兰免执照钓鱼区（Ocean City Northside Park 125 街码头）
+    url: https://www.eregulations.com/maryland/fishing/license-free-fishing-areas
+  - title: 马里兰蓝蟹规定：大西洋沿海湾
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-atlantic
+verified: 2026-12-19
+tide_station: { id: "8559957", name: Little Assawoman Bay, distance_km: 2.7 }

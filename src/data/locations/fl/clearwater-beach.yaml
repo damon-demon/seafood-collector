@@ -1,0 +1,113 @@
+state: fl
+region: southwest-gulf
+zone: tampa-bay
+name_zh: Clearwater 海滩与市政码头
+name_en: Clearwater Beach & Clearwater Municipal Marina
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 27.97682
+  lng: -82.82633
+summary: 坦帕湾北边的度假海滩。Clearwater Municipal Marina（25 Causeway Blvd）是派对船码头，Double Eagle 从 1967 年起在这里跑半日、全日底钓，船票含执照，适合第一次出海；旁边海滩上的 Pier 60 是传统钓鱼码头，海港一侧有海堤可以岸钓。
+species:
+  - id: mangrove-snapper
+    activities:
+      - boat
+      - shore
+    note: 派对船最常见的鱼之一；州水域 ≥10 英寸 TL、每人 5 条（联邦水域 12 英寸、10 条），计入 10 条笛鲷合计。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 墨西哥湾 ≥10 英寸 TL。半日船上常见。
+  - id: hogfish
+    activities:
+      - boat
+    note: 墨西哥湾 ≥14 英寸 FL、每人 5 条，全年开放。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 船家写"偶尔"。墨西哥湾 ≥20 英寸 TL、每人 2 条，全年开放；石斑合计每人 4 条。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 2026 季（9/1–9/30）已结束，墨西哥湾 2027-09-01 前禁留，钓到要放生（用 descending device）。
+  - id: spanish-mackerel
+    activities:
+      - shore
+      - boat
+    note: 春秋水温合适时成群过境。≥12 英寸 FL、每人 15 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春在码头桩、海堤边用活虾、招潮蟹钓。≥12 英寸 TL、每人 8 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 坦帕湾区 18–27 英寸、每人 1 条，船上合计 2 条。
+  - id: snook
+    activities:
+      - shore
+    note: 坦帕湾区只在 3/1–4/30、9/1–11/30 可留，28–33 英寸、每日 1 条，另需 snook permit；12–2 月禁留。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 海滩冲浪区，用沙蟹（sand flea）。≥11 英寸 FL、每人 6 条。
+best_time: 派对船全年出航（12 月目前只在周四到周日）；春季（3–5 月）和秋季（9–11 月）岸边鱼最多，冬季羊头鲷最好。
+access: 派对船在 Clearwater Municipal Marina（25 Causeway Blvd, Clearwater, FL 33767），过 Memorial Causeway 就到海滩入口；码头停车在自助缴费机付费，船家提醒码头施工期间 11 点、17 点前后堵车，要提前到。Pier 60 在海滩中段，码头往南走几分钟。
+mpa:
+  status: none
+  note: 码头和近岸不在海洋保护区。派对船去的近海人工礁、硬底按普通州/联邦规定。
+hazards:
+  - 夏季午后常有雷阵雨，看到闪电就离开码头和海滩。
+  - 海滩人多的时候注意抛竿范围，别钓到游泳的人和鸟；钩到鹈鹕要轻轻收线、剪钩放走。
+tips:
+  - Pier 60 在 2024 年飓风后的开放状态和是否含钓鱼许可，本次未能从 City of Clearwater 官网核实（网站拒绝访问），去之前先查 myclearwater.com 或打电话。
+  - 自己出海钓底鱼（reef fish）的 16 岁以上人员需在执照上加免费的 State Reef Fish Survey 标记；墨西哥湾钓底鱼要用非不锈钢圆钩，船上带脱钩器和 descending device。
+  - 岸钓 16 岁以上需佛州海钓执照；佛州居民从岸上钓可办免费 shoreline license。
+operators:
+  - name: Double Eagle Deep Sea Fishing
+    url: https://www.doubleeagledeepseafishing.com/
+    phone: "727-446-1653"
+    landing: Clearwater Municipal Marina，25 Causeway Blvd, Clearwater, FL 33767
+    boats:
+      - Double Eagle II
+      - Double Eagle III
+    trips:
+      - type: half-day
+        name: Half Day（Double Eagle III）
+        depart: "08:00、13:00"
+        duration: 约 4 小时
+        targets:
+          - mangrove-snapper
+          - black-sea-bass
+        season: 全年；目前只在周四到周日出航
+        note: 上午 8–12 点、下午 13–17 点两班，离岸最远约 10 英里。船票含执照和饵，钓竿另租。
+      - type: full-day
+        name: All Day（Double Eagle II）
+        depart: "09:00"
+        duration: 约 8 小时
+        targets:
+          - mangrove-snapper
+          - hogfish
+          - red-grouper
+          - black-sea-bass
+        season: 全年；目前只在周四到周日出航
+        note: 9–17 点，离岸最远约 25 英里，鱼更大、种类更多；gag 石斑 2027-09-01 前禁留。
+    note: 1967 年起家族经营。不需要自备钓鱼执照。船家说出航时间偶尔会变，最多提前 2 周订，现场订位保留到开船前 30 分钟。也有包船。不写价格。
+sources:
+  - title: Double Eagle Deep Sea Fishing 首页（码头位置、航次、2026 年施工交通提示）
+    url: https://www.doubleeagledeepseafishing.com/
+  - title: Double Eagle 船票与时刻
+    url: https://www.doubleeagledeepseafishing.com/rates-reservations?view=application&fileid=8
+  - title: Double Eagle 联系方式
+    url: https://www.doubleeagledeepseafishing.com/contact-us?view=application&fileid=16
+  - title: FWC Snappers 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Snook 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+verified: 2026-12-19
+tide_station: { id: "8726724", name: Clearwater Beach, distance_km: 0.6 }

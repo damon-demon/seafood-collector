@@ -1,0 +1,100 @@
+name_zh: 灰笛鲷
+name_en: Gray Snapper (Mangrove Snapper)
+scientific: Lutjanus griseus
+aliases: [ 红树林笛鲷, 灰鲷, 红树林鲷, mangrove snapper, gray snapper, grey snapper, mango, black snapper ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 肉白、细嫩、蒜瓣状、微甜，整条炸或清蒸都好吃；近岸的个头小（多在 1–2 磅），外海礁石上的大得多。
+activities: [ shore, boat, dive ]
+summary: 佛州最"接地气"的笛鲷：小鱼在红树林根、码头、桥墩、海堤下成群，大鱼在外海礁石和沉船上；很精、很会躲钩，用细前导挂活虾最好钓。
+identification: |
+  身体灰绿色到灰褐色，常带一点铜红色调，侧面鳞片上有一排排橘红色或褐色小点；小鱼从吻部经过眼睛到额头有一条深色斜带。背鳍连续一条、边缘发黑，尾鳍后缘微凹。
+  上颌前端有一对明显的犬齿（"獠牙"）。身上没有黑斑（这点和很多其他笛鲷不同）。
+  近岸常见 10–14 英寸，外海可到 10 磅以上，最大约 2 英尺多。
+lookalikes:
+  - name: 羊鲷（Mutton Snapper）
+    scientific: Lutjanus analis
+    note: 背鳍软条部下方侧线上有一个黑色小斑，臀鳍后端尖，脸颊上有蓝色细纹，体色偏橄榄绿带红；个头更大，限额和尺寸可能不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/253644892/medium.jpeg
+      credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/253644892
+  - name: 巷鲷（Lane Snapper）
+    scientific: Lutjanus synagris
+    note: 粉红色身体上有几条黄色纵纹，侧线上有一个大黑斑；个头小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11926604/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/11926604
+  - name: 古巴鲷（Cubera Snapper）
+    scientific: Lutjanus cyanopterus
+    note: 很像大号的灰笛鲷，可以超过 100 磅；最可靠的区别是口腔顶部的齿带形状（灰笛鲷的齿带像锚，后面有一条向后延伸的柄；古巴鲷没有）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/87730916/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/87730916
+  - name: 红鲷（Red Snapper）
+    species: red-snapper
+    note: 全身鲜红、眼睛红，外海礁石上和灰笛鲷混在一起；季节管理比灰笛鲷严得多。
+habitat: |
+  大西洋西部从新英格兰（夏季只有幼鱼）到巴西，佛州、墨西哥湾和加勒比最多。
+  幼鱼和亚成鱼在红树林、海草床、河口、潮沟、码头、桥墩、海堤和港口里；长大后移到近岸和外海的礁石、沉船、人工鱼礁和岩脊，一般 30–200 英尺深。夏季（大约 6–9 月）在外海成群产卵，多在满月前后。
+distribution:
+  nc: [ crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    岸钓、码头和桥钓：用 knocker rig（小铅坠直接压在钩上）或不加铅的放流钓组，挂活虾、小块鲜鱼或活的小鱼，贴着桥墩、红树林根、海堤放下去；鱼很精，前导要细。
+    船钓：在外海礁石和沉船上下锚，撒诱饵（chum）把鱼引上来，用轻铅或放流钓组挂沙丁鱼块、活虾、小活鱼；夏季夜钓很好。
+    潜水：鱼枪打礁石和桥墩下的大鱼（按当地规定）。
+  gear: 近岸用 7 英尺轻到中型纺车竿、10–20 磅线配 15–20 磅氟碳前导、1/0–2/0 钩；外海用 20–30 磅线、20–40 磅前导。
+  best_time: 全年都能钓，夏季最旺（产卵季外海和近岸都多）；清晨、黄昏和夜里更好；潮水流动时比平潮好。
+  tips: 灰笛鲷警惕性高，看得见粗线和大钩；水清时把前导换细、钩换小。中鱼后它会立刻往桥墩、礁石里钻，起手要快。
+eating:
+  taste: 白肉、细嫩、微甜，刺少。
+  prep: 刮鳞去内脏整条炸或清蒸；大鱼切鱼排。
+  recipes: [ 整条炸灰笛鲷, 姜葱蒸鱼, 椒盐鱼块, 香煎带皮鱼排, 鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 上颌有一对尖锐的犬齿，背鳍硬棘也扎手，摘钩用钳子。
+    - 在加勒比和佛州南部礁区，大型礁鱼偶有雪卡毒报道；不吃内脏、肝和鱼卵。
+regulations:
+  nc:
+    status: open
+    status_note: 北卡公告里叫 gray snapper。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥12 英寸全长（约 30 cm）。
+    bag_limit: 算在"10 条鲷鱼合计"里（gray、yellowtail、cubera、mutton、lane 等），每人每日合计 10 条。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器和摘钩器。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放。州水域和联邦水域的尺寸、限额不同（联邦更宽：12 英寸、每人 10 条），在哪片水域钓、上岸前就按哪边的规定。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸钓居民可用免费的 Shoreline License。灰笛鲷本身不在 SRFS 名单里，但同船钓黄尾笛鲷、石斑等名单物种时要登记 State Reef Fish Angler。
+    min_size: 州水域全长 10 英寸；联邦水域全长 12 英寸。
+    bag_limit: 州水域每人每日 5 条，联邦水域每人每日 10 条；都计入每人每日 10 条笛鲷合计（红鲷和 vermilion 另算）。
+    methods: 钓竿、手线和鱼枪（按佛州鱼枪限制，公共码头和可钓鱼的桥 100 码内不能用）。
+    other:
+      - 礁鱼装备规定：脱钩器；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩；船上要带 descending device 或放气针（墨西哥湾、大西洋联邦规定）。
+      - Biscayne 国家公园对灰笛鲷有更严的尺寸和限额规定。
+    sources:
+      - title: FWC Snappers（墨西哥湾与大西洋规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC Recreational Saltwater Fishing Licenses & Permits
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/413518733/medium.jpg
+  credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/413518733

@@ -1,0 +1,122 @@
+name_zh: 锯盖鱼
+name_en: Common Snook
+scientific: Centropomus undecimalis
+aliases: [ 锯鲈, 普通锯盖鱼, 斯努克, snook, common snook, linesider, robalo, róbalo ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 肉白、细嫩、片状，味道清淡偏甜，是佛州钓客心目中最好吃的近岸鱼之一；但鱼皮有一股"肥皂味"，一定要去皮再做。佛州禁止买卖，只能自己钓。
+activities: [ shore, boat ]
+summary: 佛罗里达南半部红树林、河口、海口和桥墩下的头号路亚目标，黑色侧线一眼就认得出；夜里在码头灯下、退潮的海口和夏天的海滩浅槽里最容易碰到。管理很严，季节、尺寸都分区，还要另买 snook 附加许可。
+identification: |
+  身体长、略侧扁，银白到金黄色，背部偏橄榄绿或黄褐；最大的特征是一条粗黑的侧线从鳃盖一直延伸到尾鳍末端。额头斜、吻部尖，下颌明显比上颌长（"地包天"）。
+  背鳍分前后两个，前一个是硬棘、两个之间几乎分开；腹鳍、臀鳍常带黄色。前鳃盖边缘有一排细锯齿，鳃盖后缘非常锋利（英文 linesider、中文"锯盖"都来自这些特征）。
+  常见 2–10 磅，大鱼可超过 4 英尺、40 磅以上；母鱼一般比公鱼大（锯盖鱼会"先雄后雌"转性）。
+  佛州还有几种体形小得多的近亲：肥锯盖鱼（fat snook）、剑棘锯盖鱼（swordspine snook）、大海鲢锯盖鱼（tarpon snook），多在南佛州的淡水和半咸水里。
+lookalikes:
+  - name: 大海鲢锯盖鱼（Tarpon Snook）
+    scientific: Centropomus pectinatus
+    note: 同属小个子近亲，身体更侧扁、背部更高，嘴更上翘，像缩小版的大海鲢；臀鳍的软条更多。多在南佛州的河口和运河里，很少超过 1 英尺。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/44974647/medium.jpg
+      credit: (c) Magnus, some rights reserved (CC BY-NC), uploaded by Magnus
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/44974647
+  - name: 肥锯盖鱼（Fat Snook）
+    scientific: Centropomus parallelus
+    note: 身体更短更胖，侧线颜色较淡，个头一般不到 1.5 英尺；多在红树林河道和淡水里。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/12116462/medium.jpg
+      credit: (c) Robertson Ross, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/12116462
+  - name: 大海鲢（Tarpon）
+    species: tarpon
+    note: 一样在海口和桥下、一样爱跳，但鳞片又大又亮、没有黑色侧线，背鳍最后一根鳍条拉成长丝；个头大得多。
+habitat: |
+  大西洋西部的热带、亚热带沿岸，从佛州南半部到巴西，墨西哥湾西部的得州南部也有少量。
+  对水温敏感：水温低于约 15°C（60°F）就很少进食，寒潮时可能大批冻死，所以在佛州主要集中在大西洋一侧 Cape Canaveral 附近以南、墨西哥湾一侧 Cedar Key 附近以南。
+  喜欢有结构、有水流的地方：红树林根、码头和桥墩、海堤、海口和堤坝的乱石、河口和淡水运河；夏季产卵期（大约 5–9 月）大批游到海口和海滩浅槽附近，秋冬天冷时退回河道、运河和温排水口等较暖的水里。
+distribution:
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend ]
+how_to:
+  methods: |
+    活饵：用活的小鱼（白饵 whitebait、pilchard、pinfish、mullet）或活虾，挂在 1/0–4/0 圆钩上放流（free-line）到红树林边、桥墩阴影边或海口的水流里。
+    路亚：清晨、黄昏、夜里在码头灯光下、桥墩下用米诺硬饵（jerkbait）、软虫配铅头钩、bucktail 鹿毛钩、水面系拖饵，顺着水流慢慢收；夏天在海滩浅槽里看鱼抛投。
+    夜钓：码头和桥的灯光下聚着小鱼和虾，锯盖鱼在明暗交界处埋伏，是最经典的钓法。
+  gear: 7–7.5 英尺中重型纺车竿、15–30 磅编织线，前导用 30–50 磅氟碳线（嘴里像砂纸、鳃盖锋利，容易磨断细线）；码头和桥上要大抄网或长柄捞网，别直接把大鱼提上来。
+  best_time: |
+    水温回暖的春天（3–5 月）和产卵季前后最活跃；夏天海口和海滩最多，秋季（9–11 月）鱼开始回到河道和红树林时也很好。
+    退潮初期海口和桥下水流最急时最容易咬口；夜里比白天好。冷锋过后几天往往不开口。
+    能不能留鱼要看所在区域的开放季节（佛州各管理区不同），休渔期内只能钓放。
+  tips: |
+    锯盖鱼会往桥墩、红树林根里钻，中鱼后马上把鱼头拉离结构。抓鱼时托住腹部、捏住下唇，别把手伸进鳃盖；大鱼尽量在水里解钩，水平托着身体拍照，不要只捏嘴把鱼竖着吊起来。
+    寒潮里冻得发呆的锯盖鱼不要去打扰，更不能捞；放生时把鱼头对着水流，等它自己游走。
+eating:
+  taste: 白肉、细嫩、片状，味道干净偏甜，没有腥味。
+  prep: 一定要去皮（鱼皮有肥皂味），切下两侧鱼排，再把鱼排贴着皮片掉；侧线附近深色的血合肉去掉味道更干净。
+  recipes: [ 香煎锯盖鱼排, 姜葱蒸鱼片, 椒盐炸鱼块, 美式黑椒烤鱼（blackened snook）, 柠檬黄油烤鱼 ]
+safety:
+  level: low
+  notes:
+    - 鳃盖后缘像刀片一样锋利，前鳃盖还有锯齿，摘钩、抓鱼时别把手指伸进鳃盖下面。
+    - 汞含量属于中等，孕妇和儿童参考各州卫生部门和 FDA 的鱼类食用建议适量吃。
+regulations:
+  fl:
+    status: restricted
+    status_note: 按 FWC 的 snook 管理区分季节和尺寸，每年两段开放期；规定适用于内陆、州水域和相邻联邦水域。2026-12-19 当天全州都在禁捕期（大西洋一侧 12/15 起禁、墨西哥湾一侧 12/1 起禁），只能钓放。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47），需要执照的人还要另买 Snook Permit（$10/年）。65 岁以上佛州居民、坐持证出租船的乘客等免执照；岸上或涉水钓的居民可用免费的 Shoreline License。FWC 提醒：买 permit 前先查所在区是否开放，买了不退。
+    min_size: 只能留区间内的鱼（全长，嘴闭合、尾鳍捏拢量）：墨西哥湾一侧和礁岛群 28–33 英寸；大西洋一侧（东北区、印第安河潟湖区、东南区）28–32 英寸。
+    bag_limit: 每人每日 1 条；出租船的船长和船员不能留。
+    seasons:
+      - zones:
+          - panhandle
+          - big-bend
+          - tampa-bay
+          - sarasota-bay
+        open:
+          - from: 03-01
+            to: 04-30
+          - from: 09-01
+            to: 11-30
+        note: 12/1–2 月底、5/1–8/31 禁捕（FWC 狭长地带、Big Bend、坦帕湾、萨拉索塔湾区）。
+      - zones:
+          - charlotte-harbor
+          - southwest
+          - keys
+        open:
+          - from: 03-01
+            to: 04-30
+          - from: 10-01
+            to: 11-30
+        note: 12/1–2 月底、5/1–9/30 禁捕（FWC 夏洛特港区和西南区；西南区包括整个礁岛群和 Everglades 国家公园）。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+        open:
+          - from: 02-01
+            to: 05-31
+          - from: 09-01
+            to: 12-14
+        note: 12/15–1/31、6/1–8/31 禁捕（FWC 东北区、印第安河潟湖区、东南区）；Biscayne 国家公园另有更严的规定。
+    methods: 只能用钩钓（hook and line）；禁止用鱼枪、鱼叉、弓箭等任何刺穿方式（spearing），也不能用网。
+    other:
+      - 上岸前必须保持整条（不能在船上切片、去头）。
+      - 禁止商业捕捞和买卖锯盖鱼。
+      - 禁捕期内钓到要马上放回；寒潮时冻僵的鱼不能捞。
+    sources:
+      - title: FWC Snook（9 个管理区季节、尺寸、限额与其他规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/snook/
+      - title: F.A.C. 68B-21 Snook（规章全文）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-21
+      - title: FWC Spearing（禁止用鱼枪的物种）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+      - title: FWC Recreational Saltwater Fishing Licenses & Permits
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/101681567/medium.jpg
+  credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/101681567

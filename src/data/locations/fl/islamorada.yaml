@@ -1,0 +1,125 @@
+state: fl
+region: keys
+zone: keys
+name_zh: Islamorada（Bud N' Mary's 码头）
+name_en: Islamorada – Bud N' Mary's Marina
+kind: harbor
+activities:
+  - boat
+  - dive
+coords:
+  lat: 24.89764
+  lng: -80.6577
+summary: 自称"世界钓鱼之都"的中礁岛小镇。老牌的 Bud N' Mary's 码头在大西洋一侧，派对船 Miss Islamorada 每天出海到 3.5 英里外的礁线钓黄尾笛鲷、mutton、灰笛鲷、灰鳞鲀和石斑；码头还有很多私人包船和浅滩向导，钓北梭鱼（bonefish）、大海鲢、permit（都只许钓放），再往外的湾流里拖钓鬼头刀和 wahoo。
+species:
+  - id: yellowtail-snapper
+    activities:
+      - boat
+    note: 派对船主要目标，礁线外下锚撒饵（chum）钓。≥12 英寸 TL，计入笛鲷合计每人 10 条。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 州水域 ≥10 英寸 TL、每人 5 条（联邦水域 ≥12 英寸、10 条）。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 礁岛群以 Key West—US 1 一线分大西洋/墨西哥湾，Islamorada 礁线在大西洋一侧：≥12 英寸 FL、每人 10 条。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 礁岛群石斑一律按大西洋规定：≥20 英寸 TL，石斑合计每人 3 条，1/1–4/30 禁留。gag 只在 5/1–8/1 开放，gag 和黑石斑合计每人 1 条、每船 2 条，出租船船长和船员不能留。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 冬季礁线外。Monroe 县 ≥24 英寸 FL、每人 3 条。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: 冬季。≥12 英寸 FL、每人 15 条。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 深礁、沉船。大西洋一侧 ≥28 英寸 FL、每人 1 条，4 月禁留。
+  - id: dorado
+    activities:
+      - boat
+    note: 包船去湾流拖钓，春夏（4–8 月）最多。大西洋州水域 ≥20 英寸 FL、每人 5 条；出租船船长、船员不能留。
+  - id: wahoo
+    activities:
+      - boat
+    note: 秋冬深水拖钓。每人每日 2 条。
+  - id: bonefish
+    activities:
+      - boat
+    note: 浅滩向导撑篙看鱼抛投，3–10 月最好。佛州只许钓放，一条都不能留；带天然饵时不能用多钩钓组。
+  - id: tarpon
+    activities:
+      - boat
+    note: 春季（3–6 月）桥下水道和后湾大海鲢最多，一般找向导。只许钓放，超过 40 英寸必须留在水里。
+  - id: snook
+    activities:
+      - boat
+    note: 后湾红树林边。礁岛群按 FWC 西南区：28–33 英寸、每人 1 条，只在 3/1–4/30 和 10/1–11/30 可留；要 snook permit。
+  - id: caribbean-spiny-lobster
+    activities:
+      - dive
+    note: 常规季 8/6–3/31，每人每日 6 只，头胸甲 >3 英寸（水里量），只能徒手或用抄网、bully net；运动季（2027 年 7/28–29）Monroe 县每人 6 只、禁止夜潜。Islamorada 在 Long Key 以北，禁止任何鱼枪。SPA（如 Alligator Reef、Cheeca Rocks）内禁抓。
+best_time: 礁石底钓全年都行，冬季王鲭、西班牙鲭多，夏季风平浪静；春季（3–6 月）大海鲢、春夏鬼头刀；北梭鱼 3–10 月；龙虾常规季 8/6 开始。
+access: Bud N' Mary's Marina 在 Islamorada 的 79851 Overseas Hwy（US 1 约 79.8 英里标，大西洋一侧）。Miss Islamorada 每天 9:30 准时开船，9:00 到办公室签到领票、签免责书。码头也可以约私人包船（时间可商量）和浅滩向导。
+mpa:
+  status: nearby
+  note: 码头本身不在禁捕区，但外面的礁线属 FKNMS：Alligator Reef、Cheeca Rocks、Davis Reef、Conch Reef 等是 SPA，禁止钓鱼和采集（Alligator Reef、Conch Reef SPA 只许拖钓后放生）。FKNMS 全区潜水、浮潜都必须挂潜水旗，禁止锚在活珊瑚上。
+  url: https://floridakeys.noaa.gov/regs/
+hazards:
+  - 冬季北风或东风强时外海浪大，派对船可能取消，出发前打电话确认。
+  - 礁岛群日照强、水面反光，防晒和补水要做足。
+  - 浮潜、潜水要挂潜水旗；船在开阔水域要离潜水旗 300 英尺以上。
+tips:
+  - 坐派对船不用另办执照，船家含执照、饵和钓具；自己开船钓礁鱼要登记 State Reef Fish Angler 并带 descending device。
+  - permit（大鲳鲹）在 Cape Florida 以南属特别管理区：≥22 英寸 FL、每人 1 条、每船 2 条，4/1–7/31 禁留，州水域只能钩钓；多数向导都钓放。
+  - 抓龙虾要海钓执照加龙虾许可，随身带量规。
+operators:
+  - name: Miss Islamorada（Bud N' Mary's Marina）
+    url: https://www.budnmarys.com/find-a-charter/head-boat/
+    booking_url: https://fareharbor.com/embeds/book/budnmarys/?full-items=yes
+    phone: 305-664-2461
+    landing: Bud N' Mary's Marina，79851 Overseas Hwy, Islamorada（US 1 约 79.8 英里标）
+    boats:
+      - Miss Islamorada
+    trips:
+      - type: full-day
+        name: Party Fishing Charter
+        depart: "09:30"
+        duration: 约 6.5 小时（9:30–16:00，9:00 签到）
+        targets:
+          - yellowtail-snapper
+          - mangrove-snapper
+          - gray-triggerfish
+          - red-grouper
+          - king-mackerel
+        season: 全年每天
+        note: 65 英尺派对船，最多 35 人（平均 15–25 人），最少 10 人才开。含执照、饵和钓具，可自带竿但不能用编织线（braided line），回港后船员帮忙杀鱼切片。礁线约 3.5 英里外，渔获还有 mutton snapper、porgy（鲷）等。FareHarbor 上 2026-12-20 起可订。
+    note: 不写价格。码头另有私人包船、浅滩向导（北梭鱼、大海鲢、permit）和外海拖钓船，电话 1-800-742-7945 或 305-664-2461。
+sources:
+  - title: Bud N' Mary's - Miss Islamorada Head Boat（时间、人数、礁线、目标鱼）
+    url: https://www.budnmarys.com/find-a-charter/head-boat/
+  - title: FKNMS 法规摘要（SPA、潜水旗）
+    url: https://floridakeys.noaa.gov/regs/
+  - title: FWC Spiny Lobster
+    url: https://myfwc.com/fishing/saltwater/recreational/lobster/
+  - title: FWC Bonefish
+    url: https://myfwc.com/fishing/saltwater/recreational/bonefish/
+  - title: FWC Tarpon
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Permit, Florida Pompano and African Pompano（特别管理区）
+    url: https://myfwc.com/fishing/saltwater/recreational/permit/
+  - title: FWC Snook（西南区含礁岛群）
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC Snappers
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Dolphinfish
+    url: https://myfwc.com/fishing/saltwater/recreational/dolphinfish/
+verified: 2026-12-19
+tide_station: { id: "8723828", name: "Upper Matecumbe Key, west end, Hawk Channel", distance_km: 0.1 }

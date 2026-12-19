@@ -1,0 +1,80 @@
+state: sc
+region: charleston
+zone: north
+name_zh: Garris Landing 与 Bulls 湾（Cape Romain）
+name_en: Garris Landing & Bulls Bay, Cape Romain NWR
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+  - boat
+coords:
+  lat: 32.93783
+  lng: -79.65476
+summary: Charleston 以北约 40 分钟车程的 Awendaw，Cape Romain 国家野生动物保护区的 Garris Landing（旧名 Moore's Landing）有钓鱼码头，也是去 Bulls 岛的渡轮码头。周围 Bulls 湾是南卡最大片的盐沼和牡蛎礁之一，有 S275 Moores Landing、S276 South Bulls Bay、S279 North Bulls Bay 等州立贝类区，秋冬采牡蛎、挖蛤，秋季诱饵捕虾，潮沟里钓红鼓、斑点海鳟、羊头鲷。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在标了牌子的州立/公共贝类区（码头旁就是 S275），10/1 到次年 5 月中；每人每日 2 蒲式耳，7 天内最多采 2 天。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 同季节；蛤厚度 ≥1 英寸、每人每日半蒲式耳。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+      - boat
+    note: 不用饵 5/1–12/15 可撒网；诱饵捕虾只在 9 月中到 11 月初的诱饵季，要诱饵执照。
+  - id: blue-crab
+    activities:
+      - shore
+      - boat
+    note: 全年可抓，夏秋最多；≥5 英寸。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: 保护区称当地叫 spottail bass，潮沟和牡蛎礁边全年都有；18–25 英寸、每人 1 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 秋冬；≥14 英寸、每日 10 条，12–2 月不准叉。
+  - id: southern-flounder
+    activities:
+      - shore
+      - boat
+    note: ≥16 英寸，白天禁止叉。
+  - id: sheepshead
+    activities:
+      - shore
+      - boat
+    note: 码头桩和牡蛎礁边。
+  - id: black-drum
+    activities:
+      - shore
+      - boat
+    note: 14–27 英寸、每日 5 条。
+best_time: 采牡蛎 10 月到次年 5 月中（大退潮日）；钓鱼 3–5 月和 9–11 月最好；诱饵捕虾 9 月中到 11 月初。
+access: 从 Charleston 走 US-17 往北到 Awendaw，按 Cape Romain 国家野生动物保护区和 Bulls Island 指示牌转进 Bulls Island Rd 到尽头就是 Garris Landing。保护区陆地只在白天开放。大部分贝类区要坐船或划船才能到；去 Bulls 岛的渡轮由保护区特许的船家运营，班次以保护区官网为准。
+mpa:
+  status: nearby
+  note: Bulls 湾大部分在 Cape Romain 国家野生动物保护区里，保护区说明钓鱼、捕蟹、挖蛤、采牡蛎、捕虾都按南卡州法规进行；Bulls 岛上的淡水蓄水池（impoundments）内禁止钓鱼。部分贝类区有 SCDES 关闭段，采之前看 SCDNR 贝类区地图、打 1-800-285-1618。
+hazards:
+  - 牡蛎礁锋利，泥滩会陷人；潮差约 5–6 英尺，退潮后船容易搁浅，涨潮很快。
+  - 夏季蚊子、沙蝇和雷雨多。
+tips:
+  - 要南卡海水执照（16 岁以上）；诱饵捕虾另要诱饵执照。
+  - 保护区是候鸟和海龟的重要栖息地，不要上禁入的鸟岛和海滩段。
+sources:
+  - title: USFWS：Cape Romain NWR Shell fishing（捕蟹、采贝、捕虾按州法规）
+    url: https://www.fws.gov/locations/cape-romain-national-wildlife-refuge/shell-fishing
+  - title: USFWS：Cape Romain NWR Fishing（Garris Landing 码头、Bulls 岛蓄水池禁钓）
+    url: https://www.fws.gov/locations/cape-romain-national-wildlife-refuge/fishing
+  - title: SCDNR 休闲贝类区地图
+    url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+  - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（含诱饵捕虾季）
+    url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: "8664442", name: "Moores Landing, ICWW, Sewee Bay", distance_km: 0.1 }

@@ -1,0 +1,61 @@
+state: ga
+region: camden
+zone: statewide
+name_zh: Crooked River 与 Cumberland 岛西侧贝类区（Camden 县）
+name_en: Camden County Recreational Harvest Areas (Abraham Point, Mumford Creek, South Brickhill)
+kind: mudflat
+activities:
+  - tidepool
+  - boat
+coords:
+  lat: 30.8759
+  lng: -81.4788
+summary: 佐治亚最南端 Camden 县、St. Marys 以北的盐沼里有三个休闲贝类采集区：Abraham Point、Mumford Creek 和 South Brickhill（靠近 Cumberland 岛西侧的 Brickhill River）。坐船或划艇进去，秋冬到春季采牡蛎、全年挖蛤；潮沟里钓红鼓、斑点海鳟、羊头鲷，夏秋撒网捕白虾。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在三个采集区里；6/1–9/30 关闭；≥3 英寸、每人每日 2 蒲式耳、每船 6 蒲式耳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 全年；≥¾ 英寸厚。
+  - id: red-drum
+    activities:
+      - boat
+    note: 2026 年 14–23 英寸、5 条；2027 年起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋冬；≥14 英寸。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 牡蛎礁和码头桩边。
+  - id: penaeid-shrimp
+    activities:
+      - boat
+    note: 食用虾季内撒网；网目 ≥⅝ 英寸。
+  - id: blue-crab
+    activities:
+      - boat
+    note: ≥5 英寸。
+best_time: 采牡蛎 10 月到次年 5 月的大退潮日；钓鱼春秋。
+access: 坐标是 Mumford Creek 采集区中心（盐沼里）。从 Crooked River 州立公园船坡、St. Marys 的 North River 船坡（CRD 资料：I-95 Exit 3 往东走 GA-40 约 8.5 英里进 St. Marys，左转 Meeting St 到底）等公共船坡开船去，三个区的边界看 CRD 的 Camden 县地图或网页地图。
+mpa:
+  status: nearby
+  note: South Brickhill 区靠近 Cumberland 岛国家海岸（National Seashore），岛上的规定由国家公园管理局管；采集区以外不准采贝。采之前打 (912) 264-7218 确认没有临时关闭。
+hazards:
+  - 潮差大、潮流急，退潮后船容易搁浅；Kings Bay 海军潜艇基地附近有限制水域，按航道标志和告示。
+  - 牡蛎礁锋利、泥滩会陷人。
+tips:
+  - 要佐治亚钓鱼执照和免费 SIP（16 岁以上）。
+sources:
+  - title: 佐治亚 CRD：Shellfish - Recreational（采集区和县地图）
+    url: https://coastalgadnr.org/Shellfish/Recreational
+  - title: 佐治亚 CRD：Camden County - North River St Marys Boat Ramp
+    url: https://coastalgadnr.org/NorthRiver
+  - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+    url: https://coastalgadnr.org/Limits
+verified: 2026-12-19
+tide_station: { id: "8679242", name: "Crooked River, Cumberland Dividings", distance_km: 3.7 }

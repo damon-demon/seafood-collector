@@ -5,12 +5,13 @@ aliases: [ ʻōʻio, oio, 狐鳁, 硬骨鱼, 银狐, roundjaw bonefish, sharpjaw
 category: fish
 fish_group: nearshore
 edibility: 3
-edibility_note: 肉嫩带甜味，但全身是细小的刺；夏威夷人把鱼肉刮下来做鱼饼（ʻōʻio fish cake）或生拌，很多人钓到放回。
-activities: [ shore, dive ]
-summary: 热带浅水沙滩和礁平台上的银色"幽灵"，力气大、跑线快，是世界有名的路亚和飞钓目标；夏威夷叫 ʻōʻio，常在海滩和港湾的沙底用虾饵钓。
+edibility_note: 肉嫩带甜味，但全身是细小的刺；夏威夷人把鱼肉刮下来做鱼饼（ʻōʻio fish cake）或生拌，很多人钓到放回。佛州只准钓放，不能留来吃。
+activities: [ shore, boat, dive ]
+summary: 热带浅水沙滩、礁平台和浅滩上的银色"幽灵"（grey ghost），力气大、跑线快，是世界有名的路亚和飞钓目标；夏威夷叫 ʻōʻio，常在海滩和港湾的沙底用虾饵钓；佛州礁岛群和比斯坎湾的浅滩是撑篙船看鱼钓的圣地，只准钓放。
 identification: |
   身体长纺锤形、银白发亮，背部略带青灰或橄榄色，侧面常有几条淡暗色纵纹；吻部尖长圆锥形，嘴小、在下方（像在沙里"拱"东西）；尾鳍深叉，尾鳍基部和吻尖常带暗色。
-  夏威夷有两种：圆颌北梭鱼（A. glossodonta，较常见、较大）和尖颌北梭鱼（A. virgata，夏威夷特有，较深水）。大西洋西部和加勒比的是 A. vulpes。
+  夏威夷有两种：圆颌北梭鱼（A. glossodonta，较常见、较大）和尖颌北梭鱼（A. virgata，夏威夷特有，较深水）。大西洋西部和加勒比（包括佛州）以普通北梭鱼（A. vulpes）为主；佛州钓到的小鱼里不少是大眼北梭鱼（A. garcia），长大前就离开佛州水域（FWC）。
+  佛州的北梭鱼 3–4 岁（约 17–18 英寸）成熟，最大约 3 英尺、15 磅，寿命可超过 23 年。
 lookalikes:
   - name: 遮目鱼（Awa，Milkfish）
     scientific: Chanos chanos
@@ -28,19 +29,29 @@ lookalikes:
       credit: (c) Yan, some rights reserved (CC BY-NC), uploaded by Yan
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/359945961
-habitat: 热带、亚热带浅海：沙滩、礁平台、潟湖、港湾和河口的沙底和泥沙底，涨潮时进入很浅的水里觅食螃蟹、虾和小贝类，退潮后退到较深的沟和礁边。
+  - name: 大西洋海鲢（Ladyfish）
+    scientific: Elops saurus
+    note: 佛州浅水港湾和海口常见，身体扁长、嘴大在吻端、鳞片小，背鳍在身体中间；爱跳出水面，跟北梭鱼贴底"拱"着吃东西的样子很不一样。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/458673791/medium.jpeg
+      credit: (c) Quinn, some rights reserved (CC BY), uploaded by Quinn
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/458673791
+habitat: 热带、亚热带浅海：沙滩、礁平台、潟湖、港湾、浅滩（flats）和河口的沙底和泥沙底，涨潮时进入很浅的水里觅食螃蟹、虾和小贝类，退潮后退到较深的沟和礁边。美国本土主要在佛州南部：礁岛群、比斯坎湾和东南沿海的浅滩；冷锋过后水温骤降时会离开浅滩。
 distribution:
   hi: [ oahu, maui-nui, hawaii-island, kauai ]
+  fl: [ southeast-atlantic, keys ]
 how_to:
   methods: |
     夏威夷岸钓：在沙滩、港湾和礁边的沙底，用滑动铅坠和小钩挂虾、小螃蟹、章鱼肉或贝肉底钓，竿放在竿架上等，吃口时线会被猛拉。
     浅滩路亚和飞钓：在涨潮的清水浅滩上看鱼（sight fishing），抛小型路亚、虾形软饵或飞钓毛钩到鱼前方慢慢拖。
-  gear: 9–12 英尺岸钓竿、12–20 磅线、#2–#1/0 钩；飞钓用 7–9 号竿和浅滩毛钩；偏光镜（看鱼必备）。
-  best_time: 全年；涨潮初期和潮水流动时最好，清晨、黄昏较活跃；看鱼钓要晴天、少风、水清。
-  tips: 北梭鱼中钩后第一下冲刺能跑掉几十米线，渔轮的泄力要调好。钓放时尽量让鱼留在水里解钩，很快放回。
+    佛州浅滩：坐撑篙船（poling skiff）或涉水，在礁岛群和比斯坎湾的浅滩上找"冒尾"（tailing）觅食的鱼，抛活虾、小螃蟹或虾形毛钩；佛州只准钓放。
+  gear: 夏威夷岸钓用 9–12 英尺岸钓竿、12–20 磅线、#2–#1/0 钩；佛州浅滩多用 7–7.5 英尺轻型纺车竿、8–12 磅线、#1–1/0 钩；飞钓用 7–9 号竿和浅滩毛钩；偏光镜（看鱼必备）。
+  best_time: 全年；涨潮初期和潮水流动时最好，清晨、黄昏较活跃；看鱼钓要晴天、少风、水清。佛州礁岛群全年都能钓，旺季一般是 3–10 月（FWC）。
+  tips: 北梭鱼中钩后第一下冲刺能跑掉几十米线，渔轮的泄力要调好。钓放时尽量让鱼留在水里解钩，很快放回；搏鱼太久、累坏的鱼放回后很容易被鲨鱼和梭鱼（barracuda）吃掉，附近有鲨鱼时等它离开再放。
 eating:
   taste: 白肉、细嫩、带甜味，但细刺极多。
-  prep: 夏威夷传统做法是把鱼肉从皮上刮下来（细刺会留在皮和骨架上），再剁成鱼浆做鱼饼、鱼丸，或生拌。
+  prep: 夏威夷传统做法是把鱼肉从皮上刮下来（细刺会留在皮和骨架上），再剁成鱼浆做鱼饼、鱼丸，或生拌。佛州只准钓放，不能带走食用。
   recipes: [ ʻōʻio 鱼饼（fish cake）, ʻōʻio 鱼丸汤, 炸鱼饼 ]
 safety:
   level: low
@@ -65,6 +76,22 @@ regulations:
         url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
       - title: DAR 欧胡岛管理区（港湾渔业管理区规定）
         url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 佛州北梭鱼从 2013-09-01 起只准钓放（catch-and-release），比赛也不能临时留鱼过磅。主要在礁岛群和比斯坎湾的浅滩，全年都能钓，旺季一般是 3–10 月。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 不适用（只准钓放）。
+    bag_limit: 0（只准钓放，不能持有）。
+    methods: 钓竿/手线、飞钓；禁止多钩钓组配天然饵（活饵或死饵），禁止用鱼枪等刺穿方式。
+    other:
+      - FWC 建议尽量让鱼留在水里解钩、缩短拍照时间，放生时扶鱼恢复后再松手。
+      - 礁岛群国家海洋保护区（FKNMS）和 Everglades、Biscayne 国家公园内另有分区和航行规定，出发前查各自规定。
+    sources:
+      - title: FWC Bonefish（只准钓放、生物学资料）
+        url: https://myfwc.com/fishing/saltwater/recreational/bonefish/
+      - title: FWC Spearing（禁止用鱼枪的物种）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/6093083/medium.jpg

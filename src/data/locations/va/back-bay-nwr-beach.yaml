@@ -1,0 +1,54 @@
+state: va
+region: virginia-beach
+zone: coastal
+name_zh: Back Bay 国家野生动物保护区海滩（Sandbridge 以南冲浪钓）
+name_en: Back Bay National Wildlife Refuge Beach
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 36.672
+  lng: -75.9118
+summary: Virginia Beach 最南端、Sandbridge 以南的一段没有开发的屏障岛海滩，从保护区 Seaside Trail 往南一直到 False Cape 州立公园都可以冲浪钓。春秋是大西洋海岸红鼓（red drum）洄游的路线，夏季钓 kingfish（whiting）、黄花、斑点鱼，秋季有蓝鱼。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 春季 4–5 月和秋季 9–11 月；只留 18–26 英寸、每日 3 条，超过 26 英寸的大红鼓（bull red）放回。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 当地叫 whiting 或 roundhead，夏季用沙蚕、FishBites 钓；不限尺寸和数量。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；每日 50 条、不限尺寸。
+  - id: spot
+    activities:
+      - shore
+    note: 夏末秋初；每日 50 条、不限尺寸。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋鱼群沿岸经过时；不限尺寸、每日 5 条。
+best_time: 4–5 月和 9–11 月（红鼓、蓝鱼）；6–9 月 kingfish、黄花、斑点鱼。涨潮前后、阴天和东北风过后几天常常最好。
+access: 从 Virginia Beach 沿 Sandbridge Rd 到 Sandbridge，右转 Sandpiper Rd 往南约 4 英里（经过 Little Island 市立公园）到保护区入口，停车后走 Seaside Trail 或 Dune Trail 穿过沙丘到海滩（车辆坡道不能步行用）。保护区每天日出前半小时开到日落后半小时；4/1–10/31 收车辆入园费，11/1–3/31 免费。保护区内不准带宠物（服务犬除外）。
+mpa:
+  status: none
+  note: 不在海洋保护区内，但整段在 Back Bay 国家野生动物保护区里：Seaside Trail 以北的 North Mile 海滩禁止钓鱼和任何活动，沙丘禁止踩踏。
+hazards:
+  - 海滩没有救生员、离岸流强，不要下水捡钓组。
+  - 从停车场到海滩要走一段沙路，夏季带足水；没有遮阴。
+tips:
+  - 在保护区钓鱼要有有效的弗吉尼亚钓鱼执照（淡水或海水执照都可以），州的尺寸和限额照常适用。
+  - 每年 10 月保护区有夜间冲浪钓（凭特别使用许可钓到午夜），时间看保护区当年公告。
+  - 11/1–3/31 保护区的 East、West Dike 步道为越冬水鸟关闭，这段时间去南边的 False Cape 州立公园只能沿海滩走。
+sources:
+  - title: USFWS Back Bay 国家野生动物保护区：Fishing（冲浪钓范围、执照、10 月夜钓）
+    url: https://www.fws.gov/refuge/back-bay/visit-us/activities/fishing
+  - title: USFWS Back Bay 国家野生动物保护区首页（开放时间、入园费、宠物）
+    url: https://www.fws.gov/refuge/back-bay
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8639428", name: Sandbridge, distance_km: 2.3 }

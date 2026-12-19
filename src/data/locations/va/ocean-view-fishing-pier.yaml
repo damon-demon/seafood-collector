@@ -1,0 +1,64 @@
+state: va
+region: hampton-roads
+zone: chesapeake-bay
+name_zh: Ocean View 钓鱼码头（Norfolk，2026 年停业）
+name_en: Ocean View Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 36.9621
+  lng: -76.2593
+summary: Norfolk 北岸伸进切萨皮克湾 1690 英尺的收费钓鱼码头，持码头执照、上码头钓不需要个人执照。夏季钓黄花、斑点鱼、比目鱼、西班牙鲭，秋季斑点鱼、红鼓、条纹鲈。官网写明 2026 年整季停业，预计 2027 年 3 月重新开放。
+species:
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 5–9 月；每日 50 条、不限尺寸。
+  - id: spot
+    activities:
+      - shore
+    note: 8–10 月秋汛；每日 50 条、不限尺寸。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 码头桩边用活饵或软饵；6–12 月 ≥17.5 英寸、每日 4 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 7–9 月码头末端抛金属亮片；≥14 英寸、每日 15 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋；不限尺寸、每日 5 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季；只留 18–26 英寸、每日 3 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 夜里在灯下；≥12 英寸、每日只 1 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 秋冬夜钓；湾内 10/4–12/31 只留 19–24 英寸、每日 1 条。
+best_time: 重开后（2027 年 3 月起）的 5–10 月；秋季斑点鱼汛 9–10 月最热闹。
+access: 地址 400 W Ocean View Ave, Norfolk, VA 23503，在 I-64 旁。码头有租竿、渔具店和餐厅；营业时间和最新钓况打电话 (757) 583-6000 问。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夜里码头湿滑，带头灯；夏季雷雨来得快，听到雷声马上离开码头。
+tips:
+  - 码头官网（2026-12-19 查看）写"Closed for 2026 season, reopening March 2027"，去之前先看官网或打电话确认已经重开。
+  - 收费码头持有码头执照，上码头钓不需要个人海水执照；16 岁以上没有执照的人仍要先在 VMRC 免费做 FIP 登记。
+sources:
+  - title: Ocean View Fishing Pier 官网（2026 年停业、2027 年 3 月重开、免执照）
+    url: https://oceanviewfishingpier.com/
+  - title: VMRC 海水休闲钓鱼执照规定与免执照情形（持证码头、FIP）
+    url: https://mrc.virginia.gov/Regulations/recfishh&l_licensing.shtm
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8638610", name: HAMPTON ROADS (Sewells Point), distance_km: 6.5 }

@@ -1,0 +1,53 @@
+state: de
+region: ocean-inland-bays
+zone: atlantic-inland-bays
+name_zh: Holts Landing 州立公园（Indian River 湾）
+name_en: Holts Landing State Park, Indian River Bay
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 38.5919
+  lng: -75.1283
+summary: Indian River 湾南岸、Millville 附近的小州立公园，有专门的捕蟹码头和单车道下水坡道；夏秋在码头上用手线和折叠蟹笼捕蓝蟹、钓 spot 和 fluke，浅水沙泥底可以挖硬壳蛤。家庭带小孩捕蟹的好去处。
+species:
+  - id: blue-crab
+    activities:
+      - shore
+    note: 6–10 月最好；手线、蟹网、折叠蟹笼；硬壳 ≥5 英寸（成熟母蟹不论大小）、每人每日 1 蒲式耳，抱卵母蟹放回。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 公园前的湾面在 DNREC 地图上不在禁采或季节区内（本站 2026-12-19 查询；地图数据标注 2020 年更新），挖前再看地图和紧急关闭；≥1½ 英寸，居民 100 个、非居民 50 个，只能用 ≤14 英寸手耙。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6/1–12/31 ≥17.5 英寸、4 条。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；≥8 英寸、50 条。
+best_time: 6–10 月捕蟹，涨潮前后最好；挖蛤选低潮、水温暖的月份。
+access: 从 DE-26 在 Millville 一带按州立公园指示牌往北进公园（州立公园 3/1–11/30 收入园费）。捕蟹码头和坡道见 DNREC 潮汐钓鱼点 #35。
+mpa:
+  status: none
+  note: 不在海洋保护区内。附近海草床（SAV）、人工 lagoon 和贝类养殖租用区禁止挖蛤。
+hazards:
+  - 内湾浅滩有碎蛤壳和蚝壳，穿鞋下水。
+  - 夏季午后常有雷阵雨。
+tips:
+  - 只捕蟹挖蛤不需要 FIN，但要特拉华钓鱼执照（16 岁以下、65 岁以上居民免）。
+sources:
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（#35 Holts Landing）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎
+    url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+  - title: DNREC Shellfish Program（贝类采集区交互地图）
+    url: https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/
+verified: 2026-12-19
+tide_station: { id: "8558690", name: Indian River Inlet (Coast Guard Station), distance_km: 5.5 }

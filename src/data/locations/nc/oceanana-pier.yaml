@@ -1,0 +1,50 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+name_zh: Oceanana Pier（Atlantic Beach）
+name_en: Oceanana Pier, Atlantic Beach
+kind: pier
+activities: [ shore ]
+coords: { lat: 34.6961, lng: -76.727 }
+summary: Atlantic Beach 海滩上近 1,000 英尺长的钓鱼码头，码头末端有酒吧，岸上有餐厅；离 Fort Macon 和 Morehead City 都很近，夏季钓西班牙鲅、蓝鱼、王鲭，秋季 spot、sea mullet、红鼓。
+species:
+  - id: spot
+    activities: [ shore ]
+    note: 秋季大群。
+  - id: southern-kingfish
+    activities: [ shore ]
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季清晨金属假饵。
+  - id: bluefish
+    activities: [ shore ]
+  - id: king-mackerel
+    activities: [ shore ]
+    note: 夏秋偶有；码头是否设 king 钓区问码头。
+  - id: red-drum
+    activities: [ shore ]
+    note: 只留 18–27 英寸 1 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 码头桩边。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏季碎浪区用沙蟹。
+best_time: 5–10 月西班牙鲅、蓝鱼；9–11 月 spot、sea mullet、红鼓最好。
+access: 700 E Fort Macon Rd, Atlantic Beach, NC 28512，电话 (252) 726-0863。官网写钓鱼码头"每天开放"，但列出的时间表周二关闭（一般 7:00–21:00，周五六到 23:00）；冬季时间以官网和电话为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 码头上人多时抛竿注意身后；大风天码头可能关闭。
+tips:
+  - 北卡海洋码头的执照都含 blanket 权利，买码头钓鱼票一般就不用自己办 CRFL；买票时确认一下。
+sources:
+  - title: Oceanana Pier 官网（营业时间、地址）
+    url: https://www.oceananapier.com/
+  - title: NCDMF 休闲执照常见问题（码头 blanket 执照）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses/recreational-license-faqs
+verified: 2026-12-19
+tide_station: { id: "8656590", name: Atlantic Beach, distance_km: 1.4 }

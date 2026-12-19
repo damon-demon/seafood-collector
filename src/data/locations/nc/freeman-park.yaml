@@ -1,0 +1,47 @@
+state: nc
+region: cape-fear
+zone: south-of-bogue
+name_zh: Freeman Park（Carolina Beach 北端四驱车海滩）
+name_en: Freeman Park, Carolina Beach
+kind: beach
+activities: [ shore ]
+coords: { lat: 34.0677, lng: -77.8786 }
+summary: Carolina Beach 北端一直到 Carolina Beach Inlet 的镇营四驱车海滩，北卡少数可以开车上去的海滩之一；钓鱼、抓蟹、撒网抓小鱼都很受欢迎，inlet 一侧秋季钓红鼓、斑点海鳟、sea mullet 和蓝鱼。目前北段因侵蚀不准车辆进入，过夜露营暂停。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: inlet 一侧和海滩浅槽；只留 18–27 英寸 1 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋冬 inlet 边。
+  - id: southern-kingfish
+    activities: [ shore ]
+  - id: bluefish
+    activities: [ shore ]
+  - id: florida-pompano
+    activities: [ shore ]
+  - id: blue-crab
+    activities: [ shore ]
+    note: 湾内一侧用蟹网；≥5 英寸、每人 50 只；3/1–3/15 禁止持有。
+  - id: striped-mullet
+    activities: [ shore ]
+    note: 抛网抓鲻鱼当饵要 CRFL。
+  - id: spot
+    activities: [ shore ]
+best_time: 9–11 月最好；春季 4–5 月；夏季人和车很多。
+access: 从 Carolina Beach 沿 Canal Dr 向北开到海滩入口。全年开车进入都要通行证：日票只在入口 24 小时缴费机买（4/1–9/30 和 10/1–3/31 价格不同，有效到第二天 10:00），年票要到镇停车办公室领取；只准四驱车，限速 15 英里。北段目前因侵蚀禁止车辆通行，大潮时可能临时关闭。
+mpa:
+  status: none
+  note: 不在海洋保护区内；inlet 另一侧是 Masonboro Island 海岸保护区。
+hazards:
+  - 侵蚀严重、可行驶沙滩窄，涨潮前离开低洼处；inlet 水流急，不要游泳。
+tips:
+  - 4/1–9/30 狗要拴绳；不准玻璃瓶和烈酒；篝火只在 10/1–3/31 允许。
+  - 不开车也可以从 Carolina Beach 北端走进去。
+sources:
+  - title: Town of Carolina Beach：Freeman Park（通行证、规则、北段关闭）
+    url: https://www.carolinabeach.gov/296/Freeman-Park
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8658559", name: Wilmington Beach, distance_km: 4.2 }

@@ -1,0 +1,61 @@
+state: nc
+region: hatteras-ocracoke
+zone: hatteras-to-bogue
+name_zh: Cape Point（哈特拉斯角，Buxton）
+name_en: Cape Point, Cape Hatteras National Seashore (Buxton)
+kind: beach
+activities: [ shore ]
+coords: { lat: 35.2225, lng: -75.53 }
+summary: 哈特拉斯灯塔以南的沙嘴尖端，墨西哥湾流和拉布拉多寒流在外海交汇，是全美最有名的冲浪钓点之一：秋季（10–11 月）大红鼓成群，春季大蓝鱼，夏季 cobia、西班牙鲅，冬季偶有条纹鲈。要开四驱车沿海滩开到尖端，需要国家公园 ORV 许可。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季大红鼓（bull red），多数超过 27 英寸要放生；只留 18–27 英寸 1 条。用圆钩鱼块钓组，大鱼尽快在水边放回。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春季（4–5 月）和秋末大蓝鱼；每人每日 5 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季金属假饵。
+  - id: cobia
+    activities: [ shore ]
+    note: 5–6 月偶尔从岸上看到抛饵；≥36 英寸叉长。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: sea mullet，春秋浅槽里最多。
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏季碎浪区用沙蟹。
+  - id: black-drum
+    activities: [ shore ]
+    note: 春季；14–25 英寸，另可留 1 条 25 英寸以上。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 冬季偶有；28–31 英寸、每日 1 条，用圆钩。
+  - id: spot
+    activities: [ shore ]
+  - id: atlantic-croaker
+    activities: [ shore ]
+best_time: 10–11 月大红鼓最有名；4–5 月蓝鱼和 sea mullet；夏季清晨。最好在涨落潮水流明显、浪不太大时；Cape Point 尖端随风暴经常变形，每次去都可能不一样。
+access: 从 NC 12 进 Buxton，跟着 Cape Hatteras 灯塔和 Cape Point 营地的路牌走，从附近的海滩坡道（ramp）开车上海滩。在国家海岸内开车上海滩必须有国家公园 ORV 许可，车上要带低压胎压计、铲子、千斤顶和千斤顶垫板；各坡道和海滩段是否开放随鸟类、海龟繁殖季经常变化，以 go.nps.gov/beachaccess 和现场标志为准。不开车也可以从停车场走到海滩，但离尖端较远。
+mpa:
+  status: nearby
+  note: 在 Cape Hatteras 国家海岸内，钓鱼按北卡法规（16 岁以上要 CRFL）；鸟类和海龟繁殖区有季节性封闭，封闭区禁止进入。
+  url: https://www.nps.gov/caha/planyourvisit/beachactivities.htm
+hazards:
+  - 尖端两侧水流（rip current）极强，禁止下水游泳；涉水抛竿也不要超过膝盖。
+  - 沙地软，开车要放气并带拖车绳、铲子；涨潮时尖端可能被淹，注意别被困。
+  - 秋季钓鱼的人和车很多，车之间留出空间。
+tips:
+  - 大红鼓放生：用圆钩、粗线快速拉上来，在水边解钩，不要拖到干沙上拍照太久。
+  - 不要的鱼（包括鳐鱼、鲨鱼）活着放回；禁捕鲨鱼（如沙虎鲨、沙洲鲨）钓到要立即放生。
+  - Buxton 和 Frisco 有渔具店，出发前去问当天哪里有鱼。
+sources:
+  - title: NPS：Cape Hatteras 国家海岸钓鱼（2026-11-23 更新）
+    url: https://www.nps.gov/caha/planyourvisit/fishing.htm
+  - title: NPS：Cape Hatteras 海滩活动与 ORV 许可
+    url: https://www.nps.gov/caha/planyourvisit/beachactivities.htm
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: TEC2789, name: Cape Hatteras, distance_km: 1.7 }

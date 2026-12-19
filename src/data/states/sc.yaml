@@ -1,0 +1,172 @@
+name_zh: 南卡罗来纳
+name_en: South Carolina
+coast: atlantic
+order: 12
+timezone: America/New_York
+agency:
+  name: 南卡罗来纳州自然资源局海洋资源处（SCDNR Marine Resources Division）
+  url: https://www.dnr.sc.gov/marine/
+license_summary: |
+  16 岁及以上在南卡海水（大致以 US-17 公路为界的咸水一侧）钓鱼、抓蟹、捕虾、采牡蛎和蛤，都要南卡海水休闲钓鱼执照（Saltwater Recreational Fishing License）。2026-07-01 至 2027-06-30 的价格：居民 3 年 $45、1 年 $15、14 天 $10；非居民 1 年 $75、7 天 $35、1 天 $10。16 岁以下不用；持 Gratis（65 岁以上或残障）执照的居民免。执照可以在 GoOutdoorsSC 网站或 App 买，手机上出示电子版即可。
+  · 不用执照的情况：在持牌的公共钓鱼码头（付费 pier）上钓鱼；坐持牌出租船（charter / headboat）钓鱼；只用 3 个以内的手抛蟹网（drop net）、3 个以内的折叠蟹笼，或 3 条以内单饵无钩手线（"chicken necking"）抓蓝蟹。
+  · 诱饵捕虾（shrimp baiting）要另买捕虾诱饵执照：居民 $25、非居民 $500；2026 年诱饵季 9/11 中午至 11/9 中午，已结束。
+  · 蓝蟹笼：有执照可放 2 个，加买 $5 的休闲蟹笼附加证（Recreational Crab Trap Endorsement）可放 5 个。
+  · 2026 年红鲷季（12/1–12/31）要另外在 GoOutdoorsSC 免费申请红鲷试验许可（red snapper experimental permit），并用 VESL App 申报和报告每趟出海。
+  · 南卡的免费钓鱼日（阵亡将士纪念日、7 月 4 日）只适用于淡水，海水没有免费钓鱼日。
+zones:
+  - id: north
+    name_zh: 北部州水域（Jeremy Inlet 以北）
+    short_zh: 北部
+    name_en: State waters north of 32°31.0′N (Jeremy Inlet, Edisto Island)
+    range: 从北卡州界（Little River Inlet）到 Edisto 岛 Jeremy Inlet（北纬 32°31.0′）之间的南卡州水域，包括 Grand Strand、Georgetown 和 Winyah 湾、Bulls 湾、Charleston 港、Folly、Kiawah、Seabrook 和 North Edisto 河。多数规定全州一样；分区只是因为军曹鱼（cobia）在这里州水域没有关闭季、每船每日 6 条。
+  - id: south
+    name_zh: 南部州水域（Jeremy Inlet 以南）
+    short_zh: 南部
+    name_en: State waters south of 32°31.0′N (Jeremy Inlet to Savannah River)
+    range: Jeremy Inlet（北纬 32°31.0′）以南到萨凡纳河（佐治亚州界）之间的南卡州水域，包括 Edisto Beach、St. Helena 湾、Hunting 岛、Beaufort 和 Port Royal 湾、Hilton Head 岛、Calibogue 湾和 May River。军曹鱼在这里州水域每年 5/1–5/31 关闭、每船每日最多 3 条（这是军曹鱼溯河产卵的地方）。
+regions:
+  - id: grand-strand
+    name_zh: Grand Strand 与 Georgetown
+    description: 北卡州界的 Little River 到 Georgetown 的 Winyah 湾，约 60 英里的沙滩（Myrtle Beach 一带叫 Grand Strand）。海滩上有一串付费钓鱼码头（Cherry Grove、Apache、Springmaid、Garden City、Pawleys Island 等），码头上不用自己买执照；Little River 和 Murrells Inlet 是出海船和 headboat 的主要港口。Murrells Inlet 沼泽里有州立贝类区可以采牡蛎、挖蛤。
+    zones: [ north ]
+    tide_station: { id: "8661070", name: "Springmaid Pier, Myrtle Beach", lat: 33.655, lng: -78.9183 }
+  - id: charleston
+    name_zh: 查尔斯顿（Bulls 湾到 Kiawah）
+    description: McClellanville 和 Cape Romain 的 Bulls 湾往南，到 Charleston 港、Folly Beach、Kiawah 和 Seabrook 岛。潮沟里秋季钓红鼓、斑点海鳟，Folly Beach 和 Mount Pleasant 有两座郡公园钓鱼码头；Bulls 湾和 Folly River 有大片州立/公共贝类区，秋冬采牡蛎；Shem Creek 和 Charleston 港有出海船。
+    zones: [ north ]
+    tide_station: { id: "8665530", name: "CHARLESTON (Customhouse Wharf)", lat: 32.7808, lng: -79.9236 }
+  - id: edisto-beaufort
+    name_zh: Edisto 到 Beaufort（ACE 盆地）
+    description: Edisto 岛、ACE 盆地和 St. Helena 湾，到 Hunting 岛、Fripp 岛、Beaufort 和 Port Royal。人少、潮沟多，是南卡最原始的低地海岸；Edisto Beach 和 Hunting Island 州立公园可以岸钓、捕虾，周围有多个贝类区。Jeremy Inlet 以南（Edisto Beach 在其南边）军曹鱼 5 月关闭。
+    zones: [ north, south ]
+    tide_station: { id: "8668498", name: "Fripps Inlet, Hunting Island Bridge", lat: 32.34, lng: -80.465 }
+  - id: hilton-head
+    name_zh: Hilton Head 与 Bluffton
+    description: Port Royal 湾南侧的 Hilton Head 岛、Pinckney 岛国家野生动物保护区、Calibogue 湾和 Bluffton 的 May River，到萨凡纳河。Skull Creek、Broad Creek 和 May River 有贝类区；岛上和 Bluffton 有出海船；属于南部州水域。
+    zones: [ south ]
+    tide_station: { id: "8668918", name: "Skull Creek, north entrance, Hilton Head Island", lat: 32.2667, lng: -80.7367 }
+alerts:
+  - title: SCDNR 2026 南卡红鲷季（12/1–12/31，需试验许可和 VESL 申报）
+    url: https://dnr.sc.gov/redsnapper/
+    note: 2026 年 12/1–12/31 在南卡外海联邦水域可以留红鲷，每人每日 1 条、≥20 英寸，不限每船数量；必须先在 GoOutdoorsSC 免费申请红鲷试验许可，每趟出海前在 VESL App 申报、回来 24 小时内报告。10 月的 14 天季（10/9–10/22）因天气只出海了几天，所以加了这一季。2027 年的季节还没公布。
+  - title: SCDNR 贝类季节和州立/公共贝类区地图
+    url: https://www.dnr.sc.gov/marine/shellfish/
+    note: 2026–27 休闲采牡蛎、挖蛤季 2026-10-01 开放，到 2027 年 5 月（往年一般 5/16 关闭）。只能在标了牌子的州立（S）和公共（R）贝类区采；州环境服务局（SCDES）因细菌超标关闭的区域插黄色警示牌，"有条件开放"区大雨后会临时关闭，出发前打 SCDES 贝类热线 1-800-285-1618。
+  - title: 南卡 2026–27 鱼类尺寸和限额（含 7/1 起的新规定）
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    note: 2026-07-01 起：红鼓只留 18–25 英寸、每人 1 条、每船 2 条；用 4/0 以上的钩和天然饵钓 gamefish（红鼓、斑点海鳟、军曹鱼、大海鲢、条纹鲈）必须用非不锈钢、不偏的圆钩；蓝蟹新设每人每日 1 蒲式耳、每船 2 蒲式耳，蟹笼要装 2⅜ 英寸逃生环。这是 SCDNR 官方合作的 eRegulations 电子手册。
+activities:
+  tidepool:
+    intro: |
+      南卡的"赶海"主要是秋冬到春季在潮间带的牡蛎礁上采美东牡蛎、在泥滩挖硬壳蛤：低潮时盐沼潮沟两边露出大片一簇一簇的野生牡蛎（cluster oyster），用手锤敲下来，回家做牡蛎烧烤（oyster roast）。要南卡海水休闲钓鱼执照，只能在 SCDNR 标了牌子的州立（S）和公共（R）贝类区、在 10/1 到次年 5 月中旬的季节里采。南卡没有礁石潮池。
+      每个贝类区的位置、边界看 SCDNR 的贝类区地图（网页互动地图或分区 PDF），或打 (843) 953-9300 问；去之前再打 SCDES 热线 1-800-285-1618 确认没有因大雨或污染临时关闭。夏季（5 月中到 9 月）全州停采，因为水温高时弧菌风险大，牡蛎也在产卵。
+    rules:
+      - 16 岁及以上要南卡海水休闲钓鱼执照（采牡蛎、挖蛤都包括）。
+      - 季节：2026–27 季从 2026-10-01 开放到 2027 年 5 月（往年一般 5/16–9/30 关闭，SCDNR 可提前或延后，打 (843) 953-9300 问）。只准在日出前半小时到日落后半小时之间采。
+      - 只能在州立贝类区（State Shellfish Grounds，编号 S 开头）和公共贝类区（Public，编号 R 开头）采；养殖许可区（Culture Permit）要有持证人书面许可。SCDES 因细菌超标关闭的区域插黄色警示牌，"有条件"区大雨后临时关闭，不一定插牌。
+      - 每人每日最多 2 蒲式耳（US bushel）牡蛎和/或半蒲式耳蛤；蛤厚度至少 1 英寸；任何 7 天内最多采 2 天；每条船、每辆车（或船加车）最多装 3 份个人限额，不论有几个人。
+      - 不准用铲子、刮耙、夹钳、拖耙（scoops、scrapes、tongs、dredges），除非有许可；一般用手锤、牡蛎刀和手套徒手采。
+      - Beaufort 县 Parris 岛的 S064 贝类区只在每周二、周四开放（看贝类区地图说明）。
+      - 采回的牡蛎壳请送到 SCDNR 的牡蛎壳回收点（用来重建牡蛎礁），问 (843) 953-9841。
+    gear:
+      - 潮汐表（大退潮、低潮前后 1–2 小时最好）
+      - 及膝或更高的防滑靴、厚手套（牡蛎壳像刀片）
+      - 牡蛎锤（culling iron 或小锤）、蛤耙
+      - 1 英寸量规（量蛤厚度）
+      - 网袋或篮子、冷藏箱
+      - 执照（手机电子版也可）
+      - 防蚊液（盐沼里沙蝇多）
+    sources:
+      - title: SCDNR 休闲贝类规定（季节、限额、SCDES 关闭说明）
+        url: https://www.dnr.sc.gov/marine/shellfish/regs.html
+      - title: SCDNR 休闲贝类区地图（含互动地图入口）
+        url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+      - title: SCDES 贝类监测项目
+        url: https://des.sc.gov/programs/bureau-water/aquatic-science/shellfish-monitoring-program-overview
+  shore:
+    intro: |
+      南卡岸上的玩法：Grand Strand 一带的付费钓鱼码头（pier）上钓 whiting（王鱼）、spot、大西洋黄鱼（croaker）、西班牙鲅和鲨鱼，码头上不用自己买执照；Charleston 到 Beaufort 的潮沟、码头和桥边钓红鼓、斑点海鳟、羊头鲷和比目鱼；夏秋在码头和潮沟边用手线绑鸡脖子抓蓝蟹，用手抛网（cast net）撒白虾，这些都是南卡最普及的家庭活动。
+      季节大致是：3–5 月羊头鲷、黑鼓、红鼓；5–6 月西班牙鲅和军曹鱼进近岸；夏季 whiting、spot、鲨鱼和蓝蟹；8–11 月白虾（9–11 月诱饵捕虾季）、秋季 spot 洄游、红鼓和斑点海鳟最好；冬季在潮沟里钓斑点海鳟、红鼓群和羊头鲷。
+    rules:
+      - 16 岁及以上要南卡海水休闲钓鱼执照；在持牌付费钓鱼码头上钓、或只用 3 个以内手抛蟹网/折叠蟹笼/无钩手线抓蟹的人不用。
+      - 红鼓（2026-07-01 起）只留 18–25 英寸（总长）、每人每日 1 条、每船 2 条；斑点海鳟 ≥14 英寸、每日 10 条；两种都只能用竿钓或鱼叉（gig），12–2 月不准叉；联邦水域禁止留红鼓。
+      - 比目鱼（南方、夏季、海湾比目鱼合计）≥16 英寸、每人每日 5 条、每船 10 条；白天禁止叉比目鱼。羊头鲷 ≥14 英寸、每人 10 条、每船 30 条；黑鼓 14–27 英寸、5 条；whiting、spot、croaker 三种合计每日 50 条；蓝鱼 5 条；犬牙石首鱼（weakfish）≥12 英寸、1 条。
+      - 用 4/0 以上的钩和天然饵钓 gamefish（红鼓、斑点海鳟、军曹鱼、大海鲢、条纹鲈）必须用非不锈钢、不偏的圆钩。gamefish 不准卖。
+      - Horry 县（Myrtle Beach 一带）禁止在海上钓鱼码头下面、码头两侧 50 英尺内和码头尽头以外的水域岸钓；船不准进入商业钓鱼码头 300 英尺内钓鱼。
+      - 海鲶（hardhead、gafftopsail）禁止持有；鲎（马蹄蟹）没有许可不准抓。
+      - 蓝蟹：壳宽（两侧尖刺之间）≥5 英寸；抱卵母蟹放回；2026-27 起每人每日 1 蒲式耳、每船 2 蒲式耳。蟹笼（有执照 2 个，加附加证 5 个）要黄色浮标、写姓名地址或执照号、无人看管不得超过 5 天，不准放在公共船坡 200 码内。
+      - 白虾、褐虾（不用饵）：5/1–12/15 每天每船（没船时每人）最多 48 夸脱带头或 29 夸脱去头；12/16–4/30 每人或每船在水上最多 12 打。诱饵捕虾只在诱饵季、要诱饵执照，手抛网网目至少 ½ 英寸（方目）。不准用虾笼，拖网要商业执照。
+    gear:
+      - 7 英尺中型竿（码头、潮沟）、10–12 英尺冲浪竿（海滩）
+      - 钓 whiting 用高低钩钓组和沙虫、虾；钓红鼓、斑点海鳟用活虾、mud minnow 浮漂钓组，或软饵 jighead
+      - 4/0 以上用天然饵时必须换圆钩
+      - 量鱼尺（红鼓有 slot，量总长）
+      - 捕蟹：手线和鸡脖子、长柄抄网、折叠蟹笼、量蟹尺、篮子
+      - 手抛网（cast net，捕虾用 ¼–⅜ 英寸网目，诱饵季至少 ½ 英寸方目）和带盖的桶
+    sources:
+      - title: 南卡 2026–27 一般规定（执照、钓法、码头附近禁钓、SMZ）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+      - title: 南卡 2026–27 鱼类尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类工具规定（蟹笼、捕虾）
+        url: https://www.eregulations.com/southcarolina/fishing/crustacean-shellfish-methods-devices
+      - title: 南卡 2026–27 执照和费用
+        url: https://www.eregulations.com/southcarolina/fishing/licenses-fees
+  boat:
+    intro: |
+      南卡的出海船集中在 Little River、Murrells Inlet、Charleston（Shem Creek）和 Hilton Head：半日 headboat 在离岸 3–20 英里的人工鱼礁和礁盘上钓黑鲈、鲨鱼、灰鳞鲀，全日和 11–12 小时的墨西哥湾流（Gulf Stream）航次钓鬼头刀、刺鲅、金枪鱼、红鲷以外的礁鱼，还有夜航。坐持牌出租船钓鱼不用自己买执照。自己开船的话，近岸潮沟和人工鱼礁钓红鼓、军曹鱼、西班牙鲅，秋季可以诱饵捕虾。
+      南卡外海多数礁鱼在联邦水域（3 海里以外），按南大西洋渔业管理委员会（SAFMC）和 NOAA 的规定，而且季节常因限额用完而提前关闭：2026 年石斑（gag）8/2 起关闭到 2027-04-30，红鲷只在 10 月和 12 月开了两季。出海前用 Fish Rules App 或 safmc.net 查当天是否开放。
+    rules:
+      - 坐持牌 charter / headboat 的乘客不用执照；自己开船的 16 岁以上要南卡海水执照。
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器、带好随时可用的减压下沉器（descending device，至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩。州水域（3 海里内）礁鱼没有关闭季，联邦水域的关闭季见各物种。
+      - 红鲷：联邦水域只有公布的季节能留；2026 年第二季 12/1–12/31，每人每日 1 条、≥20 英寸，必须有免费红鲷试验许可并用 VESL 申报和 24 小时内报告，出海和回港都要在南卡；释放有气压伤的红鲷必须用下沉器。
+      - 石斑（gag）和黑石斑：联邦水域 2026-08-02 至 2027-04-30 关闭 gag、1/1–4/30 关闭黑石斑；开放时每人每日 1 条（gag 或黑石斑二选一）、联邦水域每船 2 条、≥24 英寸，算在每人 3 条石斑合计里，出租船船长船员不能留。
+      - 大西洋黑鲈 ≥13 英寸、每日 7 条；大琥珀鰤（greater amberjack）4 月关闭、≥28 英寸叉长、每日 1 条；灰鳞鲀 ≥12 英寸叉长；红 porgy 只在 5–6 月开放；golden tilefish 2026-03-21 至 12-31 关闭，blueline tilefish 2026-09-01 至 2027-04-30 关闭；Warsaw、speckled hind、Nassau 和 goliath 石斑禁止持有。
+      - 军曹鱼 ≥36 英寸叉长、每人每日 1 条：Jeremy Inlet 以南州水域 5/1–5/31 关闭、每船 3 条；以北州水域和联邦水域每船 6 条；州水域只能竿钓或 gig。
+      - 鬼头刀 ≥20 英寸叉长、每人 10 条、每船 54 条（headboat 不限船）；王鲭 ≥24 英寸叉长、3 条；西班牙鲅 ≥12 英寸叉长、15 条；刺鲅 2 条。
+      - 32 个人工鱼礁特别管理区（SMZ，如 Capers、Charleston 60、Edisto 40/60、Fripp Island、Hilton Head、Little River Offshore、Paradise、Vermillion 等）只能用手持钩钓和鱼枪（不准用 powerhead）。Devil's Hole、Area 51、Area 53 三个产卵特别管理区和 4 个海洋保护区（Northern SC、Edisto、Charleston Deep Artificial Reef、Snowy Grouper Wreck）禁止钓和持有礁鱼（拖钓表层鱼可以）。
+      - 诱饵捕虾（9 月中到 11 月初）：每份执照/每船最多 10 根杆，杆直径 ≤1 英寸、贴反光带、挂编号牌、彼此在 100 码内，离码头和船坡 50 码以上；每套杆每天 48 夸脱带头或 29 夸脱去头。
+    gear:
+      - 晕船药（Gulf Stream 航次单程 2 小时以上，浪大）
+      - headboat 一般提供竿和饵，自带的话：中重型竿、高低钩钓组、圆钩、4–16 盎司铅坠
+      - 减压下沉器和去钩器（自己开船钓礁鱼必须有）
+      - 冷藏箱和冰、手套、防晒
+      - 现金（船员小费、洗鱼费）
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: 南卡 2026–27 鱼类尺寸和限额（军曹鱼、鲭鱼、鬼头刀）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: SCDNR 2026 南卡红鲷季
+        url: https://dnr.sc.gov/redsnapper/
+      - title: NOAA Fisheries：2026 南大西洋休闲红鲷季和州试验许可（FB26-052）
+        url: https://www.fisheries.noaa.gov/bulletin/noaa-fisheries-announces-2026-federal-recreational-red-snapper-season-and-issuance
+      - title: SAFMC：gag 石斑联邦规定
+        url: https://safmc.net/species/grouper-gag/
+      - title: SAFMC：军曹鱼联邦规定（含南卡 Jeremy Inlet 分界说明）
+        url: https://safmc.net/species/cobia/
+  dive:
+    intro: 南卡外海水深、能见度一般，潜水主要是坐潜水船到 15–40 英里外的沉船、人工鱼礁和墨西哥湾流边的礁盘，夏秋水温和能见度最好，用鱼枪打大西洋黑鲈、灰鳞鲀、白鲳（spadefish）、琥珀鰤和石斑（季节内）。近岸河口水浑、潮流急，不适合休闲潜水和采贝。
+    rules:
+      - 16 岁及以上用鱼枪打鱼要南卡海水执照，尺寸、限额和季节同钓鱼。
+      - 红鼓、斑点海鳟和州水域里的军曹鱼，法规写的是只能用竿钓或 gig（叉）。南卡手册把 gig、spear 列在同一节，但又说白天禁止叉比目鱼的规定"不包括水下鱼枪"；水下鱼枪能不能打这几种鱼，本站未能核实，下水前打 SCDNR 海洋资源处 (843) 953-9300 确认，拿不准就不要打。
+      - 礁鱼（snapper-grouper）同样要遵守联邦关闭季：2026-08-02 至 2027-04-30 gag 关闭；红鲷只在公布的季节内、持试验许可时可以留（2026 年 12/1–12/31）。
+      - 人工鱼礁 SMZ 内可以用鱼枪，但禁止用 powerhead（bangstick）；用 bangstick 打的鱼一律不准持有。三个产卵特别管理区和 4 个海洋保护区内禁止打礁鱼。
+      - 龙虾（spiny lobster）在南卡少见，每人每日 2 只、头胸甲 ≥3 英寸，禁止用鱼枪等穿刺工具。
+    gear:
+      - 5 mm 湿衣（夏季），冬季 7 mm
+      - 潜水旗和浮标（DSMB）、潜水灯、潜水刀
+      - 鱼枪、鱼串、手套
+      - 量鱼尺
+    sources:
+      - title: 南卡 2026–27 一般规定（gig、鱼枪、SMZ、bangstick）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（龙虾）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+verified: 2026-12-19

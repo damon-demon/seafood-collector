@@ -1,0 +1,61 @@
+state: md
+region: middle-bay
+zone: chesapeake
+waters: [ bay-mainstem ]
+name_zh: Matapeake 钓鱼码头
+name_en: Matapeake Fishing Pier, Kent Island
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 38.9538
+  lng: -76.3568
+summary: Kent Island 西岸、Bay Bridge 东桥头以南几英里的县营码头，伸进切萨皮克湾湾体，水深流急。夏秋是中湾数一数二的岸钓点，可以钓 spot、croaker、白鲈、蓝鱼和条纹鲈，也能捕蓝蟹；有些年份 8–9 月有西班牙鲭和小红鼓。5–6 月偶尔有大黑鼓。
+species:
+  - id: blue-crab
+    activities: [ shore ]
+    note: 用手线、抄网或折叠蟹笼（后者要执照）。只留公蟹；这里算湾体，下午 5 点后只能用手线和抄网。
+  - id: spot
+    activities: [ shore ]
+    note: 7–10 月，沙蚕配小钩，量多；每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 6–9 月傍晚到夜里；≥9 英寸、25 条。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 湾体 5 月开放；6/1–7/31、9/1–12/5 留 19–24 英寸 1 条，8 月全面禁钓。用饵必须用圆钩；午夜到早上 5 点不能持有条纹鲈。
+  - id: bluefish
+    activities: [ shore ]
+    note: 夏秋追小鱼时用金属亮片；≥8 英寸、5 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 8–9 月偶尔有；≥14 英寸、15 条，在湾内必须带头带鳍上岸。
+  - id: red-drum
+    activities: [ shore ]
+    note: 夏末偶尔有小红鼓；18–26 英寸、3 条。
+  - id: black-drum
+    activities: [ shore ]
+    note: 5–6 月偶尔有大鱼，用软壳蟹或蛤肉；≥16 英寸、每人 1 条。
+  - id: summer-flounder
+    activities: [ shore ]
+    note: 夏季偶尔有，6/1 起 ≥17½ 英寸。
+best_time: 6–10 月。
+access: 从 US-50/301 过 Bay Bridge 后走 Exit 37，沿 MD-8 往南约 2–3 英里到 Matapeake Clubhouse 旁的码头。码头由 Queen Anne's 县管理，钓鱼要另买码头许可，在现场买；在旁边下水要另买车辆许可。价格和开放时间以县政府页面为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 码头外端水流急，用重铅；有风浪时码头湿滑。
+  - 夏末有海荨麻水母。
+tips:
+  - 这里不是免执照区，16 岁以上要 Bay and Coastal 执照，外加县码头许可。
+  - 南边的 Romancoke 码头截至 2026-12-04 因风暴损坏关闭。
+sources:
+  - title: Queen Anne's 县：Landings and Piers（Matapeake 码头、Romancoke 关闭公告）
+    url: https://qac.org/1009/Landings-and-Piers
+  - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+  - title: 马里兰蓝蟹规定：切萨皮克湾
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+verified: 2026-12-19
+tide_station: { id: "8572770", name: "Matapeake, Kent Island", distance_km: 0.4 }

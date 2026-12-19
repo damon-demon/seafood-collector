@@ -1,0 +1,218 @@
+name_zh: 马里兰
+name_en: Maryland
+coast: atlantic
+order: 9
+timezone: America/New_York
+agency:
+  name: 马里兰州自然资源部渔业与划船服务处（Maryland DNR Fishing and Boating Services）
+  url: https://dnr.maryland.gov/fisheries/
+license_summary: |
+  16 岁及以上在马里兰潮汐水域钓鱼（切萨皮克湾和它的潮汐支流、大西洋沿海湾、大西洋）要 Chesapeake Bay and Coastal Sport Fishing License。居民 $15，7 日 $6；非居民 $22.50，7 日 $12。65 岁以上居民可以买 $12 的 Senior Consolidated（含潮汐和淡水）。2026 年起执照在 MD Outdoors（mdoutdoors.maryland.gov）买，买后 365 天有效。
+  · 免费登记（Maryland Saltwater Angler Registration）：没有个人执照的人在下面这些情况要先免费登记——坐有 Bay and Coastal Sport Boat License（居民 $50、非居民 $100）的私人船、在免执照钓鱼区（license-free fishing area）钓、持弗吉尼亚海水执照来马里兰钓、滨水业主在自家岸边钓。
+  · 免执照：16 岁以下；免费钓鱼日（每年 6 月头两个星期六和 7 月 4 日，也不用登记）；坐持照 charter 船，或在持照商业钓鱼码头（如 Ocean City 的 Oceanic Pier）钓。
+  · 互认：持弗吉尼亚海水执照的人登记后可以在马里兰潮汐水域钓；马里兰 Bay 执照可以在 Woodrow Wilson 桥下游的波托马克河主河道钓。波托马克河主河道归 Potomac River Fisheries Commission（PRFC）管，季节限额和马里兰不同，本站没有收录。
+  · 捕蓝蟹（切萨皮克湾）：用手线、抄网不要执照，但只能按无执照限额（每人每天 2 打公硬壳蟹、1 打软壳或 peeler）。16 岁以上用折叠蟹笼、蟹圈，或任何年龄用 trotline、seine、自用 eel pot，都要休闲捕蟹执照：居民 $5，非居民 $10，已有 Bay 钓鱼执照的居民 $2；买 $15 的捕蟹船执照贴在船上，船上的人都不用再办。大西洋沿海湾捕蟹不要执照。
+  · 牡蛎、蛤：只有马里兰居民可以采牡蛎，要 $10 休闲牡蛎执照（16 岁以下免，滨水业主可以免费登记）。挖硬壳蛤不要执照；非居民不能采牡蛎，只能在 Worcester 县（Ocean City、Assateague 一带的沿海湾）挖蛤。
+  · 联邦水域（离岸 3 海里外）钓金枪鱼、鲨鱼、剑鱼、旗鱼，要 NOAA HMS Angling Permit。钓 tilefish 要联邦休闲 tilefish 许可，回港后 24 小时内报告。
+zones:
+  - id: chesapeake
+    name_zh: 切萨皮克湾及潮汐支流
+    short_zh: 切萨皮克湾
+    name_en: Chesapeake Bay and its tidal tributaries
+    range: |
+      北起 Susquehanna 河口（Havre de Grace），南到马里兰/弗吉尼亚州界（Smith Island 以南、Pocomoke Sound），包括湾体、Tangier 和 Pocomoke Sound，以及所有潮汐支流：Patapsco、Severn、South、Chester、Choptank、Patuxent、Nanticoke 等。
+      条纹鲈在这里只能留 19–24 英寸，季节按月分段；蓝蟹季节 4/1–12/15，只准留公蟹。Susquehanna Flats、Susquehanna 河下游和 Northeast River 的条纹鲈另有时间表。波托马克河主河道归 PRFC 管，规定不同，不在这一区。
+  - id: atlantic-coastal
+    name_zh: 大西洋与沿海湾
+    short_zh: 大西洋/沿海湾
+    name_en: Atlantic Ocean, Coastal Bays and their tributaries
+    range: 特拉华州界（Fenwick Island）到弗吉尼亚州界之间离岸 0–3 海里的大西洋，以及 Assawoman、Isle of Wight、Sinepuxent、Newport、Chincoteague 湾和它们的潮汐支流，都在 Worcester 县（Ocean City、Assateague）。条纹鲈全年开放，只能留 28–31 英寸；蓝蟹季节 4/1–12/31，不要执照。
+waters:
+  - id: bay-mainstem
+    name_zh: 切萨皮克湾湾体（不含支流）
+    short_zh: 湾体
+    zone: chesapeake
+    description: 切萨皮克湾湾体本身，不含各条河、溪、小湾和 Sound。有两项规定只适用于这里。一是条纹鲈 5 月只在湾体开放：5/1–15 在 Brewerton 航道以南，5/16–31 在 Hart-Miller 岛南角到 Tolchester 一线以南。Tangier、Pocomoke Sound 和少数河口段 5 月也开，见条纹鲈法规。二是休闲捕蟹每天最晚到下午 5 点，支流是到日落。
+regions:
+  - id: upper-bay
+    name_zh: 上湾（Bay Bridge 以北）
+    description: Chesapeake Bay Bridge 以北到 Susquehanna 河口，包括 Annapolis 以北的西岸、Baltimore 周边和东岸的 Rock Hall、Chester 河。水偏淡，夏秋在 Sandy Point 州立公园一带捕蟹，钓 spot、croaker、白鲈和条纹鲈；Rock Hall 是条纹鲈 charter 船的大港。
+    zones: [ chesapeake ]
+    tide_station: { id: "8575512", name: "Annapolis (US Naval Academy)", lat: 38.9839, lng: -76.48 }
+  - id: middle-bay
+    name_zh: 中湾（Bay Bridge 至 Patuxent 河口）
+    description: Bay Bridge 以南到 Patuxent 河口和 Choptank 河一带，包括 Kent Island、Chesapeake Beach、Deale、Tilghman Island 和 Cambridge。Matapeake 码头和 Kent Island 一带夏秋捕蟹、钓 spot 和 croaker，5–6 月 Bay Bridge 附近有黑鼓；Chesapeake Beach、Deale 和 Kent Island 有大批 charter 船。
+    zones: [ chesapeake ]
+    tide_station: { id: "8572770", name: "Matapeake, Kent Island", lat: 38.9567, lng: -76.355 }
+  - id: lower-bay
+    name_zh: 下湾与 Tangier Sound
+    description: Patuxent 河口（Solomons）以南到弗吉尼亚州界，包括西岸的 Point Lookout 和东岸 Crisfield、Janes Island 一带的 Tangier Sound。这一段盐度最高：夏秋有 croaker、spot、蓝鱼、西班牙鲭、斑点海鳟和小红鼓；Crisfield 一带以软壳蟹出名。
+    zones: [ chesapeake ]
+    tide_station: { id: "8577330", name: "Solomons Island", lat: 38.3167, lng: -76.4517 }
+  - id: coastal
+    name_zh: 大西洋海岸（Ocean City、Assateague）
+    description: Worcester 县的大西洋海岸和沿海湾。Ocean City Inlet 的防波堤和码头钓 fluke、条纹鲈、黑鲷（tautog）和 sheepshead；后湾捕蟹、挖硬壳蛤；Assateague 海滩可以冲浪钓。West Ocean City 港出海船，headboat 钓黑鲈，offshore 船去大陆架峡谷钓白枪鱼、金枪鱼和鲯鳅。
+    zones: [ atlantic-coastal ]
+    tide_station: { id: "8570283", name: "Ocean City Inlet", lat: 38.3283, lng: -75.0917 }
+alerts:
+  - title: 马里兰 2026 条纹鲈规定（切萨皮克湾分段季节，DNR 官方合作版手册）
+    url: https://www.eregulations.com/maryland/fishing/striped-bass
+    note: 截至 2026-12-19，切萨皮克湾 12/6–12/31 只能钓了放，不能用鳗鱼做饵。2027 年湾内季节以 DNR 公告为准。大西洋和沿海湾全年开放，只留 28–31 英寸 1 条。3 海里外的联邦水域禁止钓条纹鲈。
+  - title: DNR 渔业法规变更（年内新规定和征求意见）
+    url: https://dnr.maryland.gov/fisheries/pages/regulations/changes.aspx
+    note: 印刷版手册之后的改动都在这里。例如 2026-08-03 起红鼓改为 18–26 英寸、每人每日 3 条；2026-06-08 起黄鲈（yellow perch）潮汐水域每日 5 条。DNR 的公告栏（Public Notices）要开 JavaScript 才能看，本站没有收录，有疑问打 410-260-8300。
+  - title: MDE 贝类采捕水域关闭（Shellfish Closure Line 410-537-4450）
+    url: https://mde.maryland.gov/programs/Marylander/fishandshellfish/Pages/shellfishadvisory.aspx
+    note: 采牡蛎、挖蛤前先查。Restricted 区永远禁采；Conditional 区在 24 小时内降雨达 1 英寸或以上后临时关闭。截至 2026-12-19，没有条件关闭，也没有紧急关闭。旧号码 1-800-541-1210 已于 2025-10-31 停用。
+  - title: 马里兰蓝蟹规定（切萨皮克湾）
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+    note: 切萨皮克湾休闲捕蟹季节是 4/1–12/15，2026 年已经结束，2027-04-01 重开；沿海湾是 4/1–12/31。湾内只准留公蟹，星期三基本不准捕蟹，尺寸 7/15 起加大，详见岸钓规定。
+activities:
+  tidepool:
+    intro: |
+      马里兰没有礁石潮池。"赶海"主要有两种：一是在大西洋沿海湾（Assateague 岛的湾侧、Ocean City 后湾）的浅沙滩挖硬壳蛤，不要执照，非居民也可以挖；二是马里兰居民在切萨皮克湾秋冬手采、耙牡蛎。湾里最普及的海边活动是捕蓝蟹，写在"岸钓"里。
+      挖蛤和采牡蛎之前都要查 MDE 的贝类水域关闭图，只能在开放水域采。湾里有大量牡蛎保护区（sanctuary）和养殖租区，这些地方禁采。
+    rules:
+      - 硬壳蛤（hard clam / quahog）：不要执照。每人每日 250 个，最小 1 英寸（按厚度 transverse 量）。只能用手或手耙等手动工具，禁止机械采挖。非居民只能在 Worcester 县挖，也就是 Ocean City 和 Assateague 一带的沿海湾。
+      - 牡蛎：只限马里兰居民，要 $10 休闲牡蛎执照（16 岁以下免；滨水业主可以免费登记）。2026–27 季是 2026-10-01 到 2027-03-31，周一到周六日出到中午可以采，星期日不行。每人每日 100 个，最小 3 英寸（从壳顶量到壳缘最长处）。离开采集地点前就要量好，小的和空壳当场放回水里。只能用耙子、shaft tongs、徒手或潜水（含水肺）。
+      - 禁采的地方：养殖租区、牡蛎保护区（sanctuary）、Harvest Reserve 区和州政府关闭的水域。MDE 的 Restricted 区永远禁采；Conditional 区在 24 小时降雨 1 英寸以上后临时关闭，查 MDE 贝类地图或打 410-537-4450。保护区边界见 DNR 的 Shellfish Closure Area Book 和 Shellfish Waters and Gear 地图。
+      - 有人在进行商业采牡蛎或挖蛤的船上，其他人不能做休闲采捕。休闲渔获不能卖。
+      - 波托马克河主河道的贝类规定由 PRFC 定，和马里兰不同。
+      - Rangia 蛤（低盐水域的小蛤）：长 Rangia 的地方大多没有经过 MDE 检测，特别是离岸 200 英尺以内，不建议吃。
+      - 不能挖、拿或破坏钻纹龟（terrapin）和鳄龟的巢和蛋。
+    gear:
+      - 潮汐表：沿海湾低潮时水浅，好挖
+      - 潜水靴或旧运动鞋，防碎壳割脚
+      - 蛤耙（clam rake），或者用脚踩（treading）找
+      - 1 英寸（蛤）、3 英寸（牡蛎）量规
+      - 网袋或漂浮篮子
+      - 牡蛎要用的：厚手套、耙子或 shaft tongs、居民牡蛎执照
+      - 冰箱：贝类采上来尽快冷藏
+    sources:
+      - title: 马里兰牡蛎与蛤类休闲采捕规定（DNR 官方合作版手册，2026-10-02 更新）
+        url: https://www.eregulations.com/maryland/fishing/oysters-clams
+      - title: DNR 牡蛎页（休闲牡蛎执照、Shellfish Closure Area Book、Shellfish Waters and Gear 地图）
+        url: https://dnr.maryland.gov/fisheries/Pages/oysters/index.aspx
+      - title: MDE 贝类采捕水域关闭与条件关闭日志
+        url: https://mde.maryland.gov/programs/Marylander/fishandshellfish/Pages/shellfishadvisory.aspx
+      - title: 马里兰潮汐水域一般规定（禁止事项）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+  shore:
+    intro: |
+      马里兰岸上最有代表性的玩法是夏秋在切萨皮克湾的公园码头、桥边和护岸捕蓝蟹：手线绑鸡脖子，配长柄抄网和折叠蟹笼，一边捕蟹一边钓 spot、croaker、白鲈（white perch）和条纹鲈。大西洋一侧，Ocean City Inlet 的防波堤和码头钓 fluke、条纹鲈、黑鲷（tautog）和 sheepshead，Assateague 海滩冲浪钓 kingfish、红鼓和条纹鲈。16 岁以上在潮汐水域钓鱼要 Bay and Coastal 执照；在免执照钓鱼区只要免费登记。
+      季节大致是：4–5 月条纹鲈（湾内多为钓放）、白鲈；5–6 月 Bay Bridge 一带黑鼓，Ocean City 有 fluke 和 tautog；6–9 月蓝蟹、spot、croaker、蓝鱼；9–11 月秋季条纹鲈、大个 spot，下湾有斑点海鳟和红鼓；11–12 月 Ocean City 的 tautog 和条纹鲈。切萨皮克湾每年 8 月全面禁钓条纹鲈。
+    rules:
+      - 执照见本州执照说明。DNR 指定的免执照钓鱼区不用执照，但要免费登记，例如：Ocean City 125 街 Northside Park 码头、Chicago Ave 2–4 街护岸，Cambridge 的 Long Wharf，Crisfield 城市码头，Janes Island 州立公园的 Daugherty Creek 护岸，Havre de Grace 的 Tydings Park，Annapolis 的 MD 450 旧桥。
+      - 条纹鲈，切萨皮克湾（2026 年）：每人每日 1 条，19–24 英寸。6/1–7/31 和 9/1–12/5 全湾可以留。5 月只开湾体，以及 Tangier、Pocomoke Sound 和少数河口段。1–2 月和 12/6–12/31 全湾只能钓了放，不能用鳗鱼做饵。3–4 月只有 Abbey Point–Worton Point 一线以南可以钓放，产卵河和上湾产卵区禁钓。8 月全面禁钓，连钓放也不行。
+      - 条纹鲈的通用规定：午夜到早上 5 点在湾内不能持有条纹鲈；用鱼、蟹、虫或加工饵钓条纹鲈，必须用不偏的圆钩（non-offset circle hook）；不能用 gaff 或手抛网把条纹鲈弄出水；不能当饵，不能用鱼枪，不能挑拣换大的（cull）。大西洋和沿海湾全年开放，只能留 28–31 英寸 1 条；3 海里外的联邦水域禁止。
+      - 其他常见鱼（湾内和大西洋相同，另外注明的除外）：croaker ≥9 英寸，25 条；spot 不限尺寸，50 条；fluke 1/1–5/31 ≥16 英寸、6/1–12/31 ≥17½ 英寸，4 条；蓝鱼 ≥8 英寸，岸钓和私人船 5 条、出租船 7 条；weakfish ≥13 英寸，1 条；黑鼓 ≥16 英寸，1 条（每船 6 条）；红鼓 18–26 英寸，3 条；斑点海鳟 ≥14 英寸，4 条；sheepshead ≥12 英寸，4 条；西班牙鲭 ≥14 英寸，15 条；黑鲈 ≥12½ 英寸，5/1–12/31，15 条；黑鲷 ≥16 英寸，1/1–5/15 4 条、7/1–10/31 2 条、11/1–12/31 4 条，5/16–6/30 只能钓放；scup（沿海）≥9 英寸，30 条；白鲈用钩钓不限尺寸、不限量。
+      - 钓具：每根线最多 2 个钩或 2 组钩；州水域禁止用 Sabiki 钓组和 mackerel tree。切萨皮克湾打窝（chumming）必须用不偏圆钩；用活鱼饵也必须用不偏圆钩，只有不到 4 英寸的小鱼可以用 J 钩，spot 和白鲈不在此列。3/1–12/31 在湾内用鱼、蟹、虫或加工饵，只能用不偏圆钩或 J 钩。切萨皮克湾 12/6–5/15 和 8 月不能用鳗鱼做饵。
+      - 抓饵：手抛网半径不超过 10 英尺；seine 宽不超过 50 英尺、高不超过 5 英尺，网目不超过 ¼ 英寸，只能抓小鱼饵；饵笼每人 1 个，要写姓名地址或 DNRid，每天检查。
+      - 休闲渔获不能买卖。禁止穿毡底或其他吸水材料鞋底的涉水靴。船上的鱼如果有尺寸限制，切成无法量尺寸状态的不能超过 15 磅；条纹鲈必须整条带回。
+      - 蓝蟹，切萨皮克湾：季节 4/1–12/15。只能留公蟹，任何母蟹（硬壳或 peeler）和抱卵蟹都不准持有。最小尺寸（量两侧尖刺之间）：公硬壳蟹 4/1–7/14 5 英寸、7/15–12/15 5¼ 英寸；公 peeler 4/1–7/14 3¼ 英寸、7/15 起 3½ 英寸；软壳 3½ 英寸。
+      - 蓝蟹限额（切萨皮克湾）：无执照每人每天 2 打公硬壳蟹，加 1 打软壳或公 peeler；有执照每人 1 蒲式耳（不用蒲式耳筐装就是 6 打），加 2 打软壳或 peeler。船限见船钓规定。
+      - 捕蟹时间（切萨皮克湾）：支流 5–9 月是日出前半小时到日落，4 月和 10 月到 12/15 是日出后半小时到日落；湾体开始时间相同，但下午 5 点就要结束。手线、抄网和登记过的滨水蟹笼 24 小时都可以用。星期三不准捕蟹，例外是手线、抄网、私人滨水蟹笼，以及周三或周四碰上州或联邦假日的那一周。
+      - 捕蟹工具（切萨皮克湾）：有执照的人每船合计最多 30 个折叠蟹笼或蟹圈，trotline 最长 1,200 英尺（两端浮标同色同形，写 DNRid）。折叠笼底不大于 20×15 英寸，最多 4 个侧面，必须手拉才关门；自动关门的"Crab Alert"笼违法。蟹圈直径不超过 30 英寸。没系在码头或船上的要挂写 DNRid 的浮标，离别人的装备至少 100 英尺。禁止水肺抓蟹。
+      - 滨水业主每处物业最多 2 个蟹笼，每年免费登记。笼子放在离岸 100 码内，写 DNRid，要装防龟装置（不大于 1¾×4¾ 英寸）和两个逃生环（2 3/16、2 5/16 英寸）。
+      - 蓝蟹，大西洋沿海湾：季节 4/1–12/31，不要执照，没有时段限制。硬壳 ≥5 英寸，软壳 ≥3½ 英寸，peeler 4/1–7/14 ≥3¼ 英寸、之后 ≥3½ 英寸；成熟母蟹不限尺寸，可以留，抱卵蟹禁止。每人 1 蒲式耳（或 6 打），每船 2 蒲式耳（或 12 打）。每人最多 10 个折叠蟹笼或蟹圈，2 人以上的船合计 25 个；trotline 600 英尺，2 人以上的船可以放 2 条。装备要写姓名地址。
+    gear:
+      - 捕蟹：手线（绑鸡脖子或鱼头）、长柄抄网、折叠方笼或蟹圈、量蟹尺（湾内 7/15 以后是 5¼ 英寸）、蒲式耳筐或冷藏箱（蟹要干放、不要泡水）
+      - 码头底钓：7 英尺中轻型竿、高低钩钓组、#4–#1 小钩、沙蚕（bloodworm）、鲜虾或鱿鱼条
+      - 钓条纹鲈：不偏圆钩（用饵时必须用）、橡胶网抄网（钓放时少伤鱼）
+      - Ocean City 防波堤：带钉防滑鞋、绿蟹或沙蟹做饵钓 tautog 和 sheepshead
+      - 冲浪钓：10–12 英尺冲浪竿、3–6 盎司金字塔铅、沙钉（sand spike）
+      - 驱虫剂、头灯
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰 2026 条纹鲈规定
+        url: https://www.eregulations.com/maryland/fishing/striped-bass
+      - title: 马里兰潮汐水域钓具和一般规定（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+      - title: 马里兰蓝蟹规定：切萨皮克湾（2026-08-04 更新）
+        url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+      - title: 马里兰蓝蟹规定：大西洋沿海湾
+        url: https://www.eregulations.com/maryland/fishing/blue-crabs-atlantic
+      - title: 马里兰休闲捕蟹执照与滨水蟹笼登记
+        url: https://www.eregulations.com/maryland/fishing/recreational-crabbing-licenses-crab-pot-registration
+      - title: 马里兰免执照钓鱼区
+        url: https://www.eregulations.com/maryland/fishing/license-free-fishing-areas
+      - title: COMAR 08.02.03.10 切萨皮克湾休闲捕蟹限额
+        url: https://dsd.maryland.gov/regulations/Pages/08.02.03.10.aspx
+      - title: COMAR 08.02.03.11 捕蟹季节与时间
+        url: https://dsd.maryland.gov/regulations/Pages/08.02.03.11.aspx
+      - title: DNR 蓝蟹规定页（"Crab Alert"自动关门蟹笼违法）
+        url: https://dnr.maryland.gov/fisheries/pages/regulations/blue-crab.aspx
+  boat:
+    intro: |
+      马里兰出船分两类。一类在切萨皮克湾里，从 Rock Hall、Kent Island、Chesapeake Beach、Deale、Solomons、Crisfield 等港口出 charter 船：拖钓、打窝或轻装钓条纹鲈，夏秋底钓 spot、croaker，也钓蓝鱼和西班牙鲭，5–6 月在 Bay Bridge 一带钓黑鼓。另一类从 Ocean City（West Ocean City 港）出大西洋：headboat 去沉船和人工鱼礁钓黑鲈，offshore 船去 60–80 英里外的大陆架峡谷钓白枪鱼、黄鳍金枪鱼和鲯鳅（mahi）。Ocean City 自称"白枪鱼之都"（White Marlin Capital of the World）。坐持照 charter 船不需要自己的执照。
+      切萨皮克湾湾面开阔，下午常起南风浪，小船注意天气。
+    rules:
+      - 持照 charter 船的乘客不用执照；坐有 Bay and Coastal Sport Boat License 的私人船，没有个人执照的乘客要免费登记。
+      - 条纹鲈的湾内季节和规格见岸钓规定。3/1–5/15 在湾内拖钓必须用无倒刺钩，禁止 stinger（拖尾）钩，最多 6 根线。船上的条纹鲈必须整条带回，不能切片，也不能挑拣换大的。3 海里外的联邦水域（EEZ）禁止钓、骚扰或持有条纹鲈。
+      - 蓝蟹船限（切萨皮克湾）：船上全是无执照的人，1 人限 2 打公硬壳蟹，2 人以上限 4 打。船上有 1 名持照者，或船有捕蟹船执照，限 1 蒲式耳（或 6 打）；2 名以上持照者限 2 蒲式耳（或 12 打）。trotline 每船 1,200 英尺，折叠笼和蟹圈每船合计 30 个。
+      - cobia（军曹鱼）≥43 英寸全长，6/15–9/20 可留：每人每日 1 条，船上 2 人以上每船最多 2 条；其余时间只能钓放。黑鼓每人 1 条，每船最多 6 条。
+      - HMS：在联邦水域钓金枪鱼、鲨鱼、旗鱼、剑鱼要 HMS Angling Permit，出租船由船方持许可。蓝鳍金枪鱼 27 至不足 73 英寸（弯叉长），私人船每船每天最多 2 条，charter 船 3 条，其中 47–73 英寸的都最多 1 条；73 英寸以上的 trophy 2026 年已全部关闭。黄鳍 ≥27 英寸，每人每天 3 条。持 HMS 许可的人，蓝鳍渔获和死亡丢弃、非比赛的旗鱼和剑鱼渔获，要在 24 小时内电子报告。
+      - 鲯鳅每人每日 10 条，每船 54 条；wahoo 每人 2 条（适用于联邦水域）。
+      - 鲨鱼：只能用手线或竿钓，用可锈蚀的非不锈钢圆钩（飞蝇和假饵除外），身边要带能快速剪断前导线或钩子的工具。sandbar、dusky、sand tiger、shortfin mako、oceanic whitetip 等不在可留名单上的都要放生。不能在海上切片或割鳍，头、尾、鳍要连在鱼身上带回。2026 年起不再要求给鲨鱼挂牌报告。
+      - tilefish：弗吉尼亚/北卡州界以北，私人船出海前要有联邦休闲 tilefish 许可；以 tilefish 为目标或留了 tilefish 的航次，回港后 24 小时内用 eVTR 报告。联邦规定：blueline 5/15–11/14，私人船每人 3 条；golden 全年，每人 8 条。
+      - 龙虾（大西洋）：头胸甲长 3⅜–5¼ 英寸，4/1–1/31 可以抓。必须整只上岸，禁止用鱼枪，抱卵母虾不能留。
+      - 不能在 Conowingo 大坝上下游 400 码内开船。
+    gear:
+      - 救生衣、VHF 无线电（湾面下午常起风浪）
+      - 晕船药（Ocean City 外海和峡谷航次）
+      - 不偏圆钩（湾内打窝、活饵必用）、无倒刺钩（3/1–5/15 拖钓）
+      - 橡胶网抄网、量鱼尺
+      - 冷藏箱和冰、手套
+      - charter 和 headboat 通常提供竿、饵和执照，出发前问清楚
+    sources:
+      - title: 马里兰 2026 条纹鲈规定
+        url: https://www.eregulations.com/maryland/fishing/striped-bass
+      - title: 马里兰执照与收费（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/licenses-fees
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（含 tilefish 许可与报告）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰鲨鱼规定（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/sharks
+      - title: 马里兰高度洄游鱼类（HMS）报告规定
+        url: https://www.eregulations.com/maryland/fishing/highly-migratory-species
+      - title: NOAA 蓝鳍金枪鱼休闲季节与限额（2026-12-11 更新）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NOAA 大眼、长鳍、黄鳍、鲣鱼休闲限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bigeye-albacore-yellowfin-and-skipjack-tuna
+      - title: NOAA 大西洋东北部休闲法规（tilefish，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: COMAR 08.02.03.10 切萨皮克湾休闲捕蟹限额（船限）
+        url: https://dsd.maryland.gov/regulations/Pages/08.02.03.10.aspx
+  dive:
+    intro: 马里兰的休闲潜水不多。切萨皮克湾水浑、流急、船多，很少有人去潜；能潜的主要是 Ocean City 外海的沉船和人工鱼礁，由 DNR、Maryland Artificial Reef Initiative 和 Ocean City Reef Foundation 投放，礁上有黑鲈、黑鲷（tautog）和龙虾。潜水员可以用鱼枪打大多数鱼，但条纹鲈、鲨鱼、龙虾不准用鱼枪。马里兰居民可以潜水（含水肺）手采牡蛎；禁止用水肺抓蓝蟹。
+    rules:
+      - 用鱼枪打鱼要和钓鱼一样的执照，尺寸、限额也和钓鱼相同。
+      - 鱼枪、弓箭必须连着回收线；gig 必须手推，最多三齿。距离任何人、公共或私人游泳区、潜水旗、有人的鸭棚，或者别人的船，都要在 100 码以外，事先得到对方同意的除外。
+      - 鱼枪、gig、弓箭不能用来打：条纹鲈及其杂交种、各种鳟鱼、walleye、北方狗鱼、muskellunge、大口和小口黑鲈、鲨鱼、龙虾、鳄龟，以及受威胁和濒危物种。
+      - 龙虾只能手抓：头胸甲长 3⅜–5¼ 英寸，4/1–1/31，抱卵母虾不能留，必须整只上岸。
+      - 牡蛎可以潜水手采（只限马里兰居民，要牡蛎执照）：10/1–3/31，周一到周六日出到中午，每人 100 个，≥3 英寸，保护区和租区禁采。
+      - 禁止水肺潜水抓蓝蟹。
+    gear:
+      - 7 mm 湿衣或干衣（大西洋外海温跃层以下很冷）
+      - 潜水旗和浮标、潜水灯（沉船里暗）
+      - 量龙虾尺、网袋、手套
+      - 带回收线的鱼枪
+    sources:
+      - title: 马里兰潮汐水域钓具规定（鱼枪、gig、弓箭条款）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+      - title: 马里兰人工鱼礁
+        url: https://www.eregulations.com/maryland/fishing/artificial-reefs
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（龙虾）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰牡蛎与蛤类休闲采捕规定（潜水采牡蛎）
+        url: https://www.eregulations.com/maryland/fishing/oysters-clams
+      - title: 马里兰蓝蟹规定：切萨皮克湾（禁止水肺抓蟹）
+        url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+mpa:
+  file: mpa-md.geojson
+  source: MD DNR
+  url: https://dnr.maryland.gov/fisheries/Pages/oysters/sanctuaries.aspx
+verified: 2026-12-19

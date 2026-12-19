@@ -1,0 +1,55 @@
+state: nc
+region: northern-obx
+zone: north-of-hatteras
+name_zh: Nags Head Pier（Nags Head 钓鱼码头）
+name_en: Nags Head Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 35.9736, lng: -75.6304 }
+summary: Nags Head 北部 Milepost 11.5 的老牌木结构钓鱼码头，2026 年换了新业主继续营业，有钓鱼票和观光票、码头上的渔具店和餐厅。离 Kill Devil Hills、Kitty Hawk 的度假屋近，傍晚来钓 sea mullet、spot 很方便。
+species:
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: sea mullet，码头下的浅槽最多。
+  - id: northern-kingfish
+    activities: [ shore ]
+  - id: spot
+    activities: [ shore ]
+    note: 秋季大群。
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋；每人每日 5 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季清晨金属假饵。
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季；只留 18–27 英寸 1 条。
+  - id: black-drum
+    activities: [ shore ]
+    note: 春秋用蟹肉、虾；14–25 英寸，另可留 1 条 25 英寸以上，每日 10 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 贴码头桩用小蟹、藤壶；≥14 英寸、5 条。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: 目前禁止持有，只在每年公告的短季可留。
+best_time: 春季 4–5 月和秋季 9–11 月；夏季西班牙鲅和蓝鱼。冬季鱼少，风大时码头上很冷。
+access: 3335 S. Virginia Dare Trail, Nags Head（Milepost 11.5，Old Beach Road 旁）。官网写钓鱼码头和渔具店每天 6:00–22:00 营业；码头餐厅、海滩酒吧同址。电话 (252) 441-4200。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 老木码头，雨后木板湿滑；大风天注意安全。
+tips:
+  - 北卡海洋钓鱼码头的执照都含 blanket 权利，买码头钓鱼票一般就不用自己办 CRFL；买票时确认一下。
+  - 码头有直播摄像头和"Pier Info & Rates"页面，出发前可以看海况。
+sources:
+  - title: Nags Head Pier 官网（营业时间、钓鱼票）
+    url: https://www.nagsheadpier.com/
+  - title: NCDMF 休闲执照常见问题（码头 blanket 执照）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses/recreational-license-faqs
+verified: 2026-12-19
+tide_station: { id: "8652226", name: "Jennettes Pier, Nags Head (ocean)", distance_km: 7.9 }

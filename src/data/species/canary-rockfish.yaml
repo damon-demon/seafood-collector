@@ -16,13 +16,8 @@ lookalikes:
     species: vermilion-rockfish
     note: 体色橙红到深红带暗色斑驳，下巴和上颌摸起来粗糙，臀鳍下缘圆，尾鳍不分叉；金丝雀石斑是橙色带灰色斑驳、侧线有整条灰白带、下巴光滑、臀鳍斜。加州两者都有子限额（红石斑北区 4 条、其余 2 条；金丝雀 2 条）。
   - name: 黄眼石斑（Yelloweye Rockfish）
-    scientific: Sebastes ruberrimus
     note: 禁捕。橙红色、眼睛鲜黄，眼睛上方有一块粗糙的锉状区域，鳍尖发黑；小鱼体侧有两条从头到尾的白色纵带。拿不准就用 descending device 放回。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/616141651/medium.jpg
-      credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/616141651
+    species: yelloweye-rockfish
 habitat: 成鱼多在约 50–250 m 的岩礁、碎石底和礁石边缘上方，常成群离底活动；小鱼在较浅的礁石区。阿拉斯加到下加州都有，加州主要在 Point Conception 以北，北加最多。
 distribution:
   ca: [ norcal, bayarea, central ]

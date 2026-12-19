@@ -28,6 +28,12 @@ habitat: 热带、亚热带外海表层，随暖水团移动；常聚在漂浮�
 distribution:
   ca: [ socal ]
   hi: [ oahu, maui-nui, hawaii-island, kauai ]
+  md: [ coastal ]
+  va: [ virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, panhandle ]
 how_to:
   methods: |
     船家在外海找漂浮海藻（kelp paddy）、木头或人工浮台（FAD）等漂浮物，停在旁边向下风处撒活饵，用活饵鱼飘钓；也可拖钓羽毛钩、小型拖饵找鱼，或抛小铁板、软胶饵。夏威夷包船多以拖钓为主。
@@ -100,6 +106,84 @@ regulations:
         url: https://dlnr.hawaii.gov/dar/files/2025/05/fishing_regs_May_2025.pdf
       - title: 夏威夷卫生局 Scombroid Fish Poisoning
         url: https://health.hawaii.gov/docd/disease_listing/scrombroid/
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放；夏季 Ocean City 外海浮草带和峡谷最多。马里兰的限额只适用于联邦水域。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。 出租船在联邦水域钓鲯鳅要有联邦 Dolphin/Wahoo charter/headboat 许可，由船方负责。
+    min_size: 不限尺寸（联邦水域）。
+    bag_limit: 每人每日 10 条，每船最多 54 条（联邦水域）。
+    sources:
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 鬼头刀（dolphin / mahi-mahi）由南大西洋渔业委员会（SAFMC）的联邦规定管理，弗吉尼亚规定表直接引用 SAFMC。
+    license: 弗吉尼亚海水钓鱼执照（或坐持证出租船）。
+    min_size: 弗吉尼亚外海不限尺寸（联邦 20 英寸叉长的最小尺寸只适用于佛罗里达、佐治亚、南卡外海）。
+    bag_limit: 每人每日 10 条；每船每日最多 54 条（派对船除外）。
+    other:
+      - 上岸时头和鳍要完整。
+    sources:
+      - title: SAFMC Dolphin（联邦休闲规定，2022-05-02 起每船 54 条）
+        url: https://safmc.net/species/dolphin/
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Dolphin 引用 SAFMC）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 北卡叫 dolphin 或 mahi。
+    license: 16 岁及以上要 CRFL（出租船一般有 blanket 执照）。
+    min_size: 北卡和北卡外的联邦水域都不限尺寸（联邦 20 英寸叉长下限只适用于佛州、佐治亚、南卡外海）。
+    bag_limit: 每人每日 10 条，每船每趟不超过 54 条（取较严者）；派对船每位付费乘客 10 条。
+    other:
+      - 出租船和派对船上钓的休闲渔获不准出售。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（注释 B）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-30-2022（鬼头刀每船限额）
+        url: https://files.nc.gov/deq/documents/2022-04/FF-30-2022%20Dolphin%20vessel%20limit%20decrease_Final.pdf?VersionId=Sbi07_sOCABQSoOKXDplrJb73S5QV.4o
+      - title: SAFMC：Dolphin
+        url: https://safmc.net/species/dolphin/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 20 英寸（约 51 cm）。
+    bag_limit: 每人每日 10 条、每船每日不超过 54 条（headboat 不限每船数量）。
+    other:
+      - 出租船在联邦水域钓要有联邦 Dolphin Wahoo 许可，船长或船员要有 Operator Card。
+      - 休闲渔获不准卖。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: SAFMC：鬼头刀联邦规定
+        url: https://safmc.net/species/dolphin/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 叉长 20 英寸（约 51 cm）。
+    bag_limit: 每人每日 10 条、每船不超过 54 条（headboat 每位付费乘客 10 条）。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：鬼头刀联邦规定
+        url: https://safmc.net/species/dolphin/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；墨西哥湾和大西洋州水域规定不同，大西洋一侧更严。联邦水域规定见 SAFMC / 墨西哥湾理事会。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。
+    min_size: 大西洋州水域叉长 20 英寸；墨西哥湾州水域无最小尺寸。
+    bag_limit: 大西洋州水域：私人船每人每日 5 条、每船 30 条（取较少者）；出租船每人 5 条，每船上限 = 付费钓客人数 × 5。墨西哥湾州水域：每人每日 10 条或每船 60 条，取较少者。出租船的船长和船员不能留。
+    methods: 只能用钓竿/手线和鱼枪。
+    sources:
+      - title: FWC Dolphinfish
+        url: https://myfwc.com/fishing/saltwater/recreational/dolphinfish/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/361046671/medium.jpg

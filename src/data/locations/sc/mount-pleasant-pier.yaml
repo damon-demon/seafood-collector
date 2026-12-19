@@ -1,0 +1,63 @@
+state: sc
+region: charleston
+zone: north
+name_zh: Mount Pleasant 钓鱼码头（Charleston 港）
+name_en: Mount Pleasant Pier, Memorial Waterfront Park
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 32.80237
+  lng: -79.90791
+summary: Charleston 港东岸、Ravenel 大桥脚下的郡公园钓鱼码头，伸进 Cooper River 和 Charleston 港交汇处，对面就是 Charleston 老城；码头上有租竿、饵料和咖啡馆，旁边是 Memorial Waterfront Park，适合带家人。港里钓红鼓、黑鼓、羊头鲷、斑点海鳟、比目鱼，夏秋 croaker 和 spot。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 全年；18–25 英寸、每人每日 1 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 春季大黑鼓进港；14–27 英寸、每日 5 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头桩边，春季和秋冬；≥14 英寸、每人 10 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋冬；≥14 英寸、每日 10 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: ≥16 英寸、每人 5 条（比目鱼合计）。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋沉底钓。
+  - id: spot
+    activities:
+      - shore
+    note: 秋季。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上放蟹网或手线；≥5 英寸。
+best_time: 全年；春季（3–5 月）黑鼓和羊头鲷，秋季（9–11 月）红鼓、斑点海鳟最好。港内水流很急，平潮前后好钓。
+access: 码头在 Mount Pleasant 的 Memorial Waterfront Park，Ravenel 大桥（US-17）Mount Pleasant 一侧的桥下。由 Charleston 郡公园处（CCPRC）管理，开放时间和钓鱼费用看 CCPRC 官网。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Charleston 港是工业港口，吃鱼前可查南卡的鱼类食用建议。
+hazards:
+  - 港内潮流非常急，铅坠要重；大船经过时有浪。
+  - 码头上抛竿注意身后行人。
+tips:
+  - 码头提供租竿和冷冻饵，新手可以空手去。
+  - 在码头上钓是否还要自己的南卡执照，以码头告示和工作人员说明为准（持牌公共码头上不用）。
+sources:
+  - title: Charleston County Parks：The Folly Beach & Mount Pleasant Piers
+    url: https://www.ccprc.com/parks/piers/
+  - title: 南卡 2026–27 鱼类尺寸和限额
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: "8665192", name: Hobcaw Point, distance_km: 2.3 }

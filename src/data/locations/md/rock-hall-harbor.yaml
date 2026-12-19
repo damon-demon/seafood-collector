@@ -1,0 +1,70 @@
+state: md
+region: upper-bay
+zone: chesapeake
+waters: [ bay-mainstem ]
+name_zh: Rock Hall 港（出海港口）
+name_en: Rock Hall Harbor
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 39.1342
+  lng: -76.2482
+summary: 东岸 Kent 县的渔村港口，正对上湾湾体，过去是条纹鲈（当地叫 rockfish）charter 船的大本营。船出港几分钟就到湾体的航道边和 Swan Point、Love Point 一带，钓条纹鲈（轻装、活饵、拖钓），也钓蓝鱼、白鲈和入侵物种蓝鲶。
+species:
+  - id: striped-bass
+    activities: [ boat ]
+    note: 主要目标鱼。2026 年湾体 5/1–15 在 Brewerton 航道以南开放，5/16–31 在 Hart-Miller 岛到 Tolchester 一线以南开放；6/1–7/31、9/1–12/5 全湾开放。都是 19–24 英寸、每日 1 条，8 月全面禁钓。船上的鱼必须整条带回。
+  - id: bluefish
+    activities: [ boat ]
+    note: 夏秋上湾偶尔有；出租船上每人每日 7 条。
+  - id: spot
+    activities: [ boat ]
+    note: 夏秋底钓，也做条纹鲈活饵（live-lining 用圆钩）。
+  - id: atlantic-croaker
+    activities: [ boat ]
+    note: 夏季底钓；≥9 英寸、25 条。
+  - id: blue-crab
+    activities: [ boat ]
+    note: 自己开船放 trotline 或折叠蟹笼要捕蟹执照或捕蟹船执照；这里算湾体，捕蟹到下午 5 点结束。
+best_time: 5–7 月和 9–11 月条纹鲈；8 月湾内禁钓条纹鲈，船家改钓白鲈、蓝鲶。
+access: 从 US-301 或 MD-213 到 Chestertown，再走 MD-20 往西约 13 英里到 Rock Hall 镇。港口在镇西南的 Rock Hall Ave 尽头，周围有多个码头和公共下水坡道。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 上湾湾面开阔，夏季午后雷暴来得快。
+  - Swan Point 一带浅滩多，自己开船注意海图。
+tips:
+  - 坐持照 charter 船不用自己的执照，船方提供钓具、饵和执照。
+  - 条纹鲈季节每年由 DNR 调整，2027 年的季节以 DNR 公告为准。
+  - 白鲈（white perch）和蓝鲶不限量，蓝鲶是入侵物种，DNR 鼓励多留。
+operators:
+  - name: B and T Fishing Charters
+    url: https://bandtfishingcharters.com/
+    phone: 410-708-6818
+    landing: Rock Hall
+    boats:
+      - Side Piece
+    trips:
+      - type: half-day
+        name: Upper Bay Charter（半天）
+        targets:
+          - striped-bass
+          - bluefish
+        note: 轻装、活饵或拖钓条纹鲈；也钓白鲈和蓝鲶。
+      - type: full-day
+        name: Upper Bay Charter（全天）
+        targets:
+          - striped-bass
+          - bluefish
+    note: 船长 Robert "Bubba" Fletcher，2026 年换了新船 Side Piece。提供执照、钓竿、饵和钓具，可代为清理鱼。
+sources:
+  - title: B and T Fishing Charters 官网（Rock Hall 上湾包船）
+    url: https://bandtfishingcharters.com/
+  - title: 马里兰 2026 条纹鲈规定（5 月湾体开放范围）
+    url: https://www.eregulations.com/maryland/fishing/striped-bass
+  - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+verified: 2026-12-19
+tide_station: { id: "8573211", name: "Deep Landing, Swan Creek", distance_km: 1.6 }

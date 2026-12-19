@@ -1,0 +1,132 @@
+name_zh: 王鲭
+name_en: King Mackerel
+scientific: Scomberomorus cavalla
+aliases: [ 大西洋大鲅, 王马鲛, 大鲅鱼, king, kingfish, king mackerel, smoker（大个体）, snake（小个体） ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 肉色偏深、油脂多、味道重，新鲜切鱼排烤或熏很好吃，冷冻后腥味加重；大鱼汞含量高，孕妇和儿童要避免。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾近岸最有名的大型掠食鱼，牙齿锋利、冲刺极快；北卡、南卡的海滩码头有专门用活饵钓王鲭的"码头 king 钓"，船上慢速拖活饵也是经典玩法。
+identification: |
+  体形修长、侧扁，背部铁灰到蓝绿色，体侧和腹部银白；成鱼体侧没有斑点（幼鱼有黄褐色圆斑，容易和西班牙鲅混淆）。
+  最可靠的特征是侧线：在第二背鳍下方急剧向下弯折。第一背鳍前部没有黑色斑块（西班牙鲅和 cero 有）。上下颌一排扁平锋利的三角形牙齿，背鳍和臀鳍后有一串小鳍（finlet）。常见 10–30 磅，最大超过 90 磅、5 英尺。
+lookalikes:
+  - name: 西班牙鲅（Spanish Mackerel）
+    species: spanish-mackerel
+    note: 个头小，体侧有许多金黄色椭圆斑，第一背鳍前部黑色，侧线平缓向下、没有急弯。幼王鲭也有黄斑，要看侧线和背鳍。
+  - name: 王鲅（Cero）
+    scientific: Scomberomorus regalis
+    note: 体侧中线有一条金黄色纵带并夹杂斑点，第一背鳍前部黑色；主要在佛罗里达南部和加勒比海礁区。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/85940956/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/85940956
+  - name: 刺鲅（Wahoo）
+    species: wahoo
+    note: 体侧有许多深蓝色竖条纹，吻部更长、第一背鳍又长又低，多在外海深蓝水。
+habitat: |
+  西大西洋从弗吉尼亚（夏季偶到更北）到巴西，以及整个墨西哥湾和加勒比海。多在离岸几英里内到大陆架上：沉船、礁石、浮标、海底高低落差和饵鱼群（油鲱、蓝鲹、鲻鱼）附近；夏季也会贴近海滩和码头末端。
+  随水温季节性迁移：春季北上、秋季南下，冬天集中在佛罗里达和墨西哥湾南部。北卡、南卡通常 5–11 月在近岸，秋季（10–11 月）大鱼最多。
+distribution:
+  va: [ virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    船上慢速拖活饵（slow trolling）：用活油鲱、蓝鲹、鲻鱼挂在带三本钩的钢丝钓组（stinger rig）上，1–3 节慢拖；也可以拖死饵（cigar minnow、带鱼）配裙子拟饵。
+    码头 king 钓（北卡、南卡一带）：在码头末端用重铅坠的锚线（anchor rig）固定，再用滑环把挂活饵的钓组顺着锚线滑下去，等王鲭来吃；很多码头要买专门的 king 票。
+  gear: 中重型竿、20–30 磅线，前导用细钢丝（No. 4–7）连三本钩（stinger）；码头 king 钓另需锚竿和滑环（trolley）装置。
+  best_time: 美东南近岸约 5–11 月，秋季大鱼最多；佛罗里达南部和墨西哥湾冬季也有。清晨、水清、水温约 68–80°F（20–27°C）的时候最好。
+  tips: 王鲭咬饵后会先猛冲，卸力要调松一点；用钩子挑（gaff）上船时注意它最后的挣扎。尺寸是叉长（吻端到尾叉中点）。
+eating:
+  taste: 肉色偏深、油脂丰富、味道浓；新鲜的鱼排烤、熏都很香，放久了腥味重。
+  prep: 钓上放血冰镇；切鱼排（steak）时去掉中间的血合肉和皮下深色脂肪，能减少腥味。小鱼比大鱼好吃、汞也少。
+  recipes: [ 熏王鲭, 烤鱼排配柠檬, 咖喱鱼块, 香煎鲅鱼排, 鲅鱼饺子 ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把王鲭列为汞含量最高、应避免的一类：可能怀孕、怀孕和哺乳期的女性以及儿童不要吃；北卡卫生部（NCDHHS）的汞说明也把王鲭列为高汞海鱼的例子。
+    - 墨西哥湾和加勒比海的大王鲭偶有雪卡毒（ciguatera）报告。
+    - 牙齿像剃刀，摘钩一定用长嘴钳；大鱼上船后乱咬乱甩，不要靠近鱼嘴。
+    - 常温放置容易产生组胺（鲭鱼毒素中毒），钓上就冰镇。
+regulations:
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 州水域 ≥27 英寸（约 69 cm）全长；联邦水域 ≥24 英寸叉长。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 主要在夏末秋初（8–10 月）Virginia Beach 外海和沉船一带，船上慢拖活饵。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，King Mackerel）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-540 Pertaining to Spanish and King Mackerel
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter540/
+      - title: SAFMC King Mackerel（联邦休闲规定）
+        url: https://safmc.net/species/mackerel-king/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；很多海洋码头另卖 king 钓专用票。
+    min_size: ≥24 英寸叉长（约 61 cm，吻端量到尾叉中点）。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 联邦水域（SAFMC）同为 24 英寸叉长、每日 3 条。
+      - 北卡卫生部（NCDHHS）的汞说明把王鲭列为高汞海鱼的例子，孕妇、哺乳期女性和儿童避免食用。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: SAFMC：King Mackerel（联邦休闲规定）
+        url: https://safmc.net/species/mackerel-king/
+      - title: NCDHHS：汞与鱼类食用说明
+        url: https://epi.dph.ncdhhs.gov/oee/a_z/mercury.html
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 24 英寸（约 61 cm）。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 出租船在联邦水域钓要有联邦 Coastal Migratory Pelagics 许可。
+      - 在人工鱼礁特别管理区（SMZ）里只能留休闲限额。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: SAFMC：王鲭联邦规定
+        url: https://safmc.net/species/mackerel-king/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 叉长 24 英寸（约 61 cm）。
+    bag_limit: 每人每日 3 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：王鲭联邦规定
+        url: https://safmc.net/species/mackerel-king/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；墨西哥湾州水域和整个 Monroe 县（礁岛群）每人 3 条，大西洋州水域（不含 Monroe 县）每人 2 条。联邦水域规定见 SAFMC / 墨西哥湾理事会。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 叉长 24 英寸。
+    bag_limit: 墨西哥湾州水域和 Monroe 县每人每日 3 条；大西洋州水域（Nassau 到 Miami-Dade 县）每人每日 2 条。
+    methods: 只能用钓竿/手线和鱼枪（spearing）。
+    sources:
+      - title: FWC King Mackerel
+        url: https://myfwc.com/fishing/saltwater/recreational/king-mackerel/
+      - title: F.A.C. 68B-12（墨西哥湾）/ 68B-30（大西洋）King Mackerel
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-12
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/253653518/medium.jpeg
+  credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/253653518

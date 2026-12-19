@@ -1,0 +1,193 @@
+name_zh: 特拉华
+name_en: Delaware
+coast: atlantic
+order: 8
+timezone: America/New_York
+agency:
+  name: 特拉华州自然资源与环境管理局鱼类与野生动物处（DNREC Division of Fish & Wildlife，Fisheries Section）
+  url: https://dnrec.delaware.gov/fish-wildlife/fishing/
+license_summary: |
+  在特拉华所有水域（含海水）钓鱼、捕蟹、挖蛤都要特拉华钓鱼执照（General Fishing License），按自然年有效到 12/31：2026 年居民 $8.50、非居民 $20，非居民另有连续 7 天的 Tourist 执照 $12.50。16 岁以下免执照；65 岁及以上的特拉华居民免执照（带年龄和居住证明）。特拉华和任何州都没有执照互认，在特拉华湾新泽西一侧水域钓鱼还要按新泽西规定做 NJ 登记。
+  · 16 岁及以上钓鱼（包括免执照的人）每年还要免费的 Delaware FIN 号（Fisherman Information Network），买个人执照时自动生成；免执照的人在 Digital DNREC 网上（不用开账户的 Quick FIN 也行）或执照代理点领。只捕蟹、挖蛤不需要 FIN。外州和联邦的登记号在特拉华不算。
+  · 持有效特拉华 Surf Fishing Vehicle Permit、车停在州立公园指定冲浪钓沙滩上的司机本人免执照（仍要 FIN），同车其他人照常要执照。
+  · 可选的船钓执照（Boat Fishing License，20 英尺及以下 $40、以上 $50）覆盖船上所有人；居民买船执照另送一张个人执照。船上 16 岁以上每人仍要 FIN。坐持证的 head boat、charter boat，船方执照覆盖乘客，乘客也不用单独办 FIN。
+  · 免费钓鱼日：DNREC 每年指定两天（2026 年是 6/6–6/7），当天钓鱼、捕蟹、挖蛤都不用执照，但 16 岁以上仍要 FIN，尺寸和限额照常。
+  · 钓金枪鱼、鲨鱼、剑鱼、旗鱼的私人船要联邦 HMS Angling Permit；私人船钓 tilefish 要联邦 Private Recreational Tilefish Permit。
+  · 执照在 Digital DNREC 网上、40 多家代理点或 Dover 的 DNREC 总部（89 Kings Highway SW）办理；问题打 (302) 739-9918。
+zones:
+  - id: delaware-river-bay
+    name_zh: 特拉华河与特拉华湾
+    short_zh: 特拉华河/湾
+    name_en: Delaware River, C&D Canal, Delaware Bay & Tributaries
+    range: 宾州州界以下的潮汐特拉华河（Wilmington、New Castle、Delaware City）、C&D 运河，以及特拉华湾和流入湾里的潮汐支流（Appoquinimink、Smyrna、Leipsic、St. Jones、Murderkill、Mispillion、Broadkill 等河），南到 Cape Henlopen 与新泽西 Cape May 之间的湾口线。Lewes、Roosevelt Inlet 和 Cape Henlopen 码头都在湾内一侧。条纹鲈在这一区 7/1–8/31 只能留 20–24 英寸。
+  - id: atlantic-inland-bays
+    name_zh: 大西洋沿岸与内湾
+    short_zh: 大西洋/内湾
+    name_en: Atlantic Coast & Inland Bays
+    range: Cape Henlopen 以南的大西洋海滩和离岸 0–3 海里州水域（Cape Henlopen 海洋一侧、Rehoboth Beach、Dewey Beach、Delaware Seashore 州立公园、Bethany Beach、Fenwick Island 直到马里兰州界），以及 Indian River Inlet 和岛后面的三个内湾（Rehoboth 湾、Indian River 湾、Little Assawoman 湾）及其支流。全州能挖硬壳蛤的水域基本都在这三个内湾。
+waters:
+  - id: striped-bass-spawning
+    name_zh: 条纹鲈产卵场
+    short_zh: 条纹鲈产卵场
+    zone: delaware-river-bay
+    description: C&D 运河入特拉华河口的南 jetty 往正东一线以北的特拉华河及其支流、C&D 运河及其支流，以及特拉华西部的 Nanticoke 河及其支流（Nanticoke 流向切萨皮克湾，为了方便也归在这里）。每年 4/1–5/31 条纹鲈产卵季这些水域只能钓了放、不能留。Nanticoke 河及支流另外全年禁止留美洲西鲱和 hickory shad。
+regions:
+  - id: upper-bay
+    name_zh: 特拉华河与上特拉华湾（New Castle、Kent 县）
+    description: Wilmington、New Castle、Delaware City 一带的潮汐特拉华河和 C&D 运河，以及 Kent 县的湾岸（Augustine Beach、Woodland Beach、Port Mahon、Bowers Beach）。春季条纹鲈在河里产卵（4–5 月只能钓放），湾岸码头夏秋钓 croaker、spot、白鲈，捕蓝蟹；DNREC 在湾岸有多处免费的钓鱼码头和下水坡道。
+    zones: [ delaware-river-bay ]
+    tide_station: { id: "8554399", name: "Mahon River entrance", lat: 39.185, lng: -75.4 }
+  - id: lower-bay
+    name_zh: 下特拉华湾、Lewes 与 Cape Henlopen（Sussex 县湾岸）
+    description: Slaughter Beach、Prime Hook、Broadkill Beach 到 Lewes 和 Cape Henlopen 州立公园。5–6 月湾岸沙滩钓黑鼓，夏季 Cape Henlopen 钓鱼码头钓 croaker、spot、kingfish、fluke；Lewes 运河边的 Fisherman's Wharf 是全州最老牌的派对船码头，出海到湾口沉船、人工鱼礁和外海。Cape Henlopen 海洋一侧的 Herring Point、Gordons Pond 是可以开车上去的冲浪钓沙滩。
+    zones: [ delaware-river-bay, atlantic-inland-bays ]
+    tide_station: { id: "8557380", name: "Lewes (Breakwater Harbor)", lat: 38.782833, lng: -75.11928 }
+  - id: ocean-inland-bays
+    name_zh: 大西洋海滩与内湾（Rehoboth 到 Fenwick Island）
+    description: Rehoboth Beach、Dewey Beach、Delaware Seashore 州立公园、Bethany Beach、Fenwick Island 的冲浪钓沙滩，Indian River Inlet 两岸的 jetty（全州最热门的岸钓点，tautog、条纹鲈、fluke），以及岛后的 Rehoboth 湾、Indian River 湾、Little Assawoman 湾：浅水挖硬壳蛤、码头捕蓝蟹。Indian River Marina 是这一带的出海港口。
+    zones: [ atlantic-inland-bays ]
+    tide_station: { id: "8558690", name: "Indian River Inlet (Coast Guard Station)", lat: 38.61, lng: -75.07 }
+alerts:
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（官方合作网页版）
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    note: 2026-09-23 更新，已含年内修订（5 月起蓝鱼岸钓/私人船每日 5 条、出租船 7 条；黑鲈 5/1–12/31、12.5 英寸、15 条，州和联邦水域一致）。截至 2026-12-19：条纹鲈只留 28–31 英寸 1 条，tautog、黑鲈、fluke（17.5 英寸、4 条）都开放；冬比目鱼 2/11 才开。印刷版和网页版不一致时以网页版和 DNREC 公告为准，问 Fisheries Section (302) 739-9914。
+  - title: DNREC 贝类采集区与紧急关闭（Shellfish Program）
+    url: https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/
+    note: 挖蛤前先看页面上的 Bivalve Shellfish Harvest Areas 交互地图（Approved / 季节开放 12/1–4/15 / Prohibited）。污水外泄等情况会临时紧急关闭（如 2026-01-15 至 02-06 Indian River 湾关闭挖蛤和贻贝），通过新闻和地图公布；可发邮件订阅关闭通知。截至 2026-12-19 本站没查到仍有效的紧急关闭。贝类卫生问题打 (302) 739-9939。
+  - title: DNREC 钓鱼法规与州法典（7 DE Admin. Code 3500 / 3700 系列）
+    url: https://dnrec.delaware.gov/fish-wildlife/fishing/regulations/
+    note: 各物种法规原文链接（州法典网站要开 JavaScript 才能看）。年内的规定变更以 DNREC 新闻（news.delaware.gov 的 DNREC 栏目）和 Secretary's Order 公布，如 2026 年 4 月黑鲈、5 月蓝鱼的修订。
+activities:
+  tidepool:
+    intro: |
+      特拉华没有礁石潮池，"赶海"就是在 Cape Henlopen 以南三个内湾——Rehoboth 湾、Indian River 湾、Little Assawoman 湾——的浅水沙泥底挖硬壳蛤（hard clam / quahog）：退潮时在齐膝深的水里用脚踩（treading）或小耙子找。挖蛤和钓鱼一样要特拉华钓鱼执照，但不需要 FIN；只能在 DNREC 分类为 Approved 的水域挖，季节开放区只在 12/1–4/15 开放。
+      特拉华全州禁止休闲采牡蛎；Inland Bays 里用桩和浮标围起来的是私人贝类养殖租用区，不要进去。
+    rules:
+      - 16 岁及以上挖蛤要特拉华钓鱼执照（居民 $8.50、非居民 $20、非居民 7 日 $12.50；65 岁以上居民免），只挖蛤不需要 FIN。免费钓鱼日（2026 年 6/6–6/7）挖蛤也不用执照。
+      - 硬壳蛤壳长至少 1½ 英寸（约 3.8 cm）；每人每日居民最多 100 个、非居民最多 50 个。
+      - 只能用手持耙子：耙头宽不超过 14 英寸（约 36 cm，垂直于耙齿量）、直柄不超过 7 英尺；日落后半小时到日出前半小时禁止挖。
+      - 只能在 Approved 水域挖；地图上的 Prohibited 区、所有人工 lagoon、湿船坞池（wet slip basin）和海草床（SAV）禁止采任何蛤、贻贝、扇贝；Seasonally Approved 区只在 12/1–4/15 开放。挖之前查 DNREC 贝类地图有没有紧急关闭，挖到的贝类不要再放回禁采水域，带回后马上冷藏到 45°F（约 7°C）以下。
+      - 全州禁止休闲采牡蛎（包括野生牡蛎礁）；养殖租用区内的贝类属于租户。
+      - 海螺（knobbed、channeled whelk）只能用海螺笼抓，不能徒手捡（见船钓规定）。
+      - 特拉华湾 5–6 月是鲎（马蹄蟹）上岸产卵的高峰，请不要捡拾、翻动；在特拉华采捕鲎需要专门许可（7 DE Admin. Code 3200），本站未核实细节。Cape Henlopen 的 The Point 每年 3/1–8/31 为保护海鸟封闭（湾侧到 9/30）。
+    gear:
+      - 潮汐表（低潮前后 1–2 小时最好）
+      - 旧运动鞋或潜水靴（防碎壳和蛤壳割脚）
+      - 蛤耙（头宽 ≤14 英寸、柄 ≤7 英尺）
+      - 1½ 英寸量规
+      - 漂浮篮子或网袋、冰块冷藏箱
+      - 特拉华钓鱼执照（随身带）
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC 2026 特拉华钓鱼指南：执照和 FIN
+        url: https://www.eregulations.com/delaware/fishing/fishing-license-information
+      - title: DNREC 2026 特拉华钓鱼指南：执照费用
+        url: https://www.eregulations.com/delaware/fishing/license-fees
+      - title: DNREC Shellfish Program（贝类采集区地图、禁止休闲采牡蛎）
+        url: https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/
+      - title: DNREC 新闻：2026 年 6/6–6/7 为免费钓鱼日（2026-05-07）
+        url: https://news.delaware.gov/2026/05/07/dnrec-announces-june-6-and-7-will-be-free-fishing-days-in-delaware-waters/
+      - title: DNREC 新闻：The Point at Cape Henlopen 3/1 起封闭（2026-02-26）
+        url: https://news.delaware.gov/2026/02/26/dnrec-closes-the-point-at-cape-henlopen-march-1-to-protect-nesting-migrating-birds/
+  shore:
+    intro: |
+      特拉华岸上的玩法：Indian River Inlet 两岸的 jetty 和护岸是全州最热门的岸钓点（春秋 tautog、条纹鲈，夏季 fluke、sheepshead），Cape Henlopen 州立公园的钓鱼长码头夏季钓 croaker、spot、kingfish，各州立公园的海滩可以开四驱车上沙滩冲浪钓；夏秋在内湾和特拉华湾的码头、小河边用手线、折叠蟹笼捕蓝蟹。钓鱼、捕蟹都要特拉华执照，16 岁以上钓鱼还要免费 FIN。
+      季节大致是：3–5 月条纹鲈进河产卵（产卵场只能钓放），4–5 月和 10–12 月 tautog，5–6 月特拉华湾岸沙滩黑鼓和犬牙石首鱼，6–9 月 fluke、croaker、spot、kingfish 和蓝蟹，9–11 月蓝鱼、条纹鲈秋季迁徙。
+    rules:
+      - 16 岁及以上钓鱼、捕蟹、挖蛤都要特拉华钓鱼执照；钓鱼另要免费 FIN（只捕蟹挖蛤不用）。持 Surf Fishing Vehicle Permit 的司机在指定冲浪钓沙滩上免执照，同车其他人不免。DNREC 下水坡道的浮动小码头（courtesy dock）上禁止钓鱼、捕蟹。
+      - 条纹鲈：全年开放，每人每日 1 条，只留 28–31 英寸（约 71–79 cm）；特拉华河、湾及其支流 7/1–8/31 改为只留 20–24 英寸；产卵场（C&D 运河口以北的特拉华河、C&D 运河、Nanticoke 河）4/1–5/31 只能钓放。用天然饵（蛤、鱿鱼、鲭鱼、油鲱、沙蚕、鳗鱼等）钓条纹鲈必须用不偏的圆钩（non-offset circle hook）；禁止用鱼钩（gaff）挑条纹鲈。
+      - fluke（夏季比目鱼）全年开放、每日 4 条：1/1–5/31 ≥16 英寸，6/1–12/31 ≥17.5 英寸。持有切开的 fluke 肉时，要同时带着它的头、脊骨和尾巴。
+      - tautog ≥16 英寸、每日 4 条，1/1–5/15 和 7/1–12/31 开放（5/16–6/30 关闭）。黑鲈 5/1–12/31、≥12.5 英寸、15 条。scup ≥9 英寸、30 条。蓝鱼不限尺寸，岸上和私人船每日 5 条、出租船 7 条。
+      - 犬牙石首鱼 ≥13 英寸、1 条；黑鼓 ≥16 英寸、3 条；红鼓只留 20–27 英寸、5 条；croaker ≥8 英寸、50 条；spot 不限尺寸、50 条；斑点海鳟 ≥12 英寸、不限量；Spanish mackerel ≥14 英寸、15 条；冬比目鱼 2/11–4/10、≥12 英寸、2 条。尺寸都是全长（total length：嘴闭合、尾鳍上下叶捏拢量最长处）。
+      - 蓝蟹：硬壳 ≥5 英寸（约 12.7 cm，量背甲两侧尖刺之间；成熟母蟹不论大小可留）、软壳 ≥3½ 英寸、peeler ≥3 英寸；每人每日 1 蒲式耳；抱卵母蟹必须马上放回。手线、蟹网、折叠蟹笼数量不限；trot line 不限长。
+      - 蟹笼（pot）每人最多 2 个，只能本人放、本人收：全白浮标、写上全名和永久通讯地址，至少每 72 小时收一次，每年 12/1–2/28 必须全部收出水；每个笼口要装 1¾×4¾ 英寸的防龟装置（防钻纹龟进去淹死）。
+      - 禁止留：大西洋鲟（濒危）、河鲱（alewife、blueback）；Nanticoke 河及支流禁留美洲西鲱和 hickory shad。岸钓鲨鱼时禁止留 sand tiger、sandbar 等禁捕鲨，要在水里剪线放走；钓鲨鱼必须用不偏、非不锈钢的圆钩。
+    gear:
+      - 9–11 英尺冲浪竿（沙滩、jetty）、7 英尺中型竿（码头、内湾）
+      - 高低钩钓组、沙蚕、Fishbites、鱿鱼条、蛤肉（croaker、spot、kingfish）
+      - 圆钩（天然饵钓条纹鲈必须用）
+      - fluke 钓组、bucktail 和 Gulp 软饵；钓 tautog 用绿蟹、沙蟹和 jighead
+      - 量鱼尺（fluke、条纹鲈的尺寸要量准）
+      - 捕蟹：手线、蟹网、折叠蟹笼、长柄抄网、量蟹尺、蒲式耳篮；饵用鸡脖子、鸡腿或油鲱
+      - jetty 上用防滑鞋，夜钓带头灯
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域一般规定（条纹鲈产卵季、鲨鱼、fluke 切片、量法）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-regulations
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC 2026 特拉华钓鱼指南：执照和 FIN
+        url: https://www.eregulations.com/delaware/fishing/fishing-license-information
+      - title: DNREC 条纹鲈圆钩规定说明（PDF）
+        url: https://www.eregulations.com/assets/docs/resources/DE/Circle-Hooks.pdf
+      - title: DNREC 新闻：蓝鱼每日限额提高（2026-05-20）
+        url: https://news.delaware.gov/2026/05/20/delaware-revises-recreational-regs-for-bluefish-to-give-anglers-higher-daily-possession-limit/
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（含冲浪钓车证）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  boat:
+    intro: |
+      特拉华出海主要从 Lewes（运河边的 Fisherman's Wharf、Anglers Marina）和 Indian River Marina 出发：特拉华湾和湾口的沉船、14 处州人工鱼礁钓黑鲈、tautog、fluke、triggerfish、spadefish，夏季湾里钓 croaker、spot、犬牙石首鱼，春季（5–6 月）湾里黑鼓；外海 50–60 英里的 Baltimore、Wilmington 等海底峡谷夏秋钓金枪鱼、tilefish。派对船按人收费、不用预约包船，坐持证船不用自己买执照。
+      特拉华湾口和 Indian River Inlet 水流急，东北风和退潮对冲时浪很大，小船出入要看海况。
+    rules:
+      - 私人船上每人要特拉华执照（或船主买 Boat Fishing License 覆盖全船），16 岁以上每人都要 FIN；坐持证的 head boat、charter boat 由船方执照覆盖，乘客不用 FIN。
+      - 黑鲈 5/1–12/31、≥12.5 英寸、每日 15 条；2026 年 5/1 起联邦水域也执行特拉华这套规定。fluke 的联邦规定 2026–2027 年豁免，在联邦水域钓的按上岸州（特拉华）规定。条纹鲈在 3 海里外的联邦水域禁止钓捕和持有。
+      - tilefish：私人船钓 golden 或 blueline tilefish 要联邦 Private Recreational Tilefish Permit 并报告每趟渔获。blueline：特拉华 5/1–10/31，联邦 5/15–11/14，私人船每人 3 条、无检验的出租船 5 条、经海岸警卫队检验的出租船 7 条；golden：全年、每人 8 条，均不限尺寸。
+      - 金枪鱼、鲨鱼、剑鱼、旗鱼：私人船要联邦 HMS Angling Permit。黄鳍金枪鱼 ≥27 英寸（弯叉长）、每人每日 3 条；蓝鳍金枪鱼按 NOAA 公告（2026 年私人船 27 至不足 73 英寸每船每日 2 条，trophy 已全部关闭）。船上有锤头鲨时不能留金枪鱼。
+      - 鲨鱼：船上每船只能留 1 条鲨鱼（另外每人可多留 1 条 bonnethead 和 1 条 Atlantic sharpnose）；blacktip、bull、tiger 等 ≥54 英寸叉长、锤头鲨 ≥78 英寸，这两类 5/15–7/15 关闭；shortfin mako、sandbar、sand tiger、dusky 等禁止持有。上岸前不能切片、割鳍，可以去内脏但头尾鳍要连着；必须用不偏、非不锈钢圆钩（用假饵除外）。
+      - cobia ≥43 英寸（官方表写"2 per angler or 2 per vessel"）；Spanish mackerel ≥14 英寸、15 条；其他鱼种同岸钓。
+      - 龙虾：3⅜–5¼ 英寸（头胸甲长），每日 2 只，V 形缺刻的母龙虾禁止留。Jonah 蟹 ≥4¾ 英寸、每人 50 只，蟹钳要连在身上，抱卵母蟹不能留。
+      - 海螺（knobbed、channeled whelk）只能用海螺笼抓，每人最多 2 个，顶部要有至少 5×10 英寸逃生口，白色浮标写姓名地址，每 72 小时收一次；knobbed 壳长 ≥5 英寸或螺环直径 ≥3 英寸，channeled 壳长 ≥6 英寸或螺环直径 ≥3⅛ 英寸。
+      - 从 DNREC 管理的潮汐坡道下水的机动船，要有特拉华船籍登记或 $35 的坡道证（Boat Ramp Certificate）。
+    gear:
+      - 晕船药
+      - 派对船一般可租竿，自带的话：7 英尺中型竿、高低钩钓组、4–12 盎司铅坠
+      - 鱿鱼条、蛤肉、沙蚕（船上一般有卖或提供）
+      - 冷藏箱和冰、手套、量鱼尺
+      - 外海长航次：保暖防水外套
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（含鲨鱼、HMS）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：执照费用（船钓执照、出租船执照）
+        url: https://www.eregulations.com/delaware/fishing/license-fees
+      - title: DNREC 新闻：特拉华黑鲈新规定同样适用于联邦水域（2026-04-30）
+        url: https://news.delaware.gov/2026/04/30/update-delawares-revised-black-sea-bass-recreational-fishing-regulations-apply-in-both-state-and-federal-waters/
+      - title: NOAA Fisheries：Blueline tilefish（休闲限额和季节）
+        url: https://www.fisheries.noaa.gov/species/blueline-tilefish
+      - title: NOAA Fisheries：大西洋大眼、长鳍、黄鳍、鲣鱼休闲限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bigeye-albacore-yellowfin-and-skipjack-tuna
+      - title: NOAA Fisheries：休闲蓝鳍金枪鱼渔季状态和限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NOAA Fisheries 大西洋东北部休闲法规（fluke 2026–2027 联邦规定豁免、按上岸州；联邦水域禁钓条纹鲈）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: DNREC 2026 特拉华钓鱼指南：下水坡道证
+        url: https://www.eregulations.com/delaware/fishing/boat-ramp-certificate-sales
+      - title: DNREC 人工鱼礁项目（Delaware Reef Guide）
+        url: https://dnrec.delaware.gov/fish-wildlife/fishing/artificial-reefs/
+  dive:
+    intro: 特拉华的潜水主要在特拉华湾口和大西洋的州人工鱼礁和沉船上，如 Del-Jersey-Land 鱼礁上的 325 英尺旧渡轮 Twin Capes、Redbird 鱼礁上的旧游船 Chesapeake Cruiser 和地铁车厢，礁上有 tautog、黑鲈、triggerfish、spadefish；要坐专门的潜水船或自己开船去。湾口水流急、能见度变化大，要按平潮下水。岸潜条件差，Indian River Inlet 水流非常急，不适合潜水。
+    rules:
+      - 潜水抓鱼、龙虾、螃蟹、海螺同样要特拉华钓鱼执照，尺寸和限额与钓鱼相同。
+      - 本站在 2026 特拉华钓鱼指南里没查到潮汐水域鱼枪的专门条款；用鱼枪打鱼之前先打 DNREC Fisheries Section (302) 739-9914 确认，尺寸、季节、限额按钓鱼规定。
+      - 龙虾 3⅜–5¼ 英寸（头胸甲长）、每日 2 只，V 形缺刻的母龙虾禁止留；Jonah 蟹 ≥4¾ 英寸、50 只，抱卵母蟹不能留。
+      - 海螺只能用海螺笼抓，潜水徒手捡不合法。
+      - 全州禁止休闲采牡蛎；采蛤、贻贝只能在 Approved 水域。
+    gear:
+      - 7 mm 湿衣或干衣（春秋水温低）
+      - 潜水旗和浮标、潜水灯（礁上能见度常常很低）
+      - 量龙虾尺、网袋、手套、潜水刀（沉船上缠网多）
+    sources:
+      - title: DNREC 人工鱼礁项目与 Delaware Reef Guide
+        url: https://dnrec.delaware.gov/fish-wildlife/fishing/artificial-reefs/
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（龙虾、Jonah 蟹）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC 2026 特拉华钓鱼指南（PDF 全本）
+        url: https://www.eregulations.com/assets/docs/guides/26DEFW_LR3.pdf
+mpa:
+  file: mpa-de.geojson
+  source: NOAA / DNREC
+  url: https://www.ecfr.gov/current/title-50/chapter-VI/part-648/subpart-I/section-648.148
+verified: 2026-12-19

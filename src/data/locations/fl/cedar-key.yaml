@@ -1,0 +1,100 @@
+state: fl
+region: big-bend
+zone: big-bend
+name_zh: Cedar Key 大码头（Big Dock）
+name_en: Cedar Key Big Dock (Dock Street) & Cedar Keys
+kind: pier
+activities:
+  - shore
+  - boat
+  - dive
+coords:
+  lat: 29.1351
+  lng: -83.0302
+summary: Big Bend 海岸上的老渔村小岛，以养殖硬壳蛤（clam）出名。Dock Street 的 Big Dock 是市里的公共钓鱼码头，Helene 飓风后修好重开，钓羊头鲷、红鼓、斑点海鳟；周围 13 个小岛属于 Cedar Keys 国家野生动物保护区，只能坐船去，岛边浅滩、牡蛎礁钓海鳟、红鼓、比目鱼。
+species:
+  - id: sheepshead
+    activities:
+      - shore
+      - boat
+    note: 冬春码头桩边最多，用招潮蟹、活虾。≥12 英寸 TL、每人 8 条。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: Big Bend 区 18–27 英寸、每人 1 条，船上合计 4 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: Big Bend 区全年开放，15–19 英寸、每人 5 条，岸钓每人可留 1 条超过 19 英寸。
+  - id: black-drum
+    activities:
+      - shore
+      - boat
+    note: 14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: southern-flounder
+    activities:
+      - shore
+      - boat
+    note: ≥14 英寸 TL、每人 5 条；每年 10/15–11/30 禁留。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: 春夏秋。≥12 英寸 FL、每人 15 条。
+  - id: tarpon
+    activities:
+      - boat
+    note: 夏季。只能钓了放，超过 40 英寸必须留在水里。
+  - id: blue-crab
+    activities:
+      - shore
+      - boat
+    note: 不限大小，每人每日 10 加仑，抱卵的蟹禁留。2027 年 7/20–29 Hernando 到 Wakulla 各县（含 Levy）禁用标准蟹笼。
+  - id: hard-clam
+    activities:
+      - shore
+      - boat
+    note: 只能在 FDACS 开放的采捕区、而且不在养殖租区里挖；Cedar Key 各区（3001、3012、3022）12/14 起因降雨关闭。≥1 英寸（铰合部厚度）、每人 5 加仑、每船 10 加仑（带壳）；只能用手、脚或齿距 ≥7/8 英寸的耙，海草床里禁用耙。
+  - id: eastern-oyster
+    activities:
+      - shore
+      - boat
+    note: 同样只能在 FDACS 开放区采，目前关闭。Levy 县 6/1–8/31 禁采；≥3 英寸、每人或每船每日 2 袋（取较少者），只能用手或钳。
+  - id: bay-scallop
+    activities:
+      - dive
+      - boat
+    note: 属 Levy–Citrus–Hernando 扇贝区，每年 7/1–9/24；每人 2 加仑带壳或 1 品脱去壳，每船 10 加仑带壳或半加仑去壳。
+best_time: 春秋（3–5 月、9–11 月）海鳟、红鼓最好；冬季羊头鲷；夏季大海鲢、扇贝季。
+access: 走 FL-24 一直开到底就是 Cedar Key；Big Dock 在 Dock Street，City Park 和小沙滩旁边。市里的 marina 有下水坡道。去保护区小岛要自己有船、租船或坐向导船。镇外 No. 4 Bridge 钓鱼桥风暴后损坏，县里 2026 年仍在规划重建，没有确认重开。
+mpa:
+  status: nearby
+  note: 码头不在保护区。Cedar Keys 国家野生动物保护区的小岛可以岸钓、船钓，执行州规定；但每年 3/1–6/30 Snake Key 海滩和周围 100 码水域封闭（鸟类繁殖），Seahorse Key 海滩和周围水域此期间有条件开放。岛上有界牌，其他岛是私人地。
+  url: https://www.fws.gov/locations/cedar-keys-national-wildlife-refuge/fishing
+hazards:
+  - 周围都是浅滩、泥滩和牡蛎礁，退潮时很多水道会搁浅，小船要看潮汐和海图。
+  - 冬季冷锋过后常刮强北风，潮位会比预报低很多。
+tips:
+  - 养殖租区（有标桩）是私人养殖地，不能采里面的蛤。
+  - 码头钓鱼是否需要个人执照本次未能从市政府网站核实，保守起见 16 岁以上带好佛州海钓执照；佛州居民可办免费 shoreline license。
+  - 自己开船钓底鱼的 16 岁以上人员（65 岁以上也要）需在执照上加免费的 State Reef Fish Survey 标记。
+sources:
+  - title: City of Cedar Key Public Works（Big Dock 是公共钓鱼点）
+    url: https://www.cityofcedarkey.org/221/Public-Works-Department
+  - title: USFWS Cedar Keys NWR Fishing（季节性封闭）
+    url: https://www.fws.gov/locations/cedar-keys-national-wildlife-refuge/fishing
+  - title: USFWS Cedar Keys NWR
+    url: https://www.fws.gov/locations/cedar-keys-national-wildlife-refuge
+  - title: FDACS Big Bend 贝类采捕区每日开关状态（2026-12-18）
+    url: https://shellfish.fdacs.gov/seas/seas_bigbendgulf.htm
+  - title: FWC Oysters and Clams 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/shellfish/
+  - title: FWC Bay Scallops 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+  - title: FWC Flounder 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/flounder/
+  - title: Living Cedar Key：Cedar Key Fishing Pier（码头开放情况整理，2026-11-11 查过官方记录）
+    url: https://livingcedarkey.com/cedar-key-fishing-pier/
+verified: 2026-12-19
+tide_station: { id: "8727520", name: Cedar Key, distance_km: 0.1 }

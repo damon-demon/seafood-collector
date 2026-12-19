@@ -47,6 +47,7 @@ lookalikes:
 habitat: 温带外海表层到中层，也会靠近海岸；在北美西岸随水温季节性洄游，春夏追随 anchovy、sardine、鲭鱼群进入南加沿岸海湾和陆架水域，幼鲨常在近岸浅水活动。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  md: [ coastal ]
 how_to:
   methods: |
     私人船为主：在饵鱼群附近慢速拖（slow-troll）活鲭鱼、sardine，或拖深潜型假饵；也可漂流放活饵。
@@ -102,6 +103,23 @@ regulations:
       - title: FDA/EPA Advice about Eating Fish
         url: https://www.fda.gov/food/consumers/advice-about-eating-fish
     verified: 2026-12-14
+  md:
+    status: open
+    status_note: 普通长尾鲨（common thresher）在马里兰可留鲨鱼名单上，全年开放；大眼长尾鲨（bigeye thresher）不在名单上，必须放生。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。 在联邦水域钓鲨鱼还要 HMS Angling Permit（出租船由船方持许可）。
+    min_size: ≥54 英寸（约 137 cm）叉长。
+    bag_limit: 岸钓每人每日最多 1 条鲨鱼（名单上的种类合计）；船上每趟最多 1 条（另外每人可以各留 1 条 bonnethead 和 Atlantic sharpnose）。
+    methods: 只能用手线或竿钓；除了飞蝇和假饵，必须用可锈蚀的非不锈钢圆钩；身边要带能快速剪断前导线或钩子的工具。
+    other:
+      - 头、尾、鳍要连在鱼身上带回，禁止在海上切片和割鳍；鲨鱼不能卖。
+      - 不留的鲨鱼要马上在水里放生，不能拖上沙滩或甲板，不能用 gaff。
+      - 2026-01-01 起，休闲钓到的鲨鱼不用再挂牌和报告。
+    sources:
+      - title: 马里兰鲨鱼规定（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/sharks
+      - title: 马里兰高度洄游鱼类（HMS）规定
+        url: https://www.eregulations.com/maryland/fishing/highly-migratory-species
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/165807506/medium.jpg
   credit: (c) arapp5, some rights reserved (CC BY-NC)

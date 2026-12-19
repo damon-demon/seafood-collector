@@ -1,0 +1,75 @@
+state: va
+region: northern-neck-middle-peninsula
+zone: chesapeake-bay
+name_zh: Ingram Bay 码头（Reedville 一带，北颈）
+name_en: Ingram Bay Marina (Reedville area, Northern Neck)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 37.8032
+  lng: -76.3099
+summary: 北颈东端 Great Wicomico 河口附近的小码头，离湾中部的 Smith Point、Great Wicomico 河口浅滩都很近，是湾中部钓条纹鲈、黄花、斑点鱼、斑点海鳟的老牌出发地，也有去 Tangier 岛的游船。码头的 Capt. Billy's Charters 1987 年起在这里经营包船。
+species:
+  - id: striped-bass
+    activities:
+      - boat
+    note: 湾内 5/16–6/15 和 10/4–12/31，只留 19–24 英寸、每日 1 条；用饵必须用圆钩，禁止用鱼钩挑。
+  - id: atlantic-croaker
+    activities:
+      - boat
+    note: 5–9 月湾里的牡蛎礁和深沟；每日 50 条、不限尺寸。
+  - id: spot
+    activities:
+      - boat
+    note: 夏秋；每日 50 条、不限尺寸。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋季在河口和草床边；≥14 英寸、每日 5 条（只 1 条可超过 24 英寸）。
+  - id: cobia
+    activities:
+      - boat
+    note: 6/15–9/20 湾中部的浅滩；≥43 英寸、每人 1 条、每船 2 条。
+  - id: bluefish
+    activities:
+      - boat
+    note: 夏秋；不限尺寸、每日 5 条。
+best_time: 5–6 月条纹鲈春季季节；6–9 月黄花、斑点鱼、军曹鱼；10–12 月条纹鲈和斑点海鳟。
+access: 地址 545 Harveys Neck Rd, Heathsville, VA 22473，从 VA-360 到 Reedville 方向，按码头网站的路线走。码头有下水坡道、加油、小卖部、木屋和皮划艇出租。
+mpa:
+  status: none
+  note: 不在海洋保护区内。北边的 Little Wicomico 河上游 2026-11-08 起列为 VDH 贝类禁采区（Condemned Area 010-105），不要在那里采蛤、牡蛎。
+hazards:
+  - 湾中部开阔，南风、北风大时浪高，小船看天气预报。
+  - 夏秋湾里和河口蟹笼浮标很多，开船小心缠桨。
+tips:
+  - 坐持证包船不用自己买执照；自己开船的人要执照，或船主买海水休闲船执照。
+  - 附近的 Reedville 有渔民博物馆（Reedville Fishermen's Museum），可以顺路看看当地渔业历史。
+operators:
+  - name: Capt. Billy's Charters
+    url: https://captbillyscharters.com/
+    booking_url: https://captbillyscharters.com/plan-your-trip/
+    phone: 804-580-7292
+    landing: Ingram Bay Marina, 545 Harveys Neck Rd, Heathsville, VA 22473
+    trips:
+      - type: specialty
+        name: Chesapeake Bay Fishing Charter
+        targets:
+          - striped-bass
+          - atlantic-croaker
+          - spot
+        season: 按湾内季节（条纹鲈 5/16–6/15、10/4–12/31）
+        note: 船长 Billy Pipkin 自 1987 年经营；官网只写"钓条纹鲈等湾内鱼种"，时长和目标鱼向船长确认。
+    note: 另有日落游船、Tangier 岛游和码头木屋套餐。官网 2026 年 12 月仍可预约航次。不写价格。
+sources:
+  - title: Capt. Billy's Charters 首页（包船、Ingram Bay Marina）
+    url: https://captbillyscharters.com/
+  - title: Ingram Bay Marina
+    url: https://ingrambaymarina.com/
+  - title: VDH 贝类禁采区 010-105（Little Wicomico 河，2026-11-08 生效）
+    url: https://www.vdh.virginia.gov/environmental-health/shellfish-safety/shellfish-closures/shellfish-area-condemnation-010-105/
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8636128", name: Fleeton Point, distance_km: 3.3 }

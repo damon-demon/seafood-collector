@@ -1,0 +1,77 @@
+state: va
+region: eastern-shore-seaside
+zone: coastal
+name_zh: Wachapreague 镇码头（"比目鱼之都"）
+name_en: Port of Wachapreague Town Marina
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 37.6074
+  lng: -75.6866
+summary: 东岸海侧的小渔村，镇上旅游网站自称"世界比目鱼之都"（Flounder Capital of the World）：春季后湾的浅水航道是东海岸最早开钓夏季比目鱼的地方之一。镇码头有双车道公共坡道，近海有沉船钓黑鲈、黑鲷，外海峡谷有金枪鱼、鬼头刀和枪鱼。
+species:
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 4–6 月后湾航道漂流钓（米诺、鱿鱼条、Gulp）；1–5 月 ≥16 英寸、6–12 月 ≥17.5 英寸，每日 4 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋季在后湾草床和溪口；≥14 英寸、每日 5 条（只 1 条可超过 24 英寸）。
+  - id: red-drum
+    activities:
+      - boat
+    note: 夏秋在入海口浅滩；只留 18–26 英寸、每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 近海沉船和 VMRC 的 Wachapreague 人工鱼礁；≥13 英寸、每日 15 条，2026 年季节开到 12/31。
+  - id: tautog
+    activities:
+      - boat
+    note: 春秋在沉船和鱼礁；≥16 英寸、每日 4 条，5/16–6/30 关闭。
+  - id: bluefish
+    activities:
+      - boat
+    note: 夏秋；不限尺寸、每日 5 条。
+  - id: striped-bass
+    activities:
+      - boat
+    note: 沿海区 1/1–3/31、5/16–12/31，只留 28–31 英寸、每日 1 条；联邦水域（3 海里外）禁止。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋外海峡谷；≥27 英寸弯叉长、每人每日 3 条，私人船要 HMS Angling 许可。
+  - id: dorado
+    activities:
+      - boat
+    note: 夏季外海；联邦每人每日 10 条、每船 54 条。
+  - id: blue-crab
+    activities:
+      - boat
+    note: 后湾溪流用手线或折叠蟹笼；每人每日 1 蒲式耳，peeler 东岸海侧全年 ≥3¼ 英寸。
+best_time: 比目鱼 4–6 月最出名；沉船黑鲈、黑鲷 5–6 月和 9–12 月；外海金枪鱼、鬼头刀 6–10 月。
+access: 从 US-13 转 VA-180 东行到 Wachapreague。镇码头（Port of Wachapreague Town Marina）在 Atlantic Avenue，有双车道下水坡道、浮动皮划艇下水码头、岸电、抽污站和厕所（没有淋浴）；外地车下水按次收费，镇居民免费。码头办公室 3 月到 9 月中开放，电话 (757) 787-1930。
+mpa:
+  status: none
+  note: 不在海洋保护区内。后湾到处是私人和商业蛤床、牡蛎养殖租地（插桩标出），没有地主或租户同意不要采贝。
+hazards:
+  - 后湾航道窄、低潮很浅，沙洲会移位；不熟的人跟着航标走或先找当地船长带。
+  - Wachapreague Inlet 外海涌浪大，东风天小船不要出口。
+tips:
+  - 镇旅游网站的 Fish 页列了几位本地船长（电话预约），出发前问清楚下一季（2027 年）的档期。
+  - 镇政府首页挂着水灾恢复（Flood Recovery）公告，出发前看看码头和道路是否正常。
+sources:
+  - title: Wachapreague Tourism：Marinas（"Flounder Capital of the World"、镇码头设施）
+    url: https://www.wachapreague.info/marinas
+  - title: Wachapreague Tourism：Fish（外海鱼种和本地船长名录）
+    url: https://www.wachapreague.info/fish
+  - title: Town of Wachapreague（镇政府首页、水灾恢复公告）
+    url: https://wachapreague.org/
+  - title: VMRC 人工鱼礁地图与列表（Wachapreague Reef）
+    url: https://webapps.mrc.virginia.gov/public/maps/artificial_reefs.php
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8631044", name: "Wachapreague, Wachapreague Channel", distance_km: 0.1 }

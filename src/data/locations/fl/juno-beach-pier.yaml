@@ -1,0 +1,85 @@
+state: fl
+region: southeast-atlantic
+zone: southeast
+name_zh: Juno Beach 钓鱼码头
+name_en: Juno Beach Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 26.89334
+  lng: -80.0557
+summary: Palm Beach 县北部 Juno Beach Park 的 990 英尺海上钓鱼码头，由海龟救护机构 Loggerhead Marinelife Center 管理，是"负责任码头"（Responsible Pier Initiative）计划成员。冬季钓鲳鲹、西班牙鲭、bluefish 和军曹鱼，秋季鲻鱼洄游时 snook、大海鲢多。目前码头末端的"T"段因大浪受损仍关闭。
+species:
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 冬季（12–3 月）码头招牌鱼，用 sand flea 或小 jig 贴底。≥11 英寸 FL、每人 6 条；只能钩钓、手抛网或拉网，带天然饵时不能用多钩钓组。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 冬春成群过境，用亮片、小 jig。≥12 英寸 FL、每人 15 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 冬季。≥12 英寸 FL、每人 3 条。
+  - id: king-mackerel
+    activities:
+      - shore
+    note: 传统上在码头末端放活饵钓王鲭，"T"段关闭期间机会少。大西洋（不含 Monroe 县）≥24 英寸 FL、每人 2 条。
+  - id: cobia
+    activities:
+      - shore
+    note: 冬春偶有跟着鳐鱼过来。≥36 英寸 FL、每人 1 条。
+  - id: snook
+    activities:
+      - shore
+    note: 秋季鲻鱼洄游和夜里最多。东南区 28–32 英寸、每人 1 条，12/15–1/31 和 6/1–8/31 禁留；要 snook permit，只能钩钓。
+  - id: tarpon
+    activities:
+      - shore
+    note: 秋季鲻鱼洄游时过境。只许钓放，超过 40 英寸必须留在水里；FWC 不建议从码头钓大海鲢（很难不伤鱼地放回）。
+  - id: mangrove-snapper
+    activities:
+      - shore
+    note: 码头桩柱下。州水域 ≥10 英寸 TL、每人 5 条（计入笛鲷合计 10 条）。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春桩柱边用虾、蟹。≥12 英寸 TL、每人 8 条。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，靠岸一段的冲浪区。每人每日 2 条或 100 磅（取较多者）。
+best_time: 冬季（12–3 月）鲳鲹、西班牙鲭、bluefish 最好；秋季（9–11 月）鲻鱼洄游时 snook、大海鲢、jack；夏季风浪小但鱼少，海龟筑巢季在附近海滩。
+access: 码头在 14776 U.S. Highway 1（A1A 海滩边），Juno Beach Park 入口 14775 U.S. Highway 1，公园日出到日落开放；码头收费，具体开放时间和收费以 Loggerhead Marinelife Center 公告为准。码头/钓鱼信息电话 561-855-6185，每日海滩状况 561-624-0065。
+mpa:
+  status: none
+  note: 不在海洋保护区。Juno Beach 一带是海龟筑巢密度很高的海滩，码头由海龟救护中心管理，有护海龟的钓鱼守则。
+hazards:
+  - 码头"T"段（末端）因大浪受损目前关闭，按现场告示，不要越过封闭线。
+  - 公园救生员看守的游泳区禁止钓鱼；码头 100 码内禁止用鱼枪。
+  - 夏秋有午后雷暴，码头上没有遮挡，打雷要马上离开。
+tips:
+  - 钓到海龟不要剪线、不要硬拉，马上告诉码头工作人员，或打 FWC 野生动物热线 888-404-3922。
+  - 码头是否有覆盖钓客的 pier license 请向码头确认；没有的话 16 岁以上需要佛州海钓执照。
+  - 留 snook 要买 snook permit；在码头钓鲨鱼要有 FWC 免费的岸钓鲨鱼许可（16 岁以上）。
+sources:
+  - title: Palm Beach County Parks - Juno Beach Pier（"T"段关闭、管理方、电话）
+    url: https://discover.pbc.gov/parks/Locations/JunoBeach-Pier.aspx
+  - title: Palm Beach County Parks - Juno Beach Park（入口、开放时间、游泳区禁钓）
+    url: https://discover.pbc.gov/parks/Locations/Juno-Beach.aspx
+  - title: FWC Snook（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC Tarpon
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Spearing（码头 100 码内禁止鱼枪）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC Sharks（岸钓鲨鱼许可）
+    url: https://myfwc.com/fishing/saltwater/recreational/sharks/
+  - title: FWC Snappers
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Wildlife Alert 热线（888-404-3922）
+    url: https://myfwc.com/contact/wildlife-alert/
+verified: 2026-12-19
+tide_station: { id: "8722528", name: "Donald Ross Bridge, ICWW", distance_km: 1.9 }

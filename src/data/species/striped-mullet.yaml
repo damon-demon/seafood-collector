@@ -1,0 +1,91 @@
+name_zh: 鲻鱼
+name_en: Striped Mullet
+scientific: Mugil cephalus
+aliases: [ 乌鱼, 乌头, 黑鲻, 鲻, ʻamaʻama（夏威夷）, striped mullet, black mullet, flathead grey mullet, gray mullet, popeye mullet ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 肉偏油、味道浓，新鲜的炸、烤、烟熏都很香（佛州的烟熏鲻鱼 smoked mullet 很有名）；母鱼的鱼卵腌制晒干就是乌鱼子。水质差的地方可能有泥土味，腹腔里那层黑膜一定要刮干净。
+activities: [ shore, boat ]
+summary: 世界各地温暖海岸最常见的鱼之一，成群在河口、海湾、港口和海滩浅水里游、不时跃出水面；几乎不咬普通钓饵，主要用手抛网撒网捕，也是钓大鱼最常用的活饵。
+identification: |
+  身体圆筒形、头宽而扁平（从上面看头顶是平的），嘴小、没有明显的牙；眼睛外有一层透明的"脂眼睑"。背鳍分成前后两个、离得很远，前一个只有 4 根硬棘。
+  背部蓝灰到橄榄绿，体侧银白，沿鳞片排列有 6–7 条明显的深色细纵纹（"striped"），胸鳍基部有一个蓝黑色斑。看不到明显的侧线。
+  常见 1–3 磅（12–18 英寸），最大约 2–3 英尺。
+lookalikes:
+  - name: 白鲻（White Mullet）
+    scientific: Mugil curema
+    note: 体色更银白、侧面没有明显的深色纵纹，尾鳍边缘发黑；第二背鳍和臀鳍上覆盖细鳞（鲻鱼的这两个鳍几乎没有鳞）。个头小一些。佛州合在"鲻鱼类"里一起管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/481108292/medium.jpg
+      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/481108292
+  - name: 大西洋海鲢（Ladyfish）
+    scientific: Elops saurus
+    note: 一样银色、爱跳，但身体扁长、嘴大、背鳍只有一个，常在同样的港湾里追鲻鱼吃。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/458673791/medium.jpeg
+      credit: (c) Quinn, some rights reserved (CC BY), uploaded by Quinn
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/458673791
+habitat: |
+  几乎遍布全世界热带到温带的沿岸（大西洋、太平洋、印度洋），美国从新英格兰南部到佛州、整个墨西哥湾，以及加州南部和夏威夷都有。
+  在河口、海湾、潟湖、港口、红树林、海滩浅水甚至淡水河里成群活动，吃海底的藻类和有机碎屑。成鱼秋冬季成群游出海口到外海产卵（佛州的"mullet run"，大约 9–1 月），这时海滩和海口上能看到大群鲻鱼，也引来锯盖鱼、大海鲢和红鼓鱼追食。夏威夷传统上在海边鱼塘（loko iʻa）里养 ʻamaʻama。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    手抛网：最主要的方法。在码头、海堤、浅滩或船上看到鱼群（水面"冒泡"、鱼跳）时，把网撒到鱼群前方；用于食用或做活饵。
+    钓鱼：鲻鱼吃素和碎屑，普通钓饵很少咬。可以先撒燕麦、面包屑打窝，再用很小的钩（#8–#12）挂面团、面包或绿藻慢慢钓。
+    其他：佛州允许鱼叉、鱼矛（gig）和拖网（seine）等方法（按当地规定）。
+  gear: 手抛网（佛州一般 6–10 英尺半径的网就够用，要注意当地对网的尺寸规定）；钓鱼用轻型纺车竿、4–8 磅线、小钩和小浮标。
+  best_time: |
+    全年都有，秋季洄游季（佛州大约 9–12 月）鱼最多、最肥，母鱼带卵。涨潮时鱼群进入浅水，清晨和傍晚水面活动最明显。
+  tips: |
+    撒网前先观察鱼群游动的方向，把网撒在鱼群前面一点；网绳一头一定套牢在手腕上。
+    想吃好味道就选清洁的外海口、海滩和流动水里的鱼，避开死水港池和排污口附近的鱼。
+eating:
+  taste: 肉色偏灰白、油脂多、味道浓郁；新鲜的鲜美，放久了腥味重。
+  prep: 钓上来马上放血、冰镇；刮鳞、剖腹后一定要把腹腔内壁的黑膜刮干净（泥土味主要来自这里）。最好当天吃。
+  recipes: [ 烟熏鲻鱼（smoked mullet）, 炸鲻鱼, 香煎鲻鱼, 乌鱼子（腌晒鱼卵）, 红烧鲻鱼, 鲻鱼鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 鲻鱼吃海底碎屑，污染港口和排污口附近的鱼可能累积污染物，参考各州的鱼类食用建议。
+    - 油脂多、容易变质，钓上来要马上冰镇。
+regulations:
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（用抛网抓鲻鱼当饵也要）。
+    min_size: 不限尺寸。
+    bag_limit: 条纹鲻和白鲻合计每人每日 100 条；用船时每位钓鱼的人 100 条、每船不超过 400 条。
+    other:
+      - 鲻鱼当饵时可以切块（不受"保留头尾"规定限制）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（注释 O）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-27-2024（鲻鱼休闲限额）
+        url: https://files.nc.gov/deq/documents/2024-06/FF-27-2024-MulletRecreational_Final.pdf?VersionId=.RTBCXWXt5t2sHnf3sDFtXq9HOkDcZ4o
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋规定相同。规定同时适用于鲻鱼（Mugil cephalus）、白鲻（M. curema）、扇尾鲻（M. gyrans）和红眼鲻（M. rubrioculus）。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）；岸上或涉水撒网、钓鱼的居民可用免费的 Shoreline License。
+    min_size: 无。
+    bag_limit: 每人每日 50 条；每船每日 9/1–1/31 最多 50 条、2/1–8/31 最多 100 条。
+    methods: 钓竿、鱼枪、鱼叉（gig）、拖网（seine）和手抛网；禁止在淡水里用鱼枪打鲻鱼。
+    other:
+      - Pinellas 县部分水域有更严的季节性限额，Charlotte 县部分水域有季节性夜间禁捕，详见 68B-39。
+    sources:
+      - title: FWC Mullet
+        url: https://myfwc.com/fishing/saltwater/recreational/mullet/
+      - title: F.A.C. 68B-39 Mullet
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-39
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/11976021/medium.jpeg
+  credit: (c) Ian Banks, some rights reserved (CC BY-NC), uploaded by Ian Banks
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/11976021

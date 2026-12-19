@@ -1,0 +1,57 @@
+# 北卡临时法规变更（贝类水质临时关闭、礁区鱼年内关闭）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: nc
+rules:
+  - id: shellfish-rainfall-closures-2026-12
+    title: 大雨后部分水域临时禁止采蛤和牡蛎（贝类水质关闭）
+    species: [ hard-clam, eastern-oyster ]
+    effect: restricted
+    from: 2026-11-22
+    zones: [ hatteras-to-bogue, south-of-bogue ]
+    area: |
+      截至 2026-12-19（PA-80-2026）仍临时关闭：Carteret 县——Emerald Isle 高桥到 ICW Beacon 55 之间 ICW 到大陆一侧的水域（含 Queens Creek、White Oak River）；Newport River 的 Penn Point 线以上和 Crab Point 一带；North River（含 Ward Creek，直到 The Straits 的 Harkers Island 桥）；Oyster Creek；Sleepy Creek（12/20 日出重开）。Brunswick 县——Saucepan Creek；ICW Beacon 48A 到 Marker 71（Holden Beach）。New Hanover 县——ICW Marker 129（Shinn Creek）到 Marker 141（Peden Point）；Figure Eight 岛桥到 Masonboro 岛北端（含 Middle Sound、Pages Creek）。Pender 县——ICW Marker 105（Green Channel）到 Figure Eight 岛桥。Onslow 县——North Topsail 的 Galleon Bay 到 North Topsail 高桥（含 Alligator Bay）；New River 的 Marker 33 以上。Pamlico 县——Gale Creek 和相邻 ICW。
+    note: 北卡 DMF 根据州卫生部门建议，因大雨径流在 11/22、11/26 和 12/15 临时关闭了多片水域（PA-78-2026），之后陆续重开：Bald Head 岛和 Cape Fear 河等 12/17 重开（PA-79），Core Creek、Whitehurst Creek 12/19 重开（PA-80），Sleepy Creek 12/20 重开（PA-81）。关闭区里禁止采、持有牡蛎、蛤和贻贝。其余水域按平常的永久关闭线执行。重开没有固定日期，采之前看 DMF 关闭区互动地图或打贝类关闭热线 252-515-5656。
+    sources:
+      - title: NCDMF 贝类水质关闭公告（Polluted Area Proclamations）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+      - title: NCDMF 公告 PA-78-2026（2026-12-15 Onslow、Carteret 临时关闭）
+        url: https://files.nc.gov/deq/documents/2026-12/PA-78-2026%20CloseOnslCart.pdf?VersionId=6jf_BMZmifH.4eWbdZ0J68rz6MzaU91N
+      - title: NCDMF 公告 PA-79-2026（12/17 Brunswick、New Hanover 部分重开）
+        url: https://files.nc.gov/deq/documents/2026-12/PA-79-2026%20OpenBrunsNewHan.pdf?VersionId=C_jgP3C9uREAiCJLI_ke1.MeLuMPfCtI
+      - title: NCDMF 公告 PA-80-2026（12/19 Carteret 部分重开）
+        url: https://files.nc.gov/deq/documents/2026-12/PA-80-2026%20OpenCart.pdf?VersionId=lhTYA54jPHUI6frx5GAA3QgjrJdQmZFn
+      - title: NCDMF 公告 PA-81-2026（12/20 Sleepy Creek 重开）
+        url: https://files.nc.gov/deq/documents/2026-12/PA-81-2026%20OpenCart.pdf?VersionId=xyhqSpHkuFAWrBHM7CsMUbcrqkPdtDhF
+      - title: NCDMF 贝类关闭区互动地图
+        url: https://experience.arcgis.com/experience/2acd481251c34b54be6e35ba7ca8ecf9
+    verified: 2026-12-19
+
+  - id: gag-grouper-closure-2026
+    title: gag 石斑 2026 年提前关闭（配额用完）
+    species: [ gag-grouper ]
+    effect: closed
+    from: 2026-08-02
+    to: 2026-12-31
+    area: 北卡州水域和南大西洋联邦水域
+    note: 2026 年 gag 休闲季 5/1–8/1，8/2 起关闭到年底（FF-45-2026）；2027 年 1–4 月是每年的浅水石斑产卵期关闭，2027-05-01 重开（FF-6-2027）。黑石斑（black grouper）不受这次提前关闭影响，但和 gag 合计每人 1 条、每船 2 条。
+    sources:
+      - title: NCDMF 公告 FF-45-2026（gag 只开到 8/1）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: SAFMC：Gag Grouper（休闲季关闭 2026-08-02 至 2027-04-30）
+        url: https://safmc.net/species/grouper-gag/
+    verified: 2026-12-19
+
+  - id: tilefish-closure-2026
+    title: 方头鱼 2026 年剩余时间禁止持有（金方头鱼配额关闭、蓝线方头鱼季节结束）
+    species: [ tilefish ]
+    effect: closed
+    from: 2026-09-01
+    to: 2026-12-31
+    area: 北卡州水域和南大西洋联邦水域
+    note: 金方头鱼（golden tilefish）因休闲配额用完，2026-03-27 起关闭到 12/31，2027-01-01 重开（FF-45-2026、SAFMC）；蓝线方头鱼（blueline tilefish）每年只开 5/1–8/31，9/1 起季节外。所以 9/1–12/31 两种都不能留。
+    sources:
+      - title: NCDMF 公告 FF-45-2026（金方头鱼关闭到年底、蓝线方头鱼 5/1–8/31）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: SAFMC：Golden Tilefish（休闲季关闭 2026-03-27 至 2026-12-31）
+        url: https://safmc.net/species/tilefish-golden/
+    verified: 2026-12-19

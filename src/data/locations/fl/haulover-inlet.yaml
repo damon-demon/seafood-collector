@@ -1,0 +1,137 @@
+state: fl
+region: southeast-atlantic
+zone: southeast
+name_zh: Haulover Inlet 与 Haulover 公园码头（迈阿密海滩北）
+name_en: Haulover Inlet & Haulover Park Marina (Bill Bird Marina), Miami Beach
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 25.90735
+  lng: -80.12551
+summary: 迈阿密海滩北端、连通 Biscayne 湾北部和大西洋的 Haulover Inlet。Miami-Dade 县的 Haulover 公园里有 Bill Bird 码头，派对船 Kelley Fishing Fleet 每天从这里出海；湾流离岸很近，半天船就能漂流钓王鲭、bonito、琥珀鱼和鬼头刀，夜船下锚钓黄尾笛鲷和灰笛鲷。河口两岸也有人岸钓 snook。
+species:
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 派对船白天漂流的主要目标，冬春最多。大西洋（不含 Monroe 县）≥24 英寸 FL、每人 2 条。
+  - id: false-albacore
+    activities:
+      - boat
+    note: 本地叫 bonito（little tunny），劲大肉红。FWC 不单独管理：每人每日 2 条或 100 磅（取较多者）。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 沉船和深礁。大西洋 ≥28 英寸 FL、每人 1 条，每年 4 月禁留。
+  - id: dorado
+    activities:
+      - boat
+    note: 鬼头刀（mahi），春夏最多。大西洋州水域 ≥20 英寸 FL、每人 5 条；出租船上船长、船员不能留。
+  - id: yellowtail-snapper
+    activities:
+      - boat
+    note: 夜船下锚撒饵钓。≥12 英寸 TL，计入笛鲷合计每人 10 条。
+  - id: mangrove-snapper
+    activities:
+      - boat
+      - shore
+    note: 夜船和河口岸边都有，夏季最多。州水域 ≥10 英寸 TL、每人 5 条（联邦水域 ≥12 英寸、10 条）。
+  - id: cobia
+    activities:
+      - boat
+    note: 冬春偶有。≥36 英寸 FL、每人 1 条（每船 2 条）。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 全天船底钓偶有。大西洋 ≥20 英寸 TL，计入石斑合计每人 3 条；每年 1/1–4/30 禁留。
+  - id: snook
+    activities:
+      - shore
+      - boat
+    note: 河口和桥下夜钓。东南区 28–32 英寸、每人 1 条，12/15–1/31 和 6/1–8/31 禁留；要 snook permit，只能钩钓。
+  - id: tarpon
+    activities:
+      - shore
+      - boat
+    note: 春夏河口、桥下有大海鲢。只许钓放，超过 40 英寸必须留在水里。
+best_time: 冬春（12–4 月）北风后王鲭、bonito 最好；春夏（4–8 月）鬼头刀；夜船全年钓笛鲷，夏季最好。湾流离岸只有几英里，风浪大时派对船可能取消。
+access: Haulover 公园在 Collins Ave（A1A）上、Bal Harbour 以北，码头地址 10800 Collins Ave, Miami Beach，公园内停车。船家写"每天 7:00–20:00 营业"；派对船最少 12 人才开船。岸钓按公园现场开放区域和告示。
+mpa:
+  status: none
+  note: 不在海洋保护区。往南的 Biscayne 国家公园对多种鱼有更严的专门规定，这里不适用。
+hazards:
+  - Haulover Inlet 口门窄、流急，退潮遇东风浪很大，小船和桨板不要硬闯。
+  - 派对船上人多，抛竿前看后方，鱼钩和铅坠要收好。
+  - 夏季午后雷暴多，出海前看 NOAA 海洋预报（AMZ671 区）。
+tips:
+  - 坐派对船不用另办钓鱼执照，船家含饵、钓具和执照，可以自带冰箱；在岸边钓 16 岁以上要佛州海钓执照（居民可办免费岸钓执照），留 snook 要 snook permit。
+  - 大西洋笛鲷（灰笛鲷、黄尾、mutton、红鲷等）合计每人每日 10 条，石斑另计每人合计 3 条，gag 只在 5/1–8/1 开放。
+operators:
+  - name: Kelley Fishing Fleet
+    url: https://www.miamibeachfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/miamibeachfishing/?full-items=yes
+    phone: "(305) 945-3801"
+    landing: Haulover 公园 Bill Bird 码头，10800 Collins Ave, Miami Beach
+    trips:
+      - type: half-day
+        name: 1/2 Day Drift Fishing
+        depart: "09:00"
+        duration: 约 4 小时（9:00–13:00，或 13:45–17:45）
+        targets:
+          - king-mackerel
+          - false-albacore
+          - greater-amberjack
+          - dorado
+        season: 全年每天
+        note: 漂流钓，上午、下午各一班。
+      - type: twilight
+        name: Night Anchor Fishing
+        depart: "20:00"
+        duration: 约 4 小时（20:00–午夜）
+        targets:
+          - yellowtail-snapper
+          - mangrove-snapper
+        season: 全年每天
+        note: 下锚夜钓，看岸边灯光钓笛鲷（黄尾、mutton、灰笛鲷等）。
+      - type: three-quarter
+        name: 3/4 Day Fishing
+        depart: "09:00"
+        duration: 约 6 小时（9:00–15:00）
+        targets:
+          - king-mackerel
+          - dorado
+          - greater-amberjack
+        season: 每周六
+      - type: full-day
+        name: Full Day Fishing
+        depart: "09:00"
+        duration: 约 8 小时（9:00–17:00）
+        targets:
+          - king-mackerel
+          - dorado
+          - cobia
+          - red-grouper
+          - yellowtail-snapper
+        season: 每周三、周日
+        note: 可能深 jig、拖钓、底钓；表层有王鲭、鬼头刀、金枪鱼、旗鱼、军曹鱼，底层有笛鲷、石斑、方头鱼。船上有小卖部。
+    note: 不写价格。所有航次含饵、钓具和执照，最少 12 人才开船；美国海岸警卫队检验。FareHarbor 上 2026-12-20 起各航次都可订。另有不定期的凌晨 1:00–7:00 航次。
+sources:
+  - title: Kelley Fishing Fleet - Schedule & Fees（时刻、地址、电话、最少人数）
+    url: https://www.miamibeachfishing.com/schedule-fees.html
+  - title: Kelley Fishing Fleet - Fishing Trips（各航次目标鱼）
+    url: https://www.miamibeachfishing.com/fishing-trips.html
+  - title: FWC King Mackerel
+    url: https://myfwc.com/fishing/saltwater/recreational/king-mackerel/
+  - title: FWC Dolphinfish
+    url: https://myfwc.com/fishing/saltwater/recreational/dolphinfish/
+  - title: FWC Snappers
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Unregulated Species（bonito、whiting 等）
+    url: https://myfwc.com/fishing/saltwater/recreational/unregulated/
+  - title: FWC Snook（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+verified: 2026-12-19
+tide_station: { id: "8723073", name: Bakers Haulover Inlet (inside), distance_km: 0.5 }

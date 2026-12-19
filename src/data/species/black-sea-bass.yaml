@@ -35,6 +35,13 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ lower-bay, coastal ]
+  va: [ hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
 how_to:
   methods: |
     船钓：在礁石、沉船、乱石底上方漂流或下锚，用高低钩（hi-lo rig）挂切成条的鱿鱼、蛤肉、绿蟹，或用小铁板、bucktail 配软饵贴底跳动；鱼群密的时候一竿多条。
@@ -168,6 +175,150 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
       - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
         url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 2026–2027 年 5/1–12/31 开放；2026 年 5/1 起联邦水域（3 海里外）也执行特拉华这套规定。1/1–4/30 关闭。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 12.5 英寸（约 32 cm）全长（不含尾丝）。
+    bag_limit: 每人每日 15 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+        note: 2026、2027 年适用；取消了以前 10/1–10/9 的季中关闭。
+    other:
+      - 大多数黑鲈在离岸 3 英里以外的沉船、人工鱼礁上钓到，适用同一套规定。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 新闻：修订 2026–2027 年黑鲈规定（2026-04-20）
+        url: https://news.delaware.gov/2026/04/20/dnrec-revises-2026-2027-black-sea-bass-recreational-fishing-regulations-for-compliance-with-fishery-management-plan/
+      - title: DNREC 新闻：黑鲈新规定同样适用于联邦水域（2026-04-30）
+        url: https://news.delaware.gov/2026/04/30/update-delawares-revised-black-sea-bass-recreational-fishing-regulations-apply-in-both-state-and-federal-waters/
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 5/1–12/31 开放，1/1–4/30 不能留。主要在 Ocean City 外海的沉船和人工鱼礁，下湾偶尔有。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥12½ 英寸（约 32 cm），量全长但不含尾鳍丝。
+    bag_limit: 每人每日 15 条。
+    seasons:
+      - zones:
+          - chesapeake
+          - atlantic-coastal
+        open:
+          - from: 05-01
+            to: 12-31
+    other:
+      - 食用建议（MDE）：下湾和支流的黑鲈每月最多 2 餐（儿童 1 餐）。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 2026 年季节 5/11–12/31，2027 年季节 4/1–12/31；≥13 英寸、每人每日 15 条。2 月有时开特别季节（2026 年 2/1–2/28 开过），只有船长事先办了 VMRC 免费的休闲黑鲈许可并每趟报告才能留。2026–2027 年联邦水域钓到的黑鲈按弗吉尼亚规定。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证出租船、持船执照的私人船上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: ≥13 英寸（约 33 cm）全长，不含尾鳍的丝状延长部分。
+    bag_limit: 每人每日 15 条（船上合并持有时 = 船上持证钓鱼人数 × 15）。
+    seasons:
+      - open:
+          - from: 04-01
+            to: 12-31
+        note: 2027 年 4/1–12/31（2026 年是 5/11–12/31，已按此执行到 12/31）。2 月特别季节要船长持 VMRC Recreational Black Sea Bass Permit，出海前后打 1-800-541-4646 报告，3/15 前提交航次报告；是否开放看 VMRC 当年公告。
+    methods: 竿钓、手线、鱼枪、鱼叉都可以，守同样的尺寸和限额。
+    other:
+      - 同一船上的渔获合并计算，船长负责船的总限额。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，黑鲈）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-950 Pertaining to Black Sea Bass（2026 年 5/11、2027 年 4/1 开放，2 月许可）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter950/
+      - title: VMRC 2026-04-30 备忘：联邦水域黑鲈和夏季比目鱼按弗吉尼亚规定
+        url: https://mrc.virginia.gov/Notices/2026/2026-04-30-BSB-SF-Memo.pdf
+      - title: VMRC 休闲物种许可（Recreational Species Permits）
+        url: https://webapps.mrc.virginia.gov/public/mpermits/
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 北卡以 Cape Hatteras（北纬 35°15.0321′）为界分两套规定：以北属中大西洋管理，有季节；以南属南大西洋礁区鱼管理，全年开放。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 两边都是 ≥13 英寸全长（约 33 cm，不含尾丝）。
+    bag_limit: 哈特拉斯以北每人每日 15 条；哈特拉斯以南每人每日 7 条。
+    seasons:
+      - zones:
+          - north-of-hatteras
+        open:
+          - from: 05-01
+            to: 12-31
+        note: 2026 年州水域 5/1–12/31（FF-24-2026）；2027 年季节等公告。联邦水域（哈特拉斯以北）另有规定：12.5 英寸、15 条，5/15–9/21 和 10/22–12/31。
+      - zones:
+          - hatteras-to-bogue
+          - south-of-bogue
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 哈特拉斯以南全年开放，13 英寸、每日 7 条（FF-6-2027 延续到 2027 年）。
+    methods: 哈特拉斯以南按礁区鱼规定：天然饵用不偏、非不锈钢圆钩，船上备下沉放流器和摘钩器。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-24-2026（哈特拉斯以北黑鲈休闲季）
+        url: https://files.nc.gov/deq/documents/2026-04/FF-24-2026%20BSB%20Rec%20-%20April%20final.pdf?VersionId=U5fc9cqjZUwQnlJgoxc92WkS2wU7udq9
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼，含哈特拉斯以南黑鲈）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: SAFMC：Black Sea Bass
+        url: https://safmc.net/species/sea-bass-black/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 13 英寸（约 33 cm）。
+    bag_limit: 每人每日 7 条。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+      - 南卡黑鲈州水域和联邦水域规定一样，目前没有关闭季；联邦水域会在年度限额用完时关闭，出海前查 safmc.net 或 Fish Rules App。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: SAFMC：大西洋黑鲈（南大西洋）联邦规定
+        url: https://safmc.net/species/sea-bass-black/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 州水域总长 12 英寸（约 30 cm）；联邦水域 13 英寸。
+    bag_limit: 州水域每人每日 15 条；联邦水域（离岸 3 海里以外）每人每日 7 条。
+    other:
+      - 在联邦水域钓礁鱼（snapper-grouper 类）必须带随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），按 SAFMC 规定用去钩器和非不锈钢、不偏的圆钩（天然饵）。
+      - 州水域和联邦水域规定不同，按钓鱼的地点算；从联邦水域带回的鱼要符合联邦规定。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：大西洋黑鲈（南大西洋）联邦规定
+        url: https://safmc.net/species/sea-bass-black/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；墨西哥湾和大西洋规定不同（以 Key West—Dry Tortugas—US 1 一线分界）。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 墨西哥湾州水域全长 10 英寸；大西洋州水域和联邦水域全长 13 英寸。
+    bag_limit: 墨西哥湾州水域每人每日 100 磅；大西洋（州和联邦水域）每人每日 7 条。
+    methods: 只能用钓竿/手线和鱼枪。
+    other:
+      - 礁鱼装备规定：墨西哥湾用非不锈钢、无偏角圆钩和脱钩器；大西洋州水域用非不锈钢钩，北纬 28° 以北用天然饵时要用无偏角圆钩；两边船上都要带 descending device 或放气针。
+    sources:
+      - title: FWC Black Sea Bass
+        url: https://myfwc.com/fishing/saltwater/recreational/black-sea-bass/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11662926/medium.jpg

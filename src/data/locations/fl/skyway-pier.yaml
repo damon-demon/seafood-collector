@@ -1,0 +1,84 @@
+state: fl
+region: southwest-gulf
+zone: tampa-bay
+name_zh: Skyway 钓鱼码头州立公园
+name_en: Skyway Fishing Pier State Park
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 27.63634
+  lng: -82.66805
+summary: 坦帕湾口旧 Sunshine Skyway 大桥改成的钓鱼码头，分北码头（St. Petersburg 一侧）和南码头（Manatee 县一侧）。桥下水深流急，春秋王鲭、西班牙鲭过境，夏季灰笛鲷多，冬季钓羊头鲷、黑鼓。FWC 有专门规定：每人每年要先上网考课程，冬季禁用多钩钓组。
+species:
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 春秋最多。≥12 英寸 FL、每人 15 条。11/15–3/15 不能用 sabiki、多钩钓组和三本钩，冬季要用单钩假饵或活饵。
+  - id: king-mackerel
+    activities:
+      - shore
+    note: 春秋随水温过境，用活饵放流。墨西哥湾 ≥24 英寸 FL、每人 3 条。
+  - id: mangrove-snapper
+    activities:
+      - shore
+    note: 夏季在桥墩附近最多。州水域 ≥10 英寸 TL、每人 5 条，计入 10 条笛鲷合计。
+  - id: gag-grouper
+    activities:
+      - shore
+    note: 桥墩下有 gag，但墨西哥湾 2027-09-01 前禁留，钓到要尽快放回。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春在桥墩边钓。≥12 英寸 TL、每人 8 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春。14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: cobia
+    activities:
+      - shore
+    note: 春季洄游时偶有。≥36 英寸 FL、每人 1 条（船上 2 条）。
+  - id: red-drum
+    activities:
+      - shore
+    note: 坦帕湾区 18–27 英寸、每人 1 条。
+  - id: snook
+    activities:
+      - shore
+    note: 坦帕湾区只在 3/1–4/30、9/1–11/30 可留，28–33 英寸、每日 1 条，需 snook permit。
+best_time: 春季（3–5 月）和秋季（9–11 月）鲭鱼过境最热闹；6–9 月灰笛鲷；12–3 月羊头鲷、黑鼓。
+access: 两个码头都从 I-275 进入：北码头在 Skyway 大桥北端（Pinellas 县、St. Petersburg 一侧），南码头在南端（Manatee 县一侧）。开放时间、门票和停车本次未能从州立公园官网核实，以现场和 floridastateparks.org 为准。
+mpa:
+  status: none
+  note: 不是海洋保护区，但这里是州立公园，FWC 为保护海鸟另有专门渔具规定（规则 68B-5.007）。州立公园水域和公共钓鱼码头 100 码内禁止鱼叉捕鱼。
+  url: https://myfwc.com/fishing/saltwater/recreational/skyway/
+hazards:
+  - 鹈鹕、鸬鹚很多，常被钩住或缠线。FWC 说钩到鸟不要剪线：慢慢收线，让鸟留在水面，用抄网捞上来，盖住头，剪掉倒刺退出钩子再放。
+  - 桥面上有车行驶，带小孩要看紧；夏季午后雷阵雨时要离开桥面。
+  - 水流很急，用足够重的铅坠，别让线缠到旁边的人。
+tips:
+  - 每个在这里钓鱼的人都要先完成 FWC 的 Skyway 网上课程并带上证书，每年重考，65 岁以上也一样；16 岁以下只要跟着一位一年内考过的成年人就不用考。
+  - 每人最多同时用 2 套钓具（竿或手线）。
+  - 11/15–3/15 禁用：一根线上多于一个钩的钓组（sabiki、chicken rig、pompano rig 等）、任何多钩（三本钩、双钩），包括带三本钩的 topwater、jerkbait、铁板；想抓饵鱼要改用手抛网。
+  - 门票是否含钓鱼许可（pier license）本次未能核实（州立公园官网拒绝访问），去之前查 floridastateparks.org 或打电话；保守起见 16 岁以上带好佛州海钓执照。
+  - FWC 不建议从码头钓大海鲢：超过 40 英寸的海鲢必须留在水里，从码头上只能剪线，长线拖在鱼身上容易缠死。
+sources:
+  - title: FWC Skyway Fishing Pier State Park 规定
+    url: https://myfwc.com/fishing/saltwater/recreational/skyway/
+  - title: FWC Tarpon 法规（不建议从码头、桥上钓大海鲢）
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Spanish Mackerel 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/spanish-mackerel/
+  - title: FWC King Mackerel 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/king-mackerel/
+  - title: FWC Snappers 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Spearing 规定
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC Hooked a Bird?（解救被钩住的海鸟）
+    url: https://myfwc.com/education/wildlife/unhook/
+verified: 2026-12-19
+tide_station: { id: "8726364", name: Mullet Key Channel (Skyway), distance_km: 6.2 }

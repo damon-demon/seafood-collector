@@ -1,0 +1,74 @@
+state: sc
+region: hilton-head
+zone: south
+name_zh: Pinckney 岛（C.C. Haigh 码头）
+name_en: Pinckney Island NWR & C.C. Haigh Jr. Landing
+kind: bay-shore
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 32.22875
+  lng: -80.78788
+summary: 去 Hilton Head 岛的 US-278 公路中途、Pinckney 岛国家野生动物保护区南端的 C.C. Haigh Jr. 公共船坡和钓鱼码头，在 Mackay Creek 和 Skull Creek 交汇处；保护区说明这里能钓蓝鱼、斑点海鳟、比目鱼、红鼓、条纹鲈、大海鲢、croaker 和鲨鱼，附近 R036、R037（Last End Point / Pinckney 岛）公共贝类区秋冬可以采牡蛎。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 全年；18–25 英寸、每人 1 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋冬；≥14 英寸、每日 10 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: ≥16 英寸。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头和桥墩边。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏末偶有，基本放生（留 1 条要 ≥77 英寸叉长，只能竿钓）。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上放蟹网；≥5 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在 R036、R037 等标了牌子的公共贝类区，10/1 到次年 5 月中；每人每日 2 蒲式耳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 同季节；≥1 英寸厚。
+best_time: 钓鱼 3–11 月，秋季最好；采牡蛎 10 月到次年 5 月中的大退潮日。
+access: 从 Bluffton 走 US-278 往 Hilton Head 方向，过第一座桥后在 Pinckney 岛上按保护区入口指示进，船坡和码头在岛南端。保护区每天日出到日落开放、不收门票、禁止过夜，工作人员很少，有紧急情况打 911。
+mpa:
+  status: nearby
+  note: 码头在 Pinckney 岛国家野生动物保护区边上。保护区说明保护区旁的河口水域全年可以海水钓鱼（要南卡海水执照），岛上淡水池禁止钓鱼。采牡蛎只在州公布的公共贝类区；Skull Creek（S038）和 Broad Creek（S030）等有部分 SCDES 关闭段。
+hazards:
+  - Skull Creek 一带潮流急；码头和船坡附近船多。
+  - 没有遮阳避雨的地方，夏季雷雨要提前离开。
+tips:
+  - 要南卡海水执照（16 岁以上）。
+  - 保护区的徒步/骑车道可以看到大量白鹮、鹭和白鹭。
+sources:
+  - title: USFWS：Pinckney Island NWR Fishing（钓鱼种类、船坡和码头）
+    url: https://www.fws.gov/locations/pinckney-island-national-wildlife-refuge/fishing
+  - title: USFWS：Pinckney Island NWR（开放时间、禁止过夜）
+    url: https://www.fws.gov/locations/pinckney-island-national-wildlife-refuge
+  - title: SCDNR 休闲贝类区地图（Hilton Head 分区）
+    url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+verified: 2026-12-19
+tide_station: { id: "8669133", name: "Skull Creek, south entrance, Hilton Head Island", distance_km: 1.6 }

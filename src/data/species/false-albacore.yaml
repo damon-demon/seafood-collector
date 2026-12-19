@@ -1,0 +1,85 @@
+name_zh: 小鲔
+name_en: Little Tunny / False Albacore
+scientific: Euthynnus alletteratus
+aliases: [ 假长鳍, 大西洋小鲔, 白卜鲔, false albacore, little tunny, albie, albies, fat albert, bonita（美东南俗称） ]
+category: fish
+fish_group: pelagic
+edibility: 2
+edibility_note: 肉色深红、血合多、味道重，多数钓友钓了就放；想吃的话要马上放血、冰镇，去掉暗色肉后做熏鱼、鱼饼或炖煮，新鲜的也有人做成刺身。
+activities: [ shore, boat ]
+summary: 美东近岸最受欢迎的"运动鱼"之一，成群追着小鱼在水面炸开，拉力极猛、跑线飞快；秋季在北卡 Cape Lookout、新英格兰等地是飞蝇钓和轻型假饵的明星。
+identification: |
+  体形粗短的纺锤形，像小号金枪鱼。背部深蓝到蓝绿色，第一背鳍中部以后的背部有许多弯曲的深色"蠕虫状"斜纹（只在侧线以上，不越过侧线）；腹部银白、没有条纹。
+  胸鳍下方、腹鳍附近有几个（常见 2–6 个）明显的黑色圆点，这是认它最好用的标志。除胸甲外几乎无鳞。常见 6–15 磅（约 50–75 cm），最大约 35 磅。
+lookalikes:
+  - name: 大西洋狐鲣（Atlantic Bonito）
+    species: atlantic-bonito
+    note: 背上是许多平行的深色斜条纹（从背部向前下方斜），嘴更大、牙齿明显；胸鳍下没有黑点。
+  - name: 鲣鱼（Skipjack Tuna）
+    scientific: Katsuwonus pelamis
+    note: 腹部有 4–6 条深色纵纹，背上没有蠕虫状斑纹；多在更外面的深蓝水域。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
+      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/31259311
+  - name: 黑鳍金枪鱼（Blackfin Tuna）
+    scientific: Thunnus atlanticus
+    note: 背上没有花纹，体侧有一条金黄色纵带，小鳍暗色；属于金枪鱼属，部分州和联邦有单独的规定。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/29240099/medium.jpeg
+      credit: (c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/29240099
+habitat: |
+  大西洋热带和亚热带海域（含地中海、墨西哥湾和加勒比海）。美东从科德角到佛罗里达都有，夏末秋初北上到新英格兰；常在近岸、湾口、inlet、沙洲外和防波堤附近成群追逐银汉鱼、鳀鱼、小鲱鱼等饵鱼，也到外海礁石和沉船上方。
+  北卡 Cape Lookout 一带每年 10–11 月有大群，是全美有名的秋季小鲔渔场。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    船上找海鸟扎堆、水面炸开的鱼群，悄悄靠近到鱼群前方，用小型金属假饵（epoxy jig、小 metal）快收，或飞蝇钓（Clouser、小型仿饵鱼飞蝇）；不要直接开进鱼群把鱼吓散。
+    岸上：鱼群靠近时从防波堤、码头末端、沙滩抛小金属假饵；也可以慢速拖钓小羽毛钩、小勺。
+  gear: 7–7.5 英尺中轻到中型旋转竿、10–20 磅编织线配 15–25 磅氟碳前导；飞蝇钓用 9–10 号竿。卸力要顺滑，第一波冲刺常跑出上百米线。
+  best_time: 美东北部 8–10 月，北卡 9–11 月（Cape Lookout 10–11 月最集中），佛罗里达和墨西哥湾较全年；清晨和傍晚鱼群更常浮上来。
+  tips: 鱼群动得很快，抛到鱼群前方再快收；拉上来后尽快解钩放回，不要拖太久。要留着吃的立即放血冰镇。
+eating:
+  taste: 肉色深红、油脂和血合多，味道浓重；新鲜放过血的口感接近鲣鱼。
+  prep: 钓上马上切鳃放血、埋冰；切片后剔掉中间深色的血合肉。适合熏、炖、做鱼丸鱼饼或腌渍。
+  recipes: [ 熏小鲔, 日式鲣节风味炖鱼, 小鲔鱼饼, 香辣鱼块 ]
+safety:
+  level: caution
+  notes:
+    - 和其他鲭科鱼一样，常温放置容易产生组胺，引起鲭鱼毒素中毒（scombroid），加热破坏不了；钓上就冰镇。
+    - 拉力很大、跑线很快，注意鱼线割手；解钩时鱼会猛烈拍打，用湿毛巾按住。
+regulations:
+  nc:
+    status: open
+    status_note: 目前没有休闲尺寸和限额。2026-06-01 生效的规则（15A NCAC 03M .0523）规定：如果某年北卡捕获量超过 2018–2022 年平均的 200%，第二年起由公告设定休闲限额（每人每日不超过 10 条、每船不超过 30 条）。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；不需要联邦 HMS 许可。
+    min_size: 目前不限尺寸。
+    bag_limit: 目前不限数量（鼓励放生）。
+    sources:
+      - title: NC 渔业规则 15A NCAC 03M .0523（False Albacore）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: NCDMF 休闲尺寸和限额表（HMS 许可说明：小鲔、大西洋狐鲣、黑鳍金枪鱼除外）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 小鲔（little tunny，佛州俗称 bonito）不受联邦 HMS 管理，在佛州按未单列物种管理，全年开放，州和联邦水域都不需要 HMS 许可。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。不需要联邦 HMS Angling Permit。
+    min_size: 无。
+    bag_limit: 每人每日 2 条或 100 磅，取多者。
+    sources:
+      - title: FWC Billfish, Tuna, and Swordfish（Atlantic bonito、little tunny）
+        url: https://myfwc.com/fishing/saltwater/recreational/billfish-tuna/
+      - title: FWC Unregulated Species
+        url: https://myfwc.com/fishing/saltwater/recreational/unregulated/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/29909093/medium.jpg
+  credit: (c) Athila Bertoncini Andrade, some rights reserved (CC BY-NC-SA), uploaded by Athila Bertoncini Andrade
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/29909093

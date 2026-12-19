@@ -1,0 +1,134 @@
+state: sc
+region: grand-strand
+zone: north
+name_zh: Murrells Inlet（沼泽步道与渔港）
+name_en: Murrells Inlet MarshWalk & Harbor
+kind: harbor
+activities:
+  - boat
+  - shore
+  - tidepool
+coords:
+  lat: 33.55795
+  lng: -79.03183
+summary: 常被称作"南卡海鲜之都"的渔村，沿沼泽的木栈道（MarshWalk）两边是海鲜餐厅和码头，Crazy Sister Marina 等出发半日到 24 小时的 headboat；潮沟里钓红鼓、比目鱼，秋冬低潮时在南边的州立贝类区（S358 Murrells Inlet、S357 Drunken Jack Island、R355）采牡蛎、挖蛤。
+species:
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 半日 "Sea Bass" 船的主要目标；≥13 英寸、每日 7 条。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 8 小时大陆架和湾流航次；≥12 英寸叉长。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 湾流航次；4 月关闭。
+  - id: dorado
+    activities:
+      - boat
+    note: 湾流航次，春末到秋季。
+  - id: red-snapper
+    activities:
+      - boat
+    note: 只在公布的季节可留（2026 年 12/1–12/31，要试验许可）；Crazy Sister 有专门的红鲷航次。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 联邦水域 2026-08-02 至 2027-04-30 关闭。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: 潮沟和牡蛎礁边；18–25 英寸、每人 1 条、每船 2 条。
+  - id: southern-flounder
+    activities:
+      - shore
+      - boat
+    note: 潮沟；≥16 英寸，白天禁止叉。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 秋冬；≥14 英寸、每日 10 条。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在 S358、S357、R355 等标了牌子的贝类区采（这几个区都有部分关闭），10/1 到次年 5 月中；每人每日 2 蒲式耳，7 天内最多 2 天。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 同一批贝类区，蛤厚度 ≥1 英寸、每人每日半蒲式耳。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头和栈道边（餐厅、私人码头不要进）；≥5 英寸。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+    note: 夏秋用手抛网撒白虾；12/16–4/30 每人最多 12 打。
+best_time: headboat 全年都有班次（冬季看天气）；秋季（9–11 月）潮沟钓鱼最好；采牡蛎 10 月到次年 5 月中，挑大退潮的日子。
+access: 从 US-17 Business 进 Murrells Inlet，MarshWalk 在镇上的沼泽边，Crazy Sister Marina 在 MarshWalk 南段。贝类区在渔港南边的沼泽里，大多要坐船或划船才能到，位置看 SCDNR 贝类区地图。Myrtle Beach 机场开车约 25 分钟。
+mpa:
+  status: none
+  note: 不在海洋保护区内。贝类区边上有 SCDES 因细菌超标关闭的区域（插黄色警示牌），采之前看 SCDNR 互动地图、打 1-800-285-1618。
+hazards:
+  - 牡蛎礁锋利，泥滩会陷人；涨潮很快，注意时间。
+  - 入海口水流急，小船出入看潮水。
+tips:
+  - 坐持牌 headboat 不用自己买执照；采牡蛎、自己钓鱼要南卡海水执照。
+  - 船上钓的鱼可以拿到 MarshWalk 一些餐厅代煮（"hook and cook"），哪家提供、怎么收费以餐厅为准。
+operators:
+  - name: Crazy Sister Marina
+    url: https://crazysistermarina.com/
+    booking_url: https://crazysistermarina.com/fishing/head-boat/
+    phone: "(843) 651-3676"
+    landing: Murrells Inlet MarshWalk 南段
+    trips:
+      - type: half-day
+        name: 4.5 Hr Half Day "Sea Bass"
+        duration: 约 4.5 小时
+        targets:
+          - black-sea-bass
+        note: 最受欢迎的航次，适合各年龄；另有 4.5 小时 "Take A Kid Fishing" 和 4 小时鲨鱼航次（"Shark" Fishing）。
+      - type: full-day
+        name: 8-Hour "Continental Shelf"
+        duration: 约 8 小时
+        targets:
+          - black-sea-bass
+          - gray-triggerfish
+          - greater-amberjack
+      - type: full-day
+        name: 11 Hr "Gulf Stream" Deep Sea
+        duration: 约 11 小时
+        targets:
+          - gray-triggerfish
+          - greater-amberjack
+          - dorado
+          - gag-grouper
+        note: 石斑、红鲷要看联邦当时是否开放；另有 11/12 小时半包船和湾流铁板（jigging）航次。
+      - type: overnight
+        name: 24 Hour Overnight Fishing Trip
+        duration: 约 24 小时
+        targets:
+          - greater-amberjack
+          - gray-triggerfish
+          - dorado
+      - type: specialty
+        name: 10 Hour "Super Semi-Private" Red Snapper（40′ 运动钓船，最多 12 人）
+        duration: 约 10 小时
+        targets:
+          - red-snapper
+        season: 只在联邦公布的红鲷季
+sources:
+  - title: Crazy Sister Marina：Head Boat Fishing（航次列表）
+    url: https://crazysistermarina.com/fishing/head-boat/
+  - title: SCDNR 休闲贝类区地图
+    url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+  - title: SCDNR 休闲贝类规定
+    url: https://www.dnr.sc.gov/marine/shellfish/regs.html
+  - title: 南卡 2026–27 鱼类尺寸和限额
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: "8661529", name: "Captain Alex's Marina, Parsonage Creek", distance_km: 0.8 }

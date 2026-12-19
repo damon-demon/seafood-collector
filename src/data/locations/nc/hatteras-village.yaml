@@ -1,0 +1,99 @@
+state: nc
+region: hatteras-ocracoke
+zone: hatteras-to-bogue
+waters: [ internal ]
+name_zh: Hatteras 村（Hatteras Harbor 与 Hatteras Landing 船队）
+name_en: Hatteras Village – Hatteras Harbor Marina & Hatteras Landing
+kind: harbor
+activities: [ boat ]
+coords: { lat: 35.2184, lng: -75.6956 }
+summary: Hatteras 岛南端的渔村，离墨西哥湾流最近（单程比北边港口短得多），以旗鱼、马林鱼、金枪鱼和鬼头刀出名；Hatteras Harbor Marina 有 22 条船的出租船协会船队，旁边的 Hatteras Landing 有两个码头，紧挨着去 Ocracoke 的轮渡码头。冬季也有船出海钓王鲭、黑鳍金枪鱼和琥珀鱼。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    waters: []
+    note: 湾流航次；≥27 英寸曲叉长、每人 3 条。
+  - id: dorado
+    activities: [ boat ]
+    waters: []
+    note: 春末到秋季；每人 10 条、每船 54 条。
+  - id: wahoo
+    activities: [ boat ]
+    waters: []
+    note: 每人每日 2 条。
+  - id: king-mackerel
+    activities: [ boat ]
+    waters: []
+    note: 2026 年 12 月初还有船钓满王鲭限额；≥24 英寸叉长、3 条。
+  - id: greater-amberjack
+    activities: [ boat ]
+    waters: []
+    note: 沉船上用 jig；≥28 英寸叉长、每人 1 条，4 月关闭。
+  - id: black-sea-bass
+    activities: [ boat ]
+    waters: []
+    note: 哈特拉斯以南规定：≥13 英寸、每日 7 条，全年。
+  - id: gray-triggerfish
+    activities: [ boat ]
+    waters: []
+    note: ≥12 英寸叉长，算礁区 20 条杂鱼合计。
+  - id: atlantic-bluefin-tuna
+    activities: [ boat ]
+    waters: []
+    note: 冬季外海有大蓝鳍，休闲只能留 27–73 英寸。
+  - id: red-drum
+    activities: [ boat ]
+    note: 湾内（inshore）航次；只留 18–27 英寸 1 条。
+  - id: spotted-seatrout
+    activities: [ boat ]
+    note: 湾内航次；14–20 英寸、另可留 1 条 26 英寸以上，每日 3 条。
+  - id: sheepshead
+    activities: [ boat ]
+    note: 2026 年 11 月湾内船有羊头鲷好渔获；≥14 英寸、5 条。
+  - id: bluefish
+    activities: [ boat ]
+best_time: 湾流航次 4–11 月最好（鬼头刀、金枪鱼春夏，旗鱼和马林鱼夏秋）；冬季天气好时出海钓王鲭、黑鳍金枪鱼、琥珀鱼。湾内（Pamlico 湾）航次 4–11 月。
+access: 沿 NC 12 开到 Hatteras 岛最南端的 Hatteras 村；从 Nags Head 约 1.5 小时车程。Hatteras Landing 就在 Hatteras–Ocracoke 轮渡码头旁边。
+mpa:
+  status: none
+  note: 不在海洋保护区内；外海联邦水域有 SAFMC 划定的礁区鱼保护区（MPA），船家会避开。
+hazards:
+  - Hatteras 外海的 Diamond Shoals 和湾流边缘风浪大，容易晕船；船家会因天气取消航次。
+tips:
+  - 出租船一般有 blanket 执照，订船时确认；船家会提供钓具。
+  - Hatteras Harbor 的船队都是 Hatteras Harbor Charter Boat Association 会员；单人或少数人可以找拼船（make-up charter）。
+  - 礁区鱼要用圆钩、船上要有下沉放流器，船家一般都备好。
+operators:
+  - name: Hatteras Harbor Marina（Hatteras Harbor Charter Fleet）
+    url: https://www.hatterasharbor.com/
+    phone: 252-986-2166
+    landing: Hatteras Harbor Marina，Hatteras, NC 27943
+    trips:
+      - type: full-day
+        name: Offshore（湾流）
+        targets: [ yellowfin-tuna, dorado, wahoo, king-mackerel ]
+        note: 离湾流近，单程较短。
+      - type: full-day
+        name: Inshore / Nearshore（湾内和近岸）
+        targets: [ red-drum, spotted-seatrout, sheepshead, greater-amberjack ]
+        note: 半日、全日都有，看各船。
+    note: 22 条船的出租船队；截至 2026-12-19 码头已进入冬季休息，但可以在官网或直接打电话给船长预订 2027 年航次，12 月仍有船出海并更新钓鱼报告。有拼船（make-up charter）。不写价格。
+  - name: Hatteras Landing / Teach's Lair Marina
+    url: https://www.hatteraslanding.com/
+    phone: (252) 986-2077
+    landing: Hatteras Landing Marina，58848 Marina Way；Teach's Lair Marina，58646 NC-12（电话 (252) 986-2460）
+    trips:
+      - type: full-day
+        name: Offshore / Inshore Charters
+        targets: [ yellowfin-tuna, dorado, red-drum ]
+        note: 两个码头有多条出租船，半日和全日都有，按日期在官网查可订的船。
+    note: 紧挨 Hatteras–Ocracoke 轮渡码头。不写价格。
+sources:
+  - title: Hatteras Harbor Marina（船队、2026-12-04 钓鱼报告）
+    url: https://www.hatterasharbor.com/
+  - title: Hatteras Landing（Hatteras Landing Marina、Teach's Lair Marina）
+    url: https://www.hatteraslanding.com/
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8654467", name: Hatteras (ocean), distance_km: 1.3 }

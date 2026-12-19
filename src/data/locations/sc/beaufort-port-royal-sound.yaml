@@ -1,0 +1,74 @@
+state: sc
+region: edisto-beaufort
+zone: south
+name_zh: Beaufort 与 Port Royal 湾
+name_en: Beaufort & Port Royal Sound
+kind: bay-shore
+activities:
+  - boat
+  - tidepool
+coords:
+  lat: 32.43027
+  lng: -80.67237
+summary: 低地老城 Beaufort 在 Beaufort River 边，往南出 Port Royal 湾是南卡最有名的春季军曹鱼（cobia）渔场——这一带是军曹鱼进河口产卵的地方，所以南部州水域每年 5 月关闭。自己开船或请向导在湾里钓军曹鱼、红鼓、斑点海鳟和松鲷（tripletail）；周围的 S064 Parris Island（只在周二、周四开放）、R089 Station Creek、S104 Harbor River 等贝类区秋冬采牡蛎。
+species:
+  - id: cobia
+    activities:
+      - boat
+    note: 4 月和 6 月在湾里和 Broad River；南部州水域 5/1–5/31 关闭、每人 1 条、每船 3 条、≥36 英寸叉长，州水域只能竿钓或 gig。
+  - id: tripletail
+    activities:
+      - boat
+    note: 夏季漂在浮标、蟹笼浮子和漂浮物旁；≥18 英寸、每人 3 条、每船 9 条。
+  - id: red-drum
+    activities:
+      - boat
+    note: 全年；18–25 英寸、每人 1 条、每船 2 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋冬；≥14 英寸、每日 10 条。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 桥墩、码头桩和沉木边。
+  - id: southern-flounder
+    activities:
+      - boat
+    note: ≥16 英寸。
+  - id: black-drum
+    activities:
+      - boat
+    note: 14–27 英寸、每日 5 条。
+  - id: blue-crab
+    activities:
+      - boat
+    note: 蟹笼要黄色浮标、写姓名或执照号；≥5 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在标了牌子的贝类区，10/1 到次年 5 月中；S064 Parris Island 只在周二、周四。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 同季节；≥1 英寸厚、每人每日半蒲式耳。
+best_time: 军曹鱼 4 月中到 6 月（5 月州水域禁止留，只能放生）；松鲷 6–9 月；红鼓、斑点海鳟秋冬；采牡蛎 10 月到次年 5 月中。
+access: Beaufort 在 I-95 以东约 30 分钟，坐标是市中心河边的 Henry C. Chambers Waterfront Park。Port Royal 湾和各贝类区基本要用船去，从附近公共船坡下水（位置可问 SCDNR 或当地渔具店）；没有船可以找有执照的钓鱼向导（本站未收录具体船家）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Parris 岛是海军陆战队新兵训练基地，周围水域的进入规定以基地公告为准；贝类区边上有 SCDES 关闭段，看 SCDNR 贝类区地图（Beaufort 分区）。
+hazards:
+  - Port Royal 湾开阔、潮流急，起风后浪很大，小船要看天气。
+  - 牡蛎礁锋利，退潮后船容易搁浅。
+tips:
+  - 5 月在 Port Royal 湾钓到军曹鱼只能放生（湾内全是州水域）；离岸 3 海里以外的联邦水域没有 5 月关闭、每船 6 条。
+  - 要南卡海水执照（16 岁以上）；放蟹笼超过 2 个要买 $5 蟹笼附加证。
+sources:
+  - title: 南卡 2026–27 鱼类尺寸和限额（军曹鱼、松鲷）
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+  - title: SAFMC：军曹鱼联邦规定（南卡 Jeremy Inlet 分界）
+    url: https://safmc.net/species/cobia/
+  - title: SCDNR 休闲贝类区地图（Beaufort 分区）
+    url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+verified: 2026-12-19
+tide_station: { id: "8667999", name: Beaufort, distance_km: 0.2 }

@@ -1,0 +1,156 @@
+name_zh: 对虾（白虾/褐虾/粉红虾）
+name_en: Penaeid Shrimp (White, Brown & Pink Shrimp)
+scientific: Litopenaeus setiferus, Farfantepenaeus aztecus, Farfantepenaeus duorarum
+aliases: [ 海虾, 野生海虾, 美国白虾, 大西洋白虾, 褐虾, 粉红虾, 粉虾, white shrimp, brown shrimp, pink shrimp, roe shrimp（春季抱卵白虾）, green-tail shrimp, creek shrimp, Penaeus setiferus, Penaeus aztecus, Penaeus duorarum ]
+category: shrimp-lobster
+edibility: 5
+edibility_note: 就是美东南和墨西哥湾海鲜店里的"野生海虾"，鲜甜、肉紧、带一点海水的咸香，比养殖的南美白虾味道浓。现撒网现煮最好吃，个头大的（每磅 20 只以内）秋天最多。
+activities: [ tidepool, shore, boat ]
+summary: 北卡到佛罗里达、墨西哥湾河口里最多的食用虾，夏秋在潮沟、码头边和海滩用手抛网（cast net）一网就能上几十只；南卡还有独特的"诱饵捕虾"（shrimp baiting）季，一晚上能捞满一冷藏箱。
+identification: |
+  三种都是对虾科（Penaeidae）的大型海虾，成虾一般 5–8 英寸（约 13–20 cm），头胸甲前面有一根带锯齿的额角（rostrum），尾扇宽大。野外这样分：
+  · 白虾（white shrimp，L. setiferus）：身体浅灰到半透明白色，额角两侧和头胸甲背面**没有**纵沟；触须很长，约为体长的 2–3 倍；尾扇基部深色、边缘黄绿色（所以也叫 green-tail）。美东南河口里秋季最多。
+  · 褐虾（brown shrimp，F. aztecus）：红褐到黄褐色，额角两侧各有一条**纵沟**一直延伸到头胸甲后缘，最后一节腹节背面也有沟；尾扇常带紫红色。初夏最多。
+  · 粉红虾（pink shrimp，F. duorarum）：也有纵沟，体色粉红到浅褐，腹部第 3、4 节侧面常有一个深色圆斑。以佛罗里达最多，北卡到佐治亚较少。
+  新鲜的虾壳透亮、头身连接紧；虾头发黑、身体发软是放久了。各州的限额多按"夸脱"（quart，带头或去头）计，不分种类。
+lookalikes:
+  - name: 草虾 / 玻璃虾（Grass Shrimp，Palaemonetes 属）
+    scientific: Palaemonetes pugio
+    note: 一般不到 2 英寸、几乎透明，额角短，多在潮沟边的水草和牡蛎礁里，抛网常一起捞上来；太小，通常只当饵。
+  - name: 岩虾（Rock Shrimp）
+    scientific: Sicyonia brevirostris
+    note: 也是对虾的近亲，但壳很硬、厚，表面有粗糙的颗粒和凹纹，多在佛罗里达外海较深的沙底，靠拖网捕，休闲抛网很少遇到。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/185267419/medium.jpg
+      credit: (c) Jess, some rights reserved (CC BY-NC), uploaded by Jess
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/185267419
+  - name: 南美白虾（Pacific White Shrimp）
+    scientific: Litopenaeus vannamei
+    note: 超市里最常见的养殖虾（东南亚、南美养殖），和美东野生白虾同属但不是同一种；美国东岸野外没有。
+  - name: 西岸鬼虾 / 泥虾（Ghost Shrimp）
+    species: ghost-shrimp
+    note: 太平洋沿岸泥滩里挖出来当饵的穴居虾，身体软、粉白色，一只大螯，跟对虾完全不是一类。
+habitat: |
+  北卡到佛罗里达和整个墨西哥湾的河口、海湾、潮沟、盐沼水道、码头和桥边，以及近岸几英里内的泥底和沙泥底。
+  生命周期一年左右：成虾在近岸海里产卵，幼体随潮水进入河口，在浅浅的泥底潮沟（育幼场）里快速长大，长大后再顺着潮水和水温往湾口、外海移动。所以夏秋在河口里抓到的多是当年长大的虾，冬季很冷的年份河口里过冬的白虾会大量冻死，第二年秋天就少。大雨后盐度降低，虾会往深水和更咸的湾口退。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    手抛网（cast net）：最常用。在潮沟口、码头和浮码头边、沙洲斜坡、海滩浅水区，看到水面有虾跳或小鱼溅水就撒；退潮后半段虾从盐沼里退出来，集中在潮沟和水道边，最好抓。各州对抛网网目有要求（如南卡诱饵捕虾要求不小于 ½ 英寸方形网目），以本州规定为准。
+    诱饵捕虾（shrimp baiting，以南卡最有名）：在水浅的地方插一排竿子作标记，往每根竿旁投鱼粉和泥做的饵团，把虾引过来后沿着竿子逐一撒网，大多在夜间。南卡是在法规里专门设了 60 天诱饵捕虾季、发专门执照的州；佐治亚明令禁止用饵诱虾，其他州以本州规定为准。
+    其他：小拉网（seine）在海滩和浅水拖；佛罗里达冬春夜里有人在桥上和堤岸边用灯照、长柄抄网（dip net）捞随退潮"跑"出来的粉红虾；部分州允许小型诱饵用拖网（bait trawl）。这些方法的网具尺寸、限额和季节各州差别很大。
+  gear: 手抛网（6–8 英尺半径比较好用，太重的不好撒）、5 加仑桶或带盖冷藏箱、冰（冰水混合降温保鲜）、头灯（夜间）、防滑涉水鞋；诱饵捕虾还要标记竿、反光胶带、饵料（鱼粉拌泥）和执照附带的编号标签。
+  best_time: |
+    美东南：褐虾大约 5–7 月、白虾 8–12 月最多，秋天（9–11 月）个头最大、最集中；春季 4–6 月还有一波从冬天活下来的大白虾（抱卵的 roe shrimp）。墨西哥湾：褐虾初夏、白虾秋冬为主。
+    一天里以退潮后半段到低潮、清晨和傍晚、夜间为好；大雨、冷锋过后会突然变少。具体捕虾季节以各州规定为准（有的州冬季只准捕少量当饵）。
+  tips: 撒网前先观察水面，虾群跳动或鹭鸟聚集的地方就是目标；网撒开后等铅坠沉到底再慢慢收，收得太快虾会从底下溜走。抓到后马上放进冰水里"冰镇"，回家前去头（各州限额对带头、去头的夸脱数分开算）。码头、私人浮码头上撒网先征得同意，注意不要把网撒到别人的钓线和船上。
+eating:
+  taste: 肉质紧实、弹牙、鲜甜，现捞的野生虾带一点碘味和海水咸香；白虾肉更甜、褐虾味道更浓。
+  prep: 抓上来立刻放冰水里，越快越好；回家后去头（可以留着熬汤或炸虾头），用牙签从背上第二节挑出虾线。冷冻保存时用水没过虾一起冻，能防止冻伤。整只煮的话水开后 2–3 分钟变红弯曲就好，久煮会老。
+  recipes: [ 白灼虾（姜葱蘸酱油）, 油焖大虾, 椒盐虾, 干煎虾碌, 虾仁炒蛋, Lowcountry boil（Frogmore stew，虾、玉米、土豆、香肠一锅煮）, shrimp and grits（虾配玉米粥） ]
+safety:
+  level: caution
+  notes:
+    - 弧菌（Vibrio）：夏季温暖的半咸水里天然存在。额角和尾扇上的尖刺容易扎破手，手上有伤口时尽量戴手套；被扎后马上用肥皂和清水冲洗，伤口红肿发热或发烧要立即就医（肝病、糖尿病、免疫力低的人风险最高）。虾要彻底煮熟。
+    - 采捕水域的污染：大雨后、港口和排污口附近的虾可能带细菌或污染物，各州卫生部门有鱼虾蟹食用建议，出发前看一下。
+    - 甲壳类过敏的人不要吃；第一次吃野生虾的小孩少量试。
+    - 夜里在码头、浅滩、泥滩撒网，注意涨潮、湿滑的牡蛎壳（会割伤脚）和航道里的船只；南卡夜间诱饵捕虾的船很多，开船要开航行灯、慢速。
+regulations:
+  nc:
+    status: open
+    status_note: 北卡湾里有白虾、褐虾、粉红虾三种，夏秋在码头、小河和潮沟边用抛网撒虾。
+    license: 官方 FAQ 只明确用抛网抓鱼要 CRFL；只用抛网抓虾是否需要 CRFL 未写明（本站未能核实，建议带上 CRFL 或打 DMF 252-515-5500 问）。用小拖网等商业工具要 RCGL。
+    min_size: 不限尺寸。
+    bag_limit: 只用抛网时每人每日 48 夸脱（带头）或 30 夸脱（去头）；用船时按每船每日计算。RCGL 持有人在开放捕虾区、船上不止一人有 RCGL 时每船可到 96 夸脱（带头）或 60 夸脱（去头）。
+    methods: 关闭捕虾区（closed shrimping area）里也可以用抛网，但只能用抛网；开放捕虾区由公告划定。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（虾、注释 N）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 SH-4-2022（休闲抛网抓虾）
+        url: https://files.nc.gov/deq/documents/2022-05/SH-4-2022_Shrimp_RecreationalCastNet_Final.pdf?VersionId=C1whae86uuOjV6qDlHjTuN06chwijOH.
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 不用饵捕虾（手抛网、小拉网）5/1–12/15；12/16–4/30 只准每船（没船时每人）在水上持有 12 打活虾或死虾。诱饵捕虾只在每年秋季的诱饵季（2026 年 9/11 中午至 11/9 中午，已结束），要另买诱饵执照。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照；诱饵捕虾改为要捕虾诱饵执照（居民 $25、非居民 $500），持证人在船上可以由一名南卡居民协助、协助者不用执照。
+    bag_limit: 不用饵 5/1–12/15：每天（日出到次日日出）每船、没船时每人、或每个拉网小组最多 48 夸脱带头或 29 夸脱去头；诱饵季每套杆每天 48 夸脱带头或 29 夸脱去头；12/16–4/30 每人或每船在水上最多 12 打（出租船 25 打）。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-15
+        note: 每年 12/16–4/30 不是完全禁止，只是每人或每船在水上最多 12 打（主要当钓饵）。诱饵捕虾季每年由 SCDNR 公布，一般 9 月中到 11 月初共 60 天，2027 年的日期等公告。
+    methods: 手抛网（cast net）；拉网最长 40 英尺、最深 6 英尺，网目 ½–⅞ 英寸方目，手拉时不准带尾袋。诱饵捕虾：每份执照/每船最多 10 根杆，杆直径 ≤1 英寸、贴反光带、挂与执照对应的编号牌，所有杆在 100 码内，两套杆之间至少 25 码，离码头、公共船坡 50 码以上，无人看管的杆会被没收；诱饵季用的手抛网网目至少 ½ 英寸方目。不准用虾笼；拖网要商业执照。
+    other:
+      - 休闲捕的虾不准卖（包括诱饵捕的）。
+      - 州立公园水域里只准用手抛网和捕虾的小拉网。
+    sources:
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类工具规定（蟹笼、捕虾、贝类）
+        url: https://www.eregulations.com/southcarolina/fishing/crustacean-shellfish-methods-devices
+      - title: 南卡州法典 Title 50 第 5 章（50-5-1100 至 50-5-1110 捕虾、诱饵捕虾）
+        url: https://www.scstatehouse.gov/code/t50c005.php
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 食用虾只在食用虾季捕（与商业捕虾季相同），2026 年季 6/9 开放、结束日期还没公布（一般 1 月中，最晚到 2 月底）；钓饵用的虾（bait shrimp）全年可捕但限量很小。佐治亚禁止诱饵捕虾。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP），捕饵用的也一样。
+    bag_limit: 食用虾：手抛网每人每天最多 48 夸脱带头或 30 夸脱去头，同船合计也不超过这个数；只用拉网的每人 24 小时最多 24 夸脱带头或 15 夸脱去头。钓饵虾：每人随时最多 2 夸脱、每天 4 夸脱（同船 2 人以上随时 4 夸脱、每天 8 夸脱）。
+    seasons:
+      - open:
+          - from: 06-09
+            to: 02-28
+        note: 这是食用虾季。2026 年 6/9 开放，结束日期由 DNR 局长宣布（法律允许范围 5/15 至 2 月底，一般 6 月中至 1 月中），会在 CRD 公告页和码头公布；钓饵虾不受这个季节限制，全年可捕（每人每天 4 夸脱）。
+    methods: 手抛网分两种：饵用网（bar mesh ≥⅜ 英寸）只能捕饵虾，食用网（bar mesh ≥⅝ 英寸）可以捕食用虾也可以捕饵；手抛网不限尺寸。拉网（seine）长 ≤12 英尺、深 ≤4 英尺、伸展网目 ≤1 英寸可以在所有海水用；堰洲岛沙滩上可用 <100 英尺、网目 ≥1¼ 英寸的拉网，100–300 英尺、网目 ≥2½ 英寸的只能在面海一侧用；拉网不准挡住潮沟、入海口一半以上。10 英尺以内的动力拖网只能捕饵虾，且只在指定河流潮沟、日出前半小时到日落后半小时；用拖网捕食用虾要商业执照。
+    other:
+      - 禁止任何形式的诱饵捕虾（往水里撒饵引虾）。
+      - 捕来当饵的虾不准卖或给人吃。
+    sources:
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+      - title: 佐治亚 CRD 公告：2026 食用虾季 6/9 开放
+        url: https://coastalgadnr.org/recent-press-release-crd
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 大部分水域全年开放；东北区内陆水域（Nassau、Duval、St. Johns、Putnam、Flagler、Clay 县）4/1–5/31 禁捕；Franklin 县 Apalachicola 湾部分水域有季节和白天禁捕；Big Bend 区限额较低，部分水域只能用抄网和手抛网。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）；岸上或涉水抓虾的居民可用免费的 Shoreline License。
+    min_size: 无。
+    bag_limit: Big Bend 区每人每日 2 加仑（带头）、每船 5 加仑；其他州水域每人或每船每日 5 加仑（带头），取较少者。不管船上几个人，任何时候每船最多持有 5 加仑。
+    seasons:
+      - zones:
+          - northeast
+        area: Nassau、Duval、St. Johns、Putnam、Flagler、Clay 县的内陆水域（inside waters，含 St. Johns 河）
+        open:
+          - from: 06-01
+            to: 03-31
+        note: 每年 4/1–5/31 禁捕。外海海滩和海口外的州水域不受这条限制。
+      - zones:
+          - indian-river-lagoon
+          - southeast
+          - keys
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放。例外：Franklin 县 Apalachicola 湾部分水域 3/1–5/31、9/15–12/31 禁捕，整个 Apalachicola 湾和 St. Vincent Sound 7/15–9/14 白天（日出到日落）禁捕；Big Bend 区 St. Marks 灯塔东南到 Bailey's Bluff 的部分州水域（Big Bend Shrimp Closed Area，见 68B-31.017）只能用抄网和手抛网。
+    methods: 抄网（landing / dip net，网口周长不超过 96 英寸）；涉水推网（push net）；手抛网（拉直长度不超过 14 英尺）；海滩拖网（网面不超过 500 平方英尺、网目不超过 2 英寸，不能用单丝）；框架网（frame net，网口周长不超过 16 英尺，只能从船或桥以外的建筑物上放，Miami-Dade 县不能用）；最多 4 个虾笼（每个不超过 36×24×12 英寸）。每船同时最多用 2 张网。
+    sources:
+      - title: FWC Recreational Shrimping Regulations
+        url: https://myfwc.com/fishing/saltwater/recreational/shrimp/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/43966917/medium.jpg
+  credit: (c) Smithsonian Environmental Research Center, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/43966917

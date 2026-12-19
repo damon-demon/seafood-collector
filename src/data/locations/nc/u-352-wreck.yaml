@@ -1,0 +1,49 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+name_zh: U-352 潜艇沉船（Morehead City 外海）
+name_en: U-352 German U-boat Wreck (off Morehead City / Cape Lookout)
+kind: dive-site
+activities: [ dive ]
+coords: { lat: 34.2278, lng: -76.5648 }
+summary: 二战德国潜艇 U-352 于 1942 年被美国海岸警卫队击沉，躺在 Morehead City 以南约 26 英里、水深约 115 英尺的沙底上（船身向右倾约 45 度），是"大西洋坟场"最有名的沉船潜点之一，船体周围常有沙虎鲨、成群的鱼和入侵的狮子鱼。需要进阶潜水资格，坐 Morehead City 或 Beaufort 的潜水船出海。
+species:
+  - id: lionfish
+    activities: [ dive ]
+    note: 入侵种，不限量，鼓励清除；用专用夹子和收集筒，鳍棘有毒。
+  - id: gray-triggerfish
+    activities: [ dive ]
+    note: 鱼枪可打，≥12 英寸叉长，算礁区 20 条杂鱼合计。
+  - id: greater-amberjack
+    activities: [ dive ]
+    note: ≥28 英寸叉长、每人 1 条，4 月关闭。
+  - id: black-sea-bass
+    activities: [ dive ]
+    note: 哈特拉斯以南：≥13 英寸、每日 7 条。
+  - id: atlantic-spadefish
+    activities: [ dive ]
+    note: 成群在船体上方游。
+best_time: 潜水船主要在春末到秋季出海，夏秋水温高、能见度较好；外海风浪大时航次取消。
+access: 坐 Morehead City 或 Beaufort 的潜水船出海，单程约 2 小时以上；一般要求进阶开放水域以上资格和深潜经验，具体要求问潜水店。Olympus Dive Center（713 Shepard St, Morehead City，252-726-9432）有深水全日（含 U-352）、浅水全日和半日航次，以及狮子鱼清除专长、沉船潜水、沙虎鲨保育课程；Discovery Diving（414 Orange St, Beaufort，252-728-2265）有 6 人和 16 人两条潜水船，半日和全日航次。两家的航次日历都在官网，不写价格。
+mpa:
+  status: none
+  note: 不在海洋保护区内；位于联邦水域，礁区鱼按 SAFMC 联邦规定（和北卡相同）。沙虎鲨禁止捕捉和骚扰。
+hazards:
+  - 水深约 115 英尺，有氮醉和减压风险；湾流影响下海流可能很强，要用下降绳上下。
+  - 不要进入船体内部，除非有专门的沉船穿透训练和装备。
+  - 狮子鱼鳍棘有毒，被扎后用能忍受的热水浸泡并就医。
+tips:
+  - 鱼枪打鱼要 CRFL（16 岁以上）；船上要有下沉放流器（礁区鱼规定），潜水船一般有。
+  - 沙虎鲨看上去凶，其实很温和；保持距离，不要喂食或触摸。
+  - U-352 已列入美国国家史迹名录（2015 年），请勿破坏或带走船体部件。
+sources:
+  - title: Olympus Dive Center（航次、U-352 历史、课程）
+    url: https://olympusdiving.com/
+  - title: Discovery Diving（潜水船、航次）
+    url: https://www.discoverydiving.com/
+  - title: Wikipedia：German submarine U-352（沉没经过、位置、水深）
+    url: https://en.wikipedia.org/wiki/German_submarine_U-352
+  - title: NCDMF 休闲尺寸和限额表（禁捕鲨鱼名单）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8656937", name: Cape Lookout (ocean), distance_km: 42.4 }

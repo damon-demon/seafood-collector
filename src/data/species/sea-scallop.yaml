@@ -12,13 +12,8 @@ identification: |
   上壳（左壳）微凸，红褐、粉褐到紫褐色，有很多细密的放射纹（没有粗肋）；下壳（右壳）较平，白到奶油色。张壳时外套膜边缘有一圈触手和几十个蓝色小"眼睛"。
 lookalikes:
   - name: 海湾扇贝（Bay Scallop）
-    scientific: Argopecten irradians
     note: 个头小（一般不到 3.5 英寸），壳上有 17–18 条明显的粗放射肋，生活在长岛、马萨诸塞南部等地的浅海草床；北缅因没有。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/12456581/medium.jpg
-      credit: (c) Susan J. Hewitt, some rights reserved (CC BY-NC), uploaded by Susan J. Hewitt
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/12456581
+    species: bay-scallop
   - name: 冰岛扇贝（Iceland Scallop）
     scientific: Chlamys islandica
     note: 壳上有粗糙的放射肋和小鳞片，两耳一大一小，多在缅因湾东部以北的冷水里，个头较小。

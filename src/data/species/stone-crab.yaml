@@ -1,0 +1,135 @@
+name_zh: 佛州石蟹
+name_en: Florida Stone Crab
+scientific: Menippe mercenaria
+aliases: [ 石蟹, 石蟹钳, 黑钳蟹, stone crab, Florida stone crab, stone crab claws ]
+category: crab
+edibility: 5
+edibility_note: 只吃一对大钳子：肉雪白、紧实、清甜，像龙虾和蟹肉之间；煮熟冰镇后蘸芥末酱（mustard sauce）吃是佛州冬天的招牌海鲜。蟹身放回海里，钳子能慢慢再长出来。
+activities: [ shore, boat ]
+summary: 佛罗里达的特产螃蟹，钳子又大又硬、尖端漆黑；只能掰下够尺寸的钳子、把蟹活着放回，蟹以后蜕壳时还能再长出新钳。佛州每年 10 月 15 日到 5 月 1 日开放，休闲钓客可以放少量蟹笼。
+identification: |
+  头胸甲椭圆、很厚很硬、表面光滑，成蟹是深红褐色到紫褐色，上面有灰色斑点；小蟹偏紫蓝色带白斑。
+  两只大钳一大一小（一只粗壮的"压碎钳"、一只较细的"剪切钳"），钳子尖端是醒目的黑色，钳上常有红黄色斑纹。步足比较短，没有游泳用的扁平桨足。
+  头胸甲宽一般 4–5 英寸，大钳子的长度可以接近整个头胸甲宽。
+lookalikes:
+  - name: 墨西哥湾石蟹（Gulf Stone Crab）
+    scientific: Menippe adina
+    note: 同属近亲，主要在墨西哥湾北部和西部（佛州狭长地带往西）；成蟹颜色更深、几乎没有灰色斑点。两种在佛州西北部会杂交。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/27906226/medium.jpg
+      credit: (c) Maria Conchita, some rights reserved (CC BY-NC), uploaded by Maria Conchita
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/27906226
+  - name: 蓝蟹（Blue Crab）
+    species: blue-crab
+    note: 头胸甲两侧有长长的尖刺，最后一对足是扁平的游泳桨，钳子偏蓝、细长；在同样的海湾和码头出现。
+  - name: 泥蟹（Mud Crabs）
+    scientific: Panopeus herbstii
+    note: 也有黑色的钳尖，但个头小得多（头胸甲一般不到 2 英寸），常在牡蛎礁和泥滩里。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/212550817/medium.jpeg
+      credit: (c) Benji Beluga, some rights reserved (CC BY-NC), uploaded by Benji Beluga
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/212550817
+habitat: |
+  大西洋西部从北卡（偶尔更北）到伯利兹，佛州两岸都有，以佛州西南（Everglades、Florida Bay）和礁岛群最多。
+  在海湾、河口、海草床、牡蛎礁、乱石堤和码头桥墩下挖洞或躲在石缝里，从潮间带浅水一直到约 200 英尺深的近岸硬底都有。主要吃牡蛎、蛤和其他贝类，用大钳子压碎壳。
+distribution:
+  nc: [ crystal-coast, cape-fear, brunswick ]
+  sc: [ charleston, edisto-beaufort, hilton-head ]
+  ga: [ golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    蟹笼：在海草床边、牡蛎礁或岩堤附近放石蟹笼，用鱼头、鱼骨或其他油性诱饵；每天白天收笼一次。
+    捞网：在码头、乱石堤或浅水里看到石蟹时用手网（dip net / landing net）捞（以当地允许的工具为准）。
+    取钳：把蟹按住，抓住钳子向下、向外弯到基部关节，钳子会在关节处自然断开；然后把蟹活着放回原处。不要硬拧或撕，会伤到蟹身导致死亡。
+  gear: 石蟹笼（佛州有尺寸、可降解面板和浮标标记的要求）、浮标和绳、诱饵、钳子量规、厚手套、装钳子的冰桶。
+  best_time: 佛州开放季（10 月 15 日到 5 月 1 日）的头几周最多；秋冬季大潮前后、水温下降时蟹活动多。具体以当年规定为准。
+  tips: |
+    掰钳子前先量：钳子长度（从钳尖到下面第一个关节）要够最小尺寸，不够的整只放回。抱卵的母蟹（腹部下面挂着橘色或褐色卵团）连钳子都不能取，直接放回。
+    虽然佛州允许两只钳都取，但只取一只、留一只给蟹自卫和觅食，它恢复得更快、存活率高很多（FWC 也这样建议）。
+eating:
+  taste: 钳肉雪白、紧实、清甜，略带一点海水味。
+  prep: |
+    钳子取下后要尽快煮：冷水或沸水下锅煮约 7–8 分钟，捞出马上泡冰水。生钳子不能直接冷冻（肉会粘在壳上），一般都是先煮熟、冰镇，再冷藏或冷冻。
+    吃的时候用小木槌或刀背在钳壳上敲出裂缝，剥开取肉；冷吃蘸芥末蛋黄酱，或加热后蘸融化黄油。
+  recipes: [ 冰镇石蟹钳配芥末酱, 黄油蒜蓉石蟹钳, 石蟹钳肉沙拉, 姜葱炒蟹钳 ]
+safety:
+  level: low
+  notes:
+    - 大钳子的夹力非常大，能夹伤甚至夹断手指；抓蟹从后面按住，戴厚手套。
+    - 生蟹钳和熟蟹肉都要冷藏，放久了会变质；从不明来源买的蟹钳注意冷链。
+regulations:
+  nc:
+    status: open
+    status_note: 只能留蟹钳，蟹身必须立即放回原来的水域。
+    license: 官方 FAQ 只明确"用饵和线抓蟹不需要执照"，手抓石蟹是否需要执照未写明（本站理解不需要）；用蟹笼要按蟹笼规定（多于 1 个要 RCGL）。
+    min_size: 蟹钳前节（propodus，从"肘部"量到不动指尖端）≥2.75 英寸（约 7 cm）。
+    bag_limit: 开放季节内不限数量。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 06-14
+          - from: 08-16
+            to: 12-31
+        note: 每年 6/15–8/15 禁止取钳和持有。
+    methods: 禁止用 gig、鱼叉、抓钩、钩子等会刺伤、压伤或伤害蟹身的工具。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（石蟹钳，注释 J）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 只准掰一只大螯，蟹身要放回；不准持有活的或死的石蟹蟹身。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照。
+    min_size: 螯的前节（propodus）至少 2¾ 英寸（约 7 cm）。
+    bag_limit: 没有数量限制，但每只蟹只能留较大的那一只螯。
+    other:
+      - 只有两只螯都在的蟹才能掰一只，而且只能留较大的那只。
+      - 抱卵母蟹的螯不准掰。
+    sources:
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 佐治亚不管理石蟹的捕捞（没有尺寸和限额），但不鼓励整只带走。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP。
+    min_size: 州里没有规定；CRD 建议只掰一只螯，螯长至少 2¾ 英寸，然后把蟹放回。
+    bag_limit: 州里没有规定。
+    sources:
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 只能取够尺寸的钳子，蟹身必须活着放回；州水域每年 10/15–5/1 开放（5/2 起关闭）。2026-12-19 当天在开放季内。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）。16 岁及以上用石蟹笼的人（包括平时免执照的人）都要先在 GoOutdoorsFlorida.com 办免费的 Recreational Stone Crab Trap Registration，登记号以 S 开头。
+    min_size: 钳子（从钳尖到下面第一个关节）至少 2 7/8 英寸；只能取钳，不能留整只蟹。
+    bag_limit: 每人每日 1 加仑钳子，或每船 2 加仑，取较少者。
+    seasons:
+      - open:
+          - from: 10-15
+            to: 05-01
+        note: 州水域每年 10/15–5/1；蟹笼可以在开季前 10 天放下水，但开季前不能收笼取蟹。
+    methods: 只能用石蟹笼（每人最多 5 个）或抄网（dip / landing net）。禁止使用任何会刺穿、压碎或伤害蟹身的工具（鱼叉、抓钩、钩子等）。
+    other:
+      - 禁止从抱卵的母蟹身上取钳。
+      - 两只钳都够尺寸时法律上都可以取，但 FWC 建议只取一只，蟹更容易觅食、恢复并长出新钳。
+      - 蟹笼最大 24×24×24 英寸或 8 立方英尺，入口尺寸有限制（Collier、Monroe、Miami-Dade 县更严、禁止圆形入口），要有可降解面板和逃生环；每个笼子要永久标上姓名、地址和登记号，浮标至少 6 英寸、标上至少 2 英寸高的"R"（从码头放的笼可以不用浮标）。
+      - 只能用手拉笼（装了起笼机的船算商业船），只能白天收笼；不能放在航道里；不能动别人登记的笼子。
+      - Biscayne 国家公园对蟹笼和石蟹另有规定。
+    sources:
+      - title: FWC Stone Crab
+        url: https://myfwc.com/fishing/saltwater/recreational/stone-crab/
+      - title: FWC Measurement（石蟹钳测量方法）
+        url: https://myfwc.com/fishing/saltwater/recreational/measurement/
+      - title: FWC Recreational Saltwater Fishing Licenses & Permits
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/629257255/medium.jpg
+  credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/629257255

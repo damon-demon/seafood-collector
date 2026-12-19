@@ -17,13 +17,8 @@ lookalikes:
     species: weakfish
     note: 同样修长银亮、常和蓝鱼混群，但背上有许多深色小斑点、尾鳍近平截，嘴里只有上颌一对明显犬齿，嘴部软、容易豁口；没有蓝鱼那排剪刀牙。
   - name: 西班牙马鲛（Spanish Mackerel）
-    scientific: Scomberomorus maculatus
     note: 体侧有金黄色圆斑、第一背鳍前部黑色、尾柄两侧有隆起的棱，背鳍和臀鳍后有一排小鳍（finlet）；蓝鱼没有斑点和小鳍。多见于中大西洋以南，夏季偶尔北上。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/414572804/medium.jpg
-      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/414572804
+    species: spanish-mackerel
   - name: 条纹鲈（Striped Bass）
     species: striped-bass
     note: 同一片水域经常一起出现、用同样的假饵；条纹鲈体侧有 7–8 条黑色纵纹、嘴里只有细小的绒毛状牙。东岸各州对条纹鲈有严格的尺寸和限额，钓到要先分清。
@@ -38,6 +33,13 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, southwest-gulf, big-bend, panhandle ]
 how_to:
   methods: |
     岸钓：海滩、防波堤、码头抛投金属勺（metal、Hopkins/Kastmaster 一类）、水面系（popper、pencil）、软胶鱼，看到海鸟扎堆、水面炸开（blitz）就往鱼群前方打；也可以用切块 bunker、鲭鱼、鱿鱼底钓。
@@ -151,6 +153,94 @@ regulations:
     sources:
       - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 2026 年 5 月起限额提高（岸钓和私人船 3 → 5 条，出租船 5 → 7 条），2027 年沿用。全年开放。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 不限尺寸。
+    bag_limit: 岸钓和私人船每人每日 5 条；charter boat、head boat 上每人每日 7 条。
+    other:
+      - 食用建议：特拉华湾（C&D 运河以南）和大西洋沿岸、内湾的蓝鱼，20 英寸及以下每年最多 12 餐；20 英寸以上成人每年最多 3 餐、育龄女性和儿童一口都不要吃（每餐 8 盎司）。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 新闻：蓝鱼每日限额提高（2026-05-20）
+        url: https://news.delaware.gov/2026/05/20/delaware-revises-recreational-regs-for-bluefish-to-give-anglers-higher-daily-possession-limit/
+      - title: DNREC 2026 特拉华钓鱼指南：鱼类食用建议
+        url: https://www.eregulations.com/delaware/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放。2026 年起限额放宽：岸钓和私人船每人每日 5 条，出租船 7 条（2025 年是 3 条和 5 条）。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥8 英寸（约 20 cm）。
+    bag_limit: 岸钓和私人船每人每日 5 条；出租船（charter、headboat）每人每日 7 条。
+    other:
+      - 食用建议（MDE）：大西洋的蓝鱼 15 英寸以上的不要吃，15 英寸以下的每月最多 2 餐。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 5 条（岸钓、私人船、出租船都一样）。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，蓝鱼）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-450 Pertaining to the Taking of Bluefish
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter450/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 不限尺寸。
+    bag_limit: 私人钓鱼每人每日 5 条；坐出租船（for-hire）每人每日 7 条。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-1-2026（蓝鱼休闲限额）
+        url: https://files.nc.gov/deq/documents/2025-12/FF-1-2026%20BlueFish%20Creel%20Limit%20Increase_0.pdf?VersionId=3bfWJDiuifYLflYVuFfFmyZ_x6Csecs3
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 没有尺寸限制。
+    bag_limit: 每人每日 5 条（持联邦许可的出租船上每人 7 条）。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 叉长 12 英寸（约 30 cm）。
+    bag_limit: 每人每日 15 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 02-28
+        note: 每年 5/1 至次年 2 月底开放，3/1–4/30 关闭。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；大西洋一侧因为 2019 年联邦评估认定大西洋蓝鱼过度捕捞，限额比墨西哥湾严。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 州水域（两边）叉长 12 英寸；大西洋联邦水域无最小尺寸。
+    bag_limit: 大西洋州水域（Nassau 到 Miami-Dade 县）每人每日 3 条；大西洋联邦水域私人船每人 3 条、出租船每人 5 条（出租船要有联邦蓝鱼许可）；墨西哥湾州和联邦水域（含 Monroe 县）每人每日 10 条。
+    methods: 钓竿/手线、鱼枪、鱼叉（gig）、拖网（seine）、手抛网。
+    sources:
+      - title: FWC Bluefish
+        url: https://myfwc.com/fishing/saltwater/recreational/bluefish/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/416590842/medium.jpg

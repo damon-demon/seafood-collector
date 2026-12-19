@@ -1,0 +1,55 @@
+state: sc
+region: charleston
+zone: north
+name_zh: Folly River 贝类区
+name_en: Folly River Shellfish Grounds, Folly Beach
+kind: mudflat
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 32.6588
+  lng: -79.9425
+summary: Folly Beach 岛背后的 Folly River 盐沼，紧挨 Folly 大桥和 Folly River Park，有 R201、S201 Folly River 和 S206E East Folly 几个公共/州立贝类区，秋冬大退潮时露出成片的牡蛎礁，是 Charleston 市区附近最容易去的采牡蛎地点之一；夏秋还可以在潮沟边撒网捕白虾、抓蓝蟹。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在标了牌子的 R201、S201、S206E 等贝类区（S206W 有部分关闭）；10/1 到次年 5 月中，每人每日 2 蒲式耳，7 天内最多 2 天。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 同季节；蛤厚度 ≥1 英寸、每人每日半蒲式耳。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+    note: 夏秋涨潮时在潮沟边撒手抛网；5/1–12/15 每天最多 48 夸脱带头，12/16–4/30 每人最多 12 打。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋；≥5 英寸，抱卵母蟹放回。
+  - id: red-drum
+    activities:
+      - shore
+    note: 涨潮时进盐沼草边觅食；18–25 英寸、每人 1 条。
+best_time: 采牡蛎 10 月到次年 5 月中、大退潮（低潮 0 英尺以下）前后 2 小时；冬季（12–2 月）牡蛎最肥。撒网捕虾 8–11 月。
+access: 从 Charleston 走 SC-171（Folly Rd）往 Folly Beach，过 Folly River 大桥前后就是这片盐沼；Folly River Park 在桥的 Folly Beach 一侧。贝类区边界看 SCDNR 贝类区地图（Charleston South 分区图），有的部分要从船上或划艇才好到；不要穿过私人码头和私人土地下滩。
+mpa:
+  status: none
+  note: 不在海洋保护区内。靠近住宅区和码头的水域常有 SCDES 关闭段（黄色警示牌），大雨后"有条件"区会临时关闭，出发前打 SCDES 热线 1-800-285-1618。
+hazards:
+  - 牡蛎礁像刀片，一定穿厚底靴、戴厚手套；泥滩很软会陷到膝盖。
+  - 潮差约 5–6 英尺，涨潮很快，盯着时间往回走。
+  - 生牡蛎有弧菌风险，有肝病、糖尿病或免疫力低的人只吃彻底煮熟的。
+tips:
+  - 南卡的"牡蛎烧烤"（oyster roast）做法：整簇牡蛎铺在铁板上，盖湿麻袋蒸几分钟到开口。
+  - 要南卡海水执照（16 岁以上）。
+sources:
+  - title: SCDNR 休闲贝类区地图（Charleston South 分区）
+    url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+  - title: SCDNR 休闲贝类规定
+    url: https://www.dnr.sc.gov/marine/shellfish/regs.html
+  - title: 南卡 2026–27 甲壳类和贝类尺寸、限额
+    url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: "8666652", name: "Folly River Bridge, Folly Island", distance_km: 0.4 }

@@ -51,6 +51,13 @@ distribution:
   ct: [ west, central, east ]
   ny: [ south-shore, north-shore, east-end ]
   nj: [ north, central, south ]
+  de: [ ocean-inland-bays ]
+  md: [ coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
 how_to:
   methods: |
     东岸潮差不大的地方（新英格兰南部、长岛海峡）多是"涉水挖"：退潮前后穿涉水裤或光脚站在齐膝到齐腰深的水里，用长柄蛤耙（quahog rake / bullrake）往身前耙，感觉到"咔"地碰到硬壳就翻上来；或者光脚慢慢踩（treading / 踩蛤），脚底碰到圆圆的硬物就弯腰用手或脚趾抠出来。
@@ -195,6 +202,140 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
       - title: NJ Fish & Wildlife Digest：Clamming in New Jersey
         url: https://www.eregulations.com/newjersey/fishing/saltwater/clamming-in-new-jersey
+    verified: 2026-12-19
+  de:
+    status: restricted
+    status_note: 只能在 DNREC 分类为 Approved 的水域挖（基本都在 Rehoboth、Indian River、Little Assawoman 三个内湾）；Seasonally Approved 区只在 12/1–4/15 开放；Prohibited 区、人工 lagoon、湿船坞池和海草床禁采。截至 2026-12-19 本站没查到仍有效的紧急关闭。
+    license: 要特拉华钓鱼执照（16 岁以下、65 岁以上居民免；免费钓鱼日免），只挖蛤不需要 FIN。
+    min_size: 壳长 1½ 英寸（约 3.8 cm）。
+    bag_limit: 居民每人每日 100 个，非居民每人每日 50 个。
+    methods: 只能用手持耙子：耙头宽 ≤14 英寸（垂直于耙齿量），直柄 ≤7 英尺。
+    other:
+      - 日落后半小时到日出前半小时禁止挖。
+      - 挖之前查 DNREC 贝类地图和紧急关闭（如 2026-01-15 至 02-06 Indian River 湾因 Millsboro 污水外泄关闭）；挖到后与禁采水域隔开，马上冷藏到 45°F 以下。免疫力弱的人只吃煮熟（145°F 至少 15 秒）的贝类。
+      - 内湾里用桩和浮标标出的贝类养殖租用区属于私人，不要进去挖。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC Shellfish Program（贝类采集区地图、紧急关闭）
+        url: https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/
+      - title: DNREC 新闻：Indian River 湾重新开放挖蛤（2026-02-06）
+        url: https://news.delaware.gov/2026/02/06/dnrec-reopens-indian-river-bay-to-clamming-and-shellfish-harvesting-after-millsboro-sewage-release/
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放，不要执照。非居民只能在 Worcester 县（Ocean City、Assateague 一带的沿海湾）挖；居民在所有开放水域都可以挖。
+    license: 休闲挖硬壳蛤不要执照。
+    min_size: ≥1 英寸（约 25 mm），量厚度（transverse，两片壳合起来的宽度）。
+    bag_limit: 每人每日 250 个。
+    methods: 只能用手或手耙等手动工具，禁止机械采挖。
+    other:
+      - 只能在 MDE 开放的水域挖；养殖租区、保护区、Harvest Reserve 区和州政府关闭的水域禁挖。Conditional 区在 24 小时降雨 1 英寸以上后临时关闭，查 MDE 地图或打 410-537-4450。
+      - 有人在做商业挖蛤的船上，其他人不能休闲挖。休闲渔获不能卖。
+      - 低盐水域的 Rangia 蛤大多没有经过 MDE 检测，不建议吃，别和硬壳蛤搞混。
+    sources:
+      - title: 马里兰牡蛎与蛤类休闲采捕规定（2026-10-02 更新）
+        url: https://www.eregulations.com/maryland/fishing/oysters-clams
+      - title: MDE 贝类采捕水域关闭与条件关闭
+        url: https://mde.maryland.gov/programs/Marylander/fishandshellfish/Pages/shellfishadvisory.aspx
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 全年可采，但只能在开放区域：不是 VDH 禁采区（condemned area）、不是别人的私人租用地或私人土地前的潮间带（除非得到同意）。雨后有条件开放区会临时关闭。
+    license: 自家吃每人每日 250 个以内、用手或普通夹钳（ordinary tongs）采，不需要执照或许可。
+    min_size: 未能核实休闲尺寸（Code 28.2-537 授权 VMRC 定尺寸，本站没查到适用于休闲采捕的数值）；建议把太小的蛤埋回原处。
+    bag_limit: 每人每日 250 个。
+    methods: 用手、普通夹钳或蛤耙。公共和未分配水底只准用普通蛤耙（耙口 ≤16 英寸、齿 ≤7 英寸、篮子 ≤1/10 蒲式耳、柄 ≤10 英尺）；宽口 bull rake 只准在东岸海侧 10/1–4/30 用。耙子只能手拉，不能绑在船上拖；全州禁止用水力挖掘采硬壳蛤。
+    other:
+      - 日出前、日落后禁止采蛤；星期日只准用手或手耙在日出到日落之间采自家吃的量。
+      - 低潮线以上的滩地要有岸上地主同意；岸上是州有土地的，只有 VMRC 规定开放的地方才能采。
+      - 采之前查 VDH 贝类关闭图和 VMRC 网上地图；大雨后 Lynnhaven、Back River、Nansemond、Onancock、Pungoteague、Nandua、Yeocomico 等有条件开放区会关闭 10 天。
+      - Chincoteague 国家野生动物保护区只准在 Toms Cove 挖蛤，挖到的不能转卖。
+    sources:
+      - title: VMRC 休闲采贝与其他渔具规定
+        url: https://mrc.virginia.gov/regulations/VA-recreational-shellfish-non-HL-fish-gears.shtm
+      - title: Code of Virginia § 28.2-226（免执照：250 个蛤）
+        url: https://law.lis.virginia.gov/vacode/title28.2/chapter2/section28.2-226/
+      - title: Code of Virginia § 28.2-531（星期日和夜间采蛤）
+        url: https://law.lis.virginia.gov/vacode/title28.2/chapter5/section28.2-531/
+      - title: 4VAC20-70 Pertaining to the Harvesting of Clams（蛤耙规格、禁止水力挖掘）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter70/
+      - title: VDH 贝类关闭区
+        url: https://www.vdh.virginia.gov/environmental-health/shellfish-safety/shellfish-closures/
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 只能在没有水质关闭的水域挖；大雨后常临时关闭，挖之前查 DMF 关闭区地图或打 252-515-5656。
+    license: 手采不需要执照。
+    min_size: 壳厚 ≥1 英寸（约 2.5 cm）。
+    bag_limit: 每人每日 100 个，每船每日不超过 200 个。
+    methods: 日落到日出之间禁止采；有海草床的地方不准用手钳（hand tongs）；不准进入私人养殖租用区。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（硬壳蛤、注释 I）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则 15A NCAC 03K .0105、.0106、.0301、.0304（贝类）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: NCDMF 贝类水质关闭公告
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 只能在 SCDNR 标了牌子的州立（S）和公共（R）贝类区、在开放季节采；SCDES 关闭区（黄色警示牌）和大雨后的"有条件"区不能采。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照，采的时候随身带。
+    min_size: 壳厚至少 1 英寸（约 2.5 cm）。
+    bag_limit: 每人每日半蒲式耳；每条船、每辆车（或船加车）最多 3 份个人限额。
+    seasons:
+      - open:
+          - from: 10-01
+            to: 05-15
+        note: 一般 10/1 至次年 5/15（5/16–9/30 关闭），SCDNR 可提前或延后。2026–27 季 2026-10-01 开放，SCDNR 写"到 2027 年 5 月"，具体结束日打 (843) 953-9300 问。
+    methods: 只准在日出前半小时到日落后半小时之间采；不准用铲、刮耙、夹钳、拖耙（除非有许可），一般徒手加手锤或蛤耙。
+    other:
+      - 任何 7 天内最多采 2 天。
+      - 养殖许可区（culture permit）要有持证人书面许可才能采。
+      - 采前打 SCDES 贝类热线 1-800-285-1618 确认关闭情况；贝类区地图在 SCDNR 网站（互动地图和分区 PDF），或打 (843) 953-9854。
+      - 牡蛎壳请送回 SCDNR 回收点，用来修复公共牡蛎礁。
+    sources:
+      - title: SCDNR 休闲贝类规定
+        url: https://www.dnr.sc.gov/marine/shellfish/regs.html
+      - title: SCDNR 休闲贝类区地图
+        url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类工具规定（蟹笼、捕虾、贝类）
+        url: https://www.eregulations.com/southcarolina/fishing/crustacean-shellfish-methods-devices
+    verified: 2026-12-19
+  ga:
+    status: restricted
+    status_note: 全年开放，但只能在 CRD 指定的 7 个休闲采集区挖；采集区因细菌超标会临时关闭。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP。
+    min_size: 两片壳之间的厚度至少 ¾ 英寸（约 1.9 cm）。
+    bag_limit: 每人每日最多 1 蒲式耳；每船每日最多 1 蒲式耳。
+    methods: 只准用手持工具；只准在官方日出前半小时到日落后半小时之间采。
+    other:
+      - 7 个休闲采集区：Chatham 县 Oyster Creek、Liberty 县 Medway River、McIntosh 县 Old Teakettle Creek、Glynn 县 Jointer Island、Camden 县 Abraham Point、Mumford Creek 和 South Brickhill；边界看 CRD 县地图或网页地图。
+      - 采之前打 CRD 贝类与水质项目 (912) 264-7218 问当前状态。休闲采的贝类不准卖。
+      - CRD 鼓励就地分拣，把死壳和小牡蛎留在牡蛎礁上；吃完的壳送到 CRD 牡蛎壳回收点。
+    sources:
+      - title: 佐治亚 CRD：Shellfish - Recreational（采集区、季节、限额）
+        url: https://coastalgadnr.org/Shellfish/Recreational
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+      - title: 佐治亚 CRD 公告：牡蛎 2026-10-08 重新开放
+        url: https://coastalgadnr.org/recent-press-release-crd
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 全年可采，但只能在 FDACS 划定为 approved 或 conditionally approved、而且当天状态是 OPEN 的贝类采收区里采；采收区会因为降雨、赤潮等随时关闭，出发前查 FDACS 当天状态。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）；岸上或涉水采的居民可用免费的 Shoreline License。
+    min_size: 铰合部（hinge）厚度至少 1 英寸；每袋（按个数）最多 3% 可以不够尺寸。采到后要马上挑拣，小的活着放回原处；船上未挑拣的不能超过 1 蒲式耳，开船时船上不能有未挑拣的。
+    bag_limit: 每人每日 5 加仑（带壳），每船每日 10 加仑。
+    methods: 只能用脚、手和耙子（耙齿之间、耙上筐子的栏杆之间净距至少 7/8 英寸）。
+    sources:
+      - title: FWC Oysters and Clams（硬壳蛤规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/shellfish/
+      - title: FDACS Shellfish Harvesting Area Information（采收区当天状态）
+        url: https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11249996/medium.jpg

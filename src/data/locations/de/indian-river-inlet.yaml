@@ -1,0 +1,64 @@
+state: de
+region: ocean-inland-bays
+zone: atlantic-inland-bays
+name_zh: Indian River Inlet（两岸 jetty 和护岸）
+name_en: Indian River Inlet Jetties, Delaware Seashore State Park
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 38.6090
+  lng: -75.0628
+summary: 连接大西洋和 Rehoboth、Indian River 两湾的入海口，两岸都有石头 jetty 和带栏杆的步道，是特拉华最热门的岸钓点：春秋 tautog、条纹鲈，夏季 fluke、sheepshead、蓝鱼，晚上灯下有犬牙石首鱼。水流是全州最急的。
+species:
+  - id: tautog
+    activities:
+      - shore
+    note: 4–5 月、10–12 月最好，石缝里用绿蟹、沙蟹；≥16 英寸、4 条，5/16–6/30 关闭。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋夜间；只留 28–31 英寸、每日 1 条（这里属大西洋沿岸区，没有夏季 20–24 英寸 slot）；天然饵用圆钩。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6/1–12/31 ≥17.5 英寸、4 条；bucktail 配 Gulp 贴底慢跳。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 夏秋贴着石护岸和桥墩，用藤壶、贻贝、沙蟹；特拉华不限尺寸和数量。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋；每日 5 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 夜里灯下；≥13 英寸、1 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；≥8 英寸、50 条。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条。
+best_time: 4–5 月和 9–12 月最好；平潮前后 1 小时好钓，急流时铅坠要很重。
+access: DE-1 横跨入海口的大桥两侧都有 Delaware Seashore 州立公园的停车场，北岸、南岸都能沿 jetty 步道钓（州立公园 3/1–11/30 收入园费）。北岸停车场挨着 Indian River Marina。
+mpa:
+  status: none
+  note: 不在海洋保护区内。入海口一带列为 Prohibited 贝类水域，不要在这里挖蛤、采贻贝。
+hazards:
+  - 入海口水流非常急，jetty 石头湿滑，千万不要下水游泳或潜水；退潮遇东风时浪很大。
+  - 夜钓带头灯，jetty 上不要单独去。
+tips:
+  - 16 岁以上要特拉华执照和免费 FIN。
+sources:
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（Indian River Inlet、#34 Indian River Marina）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+  - title: DNREC Shellfish Program（贝类采集区地图）
+    url: https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/
+verified: 2026-12-19
+tide_station: { id: "8558690", name: Indian River Inlet (Coast Guard Station), distance_km: 0.6 }

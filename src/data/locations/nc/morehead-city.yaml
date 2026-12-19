@@ -1,0 +1,113 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+waters: [ internal ]
+name_zh: Morehead City 与 Atlantic Beach 派对船码头
+name_en: Morehead City Waterfront & Atlantic Beach Causeway Head Boats
+kind: harbor
+activities: [ boat ]
+coords: { lat: 34.7198, lng: -76.7103 }
+summary: 北卡最大的派对船（head boat）港口。Morehead City 海滨的 Carolina Princess 和 Atlantic Beach 堤道上的 Capt. Stacy 都有半日、全日和 18/24 小时远海航次，到外海礁石和沉船钓黑鲈、炮弹鱼、鲷鱼、石斑和琥珀鱼，船上提供竿和饵，一个人也能直接上船。Beaufort Inlet 出海很近。
+species:
+  - id: black-sea-bass
+    activities: [ boat ]
+    waters: []
+    note: 哈特拉斯以南规定：≥13 英寸、每日 7 条，全年。
+  - id: gray-triggerfish
+    activities: [ boat ]
+    waters: []
+    note: ≥12 英寸叉长，算礁区 20 条杂鱼合计。
+  - id: gag-grouper
+    activities: [ boat ]
+    waters: []
+    note: 一般 5/1–12/31，但 2026 年 8/2 起已关闭，2027-05-01 重开；≥24 英寸、每人 1 条。
+  - id: red-grouper
+    activities: [ boat ]
+    waters: []
+    note: 6/1–12/31；≥20 英寸，算石斑 3 条合计。
+  - id: greater-amberjack
+    activities: [ boat ]
+    waters: []
+    note: ≥28 英寸叉长、每人 1 条，4 月关闭。
+  - id: red-snapper
+    activities: [ boat ]
+    waters: []
+    note: 只在 NOAA 公布的几天可留（2026 年 10/9–10/11）；其他时间钓到要用下沉放流器放回。
+  - id: mangrove-snapper
+    activities: [ boat ]
+    waters: []
+    note: gray snapper，≥12 英寸。
+  - id: dorado
+    activities: [ boat ]
+    waters: []
+    note: 夏季长航次偶有。
+  - id: king-mackerel
+    activities: [ boat ]
+    waters: []
+    note: 出租船拖钓；≥24 英寸叉长、3 条。
+  - id: spanish-mackerel
+    activities: [ boat ]
+    waters: []
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    waters: []
+    note: 湾流出租船航次。
+best_time: 派对船春到秋最稳定（约 4–11 月），冬季看天气和船家时刻表。礁区鱼季节要看当年公告：gag 5 月开、红石斑 6 月开、琥珀鱼 4 月关闭。
+access: Carolina Princess 在 Morehead City 海滨 604 Evans St；Capt. Stacy Fishing Center 在 416 Atlantic Beach Causeway（Morehead City 和 Atlantic Beach 之间的堤道上），两地开车约 5 分钟。从 Raleigh 约 2.5–3 小时车程。
+mpa:
+  status: none
+  note: 港口不在保护区内；外海联邦水域有 SAFMC 礁区鱼保护区（MPA）和特别管理区（SMZ），船家会按规定避开或只用允许的钓具。
+hazards:
+  - 远海航次单程 2 小时以上，外海浪大，晕船的人提前吃药；18/24 小时航次很辛苦。
+tips:
+  - 派对船一般有 blanket 执照，船上提供竿、饵和冰箱；带冷藏箱和现金（小费、洗鱼费）。
+  - 船家建议出发前打电话确认当天航次是否出海、是否有空位。
+  - 礁区鱼要保留头和鳍；季节外和不够尺寸的鱼用下沉放流器放回。
+operators:
+  - name: Carolina Princess
+    url: https://www.carolinaprincess.com/
+    phone: 252-726-5479
+    landing: 604 Evans St, Morehead City, NC 28557
+    boats: [ Carolina Princess ]
+    trips:
+      - type: half-day
+        name: Half Day Bottom Fishing
+        targets: [ black-sea-bass, gray-triggerfish ]
+      - type: full-day
+        name: Full Day Bottom Fishing
+        targets: [ black-sea-bass, gray-triggerfish, red-grouper, greater-amberjack ]
+      - type: overnight
+        name: 18-Hour / 24-Hour Bottom Fishing
+        targets: [ gag-grouper, red-grouper, greater-amberjack, gray-triggerfish, mangrove-snapper ]
+        note: 远海礁区，钓鲷鱼（红鲷季节外放生、vermilion snapper）、石斑、炮弹鱼、琥珀鱼，偶有鬼头刀。
+    note: 提供全部钓具和饵，可短信 252-269-7153 预订；接受现场上船，但建议先电话确认。不写价格。
+  - name: Capt. Stacy Fishing Center
+    url: https://captstacy.com/
+    phone: 1-800-533-9417
+    landing: 416 Atlantic Beach Causeway, Atlantic Beach, NC 28512
+    boats: [ Capt. Stacy IV ]
+    trips:
+      - type: full-day
+        name: Full Day Deep Sea Bottom Fishing
+        depart: "06:00"
+        duration: 约 11 小时（6:00–17:00）
+        targets: [ black-sea-bass, gray-triggerfish, red-grouper, greater-amberjack ]
+        season: 官网写周一、三、五、六出航（请先电话确认）
+      - type: half-day
+        name: Half Day Bottom Fishing
+        targets: [ black-sea-bass, gray-triggerfish ]
+        season: 官网写周二、四、日出航（请先电话确认）
+      - type: full-day
+        name: Sport Fishing Charters（出租船）
+        targets: [ yellowfin-tuna, dorado, king-mackerel, spanish-mackerel ]
+        note: 私人包船，每天都可以订；另有私人鲨鱼钓航次。
+    note: 派对船 Capt. Stacy IV 和出租船队；另有 24 小时过夜航次。不写价格。
+sources:
+  - title: Carolina Princess（航次与预订）
+    url: https://www.carolinaprincess.com/
+  - title: Capt. Stacy Fishing Center（本周航次时刻）
+    url: https://captstacy.com/
+  - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+    url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+verified: 2026-12-19
+tide_station: { id: "8656502", name: Morehead City Harbor, distance_km: 0.1 }

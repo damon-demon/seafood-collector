@@ -1,0 +1,70 @@
+state: ga
+region: savannah-tybee
+zone: statewide
+name_zh: Lazaretto Creek 船坡与 Oyster Creek 贝类区
+name_en: Lazaretto Creek Boat Ramp & Oyster Creek Recreational Harvest Area
+kind: bay-shore
+activities:
+  - boat
+  - tidepool
+coords:
+  lat: 32.01411
+  lng: -80.88413
+summary: 去 Tybee 岛的 US-80 公路在 Lazaretto Creek 桥边有一个 CRD 公共船坡（带浮码头），是 Tybee 一带小船、包船出发的地方；往西不远的 Oyster Creek 是 Chatham 县唯一的休闲贝类采集区（约 1,267 英亩），秋冬到春季可以采牡蛎、全年挖蛤。潮沟里钓红鼓、斑点海鳟、羊头鲷，夏季在浮标旁钓松鲷。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在 Oyster Creek 采集区里；每年 6/1–9/30 关闭；≥3 英寸、每人每日 2 蒲式耳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 全年；≥¾ 英寸厚、每人每日 1 蒲式耳。
+  - id: red-drum
+    activities:
+      - boat
+    note: 全年；2026 年 14–23 英寸、5 条，2027 年起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋冬；≥14 英寸、15 条。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 桥墩、沉木边；≥10 英寸叉长。
+  - id: tripletail
+    activities:
+      - boat
+    note: 夏季漂在浮标、蟹笼浮子旁；≥18 英寸、每人 2 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春末夏初；3/1–10/31，每人 1 条、≥36 英寸叉长。
+  - id: penaeid-shrimp
+    activities:
+      - boat
+    note: 食用虾只在食用虾季（2026 年 6/9 开放），食用手抛网网目 ≥⅝ 英寸、每人每天 48 夸脱带头。
+  - id: blue-crab
+    activities:
+      - boat
+    note: 蟹笼最多 6 个，荧光绿浮标写姓名地址；≥5 英寸。
+best_time: 采牡蛎 10 月到次年 5 月（避开 6–9 月关闭期），挑大退潮日；钓鱼春秋最好，松鲷 6–9 月。
+access: 从萨凡纳走 US-80 往 Tybee 岛，过 Fort Pulaski 后在 Lazaretto Creek 桥边就是船坡（铺装坡道和停车场、有浮码头，CRD 资料列出的联系单位是 Fort Pulaski 国家纪念地）。Oyster Creek 采集区要坐船或划艇去，边界看 CRD 的 Chatham 县地图或网页地图。
+mpa:
+  status: none
+  note: 不在海洋保护区内。采集区以外的水域不准采贝；CRD 每月检测，细菌超标会临时关闭，采之前打 (912) 264-7218。
+hazards:
+  - 萨凡纳河口和 Tybee 一带潮差大、潮流急，退潮后船容易搁浅在牡蛎礁上。
+  - 牡蛎壳锋利，泥滩会陷人。
+tips:
+  - 要佐治亚钓鱼执照和免费 SIP（16 岁以上）。
+  - CRD 鼓励在牡蛎礁上就地分拣，把死壳和小牡蛎留在原地。
+sources:
+  - title: 佐治亚 CRD：Chatham County - Lazaretto Boat Ramp
+    url: https://coastalgadnr.org/LazarettoCreek
+  - title: 佐治亚 CRD：Shellfish - Recreational（采集区和县地图）
+    url: https://coastalgadnr.org/Shellfish/Recreational
+  - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+    url: https://coastalgadnr.org/Limits
+verified: 2026-12-19
+tide_station: { id: "8670870", name: "Fort Pulaski, Savannah River Entrance", distance_km: 2.9 }

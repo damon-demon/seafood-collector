@@ -1,0 +1,265 @@
+name_zh: 佛罗里达
+name_en: Florida
+coast: atlantic
+order: 14
+timezone: America/New_York
+agency:
+  name: 佛罗里达州鱼类与野生动物保护委员会（Florida Fish and Wildlife Conservation Commission，FWC）
+  url: https://myfwc.com/fishing/saltwater/
+license_summary: |
+  佛罗里达在海里钓鱼、抓蟹、捡扇贝、抓龙虾、挖蛤和牡蛎、采带活体的贝壳，都要海水钓鱼执照（Saltwater Fishing License）；只捡空贝壳、用鱼矛/手抄网抓狮子鱼不需要。在联邦水域钓的鱼带回佛州上岸也要有佛州执照。价格（含签发费）：居民年证 $17、5 年 $79；非居民 3 天 $17、7 天 $30、年证 $47。在 GoOutdoorsFlorida.com、Fish|Hunt Florida 手机 App、渔具店或县税务办公室办理。
+  · 居民可以免费领 Shoreline-only（岸钓）执照：只限在岸上或与岸相连的码头、桥、防波堤钓，坐船去的岸边不算，游泳、潜水、浮潜也不算（涉水捡扇贝、脚不离底可以）。
+  · 不需要执照：16 岁以下；65 岁及以上的佛州居民；坐持证出租船（charter、party boat、导游船）的乘客；在持有 Saltwater Pier License 的收费码头上钓鱼（很多码头有，进门付费即可，以码头公告为准）；免费海钓日（每年 6 月第一个周末、9 月第一个周六、感恩节后的周六，2027 年为 6/5–6/6、9/4、11/27），当天连 snook、龙虾附加许可也免。
+  · 附加许可（都要另外买或登记）：Snook Permit（锯盖鱼，$10，岸钓也要）、Spiny Lobster Permit（龙虾，$5）；State Reef Fish Angler（免费，16 岁以上从私人船钓石斑、笛鲷、猪齿鱼、琥珀鱼、灰鳞鲀等礁鱼必须有，65 岁以上和终身执照持有人也要，每年续）；Shore-based Shark Fishing Permit（免费，先上网课，16 岁以上从岸边、码头、桥上钓鲨鱼必须有）；蓝蟹、石蟹蟹笼登记（免费，16 岁以上）；大海鲢标签（tarpon tag，$51.50，只有为了申请纪录要带走大海鲢时才需要）。
+  · 在 Skyway 钓鱼码头钓鱼还要先上 FWC 的免费网课（每年更新）；钓黄鳍等金枪鱼即使在州水域也要联邦 NOAA HMS Angling Permit（按船办，出租船乘客除外）。
+  · 时区：本站潮汐和日出日落按东部时间显示；狭长地带西段（Bay 县及以西：Panama City、Destin、Pensacola，以及 Gulf 县北部）用中部时间，当地时间要减 1 小时（显示 7:00 即当地 6:00）。
+zones:
+  - id: northeast
+    name_zh: 东北区（佐治亚州界—New Smyrna Beach）
+    short_zh: 东北区
+    name_en: Northeast Region
+    range: 佐治亚州界至 New Smyrna Beach 的 Lytle Ave/South Causeway：Nassau、Duval、St. Johns、Flagler 县和 Volusia 县北部（Jacksonville、St. Augustine、Daytona Beach、Ponce Inlet），含 St. Johns 河全水系。FWC 的 snook、红鼓、斑点海鳟按区管理，这是其中的东北区；礁鱼、鲭鱼等按大西洋规定。
+  - id: indian-river-lagoon
+    name_zh: 印第安河潟湖区（New Smyrna Beach—Palm Beach 县界）
+    short_zh: 印第安河区
+    name_en: Indian River Lagoon Region
+    range: New Smyrna Beach 以南至 Martin/Palm Beach 县界：Volusia 县南部、Brevard（Cape Canaveral、Cocoa Beach）、Indian River（Sebastian、Vero Beach）、St. Lucie（Fort Pierce）、Martin（Stuart）县的潟湖和外海州水域，以及 Okeechobee 湖。不止潟湖本身，这几个县外面的大西洋海滩和码头也算本区。红鼓在本区只许钓放。
+  - id: southeast
+    name_zh: 东南区（Palm Beach、Broward、Miami-Dade）
+    short_zh: 东南区
+    name_en: Southeast Region
+    range: Martin/Palm Beach 县界至 Miami-Dade/Monroe 县界：West Palm Beach、Fort Lauderdale、Miami 和 Biscayne 湾，含 Loxahatchee 河。Biscayne 国家公园对多种鱼有更严的专门规定。
+  - id: keys
+    name_zh: 佛罗里达礁岛群（Monroe 县）
+    short_zh: 礁岛群
+    name_en: Florida Keys / Monroe County
+    range: Monroe 县的全部州水域：Key Largo 到 Key West 和 Dry Tortugas 的礁岛群、Florida Bay 及 Monroe 县本土（Flamingo）。snook、红鼓、斑点海鳟按 FWC「西南区」规定；石斑、黑鲈等礁鱼不论在礁岛群的大西洋一侧还是墨西哥湾一侧都按大西洋规定；猪齿鱼按大西洋规定；琥珀鱼、灰鳞鲀以 Key West—Dry Tortugas—US 1 号公路一线分大西洋/墨西哥湾。大部分水域属佛罗里达礁岛群国家海洋保护区（FKNMS），另有龙虾季特别规定、Long Key 以北禁止鱼枪等。
+  - id: southwest
+    name_zh: 西南区（Collier 县南部）
+    short_zh: 西南区
+    name_en: Southwest Region (Collier County)
+    range: Naples 的 Vanderbilt Beach Rd（26°15.227′N）以南至 Monroe 县界：Naples、Marco Island、Everglades City 和万岛群（Ten Thousand Islands）。按墨西哥湾规定（FWC 西南区还包括 Monroe 县，本站把 Monroe 县单列为礁岛群）。
+  - id: charlotte-harbor
+    name_zh: 夏洛特港区（Venice—Naples 北）
+    short_zh: 夏洛特港
+    name_en: Charlotte Harbor Region
+    range: Venice 机场附近（27°04.727′N）至 Vanderbilt Beach Rd（26°15.227′N）：Englewood、Boca Grande、Charlotte Harbor、Fort Myers、Sanibel、Bonita Springs，含 Caloosahatchee、Myakka、Peace 河。墨西哥湾规定。
+  - id: sarasota-bay
+    name_zh: 萨拉索塔湾区（Bradenton—Venice）
+    short_zh: 萨拉索塔湾
+    name_en: Sarasota Bay Region
+    range: Manatee 县 SR 64 至 Venice 机场附近（27°04.727′N）：Anna Maria 岛南部、Sarasota、Siesta Key，含 Palma Sola 湾。墨西哥湾规定。
+  - id: tampa-bay
+    name_zh: 坦帕湾区（Fred Howard Park—Bradenton）
+    short_zh: 坦帕湾
+    name_en: Tampa Bay Region
+    range: Pasco/Pinellas 县界附近的 Fred Howard Park 至 Manatee 县 SR 64：Clearwater、St. Petersburg、Tampa、Skyway 大桥、Manatee 河。墨西哥湾规定。
+  - id: big-bend
+    name_zh: Big Bend 区（Alligator Point—Fred Howard Park）
+    short_zh: Big Bend
+    name_en: Big Bend Region
+    range: Franklin 县 Alligator Point 附近（84°20.800′W）以东、Fred Howard Park 以北的墨西哥湾"大弯"：Wakulla、Jefferson、Taylor、Dixie、Levy、Citrus、Hernando、Pasco 县（St. Marks、Steinhatchee、Cedar Key、Crystal River、Homosassa、Hudson），含 Ochlockonee、Withlacoochee、Anclote 河。海湾扇贝季主要在这里，扇贝按县另分采收区。
+  - id: panhandle
+    name_zh: 狭长地带区（Alabama 州界—Alligator Point）
+    short_zh: 狭长地带
+    name_en: Panhandle Region
+    range: Alabama 州界至 Alligator Point 附近（84°20.800′W）：Escambia、Santa Rosa、Okaloosa、Walton、Bay、Gulf 县和 Franklin 县大部（Pensacola、Destin、Panama City、Port St. Joe、Apalachicola）。墨西哥湾规定；Gulf 县和 Franklin 县有各自的扇贝采收区。
+regions:
+  - id: northeast-atlantic
+    name_zh: 东北与中部大西洋岸
+    description: Jacksonville、St. Augustine、Daytona、太空海岸（Cape Canaveral）到 Treasure Coast（Sebastian、Fort Pierce、Stuart）。冲浪钓红鼓、黑鼓、鲳鲹（pompano）、whiting，各个 inlet 的防波堤钓羊头鲷、snook，Ponce Inlet 等港口出海钓红鲷和石斑；冬季水温低，snook 和大海鲢多在 Sebastian 以南。
+    zones: [ northeast, indian-river-lagoon ]
+    tide_station: { id: "8720218", name: "Mayport (Bar Pilot Dock)", lat: 30.3982, lng: -81.4279 }
+  - id: southeast-atlantic
+    name_zh: 东南岸与迈阿密
+    description: Palm Beach、Fort Lauderdale 到 Miami 和 Biscayne 湾。湾流离岸只有几英里，出海很快就能拖钓鬼头刀、旗鱼、王鲭；码头和防波堤钓 snook、鲳鲹，夜里钓灰笛鲷；Blue Heron Bridge 是有名的岸潜点（以观赏为主，县公园内不能采集）；离岸礁石上季节内可以潜水抓龙虾。
+    zones: [ southeast ]
+    tide_station: { id: "8723214", name: "Virginia Key, Biscayne Bay", lat: 25.7314, lng: -80.1618 }
+  - id: keys
+    name_zh: 佛罗里达礁岛群
+    description: Key Largo 到 Key West 的珊瑚礁岛链，美国本土唯一的活珊瑚礁带。浅滩（flats）上钓北梭鱼、大海鲢、permit，礁石上钓黄尾笛鲷、石斑，潜水抓龙虾（7 月底的两天运动季最热闹）；大部分水域属国家海洋保护区，有不少禁捕区。
+    zones: [ keys ]
+    tide_station: { id: "8724580", name: "Key West", lat: 24.5557, lng: -81.8079 }
+  - id: southwest-gulf
+    name_zh: 墨西哥湾西南岸
+    description: Clearwater、St. Petersburg、坦帕湾到 Sarasota、Boca Grande、Fort Myers、Sanibel、Naples 和万岛群。Skyway 等长码头、坦帕湾的海草滩钓 snook、红鼓、斑点海鳟，春夏 Boca Grande 是大海鲢圣地，Sanibel 海滩捡贝壳；夏秋偶有赤潮。
+    zones: [ tampa-bay, sarasota-bay, charlotte-harbor, southwest ]
+    tide_station: { id: "8726520", name: "St. Petersburg, Tampa Bay", lat: 27.7606, lng: -82.6269 }
+  - id: big-bend
+    name_zh: Big Bend 与扇贝海岸
+    description: Pasco 县到 St. Marks 的"大弯"海岸，没有沙滩大浪，到处是海草床、盐沼和泉水河口。夏季浮潜捡海湾扇贝（Steinhatchee、Cedar Key、Crystal River、Homosassa）是全美独一份的家庭活动；海草滩钓斑点海鳟、红鼓，近岸浅礁钓灰石斑；冬季 Crystal River 看海牛。
+    zones: [ big-bend ]
+    tide_station: { id: "8727520", name: "Cedar Key", lat: 29.135, lng: -83.0317 }
+  - id: panhandle
+    name_zh: 狭长地带
+    description: Pensacola、Destin、Panama City 到 Port St. Joe、Apalachicola。白沙滩、清澈的翡翠色海水，长码头上钓王鲭、军曹鱼（春季洄游）、西班牙鲭；Destin 号称"世界最幸运的渔村"，派对船跑红鲷、琥珀鱼、灰鳞鲀；St. Joseph 湾是扇贝产地（2026 年关闭）。这一带西半部用中部时间。
+    zones: [ panhandle ]
+    tide_station: { id: "8729840", name: "Pensacola", lat: 30.4044, lng: -87.2112 }
+waters:
+  - id: pennekamp
+    name_zh: John Pennekamp 珊瑚礁州立公园（Key Largo）
+    short_zh: Pennekamp
+    zone: keys
+    description: Key Largo 外的州立海底公园（离岸约 3 海里以内）。每年 7 月底两天的龙虾运动季（sport season）园内禁止抓龙虾，8/6 起的常规季可以徒手或用抄网抓；州立公园水域禁止用鱼枪，也不能带没卸下的鱼枪。园外的 Molasses、French、Grecian Rocks、Key Largo Dry Rocks（水下基督像）等外礁属 FKNMS 的 Key Largo 管理区（禁止鱼枪和采集珊瑚等无脊椎动物，龙虾按州规定可徒手抓），其中多处又是完全禁捕的保护区（SPA）。
+alerts:
+  - title: FWC 赤潮现状（Red Tide Current Status）
+    url: https://myfwc.com/research/redtide/statewide/
+    note: 每周五更新（节假日会调整）。截至 2026-12-18：狭长地带 Bay、Gulf 县有赤潮（Karenia brevis）高浓度，Walton、Bay、Gulf 县有呼吸道刺激和死鱼报告；西南岸只有背景到很低浓度，东岸未检出。赤潮期间贝类采收区会关闭，海滩上可能咳嗽、眼睛刺痛，不要吃赤潮区的贝类，死鱼不要捡。
+  - title: FDACS 贝类采收区每日开关状态（Shellfish Harvesting Area Information）
+    url: https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information
+    note: 牡蛎、蛤、贻贝只能在州农业部（FDACS）划定为 Approved / Conditionally Approved 且当天"OPEN"的采收区采，大雨、河水上涨、赤潮都会临时关闭（关闭日落生效、重开日出生效）。截至 2026-12-19：St. Joseph 湾因赤潮自 8/15 关闭，Bay 县 West/North/East Bay 11 月起因赤潮关闭，Cedar Key、Horseshoe Beach、Citrus 县等 12/14 起因降雨关闭。
+  - title: FWC 休闲海钓法规（按物种，含行政命令和季节调整）
+    url: https://myfwc.com/fishing/saltwater/recreational/
+    note: 红鲷、灰石斑、琥珀鱼等墨西哥湾礁鱼的季节每年由 FWC 行政命令（Executive Order）跟联邦同步公布，常常临时延长或提前关闭；州水域在大西洋是离岸 3 海里、墨西哥湾 9 海里，外面是联邦水域（规定可能不同）。也可以用 FWC 推荐的 Fish Rules App 按位置查。
+  - title: FWC 海湾扇贝季（Bay Scallop Seasons and Harvest Zones）
+    url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+    note: 扇贝按县分 5 个采收区，各区季节不同（6/15 或 7/1 起，到劳动节或 9/24）；2026 年 Gulf 县（St. Joseph 湾）全季关闭，Pasco 区 8/6 因有毒藻类提前关闭。2027 年的安排通常在春夏公布。
+activities:
+  tidepool:
+    intro: |
+      佛罗里达的"赶海"不靠礁石潮池（全州几乎没有），而是这几样：夏季在墨西哥湾 Big Bend 的浅海草床浮潜或涉水捡海湾扇贝（6–9 月，按县开放）；在州农业部划定开放的水域耙硬壳蛤、拾牡蛎；夜里在码头、桥边用抄网或手抛网抓虾、捞蓝蟹；在 Sanibel 等海滩捡贝壳。佛州大西洋和墨西哥湾两侧都有海岸，潮差不大（东北部 Jacksonville 一带约 4–6 英尺，其余大多 1–3 英尺，狭长地带很多日子每天只有一次涨落），赶海看的是季节、水质和开放状态，而不是大负潮。
+      所有带活体的贝类都要海水钓鱼执照（居民免费的岸钓执照只限岸上，涉水捡扇贝时脚不离地也可以）。采蛤、牡蛎前先查 FDACS 当天的采收区状态；有赤潮的海域，扇贝、牡蛎、蛤都不能吃。
+    rules:
+      - 16 岁以上要海水钓鱼执照（65 岁以上佛州居民、免费钓鱼日除外）；带活体的贝壳也算，只捡空贝壳不需要执照。
+      - 牡蛎、硬壳蛤、贻贝等双壳贝只能在 FDACS 划为 Approved 或 Conditionally Approved、并且当天状态为 OPEN 的采收区采；其他水域（包括未分类水域）全年禁止。关闭日落生效、重开日出生效，大雨和赤潮后常常关闭。
+      - 牡蛎（Apalachicola 湾以外）：最小 3 英寸（约 7.6 cm），每人或每船（取少者）每日 2 袋（1 袋 = 两个 5 加仑桶或 60 磅），只能徒手或用手钳（tongs），在原牡蛎床上挑拣；季节：Dixie、Levy、Wakulla 县 6/1–8/31 关闭，其他县 7/1–9/30 关闭。Apalachicola 湾野生牡蛎只对抽中 ABRO 许可的佛州居民开放（2026-27 季 10/1–2/28 的周六周日）。
+      - 硬壳蛤（quahog）：铰合部厚度至少 1 英寸，每人每日 5 加仑、每船 10 加仑（带壳）；只能用手、脚或齿距 ≥ 7/8 英寸的耙子；不能在海草床里用耙子；全年开放。
+      - 海湾扇贝：只能在 5 个采收区的季节内徒手或用抄网采；每人 2 加仑带壳（或 1 品脱扇贝肉），每船最多 10 加仑带壳（或半加仑肉），Fenholloway–Suwannee 区 6/15–6/30 减半；禁止商业采捕。
+      - 蓝蟹：没有尺寸限制，每人每日 10 加仑，抱卵母蟹必须放回；可用抄网、提网（drop net）、折叠笼、钓线等；蟹笼每人最多 5 个，16 岁以上要免费登记并在笼上写登记号；佛州不准用蟹套索（crab snare）。
+      - 采贝壳：Lee 县（Sanibel、Captiva、Fort Myers Beach）禁止采集任何带活体的贝壳（牡蛎、硬壳蛤、sunray venus 蛤和 coquina 除外，按各自规定）；Manatee 县每种活体贝壳每人每日最多 2 个；女王凤螺（queen conch）活体禁止持有；Bahama 海星禁采。州立公园、国家公园和野生动物保护区里多数禁止采集。
+      - 鲎（马蹄蟹）、海龟、海牛受保护，不要碰；海龟筑巢季（5–10 月）夜间海滩不要打灯、挖的坑要填平。
+    gear:
+      - 扇贝：面镜、呼吸管、脚蹼、网兜（mesh bag）、潜水旗（divers-down flag，法律要求）、量容积的桶、防晒衣
+      - 挖蛤：齿距 ≥ 7/8 英寸的蛤耙、量规（1 英寸铰合部厚度）、网袋、潜水靴（防牡蛎壳割脚）
+      - 夜里捞虾/蟹：长柄抄网或手抛网（网长 ≤ 14 英尺）、头灯、桶；蓝蟹用提网或折叠笼、鸡脖子当饵
+      - 执照（手机 App 电子版即可）、冰箱和冰块（贝类采后马上冰起来）
+    sources:
+      - title: FWC Oysters and Clams（休闲采牡蛎、硬壳蛤规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/shellfish/
+      - title: FWC Bay Scallop（扇贝季与采收区）
+        url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+      - title: FWC Blue Crab
+        url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
+      - title: FWC Recreational Sea Shell Collecting（采贝壳、Lee/Manatee 县规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/sea-shells/
+      - title: FWC Recreational Shrimping Regulations
+        url: https://myfwc.com/fishing/saltwater/recreational/shrimp/
+      - title: FDACS Shellfish Harvesting Area Information（采收区地图与状态）
+        url: https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information
+      - title: FWC Recreational Saltwater Licenses & Permits
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+  shore:
+    intro: |
+      佛罗里达大西洋和墨西哥湾两侧都有海岸，岸钓机会几乎全年都有：几十座长码头（Pensacola、Skyway、Juno Beach 等）、Keys 的旧桥、各个 inlet 的防波堤、长长的冲浪沙滩和内湾的红树林岸边。招牌鱼是 snook（锯盖鱼）、红鼓、斑点海鳟、羊头鲷、鲳鲹（pompano），夏季码头上还有大海鲢、王鲭和军曹鱼。很多收费码头买了码头执照，进门付费就不用个人执照；Florida 居民也可以免费领岸钓执照。
+      规矩比别的州多：snook、红鼓、斑点海鳟按 9 个区各有季节和尺寸，还要单独的 Snook Permit；大海鲢、北梭鱼只许钓放；从岸上钓鲨鱼要先上网课领免费许可。季节上，春秋两季鱼最多，冬季冷锋过后南部更好，夏季注意午后雷暴。
+    rules:
+      - 16 岁以上要海水钓鱼执照（居民可领免费岸钓执照；在持有码头执照的收费码头上不需要个人执照）；钓 snook 另外要 Snook Permit，岸钓也要。
+      - snook：只能钩钓、不准鱼枪；每人每日 1 条（全长）：东岸三区（东北、印第安河潟湖、东南）28–32 英寸，2/1–5/31 和 9/1–12/14 开放；西岸和礁岛群 28–33 英寸，狭长地带到 Sarasota 湾 3/1–4/30 和 9/1–11/30 开放，Charlotte Harbor 以南（含礁岛群）3/1–4/30 和 10/1–11/30 开放。整条带上岸，出租船船长船员不能留。
+      - 红鼓：18–27 英寸、每人每日 1 条，每船 2 条（狭长地带、Big Bend、东北区每船 4 条）；印第安河潟湖区（New Smyrna Beach 到 Palm Beach 县界）只许钓放。不准鱼枪、不准钩挂（snatch）。
+      - 斑点海鳟：15–19 英寸，每人每日 3 条（Big Bend 5 条、印第安河潟湖区 2 条），可留 1 条超过 19 英寸的（印第安河潟湖区和东北区不行）；狭长地带 2 月关闭，印第安河潟湖区 11/1–12/31 关闭。
+      - 大海鲢（tarpon）和北梭鱼（bonefish）只许钓放；超过 40 英寸的大海鲢必须留在水里解钩。FWC 建议不要在桥上、码头上钓大海鲢（大鱼拉不上来只能剪线）。
+      - 用天然饵钓 snook、红鼓、斑点海鳟、羊头鲷、黑鼓、鲳鲹、三尾鲷等时不能用多钩（treble 钩等）；钩挂（snagging）一律禁止。
+      - 从岸上（含防波堤、桥、码头）钓鲨鱼：16 岁以上要免费的 Shore-based Shark Fishing Permit（先完成网课）；不能把要放流的禁捕鲨鱼拖上岸。
+      - 鱼枪限制：离公共游泳海滩、公共或商业钓鱼码头、可以钓鱼的桥 100 码以内禁止用鱼枪；防波堤水面以上部分 100 英尺以内禁止（伸出岸边超过 1,500 码的防波堤最外 500 码除外）；州立公园水域禁止。
+      - Skyway 钓鱼码头：要先完成 FWC 网课；每人最多 2 根竿，11/15–3/15 禁止多钩钓组（sabiki、鸡钩、带三本钩的硬饵等），保护海鸟。
+    gear:
+      - 码头：7–9 英尺中重型竿配 20–30 磅线；钓王鲭、军曹鱼另备一根重竿和活饵钓组、码头吊网（pier gaff 或 bridge net，很多码头禁止用鱼钩挑鱼时用吊网）
+      - 冲浪钓：10–12 英尺冲浪竿、金字塔铅、鲳鲹钓组（Pompano rig）、沙蟹（sand flea）或鲜虾
+      - snook、红鼓：活虾、白饵鱼（pilchard）、软饵或 jig；50 磅氟碳前导线（snook 鳃盖锋利会割线）；非不锈钢圆钩
+      - 量鱼尺（slot 尺寸必须量准）、偏光镜、防晒衣、头灯（夜钓 snook）
+    sources:
+      - title: FWC Recreational Regulations（按物种）
+        url: https://myfwc.com/fishing/saltwater/recreational/
+      - title: FWC Snook（9 个管理区季节与尺寸）
+        url: https://myfwc.com/fishing/saltwater/recreational/snook/
+      - title: FWC Red Drum（Redfish）
+        url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+      - title: FWC Spotted Seatrout
+        url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+      - title: FWC Tarpon
+        url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+      - title: FWC Spearing（鱼枪禁用范围与禁止用鱼枪的物种）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+      - title: FWC Skyway Fishing Pier State Park 规定
+        url: https://myfwc.com/fishing/saltwater/recreational/skyway/
+      - title: FWC Recreational Saltwater Licenses & Permits（执照、Snook Permit、岸钓鲨鱼许可）
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+      - title: FWC What Exemptions May Apply?（免执照情况）
+        url: https://myfwc.com/license/recreational/do-i-need-one/
+  boat:
+    intro: |
+      佛罗里达是全美派对船（party boat / head boat）最多的州之一：狭长地带的 Destin、坦帕湾的 Clearwater、礁岛群的 Islamorada 和 Key West、迈阿密的 Haulover、东北的 Ponce Inlet 都有天天出海的大船，一张票含竿、饵和执照。大西洋一侧湾流离岸近，拖钓鬼头刀、wahoo、旗鱼；墨西哥湾一侧大陆架平缓，要跑远一点钓红鲷、石斑和琥珀鱼。
+      注意两侧规定不同：州水域在大西洋是离岸 3 海里，在墨西哥湾是 9 海里，外面是联邦水域；红鲷、灰石斑、琥珀鱼等季节每年按联邦配额调整，往往只开几周到几个月。自己开船钓礁鱼要先免费登记 State Reef Fish Angler。
+    rules:
+      - 坐持证出租船的乘客不需要个人执照（船方的执照覆盖）；自己开船的 16 岁以上要海水钓鱼执照，钓石斑、笛鲷、猪齿鱼、琥珀鱼、灰鳞鲀等还要免费的 State Reef Fish Angler 登记（65 岁以上也要）。
+      - 船上钓礁鱼必须带并使用：除钩器（dehooking device）、绑好随时可用的降压器（descending device）或放气针；用天然饵时墨西哥湾和北纬 28° 以北的大西洋要用非不锈钢、无偏角的圆钩，28° 以南用非不锈钢钩。
+      - 石斑：墨西哥湾（不含 Monroe 县）每人每日合计 4 条，其中灰石斑、红石斑各最多 2 条；大西洋（含整个 Monroe 县）合计 3 条，灰石斑和黑石斑合计每人 1 条、每船 2 条，1/1–4/30 多数石斑禁捕。Nassau 石斑全面禁捕，巨石斑（goliath）要抽签许可。
+      - 季节随年变化（2026–27 年）：墨西哥湾灰石斑 2026 年只开 9/1–9/30，2027 年 9/1 再开；墨西哥湾琥珀鱼 2026 年 9/1–10/13；墨西哥湾红鲷 2026 年延长到 2027-01-04；大西洋红鲷 2026 年 12 月只对参加 FWC 试验许可（EFP）的人开放；大西洋灰石斑 2026 年 5/1–8/1。出发前查 FWC 当期规定。
+      - 笛鲷合计每人每日 10 条（vermilion 另算，墨西哥湾的 lane 也另算）：灰笛鲷州水域 10 英寸、5 条（联邦水域 12 英寸、10 条），黄尾笛鲷 12 英寸。
+      - 鬼头刀：大西洋州水域叉长 20 英寸、每人 5 条、私人船每船 30 条；墨西哥湾州水域不限尺寸、每人 10 条、每船 60 条；船长船员不能留。
+      - 金枪鱼（黄鳍、大眼、长鳍、蓝鳍、鲣）在州水域也要联邦 HMS Angling Permit 并按联邦规定；在联邦水域钓旗鱼、剑鱼、鲨鱼也要 HMS 许可；上岸的旗鱼、剑鱼、蓝鳍金枪鱼 24 小时内向 NOAA 报告。
+      - 礁岛群：Western Dry Rocks（Key West 西南约 10 英里）每年 4/1–7/31 禁止钓鱼；FKNMS 的保护区（SPA、生态保护区）禁止任何捕捞（Conch、Alligator、Sombrero、Sand Key 四个 SPA 只许拖钓钓放），不能在活珊瑚上下锚。
+      - 潜水的人在水里时船要挂潜水旗；开船在开阔水域离潜水旗 300 英尺内、河道和 inlet 里 100 英尺内必须降到怠速。
+    gear:
+      - 派对船：晕船药（湾流和墨西哥湾远海浪不小）、防晒、帽子、偏光镜、冷藏箱、现金小费（船员一般 15–20%）；多数船家提供竿饵，可以自带
+      - 礁鱼钓：除钩器、降压器（descending device）、圆钩、量鱼尺（叉长和全长要分清）
+      - 自驾船：VHF 对讲机、救生衣、潜水旗（有人下水时）、海图；墨西哥湾一侧注意浅滩和海草床（螺旋桨刮伤海草是违法的）
+    sources:
+      - title: FWC Recreational Regulations（按物种）
+        url: https://myfwc.com/fishing/saltwater/recreational/
+      - title: FWC Groupers（墨西哥湾与大西洋规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+      - title: FWC Snappers
+        url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC State Reef Fish Survey
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: FWC Billfish, Tuna, and Swordfish
+        url: https://myfwc.com/fishing/saltwater/recreational/billfish-tuna/
+      - title: FWC Western Dry Rocks
+        url: https://myfwc.com/fishing/saltwater/recreational/wdr/
+      - title: FKNMS Regulations（保护区分区规定）
+        url: https://floridakeys.noaa.gov/regs/
+      - title: FWC Boating Regulations（潜水旗规定）
+        url: https://myfwc.com/boating/regulations/
+      - title: F.A.C. 68B-14 礁鱼规定全文（含 68B-14.0036 限额、68B-14.0039 季节）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+  dive:
+    intro: |
+      佛罗里达礁岛群是美国本土唯一的活珊瑚礁带，Key Largo 到 Key West 的浅礁水温常年 22–30 °C，能见度常有 15–30 米；大西洋东南岸（Palm Beach、Fort Lauderdale）离岸不远就有礁石和沉船，墨西哥湾一侧（Destin、Pensacola）多是人工礁和沉船。最受欢迎的"能抓"项目是龙虾：每年 7 月最后一个周三、周四两天的运动季，加上 8/6 到次年 3/31 的常规季，只能徒手或用抄网、套网抓。狮子鱼是入侵种，鼓励清除，用鱼矛抓不需要执照。夏季墨西哥湾 Big Bend 浮潜捡扇贝也算潜水。
+      礁岛群大部分水域属国家海洋保护区（FKNMS），有很多完全禁捕的区域；Key Largo 和 Looe Key 一带禁止鱼枪。潜水、浮潜一定要挂潜水旗。
+    rules:
+      - 潜水抓鱼、抓龙虾、捡扇贝都要海水钓鱼执照（岸钓执照不算），抓龙虾另要 Spiny Lobster Permit；只用鱼矛（pole spear、Hawaiian sling）或手抄网抓狮子鱼不需要执照。
+      - 龙虾：背甲长必须大于 3 英寸（在水里量，必须随身带量规）；常规季每人每日 6 只；运动季 Monroe 县和 Biscayne 国家公园每人 6 只、其他地方 12 只；只能徒手、抄网或套网（bully net 直径 ≤ 3 英尺、hoop net ≤ 10 英尺），禁止用任何会刺穿或压碎虾壳的工具；抱卵母虾不能留；必须整只带上岸（不能在水上拧下虾尾）。运动季期间 Monroe 县禁止夜潜，John Pennekamp 州立公园禁止抓龙虾。
+      - 永久禁止抓龙虾的地方：Everglades 和 Dry Tortugas 国家公园、FKNMS 禁捕区、Biscayne Bay/Card Sound 龙虾保护区、Biscayne 国家公园的 5 个珊瑚礁保护区。
+      - 鱼枪：Monroe 县 Long Key 以北到 Miami-Dade 县界的州水域禁止；州立公园水域禁止并不能带上膛的鱼枪；离公共海滩、钓鱼码头、可钓鱼的桥 100 码内和防波堤 100 英尺内禁止；不能用水下动力头（powerhead）、bang stick，也不能用循环呼吸器打鱼（打狮子鱼除外）。
+      - 不能用鱼枪抓的：snook、红鼓、斑点海鳟、大海鲢、北梭鱼、鲳鲹和 permit、三尾鲷、巨石斑、Nassau 石斑、鲨鱼、旗鱼类、龙虾、蓝蟹、石蟹、观赏礁鱼（鹦嘴鱼、神仙鱼、蝴蝶鱼等，以及除灰鳞鲀、ocean triggerfish 外的鳞鲀）。
+      - FKNMS：保护区（SPA、生态保护区、恢复区）禁止任何捕捞和采集，礁上不能站、不能摸珊瑚，2027 年起禁止下锚；全保护区都禁止采珊瑚和活岩，潜水必须挂潜水旗。
+      - 潜水旗：水里展示至少 12×12 英寸、船上至少 20×24 英寸的红底白斜杠旗；潜水员在开阔水域要尽量待在旗子 300 英尺内，河道和 inlet 里 100 英尺内；人出水后要收旗。
+      - 海牛：Crystal River 的 Kings Bay 有 7 个温水海牛保护区，每年 11/15–3/31 禁止进入（寒潮时可能临时扩大），湾内另有限速区；不要追、摸、喂海牛（USFWS Crystal River 国家野生动物保护区）。
+    gear:
+      - 抓龙虾：龙虾量规（必须带）、tickle stick（赶虾棒）、手抄网或小号 bully net、网袋、手套
+      - 狮子鱼：鱼矛（pole spear）或狮子鱼专用矛、防刺穿手套、狮子鱼收集筒（ZooKeeper 之类）
+      - 潜水旗（法律要求）、浮力背心、礁石友好型防晒霜
+      - 3 mm 湿衣（冬季礁岛群和狭长地带水温会降到 20 °C 左右）
+    sources:
+      - title: FWC Spiny Lobster（运动季、常规季、Monroe 县规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/lobster/
+      - title: FWC Lionfish
+        url: https://myfwc.com/fishing/saltwater/recreational/lionfish/
+      - title: FWC Spearing
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+      - title: FKNMS Regulations
+        url: https://floridakeys.noaa.gov/regs/
+      - title: FWC Boating Regulations（Divers-down Warning Devices）
+        url: https://myfwc.com/boating/regulations/
+      - title: FWC Bay Scallop
+        url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+      - title: USFWS Crystal River National Wildlife Refuge（Kings Bay 海牛保护区 11/15–3/31）
+        url: https://www.fws.gov/refuge/crystal-river
+mpa:
+  file: mpa-fl.geojson
+  source: NOAA / FWC
+  url: https://floridakeys.noaa.gov/zones/
+verified: 2026-12-19

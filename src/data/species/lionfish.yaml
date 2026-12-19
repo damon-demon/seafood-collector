@@ -1,0 +1,92 @@
+name_zh: 狮子鱼
+name_en: Lionfish (Red Lionfish & Devil Firefish)
+scientific: Pterois volitans, Pterois miles
+aliases: [ 翱翔蓑鲉, 魔鬼蓑鲉, 蓑鲉, 火鸡鱼, red lionfish, devil firefish, lionfish, turkeyfish ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 毒只在鳍棘里，鱼肉本身无毒：白肉、细嫩、片状、味道清淡微甜，炸、煎、做鱼塔可都很好；佛州和加勒比的餐馆专门收购，鼓励"吃掉入侵物种"。
+activities: [ dive, boat ]
+summary: 原产印度洋—太平洋的观赏鱼，1980 年代起在佛州东南外海出现，现在已入侵美东南、墨西哥湾和整个加勒比的礁石，大量吃掉本地小鱼；没有天敌，各州都鼓励潜水员用手矛和手网清除。鳍棘有毒，处理时要非常小心。
+identification: |
+  身体上有红褐色（或深褐色）和白色相间的竖条纹，胸鳍又宽又长、像扇子一样张开，背鳍的硬棘又长又细、分开像一排羽毛；眼睛上方和嘴边有细小的肉质触须。
+  背鳍 13 根、腹鳍 2 根、臀鳍 3 根硬棘都带毒腺（一共 18 根毒棘）。游得慢，常悬停在岩脊下、礁石洞口，面对潜水员时会张开胸鳍、把背鳍毒棘对着人。
+  一般 6–15 英寸，最大约 18 英寸。大西洋这边是两种很难区分的近亲：翱翔蓑鲉（P. volitans）和魔鬼蓑鲉（P. miles），管理上不区分。
+lookalikes:
+  - name: 斑点鲉（Spotted Scorpionfish）
+    scientific: Scorpaena plumieri
+    note: 本地鱼，背鳍硬棘也有毒，但身体是斑驳的褐色伪装色、趴在海底一动不动，胸鳍不像扇子那样长；不是入侵种，不要误杀（按当地普通鱼类规定）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/444533221/medium.jpg
+      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/444533221
+habitat: |
+  原产印度洋和西太平洋；大西洋西部的入侵种群从北卡到委内瑞拉，包括百慕大、巴哈马、佛州全境、墨西哥湾和加勒比。
+  几乎所有硬底都有：礁石、岩脊、沉船、人工鱼礁、桥墩和码头、红树林根、海草床，从几英尺浅水到 1000 英尺以上的深水；深水沉船和人工鱼礁上密度往往最高。
+distribution:
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    潜水清除：最主要的方法。用手矛（pole spear）、夏威夷弹弓或专用的狮子鱼矛（ELF 等）刺鱼头部，再放进防刺的收集筒（containment unit，例如 ZooKeeper）里；也可以用两张手网从前后包抄捞进网。
+    钓鱼：偶尔会咬活饵或小铁板、软饵，深水船钓时时有上钩。
+    参加清除比赛（derby）和州里的清除计划，捞得越多越好。
+  gear: 手矛或专用狮子鱼矛、防刺收集筒、防刺手套（puncture-resistant gloves）、手网；潜水装备和潜水旗。
+  best_time: 全年都有，夏季风浪小、能见度好时最适合潜水清除。
+  tips: |
+    从鱼的正前方或侧前方慢慢靠近，刺鱼头；鱼被刺中后不要用手去碰，直接放进收集筒。上船后先用厨房剪刀剪掉所有毒棘（剪下的棘仍然有毒，要妥善丢弃）。
+    不要把清除的狮子鱼喂给海鳗、鲨鱼或石斑，会让它们习惯跟着潜水员要食物，变得危险。
+eating:
+  taste: 白肉、细嫩、片状，味道清淡偏甜，没有腥味。
+  prep: |
+    戴防刺手套，先剪掉背鳍、腹鳍、臀鳍上的全部毒棘（毒腺在棘的沟槽里，棘的根部也有，死鱼放在冰上毒性也还在）；把鱼侧放、按住硬鳃盖或柔软的胸鳍，从头后、背部、腹部三刀把鱼排切下，再去皮。
+  recipes: [ 炸狮子鱼块, 狮子鱼塔可（fish tacos）, 椒盐狮子鱼, 香煎鱼排, 柠檬汁腌生鱼（ceviche，用新鲜鱼） ]
+safety:
+  level: caution
+  notes:
+    - 背鳍、腹鳍、臀鳍共 18 根毒棘，被扎会剧痛、肿胀、起水泡、头晕，严重的会局部坏死或暂时麻痹。被扎后把伤口泡在热水里（热但不烫伤，约 30–90 分钟），需要时就医；出现呼吸困难、胸痛等全身反应立即就医。
+    - 死鱼和冰镇的鱼毒棘仍然有毒，处理全程戴防刺手套。
+    - 加勒比部分海域检测到过带雪卡毒的狮子鱼，在当地吃大鱼要注意。
+regulations:
+  nc:
+    status: open
+    status_note: 入侵种。北卡官方限额表和规则里没有狮子鱼的尺寸和限额，鼓励清除。
+    license: 16 岁及以上要 CRFL（狮子鱼是 finfish，用鱼枪或钓竿抓都算）。
+    min_size: 不限尺寸。
+    bag_limit: 不限数量。
+    methods: 潜水用鱼枪、手抄网都可以；州海洋人工鱼礁上只准用手线、鱼竿和鱼枪。
+    other:
+      - 背鳍、腹鳍、臀鳍的棘有毒，用防刺手套和专用收集筒；被扎后用能忍受的热水浸泡并就医。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（未列狮子鱼）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则 15A NCAC 03J .0404（人工鱼礁钓具）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 入侵物种，FWC 鼓励潜水员和钓客尽量清除。墨西哥湾和大西洋、州和联邦水域都没有尺寸、限额和季节限制。
+    license: 用手矛（pole spear）、夏威夷弹弓、手网或专门为狮子鱼设计和销售的矛具捕捉时不需要执照；用钓竿等其他方法要佛州休闲海水钓鱼执照（免执照的人除外）。
+    min_size: 无。
+    bag_limit: 不限。
+    methods: |
+      合法工具：钓竿、鱼枪/手矛、手网和其他合法工具。
+      以下地方不能用鱼枪/手矛（但可以用手网）：公共海滩、商业或公共码头、可钓鱼的桥 100 码内；露出水面的防波堤 100 英尺内；Monroe 县 Long Key 以北到 Miami-Dade 县界；州立公园水域。
+      用循环呼吸器（rebreather）潜水的人可以用矛清除狮子鱼（其他鱼不行）。
+    other:
+      - 禁止进口活狮子鱼、繁殖狮子鱼，禁止采集和持有狮子鱼卵和幼体（销毁除外）。
+      - 潜水时把狮子鱼喂给鲨鱼、海鳗等别的鱼是违法的，也很危险。
+      - 想在禁用鱼枪的区域组织清除活动，可以向 FWC 申请特别活动许可。
+      - 18 根毒棘：被扎后把伤口泡在热（不烫伤）水里 30–90 分钟，必要时就医。
+    sources:
+      - title: FWC Lionfish（规定、执照、工具、安全处理）
+        url: https://myfwc.com/fishing/saltwater/recreational/lionfish/
+      - title: FWC Spearing
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/4675175/medium.jpg
+  credit: (c) 808_Diver, some rights reserved (CC BY-NC), uploaded by 808_Diver
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/4675175

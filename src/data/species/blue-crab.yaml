@@ -46,6 +46,13 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
 how_to:
   methods: |
     码头、桥边、堤岸：手线（handline）绑一块鸡脖子或鸡腿沉底，感觉线被拖动时慢慢收线，蟹快出水时用长柄抄网（dip net）从下往上捞，这是最简单也最常抓到大蟹的方法。也可以放可折叠蟹笼（box trap、star trap、pyramid trap）或蟹圈（ring net），隔 10–20 分钟拉一次。
@@ -160,6 +167,169 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/crabbing-in-new-jersey
       - title: NJ 鱼蟹食用健康建议（Newark Bay Complex）
         url: https://www.eregulations.com/newjersey/fishing/saltwater/health-advisory
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 手线、蟹网、折叠蟹笼全年可用；蟹笼（pot）每年 12/1–2/28 必须收出水，即 3/1–11/30 才能放。
+    license: 要特拉华钓鱼执照（16 岁以下、65 岁以上居民免；免费钓鱼日免），只捕蟹不需要 FIN。
+    min_size: 量背甲两侧尖刺之间：硬壳蟹 ≥5 英寸（约 12.7 cm），成熟母蟹（腹部 U 形圆脐，sook）不论大小可留；软壳蟹 ≥3½ 英寸；peeler（快蜕壳的蟹）≥3 英寸。
+    bag_limit: 每人每日 1 蒲式耳。
+    methods: 手线、蟹网、折叠蟹笼数量不限；trot line 可用、不限长度。蟹笼每人最多 2 个，只能本人放、本人收，浮标全白并写上全名和永久通讯地址（或挂防水标签），至少每 72 小时收一次，12/1–2/28 必须全部收出水；每个笼口要装 1¾×4¾ 英寸的硬质防龟装置。
+    other:
+      - 抱卵母蟹（sponge crab）不能留，必须马上放回水里。
+      - DNREC 下水坡道的浮动 courtesy dock 上禁止捕蟹；野生动物保护区的堤坝、水闸和蓄水区内任何时候都禁止捕蟹钓鱼。
+      - 2026 年指南明确折叠蟹笼（collapsible trap）属于允许的工具。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域一般规定（courtesy dock、野生动物区）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-regulations
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 切萨皮克湾休闲捕蟹季节 4/1–12/15，2026 年已结束，2027-04-01 重开；沿海湾 4/1–12/31。湾内只准留公蟹，星期三基本禁捕；沿海湾可以留成熟母蟹，不要执照。
+    license: 切萨皮克湾用手线、抄网不要执照，但只能按无执照限额。16 岁以上用折叠蟹笼、蟹圈，或任何年龄用 trotline、seine，要休闲捕蟹执照（居民 $5、非居民 $10，已有 Bay 钓鱼执照的居民 $2）；船上贴了 $15 的捕蟹船执照，船上的人都免。大西洋沿海湾不要执照，也不用登记。
+    min_size: 量两侧尖刺之间。切萨皮克湾：公硬壳蟹 4/1–7/14 ≥5 英寸、7/15–12/15 ≥5¼ 英寸；公 peeler 4/1–7/14 ≥3¼ 英寸、7/15 起 ≥3½ 英寸；软壳 ≥3½ 英寸。沿海湾：硬壳 ≥5 英寸，软壳 ≥3½ 英寸，peeler 4/1–7/14 ≥3¼ 英寸、7/15 起 ≥3½ 英寸，成熟母蟹不限尺寸。
+    bag_limit: 切萨皮克湾：无执照每人每天 2 打公硬壳蟹，加 1 打软壳或公 peeler；有执照每人 1 蒲式耳（不用蒲式耳筐装就是 6 打），加 2 打软壳或 peeler。船限按船上持照人数，2 名以上持照者最多 2 蒲式耳（12 打）。沿海湾：每人 1 蒲式耳（6 打），每船 2 蒲式耳（12 打）。
+    seasons:
+      - zones:
+          - chesapeake
+        open:
+          - from: 04-01
+            to: 12-15
+        note: 支流 5–9 月是日出前半小时到日落，4 月和 10 月到 12/15 是日出后半小时到日落；湾体开始时间相同，但下午 5 点结束。手线、抄网和登记过的滨水蟹笼 24 小时可用。星期三禁捕，例外是手线、抄网、滨水私人蟹笼，以及周三或周四是州或联邦假日的那一周。
+      - zones:
+          - atlantic-coastal
+        open:
+          - from: 04-01
+            to: 12-31
+        note: 沿海湾没有时段限制，也没有星期三禁捕。
+    methods: 切萨皮克湾：手线、抄网数量不限。持照者每船合计最多 30 个折叠蟹笼或蟹圈，trotline 每船最长 1,200 英尺（两端浮标同色同形，写 DNRid）。折叠笼底不大于 20×15 英寸，最多 4 个侧面，必须手拉才关门；自动关门的"Crab Alert"笼违法。蟹圈直径不超过 30 英寸。离别人的装备至少 100 英尺。沿海湾：每人最多 10 个折叠笼或蟹圈（2 人以上的船合计 25 个），trotline 600 英尺（2 人以上可以 2 条），seine 不超过 50×5 英尺、网目 ¼ 英寸；装备写姓名地址。
+    other:
+      - 切萨皮克湾禁止持有任何母蟹（硬壳或 peeler）和抱卵蟹；沿海湾禁止抱卵蟹，成熟母蟹可以留。
+      - 滨水业主每处最多 2 个蟹笼，离岸 100 码内。湾内要每年免费登记、写 DNRid；沿海湾写姓名地址或 DNRid。每个笼都要装防龟装置（不大于 1¾×4¾ 英寸）和两个逃生环（2 3/16、2 5/16 英寸）。
+      - 禁止水肺潜水抓蟹；休闲捕的蟹不能卖。
+      - 食用建议（MDE）：Back River、Middle River、Patapsco 河（含 Baltimore 港）的蟹肉每月最多 6 餐，蟹黄（mustard，内脏）不要吃；其他湾区蟹肉不限，蟹黄少吃。
+    sources:
+      - title: 马里兰蓝蟹规定：切萨皮克湾（2026-08-04 更新）
+        url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+      - title: 马里兰蓝蟹规定：大西洋沿海湾
+        url: https://www.eregulations.com/maryland/fishing/blue-crabs-atlantic
+      - title: 马里兰休闲捕蟹执照与滨水蟹笼登记
+        url: https://www.eregulations.com/maryland/fishing/recreational-crabbing-licenses-crab-pot-registration
+      - title: COMAR 08.02.03.10 切萨皮克湾休闲捕蟹限额（含船限）
+        url: https://dsd.maryland.gov/regulations/Pages/08.02.03.10.aspx
+      - title: COMAR 08.02.03.11 捕蟹季节与时间
+        url: https://dsd.maryland.gov/regulations/Pages/08.02.03.11.aspx
+      - title: DNR 蓝蟹规定页
+        url: https://dnr.maryland.gov/fisheries/pages/regulations/blue-crab.aspx
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 手线（chicken necking）、抄网、可折叠休闲蟹笼和抛网全年可用。硬壳蟹笼（pot）2026 年季节到 12/19 为止；按 VMRC 紧急规定，2026-12-20 至 2027-03-16 任何人都不准在潮汐水域放硬壳蟹笼，2027 年蟹笼季节为 3/17–11/30。
+    license: 自家吃用抄网、手线或最多 2 个商业式（Chesapeake 式）蟹笼捕蟹不需要执照。3–5 个蟹笼要买休闲蟹笼执照（装防龟装置 $36、不装 $46，每人限一张），trotline（≤300 英尺）$10，crab trap/pound $6；在 VMRC 代理点或 DWR 代理点买。持这些执照的人每年要向 VMRC 报告渔获（Virginia Saltwater Journal）。
+    min_size: 量背甲两侧尖刺之间：硬壳公蟹和未成熟母蟹 ≥5 英寸（约 12.7 cm），成熟母蟹（腹部半圆形，sook）不限尺寸；peeler（快蜕壳的蟹）3/17–7/15 ≥3¼ 英寸、7/16–11/30 ≥3½ 英寸，东岸海侧全年 ≥3¼ 英寸；软壳蟹 ≥3½ 英寸。
+    bag_limit: 所有休闲捕蟹每人每日 1 蒲式耳（约 40 磅）硬壳蟹和 2 打 peeler 蟹。
+    methods: 免执照的商业式蟹笼最多 2 个，2026 年 3/17–12/19、2027 年 3/17–11/30 才能放；持执照的 3–5 个蟹笼 6/1–9/15 才能用、星期日不准用；trotline 和 crab trap 4/15–10/15。每个蟹笼上层两侧要各有一个内径 ≥2⅜ 英寸的逃生环（东岸海侧为 2 5/16 和 2 3/16 英寸各一）；浮标写"R"加社会安全号或驾照号后 4 位，字高 ≥1 英寸。
+    other:
+      - 抱卵母蟹（sponge crab）：3/17–6/15 只能留卵块亮橙色的，褐色到黑色的必须放回；6/16–3/16 可以留。
+      - 蓝蟹保护区（Blue Crab Sanctuary，湾口和湾中下部深水区）：1A 区 6/1–9/15、1B 区 5/16–9/15、3 号区 5/9–9/15 禁止休闲捕蟹，坐标见 4VAC20-752。
+      - Back Bay 和 North Landing 河（Virginia Beach 南部，Albemarle–Currituck 水系）只准用硬壳蟹笼或 peeler 蟹笼抓蟹，手线、抄网都不行（4VAC20-270-52）。
+      - 休闲捕的蟹不能卖。
+      - VDH 鱼类食用建议：Tabb Creek（Poquoson）的蓝蟹每月最多 2 餐。
+      - 在马里兰或 Potomac 河捕蟹按当地规定（马里兰只有滨水地主能用蟹笼）。
+    sources:
+      - title: VMRC 休闲捕蟹规定（Recreational Crabbing Rules）
+        url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+      - title: 4VAC20-270 蓝蟹紧急规定（2026-12-20 生效：2026/2027 蟹笼季节）
+        url: https://mrc.virginia.gov/regulations/MRC_Scanned_Regs/Crab/ER270_12-08-26.pdf
+      - title: Code of Virginia § 28.2-226（免执照：1 蒲式耳硬壳蟹、2 打 peeler）
+        url: https://law.lis.virginia.gov/vacode/title28.2/chapter2/section28.2-226/
+      - title: VDH 鱼类食用建议
+        url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 用饵和线（手线、蟹网）不需要执照；从私人岸边或私人码头放 1 个蟹笼不需要执照，多于 1 个要 RCGL（RCGL 蟹笼要用亮粉色浮标）。
+    min_size: 硬壳蟹壳宽 ≥5 英寸（约 12.7 cm，量蟹壳两侧尖刺之间）。
+    bag_limit: 每人每日 50 只，每船每日不超过 100 只。
+    seasons:
+      - zones:
+          - north-of-hatteras
+          - hatteras-to-bogue
+        open:
+          - from: 02-01
+            to: 12-31
+        note: 58 号公路桥以北/以东每年 1/1–1/31 禁止持有。
+      - zones:
+          - south-of-bogue
+        open:
+          - from: 01-01
+            to: 02-29
+          - from: 03-16
+            to: 12-31
+        note: 58 号公路桥以南/以西每年 3/1–3/15 禁止持有。
+    other:
+      - 未成熟母蟹任何时候都不能留；每年 4/1–4/30 不能留深色抱卵母蟹（dark sponge crab）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（蓝蟹、注释 F）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则 15A NCAC 03L .0201、03R .0118、03J .0302（蓝蟹、蟹类管理区、休闲蟹笼）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: NCDMF 休闲执照常见问题（用饵和线抓蟹不需要执照）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses/recreational-license-faqs
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 全年可抓，没有关闭季。2026-27 起新设限额（每人每日 1 蒲式耳、每船 2 蒲式耳），蟹笼要装逃生环。
+    license: 只用 3 个以内手抛蟹网（drop net）、3 个以内折叠蟹笼或 3 条以内无钩单饵手线（chicken necking）不用执照；其他方式（含蟹笼）要南卡海水休闲钓鱼执照。蟹笼有执照可放 2 个，加买 $5 休闲蟹笼附加证（Recreational Crab Trap Endorsement）可放 5 个，超过 5 个要商业执照。
+    min_size: 壳宽（两侧尖刺之间）5 英寸（约 12.7 cm）。
+    bag_limit: 每人每日 1 蒲式耳、每船每日最多 2 蒲式耳。
+    methods: 手线、手抛蟹网、折叠蟹笼、蟹笼（pot）。蟹笼的主浮标必须是黄色，长形至少 10 英寸长；无人看管时浮标上要写姓名地址或执照号；无人看管不得超过 5 天；不准放在公共船坡 200 码内或退潮会露出水面的地方；浮标绳不能用浮绳；两层蟹笼至少要有 2 个内径 ≥2⅜ 英寸的圆形逃生环。
+    other:
+      - 抱卵（海绵状卵块）的母蟹必须立即放回。
+      - 在淡水里抓到的蓝蟹必须立即放回。
+    sources:
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类工具规定（蟹笼、捕虾、贝类）
+        url: https://www.eregulations.com/southcarolina/fishing/crustacean-shellfish-methods-devices
+      - title: 南卡 2026–27 SCDNR 常见问题（捕蟹没有季节）
+        url: https://www.eregulations.com/southcarolina/fishing/scdnr-frequently-asked-questions
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 全年、全天可以抓（另有规定的水域除外）。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP），捕饵用的也一样。
+    min_size: 两侧尖刺之间 5 英寸（约 12.7 cm）；peeler（快脱壳的蟹）3 英寸；成熟母蟹不受 5 英寸限制。
+    bag_limit: 每人 24 小时内最多 1 蒲式耳；船上多于 1 人时每船 24 小时内最多 2 蒲式耳。
+    methods: 蟹笼最多 6 个（2×2 英尺以内），外侧竖面要有 2 个内径 2⅜ 英寸的逃生环，浮标荧光绿或黄绿色、写 1 英寸大的姓名地址，要加重防止被潮水冲走，不准放在有航标的航道里；也可以用拉网、手抛网、手线、抄网等合法工具。
+    other:
+      - 抱卵（海绵状卵块）的母蟹不准留。
+      - Brunswick 附近 Turtle River 中段、Purvis Creek 和 Gibson Creek 的蓝蟹 PCB 偏高：蟹肉可以吃，但不要吃蟹黄（绿色肝胰脏），整只煮时不要喝煮蟹的汤；先去壳、冲掉内脏和鳃再煮可以减少摄入。
+      - CRD 研究过蟹笼防龟装置（防钻纹龟），自愿使用。
+    sources:
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，没有尺寸限制；只有蟹笼有分区的短期禁用期（用来清理丢失的废笼），其他工具不受影响。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）；岸上或涉水抓蟹的居民可用免费的 Shoreline License。16 岁及以上用蓝蟹笼的人（包括平时免执照的人）都要先在 GoOutdoorsFlorida.com 办免费的 Recreational Blue Crab Trap Registration（登记号以 B 开头，每年续）。
+    min_size: 无。
+    bag_limit: 每人每日 10 加仑（整只）。
+    methods: 蓝蟹笼（每人最多 5 个）、抄网（dip / landing net）、吊网（drop net）、折叠蟹笼（fold-up trap）、钓线（hook and line）、推铲（push scrape）、延绳（trotline）；蟹套索（crab snare）在佛州不合法；禁止用鱼叉等刺穿方式。
+    other:
+      - 禁止采捕抱卵的母蟹；不抱卵的母蟹可以留，但 FWC 建议放回。
+      - 蓝蟹笼规格：最大 2×2×2 英尺（8 立方英尺），入口最窄处不超过 2×6 英寸（防止钻石龟误入），网目至少 1.5 英寸，至少 3 个 2 3/8 英寸逃生环，要有可降解面板；笼上永久标姓名、地址和登记号，浮标至少 6 英寸、标上至少 2 英寸高的"R"。只能用手、只能白天收笼，不能放在航道里；离岸超过州水域范围不能用笼。
+      - 蟹笼禁用期（单数年，2027 年）：Franklin 县到 Alabama 州界 1/5–1/14；Broward 到 Pasco 县 7/10–7/19；Hernando 到 Wakulla 县 7/20–7/29。双数年轮到东岸。另外每年 9/20–10/4 墨西哥湾离岸 3 英里以外的州水域和联邦水域禁用蟹笼。禁用期内抄网、折叠蟹笼等照常可以用，绑在私人码头上的蟹笼也不受影响。
+    sources:
+      - title: FWC Blue Crab（规定、蟹笼规格、蟹笼禁用期）
+        url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
+      - title: F.A.C. 68B-45 Blue Crab
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-45
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/712582855/medium.jpg

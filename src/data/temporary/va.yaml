@@ -1,0 +1,34 @@
+# 弗吉尼亚临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+# 截至 2026-12-19：VDH 没有生效中的贝类紧急关闭（Little Wicomico 河已于 2026-11-08 改为常规禁采区 010-105，不算临时规定）；
+# 雨后有条件开放区当天全部 OPEN。2026 年斑点海鳟 4/1–6/30 的关闭已过期，不收录。
+state: va
+rules:
+  - id: bluefin-trophy-south-closed-2026
+    title: 73 英寸以上蓝鳍金枪鱼（trophy）2026 年余下时间禁留
+    species: [atlantic-bluefin-tuna]
+    effect: restricted
+    from: 2026-01-13
+    to: 2026-12-31
+    area: 弗吉尼亚外海（NOAA 的 Trophy South 区）及所有 trophy 区
+    note: NOAA 休闲 trophy 配额用完：弗吉尼亚所在的 Trophy South 区 2026-01-13 关闭，Gulf of Maine、Southern New England 等区也已关闭，2026 年余下时间不能留 73 英寸（弯叉长）以上的蓝鳍。27 至不足 73 英寸照常开放，私人船每船每日最多 2 条、出租船 3 条（其中 47–73 英寸最多 1 条）。2027 年 trophy 何时开放以 NOAA 公告为准。
+    sources:
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits（trophy 状态表）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: VMRC 机构新闻 2026-01-13：Southern Area Trophy 自 1/13 23:30 至 12/31 关闭
+        url: https://mrc.virginia.gov/whatsnew.shtm
+    verified: 2026-12-19
+
+  - id: crab-pot-winter-closure-2026-27
+    title: 硬壳蟹笼冬季禁放（紧急规定）
+    species: [blue-crab]
+    effect: restricted
+    from: 2026-12-20
+    to: 2027-03-16
+    area: 弗吉尼亚所有潮汐水域（切萨皮克湾及支流、东岸海侧、Virginia Beach）
+    note: VMRC 紧急规定 4VAC20-270（2026-12-20 生效）：2026 年硬壳蟹笼季节到 12/19 结束，2026-12-20 至 2027-03-16 任何人（包括休闲用的 2 个免执照蟹笼）都不准在潮汐水域放、留硬壳蟹笼；12/31 前可以把蟹笼收回，但不能有蟹、不能再放饵或放回水里。手线、抄网、可折叠休闲蟹笼和抛网不受影响。2027 年蟹笼季节为 3/17–11/30。
+    sources:
+      - title: 4VAC20-270 蓝蟹紧急规定（ER270，2026-12-20 生效）
+        url: https://mrc.virginia.gov/regulations/MRC_Scanned_Regs/Crab/ER270_12-08-26.pdf
+      - title: VMRC 休闲捕蟹规定（季节表）
+        url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+    verified: 2026-12-19

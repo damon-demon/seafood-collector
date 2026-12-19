@@ -1,0 +1,188 @@
+name_zh: 军曹鱼
+name_en: Cobia
+scientific: Rachycentron canadum
+aliases: [ 海鲡, 海鱺, cobia, ling, lemonfish, crab eater, black kingfish ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 肉白、紧实、油脂适中，生熟都好吃；亚洲和美国都有养殖专供刺身。大鱼一条能出十几斤鱼肉。
+activities: [ boat, shore, dive ]
+summary: 美东和墨西哥湾夏季最受追捧的大型游钓鱼之一，常跟着鳐鱼、海龟、浮标游动，可以看见再抛竿（sight casting），力气大、肉又好；各州最小尺寸都很大、限额很紧。
+identification: |
+  身体细长呈鱼雷形，头部宽扁、下颌明显长于上颌，远看像鲨鱼或鮣鱼（remora）。背部深褐色，体侧有一条从吻部延伸到尾柄的黑色纵带，两侧夹着浅色带（幼鱼最明显，大鱼颜色变暗）。
+  第一背鳍是 7–9 根短而分离、互不相连的硬棘，这是最好认的特征；第二背鳍和臀鳍长，尾鳍深叉（幼鱼尾鳍较圆）。没有鳔，常在水面下慢慢游。
+  常见 30–60 磅、40–55 英寸，大的超过 100 磅、5 英尺以上。
+lookalikes:
+  - name: 鮣鱼（Sharksucker / Remora）
+    scientific: Echeneis naucrates
+    note: 头顶有吸盘、体侧也有黑色纵带，常被当成小军曹鱼；鮣鱼个头小（一般不到 2 英尺），第一背鳍变成了头上的吸盘，没有分离的短棘。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/469526131/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/469526131
+  - name: 鲨鱼（Sharks）
+    note: 军曹鱼在水面游时背鳍和宽头很像小鲨鱼。鲨鱼有鳃裂（5–7 条）、皮肤粗糙无鳞，规定完全不同（很多鲨鱼禁止留）。
+habitat: |
+  全球热带和亚热带海域都有。美国东岸从切萨皮克湾（偶尔到新英格兰）到佛罗里达，以及整个墨西哥湾。冬季集中在佛罗里达南部和墨西哥湾南部较暖的水域，春季随水温升高北上：大西洋这一群 5–6 月到北卡、弗吉尼亚，夏季在切萨皮克湾产卵觅食（6–9 月）；墨西哥湾这一群 3–4 月沿佛州西北部海岸（Panhandle）往西游到亚拉巴马、路易斯安那、得州。
+  喜欢在有遮蔽物的地方：浮标、航道标志、桥墩、沉船、人工鱼礁、海上石油平台，也常跟着牛鼻鲼（cownose ray）、魟鱼、海龟、鲸鲨游动；近岸浅滩和码头附近也会出现。主食螃蟹（所以英文俗名 crab eater）、鱿鱼和小鱼。
+distribution:
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    看鱼抛投（sight casting）：晴天平静时在浅滩、浮标、航道标志周围慢船巡游，看到水面下的军曹鱼（或跟着鳐鱼群的鱼）后，把 bucktail 鹿毛钩、大号软胶鳗鱼、活鳗鱼抛到鱼前方。
+    下锚打窝：在潮流线或浅滩边下锚，用油鲱（menhaden）碎肉打窝，底下和中层放活饵（鳗鱼、油鲱、黄花 croaker、斑点鱼 spot）或鱼块等鱼游进窝里。
+    码头钓：墨西哥湾和北卡一些长码头上，钓友用活饵专等路过的军曹鱼。
+    潜水：在石油平台、沉船周围用鱼枪打（是否允许、尺寸以本州规定为准）。
+  gear: 7–7.5 英尺中重型竿配 20–30 磅级卷线器，30–50 磅编织线加 40–60 磅氟碳前导线；活饵用 5/0–8/0 圆钩（circle hook），抛投用 1–3 盎司 bucktail 或软胶鳗鱼。大号抄网——很多州禁止用鱼钩（gaff）挑军曹鱼。
+  best_time: 各州差别很大：佛州南部冬春；佛州西北部和墨西哥湾北部 3–5 月的春季洄游；北卡 5–6 月；切萨皮克湾 6–9 月（湾口浅滩和航道最好）。晴天、风小、水清时最适合看鱼抛投。
+  tips: 军曹鱼上钩后常常"很配合"，一拉到船边或拿上船就会疯狂甩打，能把人撞伤、把船上东西打碎，所以一定要遛到没力气再抄网，抄上来先压住或直接放进鱼舱。各州最小尺寸都在 33–43 英寸以上，量准再留，不够的尽快放回水里。
+eating:
+  taste: 肉白、紧实、略带甜味，油脂比一般白肉鱼多但不腥，口感介于石斑和旗鱼之间。
+  prep: 上船后马上放血、放冰。皮厚，一般去皮切成鱼排；中间的暗红色血线要切掉。大鱼的肉可以分成刺身、鱼排、鱼块多种用途。
+  recipes: [ 军曹鱼刺身, 清蒸军曹鱼, 香煎军曹鱼排, 红烧鱼块, 鱼片粥 ]
+safety:
+  level: caution
+  notes:
+    - 拿上船后会剧烈甩打，小心被撞伤、被钩子刮伤。
+    - 体型大、处于食物链上层，可能含较多汞；孕妇、儿童按所在州的鱼类食用建议控制分量。
+    - 生吃前最好先冷冻（如 -20°C 7 天）以杀灭可能的寄生虫。
+regulations:
+  de:
+    status: open
+    status_note: 全年开放；官方限额原文为"2 per angler or 2 per vessel"，本站理解为每船最多 2 条，出发前可打 DNREC Fisheries Section (302) 739-9914 确认。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 43 英寸（约 109 cm）全长。
+    bag_limit: 官方表写"每人 2 条或每船 2 条"（2 per angler or 2 per vessel）。
+    other:
+      - 夏季偶尔在特拉华湾口和近岸出现，不是特拉华的主要目标鱼。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 6/15–9/20 可以留，其余时间只能钓了放。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥43 英寸（约 109 cm）全长。
+    bag_limit: 每人每日 1 条；船上 2 人以上时每船每日最多 2 条。
+    seasons:
+      - zones:
+          - chesapeake
+          - atlantic-coastal
+        open:
+          - from: 06-15
+            to: 09-20
+        note: 9/21–6/14 只能钓放。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 6/15–9/20 开放；截至 2026-12-19 已关闭，2027 年 6/15 再开。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。 2023 年起不再需要单独的军曹鱼许可。
+    min_size: ≥43 英寸（约 109 cm）全长。
+    bag_limit: 每人 1 条，每船每日最多 2 条（取两者中更严的）。
+    seasons:
+      - open:
+          - from: 06-15
+            to: 09-20
+    methods: 禁止用鱼钩（gaff）挑军曹鱼，用大抄网。
+    other:
+      - 船长负责船的限额；超过限额钓到的要马上放回。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Cobia）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-510 Pertaining to Amberjack and Cobia
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter510/
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 2026 年和 2027 年休闲季都是 5/1–12/31（FF-4-2026、FF-2-2027）；1–4 月禁止持有。北卡附近的联邦水域也按北卡规定执行。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥36 英寸叉长（约 91 cm）。
+    bag_limit: 每人每日 1 条。私人船：5/1–6/30 每船每日 2 条（船上至少 2 人；只有 1 人时 1 条），7/1–12/31 每船每日 1 条。出租船：每船每日 4 条，船上不到 4 人时每人 1 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+        note: 2026、2027 年都是 5/1–12/31，季节外禁止持有。
+    sources:
+      - title: NCDMF 公告 FF-2-2027（2027 年 cobia）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-2-2027_Cobia%20Open.pdf?VersionId=oS.lnUj1sdVYCY2nHBWYjowOLvg8oyPb
+      - title: NCDMF 公告 FF-4-2026（2026 年 cobia）
+        url: https://files.nc.gov/deq/documents/2025-12/FF-4-2026_Cobia_Open.pdf?VersionId=mJh2EONhxCB.Nl6ta4RHTz9CPlRovWnx
+      - title: SAFMC：Cobia（大西洋迁徙群，北卡联邦水域按北卡规定）
+        url: https://safmc.net/species/cobia/
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: Jeremy Inlet（北纬 32°31.0′）以南的州水域每年 5/1–5/31 关闭；以北州水域和联邦水域全年开放。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 36 英寸（约 91 cm）。
+    bag_limit: 每人每日 1 条；南部州水域每船每日最多 3 条，北部州水域和联邦水域每船每日最多 6 条。
+    seasons:
+      - zones:
+          - south
+        open:
+          - from: 06-01
+            to: 04-30
+        note: 南部州水域（Jeremy Inlet 以南，含 Port Royal 湾、St. Helena 湾、Calibogue 湾）每年 5 月关闭，这里是军曹鱼春季进河口产卵的地方。离岸 3 海里以外的联邦水域不关闭。
+      - zones:
+          - north
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 北部州水域全年开放。
+    methods: 州水域只能竿钓或 gig；用 4/0 以上的钩和天然饵时必须用非不锈钢、不偏的圆钩。
+    other:
+      - 军曹鱼是南卡 gamefish，不准卖。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: SAFMC：军曹鱼联邦规定（南卡州水域分界说明）
+        url: https://safmc.net/species/cobia/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 叉长 36 英寸（约 91 cm）。
+    bag_limit: 每人每日 1 条、每船每日最多 6 条。
+    seasons:
+      - open:
+          - from: 03-01
+            to: 10-31
+        note: 州水域每年 3/1–10/31 开放；佐治亚外海的联邦水域同样 11/1–2/28 关闭。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：军曹鱼联邦规定（佐治亚外海 11/1–2/28 关闭）
+        url: https://safmc.net/species/cobia/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；墨西哥湾和大西洋、州和联邦水域规定相同。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 叉长 36 英寸。
+    bag_limit: 每人每日 1 条，或每船 2 条，取较少者。
+    methods: 鱼枪、鱼叉（gig）、钓竿/手线、拖网（seine）、手抛网；鱼枪按佛州限制使用。
+    sources:
+      - title: FWC Cobia
+        url: https://myfwc.com/fishing/saltwater/recreational/cobia/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/19249056/medium.jpg
+  credit: (c) Ewout Knoester, some rights reserved (CC BY-SA), uploaded by Ewout Knoester
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/19249056

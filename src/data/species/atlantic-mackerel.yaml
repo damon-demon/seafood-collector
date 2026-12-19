@@ -24,14 +24,9 @@ lookalikes:
   - name: 太平洋鲭（Pacific Mackerel）
     species: pacific-mackerel
     note: 太平洋的近亲（花腹鲭），腹部有斑点；只在美国西海岸。
-  - name: 大西洋马鲛（Spanish Mackerel）
-    scientific: Scomberomorus maculatus
+  - name: 西班牙马鲛（Spanish Mackerel）
     note: 体型更长、牙齿锋利，体侧有金黄色圆斑、没有黑色波纹；主要在中大西洋以南，夏季偶尔北上到南新英格兰。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/414572804/medium.jpg
-      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/414572804
+    species: spanish-mackerel
 habitat: 北大西洋两岸的中上层群游鱼，北美从拉布拉多到哈特拉斯角。分南北两个产卵群：南群春季在中大西洋到南新英格兰外海产卵，北群初夏在加拿大圣劳伦斯湾产卵。春季北上、夏季进入新英格兰沿岸港湾和河口追食浮游动物和小鱼，秋末离岸南下到大陆架边缘深水越冬。西北大西洋种群在 2010–2020 年代被评为过度捕捞，正处于重建计划中。
 distribution:
   me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]

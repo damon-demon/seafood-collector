@@ -1,0 +1,86 @@
+state: va
+region: hampton-roads
+zone: chesapeake-bay
+name_zh: 切萨皮克湾跨海大桥隧道（CBBT）人工岛与桥墩
+name_en: Chesapeake Bay Bridge-Tunnel (CBBT) Islands & Pilings
+kind: jetty
+activities:
+  - boat
+  - dive
+coords:
+  lat: 36.9667
+  lng: -76.1133
+summary: 横跨切萨皮克湾口 17.6 英里的桥和隧道，四个用石块护坡的人工岛和几千根桥桩形成全湾最大的"人工鱼礁"。夏季在桥墩和岛边钓羊头鲷、大西洋白鲳、灰鳞鲀，湾口追军曹鱼；春季大黑鼓，秋冬条纹鲈、黑鲷。岛上原来的 Sea Gull 钓鱼码头 2017 年起因建新隧道关闭，预计 2028 年左右重开，目前只能坐船去。
+species:
+  - id: sheepshead
+    activities:
+      - boat
+      - dive
+    note: 6–9 月贴着桥桩和岛的石块用蛤、藤壶蟹钓；每人 4 条、不限尺寸。
+  - id: atlantic-spadefish
+    activities:
+      - boat
+      - dive
+    note: 6–8 月在 1、2 号岛和桥桩边用蛤肉碎片钓；每人 4 条、不限尺寸。
+  - id: gray-triggerfish
+    activities:
+      - boat
+      - dive
+    note: 夏季桥墩和岛边，常和白鲳、羊头鲷混在一起。
+  - id: tautog
+    activities:
+      - boat
+      - dive
+    note: 春秋（3–5 月、10–12 月）贴石块用蟹钓；≥16 英寸、每日 4 条，5/16–6/30 关闭。
+  - id: cobia
+    activities:
+      - boat
+    note: 6/15–9/20；≥43 英寸、每人 1 条、每船 2 条，禁止用鱼钩挑。
+  - id: black-drum
+    activities:
+      - boat
+    note: 4–6 月大黑鼓群在湾口浅滩和桥边；≥16 英寸、每日 1 条，大鱼多数放回。
+  - id: red-drum
+    activities:
+      - boat
+    note: 夏秋大红鼓在湾口，只能放；只留 18–26 英寸、每日 3 条。
+  - id: striped-bass
+    activities:
+      - boat
+      - dive
+    note: 11–12 月夜里在桥灯下钓；湾内只留 19–24 英寸、每日 1 条，秋季季节到 12/31。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 夏季在桥墩和隧道口的深水沟；6–12 月 ≥17.5 英寸、每日 4 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 岛边和隧道口有小黑鲈，大的在外海；≥13 英寸、每日 15 条，2026 年季节开到 12/31。
+best_time: 6–9 月（羊头鲷、白鲳、军曹鱼）；4–6 月黑鼓；10 月到次年 1 月条纹鲈和黑鲷。平潮前后桥墩边最好下钩。
+access: 只能坐船：从 Lynnhaven Inlet、Little Creek、Rudee Inlet 或东岸的 Kiptopeke、Cape Charles 下水，船程看出发地远近。开车过桥要收过桥费；岛上的钓鱼码头关闭期间没有岸钓的地方。
+mpa:
+  status: none
+  note: 不在海洋保护区内。湾口有蓝蟹保护区（Blue Crab Sanctuary，夏季禁止捕蟹），坐标见 VMRC 4VAC20-752。
+hazards:
+  - 湾口潮流非常急，桥桩附近抛锚要防走锚和缠桩；风逆潮时浪很大。
+  - Thimble Shoal 和 Chesapeake Channel 两段是大船和军舰航道，不要在隧道上方航道里停船。
+  - 1、2 号岛周围是新 Parallel Thimble Shoal 隧道工地，按浮标和警示避开施工区。
+  - 潜水：能见度常不到 10 英尺、流急，只有平潮时才能下水，一定挂潜水旗、带浮标。
+tips:
+  - CBBT 全线在 VMRC 切萨皮克湾与沿海区分界线（Fisherman Island 东侧到 Cape Henry）以西，条纹鲈和其他鱼按湾内规定。
+  - CBBT 两侧 250 码内禁止放刺网、鱼笼和鳗鱼笼。
+  - 在这里用鱼枪要海水钓鱼执照，守钓鱼的尺寸和限额；不准用鱼枪打鲨鱼。
+sources:
+  - title: CBBT Explore（人工岛、鱼礁、钓鱼码头约 2028 年重开）
+    url: https://www.cbbt.com/explore/
+  - title: CBBT FAQ（钓鱼码头 2017 年关闭）
+    url: https://www.cbbt.com/faqs/
+  - title: VMRC 条纹鲈湾内与沿海区分界图（4VAC20-252-20）
+    url: https://www.mrc.virginia.gov/regulations/striperregmap.shtm
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+  - title: VMRC 鱼枪规定
+    url: https://mrc.virginia.gov/regulations/spearfishing-rules.shtm
+verified: 2026-12-19
+tide_station: { id: "8638863", name: CHESAPEAKE BAY BRIDGE TUNNEL, distance_km: 0 }

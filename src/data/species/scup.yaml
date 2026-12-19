@@ -22,13 +22,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/13583092
   - name: 羊头鲷（Sheepshead）
-    scientific: Archosargus probatocephalus
     note: 体形相似但大得多，体侧有 5–7 道粗黑竖条、门牙像人牙；主要在中大西洋以南，喜欢桥墩、码头桩上的藤壶和贝类。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/200273/medium.jpg
-      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
-      license: CC-BY-NC-SA
-      source_url: https://www.inaturalist.org/photos/200273
+    species: sheepshead
   - name: 黑鲈（Black Sea Bass）
     species: black-sea-bass
     note: 常和大西洋鲷在同一片礁石、沉船上一起钓上来；黑鲈体色深黑、嘴大，鳃盖有尖棘，规定也不同。
@@ -41,6 +36,10 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ coastal ]
+  va: [ hampton-roads, virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast ]
 how_to:
   methods: 底钓：高低钩（hi-lo）挂小段鱿鱼条、蛤肉、沙蚕，放到底后稍微提起一点；从码头、防波堤、桥上，或船上在礁石、沙底边漂流、下锚都能钓。鱼群在时打一点碎蛤窝效果很好。
   gear: 轻到中型竿、10–20 磅线，小钩（#2–1/0），1–4 盎司铅坠；鱼小嘴小，饵要切小。
@@ -155,6 +154,50 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
       - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
         url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 9 英寸（约 23 cm）全长。
+    bag_limit: 每人每日 30 条。
+    other:
+      - 特拉华属 Southern Scup Region，全年开放；多在湾口和外海的沉船、人工鱼礁上和黑鲈一起钓到。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 大西洋和沿海湾全年开放。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥9 英寸（约 23 cm）。
+    bag_limit: 每人每日 30 条。
+    sources:
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 当地叫 porgy。下面是州水域规定；联邦水域另有规定（常年变化），去 3 海里外钓按 NOAA 当前规定。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 州水域 ≥9 英寸（约 23 cm）全长。
+    bag_limit: 州水域每人每日 30 条。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Scup (Porgy)）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-910 Pertaining to Scup (Porgy)
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter910/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 哈特拉斯以北 ≥9 英寸全长（约 23 cm）；哈特拉斯以南州公告未列最小尺寸。
+    bag_limit: 哈特拉斯以北每人每日 30 条；哈特拉斯以南算在礁区"20 条杂鱼合计"里（其中 scup 不超过 10 条）。
+    sources:
+      - title: NCDMF 公告 FF-18-2024（哈特拉斯以北 scup 休闲限额）
+        url: https://files.nc.gov/deq/documents/2024-03/FF-18-2024%20Scup%20Rec-Final.pdf?VersionId=wK.qhw3HpVbgacnBOZSWJMqAJTOh0Bll
+      - title: NCDMF 公告 FF-6-2027（哈特拉斯以南 scup 算礁区杂鱼合计）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/180655089/medium.jpg

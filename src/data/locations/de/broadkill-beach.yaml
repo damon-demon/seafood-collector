@@ -1,0 +1,57 @@
+state: de
+region: lower-bay
+zone: delaware-river-bay
+name_zh: Broadkill Beach（特拉华湾岸）
+name_en: Broadkill Beach, Delaware Bay (Sussex County)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 38.8285
+  lng: -75.2118
+summary: Lewes 西北、Broadkill 河口旁的特拉华湾岸小社区沙滩，浪比海洋一侧小。5–6 月是有名的岸钓黑鼓季，夏秋钓 croaker、spot、犬牙石首鱼和 fluke，秋季条纹鲈。属特拉华湾规定，条纹鲈 7/1–8/31 只能留 20–24 英寸。
+species:
+  - id: black-drum
+    activities:
+      - shore
+    note: 5–6 月傍晚到夜里，用浪蛤肉、重铅坠；≥16 英寸、每日 3 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 5–6 月；≥13 英寸、每日 1 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 7–9 月；≥8 英寸、50 条。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6/1–12/31 ≥17.5 英寸、4 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋；特拉华湾 7/1–8/31 只留 20–24 英寸，其余 28–31 英寸，每日 1 条；天然饵用圆钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 每日 5 条。
+best_time: 5–6 月黑鼓和犬牙石首鱼；7–9 月 croaker、spot。涨潮和夜间咬口好。
+access: 从 DE-1 转 Broadkill Rd（DE-16）一直往东到海边，沿海滩有几处公共入口；停车和通道规定本站未能核实，以现场标示为准。附近是 Prime Hook 国家野生动物保护区。
+mpa:
+  status: none
+  note: 不在海洋保护区内。5–6 月鲎（马蹄蟹）上岸产卵，不要捡拾或翻动；海滩有海鸟筑巢区时会围起来。
+hazards:
+  - 夏季绿头蝇（greenhead）和蚊子多，带驱虫剂。
+tips:
+  - 黑鼓咬口重，用 6/0–8/0 圆钩、粗前导线，竿要插稳。
+sources:
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域一般规定（条纹鲈产卵季、圆钩）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8557380", name: LEWES (BREAKWATER HARBOR), distance_km: 9.5 }

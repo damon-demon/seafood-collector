@@ -1,0 +1,130 @@
+name_zh: 南方牙鲆
+name_en: Southern Flounder
+scientific: Paralichthys lethostigma
+aliases: [ 南方比目鱼, 左口鱼, 牙鲆, flounder, southern flounder, mud flounder, doormat（大个体） ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 肉白、细嫩、清甜，整条清蒸或炸都很好吃，是美东南和墨西哥湾最受欢迎的食用鱼之一；资源量低，很多州季节很短、限额很少。
+activities: [ shore, boat, dive ]
+summary: 美东南和墨西哥湾河口、海湾里最常见的大型比目鱼，两只眼睛都在身体左侧，埋在沙泥里伏击小鱼；码头、桥墩、潮沟都能钓，夜里还可以打灯叉鱼（各州规定不同）。
+identification: |
+  身体扁平呈卵圆形，两只眼睛都在左侧（朝上的一面），这一面是橄榄褐到深褐色，带许多模糊的浅色和深色斑块，但没有清楚的"眼状斑"（ocellated spots）；朝下的一面白色。
+  嘴大、下颌略突出，嘴里有一排尖牙。常见 14–20 英寸（约 35–50 cm），大母鱼可超过 30 英寸、10 磅以上；母鱼长得比公鱼大得多。
+  美东南常见三种牙鲆，主要看背面的眼状斑：南方牙鲆没有清楚的眼状斑，夏牙鲆（summer flounder）有 5 个以上排成特定图案的眼状斑，海湾牙鲆（Gulf flounder）有 3 个排成三角形的眼状斑。
+lookalikes:
+  - name: 夏牙鲆（Summer Flounder / Fluke）
+    species: summer-flounder
+    note: 背面有 5 个以上明显的眼状斑（后半身一般排成两排），多在外海和湾口较咸的水域；北卡以北更多。很多州把各种牙鲆合并管理，但也有州分开规定。
+  - name: 海湾牙鲆（Gulf Flounder）
+    scientific: Paralichthys albigutta
+    note: 个头较小，背面有 3 个排成三角形的眼状斑（两前一后），多在近岸礁石、硬底和咸水中。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/451655366/medium.jpeg
+      credit: (c) shmavin, some rights reserved (CC BY-NC), uploaded by shmavin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/451655366
+  - name: 窗斑鲆（Windowpane）
+    scientific: Scophthalmus aquosus
+    note: 身体薄得近乎半透明、几乎是圆形，背鳍前几根鳍条游离；个头小、肉少，不是钓友的目标鱼。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/467812847/medium.jpg
+      credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/467812847
+habitat: |
+  从弗吉尼亚（切萨皮克湾）往南到佛罗里达北部，再沿墨西哥湾到墨西哥北部（佛罗里达南端少见）。比另外两种牙鲆更喜欢低盐的水：河口、海湾、潮汐河流，甚至能进入淡水河段；常埋在沙泥底、牡蛎礁边、潮沟口、码头桩和桥墩旁伏击小鱼小虾。
+  秋天（约 10–12 月）成鱼游出湾口到外海产卵，冬春幼鱼回到河口长大；秋季出湾时在湾口、inlet 一带最集中。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    底钓：用 Carolina rig（滑动铅坠 + 转环 + 30–50 cm 前导 + 钩）挂活泥鳅鱼（mud minnow）、小鲻鱼或活虾，在码头桩、桥墩、潮沟口、牡蛎礁边慢慢拖。
+    假饵：bucktail 或 jig 头配软胶鱼、软胶虾，贴底一跳一停。
+    叉鱼（gigging）：夜里在浅水沙底打灯找埋在沙里的比目鱼，用鱼叉叉取（只在允许叉鱼的州和季节）。
+  gear: 7 英尺中型竿、12–20 磅线配 20–30 磅氟碳前导；钩用 1/0–3/0 圆钩或 Kahle 钩；必备抄网。
+  best_time: 夏末到秋季（约 8–11 月）最好，秋季出湾时在湾口、inlet、码头一带最集中；涨退潮初期水流明显时好钓。具体开放日期每州不同，有的州一年只开几周。
+  tips: 比目鱼咬口很轻，感觉到"沉一下"后先送线几秒再扬竿。很多州把各种牙鲆合并管理，先查清本州季节；季节外钓到要立即放回。
+eating:
+  taste: 肉白、细嫩、清甜，几乎没有腥味。
+  prep: 刮鳞去内脏整条清蒸，或从背面中线下刀取四片鱼柳；大鱼可以带皮切块。
+  recipes: [ 清蒸比目鱼, 豉汁蒸比目鱼, 整条香炸比目鱼, 椒盐鱼块, 比目鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 牙齿尖利，摘钩用钳子。
+    - 野生河口鱼不建议生吃（寄生虫风险）；做刺身请用专门冷冻处理过的鱼。
+    - 资源状况不好：北卡、南卡等州的南方牙鲆被评估为过度捕捞，季节很短，季节外不能留，钓到要尽快放回。
+regulations:
+  nc:
+    status: restricted
+    status_note: 北卡把所有牙鲆（南方牙鲆、夏牙鲆、海湾牙鲆）合并管理，季节之外禁止持有；2026 年休闲季只有 9/1–9/14（FF-27-2026），现在禁止持有。2027 年季节要等 DMF 公告（近几年都在 9 月初开两周左右）。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；RCGL 工具不准留牙鲆。
+    min_size: ≥15 英寸全长（约 38 cm）。
+    bag_limit: 季节内每人每日 1 条（所有牙鲆合计）。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 09-14
+        note: 2026 年休闲季（FF-27-2026）；2027 年日期未公布，以 DMF 公告为准。
+    methods: 钩钓、gig 叉鱼等休闲方式都受同一季节限制；用 RCGL 商业工具不准留。
+    other:
+      - 留下的牙鲆要当天上报（Mandatory Harvest Reporting）。
+      - 季节外钓到要立即放回；北卡南方牙鲆被评估为过度捕捉，资源恢复计划要求大幅减少捕获。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（牙鲆：UNLAWFUL TO POSSESS）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-27-2026（2026 年牙鲆休闲季）
+        url: https://files.nc.gov/deq/documents/2026-06/FF-27-2026_RecFlounderSeason_FINAL.pdf?VersionId=F2nydaCobu16NWf.Bv9FyLoOKdjMZ2ST
+      - title: NCDMF 休闲渔获强制上报
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/science-and-statistics/mandatory-harvest-reporting
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 16 英寸（约 41 cm）。
+    bag_limit: 南方、夏季、海湾比目鱼合计每人每日 5 条、每船每日不超过 10 条（钩钓和叉都算）。
+    methods: 钩钓或 gig；白天禁止叉比目鱼（水下鱼枪不算 gig）。Georgetown 县 North Island 北端到 Magnolia Beach 北端之间白天禁止叉任何鱼。
+    other:
+      - 南卡沿岸常见的是南方比目鱼（southern flounder），夏季比目鱼和海湾比目鱼（gulf flounder）少一些，三种合算一个限额。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 一般规定（执照、钓法、gamefish）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 12 英寸（约 30 cm）。
+    bag_limit: 比目鱼（各种合计）每人每日 15 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 每年 10/15–11/30 秋季洄游期全州禁捕，其余时间开放；规定同样适用于墨西哥湾牙鲆（Gulf flounder）、夏季牙鲆（summer flounder）和 fringed flounder。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 全长 14 英寸。
+    bag_limit: 每人每日 5 条（几种牙鲆合计）。
+    seasons:
+      - open:
+          - from: 12-01
+            to: 10-14
+        note: 每年 10/15–11/30 禁捕。
+    methods: 鱼枪、鱼叉（gig，夜里打灯叉牙鲆很常见）、钓竿/手线、拖网（seine）、手抛网；禁止多钩钓组配天然饵，禁止钩挂（snatching）。Volusia 县内陆水域只准用三叉以内带倒刺的鱼叉叉牙鲆和羊头鲷。
+    sources:
+      - title: FWC Flounder
+        url: https://myfwc.com/fishing/saltwater/recreational/flounder/
+      - title: FWC Spearing（Volusia 县规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/70711277/medium.jpg
+  credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/70711277

@@ -17,13 +17,8 @@ lookalikes:
     species: canary-rockfish
     note: 鲜橙色带灰色斑驳，侧线上有一条从头到尾的粗灰白带，下巴光滑，臀鳍斜，尾鳍微分叉，小鱼背鳍有黑斑；加州每人限 2 条，计入 RCG。
   - name: 黄眼石斑（Yelloweye Rockfish）
-    scientific: Sebastes ruberrimus
     note: 橙红色、眼睛亮黄，眼上方有锉刀状粗糙区，下巴光滑，鳍尖黑色，幼鱼体侧有两条白纹。加州禁止持有，钓到必须放生。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/616141651/medium.jpg
-      credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/616141651
+    species: yelloweye-rockfish
   - name: 铜石斑（Copper Rockfish）
     species: copper-rockfish
     note: 偏橙红的铜石斑容易被当成红石斑；铜石斑侧线后 2/3 有浅色带、腹部白、背鳍很大、下巴光滑。加州铜石斑每人只能 1 条。

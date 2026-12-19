@@ -30,6 +30,13 @@ distribution:
   ct: [ west, central, east ]
   ny: [ south-shore, north-shore, east-end ]
   nj: [ central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
 how_to:
   methods: |
     北方（新英格兰到中大西洋）：在开放季节涉水或浮潜，在浅水的石头、码头附近和老牡蛎礁上用手捡，或用蚝钳（oyster tongs）、蛤耙从底上夹起。
@@ -192,6 +199,198 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
       - title: NJ Fish & Wildlife 2026 Marine Digest（PDF，含贝类办公室电话）
         url: https://www.eregulations.com/assets/docs/guides/26NJMD_LR.pdf
+    verified: 2026-12-19
+  de:
+    status: closed
+    status_note: 特拉华全州所有水域禁止休闲采牡蛎（保护脆弱的牡蛎资源），包括特拉华湾的公共牡蛎床和内湾。
+    license: 不开放，任何执照都不能采。
+    other:
+      - Rehoboth 湾、Indian River 湾的牡蛎养殖租用区里的牡蛎属于租户，不能采。
+      - 想吃本地牡蛎可以买特拉华内湾的养殖牡蛎。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC Shellfish Program（Recreational harvest of oysters is prohibited）
+        url: https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/
+    verified: 2026-12-19
+  md:
+    status: restricted
+    status_note: 只限马里兰居民，要 $10 休闲牡蛎执照。2026–27 季是 2026-10-01 到 2027-03-31，周一到周六日出到中午；湾里大量牡蛎保护区禁采。
+    license: 马里兰居民要 $10 Resident Oyster License（365 天有效；16 岁以下和几类退伍军人、盲人免）；滨水业主可以免费办 Waterfront Property Landowner Oyster Registration。非居民不能采。
+    min_size: ≥3 英寸（约 76 mm），从壳顶（hinge）量到壳缘最长处。离开采集地点前就要量好，小的和空壳当场放回水里。
+    bag_limit: 每人每日 100 个。
+    seasons:
+      - zones:
+          - chesapeake
+        open:
+          - from: 10-01
+            to: 03-31
+        note: 周一到周六，日出到中午；星期日不能采。
+    methods: 只能用耙子、shaft tongs、徒手或潜水（含水肺）。
+    other:
+      - 养殖租区、牡蛎保护区（sanctuary）、Harvest Reserve 区和州政府关闭的水域禁采；边界见 DNR 的 Shellfish Closure Area Book 和 Shellfish Waters and Gear 地图。
+      - MDE Restricted 区永远禁采；Conditional 区在 24 小时降雨 1 英寸以上后临时关闭，查 MDE 地图或打 410-537-4450。
+      - 有人在做商业采牡蛎的船上，其他人不能休闲采。休闲渔获不能卖。
+      - 波托马克河主河道的规定由 PRFC 定。
+      - 生吃牡蛎有创伤弧菌（Vibrio）风险，免疫力低的人尤其要煮熟再吃。
+    sources:
+      - title: 马里兰牡蛎与蛤类休闲采捕规定（2026-10-02 更新）
+        url: https://www.eregulations.com/maryland/fishing/oysters-clams
+      - title: DNR 牡蛎页（休闲牡蛎执照、保护区地图）
+        url: https://dnr.maryland.gov/fisheries/Pages/oysters/index.aspx
+      - title: MDE 贝类采捕水域关闭与条件关闭
+        url: https://mde.maryland.gov/programs/Marylander/fishandshellfish/Pages/shellfishadvisory.aspx
+    verified: 2026-12-19
+  va:
+    status: restricted
+    status_note: 只能在当季开放的公共蚝床（public oyster grounds）或得到同意的私人租地采。2026–27 季：湾内多数手钳区（James 河 clean cull 区、York 河、Mobjack 湾、Piankatank、Rappahannock 等）10/1–2027-05/31；东岸海侧公共蚝床 11/1–2027-05/31，只准徒手或手钳。各区范围和日期以 4VAC20-720 为准。
+    license: 自家吃每人每日 1 蒲式耳以内、当季在开放的公共蚝床用手或普通夹钳采，不需要执照或许可，也不需要挂牌。
+    min_size: 公共蚝床上只留壳长 ≥3 英寸（约 7.6 cm）的 clean cull 牡蛎；小蚝和空壳在原地挑出放回。
+    bag_limit: 每人每日 1 蒲式耳。
+    seasons:
+      - zones:
+          - chesapeake-bay
+        open:
+          - from: 10-01
+            to: 05-31
+        note: 2026–27 季湾内多数手钳区 10/1–5/31；部分区域日期和时段不同（如 10 月 clean cull 区上午 11 点前），看 4VAC20-720 表 1。
+      - zones:
+          - coastal
+        open:
+          - from: 11-01
+            to: 05-31
+        note: 东岸海侧公共蚝床 2026-11-01 至 2027-05-31，只准徒手或手钳。
+    methods: 用手或普通手钳（ordinary tongs）。低潮线以下只有东岸海侧准许徒手采；手钳只能在 VMRC 规定开放给手钳的区域用，下午 2 点以后不准用手钳；10 月 clean cull 区上午 11 点以后不准采。
+    other:
+      - 日出前、日落后禁止采牡蛎；星期日只准白天徒手在开放的公共蚝床采自家吃的 1 蒲式耳；星期日船上带着徒手以外的采蚝工具，会被当作违法的初步证据。
+      - 低潮线以上的滩地要有岸上地主同意且不在禁采区；没有租户同意不能进入私人牡蛎租地。
+      - 休闲采的牡蛎只能自家吃，不能卖，也不能和商业采捕混装。
+      - 只在 VDH 开放的水域采；2026-11-08 起 Little Wicomico 河上游（北颈）为禁采区 010-105。5–10 月水温高，弧菌（Vibrio）风险大，尽快冷藏、煮熟吃。
+    sources:
+      - title: VMRC 休闲采贝与其他渔具规定（Hand harvest、Hand tong harvest）
+        url: https://mrc.virginia.gov/regulations/VA-recreational-shellfish-non-HL-fish-gears.shtm
+      - title: 4VAC20-720 Pertaining to Restrictions on Oyster Harvest（2026-08-25 版，2026–27 季日期）
+        url: https://mrc.virginia.gov/regulations/MRC_Scanned_Regs/Oyster/FR_720-08-25-2026.pdf
+      - title: Code of Virginia § 28.2-530（星期日和夜间采牡蛎）
+        url: https://law.lis.virginia.gov/vacode/title28.2/chapter5/section28.2-530/
+      - title: VDH 贝类关闭区
+        url: https://www.vdh.virginia.gov/environmental-health/shellfish-safety/shellfish-closures/
+      - title: VMRC 2026-11-08 公告：Little Wicomico 河贝类禁采区
+        url: https://mrc.virginia.gov/Notices/2026/2026-11-08-Shellfish-Condemnation-Area.pdf
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 手采季 2026-10-15 日出起到 2027-03-31（可能由公告提前关闭）。只能在没有水质关闭的公共水底采，大雨后常临时关闭，采之前查 DMF 关闭区地图或打 252-515-5656。
+    license: 手采不需要执照。
+    min_size: 壳长 ≥3 英寸（约 7.6 cm）。
+    bag_limit: 每人每日 1 蒲式耳，每船每日不超过 2 蒲式耳；一周 7 天都可以采。
+    seasons:
+      - open:
+          - from: 10-15
+            to: 03-31
+        note: 每年 10/15–3/31（2026–2027 季见 SF-1-2026）。
+    methods: 只能手采或用耙子（宽 ≤12 英寸、重 ≤6 磅）；日落到日出之间禁止采；要在采的地方当场挑拣，小牡蛎和空壳放回原处（允许 5% 误差）；牡蛎保护区禁止采。
+    sources:
+      - title: NCDMF 公告 SF-1-2026（2026–2027 牡蛎手采季）
+        url: https://files.nc.gov/deq/documents/2026-10/SF-1-2026_Hand%20Harvest%20Oyster-FINAL.pdf?VersionId=nMeJXF2a3m0NXNeSJf1ufvKHj.Io93Un
+      - title: NCDMF 休闲尺寸和限额表（牡蛎、注释 I）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 贝类水质关闭公告
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 只能在 SCDNR 标了牌子的州立（S）和公共（R）贝类区、在开放季节采；SCDES 关闭区（黄色警示牌）和大雨后的"有条件"区不能采。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照，采的时候随身带。
+    min_size: 没有尺寸限制（簇状牡蛎整簇采）。
+    bag_limit: 每人每日 2 蒲式耳（US bushel）牡蛎（贻贝算在牡蛎里），和蛤分别计算；每条船、每辆车（或船加车）最多 3 份个人限额。
+    seasons:
+      - open:
+          - from: 10-01
+            to: 05-15
+        note: 一般 10/1 至次年 5/15（5/16–9/30 关闭），SCDNR 可提前或延后。2026–27 季 2026-10-01 开放，SCDNR 写"到 2027 年 5 月"，具体结束日打 (843) 953-9300 问。
+    methods: 只准在日出前半小时到日落后半小时之间采；不准用铲、刮耙、夹钳、拖耙（除非有许可），一般徒手加手锤或蛤耙。
+    other:
+      - 任何 7 天内最多采 2 天。
+      - 养殖许可区（culture permit）要有持证人书面许可才能采。
+      - 采前打 SCDES 贝类热线 1-800-285-1618 确认关闭情况；贝类区地图在 SCDNR 网站（互动地图和分区 PDF），或打 (843) 953-9854。
+      - 牡蛎壳请送回 SCDNR 回收点，用来修复公共牡蛎礁。
+    sources:
+      - title: SCDNR 休闲贝类规定
+        url: https://www.dnr.sc.gov/marine/shellfish/regs.html
+      - title: SCDNR 休闲贝类区地图
+        url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+      - title: 南卡 2026–27 甲壳类和贝类尺寸、限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits
+      - title: 南卡 2026–27 甲壳类和贝类工具规定（蟹笼、捕虾、贝类）
+        url: https://www.eregulations.com/southcarolina/fishing/crustacean-shellfish-methods-devices
+    verified: 2026-12-19
+  ga:
+    status: restricted
+    status_note: 每年 6/1–9/30 关闭（弧菌），只能在 CRD 指定的 7 个休闲采集区采；采集区因细菌超标会临时关闭。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP。
+    min_size: 从壳铰到壳口至少 3 英寸（约 7.6 cm）；小牡蛎长在合法牡蛎上、掰下会弄坏合法牡蛎时可以一起留。
+    bag_limit: 每人每日最多 2 蒲式耳；每船每日最多 6 蒲式耳。
+    seasons:
+      - open:
+          - from: 10-01
+            to: 05-31
+        note: 每年 6/1–9/30 关闭（水温超过 81°F 时副溶血弧菌多），CRD 可以提前或延后：2026 年因水温高延后，10/8 早上 6 点才重新开放。
+    methods: 只准用手持工具；只准在官方日出前半小时到日落后半小时之间采。
+    other:
+      - 7 个休闲采集区：Chatham 县 Oyster Creek、Liberty 县 Medway River、McIntosh 县 Old Teakettle Creek、Glynn 县 Jointer Island、Camden 县 Abraham Point、Mumford Creek 和 South Brickhill；边界看 CRD 县地图或网页地图。
+      - 采之前打 CRD 贝类与水质项目 (912) 264-7218 问当前状态。休闲采的贝类不准卖。
+      - CRD 鼓励就地分拣，把死壳和小牡蛎留在牡蛎礁上；吃完的壳送到 CRD 牡蛎壳回收点。
+    sources:
+      - title: 佐治亚 CRD：Shellfish - Recreational（采集区、季节、限额）
+        url: https://coastalgadnr.org/Shellfish/Recreational
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+      - title: 佐治亚 CRD 公告：牡蛎 2026-10-08 重新开放
+        url: https://coastalgadnr.org/recent-press-release-crd
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 只能在佛州农业与消费者服务部（FDACS）划定为 approved 或 conditionally approved、而且当天状态是 OPEN 的贝类采收区里采；采收区会因为降雨、河水上涨、赤潮等随时关闭，出发前一定查 FDACS 当天状态。Apalachicola 湾另有抽签许可制度。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民等免）。Apalachicola 湾还要 Apalachicola Bay Recreational Opportunity（ABRO）Permit（只限佛州居民，7/15–7/31 申请、抽签）。
+    min_size: 3 英寸（最长边）；必须在采的牡蛎礁上当场挑拣，每袋里不够尺寸的连体小牡蛎不超过 15%、单个的不超过 5%（Apalachicola 湾另有规定）。
+    bag_limit: 每人或每船每日 2 袋，取较少者（1 袋 = 两个 5 加仑桶、一个 10 加仑桶或 60 磅）。Apalachicola 湾 ABRO 持证人每季按指定牡蛎礁领 1 张袋签（1 袋）。
+    seasons:
+      - zones:
+          - big-bend
+        area: Dixie、Levy、Wakulla 县（Big Bend 区内 Taylor、Citrus、Hernando、Pasco 等县按 7/1–9/30 禁采）
+        open:
+          - from: 09-01
+            to: 05-31
+        note: Dixie、Levy、Wakulla 县每年 6/1–8/31 禁采；Big Bend 区其他县按全州规定 7/1–9/30 禁采。
+      - zones:
+          - panhandle
+        area: 狭长地带（Apalachicola 湾除外）
+        open:
+          - from: 10-01
+            to: 06-30
+        note: 每年 7/1–9/30 禁采。Apalachicola 湾 2026-10-01 到 2027-02-28 只对 ABRO 持证人开放，只能周六、周日采，只开 RESTORE Peanut Ridge、RESTORE Cat Point Spur、NFWF Cat Point 三处礁，要用 FWC Oyster Harvest App 申报，并在指定地点上岸。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+        open:
+          - from: 10-01
+            to: 06-30
+        note: 全州规定每年 7/1–9/30 禁采；只能在 FDACS 开放的采收区采。
+    methods: 只能用手或手钳（hand tongs）；公共牡蛎礁上方禁止持有拖网（dredge）等机械采收工具。
+    other:
+      - FDACS 采收区状态分区查询：Western Gulf（Pensacola 湾到 Bay 县 East Bay）、Central Gulf（St. Joseph 湾到 Wakulla 县）、Big Bend Gulf（Dixie 县 Horseshoe Beach 到 Citrus 县）、Southern Gulf（Pinellas 县 Boca Ciega 湾到 Collier 县万岛群）、Atlantic Coast（St. Lucie 县 Fort Pierce 海口到 St. Johns 县 Tolomato 河）；电话 850-617-7600。
+    sources:
+      - title: FWC Oysters and Clams（休闲采牡蛎、硬壳蛤规定，Apalachicola 湾 ABRO）
+        url: https://myfwc.com/fishing/saltwater/recreational/shellfish/
+      - title: FDACS Shellfish Harvesting Area Information（采收区当天状态）
+        url: https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/96140344/medium.jpeg

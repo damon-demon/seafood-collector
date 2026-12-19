@@ -1,0 +1,119 @@
+name_zh: 大海鲢
+name_en: Atlantic Tarpon
+scientific: Megalops atlanticus
+aliases: [ 大西洋大海鲢, 大眼海鲢, 银王, tarpon, silver king, poon, sábalo ]
+category: fish
+fish_group: nearshore
+edibility: 1
+edibility_note: 肉多骨刺、腥味重，美国基本没人吃；它是"只钓不吃"的游钓鱼，佛州只准钓放（想留鱼申报纪录要先买专用标签）。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾最壮观的游钓鱼，体重能过百磅，中钩后一次次跃出水面甩头；佛州 Boca Grande 海峡、礁岛群的桥下和浅滩、各地海口都是世界级的钓点。几乎全部钓放。
+identification: |
+  身体长、侧扁，全身覆盖又大又厚的银色鳞片（像一面面小镜子），背部深蓝绿或灰黑；眼睛很大。嘴大、朝上，下颌明显突出，下颌中间有一块骨板。
+  背鳍只有一个、位置靠后，最后一根鳍条拉成一根长丝，这是最好认的特征；尾鳍深叉。
+  能用鱼鳔直接从水面吞空气，所以常看到它们在水面"翻滚"（rolling）换气，在缺氧的死水塘里也能活。
+  成鱼常见 40–150 磅，最大超过 8 英尺、280 磅；寿命可达 50 年以上。
+lookalikes:
+  - name: 大西洋海鲢（Ladyfish）
+    scientific: Elops saurus
+    note: 像缩小版的大海鲢，也爱跳，但身体细长、鳞片小，背鳍最后没有长丝，一般 1–3 磅；常被当作鱼饵。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/458673791/medium.jpeg
+      credit: (c) Quinn, some rights reserved (CC BY), uploaded by Quinn
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/458673791
+  - name: 锯盖鱼（Snook）
+    species: snook
+    note: 在同样的海口、桥下出现，但有一条粗黑的侧线，鳞片小，背鳍分前后两个。
+habitat: |
+  大西洋西部从弗吉尼亚（偶尔更北）到巴西，以及整个墨西哥湾和加勒比；非洲西海岸也有。
+  幼鱼在红树林沼泽、潮沟、半咸水池塘等缺氧的浅水里长大；成鱼在河口、海湾、海口、桥下、海滩外和近岸浅滩活动，会跟着水温季节洄游：春天从佛州南部往北游，夏天到佛州北部、佐治亚、卡罗来纳和墨西哥湾北部，秋天回南。在外海产卵。
+distribution:
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    海口和海峡漂流：顺着潮水漂过海峡，用活的 pass crab（小游泳蟹）、pinfish、mullet、threadfin 挂圆钩，放在鱼群经过的水层。
+    桥下夜钓（礁岛群、各地大桥）：在桥的阴影线外放活 mullet、螃蟹或大虾，顺着潮水往桥洞里漂。
+    浅滩看鱼：清水浅滩上看鱼群游来，抛大号毛钩（飞钓 11–12 号竿）或软饵、米诺硬饵到鱼的前方。
+    海滩：夏季鱼群沿海滩洄游时，从船上或岸上抛活饵、软饵。
+  gear: 中重到重型竿、50–80 磅编织线、60–100 磅氟碳或尼龙前导、7/0–9/0 圆钩（大部分钓法都要求或建议用圆钩）；飞钓用 11–12 号竿和 80 磅前导。
+  best_time: |
+    佛州南部和礁岛群大约 4–7 月最旺（春季洄游），佛州北部、墨西哥湾北部是夏季（6–9 月）；秋季南返时也有一波。
+    水温低于约 20°C（68°F）时很少活动。潮水转换前后、清晨和夜里最好。
+  tips: |
+    中鱼后鱼跳起来时把竿尖往前放低（"bow to the king"），给线一点松弛，不然很容易拉脱或断线。尽量短时间搏鱼：拖太久的鱼放回去容易被鲨鱼吃掉，看到鲨鱼跟上来就赶紧断线放鱼。
+    大鱼放生时扶住在水里，让它顺着水流吸水恢复后再松手。佛州规定 40 英寸以上的大海鲢必须留在水里，不能拖上船或拿出水面拍照（详见佛州规定）。
+eating:
+  taste: 肉色偏红、多细刺、腥味重，口感差。
+  prep: 一般不吃；在美国几乎全部钓放。
+  recipes: [ 不建议食用 ]
+safety:
+  level: low
+  notes:
+    - 大鱼跃起时可能撞进船里伤人，搏鱼时船上其他人注意躲避；下颌骨板和鳃盖边缘粗糙锋利，抓鱼戴手套、用嘴夹（lip gripper）握下颌。
+    - 鳞片又大又硬，被鱼甩动时容易刮伤手。
+regulations:
+  nc:
+    status: closed
+    status_note: 北卡禁止持有大海鲢（tarpon），只能钩钓后放生（夏季 Pamlico 湾和 Cape Fear 一带有人专门钓来放）。
+    license: 16 岁及以上钓鱼要 CRFL。
+    min_size: 禁止持有。
+    bag_limit: 0（禁止持有、禁止出售）。
+    methods: 只能用钩钓；禁止用鱼钩（gaff）、鱼叉或任何方式刺穿鱼体。
+    other:
+      - 大鱼尽量不拖出水，在水里解钩放生。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（Tarpon：UNLAWFUL TO POSSESS）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则 15A NCAC 03M .0509（Tarpon）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 基本只能钓了放：留 1 条要叉长 77 英寸以上。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 77 英寸（约 196 cm）。
+    bag_limit: 每人每日 1 条。
+    methods: 只能用竿钓；用 4/0 以上的钩和天然饵时必须用非不锈钢、不偏的圆钩。
+    other:
+      - 大海鲢是南卡 gamefish，不准卖。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 一般规定（执照、钓法、gamefish）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+    verified: 2026-12-19
+  ga:
+    status: restricted
+    status_note: 基本只能钓了放：留 1 条要叉长 68 英寸以上。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 叉长 68 英寸（约 173 cm）。
+    bag_limit: 每人每日 1 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 佛州大海鲢只准钓放（catch-and-release），州和联邦水域、墨西哥湾和大西洋都一样。想申报佛州或世界纪录的人可以买 tarpon tag，才能留 1 条。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。追纪录要另买 Tarpon Tag（每人每年 1 张，$51.50）。
+    min_size: 无最小尺寸；40 英寸以上的大海鲢必须留在水里（持 tag 追纪录的除外），尽量让鱼和鱼鳃浸在水里，不能拖上船拍照。
+    bag_limit: 钓放；持 tag 的每人每年最多 1 条，每船、运输和托运也限 1 条。
+    methods: 只能用钩钓。禁止钩挂（snagging / snatch hooking）、禁止用鱼枪等刺穿方式，禁止用多钩钓组配天然饵（活饵或死饵）。
+    other:
+      - Boca Grande 海峡（Charlotte Harbor 口）：全年禁止使用铅坠挂在钩下方的钓组（包括铅坠能滑到钩底的 jig）；4–6 月每船同时最多 3 根线，禁止使用会脱落的钓组（breakaway gear）。
+      - FWC 建议用足够粗的钓具、圆钩，缩短搏鱼时间；看到鲨鱼追咬时尽快断线放鱼。
+    sources:
+      - title: FWC Tarpon（全州规定、Boca Grande 海峡规定、最佳放流做法）
+        url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+      - title: FWC Recreational Saltwater Fishing Licenses & Permits（Tarpon Tag）
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/54532250/medium.jpeg
+  credit: (c) Rachel Andres-Beck, some rights reserved (CC BY-NC), uploaded by Rachel Andres-Beck
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/54532250

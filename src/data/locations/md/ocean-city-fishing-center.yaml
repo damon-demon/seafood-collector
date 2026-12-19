@@ -1,0 +1,104 @@
+state: md
+region: coastal
+zone: atlantic-coastal
+name_zh: West Ocean City 港（出海港口）
+name_en: Ocean City Fishing Center, West Ocean City
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 38.3274
+  lng: -75.0985
+summary: Ocean City Inlet 西侧的 West Ocean City 港，是马里兰大西洋一侧出海船最集中的地方。headboat 去近岸沉船和人工鱼礁钓黑鲈、fluke 和 tautog；offshore 船去 60–80 英里外的 Baltimore、Poor Man's、Washington 峡谷，拖钓白枪鱼、蓝枪鱼、黄鳍金枪鱼、鲯鳅和 wahoo，也有深水钓 tilefish 和夜钓剑鱼的航次。
+species:
+  - id: black-sea-bass
+    activities: [ boat ]
+    note: 5/1–12/31，≥12½ 英寸、每日 15 条；headboat 的主打鱼，近岸鱼礁和沉船。
+  - id: summer-flounder
+    activities: [ boat ]
+    note: 夏季鱼礁和湾口；6/1 起 ≥17½ 英寸、4 条。
+  - id: tautog
+    activities: [ boat ]
+    note: 秋冬沉船；≥16 英寸，11/1–12/31 每日 4 条，5/16–6/30 只能钓放。
+  - id: bluefish
+    activities: [ boat ]
+    note: 出租船上每人每日 7 条。
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 6–10 月峡谷；≥27 英寸弯叉长、每人每日 3 条，要 HMS 许可（出租船由船方持有）。
+  - id: atlantic-bluefin-tuna
+    activities: [ boat ]
+    note: 27 至不足 73 英寸弯叉长，私人船每船每天最多 2 条，charter 船 3 条，其中 47–73 英寸的都最多 1 条；73 英寸以上的 trophy 2026 年已全部关闭。持 HMS 许可的人 24 小时内要电子报告。
+  - id: dorado
+    activities: [ boat ]
+    note: 夏季峡谷和浮草带；联邦水域每人每日 10 条、每船 54 条。
+  - id: wahoo
+    activities: [ boat ]
+    note: 夏秋峡谷；联邦水域每人每日 2 条。
+  - id: tilefish
+    activities: [ boat ]
+    note: 峡谷边深水；私人船要联邦 tilefish 许可，回港 24 小时内 eVTR 报告。blueline 5/15–11/14，golden 全年。
+  - id: thresher-shark
+    activities: [ boat ]
+    note: 近岸到中层水域；马里兰规定叉长 ≥54 英寸，每船每趟 1 条，要 HMS 许可，用非不锈钢圆钩。
+best_time: 5–11 月；峡谷 6–10 月，白枪鱼 7–9 月最好。
+access: 从 US-50 过 Harry Kelley 桥前，在 West Ocean City 一侧右转 Golf Course Road 往南，再进 Inlet Isle Lane 就是 Ocean City Fishing Center。headboat 和 charter 船大多从这里出发，停车场在码头旁。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 出入 Ocean City Inlet 时，退潮遇东风浪很大，入海口有浅沙。
+  - 峡谷航次单程 2–3 小时，容易晕船。
+tips:
+  - 坐持照 charter 船和 headboat 不用自己的执照，HMS 许可由船方负责。
+  - 自己开船去峡谷钓金枪鱼、旗鱼、鲨鱼，要 HMS Angling Permit；钓 tilefish 还要联邦许可。
+  - 白枪鱼和蓝枪鱼本站还没有收录，联邦规定见 NOAA HMS 网站。
+operators:
+  - name: Ocean City Fishing Center
+    url: https://www.ocfishing.com/
+    phone: 800-322-3065
+    landing: Ocean City Fishing Center（West Ocean City）
+    trips:
+      - type: full-day
+        name: Offshore Charter
+        targets:
+          - yellowfin-tuna
+          - dorado
+          - wahoo
+        note: 峡谷拖钓，白枪鱼和蓝枪鱼多为钓放。
+      - type: half-day
+        name: Inshore Charter
+        targets:
+          - summer-flounder
+          - black-sea-bass
+          - bluefish
+    note: 码头管理着城里最大的 charter 船队，有 inshore、offshore 和 headboat 航次，统一由码头办公室代订。季节大约 4/15–10/31。
+  - name: Morning Star（Capt. Monty Hawkins）
+    url: https://www.morningstarfishing.com/
+    landing: Ocean City Fishing Center（West Ocean City）
+    boats:
+      - Morning Star
+    trips:
+      - type: full-day
+        name: Sea Bass Reef Trip（headboat）
+        depart: "07:00"
+        duration: 约 8 小时（7:00–15:00；星期六 6:30–15:30）
+        targets:
+          - black-sea-bass
+          - tautog
+          - summer-flounder
+        note: 船长在钓鱼报告里公布当期航次和订位方式，另有按季节加开的特别航次。
+    note: 船长 Monty Hawkins 的钓鱼报告里常写鱼礁和法规动态，2026 年持续更新。
+sources:
+  - title: Ocean City Fishing Center 官网（charter 船队、季节）
+    url: https://www.ocfishing.com/
+  - title: Morning Star Fishing 官网（航次时间、钓鱼报告）
+    url: https://www.morningstarfishing.com/
+  - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+  - title: 马里兰鲨鱼规定
+    url: https://www.eregulations.com/maryland/fishing/sharks
+  - title: NOAA 蓝鳍金枪鱼休闲季节与限额
+    url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+verified: 2026-12-19
+tide_station: { id: "8570283", name: Ocean City Inlet, distance_km: 0.6 }

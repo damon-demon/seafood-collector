@@ -1,0 +1,73 @@
+name_zh: 黄尾笛鲷
+name_en: Yellowtail Snapper
+scientific: Ocyurus chrysurus
+aliases: [ 黄尾鲷, 黄尾笛鲷鱼, yellowtail snapper, yellowtail, flag（大鱼）, rabirrubia ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉雪白、细嫩、带甜味，整条炸是礁岛群的经典吃法；但肉很嫩、坏得快，钓上来要马上冰镇。
+activities: [ boat, dive ]
+summary: 佛州礁岛群和东南沿海礁石上最常钓的笛鲷，成群在礁石上方的水层游动；船下锚、撒诱饵、放流小饵是标准钓法，夜钓也很热门。
+identification: |
+  身体修长、尾鳍深叉，背部蓝灰到橄榄色并散布黄色斑点；一条鲜黄色的纵带从吻部沿身体中线一直延伸到尾鳍，尾鳍整个是黄色的。腹部偏白带淡粉色细纹。眼睛红色。
+  常见 1–3 磅（12–16 英寸），大鱼（"flag"）可到 5 磅以上、最大约 30 英寸。
+lookalikes:
+  - name: 加州黄尾鰤（Yellowtail）
+    species: yellowtail
+    note: 英文都叫 yellowtail，但加州黄尾是鲹科的鰤鱼，个头大得多、身体是银色和橄榄绿、嘴里没有犬齿，生活在太平洋；两者完全不同。
+  - name: 羊鲷（Mutton Snapper）
+    scientific: Lutjanus analis
+    note: 常和黄尾笛鲷一起在礁石上被钓到，但身体偏橄榄绿带红、侧线上有一个黑色小斑，没有从头到尾的黄色纵带，尾鳍不是深叉。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/253644892/medium.jpeg
+      credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/253644892
+habitat: |
+  大西洋西部的热带水域：佛州南部、礁岛群、巴哈马、加勒比到巴西；佛州东南沿海和礁岛群最多，墨西哥湾东南部（佛州西南外海）也有，往北数量明显减少。
+  成鱼成群在礁石、岩脊和沉船上方的中层游动，一般 30–150 英尺深；幼鱼在海草床和浅礁上。
+distribution:
+  fl: [ southeast-atlantic, keys, southwest-gulf ]
+how_to:
+  methods: |
+    下锚撒诱饵：在礁石上流方向下锚，挂一袋冻诱饵（chum block）或不断撒碎鱼、燕麦和沙拌的诱饵球，等黄尾笛鲷浮到船后；用很轻的铅（或完全不加铅）挂小块鱼肉（ballyhoo、沙丁鱼、silverside）顺着诱饵线漂下去。
+    夜钓：礁岛群很多出租船有黄尾笛鲷夜钓航次。
+    潜水：鱼枪打（按当地规定）。
+  gear: 7 英尺轻到中型纺车竿、10–20 磅线配 15–25 磅氟碳前导（水清时越细越好）、#1–1/0 细条钩，小号分裂铅（split shot）。
+  best_time: 全年都能钓，春到秋（大约 4–10 月）最好，夏季满月前后产卵期鱼最多；潮水流向适合的日子诱饵线能拉得开。
+  tips: 鱼浮在诱饵线里吃自由漂流的饵，加了铅、饵下沉太快反而不咬；放线时让饵和诱饵同速漂。黄尾笛鲷很会"偷饵"，钩要小、饵块要裹住钩。
+eating:
+  taste: 白肉、细嫩、甜，鲜味足。
+  prep: 刮鳞去内脏后整条炸（礁岛群最常见），或切鱼排香煎；肉嫩易散，下锅别翻太多次。
+  recipes: [ 整条炸黄尾笛鲷（fried whole yellowtail）, 香煎鱼排配芒果莎莎, 姜葱蒸鱼, 柠檬黄油煎鱼（yellowtail française） ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘扎手，犬齿虽小但锋利，摘钩用钳子。
+    - 钓上来马上放进冰水里，肉嫩、不冰很快就软。
+regulations:
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋、州和联邦水域规定相同。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打黄尾笛鲷，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 全长 12 英寸。
+    bag_limit: 每人每日最多 10 条，计入每人每日 10 条笛鲷合计（红鲷和 vermilion 另算）。
+    methods: 钓竿、手线和鱼枪（按佛州鱼枪限制：Monroe 县 Long Key 以北、州立公园、公共海滩/码头/桥 100 码内等地不能用鱼枪）。
+    other:
+      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；北纬 28° 以南的大西洋（礁岛群、东南沿海）用天然饵要用非不锈钢钩，墨西哥湾用非不锈钢、无偏角圆钩。
+      - Biscayne 国家公园对黄尾笛鲷有更严的规定；礁岛群国家海洋保护区（FKNMS）的保护区（SPA）内禁止钓鱼。
+    sources:
+      - title: FWC Snappers
+        url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC State Reef Fish Survey
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: FKNMS Regulations（保护区与分区规定）
+        url: https://floridakeys.noaa.gov/regs/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/151931477/medium.jpg
+  credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/151931477

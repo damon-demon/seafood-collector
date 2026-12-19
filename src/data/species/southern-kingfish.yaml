@@ -1,0 +1,109 @@
+name_zh: 南方王鱼
+name_en: Southern Kingfish
+scientific: Menticirrhus americanus
+aliases: [ 南方石首鱼, 南方须鱼, sea mullet（北卡、弗吉尼亚叫法）, whiting（佛州、南卡、佐治亚叫法）, king whiting, southern kingfish, ground mullet, roundhead ]
+category: fish
+fish_group: drum
+edibility: 4
+edibility_note: 肉白、细嫩、蒜瓣状，味道清甜，整条炸或清蒸都好吃；个头小，一般 10 英寸左右。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾海滩、码头最常钓到的底层小鱼之一，下巴有一根短须，用小钩挂沙蚕或虾就能钓，炸着吃非常香；北卡叫 sea mullet，佛州叫 whiting。
+identification: |
+  身体细长、横截面近圆形，头部下方有一根短而粗的颏须（下巴上的小须）。背部灰褐带古铜色，体侧有 6–7 条不太明显的深色斜纹；腹部银白。
+  第一背鳍的棘较短，没有特别长的丝状棘（北方王鱼第一背鳍有一根拉长的棘）。尾鳍上叶尖、下叶圆，呈不对称的"S"形后缘。常见 8–14 英寸（约 20–35 cm），最大约 20 英寸。
+lookalikes:
+  - name: 北方王鱼（Northern Kingfish）
+    species: northern-kingfish
+    note: 体侧深色斜纹更深更清楚，第一背鳍的第三根棘拉得很长；多在北卡以北。两种常一起上钩，规定一般相同。
+  - name: 海湾王鱼（Gulf Kingfish）
+    scientific: Menticirrhus littoralis
+    note: 通体银白、几乎没有斜纹，喜欢碎浪最猛的冲浪区；北卡以南和墨西哥湾常见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/460459767/medium.jpg
+      credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/460459767
+  - name: 大西洋黄鱼（Atlantic Croaker）
+    species: atlantic-croaker
+    note: 下巴有一排多根细小颏须（不是一根），体侧有许多斜向的小斑点条纹，个头更高。
+habitat: 从切萨皮克湾（偶尔到科德角）沿美东南到佛罗里达，再沿墨西哥湾，往南到阿根廷。沙底和泥沙底：海滩碎浪区的浅槽（trough）、码头和桥墩下、湾口和海湾里较深的沙底；冬季退到较深的近岸水域。
+distribution:
+  va: [ hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: 底钓：两钩"sea mullet 钓组"（高低钩）配小号圆钩或细长钩，挂沙蚕（bloodworm）、虾肉、沙蟹或人工鱼饵条（Fishbites 一类），抛到碎浪区的浅槽或码头下，绷紧线等待；咬口是一连串轻敲。
+  gear: 海滩用 8–10 英尺冲浪竿配 2–4 盎司金字塔铅坠，码头用 7 英尺中轻型竿；钩子 4 号到 1 号，小一点上鱼率高。
+  best_time: 美东南春季（4–5 月）和秋季（9–11 月）最好，夏季也有；涨潮前后、海滩浅槽水深合适的时候。
+  tips: 找海滩上的深槽和沙洲缺口；多准备沙蚕和虾。各州规定多为无限额或宽松限额，但个别州有尺寸限制，先查本州。
+eating:
+  taste: 肉白、细嫩、带甜味，刺少。
+  prep: 刮鳞去头去内脏后整条炸，或去皮取鱼柳；新鲜的清蒸也好。
+  recipes: [ 整条香炸王鱼, 清蒸小鱼, 椒盐鱼, 炸鱼配薯条 ]
+safety:
+  level: low
+  notes:
+    - 背鳍棘和鳃盖边缘较硬，抓鱼时注意扎手。
+regulations:
+  va:
+    status: open
+    status_note: VMRC 规定表把几种 kingfish（当地叫 roundhead、whiting、sea mullet）合称"Kingfish (Roundhead)"，只列了钓鱼比赛的奖励标准，没有尺寸和限额。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限尺寸。
+    bag_limit: 不限数量。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Kingfish (Roundhead)）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 北卡把三种王鱼（南方、北方、海湾王鱼）统称 sea mullet。目前没有休闲尺寸和限额；规则（15A NCAC 03M .0518）授权 DMF 随时用公告设定，海洋渔业委员会 2026 年 11 月已开始制定王鱼管理计划修正案 1，以后可能出现限额。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 目前不限尺寸。
+    bag_limit: 目前不限数量。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（未列王鱼）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则 15A NCAC 03M .0518（Kingfishes）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: NCDEQ 新闻稿：海洋渔业委员会 2026 年 11 月季度会议（王鱼管理计划修正案 1 目标）
+        url: https://www.deq.nc.gov/news/press-releases/2026/11/20/marine-fisheries-commission-takes-action-quarterly-meeting
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 没有尺寸限制。
+    bag_limit: 大西洋黄鱼（croaker）、spot 和 whiting（王鱼类）三类合计每人每日 50 条（只算钩钓）。
+    other:
+      - 南卡说的 whiting 指王鱼属（kingfish，Menticirrhus）的几种，包括南方王鱼和北方王鱼。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 佐治亚没有尺寸限制（CRD 鱼类限额表里没有列 whiting / kingfish）。
+    bag_limit: 佐治亚没有数量限制；不过所有休闲渔获都不准卖。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: FWC 没有单独规定王鱼类（佛州俗称 whiting；FWC 把墨西哥湾王鱼 gulf kingfish / whiting 列为"未单列物种"的例子），按未单列物种的默认限额管理，全年开放。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 无。
+    bag_limit: 默认限额：每人每日 2 条或 100 磅，取多者（小鱼按 100 磅算）。超过默认限额就算商业数量，要商业执照。
+    methods: 钓竿/手线、鱼枪、鱼叉（gig）、拖网（haul seine）和手抛网（部分地点有工具限制）；禁止用化学品、炸药、电、鱼笼等。
+    sources:
+      - title: FWC Unregulated Species（未单列物种默认限额）
+        url: https://myfwc.com/fishing/saltwater/recreational/unregulated/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/460458795/medium.jpg
+  credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/460458795

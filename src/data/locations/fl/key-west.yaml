@@ -1,0 +1,118 @@
+state: fl
+region: keys
+zone: keys
+name_zh: Key West（Garrison Bight 历史包船码头）
+name_en: Key West – Historic Charter Boat Row (Garrison Bight)
+kind: harbor
+activities:
+  - boat
+  - dive
+coords:
+  lat: 24.56009
+  lng: -81.78433
+summary: 美国本土最南端的岛城。Garrison Bight 城市码头沿 N Roosevelt Blvd 的"历史包船码头"（Historic Charter Boat Row）一字排开都是出租船：派对船 Gulfstream 从 1947 年起每天出海，到 3–10 英里外的礁线钓黄尾笛鲷、mutton、灰笛鲷和石斑；私人包船跑湾流拖钓鬼头刀、wahoo，浅滩向导钓北梭鱼、permit、大海鲢（都只许钓放）。
+species:
+  - id: yellowtail-snapper
+    activities:
+      - boat
+    note: 派对船主要目标，礁线外下锚撒饵（chum）钓。≥12 英寸 TL，计入笛鲷合计每人 10 条。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 州水域 ≥10 英寸 TL、每人 5 条（联邦水域 ≥12 英寸、10 条）。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 礁岛群石斑按大西洋规定：≥20 英寸 TL，石斑合计每人 3 条，1/1–4/30 禁留；gag 只在 5/1–8/1 开放，出租船船长、船员不能留 gag 和黑石斑。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 冬季。Monroe 县 ≥24 英寸 FL、每人 3 条。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 沉船和深礁。Key West 以南按大西洋规定：≥28 英寸 FL、每人 1 条，4 月禁留。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: Key West 以南按大西洋规定：≥12 英寸 FL、每人 10 条。
+  - id: dorado
+    activities:
+      - boat
+    note: 包船去湾流拖钓，春夏最多。大西洋州水域 ≥20 英寸 FL、每人 5 条；出租船船长、船员不能留。
+  - id: wahoo
+    activities:
+      - boat
+    note: 秋冬深水拖钓。每人每日 2 条。
+  - id: tarpon
+    activities:
+      - boat
+    note: 春季（3–6 月）港湾、水道里大海鲢最多，一般找向导。只许钓放，超过 40 英寸必须留在水里。
+  - id: bonefish
+    activities:
+      - boat
+    note: 周边浅滩向导撑篙看鱼。佛州只许钓放。
+  - id: hogfish
+    activities:
+      - dive
+    note: 礁岛群按大西洋规定：≥16 英寸 FL、每人 1 条，只在 5/1–10/31 开放。Key West 在 Long Key 以南，SPA、Western Sambo 保护区、公共游泳海滩和钓鱼桥 100 码以外可以用鱼枪。
+  - id: caribbean-spiny-lobster
+    activities:
+      - dive
+    note: 常规季 8/6–3/31，每人每日 6 只，头胸甲 >3 英寸（水里量），只能徒手或用抄网、bully net，不能用鱼枪或任何会刺穿的工具；运动季（2027 年 7/28–29）Monroe 县每人 6 只、禁止夜潜。SPA 和 Dry Tortugas 国家公园内任何时候都禁抓。
+best_time: 礁石底钓全年都行，冬季（12–3 月）王鲭、黄尾笛鲷多；春季（3–6 月）大海鲢；春夏鬼头刀；龙虾常规季 8/6 开始。冬季北风强时外海浪大。
+access: Historic Charter Boat Row 在 N Roosevelt Blvd（US 1 进入 Key West 后的主路）旁的 Garrison Bight 城市码头。Gulfstream 在 8 号泊位（Slip 8）的灰色小屋签到，船后有免费停车。
+mpa:
+  status: nearby
+  note: 码头不在禁捕区，但周边礁线属 FKNMS：Sand Key、Eastern Dry Rocks、Rock Key 等是 SPA，禁止钓鱼和采集（Sand Key SPA 只许拖钓后放生）；Boca Chica 外的 Western Sambo 保护区全年禁钓禁采。Key West 西南约 10 海里的 Western Dry Rocks 每年 4/1–7/31 禁止钓鱼（保护 permit、mutton、灰笛鲷、黄尾笛鲷产卵群），船只能收好钓具直接通过。FKNMS 全区潜水、浮潜必须挂潜水旗。
+  url: https://myfwc.com/fishing/saltwater/recreational/wdr/
+hazards:
+  - 冬季北风强时外海浪大，派对船可能取消；出发前打电话或发短信确认。
+  - 礁岛群日照强，防晒、补水要做足。
+  - 浮潜、潜水要挂潜水旗；船在开阔水域要离潜水旗 300 英尺以上。
+tips:
+  - 坐派对船不用另办执照（船家已含）；自己开船钓礁鱼要登记 State Reef Fish Angler 并带 descending device。
+  - permit 在 Cape Florida 以南属特别管理区：≥22 英寸 FL、每人 1 条、每船 2 条，4/1–7/31 禁留，州水域只能钩钓；Western Dry Rocks 同期禁钓。
+  - Dry Tortugas 国家公园（Key West 以西约 70 英里）任何时候禁止抓龙虾，另有国家公园自己的钓鱼规定，去之前看 NPS 官网。
+operators:
+  - name: Gulfstream Fishing（Gulfstream Party Boat）
+    url: https://gulfstreamkeywest.com/
+    booking_url: https://fareharbor.com/embeds/book/gulfstreamkeywest/items/34004/?full-items=yes&flow=2045
+    phone: "(305) 296-8494"
+    landing: Historic Charter Boat Row，N Roosevelt Blvd，Garrison Bight（8 号泊位灰色小屋签到）
+    trips:
+      - type: full-day
+        name: 10 AM Reef Fishing Trip
+        depart: "10:00"
+        duration: 约 6 小时（10:00–16:00，9:30 签到）
+        targets:
+          - yellowtail-snapper
+          - mangrove-snapper
+          - red-grouper
+          - king-mackerel
+        season: 全年每天
+        note: 去离岸约 3–10 英里的礁线；含饵和钓鱼执照，竿子另租。共享航次最多 35 人（含小孩和不钓鱼的乘客），比船的核定载客量少，钓位宽松。渔获还有 mutton snapper 等，石斑按季节。FareHarbor 上 2026-12-20 起可订；圣诞假期另有傍晚 17:00–22:00 的礁石夜钓班。
+    note: 不写价格。另有私人包船（可选 8、9 或 10 点出发，含竿、钓具、饵和执照）。
+sources:
+  - title: Gulfstream Fishing Key West 首页（时刻、签到地点、人数、目标鱼）
+    url: https://gulfstreamkeywest.com/
+  - title: FWC Western Dry Rocks（4/1–7/31 禁钓）
+    url: https://myfwc.com/fishing/saltwater/recreational/wdr/
+  - title: FKNMS 法规摘要（SPA、保护区、潜水旗）
+    url: https://floridakeys.noaa.gov/regs/
+  - title: FKNMS Sanctuary Preservation Areas 列表
+    url: https://floridakeys.noaa.gov/zones/spas/
+  - title: FWC Spiny Lobster（Dry Tortugas 国家公园禁抓）
+    url: https://myfwc.com/fishing/saltwater/recreational/lobster/
+  - title: FWC Permit, Florida Pompano and African Pompano（特别管理区）
+    url: https://myfwc.com/fishing/saltwater/recreational/permit/
+  - title: FWC Spearing（禁止鱼枪的区域）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC Snappers
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Hogfish
+    url: https://myfwc.com/fishing/saltwater/recreational/hogfish/
+verified: 2026-12-19
+tide_station: { id: "8724557", name: "Key West, south side, White Street Pier", distance_km: 1.7 }

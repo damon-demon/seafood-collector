@@ -12,14 +12,9 @@ identification: |
   身体极修长、近圆柱形，吻部长而尖，像一支"鱼雷"；嘴里满是扁平的三角形利齿。背部深铁蓝色，体侧银蓝，有 20–30 条深蓝色的垂直横带（离水后会慢慢褪色）。
   第一背鳍很长、低平，起点在胸鳍基部附近；第二背鳍和臀鳍后各有一排小离鳍（finlet），尾鳍新月形。和鲅鱼不同，上颌骨完全被眶前骨盖住（张嘴时看不到上颌骨后端）。常见 15–40 磅，最大可超过 150 磅。
 lookalikes:
-  - name: 大西洋大鲅（King Mackerel）
-    scientific: Scomberomorus cavalla
+  - name: 王鲭（King Mackerel）
     note: 大西洋西部和墨西哥湾常见，体侧没有明显的蓝色横带（成鱼银灰），侧线在第二背鳍下方急剧向下弯；吻部较短。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/253653518/medium.jpeg
-      credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/253653518
+    species: king-mackerel
   - name: 大鲅（Narrow-barred Spanish Mackerel）
     scientific: Scomberomorus commerson
     note: 印度–西太平洋的大鲅，体侧是细窄的波浪状横纹，第一背鳍较短，吻部较短；夏威夷不常见。
@@ -39,6 +34,12 @@ lookalikes:
 habitat: 全球热带、亚热带外海表层，喜欢暖水；常在大陆架边缘、海底陡坡、海山、岛屿外礁坡和人工浮台（FAD）、漂浮物附近单独或成小群活动，追食飞鱼、鲹鱼、鱿鱼。
 distribution:
   hi: [ oahu, maui-nui, hawaii-island, kauai ]
+  md: [ coastal ]
+  va: [ virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, panhandle ]
 how_to:
   methods: |
     拖钓为主：沿大陆架外缘、陡坡、海山和浮台附近高速拖钓（常见 8–15 节，有的船家用更高速），拖金属头拖饵、潜水板（diving plug）或带铅头的软饵；也会用整条饵鱼慢拖。
@@ -79,6 +80,77 @@ regulations:
         url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
       - title: DAR 茂宜郡管理区（Molokini Shoal MLCD）
         url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放；夏秋 Ocean City 外海峡谷。马里兰的限额只适用于联邦水域。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。 出租船在联邦水域钓 wahoo 要有联邦 Dolphin/Wahoo charter/headboat 许可，由船方负责。
+    min_size: 不限尺寸（联邦水域）。
+    bag_limit: 每人每日 2 条（联邦水域）。
+    sources:
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 由南大西洋渔业委员会（SAFMC）的联邦规定管理，弗吉尼亚规定表直接引用 SAFMC。
+    license: 弗吉尼亚海水钓鱼执照（或坐持证出租船）。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 2 条。
+    other:
+      - 上岸时头和鳍要完整。
+    sources:
+      - title: SAFMC Wahoo（联邦休闲规定）
+        url: https://safmc.net/species/wahoo/
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Wahoo 由 SAFMC 管理）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（出租船一般有 blanket 执照）。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 2 条。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: SAFMC：Wahoo
+        url: https://safmc.net/species/wahoo/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 没有尺寸限制。
+    bag_limit: 每人每日 2 条。
+    other:
+      - 出租船在联邦水域钓要有联邦 Dolphin Wahoo 许可；休闲渔获不准卖。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: SAFMC：刺鲅联邦规定
+        url: https://safmc.net/species/wahoo/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 没有尺寸限制。
+    bag_limit: 州水域没有限额；联邦水域每人每日 2 条。
+    other:
+      - CRD 州水域限额表里没有列这种鱼；离岸 3 海里以外按 SAFMC 联邦规定，这种鱼主要在联邦水域钓到。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：刺鲅联邦规定
+        url: https://safmc.net/species/wahoo/
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；墨西哥湾和大西洋州水域规定相同。联邦水域规定见 SAFMC / 墨西哥湾理事会。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。
+    min_size: 无。
+    bag_limit: 每人每日 2 条。
+    sources:
+      - title: FWC Wahoo
+        url: https://myfwc.com/fishing/saltwater/recreational/wahoo/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/206402044/medium.jpeg

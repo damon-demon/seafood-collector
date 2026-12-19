@@ -43,6 +43,7 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
 how_to:
   methods: |
     抛网（cast net）：看到水面翻花或黑色鱼群就在上风处撒网，这是岸边和小船上最常用的方法；各州对抛网大小有限制。
@@ -134,6 +135,21 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
       - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 切萨皮克湾全年开放，不限尺寸、不限量；大西洋一侧法规表没有单列，按一般规定。主要抓来做饵，当地叫 bunker。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 不限尺寸。
+    bag_limit: 不限量。
+    methods: 手抛网半径不超过 10 英尺；seine 宽不超过 50 英尺、高不超过 5 英尺、网目不超过 ¼ 英寸，只能抓小鱼饵。在切萨皮克湾用活鱼做饵时，不到 4 英寸的可以用 J 钩，超过的要用不偏圆钩。
+    other:
+      - 休闲渔获不能卖。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰潮汐水域钓具规定（手抛网、seine、活饵）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/14670459/medium.jpg

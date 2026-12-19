@@ -1,0 +1,58 @@
+state: nc
+region: brunswick
+zone: south-of-bogue
+name_zh: Ocean Isle Beach Pier
+name_en: Ocean Isle Beach Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 33.8861, lng: -78.4357 }
+summary: Ocean Isle Beach 的地标木码头，近 1,000 英尺长，全年每天开放；买码头钓鱼票就在码头执照下钓鱼，不用自己办执照，另有 king 钓专用票。冬季也有人钓斑点海鳟、sea mullet，夏秋王鲭、西班牙鲅、佛州鲳鲹。
+species:
+  - id: king-mackerel
+    activities: [ shore ]
+    note: 码头卖专门的 king 钓票（每票 3 根竿）；≥24 英寸叉长、3 条。
+  - id: spanish-mackerel
+    activities: [ shore ]
+  - id: bluefish
+    activities: [ shore ]
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏秋用沙蟹。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 当地叫 whiting 或 sea mullet。
+  - id: spot
+    activities: [ shore ]
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: red-drum
+    activities: [ shore ]
+    note: 只留 18–27 英寸 1 条。
+  - id: black-drum
+    activities: [ shore ]
+  - id: sheepshead
+    activities: [ shore ]
+    note: 码头桩边。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋冬。
+  - id: cobia
+    activities: [ shore ]
+    note: 5–6 月偶有；5/1–12/31。
+best_time: 4–6 月和 9–11 月最好；夏季 king 钓和西班牙鲅；冬季温和日子 sea mullet 和斑点海鳟。
+access: 1 W First Street, Ocean Isle Beach（NC 904 过桥上岛后直走到海边）。码头每天 7:00–22:00 开放，有免费停车；钓鱼票按竿按日、周或季卖，可租竿。码头上有烧烤店、冰淇淋店。电话 910-579-2030。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 老木码头，雨后湿滑；夏季游客多。
+tips:
+  - 码头钓鱼票已含执照（"fish under the pier's license"），不用自己办 CRFL。
+  - 留下的红鼓、斑点海鳟要当天上报。
+sources:
+  - title: Ocean Isle Beach Pier 官网（开放时间、钓鱼票、执照）
+    url: https://oibpier.com/
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8659665", name: "Bowen Point, Shallotte Inlet", distance_km: 6.6 }

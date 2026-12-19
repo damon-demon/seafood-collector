@@ -1,0 +1,88 @@
+state: md
+region: middle-bay
+zone: chesapeake
+waters: [ bay-mainstem ]
+name_zh: Chesapeake Beach（出海港口）
+name_en: Chesapeake Beach, Fishing Creek
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 38.6918
+  lng: -76.5343
+summary: Calvert 县西岸的小镇，港口在 Fishing Creek 河口，出港就是中湾湾体。这里和北边的 Deale 是华盛顿一带去切萨皮克湾坐 charter 船最近的港口。夏秋钓条纹鲈、蓝鱼、spot、croaker 和西班牙鲭，5–6 月去 Bay Bridge 和 Stone Rock 一带钓大黑鼓。
+species:
+  - id: striped-bass
+    activities: [ boat ]
+    note: 湾体 5 月开放，6/1–7/31、9/1–12/5 留 19–24 英寸 1 条，8 月全面禁钓。打窝和活饵钓都必须用不偏圆钩。
+  - id: bluefish
+    activities: [ boat ]
+    note: 夏秋拖钓或追鸟群；出租船上每人每日 7 条。
+  - id: black-drum
+    activities: [ boat ]
+    note: 5 月下旬到 6 月初；≥16 英寸、每人 1 条（每船最多 6 条）。
+  - id: spot
+    activities: [ boat ]
+    note: 夏秋底钓，也做条纹鲈活饵。
+  - id: atlantic-croaker
+    activities: [ boat ]
+    note: 夏季底钓；≥9 英寸、25 条。
+  - id: spanish-mackerel
+    activities: [ boat ]
+    note: 8–9 月拖小亮片；≥14 英寸、15 条，在湾内必须带头带鳍上岸。
+  - id: weakfish
+    activities: [ boat ]
+    note: 偶尔有（当地叫 sea trout / gray trout）；≥13 英寸、每人 1 条。
+best_time: 5 月下旬到 7 月和 9–11 月；8 月湾内禁钓条纹鲈，船家改钓 spot、croaker、蓝鱼。
+access: 从华盛顿走 MD-4 往南接 MD-260 往东到底，就是 Chesapeake Beach，约 50 分钟车程。到 MD-261 路口右转，再右转进 Harbor Road，charter 船停在港内各码头。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 湾面午后常起南风浪，小船注意天气预报。
+tips:
+  - 坐持照 charter 船不用自己的执照，船方提供钓具、饵、冰和执照。
+  - 条纹鲈季节每年由 DNR 调整，订 2027 年的船前先看 DNR 公告。
+operators:
+  - name: Mary Lou Too Charters
+    url: http://www.maryloutoocharters.com/
+    phone: 443-865-7937
+    landing: Chesapeake Beach，Harbor Road（Abner's Crab House 后面）
+    boats:
+      - Mary Lou Too（46 英尺）
+    trips:
+      - type: half-day
+        name: Half Day Charter
+        duration: 约 6 小时
+        targets:
+          - striped-bass
+          - bluefish
+          - spot
+          - atlantic-croaker
+      - type: full-day
+        name: All Day Charter
+        depart: "06:00"
+        duration: 约 8 小时
+        targets:
+          - striped-bass
+          - bluefish
+          - black-drum
+          - spanish-mackerel
+      - type: specialty
+        name: Bottom Fishing Special
+        duration: 约 5 小时
+        targets:
+          - spot
+          - atlantic-croaker
+    note: 船长 Dave 和 Rich Mogel，1977 年起在中湾做 charter。最多载 19 人，含执照、钓具、饵和冰。
+sources:
+  - title: Mary Lou Too Charters 官网（首页 © 2004–2026）
+    url: http://www.maryloutoocharters.com/
+  - title: Mary Lou Too Charters：航次说明
+    url: http://www.maryloutoocharters.com/info.htm
+  - title: Mary Lou Too Charters：路线（Chesapeake Beach Harbor Road）
+    url: http://www.maryloutoocharters.com/directions.htm
+  - title: 马里兰 2026 条纹鲈规定
+    url: https://www.eregulations.com/maryland/fishing/striped-bass
+verified: 2026-12-19
+tide_station: { id: "8576363", name: Chesapeake Beach, distance_km: 0.9 }

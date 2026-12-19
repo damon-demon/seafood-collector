@@ -1,0 +1,153 @@
+state: va
+region: virginia-beach
+zone: coastal
+name_zh: Rudee Inlet（Virginia Beach 出海船队）
+name_en: Rudee Inlet & Virginia Beach Fishing Center
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 36.8298
+  lng: -75.9703
+summary: Virginia Beach 海滨南端的小入海口，弗吉尼亚最大的派对船（head boat）和包船队都从这里的 Virginia Beach Fishing Center 码头出发。春秋近海沉船钓黑鲷、黑鲈、灰鳞鲀，夏季半日船钓黄花、斑点鱼、kingfish，5–11 月有 17 小时深投航次钓金、蓝线方头鱼，外海包船钓金枪鱼、鬼头刀；12 月到 2 月还有观鲸船。
+species:
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 派对船的主角。≥13 英寸、每日 15 条；2026 年季节开到 12/31，2027 年 4/1 开；2 月特别季节要 VMRC 许可（船家办）。
+  - id: tautog
+    activities:
+      - boat
+    note: 4–5 月和秋季的 6 小时航次在近海沉船钓；≥16 英寸、每日 4 条，5/16–6/30 关闭。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 秋季和黑鲈一起上来；VMRC 没有单列限额。
+  - id: tilefish
+    activities:
+      - boat
+    note: 17 小时深投航次（300–800 英尺）；金方头鱼每人 8 条全年，蓝线方头鱼 5/15–11/15，出租船每人 5–7 条（看船是否经海岸警卫队检验）。
+  - id: bluefish
+    activities:
+      - boat
+    note: 春秋常混在航次里；不限尺寸、每日 5 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 夏季全日船和秋季航次都有；6–12 月 ≥17.5 英寸、每日 4 条。
+  - id: atlantic-croaker
+    activities:
+      - boat
+    note: 5–9 月半日船和夜钓；每日 50 条、不限尺寸。
+  - id: spot
+    activities:
+      - boat
+    note: 夏秋半日船；每日 50 条、不限尺寸。
+  - id: northern-kingfish
+    activities:
+      - boat
+    note: 当地叫 roundhead 或 whiting，夏季半日船常见；不限尺寸和数量。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 外海包船（离岸 60 英里以上）；≥27 英寸弯叉长、每人每日 3 条。
+  - id: dorado
+    activities:
+      - boat
+    note: 夏季外海包船；联邦每人每日 10 条、每船 54 条，弗吉尼亚外海没有最小尺寸。
+best_time: 派对船 4–12 月几乎每天出（2 月看黑鲈特别季节）；夏季半日船和夜钓 6–8 月；黑鲈和黑鲷最好是 10–11 月；深投 5–10 月；外海金枪鱼、鬼头刀 6–10 月。
+access: 从 I-264 东行到 Virginia Beach 海滨，沿 Pacific Ave 往南过 Rudee Inlet 桥前右转到 Winston Salem Ave，Virginia Beach Fishing Center 在入海口北岸。码头停车场收费（按日计，不含在船票里）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - Rudee Inlet 口窄、浅滩会移位，东北风和大涌浪时进出口浪很大；小船出入看潮看风。
+  - 外海航次离岸远、回港晚，晕船的人上船前吃药。
+tips:
+  - 坐持证派对船或包船，执照由船方覆盖，也不用做 FIP 登记。
+  - 冬季（12–2 月）Rudee Tours 的观鲸船可以看座头鲸、长须鲸。
+operators:
+  - name: Rudee Tours
+    url: https://www.rudeetours.com/
+    booking_url: https://www.rudeetours.com/fishing-trips/
+    phone: (757) 425-3400
+    landing: 从 Virginia Beach Fishing Center 出发（办公地址 200 Winston Salem Avenue, Virginia Beach, VA 23451）
+    trips:
+      - type: half-day
+        name: Half-Day Fishing
+        targets:
+          - atlantic-croaker
+          - spot
+          - northern-kingfish
+        season: 5–9 月
+        note: 近岸底钓，偶尔有小鲨鱼。
+      - type: twilight
+        name: Night Fishing
+        targets:
+          - atlantic-croaker
+          - spot
+          - northern-kingfish
+        season: 6–8 月
+      - type: three-quarter
+        name: 3/4 Day Fishing
+        duration: 约 6 小时
+        targets:
+          - tautog
+          - black-sea-bass
+          - gray-triggerfish
+        season: 4–5 月钓黑鲷，9–10 月钓黑鲈、灰鳞鲀
+        note: 水深 60–80 英尺，离岸 12–20 英里。
+      - type: full-day
+        name: Full-Day Fishing
+        duration: 约 9 小时
+        targets:
+          - black-sea-bass
+          - gray-triggerfish
+          - bluefish
+          - summer-flounder
+        season: 5 月、9–11 月（夏季也有，主钓比目鱼和黑鲈）
+        note: 水深 70–120 英尺，离岸约 30 英里。
+      - type: specialty
+        name: 12-Hour Sea Bass
+        duration: 约 12 小时
+        targets:
+          - black-sea-bass
+          - bluefish
+          - gray-triggerfish
+        season: 12 月；2 月看 VMRC 是否开特别季节
+        note: 水深 90–200 英尺，离岸 40–60 英里。
+      - type: specialty
+        name: 17-Hour Deep Drop
+        duration: 约 17 小时
+        targets:
+          - tilefish
+          - black-sea-bass
+        season: 5–11 月
+        note: 水深 300–800 英尺、离岸最远 70 英里，钓蓝线、金方头鱼、blackbelly rosefish 和石斑（石斑每人 1 条）。
+    note: Virginia Beach 规模最大的派对船队，竿、饵和钓具都提供；另有观海豚、观鲸和快艇航次。不写价格。
+  - name: Virginia Beach Fishing Center（包船队）
+    url: https://www.virginiafishing.com/
+    booking_url: https://www.virginiafishing.com/book-a-charter/
+    phone: 757-491-8000
+    landing: Rudee Inlet 入海口附近的 Virginia Beach Fishing Center
+    trips:
+      - type: full-day
+        name: All Day Offshore
+        duration: 约 12 小时
+        targets:
+          - yellowfin-tuna
+          - dorado
+        season: 夏秋（各船档期向码头查询）
+        note: 官网只写"全日外海包船"，没列鱼种；Virginia Beach 外海包船主要钓金枪鱼、鬼头刀和旗鱼，出发前跟船长确认目标。
+    note: 码头全年营业，包船队一般每船最多 6 人（有一条船可载 15 人）；近海包船 4–8 小时，目标鱼看季节。不写价格。
+sources:
+  - title: Rudee Tours 钓鱼航次（12 小时黑鲈、全日、3/4 日、17 小时深投）
+    url: https://www.rudeetours.com/fishing-trips/
+  - title: Rudee Tours What's Biting When（各月航次和鱼种）
+    url: https://www.rudeetours.com/fishing-trips/whats-biting-when/
+  - title: Virginia Beach Fishing Center 包船说明
+    url: https://www.virginiafishing.com/book-a-charter/
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8639208", name: Rudee Inlet entrance, distance_km: 0.3 }

@@ -1,0 +1,53 @@
+state: nc
+region: cape-fear
+zone: south-of-bogue
+name_zh: Fort Fisher 州立休闲区（四驱车海滩冲浪钓）
+name_en: Fort Fisher State Recreation Area, Kure Beach
+kind: beach
+activities: [ shore ]
+coords: { lat: 33.9438, lng: -77.9307 }
+summary: Wilmington 以南 18 英里、Pleasure Island 南端的州立休闲区，是北卡州立公园里唯一允许开四驱车上海滩的地方，几英里长的海滩专门吸引冲浪钓的人：秋季红鼓、sea mullet、蓝鱼，夏季佛州鲳鲹、西班牙鲅。公园内步道通到看得见 Zeke's Island 和 Cape Fear 河的观景台。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季最多；只留 18–27 英寸 1 条。
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: sea mullet（这一带也叫 whiting），春秋浅槽里。
+  - id: bluefish
+    activities: [ shore ]
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏秋碎浪区用沙蟹。
+  - id: spanish-mackerel
+    activities: [ shore ]
+  - id: black-drum
+    activities: [ shore ]
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋冬南端 inlet 和湾边。
+  - id: spot
+    activities: [ shore ]
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: striped-mullet
+    activities: [ shore ]
+    note: 抛网抓鲻鱼当饵要 CRFL；每人每日 100 条。
+best_time: 9–11 月最好（红鼓、sea mullet、蓝鱼）；4–6 月蓝鱼和 sea mullet，夏季鲳鲹和西班牙鲅。
+access: 1000 Loggerhead Road, Kure Beach（US 421 南端），GPS 33.9534, -77.9290。白天进园免费，开车上四驱车海滩要按车付费，有单独的开放时间（看公园网站"Four-Wheel-Drive Beach"）；公园大门按季节时间关闭上锁（如 1–2 月 8:00–18:00）。没有露营。
+mpa:
+  status: nearby
+  note: 南边的 Zeke's Island 一带属北卡海岸保护区（Coastal Reserve）；海龟在夏季上海滩产卵，产卵巢区有围栏，开车和钓鱼都要避开。
+hazards:
+  - 四驱车只能在允许的海滩段行驶，涨潮时可行驶的沙滩很窄。
+  - 南端 inlet 一带水流急，不要游泳。
+tips:
+  - 公园附近还有北卡水族馆 Fort Fisher 馆和渡轮码头（去 Southport），适合带家人一天玩。
+  - 留下的红鼓、斑点海鳟要当天上报。
+sources:
+  - title: NC State Parks：Fort Fisher State Recreation Area（四驱车海滩、开放时间、费用）
+    url: https://www.ncparks.gov/state-parks/fort-fisher-state-recreation-area
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8658741", name: Zekes Island, distance_km: 2.1 }

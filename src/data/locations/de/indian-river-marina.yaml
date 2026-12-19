@@ -1,0 +1,113 @@
+state: de
+region: ocean-inland-bays
+zone: atlantic-inland-bays
+name_zh: Indian River Marina（出海港口）
+name_en: Indian River Marina, Delaware Seashore State Park
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 38.6128
+  lng: -75.0730
+summary: Indian River Inlet 北岸、DE-1 大桥西侧的州立公园码头（Delaware State Parks 经营），出口就是大西洋，是特拉华南部包船集中的港口：近岸沉船、鱼礁钓黑鲈、fluke、tautog，近岸鲨鱼钓放和黑鼓，夏秋 50–60 英里外的峡谷钓金枪鱼和 tilefish。
+species:
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 5/1–12/31，≥12.5 英寸、每日 15 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 6/1–12/31 ≥17.5 英寸、4 条；离入海口 5–25 英里的鱼礁和沉船。
+  - id: tautog
+    activities:
+      - boat
+    note: 秋冬沉船；≥16 英寸、4 条，5/16–6/30 关闭。
+  - id: bluefish
+    activities:
+      - boat
+    note: 出租船上每人每日 7 条。
+  - id: black-drum
+    activities:
+      - boat
+    note: 春夏近岸和湾口；≥16 英寸、3 条。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋峡谷；≥27 英寸弯叉长、每人每日 3 条。
+  - id: tilefish
+    activities:
+      - boat
+    note: 外海深水；blueline 6 人包船每人 5 条，golden 8 条。
+best_time: 5–11 月；金枪鱼 6–10 月。
+access: 从 Rehoboth、Dewey 沿 DE-1 往南，过大桥之前在入海口北岸转 Inlet Rd 进码头（属 Delaware Seashore 州立公园），码头有停车场和餐厅，收费和开放时间本站未能核实，以现场为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 出入 Indian River Inlet 时水流急，退潮遇东风浪大。
+tips:
+  - 6 人包船由船方执照覆盖乘客；自己开船要办执照（或 Boat Fishing License）和 FIN，钓金枪鱼还要 HMS Angling Permit。
+  - 近岸鲨鱼航次是钓了放；特拉华常见的 sandbar、sand tiger 都是禁捕鲨。
+operators:
+  - name: Capt. Ike II Charters
+    url: https://www.captikeiicharters.com/
+    landing: Indian River Marina
+    boats:
+      - Capt. Ike II
+    trips:
+      - type: half-day
+        name: In-Shore Trolling
+        duration: 约 4 小时
+        targets:
+          - bluefish
+      - type: full-day
+        name: Bottom / Wreck
+        depart: "06:00"
+        duration: 约 8 小时（6:00–14:00）
+        targets:
+          - black-sea-bass
+          - summer-flounder
+          - tautog
+      - type: full-day
+        name: Tuna, Chunking or Trolling
+        depart: "05:00"
+        duration: 约 12 小时（5:00–17:00）
+        targets:
+          - yellowfin-tuna
+    note: 6 人包船，提供饵和钓具。
+  - name: JaySea II Sportfishing
+    url: https://jaysea2fishing.com/
+    landing: Indian River Marina
+    boats:
+      - Jay Sea II
+    trips:
+      - type: specialty
+        name: Bay & Ocean Charter
+        duration: 4–10 小时
+        targets:
+          - summer-flounder
+          - black-sea-bass
+      - type: half-day
+        name: Inshore Shark & Drum
+        duration: 最多约 6 小时
+        targets:
+          - black-drum
+        note: 鲨鱼一律钓了放。
+      - type: overnight
+        name: Midshore & Offshore
+        duration: 14–20 小时
+        targets:
+          - yellowfin-tuna
+    note: 6 人包船，按季节换目标鱼。
+sources:
+  - title: Capt. Ike II Charters 官网（航次和目标鱼）
+    url: https://www.captikeiicharters.com/rates
+  - title: JaySea II Sportfishing 官网（Indian River Marina 包船）
+    url: https://jaysea2fishing.com/
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（#34 Indian River Marina）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（鲨鱼、HMS）
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8558690", name: Indian River Inlet (Coast Guard Station), distance_km: 0.4 }

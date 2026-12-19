@@ -1,0 +1,190 @@
+name_zh: 斑点海鳟
+name_en: Spotted Seatrout
+scientific: Cynoscion nebulosus
+aliases: [ 斑点犬牙石首鱼, 花海鳟, speckled trout, speck, specks, trout, spotted weakfish, gator trout（大个体） ]
+category: fish
+fish_group: drum
+edibility: 4
+edibility_note: 和黄花鱼同属石首鱼科，肉白、细嫩、带甜味；肉偏软、不耐放，钓上要马上放血冰镇，冷冻后容易散。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾河口、海湾里最受欢迎的岸钓/小船鱼，身上布满黑色圆点，秋冬在潮沟、码头和海草床成群咬饵，用浮标配活虾或软饵就能钓。
+identification: |
+  体形修长、略侧扁，背部深灰绿到蓝灰色，体侧银白；背部上半身、第二背鳍和尾鳍上散布许多清楚的圆形黑色斑点（不是细碎的斜纹），这是和同属近亲最明显的区别。
+  上颚前端有一两颗明显的大犬牙，口内橙色；下颌略突出，没有颏须。两个背鳍几乎分开，尾鳍后缘平截或微凹。常见 12–20 英寸（约 30–50 cm），超过 24 英寸、5 磅的大母鱼当地叫 gator trout，最大可到 30 多英寸。
+  鱼肉里偶尔能看到白色细线状的绦虫幼体（俗称 spaghetti worm），熟食对人无害，挑掉即可。
+lookalikes:
+  - name: 犬牙石首鱼（Weakfish / Gray Trout）
+    species: weakfish
+    note: 同属近亲，背上是许多细小斑点连成的斜向波浪纹，不是大圆斑；鳍偏黄。两种在北卡、弗吉尼亚常一起出现，各州尺寸和限额不同，要分清。
+  - name: 银海鳟（Silver Seatrout）
+    scientific: Cynoscion nothus
+    note: 体色银白、几乎没有斑点，个头小（多不到 12 英寸），多在较深的外海和海湾口。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/196124705/medium.jpg
+      credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/196124705
+  - name: 沙海鳟（Sand Seatrout）
+    scientific: Cynoscion arenarius
+    note: 墨西哥湾常见，体色浅黄褐、没有清楚的圆斑；和银海鳟一样个头小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/21986209/medium.jpeg
+      credit: (c) Ben, some rights reserved (CC BY-NC), uploaded by Ben
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/21986209
+habitat: |
+  从切萨皮克湾（偶尔到纽约）沿美东南海岸到佛罗里达，再沿墨西哥湾到墨西哥，主要在河口、海湾和潮汐溪流：海草床、牡蛎礁、盐沼边的潮沟、码头和桥墩、深一点的航道边。一生大多留在出生的河口附近，不做长距离洄游。
+  怕冷：冬天退到较深、较暖的潮沟和河道；寒潮时水温骤降会大量冻晕死亡（cold stun），有的州会因此临时关闭捕捞。夏季也会到近岸碎浪区和码头。
+distribution:
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    浮标钓（popping cork）：浮标下挂活虾、小鲻鱼或软胶虾，在海草床、牡蛎礁边、潮沟口漂；用力抽浮标发出"啵"声能引鱼。
+    假饵：1/8–3/8 盎司 jig 头配软胶鱼或软胶虾贴底慢抽，或用悬浮型硬饵（如 MirrOlure 一类）慢收；清晨和黄昏用水面系。
+    码头、桥墩夜钓：灯光下有小鱼小虾聚集，抛小 jig 或活虾。
+  gear: 6.5–7 英尺中轻型竿、8–12 磅线配 15–20 磅氟碳前导线；带抄网——嘴软，硬拖出水容易脱钩。
+  best_time: 春秋两季最好；美东南（北卡、南卡、佐治亚）秋末到初冬（约 10–12 月）是传统旺季，墨西哥湾全年都有。清晨、黄昏、夜里灯下，以及涨退潮水流明显的时候。
+  tips: 找水温：冷天去深一点、水暖的潮沟和河道，暖天去浅滩和海草床。小鱼很多时多换地方找大鱼。放生的鱼尽快放回，不要用干手长时间抓。
+eating:
+  taste: 肉白、细嫩、蒜瓣状，味道清甜，近似黄花鱼。
+  prep: 钓上马上放血、埋冰；当天或第二天吃最好。去鳞去内脏整条清蒸，或去皮切片；冷冻后肉容易变软变散。
+  recipes: [ 清蒸海鳟, 雪菜烧鱼, 椒盐鱼块, 香煎鱼片, 鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 上颚犬牙锋利，摘钩用钳子。
+    - 鱼肉里的白色细线状寄生虫（spaghetti worm）熟食无害，但不建议生吃野生海鳟。
+    - 冬季寒潮后看到大量冻晕的海鳟时，一些州（如北卡、南卡）会临时关闭捕捞，出发前查本州公告。
+regulations:
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 12 英寸（约 30 cm）全长。
+    bag_limit: 官方表写不限每日数量（No Daily Limit）。
+    other:
+      - 特拉华在斑点海鳟分布的北缘，数量少，多在内湾的海草床和潮沟。和犬牙石首鱼（weakfish，≥13 英寸、每日 1 条）很像，分不清时按犬牙石首鱼处理。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放；秋季在下湾东岸盐沼溪口和沿海湾最多。当地叫 speckled trout。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥14 英寸（约 36 cm）。
+    bag_limit: 每人每日 4 条。
+    other:
+      - 在切萨皮克湾不能拿斑点海鳟当饵。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 当地叫 speckled trout。截至 2026-12-19 开放；2026 年因冬季冻死事件，4/1–6/30 曾临时关闭休闲捕捞（这条规定只写了 2026 年，2027 年是否再关看 VMRC 公告）。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: ≥14 英寸（约 36 cm）全长；每天最多只能留 1 条 24 英寸（约 61 cm）以上的。
+    bag_limit: 每人每日 5 条（其中 24 英寸以上最多 1 条）。
+    other:
+      - 冬季强寒潮后浅水的斑点海鳟容易冻僵（cold stun），VMRC 可能临时调整季节。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Speckled Trout）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-280 Pertaining to Speckled Trout（2026 年 4/1–6/30 休闲关闭）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter280/
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 2026-07-01 起恢复开放（FF-31-2026）。2026 年 2 月寒潮冻晕后曾从 2/6 关闭到 6/30；北卡规则允许寒潮大量冻晕后由公告临时关闭，冬季出发前查最新公告。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 只能留 14–20 英寸全长（约 36–51 cm），另可留 1 条超过 26 英寸（约 66 cm）的；全长从吻端（嘴闭合）量到压拢的尾鳍末端。
+    bag_limit: 每人每日 3 条（含那 1 条 26 英寸以上的）。
+    other:
+      - 留下的斑点海鳟要当天上报（Mandatory Harvest Reporting：网上表单、手机 App 或纸卡）；2026-12-01 起不报会被警告，2027-12-01 起罚款。
+      - 有限额的鱼在船上或钓鱼时必须保留头和尾。
+      - 内陆水域按相邻沿海水域的尺寸和限额。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（2026-11-01 生效）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-31-2026（斑点海鳟恢复开放，2026-07-01 生效）
+        url: https://files.nc.gov/deq/documents/2026-06/FF-31-2026_SpottedSeatrout_open%20harvest_final.pdf?VersionId=NMhUql9Qv.m7VMGzGP_uDl4upGL7Thpe
+      - title: NCDMF 休闲渔获强制上报
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/science-and-statistics/mandatory-harvest-reporting
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 14 英寸（约 36 cm）。
+    bag_limit: 每人每日 10 条。
+    methods: 只能用竿钓或 gig；12/1–2/28 禁止用 gig。用 4/0 以上的钩和天然饵时必须用非不锈钢、不偏的圆钩。
+    other:
+      - 斑点海鳟是南卡 gamefish，不准卖，不准用网捕。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 一般规定（执照、钓法、gamefish）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 14 英寸（约 36 cm）。
+    bag_limit: 每人每日 15 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 按 FWC 斑点海鳟管理区管理（2026 年新规），规定适用于内陆、州水域和相邻联邦水域。狭长地带 2 月禁捕；印第安河潟湖区 11/1–12/31 禁捕；其余各区全年开放。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 全长 15–19 英寸；狭长地带、Big Bend、坦帕湾、萨拉索塔湾、夏洛特港、西南区（含礁岛群）、东南区可以在限额内留 1 条超过 19 英寸的（每船 1 条，岸钓每人 1 条）；印第安河潟湖区和东北区不能留超过 19 英寸的。
+    bag_limit: 每人每日：Big Bend 5 条；印第安河潟湖区 2 条；其余各区 3 条。出租船的船长和船员不能留。
+    seasons:
+      - zones:
+          - panhandle
+        open:
+          - from: 03-01
+            to: 01-31
+        note: 狭长地带每年 2 月禁捕。
+      - zones:
+          - indian-river-lagoon
+        open:
+          - from: 01-01
+            to: 10-31
+        note: 印第安河潟湖区每年 11/1–12/31 禁捕。
+      - zones:
+          - northeast
+          - southeast
+          - keys
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放。Biscayne 国家公园另有规定。
+    methods: 只能用钓竿/手线和手抛网；禁止多钩钓组配天然饵，禁止钩挂（snatching），禁止用鱼枪等刺穿方式。
+    other:
+      - 上岸前必须保持整条。
+    sources:
+      - title: FWC Spotted Seatrout（管理区与规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+      - title: FWC Spearing（禁止用鱼枪的物种）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/743848224/medium.jpg
+  credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/743848224

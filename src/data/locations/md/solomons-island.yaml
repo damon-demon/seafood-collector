@@ -1,0 +1,100 @@
+state: md
+region: lower-bay
+zone: chesapeake
+name_zh: Solomons Island（码头与出海港口）
+name_en: Solomons Island
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 38.3287
+  lng: -76.4688
+summary: Calvert 县南端、Patuxent 河口的船港小镇，是下湾 charter 船最集中的港口之一。出港往东几英里就是湾体，夏秋钓条纹鲈、蓝鱼、spot、croaker、西班牙鲭、cobia 和小红鼓。岸钓可以去 Thomas Johnson 大桥下的钓鱼码头，在 Patuxent 河里钓 spot、croaker 和白鲈。
+species:
+  - id: striped-bass
+    activities: [ shore, boat ]
+    note: Patuxent 河属于支流，岸钓 6/1–7/31、9/1–12/5 留 19–24 英寸 1 条。5 月船出湾体也可以留（5/16 起 Point Patience 以下的 Patuxent 下游也开），8 月全面禁钓。
+  - id: spot
+    activities: [ shore, boat ]
+    note: 7–10 月，码头和船上都很多；每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore, boat ]
+    note: 6–9 月；≥9 英寸、25 条。
+  - id: bluefish
+    activities: [ shore, boat ]
+    note: 夏秋拖钓或追鸟群；岸钓 5 条、出租船 7 条。
+  - id: spanish-mackerel
+    activities: [ boat ]
+    note: 7–9 月拖小亮片；≥14 英寸、15 条，在湾内必须带头带鳍上岸。
+  - id: cobia
+    activities: [ boat ]
+    note: 6/15–9/20 可留；≥43 英寸全长，每人 1 条（2 人以上每船 2 条）。
+  - id: red-drum
+    activities: [ boat ]
+    note: 夏秋小红鼓；18–26 英寸、3 条。
+  - id: summer-flounder
+    activities: [ shore, boat ]
+    note: 夏秋；6/1 起 ≥17½ 英寸、4 条。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 码头用手线、抄网。只留公蟹；在支流，捕蟹时间到日落。
+best_time: 5 月下旬到 11 月；8 月湾内禁钓条纹鲈。
+access: 走 MD-4 往南到 Calvert 县尽头就是 Solomons。钓鱼码头在 Thomas Johnson 大桥北侧桥头下，charter 船分散在岛上和 Back Creek 的各个码头，出发地点订船时跟船家确认。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - Patuxent 河口和大桥下航道船多、水流急。
+  - 夏季午后雷暴来得快。
+tips:
+  - 坐持照 charter 船不用自己的执照。
+  - 码头不是免执照区，16 岁以上要 Bay and Coastal 执照。
+operators:
+  - name: Strike Zone Charter Fishing
+    url: https://www.fishstrikezone.com/
+    landing: Solomons Island
+    trips:
+      - type: half-day
+        name: Half Day Charter（约 5 小时）
+        duration: 约 5 小时
+        targets:
+          - striped-bass
+          - bluefish
+          - spot
+          - atlantic-croaker
+      - type: full-day
+        name: Full Day Charter
+        targets:
+          - striped-bass
+          - bluefish
+          - spanish-mackerel
+    note: 船长 Wally Williams。42 英尺船，每趟最多 6 人，也有拼船（walk-on）名单。2026 年季节已结束，官网写 2027 年 6 月 1 日开始。
+  - name: Lucky Strike Fishing Charters
+    url: https://www.luckystrikefishingcharters.com/
+    phone: 410-474-9180
+    landing: Solomons
+    boats:
+      - Taurus
+    trips:
+      - type: specialty
+        name: Chesapeake Bay Charter
+        targets:
+          - striped-bass
+          - bluefish
+          - spot
+          - atlantic-croaker
+          - red-drum
+          - summer-flounder
+    note: 主要在 Solomons 一带的湾里钓。夏季和冬季有一段时间会移到弗吉尼亚 Virginia Beach 作业，订船前先确认船在哪里。
+sources:
+  - title: Strike Zone Charter Fishing 官网（Solomons，2027 年 6 月 1 日开始）
+    url: https://www.fishstrikezone.com/
+  - title: Lucky Strike Fishing Charters 官网（Solomons，船名 Taurus）
+    url: https://www.luckystrikefishingcharters.com/
+  - title: 马里兰 2026 条纹鲈规定（Patuxent 下游 5/16–31 开放范围）
+    url: https://www.eregulations.com/maryland/fishing/striped-bass
+  - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+verified: 2026-12-19
+tide_station: { id: "8577330", name: Solomons Island, distance_km: 2 }

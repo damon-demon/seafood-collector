@@ -1,0 +1,136 @@
+state: de
+region: lower-bay
+zone: delaware-river-bay
+name_zh: Lewes 运河码头（Fisherman's Wharf、Anglers Road）
+name_en: Lewes Canal Docks – Fisherman's Wharf & Anglers Road, Lewes
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 38.7781
+  lng: -75.1390
+summary: Lewes 镇 Lewes–Rehoboth 运河边、Savannah Rd 吊桥旁的出海码头，经 Roosevelt Inlet 几分钟就进特拉华湾。Fisherman's Wharf 的派对船（head boat）全年按人收费出海：湾里半日钓 croaker、fluke、蓝鱼，全日到湾口沉船和鱼礁钓黑鲈、tautog，春秋有长航次黑鲈，深夜出发的外海航次钓 tilefish；Anglers Road 一带还有 6 人包船。
+species:
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 5/1–12/31，≥12.5 英寸、每日 15 条（州和联邦水域一致）。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 6/1–12/31 ≥17.5 英寸、4 条；1–5 月 ≥16 英寸。
+  - id: tautog
+    activities:
+      - boat
+    note: 1/1–5/15、7/1–12/31；≥16 英寸、4 条。
+  - id: atlantic-croaker
+    activities:
+      - boat
+    note: 7–9 月湾里半日航次；≥8 英寸、50 条。
+  - id: bluefish
+    activities:
+      - boat
+    note: 出租船上每人每日 7 条。
+  - id: weakfish
+    activities:
+      - boat
+    note: ≥13 英寸、每日 1 条。
+  - id: scup
+    activities:
+      - boat
+    note: 沉船、鱼礁上和黑鲈一起；≥9 英寸、30 条。
+  - id: tilefish
+    activities:
+      - boat
+    note: 外海深水；blueline 派对船每人 7 条、6 人包船 5 条，golden 8 条。
+  - id: striped-bass
+    activities:
+      - boat
+    note: 秋冬；湾内 7/1–8/31 只留 20–24 英寸，其余 28–31 英寸，每日 1 条；3 海里外禁止。
+best_time: 派对船 4–12 月；夏季湾里半日航次最适合新手和家庭，春秋黑鲈长航次。
+access: 从 DE-1 转 Business Route 9（Savannah Rd）进 Lewes 市区，过运河吊桥后左转 Anglers Road。Fisherman's Wharf 在 107 Anglers Road；Katydid 停在 Anglers Road 的 Irish Eyes 餐厅前 A1 泊位。停车位紧张，夏季周末早到。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 特拉华湾口水流急，东北风时浪大，晕船的人先吃药。
+tips:
+  - 坐持证 head boat、charter boat 由船方执照覆盖，不用自己买执照或办 FIN。
+  - Fisherman's Wharf 可以自带竿，也可以在船上租竿。
+operators:
+  - name: Fisherman's Wharf Lewes
+    url: https://www.fishlewes.com/
+    booking_url: https://www.fishlewes.com/quick-booking-lewes-delaware-bay-fishing
+    phone: (302) 645-8862
+    landing: 107 Anglers Road, Lewes, DE 19958
+    boats:
+      - Thelma Dale IV
+      - Pappy's Lady
+      - Lewestown Lady
+      - The Great Getaway
+    trips:
+      - type: full-day
+        name: Full Day Fishing
+        duration: 约 8 小时
+        targets:
+          - black-sea-bass
+          - summer-flounder
+          - tautog
+        note: 特拉华湾和大西洋的沉船、鱼礁底钓，渔获随季节变化。
+      - type: half-day
+        name: Half Day Fishing
+        duration: 约 4.5 小时
+        targets:
+          - atlantic-croaker
+          - summer-flounder
+          - bluefish
+      - type: specialty
+        name: Sea Bass Fishing
+        duration: 10、12 或 18 小时
+        targets:
+          - black-sea-bass
+        season: 春季和秋季
+      - type: overnight
+        name: Tile and Sea Bass Trip
+        depart: "00:00"
+        targets:
+          - tilefish
+          - black-sea-bass
+        note: 午夜出发（前一晚 23:30 前到），黑鲈在开放季才能留。
+  - name: Katydid Sportfishing
+    url: https://www.katydidsportfishing.com/
+    phone: (302) 858-7783
+    landing: Anglers Road 的 Irish Eyes 餐厅前 A1 泊位，Lewes
+    boats:
+      - Katydid
+    trips:
+      - type: full-day
+        name: Inshore Bottom & Wreck Fishing
+        duration: 约 8 小时
+        targets:
+          - black-sea-bass
+          - tautog
+          - summer-flounder
+      - type: half-day
+        name: Inshore Bottom & Wreck Fishing
+        targets:
+          - summer-flounder
+          - black-sea-bass
+          - atlantic-croaker
+      - type: full-day
+        name: Ocean Sea Bass & Wreck Fishing
+        duration: 约 8 小时
+        targets:
+          - black-sea-bass
+    note: 6 人包船（可加人）；官网已列 2026 年价格并接受 2026、2027 年预订。
+sources:
+  - title: Fisherman's Wharf Lewes 官网（航次、船队、鱼种）
+    url: https://www.fishlewes.com/
+  - title: Katydid Sportfishing 官网（2026 年包船、月份渔获表、位置）
+    url: https://www.katydidsportfishing.com/
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+  - title: DNREC 2026 特拉华钓鱼指南：执照费用（出租船执照覆盖乘客）
+    url: https://www.eregulations.com/delaware/fishing/license-fees
+verified: 2026-12-19
+tide_station: { id: "8557380", name: LEWES (BREAKWATER HARBOR), distance_km: 1.8 }

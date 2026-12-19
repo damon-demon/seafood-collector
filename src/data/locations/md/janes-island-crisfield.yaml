@@ -1,0 +1,58 @@
+state: md
+region: lower-bay
+zone: chesapeake
+name_zh: Janes Island 州立公园与 Crisfield
+name_en: Janes Island State Park, Crisfield
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 38.0099
+  lng: -75.8483
+summary: 东岸 Somerset 县"蟹都" Crisfield 旁的州立公园，面对 Tangier Sound，周围是大片盐沼。公园 Daugherty Creek 运河边的护岸是免执照钓鱼区，可以用手线捕蓝蟹，也可以钓 spot、croaker、条纹鲈、斑点海鳟、fluke 和小红鼓。旁边 Crisfield 城市码头也是免执照钓鱼区。
+species:
+  - id: blue-crab
+    activities: [ shore ]
+    note: Daugherty Creek 护岸用手线、抄网，不要执照；每人每天 2 打公硬壳蟹，加 1 打软壳或 peeler。只留公蟹，7/15 起硬壳 ≥5¼ 英寸。
+  - id: spot
+    activities: [ shore ]
+    note: 夏秋；每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季；≥9 英寸、25 条。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 运河和小溪属于支流，6/1–7/31、9/1–12/5 留 19–24 英寸 1 条，8 月全面禁钓；5 月开放的是 Tangier Sound 水面，不含小溪。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋季在盐沼溪口；≥14 英寸、4 条。
+  - id: summer-flounder
+    activities: [ shore ]
+    note: 夏季；6/1 起 ≥17½ 英寸、4 条。
+  - id: red-drum
+    activities: [ shore ]
+    note: 夏秋小红鼓；18–26 英寸、3 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 夏秋；岸钓每日 5 条。
+best_time: 6–10 月捕蟹；9–10 月斑点海鳟、红鼓。
+access: 从 US-13 走 MD-413 往 Crisfield，进城前按州立公园指示牌进园。日间入园免费，公园开放日出到日落。用船坡要付费。营地商店有借用钓具和捕蟹用具的计划，先到先得；船坡旁的码头有清鱼台。
+mpa:
+  status: none
+  note: 不在海洋保护区内。附近 Tangier Sound 有牡蛎保护区，采牡蛎前查 DNR 地图。
+hazards:
+  - 盐沼夏季蚊子、蠓虫（greenhead、no-see-um）很多，带驱虫剂。
+  - 7–8 月中午很热，没有树荫。
+tips:
+  - 免执照区只有 Daugherty Creek 护岸，要先免费登记 Maryland Saltwater Angler Registration；公园其他岸边要 Bay and Coastal 执照。
+  - Crisfield 城市码头（West Main Street 尽头）也是免执照钓鱼区。
+  - Crisfield 是软壳蟹之乡，镇上可以买到当地软壳蟹。
+sources:
+  - title: Maryland Park Service：Janes Island 州立公园（钓鱼捕蟹、免执照护岸、借用钓具）
+    url: https://dnr.maryland.gov/publiclands/Pages/eastern/janesisland.aspx
+  - title: 马里兰免执照钓鱼区（Janes Island 护岸、Crisfield 城市码头）
+    url: https://www.eregulations.com/maryland/fishing/license-free-fishing-areas
+  - title: 马里兰蓝蟹规定：切萨皮克湾
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+verified: 2026-12-19
+tide_station: { id: "8571091", name: "Crisfield, Little Annemessex River", distance_km: 3.9 }

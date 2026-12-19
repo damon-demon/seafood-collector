@@ -1,0 +1,145 @@
+name_zh: 点斑鱼
+name_en: Spot
+scientific: Leiostomus xanthurus
+aliases: [ 斑点石首鱼, spot, spot croaker, Norfolk spot, yellowbelly（秋季腹部发黄的大个体） ]
+category: fish
+fish_group: drum
+edibility: 4
+edibility_note: 个头小（常见 6–10 英寸），但肉白细嫩、油脂比黄鱼多、味道鲜甜，整条炸着吃是美东南的传统做法；也是钓条纹鲈、海鳟、红鼓最好的活饵之一。
+activities: [ shore, boat ]
+summary: 美东中大西洋到墨西哥湾海湾和码头最常见的小型石首鱼，鳃盖后面一个黑"点"得名；夏末秋初成群进湾，小钩挂沙蚕一钓一串，炸着吃很香，也是钓条纹鲈、海鳟的头号活饵。
+identification: |
+  体形短而高、侧扁，背部高拱，吻钝、嘴小在头的下方，下巴没有须。
+  最明显的特征是鳃盖后上方（胸鳍基部上方）有一个圆形大黑斑。体色蓝灰到银白，体侧有 12–15 条斜向的金黄色细条纹；秋季产卵前的大个体腹部和腹鳍发黄，叫 yellowbelly。尾鳍略分叉。
+  常见 6–10 英寸（约 15–25 cm），很少超过 13 英寸、1 磅。
+lookalikes:
+  - name: 大西洋黄鱼（Atlantic Croaker）
+    species: atlantic-croaker
+    note: 下巴有几对细小的须，鳃盖后没有黑斑，体侧是褐色小斑点组成的斜纹，前鳃盖边缘有锯齿硬刺，个头一般更大。
+  - name: 红鼓（Red Drum）幼鱼
+    species: red-drum
+    note: 黑斑在尾柄（尾巴根部）而不在鳃盖后，体色铜红到银灰，身体更长；各州对红鼓有单独的尺寸限额（slot），别当 spot 留下。
+  - name: 平鲷（Pinfish）
+    scientific: Lagodon rhomboides
+    note: 鲷科，鳃盖后也有一个黑斑，但体侧是竖向的蓝黄相间条纹，嘴在吻端、门牙状牙齿，背鳍棘很尖；美东南和墨西哥湾码头很常见，也常被当饵。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/23327498/medium.jpg
+      credit: (c) Alex R, some rights reserved (CC BY-NC), uploaded by Alex R
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/23327498
+  - name: 银鲈（Silver Perch）
+    scientific: Bairdiella chrysoura
+    note: 没有黑斑，体侧银白带黄、没有斜条纹，尾鳍不分叉。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/728603856/medium.jpg
+      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/728603856
+habitat: 从马萨诸塞（少见）到墨西哥湾北部，主要在切萨皮克湾到南卡之间。河口、海湾和潮汐河的沙泥底、海草床，码头、桥墩、牡蛎礁和航道边最多。春季进湾，夏秋大量出现；秋季（9–10 月）成群往湾口和外海移动去产卵，冬季在外海越冬。
+distribution:
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+how_to:
+  methods: 底钓：两钩高低钩配小钩，挂一小段沙蚕（bloodworm）、虾肉、鱿鱼条或人工饵条（Fishbites 一类），沉底后轻轻拖动。码头、桥边、牡蛎礁和航道边最多。要做活饵的话放进充氧的活饵桶，用来钓条纹鲈、海鳟、红鼓、军曹鱼。
+  gear: 6–7 英尺轻型竿、6–10 磅线、½–2 盎司铅坠、#6–#4 小钩（钩子一大就钓不到）。
+  best_time: 中大西洋 6–10 月，秋季 9–10 月的大个体"yellowbelly"最肥；美东南秋季最好。涨落潮水流动时、清晨和傍晚。
+  tips: 嘴小，饵要小、钩要小；钓到一条附近通常有一大群。用活 spot 做饵前先查本州的钩型规定，有的州（如马里兰切萨皮克湾）用活鱼做饵必须用不偏的圆钩。
+eating:
+  taste: 肉白细嫩、油脂较多，味道鲜甜，有一点鲜鱼油香。
+  prep: 刮鳞、去头去内脏后整条下锅；大一点的两面划刀。冰镇保存，当天吃最好。
+  recipes: [ 整条干炸点斑鱼, 椒盐小鱼, 香煎小鱼, 红烧小鱼, 小鱼萝卜汤 ]
+safety:
+  level: low
+  notes:
+    - 背鳍棘尖，摘钩时从背后往下捋住鳍再抓。
+    - 城市港口和工业河段附近钓的鱼可能有州卫生部门的 PCB、PFOS 等食用建议，吃之前查所在州的鱼类食用建议。
+regulations:
+  de:
+    status: open
+    status_note: 2025 年秋起设定每日 50 条（ASMFC Spot 管理计划 Addendum III）。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 50 条；船上（钓鱼中或往返途中）可按船上每人 50 条持有；持证的钓鱼向导、charter、head boat 在住处和营业地之间可以持有超过 50 条（作饵用）。
+    other:
+      - 夏秋在内湾、特拉华湾码头大量出现，是钓条纹鲈、fluke 的常用活饵，本身也好吃。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 新闻：spot 设定每日 50 条（2025-10-07）
+        url: https://news.delaware.gov/2025/10/07/dnrec-sets-new-recreational-possession-limit-for-spot-fish/
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放，不限尺寸，每人每日 50 条。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 50 条。
+    methods: 在切萨皮克湾用 spot 做活饵（live-lining）钓鱼必须用不偏圆钩，spot 不在"不到 4 英寸的小鱼可以用 J 钩"的例外里。
+    other:
+      - 夏秋湾里各码头最常见的鱼，也是钓条纹鲈、cobia 的常用活饵。
+      - 食用建议（MDE）：上湾、中湾（Patapsco 到 Patuxent 上游）和下湾的 spot 每月最多 3 餐（儿童 2 餐）。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰潮汐水域钓具规定（活饵与圆钩）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 50 条；出租船另外可以按载客量每人多留 50 条当活饵。
+    other:
+      - VDH 鱼类食用建议：Little Creek 的斑点鱼每月最多 2 餐。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Spot）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-1380 Pertaining to Spot
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1380/
+      - title: VDH 鱼类食用建议
+        url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；用抛网抓 spot 当饵也要。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 50 条。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-23-2021（spot 休闲限额）
+        url: https://files.nc.gov/deq/documents/2021-10/FF-23-2021-SPOT-RECREATIONAL-LIMIT_FINAL.pdf?VersionId=msX7bGZRc2XTxZ5uvStrq4zu89Prj591
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 没有尺寸限制。
+    bag_limit: 大西洋黄鱼（croaker）、spot 和 whiting（王鱼类）三类合计每人每日 50 条（只算钩钓）。
+    other:
+      - 南卡说的 whiting 指王鱼属（kingfish，Menticirrhus）的几种，包括南方王鱼和北方王鱼。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 没有尺寸限制。
+    bag_limit: 每人每日 25 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/21705644/medium.jpg
+  credit: (c) Alex R, some rights reserved (CC BY-NC), uploaded by Alex R
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/21705644

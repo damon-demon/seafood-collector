@@ -1,0 +1,76 @@
+state: fl
+region: southwest-gulf
+zone: charlotte-harbor
+name_zh: Sanibel 岛灯塔海滩与钓鱼码头
+name_en: Sanibel Lighthouse Beach Park & Sanibel Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 26.45456
+  lng: -82.01549
+summary: Sanibel 岛东端的灯塔海滩公园，钓鱼码头伸进 San Carlos Bay。码头在 Ian 飓风（2022）中损毁，社区募款修复后于 2026-11-18 重新开放。码头上钓羊头鲷、灰笛鲷、西班牙鲭，海滩是有名的捡贝壳海岸——但 Lee 县禁止捡里面有活体的贝壳。北边的 J.N. "Ding" Darling 国家野生动物保护区沿 Wildlife Drive 也能岸钓、捕蟹。
+species:
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春在码头桩边，用活虾、招潮蟹。≥12 英寸 TL、每人 8 条。
+  - id: mangrove-snapper
+    activities:
+      - shore
+    note: 夏秋码头桩下多。州水域 ≥10 英寸 TL、每人 5 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 春秋。≥12 英寸 FL、每人 15 条。
+  - id: snook
+    activities:
+      - shore
+    note: 夏季海滩浪区和码头下。夏洛特港区只在 3/1–4/30、10/1–11/30 可留，28–33 英寸、每日 1 条，需 snook permit。
+  - id: red-drum
+    activities:
+      - shore
+    note: 夏洛特港区 18–27 英寸、每人 1 条。Ding Darling 保护区的 Wildlife Drive 一带也常见。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 15–19 英寸、每人 3 条，可留 1 条超过 19 英寸。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 海滩冲浪区。≥11 英寸 FL、每人 6 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春。14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: blue-crab
+    activities:
+      - shore
+    note: Ding Darling 保护区的 Wildlife Drive 全年可以捕蟹（按州规定）。不限大小，每人每日 10 加仑（整蟹），抱卵的蟹禁留；2027 年 7/10–19 Broward 到 Pasco 各县禁用标准蟹笼（抄网、折叠笼仍可）。
+best_time: 码头全年可钓；冬春羊头鲷、黑鼓，春秋西班牙鲭，夏季 snook 和灰笛鲷。捡贝壳在冬季大风后、低潮时最好。
+access: 过 Sanibel Causeway 上岛，Lighthouse Beach Park 在岛的最东端，码头在公园靠 San Carlos Bay 一侧。停车、开放时间以现场标示为准。Ding Darling 保护区在岛北侧（1 Wildlife Drive）。
+mpa:
+  status: nearby
+  note: 码头和海滩不在禁渔区。岛北侧的 J.N. "Ding" Darling 国家野生动物保护区（Tarpon Bay、Wildlife Drive 一带）允许钓鱼、捕蟹，执行佛州法规。Lee 县全县禁止捡或持有里面有活体的贝壳（牡蛎、硬壳蛤、sunray venus 蛤、coquina 除外）。
+  url: https://myfwc.com/fishing/saltwater/recreational/sea-shells/
+hazards:
+  - 码头上鹈鹕多，注意别钩到鸟；钩到了不要剪线，慢慢收线后解钩。
+  - 夏秋偶有赤潮；12/18 FWC 报告 Lee 县外海为背景到低浓度，去之前看 FWC 赤潮地图。
+tips:
+  - 捡贝壳前先确认里面没有活的东西（海螺、蛤等），活的要放回原处；捡活体贝壳本来也需要海钓执照。
+  - 码头是否有 pier license 本次未能核实，保守起见 16 岁以上带好佛州海钓执照；佛州居民可办免费 shoreline license。
+sources:
+  - title: City of Sanibel：Sanibel Fishing Pier 2026-11-18 重新开放
+    url: https://www.mysanibel.com/m/newsflash/Archive/Item/341?arcId=882
+  - title: USFWS J.N. "Ding" Darling NWR Fishing
+    url: https://www.fws.gov/locations/jn-ding-darling-national-wildlife-refuge/fishing
+  - title: FWC Sea Shells 规定（Lee 县）
+    url: https://myfwc.com/fishing/saltwater/recreational/sea-shells/
+  - title: FWC Snook 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC Blue Crab 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
+  - title: FWC 赤潮现况（2026-12-18）
+    url: https://myfwc.com/research/redtide/statewide/
+verified: 2026-12-19
+tide_station: { id: TEC4207, name: "Point Ybel, San Carlos Bay entrance", distance_km: 0.5 }

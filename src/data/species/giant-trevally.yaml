@@ -30,13 +30,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/189526306
   - name: 高体鰤（Kahala，Greater Amberjack）
-    scientific: Seriola dumerili
     note: 不是鲹属，身体更长、尾柄没有硬棱鳞，体侧从眼到背鳍前有一条暗色斜带；夏威夷的大 kahala 是出名的雪卡毒高风险鱼，很多人不吃。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/300897123/medium.jpg
-      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/300897123
+    species: greater-amberjack
 habitat: 印度–太平洋热带、亚热带沿岸：礁岸、礁坡、海峡口、港口和河口都有，小鱼常进入浅水礁平台和半咸水，大鱼在礁外缘和陡坡、浪大的岬角巡游，夜间和晨昏会冲进浅水追鱼。
 distribution:
   hi: [ oahu, maui-nui, hawaii-island, kauai ]

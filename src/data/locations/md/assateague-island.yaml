@@ -1,0 +1,75 @@
+state: md
+region: coastal
+zone: atlantic-coastal
+name_zh: Assateague 岛（冲浪钓、湾侧捕蟹挖蛤）
+name_en: Assateague Island (State Park & National Seashore, Maryland)
+kind: beach
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 38.2455
+  lng: -75.1310
+summary: Ocean City 南边的堰洲岛，岛上有野马，北段是马里兰唯一的海滨州立公园 Assateague State Park，南边是国家海岸 Assateague Island National Seashore。面海一侧的长沙滩可以冲浪钓 fluke、kingfish、spot、croaker、条纹鲈、红鼓和黑鼓；面 Sinepuxent 湾一侧水浅，可以捕蓝蟹（国家海岸的 Old Ferry Landing 一带），也可以踩水挖硬壳蛤。
+species:
+  - id: summer-flounder
+    activities: [ shore ]
+    note: 春末到秋季，冲浪区和湾侧都有；6/1 起 ≥17½ 英寸、4 条。
+  - id: northern-kingfish
+    activities: [ shore ]
+    note: 春到秋季冲浪钓，沙蚕或鲜虾配小钩；马里兰没有列出这种鱼的限额。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季冲浪钓；≥9 英寸、25 条。
+  - id: spot
+    activities: [ shore ]
+    note: 夏秋；每日 50 条。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 春秋冲浪钓，全年开放，只能留 28–31 英寸 1 条；用饵必须用不偏圆钩。
+  - id: red-drum
+    activities: [ shore ]
+    note: 春秋冲浪钓大红鼓，只能留 18–26 英寸，超出的放生；每日 3 条。
+  - id: black-drum
+    activities: [ shore ]
+    note: 春季到初夏、秋季，用蛤肉或软壳蟹；≥16 英寸、每人 1 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋过境；岸钓每日 5 条。
+  - id: weakfish
+    activities: [ shore ]
+    note: 春到秋季偶尔有；≥13 英寸、每人 1 条。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 湾侧用手线、抄网、折叠蟹笼，不要执照；4/1–12/31，硬壳 ≥5 英寸，每人 1 蒲式耳，抱卵母蟹不能留。
+  - id: hard-clam
+    activities: [ tidepool ]
+    note: 湾侧浅滩踩水或用蛤耙挖，不要执照，非居民也可以；每人每日 250 个，≥1 英寸厚。州立公园和国家海岸各有指定挖蛤区域，先问游客中心。
+best_time: 4–6 月和 9–11 月冲浪钓；6–9 月捕蟹挖蛤。
+access: 从 US-50 走 MD-611 往南，过 Verrazano 桥上岛。州立公园日间区 7:00 到日落开放，收门票，淡季自助投币。国家海岸收入园费，年票 $45，马里兰和弗吉尼亚两边通用。州立公园的码头区在过桥前的 MD-611 北侧，有钓鱼码头和两条下水坡道，日出到日落开放。
+mpa:
+  status: none
+  note: 不在海洋保护区内；国家海岸部分沙滩在鸟类筑巢季封闭，不要进入告示区。
+hazards:
+  - 野马会咬人踢人，保持至少 40 英尺（一辆巴士的长度）距离，食物放进扣紧的冷藏箱。
+  - 游泳区内禁止钓鱼和冲浪；离岸流强，不要下水捞鱼线。
+  - 夏季蚊子、马蝇很多。
+tips:
+  - 冲浪钓要 Bay and Coastal 执照；捕蟹、挖蛤不要执照。
+  - 国家海岸游客中心和护林站有当年的尺寸和限额，可以先去问。
+  - 挖蛤前查 MDE 贝类关闭图，雨后 Conditional 区可能临时关闭。
+sources:
+  - title: Maryland Park Service：Assateague 州立公园（冲浪钓、码头、挖蛤、开放时间）
+    url: https://dnr.maryland.gov/publiclands/Pages/eastern/assateague.aspx
+  - title: NPS Assateague Island National Seashore：捕蟹（不要执照）
+    url: https://www.nps.gov/asis/planyourvisit/crabbing.htm
+  - title: NPS Assateague Island National Seashore：冲浪钓
+    url: https://www.nps.gov/asis/planyourvisit/surf-fishing.htm
+  - title: NPS Assateague Island National Seashore：门票和年票
+    url: https://www.nps.gov/asis/planyourvisit/fees.htm
+  - title: 马里兰蓝蟹规定：大西洋沿海湾
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-atlantic
+  - title: 马里兰牡蛎与蛤类休闲采捕规定
+    url: https://www.eregulations.com/maryland/fishing/oysters-clams
+verified: 2026-12-19
+tide_station: { id: "8570536", name: "South Point, Sinepuxent Neck", distance_km: 6.3 }

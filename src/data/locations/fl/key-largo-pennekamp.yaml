@@ -1,0 +1,77 @@
+state: fl
+region: keys
+zone: keys
+waters:
+  - pennekamp
+name_zh: Key Largo 与 John Pennekamp 珊瑚礁州立公园
+name_en: John Pennekamp Coral Reef State Park, Key Largo
+kind: dive-site
+activities:
+  - dive
+  - boat
+coords:
+  lat: 25.12429
+  lng: -80.40702
+summary: 美国第一座海底公园（1960 年设立），保护 Key Largo 外大西洋一侧从近岸到外礁的珊瑚礁和海草床。从园内码头坐特许经营的浮潜船、潜水船或玻璃底船去外礁；园外的 Molasses、French、Grecian Rocks、Key Largo Dry Rocks（水下基督像）等外礁属佛罗里达礁岛群国家海洋保护区（FKNMS）的 Key Largo 管理区，其中多处是完全禁捕的保护区（SPA）。以观赏为主，龙虾常规季可以徒手或用抄网抓，礁外钓黄尾笛鲷。
+species:
+  - id: caribbean-spiny-lobster
+    activities:
+      - dive
+    note: 常规季 8/6–3/31 可以在公园和 Key Largo 管理区（SPA 以外）徒手或用抄网、bully net（直径 ≤3 英尺）抓；每人每日 6 只，头胸甲必须大于 3 英寸、在水里量，随身带量规；不能用任何会刺穿的工具，抱卵的必须放回，要整只带上岸。7 月底两天的运动季（2027 年为 7/28–29）园内禁止抓，Monroe 县运动季期间禁止夜潜。需要海钓执照加龙虾许可（lobster permit）。
+  - id: yellowtail-snapper
+    activities:
+      - boat
+    note: 礁外深一点的水域下锚撒饵（chum）钓。≥12 英寸 TL，计入笛鲷合计每人 10 条。SPA 内禁止钓鱼。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 礁边和桥墩。州水域 ≥10 英寸 TL、每人 5 条（联邦水域 ≥12 英寸、10 条）。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 礁岛群不论大西洋还是墨西哥湾一侧，石斑都按大西洋规定：≥20 英寸 TL，计入石斑合计每人 3 条，1/1–4/30 禁留。gag 只在 5/1–8/1 开放、每人 1 条。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: Key Largo 在大西洋一侧：≥12 英寸 FL、每人 10 条。
+  - id: lionfish
+    activities:
+      - dive
+    note: 入侵物种，不限量、全年可抓。但这里不能用鱼枪（州立公园水域、Monroe 县 Long Key 以北、Key Largo 管理区都禁止），只能用手抄网；SPA 内禁止任何采集。背鳍毒刺扎到用热水泡 30–90 分钟。
+best_time: 夏季（5–9 月）风平浪静、能见度最好，最适合浮潜；冬季北风后浪大、水凉，船可能取消。龙虾常规季 8/6 开始，季初最好抓。
+access: 公园在 Key Largo 的 US 1（Overseas Hwy）约 102.5 英里标海侧，按车收费。园内特许经营商（Pennekamp Park 官方 concession）出浮潜、潜水和玻璃底船；具体航次以公园官网为准（本次官网未能抓取）。自己开船去外礁要用 FKNMS 的系泊浮标，不能锚在活珊瑚上。
+mpa:
+  status: partial
+  note: 公园本身是州立海底公园，园外外礁属 FKNMS Key Largo 管理区：禁止鱼枪（路过时鱼枪也不能拿出来）、禁止采集珊瑚和其他无脊椎动物，龙虾可按州规定徒手或用手持工具抓。Molasses Reef、Key Largo Dry Rocks–Grecian Rocks、The Elbow、Carysfort 等是 SPA，禁止任何钓鱼和采集（摸珊瑚也不行），黄色圆形浮标标出边界；SPA 内锚泊禁令 2027 年起生效。
+  url: https://floridakeys.noaa.gov/regs/
+hazards:
+  - FKNMS 全区潜水、浮潜都必须挂潜水旗；船在开阔水域要离潜水旗 300 英尺以上，靠近要减到怠速。
+  - 去外礁要坐一段开阔水域的船，起风时浪大，晕船的人提前吃药；浮潜时不要站在、踢到珊瑚上。
+  - 2023 年夏季海水异常高温造成大面积白化，部分珊瑚已经死亡，实际景观可能不如介绍。
+tips:
+  - 潜水观赏不需要执照；抓龙虾、钓鱼 16 岁以上要佛州海钓执照，抓龙虾还要龙虾许可。
+  - Key Largo 在 Long Key 以北，整段禁止用鱼枪捕任何鱼（不只是在公园里）。
+  - 自己开船钓礁鱼要在 FWC 免费登记 State Reef Fish Angler，船上要带 descending device 或泄气针。
+sources:
+  - title: FKNMS 法规摘要（SPA、Key Largo/Looe Key 管理区、潜水旗）
+    url: https://floridakeys.noaa.gov/regs/
+  - title: FKNMS Key Largo Management Area
+    url: https://floridakeys.noaa.gov/zones/emas/keylargo.html
+  - title: FKNMS Molasses Reef SPA
+    url: https://floridakeys.noaa.gov/zones/spas/molasses.html
+  - title: FKNMS Sanctuary Preservation Areas 列表
+    url: https://floridakeys.noaa.gov/zones/spas/
+  - title: FWC Spiny Lobster（运动季、常规季、Pennekamp 禁抓）
+    url: https://myfwc.com/fishing/saltwater/recreational/lobster/
+  - title: FWC Spearing（Monroe 县 Long Key 以北禁止）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC Lionfish
+    url: https://myfwc.com/fishing/saltwater/recreational/lionfish/
+  - title: FWC Snappers
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Boating Regulations（潜水旗距离）
+    url: https://myfwc.com/boating/regulations/
+verified: 2026-12-19
+tide_station: { id: "8723667", name: "Key Largo, South Sound, Key Largo", distance_km: 1.6 }

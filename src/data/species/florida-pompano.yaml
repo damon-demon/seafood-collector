@@ -1,0 +1,108 @@
+name_zh: 佛州鲳鲹
+name_en: Florida Pompano
+scientific: Trachinotus carolinus
+aliases: [ 黄腹鲳鲹, 卡罗来纳鲳鲹, 鲳鲹, pompano, Florida pompano, common pompano ]
+category: fish
+fish_group: nearshore
+edibility: 5
+edibility_note: 美国南方公认最好吃的近岸鱼之一：肉白、细嫩、油脂恰到好处，整条煎、烤、清蒸都极鲜。和中国养殖的"金鲳"（卵形鲳鲹）同属。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾沙滩碎浪区的银色宝贝鱼，专吃沙蟹和小贝，用沙蟹在海滩冲浪钓或码头上钓小 jig；个头不大但非常好吃。
+identification: |
+  身体高、侧扁，近似菱形，头钝圆；体色银白，背部蓝灰到绿灰，喉部、腹部和臀鳍常带明显的黄色。尾鳍深叉形，背鳍和臀鳍前端略长。
+  和大多数鲹科鱼不同，尾柄上没有硬棱鳞（scute）。常见 1–3 磅（约 30–40 cm），最大约 25 英寸、8 磅。
+lookalikes:
+  - name: 恒河鲹 / 大鲳鲹（Permit）
+    scientific: Trachinotus falcatus
+    note: 同属，身体更高、更圆，个头大得多（常 10–40 磅）；小 permit 和 pompano 很难分，主要看鳍条数和体高，有的州规定不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/229031488/medium.jpg
+      credit: (c) François Libert, some rights reserved (CC BY-NC), uploaded by François Libert
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/229031488
+  - name: 长鳍鲳鲹（Palometa）
+    scientific: Trachinotus goodei
+    note: 背鳍和臀鳍前端拉得很长、尖端黑色，体侧有 4 条细细的竖纹；个头小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/149875915/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/149875915
+  - name: 非洲鲳鲹（African Pompano）
+    scientific: Alectis ciliaris
+    note: 幼鱼鳍条拉成长丝，成鱼头部陡峭、个头大，多在外海礁石和沉船。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/55208178/medium.jpg
+      credit: (c) Mark Rosenstein, some rights reserved (CC BY-NC), uploaded by Mark Rosenstein
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/55208178
+habitat: 西大西洋从马萨诸塞（夏季幼鱼）到巴西，以佛罗里达和墨西哥湾最多。沙滩碎浪区、沙洲、inlet、湾口和码头附近的沙底，追着沙蟹（mole crab）、小蛤和小虾吃；怕冷，水温低于约 65°F（18°C）就南下或退到深水，冬季集中在佛罗里达。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    海滩冲浪钓：pompano 钓组（两三个小钩，前导上加彩色小浮子或小珠子），挂现挖的沙蟹（sand flea）、虾肉或人工鱼饵条，抛到第一道碎浪后的浅槽。
+    码头、inlet：用小号 pompano jig（短裙小铅头 jig）贴底跳动。
+  gear: 10–12 英尺冲浪竿配 2–4 盎司铅坠和 10–15 磅线；钩子用 1 号到 1/0 的小号钩。
+  best_time: 佛罗里达和墨西哥湾北部春秋两季迁移时最好（约 3–5 月、10–12 月）；北卡到佐治亚一般夏季到初秋。水温约 70–82°F（21–28°C）、浪不大、水有点混的时候。
+  tips: 在潮水退去的沙滩上找沙蟹群挖来当饵，最好用新鲜的。鱼常在离岸很近的浅槽，不用抛很远。各州规定差别大，佛罗里达和墨西哥湾各州一般有尺寸和限额，先查本州。
+eating:
+  taste: 肉白、细嫩、带油脂香，几乎无腥味。
+  prep: 刮鳞去内脏整条煎、烤或清蒸；皮薄好吃，可以带皮烤。
+  recipes: [ 清蒸鲳鲹, 香煎整条鲳鲹, 盐烤鲳鲹, 纸包烤鱼（Pompano en papillote） ]
+safety:
+  level: low
+  notes:
+    - 背鳍前方有几根短硬棘，抓鱼时注意。
+regulations:
+  nc:
+    status: open
+    status_note: 北卡目前没有佛州鲳鲹的尺寸和限额（官方限额表和规则里都没有列出），联邦南大西洋也不管理这种鱼。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 不限尺寸。
+    bag_limit: 不限数量（请只留够吃的）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（未列佛州鲳鲹）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 南卡没有尺寸限制。
+    bag_limit: 南卡没有数量限制（手册写明"No associated regulations"）。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 佐治亚没有尺寸限制（CRD 鱼类限额表里没有列 pompano）。
+    bag_limit: 佐治亚没有数量限制；不过所有休闲渔获都不准卖。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋州水域规定相同。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 叉长 11 英寸。
+    bag_limit: 每人每日 6 条。
+    methods: 只能用钓竿/手线、手抛网和海滩拖网（beach / haul seine）；禁止多钩钓组配天然饵，禁止钩挂（snatching），禁止用鱼枪等刺穿方式。
+    other:
+      - 长得很像的大鲳鲹（permit）另有规定：礁岛群和比斯坎湾一带的特别管理区（SPZ）叉长至少 22 英寸、每人 1 条、4/1–7/31 禁捕；其他地方叉长 11–22 英寸每人 2 条（可含 1 条超过 22 英寸）。认不准时按 permit 处理或放回。
+    sources:
+      - title: FWC Pompano & Permit（Florida pompano、permit 规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/permit/
+      - title: FWC Spearing
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/94619954/medium.jpg
+  credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/94619954

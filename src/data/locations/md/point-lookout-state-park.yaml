@@ -1,0 +1,58 @@
+state: md
+region: lower-bay
+zone: chesapeake
+waters: [ bay-mainstem ]
+name_zh: Point Lookout 州立公园钓鱼码头
+name_en: Point Lookout State Park Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 38.0500
+  lng: -76.3195
+summary: 马里兰西岸最南端，波托马克河和切萨皮克湾交汇的岬角。公园的 710 英尺钓鱼码头伸进湾体一侧，每年 4 月中到 12 月中开放，是下湾最好的岸钓点之一。这里盐度高，夏秋钓 spot、croaker、蓝鱼、fluke 和条纹鲈，秋季有斑点海鳟和小红鼓。
+species:
+  - id: spot
+    activities: [ shore ]
+    note: 7–10 月最多，沙蚕配小钩；每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 5–9 月，个头是全马里兰最大的之一；≥9 英寸、25 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋过境；岸钓每日 5 条。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 码头在湾体一侧，5 月开放；6/1–7/31、9/1–12/5 留 19–24 英寸 1 条，8 月全面禁钓。用饵必须用圆钩。
+  - id: summer-flounder
+    activities: [ shore ]
+    note: 夏季用活小鱼或条状饵贴底拖；6/1 起 ≥17½ 英寸、4 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋季；≥14 英寸、4 条，在湾内不能当饵。
+  - id: red-drum
+    activities: [ shore ]
+    note: 夏秋小红鼓；18–26 英寸、3 条。
+  - id: weakfish
+    activities: [ shore ]
+    note: 偶尔有；≥13 英寸、每人 1 条。
+best_time: 5–11 月；码头 4 月中到 12 月中开放。
+access: 走 MD-5 往南到底就是公园，在 Lexington Park 以南约 15 英里。公园 5–9 月 7:00 到日落开放，10–4 月 8:00 到日落开放，要付入园服务费。码头上禁止带宠物。公园里任何地方都不准夜钓，园内不卖执照。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 岬角开阔，风大浪大时码头上很冷、浪会打上来。
+  - 夏末有海荨麻水母。
+tips:
+  - 码头和湾体一侧按马里兰切萨皮克湾规定；岬角西侧的波托马克河主河道归 PRFC 管，季节和限额可能不同，在河那一侧钓先查 PRFC 规定。
+  - 16 岁以上要 Bay and Coastal 执照，公园里买不到，出发前在 MD Outdoors 网站买好。
+sources:
+  - title: Maryland Park Service：Point Lookout 州立公园（码头开放期、禁止夜钓、开放时间）
+    url: https://dnr.maryland.gov/publiclands/Pages/southern/pointlookout.aspx
+  - title: Point Lookout 州立公园地图（PDF，钓鱼码头位置）
+    url: https://dnr.maryland.gov/publiclands/Documents/PLO_map.pdf
+  - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+verified: 2026-12-19
+tide_station: { id: "8578002", name: Point Lookout, distance_km: 1.2 }

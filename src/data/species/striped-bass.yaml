@@ -48,6 +48,12 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
 how_to:
   methods: |
     东岸：海滩、礁石、防波堤上抛投水面系（popper、pencil）、软胶鱼、bucktail、金属勺，夜里用活鳗鱼（eel）或仿鳗软饵；船上放流活 bunker（menhaden）、鲭鱼、鲱鱼，拖钓 tube and worm、umbrella rig，或在礁石区、潮流线上抛投；河口、港湾用沙蚕（seaworm）、蛤肉、鱿鱼底钓。
@@ -293,6 +299,191 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
       - title: NJ Striped Bass Bonus Program
         url: https://www.eregulations.com/newjersey/fishing/saltwater/striped-bass-bonus-program
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 截至 2026-12-19 全州开放，只留 28–31 英寸 1 条。特拉华河、湾及支流 7/1–8/31 改为只留 20–24 英寸；产卵场（C&D 运河口以北的特拉华河、C&D 运河、Nanticoke 河）4/1–5/31 只能钓放。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN（65 岁以上居民免执照但仍要 FIN）；坐持证 head/charter boat 由船方执照覆盖。
+    min_size: 只留 28–31 英寸（约 71–79 cm）全长；特拉华河、湾及支流 7/1–8/31 只留 20–24 英寸（约 51–61 cm）。全长量法：嘴闭合，尾鳍上下叶捏拢，量最长处。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - zones:
+          - delaware-river-bay
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年 28–31 英寸 1 条；7/1–8/31 改为只留 20–24 英寸（summer slot）。
+      - zones:
+          - delaware-river-bay
+        waters:
+          - striped-bass-spawning
+        open:
+          - from: 01-01
+            to: 03-31
+          - from: 06-01
+            to: 12-31
+        note: 产卵场 4/1–5/31 只能钓了放，不能留（含 Nanticoke 河）。
+      - zones:
+          - atlantic-inland-bays
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 大西洋 0–3 海里和内湾全年 28–31 英寸 1 条；3 海里外联邦水域禁止钓捕和持有。
+    methods: 用天然饵（整条或切块的蛤、鱿鱼、鲭鱼、油鲱、沙蚕、鳗鱼等）钓条纹鲈必须用不偏的圆钩（non-offset circle hook）；禁止用鱼钩（gaff）处理条纹鲈；休闲刺网（gill net）抓到的条纹鲈任何时候都不能留。
+    other:
+      - 特拉华河和特拉华湾（C&D 运河到湾口）、大西洋沿岸和内湾的条纹鲈都有食用建议（PCB）：成人每年最多 3 餐（每餐 8 盎司），育龄女性和儿童一口都不要吃；C&D 运河以北特拉华河所有鱼都是同样的建议。
+      - 在特拉华湾新泽西一侧水域钓鱼要按新泽西规定。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域一般规定（产卵季、量法）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-regulations
+      - title: DNREC 条纹鲈圆钩规定（PDF）
+        url: https://www.eregulations.com/assets/docs/resources/DE/Circle-Hooks.pdf
+      - title: DNREC 2026 特拉华钓鱼指南：鱼类食用建议
+        url: https://www.eregulations.com/delaware/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  md:
+    status: restricted
+    status_note: 切萨皮克湾 2026 年按月分段开放，只留 19–24 英寸 1 条。截至 2026-12-19 是 12/6–12/31 的钓放期，不能留鱼，也不能用鳗鱼做饵；2027 年湾内季节以 DNR 公告为准（下面写的是 2026 年的时间表）。大西洋和沿海湾全年开放，只留 28–31 英寸 1 条。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 切萨皮克湾只留 19–24 英寸（约 48–61 cm）；大西洋和沿海湾只留 28–31 英寸（约 71–79 cm）。量全长。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - zones:
+          - chesapeake
+        open:
+          - from: 06-01
+            to: 07-31
+          - from: 09-01
+            to: 12-05
+        note: 2026 年。1/1–2/28 和 12/6–12/31 全湾只能钓放，不能用鳗鱼做饵。3/1–4/30 只有 Abbey Point–Worton Point 一线以南可以钓放，产卵河和上湾产卵区禁钓。5 月支流和小湾不开放（下游几段例外，见湾体）。8/1–8/31 全面禁钓，连钓放也不行。Susquehanna Flats、Susquehanna 河下游和 Northeast River 3 月只能钓放，4/1–5/31 Abbey Point–Worton Point 一线以北全部禁钓。
+      - zones:
+          - chesapeake
+        waters:
+          - bay-mainstem
+        open:
+          - from: 05-01
+            to: 07-31
+          - from: 09-01
+            to: 12-05
+        note: 湾体 5 月也可以留：5/1–15 在 Brewerton 航道以南，5/16–31 在 Hart-Miller 岛南角到 Tolchester 一线以南。Tangier、Pocomoke Sound 和 Nice 桥（US-301）下游的波托马克支流同样开放。5/16–31 另外开放 Chester 河（Hail Point–Long Point–Ferry Point 以下）、Patuxent 河（Point Patience 以下）和 Choptank 河（Holland Point–Chapel Creek 以下）。3/1–5/15 拖钓必须用无倒刺钩，不准用拖尾钩，最多 6 根线。
+      - zones:
+          - atlantic-coastal
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 大西洋 0–3 海里和沿海湾全年开放，28–31 英寸 1 条；3 海里外的联邦水域禁止钓、骚扰或持有。
+    methods: 用鱼、蟹、虫或加工饵钓条纹鲈，必须用不偏的圆钩（non-offset circle hook），大西洋一侧禁止用三本钩。每根线最多 2 个钩或 2 组钩。不能用 gaff 或手抛网把鱼弄出水，不能用鱼枪，不能故意钩挂（snag），不能拿条纹鲈当饵。
+    other:
+      - 船上的条纹鲈必须整条带回，不能切片，也不能挑拣换大的（cull）。
+      - 在切萨皮克湾，午夜到早上 5 点不能持有条纹鲈。
+      - 3/1–5/31 指定产卵区禁止任何方式钓条纹鲈，钓放也不行。
+      - 食用建议（MDE）：上湾、中湾 28 英寸以下的建议每月约 3 餐（儿童 2 餐），28 英寸以上的部分水域每月 1 餐；Patapsco 河 Middle Branch 等城市水域更严，详见 MDE 鱼类食用建议。
+    sources:
+      - title: 马里兰 2026 条纹鲈规定（DNR 官方合作版手册，2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/striped-bass
+      - title: DNR 渔业法规变更（条纹鲈休闲季节，2026-04-01 生效）
+        url: https://dnr.maryland.gov/fisheries/pages/regulations/changes.aspx
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 截至 2026-12-19：切萨皮克湾及支流秋季季节开到 12/31（只留 19–24 英寸、每日 1 条），2027 年湾内春季季节 5/16–6/15；沿海区（大西洋 0–3 海里、东岸海侧、Virginia Beach 海滨）1/1–3/31 和 5/16–12/31 开放，只留 28–31 英寸 1 条。3 海里外联邦水域全年禁止。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 湾内只留 19–24 英寸（约 48–61 cm）；沿海区只留 28–31 英寸（约 71–79 cm）。量全长：嘴闭合、尾鳍压拢量到最长一叶尖端。
+    bag_limit: 每人每日 1 条（船上合并持有时 = 船上合法钓鱼人数 × 1）。
+    seasons:
+      - zones:
+          - chesapeake-bay
+        open:
+          - from: 05-16
+            to: 06-15
+          - from: 10-04
+            to: 12-31
+        note: 湾内春季 5/16–6/15、秋季 10/4–12/31，都是 19–24 英寸、每日 1 条。弗吉尼亚境内 Potomac 河支流另有季节（5/16–7/6、8/21–12/31），Potomac 干流按 PRFC 规定。
+      - zones:
+          - coastal
+        open:
+          - from: 01-01
+            to: 03-31
+          - from: 05-16
+            to: 12-31
+        note: 沿海区 28–31 英寸、每日 1 条；离岸 3 海里外的联邦水域全年禁止钓捕和持有。
+    methods: 休闲只能用钩钓（竿钓、手线）或鱼枪；用天然饵（活饵或切块）必须用不偏、可锈蚀的非不锈钢圆钩；任何时候都禁止用鱼钩（gaff）挑条纹鲈。
+    other:
+      - 两个区域或季节同时开放时，限额不能合并；正在钓某区域时不能持有超出该区域尺寸窗口的条纹鲈。
+      - 休闲钓到的条纹鲈不能在水上、码头或岸上转交给别人。
+      - 船上、码头或岸上不能把条纹鲈切到无法量出全长。
+      - 带 VIMS 标签的条纹鲈不算在限额里，但只能交给 VIMS。
+      - VDH 鱼类食用建议：切萨皮克湾干流和沿岸小潮汐支流的条纹鲈（洄游型）因 PCB，每月最多 2 餐；孕妇和儿童不要吃。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，条纹鲈各区季节）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-252 Pertaining to Atlantic Striped Bass（湾内与沿海区定义、圆钩、禁止转交）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter252/
+      - title: VMRC 条纹鲈湾内与沿海区分界图
+        url: https://www.mrc.virginia.gov/regulations/striperregmap.shtm
+      - title: VDH 鱼类食用建议
+        url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+  nc:
+    status: restricted
+    status_note: 只有大西洋 0–3 海里州水域可以留；内湾河口不准留（Albemarle 湾管理区关闭，中南部管理区包括 Pamlico 湾和 Cape Fear 河禁止持有）。联邦水域（3 海里外）禁止捕捞。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 大西洋：只能留 28–31 英寸全长（约 71–79 cm）。
+    bag_limit: 大西洋每人每日 1 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 大西洋 0–3 海里全年开放（FF-25-2023 修订版）。
+      - waters:
+          - internal
+        open: []
+        note: 内湾河口全年不准留。2026 年只在 Tar-Pamlico 和 Neuse 河上游开过 4/1–4/30 的短季（FF-19-2026，≥18 英寸、保护 22–27 英寸、每日 1 条），以后是否再开以公告为准；Cape Fear 河另有 PFAS 食用警告。
+    methods: 天然饵必须用不偏、非不锈钢圆钩；禁止用 gig、鱼叉、鱼钩（gaff）取条纹鲈；不准出售。
+    other:
+      - 留下的条纹鲈要当天上报（Mandatory Harvest Reporting）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（注释 A）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-25-2023（修订，大西洋条纹鲈）
+        url: https://files.nc.gov/deq/documents/2023-06/FF-25-2023(REVISED)%20Striped%20Bass%20Recreational%20Atlantic%20Ocean%20Amendment%207%20Emergency%20Action%20New%20Slot%20FINAL.pdf?VersionId=rv2GyWhXBwoHDVzGz2vou0XNsgGQOPco
+      - title: NCDMF 公告 FF-19-2026（中南部管理区 2026 年 4 月短季）
+        url: https://files.nc.gov/deq/documents/2026-03/FF-19-2026%20CSMA%20STB_Rec%20Open%20Proc%20FINAL-bb_0.pdf?VersionId=_Sq8buGjDYg6K7Z02J5ioSDTzHIch0h4
+      - title: NCDHHS：建议限制食用 Cape Fear 河中下游鱼类（PFAS，2023）
+        url: https://www.ncdhhs.gov/news/press-releases/2023/07/13/ncdhhs-recommends-limiting-fish-consumption-middle-and-lower-cape-fear-river-due-contamination
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 26 英寸（约 66 cm）；萨凡纳河下游 27 英寸。
+    bag_limit: 10/1–6/15 每人每日 3 条；萨凡纳河下游全年每人每日 2 条。
+    seasons:
+      - open:
+          - from: 10-01
+            to: 06-15
+        note: 每年 6/16–9/30 禁止持有（萨凡纳河下游除外，全年可留 2 条、≥27 英寸）。
+    methods: 只能用竿钓；用 4/0 以上的钩和天然饵时必须用非不锈钢、不偏的圆钩。
+    other:
+      - 条纹鲈是南卡 gamefish，不准卖、不准用网捕。
+      - 南卡海水里的条纹鲈主要在河流下游（Winyah 湾的各条河、Cooper 河、Ashepoo-Combahee-Edisto 河、萨凡纳河），海边少见。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 海水总长 22 英寸（约 56 cm）；萨凡纳河 27 英寸。
+    bag_limit: 每人每日 2 条（海水和萨凡纳河都是）。
+    other:
+      - 佐治亚海边的条纹鲈主要在河流下游（萨凡纳河、Ogeechee 河、Altamaha 河等），海滩和码头少见。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/175377771/medium.jpg

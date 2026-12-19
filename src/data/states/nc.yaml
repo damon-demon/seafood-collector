@@ -1,0 +1,205 @@
+name_zh: 北卡罗来纳
+name_en: North Carolina
+coast: atlantic
+order: 11
+timezone: America/New_York
+agency:
+  name: 北卡罗来纳州环境质量部海洋渔业处（NC DEQ Division of Marine Fisheries，NCDMF）
+  url: https://www.deq.nc.gov/about/divisions/marine-fisheries
+license_summary: |
+  16 岁及以上在北卡沿海水域（coastal waters，含各个湾、河口和离岸 0–3 海里大西洋）和联合水域（joint waters）钓或抓任何海水鱼（finfish），都要有沿海休闲钓鱼执照 CRFL（Coastal Recreational Fishing License）；联合水域也可以用野生动物委员会（WRC）的内陆执照。年度执照居民 $20、非居民 $40；10 天执照居民 $9、非居民 $15；居民也可以买内陆+沿海合一的 Unified 执照（$51）或终身执照。用鱼竿、手线、鱼叉、gig、抛网、抄网、小鱼笼抓鱼都算，抛网抓饵鱼（如鲻鱼）也要 CRFL。
+  · 不用 CRFL：16 岁以下；只抓贝类（挖蛤、捡牡蛎、捡海螺等）；用饵和线（手线、蟹网）抓蓝蟹；在买了 blanket 执照的码头上钓鱼（海洋钓鱼码头的执照里都含 blanket 权利，大多数公共海洋码头的门票已包含）；坐买了 blanket 执照的出租船。没有 blanket 执照的码头和船，每个人都要自己的 CRFL。
+  · 每年 7 月 4 日是免费钓鱼日，不用执照，但尺寸和限额照旧。
+  · 在北卡驻扎的外州现役军人（含配偶和 18 岁以下子女）、在北卡上大学的外州学生按居民买执照。
+  · 想用少量商业工具（如多个蟹笼、小拖网、刺网）抓休闲限额，要买 RCGL（Recreational Commercial Gear License，居民 $71、非居民 $501）；从自家岸边或私人码头放 1 个蟹笼不用执照，多于 1 个就要 RCGL。
+  · 钓金枪鱼（黄鳍、蓝鳍、大眼等）、旗鱼、剑鱼、鲨鱼，船上要联邦 HMS Angling Permit（小鲔、大西洋狐鲣、黑鳍金枪鱼不需要）；蓝鳍金枪鱼、旗鱼、剑鱼上岸前要到北卡 HMS 报告站报告。
+  · 从 2025-12-01 起，留下的牙鲆（flounder）、红鼓、斑点海鳟、条纹鲈、犬牙石首鱼都要在当天上报（网上、手机 App 或纸卡）；2026-12-01 起不报会被书面警告，2027-12-01 起罚款 $35 并计入执照扣分。
+  · 执照在 GoOutdoorsNorthCarolina 网上（license.gooutdoorsnorthcarolina.com）、WRC 代理点（很多 Walmart、渔具店）或 DMF 办公室办理。
+zones:
+  - id: north-of-hatteras
+    name_zh: 哈特拉斯角以北
+    short_zh: 哈特拉斯以北
+    name_en: North of Cape Hatteras
+    range: 从弗吉尼亚州界到 Cape Hatteras（北纬 35°15.0321′，哈特拉斯灯塔一带）的所有沿海水域：Currituck、Albemarle、Roanoke、Croatan 湾，Corolla、Duck、Kitty Hawk、Nags Head、Oregon Inlet，Hatteras 岛 Rodanthe 到 Buxton 一段的海滩，Pamlico 湾北部，以及离岸 0–3 海里大西洋。黑鲈按"哈特拉斯以北"规定（5/1–12/31 开放、每日 15 条），scup 也只在这里有州限额。
+  - id: hatteras-to-bogue
+    name_zh: 哈特拉斯角至 Bogue 湾 58 号公路桥
+    short_zh: 哈特拉斯至 Bogue
+    name_en: Cape Hatteras to the NC 58 Bridge (Bogue Sound)
+    range: Cape Hatteras（35°15.0321′N）以南，到 Bogue 湾 NC 58 号公路桥（Cape Carteret–Emerald Isle）向东南延伸到 34°36.3292′N 77°02.5940′W 一线以东/以北：Cape Point、Frisco、Hatteras 村、Ocracoke、Pamlico 湾南部、Core 湾、Cape Lookout、Harkers Island、Beaufort、Morehead City、Atlantic Beach 到 Emerald Isle 大部分。黑鲈按哈特拉斯以南规定（全年、每日 7 条）；蓝蟹在这一侧每年 1/1–1/31 禁止持有。
+  - id: south-of-bogue
+    name_zh: Bogue 湾 58 号公路桥以南
+    short_zh: Bogue 以南
+    name_en: South of the NC 58 Bridge to South Carolina
+    range: NC 58 号公路桥（Bogue 湾）向东南到 34°36.3292′N 77°02.5940′W 一线以西/以南，直到南卡州界：Bogue Inlet、Swansboro、Topsail、Wrightsville Beach、Carolina Beach、Fort Fisher、Cape Fear 河口、Southport、Bald Head、Oak Island、Holden Beach、Ocean Isle 到 Sunset Beach。黑鲈按哈特拉斯以南规定；蓝蟹在这一侧每年 3/1–3/15 禁止持有。
+waters:
+  - id: internal
+    name_zh: 内湾河口（内陆沿海水域）
+    short_zh: 内湾河口
+    zone: hatteras-to-bogue
+    description: COLREGS 分界线以内的北卡内陆沿海水域和联合水域：Currituck、Albemarle、Roanoke、Croatan、Pamlico、Core、Bogue 等湾，各条河口和潮汐河，以及大西洋沿岸水道（ICW）。离岸 0–3 海里大西洋不算。条纹鲈在这里不准留（Albemarle 湾管理区关闭，中南部管理区禁止持有；2026 年只在 Tar-Pamlico 和 Neuse 河上游 4 月开过短季），大西洋 0–3 海里全年可留 1 条。
+regions:
+  - id: northern-obx
+    name_zh: 北外滩（Currituck 到 Oregon Inlet）
+    description: Corolla、Duck、Kitty Hawk、Kill Devil Hills、Nags Head 和 Roanoke 岛（Manteo、Wanchese）。海滩上一个接一个钓鱼码头（Jennette's、Nags Head 等），春秋冲浪钓红鼓、蓝鱼、sea mullet，夏季码头钓西班牙鲅、cobia、王鲭；Oregon Inlet 和 Manteo、Wanchese 是北卡最大的出租船基地，冬季出海钓蓝鳍金枪鱼，春夏钓黄鳍金枪鱼、鬼头刀。离弗吉尼亚 Norfolk 约 1.5–2 小时车程。
+    zones: [ north-of-hatteras ]
+    tide_station: { id: "8651370", name: "Duck Pier", lat: 36.1833, lng: -75.7467 }
+  - id: hatteras-ocracoke
+    name_zh: 哈特拉斯岛与 Ocracoke
+    description: Cape Hatteras 国家海岸（Rodanthe、Avon、Buxton、Frisco、Hatteras 村）和 Ocracoke 岛，几乎全是未开发的国家公园海滩。Cape Point（哈特拉斯角尖端）是全美最有名的冲浪钓点之一，秋季大红鼓、春季蓝鱼；开四驱车上海滩要国家公园 ORV 许可。Hatteras 村是北卡离墨西哥湾流最近的港口之一，出海钓旗鱼、金枪鱼、鬼头刀；Ocracoke 只能坐轮渡去。
+    zones: [ north-of-hatteras, hatteras-to-bogue ]
+    tide_station: { id: "8654400", name: "Cape Hatteras Fishing Pier", lat: 35.2233, lng: -75.635 }
+  - id: crystal-coast
+    name_zh: 水晶海岸（Cape Lookout 到 Emerald Isle）
+    description: Cape Lookout 国家海岸、Harkers Island、Beaufort、Morehead City、Atlantic Beach 和 Bogue Banks（Emerald Isle）。Morehead City 有多条派对船（head boat）出海钓礁区鲷鱼、石斑、炮弹鱼；Beaufort 和 Morehead City 是"大西洋坟场"沉船潜水的基地（U-352 潜艇、沙虎鲨）；秋季 Cape Lookout 一带有大群小鲔。岛后的 Core、Back、Bogue 湾挖蛤、捡牡蛎。
+    zones: [ hatteras-to-bogue, south-of-bogue ]
+    tide_station: { id: "8656483", name: "Beaufort, Duke Marine Lab", lat: 34.71733, lng: -76.67066 }
+  - id: cape-fear
+    name_zh: 开普菲尔海岸（Topsail 到 Fort Fisher）
+    description: Topsail 岛、Wrightsville Beach、Carolina Beach、Kure Beach 和 Fort Fisher，靠近 Wilmington 市。码头和防波堤多，Carolina Beach 北端的 Freeman Park、Fort Fisher 州立休闲区可以开四驱车上海滩冲浪钓；Masonboro、Carolina Beach Inlet 一带后湾钓斑点海鳟、红鼓。
+    zones: [ south-of-bogue ]
+    tide_station: { id: "8658163", name: "Wrightsville Beach", lat: 34.21331, lng: -77.78669 }
+  - id: brunswick
+    name_zh: 布伦瑞克海岸（Southport 到 Sunset Beach）
+    description: Cape Fear 河口的 Southport、Bald Head 岛、Oak Island、Holden Beach、Ocean Isle Beach 和 Sunset Beach（北卡最南端，紧邻南卡 Myrtle Beach）。气候比北部暖，冬季也有斑点海鳟、红鼓；码头夏季钓王鲭、西班牙鲅，海滩冲浪钓佛州鲳鲹、sea mullet。
+    zones: [ south-of-bogue ]
+    tide_station: { id: "8659084", name: "Southport", lat: 33.915, lng: -78.0183 }
+alerts:
+  - title: NCDMF 休闲鱼类尺寸和限额表（官方）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    note: 2026-11-01 生效版本。截至 2026-12-19：所有牙鲆（flounder）禁止持有（2026 年休闲季只有 9/1–9/14）；gag 石斑 8/2 起关闭；红鲷 2026 年只开过 10/9–10/11；斑点海鳟 7/1 起恢复开放（2 月寒潮冻晕后关闭过）；条纹鲈内湾河口不准留、大西洋 0–3 海里全年 1 条 28–31 英寸。表上没有的物种看下面的公告页，或打 252-515-5500。
+  - title: NCDMF 渔业管理公告（Proclamations，季节开关和限额变更）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/fisheries-management-proclamations
+    note: 北卡很多季节和限额（牙鲆季、cobia、礁区鱼、斑点海鳟寒潮关闭、条纹鲈）由主任公告（proclamation）随时调整，规则上"受影响的人有义务自己关注最新公告"。2027-01-01 起新的礁区鱼和 cobia 公告已发布（FF-2-2027、FF-6-2027）。
+  - title: 贝类水质关闭公告和关闭区地图（Polluted Area Proclamations）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+    note: 挖蛤、捡牡蛎前必须查：除了长期关闭区，大雨后常临时关闭大片水域（2026-12-15 起 Onslow、Carteret 一批水域关闭，部分已在 12/17–12/20 重新开放）。关闭区互动地图：https://experience.arcgis.com/experience/2acd481251c34b54be6e35ba7ca8ecf9 ，贝类关闭热线 252-515-5656。
+  - title: 休闲渔获强制上报（Mandatory Harvest Reporting）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/science-and-statistics/mandatory-harvest-reporting
+    note: 留下的牙鲆、红鼓、斑点海鳟、条纹鲈、犬牙石首鱼必须上报（网上表单、手机 App 或纸卡）；只报留下的鱼，放生的不用报。2026-12-01 起不报会被警告，2027-12-01 起罚款。
+activities:
+  tidepool:
+    intro: |
+      北卡没有礁石潮池，"赶海"主要是在外滩岛后面的浅水湾（sound）和潮间带泥滩里挖硬壳蛤（hard clam）、捡牡蛎，以及在沙滩上挖沙蟹当饵。手采贝类不需要任何执照，但每天有数量限制，而且只能在没有被水质关闭的水域采——北卡大片湾区因为污染或大雨会临时关闭，出发前一定要查 DMF 的关闭区地图。
+      硬壳蛤全年可挖（Core 湾、Back 湾、Bogue 湾、Harkers Island 和 Cape Lookout 一带浅滩最多）；野生牡蛎只在 10/15–3/31 手采季；海湾扇贝目前关闭。夏季退潮时在齐膝深的沙泥底用脚踩或小耙子找蛤最舒服。
+    rules:
+      - 手采贝类、海螺不用 CRFL；但如果同时钓鱼，钓鱼要 CRFL。
+      - 硬壳蛤：壳厚 ≥1 英寸（约 2.5 cm），每人每日 100 个，每船每日不超过 200 个。
+      - 牡蛎：手采季 2026-10-15 日出起到 2027-03-31（可能提前关闭）；壳长 ≥3 英寸（约 7.6 cm），每人每日 1 蒲式耳，每船不超过 2 蒲式耳；要在采的地方当场挑拣，小的和空壳放回原处；牡蛎保护区（oyster sanctuaries）禁止采；耙子宽不超过 12 英寸、重不超过 6 磅。
+      - 日落到日出之间禁止采牡蛎和蛤。休闲手采星期日也可以。
+      - 海湾扇贝（bay scallop）季节关闭，禁止持有。海螺（conch、whelk）每人每日 10 个、每船 20 个；贻贝每人 100 个、每船 200 个。
+      - 只能在开放水域采：永久关闭区（码头、码头区、排污口附近）和大雨后的临时关闭区都禁止，关闭区以 DMF 公告和地图为准（热线 252-515-5656）。不准进入私人贝类养殖租用区（用木桩或浮标标出）。
+      - 有海草床（SAV）的地方不准用手钳（hand tongs）。
+      - 生吃牡蛎和蛤有弧菌（Vibrio）风险，尤其是夏季；有伤口别下水。
+    gear:
+      - 潮汐表（低潮前后 1–2 小时）
+      - 潜水靴或旧运动鞋（牡蛎壳很锋利）
+      - 蛤耙或园艺手耙、厚手套
+      - 1 英寸厚度量规、3 英寸牡蛎量尺
+      - 网袋或漂浮篮、装冰的冷藏箱
+      - 手机里存好 DMF 关闭区地图
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（贝类部分）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 SF-1-2026（2026–2027 牡蛎手采季）
+        url: https://files.nc.gov/deq/documents/2026-10/SF-1-2026_Hand%20Harvest%20Oyster-FINAL.pdf?VersionId=nMeJXF2a3m0NXNeSJf1ufvKHj.Io93Un
+      - title: NCDMF 贝类水质关闭公告
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+      - title: NCDMF 休闲执照常见问题（贝类不需要 CRFL）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses/recreational-license-faqs
+      - title: NC 渔业规则 15A NCAC 03K（贝类）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+  shore:
+    intro: |
+      北卡是东海岸岸钓最好的州之一：海滩上一座座长 1,000 英尺左右的钓鱼码头（pier）从 Nags Head 排到 Sunset Beach，多数码头门票已包含钓鱼执照；Outer Banks 和 Cape Lookout 的国家公园海滩可以开四驱车沿着海滩找鱼（surf fishing），Cape Point 秋季的大红鼓非常有名；湾里的码头、桥和潮沟钓斑点海鳟、红鼓、羊头鲷，夏季在码头和小河边用蟹网抓蓝蟹、用抛网撒虾。
+      季节大致是：3–5 月蓝鱼、sea mullet、红鼓进岸；5–10 月西班牙鲅、王鲭（码头 king 钓）、cobia、佛州鲳鲹；9–11 月是最旺的秋季：大红鼓、斑点海鳟、sea mullet、蓝鱼、小鲔；冬季湾里钓斑点海鳟、小红鼓，外滩码头有 dogfish、sea mullet。
+    rules:
+      - 16 岁以上要 CRFL（码头有 blanket 执照的除外）；用抛网、抄网抓鱼也要。
+      - 红鼓只能留 18–27 英寸全长（约 46–69 cm）、每人每日 1 条，禁止用 gig、鱼叉、鱼钩挑；斑点海鳟 14–20 英寸，另可留 1 条 26 英寸以上，每人每日合计 3 条；黑鼓 14–25 英寸，另可留 1 条 25 英寸以上，每日 10 条；羊头鲷 ≥14 英寸、每日 5 条；犬牙石首鱼 ≥12 英寸、每日 1 条；蓝鱼每日 5 条（出租船上 7 条）；西班牙鲅 ≥12 英寸叉长、每日 15 条；王鲭 ≥24 英寸叉长、每日 3 条；spot、大西洋黄鱼各 50 条；鲻鱼每人 100 条。
+      - 牙鲆（所有种类）目前禁止持有；2026 年休闲季只有 9/1–9/14（≥15 英寸、每人每日 1 条），2027 年季节等公告。
+      - 条纹鲈：内湾河口不准留；大西洋 0–3 海里全年每日 1 条，只能 28–31 英寸，用天然饵要用不偏、非不锈钢的圆钩，禁止用 gig、鱼叉、鱼钩挑。
+      - 大海鲢（tarpon）禁止持有，只能钩钓后放生，不准用鱼钩（gaff）、鱼叉或任何穿刺方式。沙虎鲨、沙洲鲨（sandbar）、暗色鲨（dusky）等 20 多种鲨鱼禁止持有，钓到要立即放生，最好不拖出水；其他鲨鱼按 DMF 鲨鱼公告。
+      - 留下的牙鲆、红鼓、斑点海鳟、条纹鲈、犬牙石首鱼要当天上报。有限额的鱼在船上或钓鱼时必须保留头和尾（切成鱼柳要等上岸后）。
+      - 7/1–9/30 晚 7 点到早 7 点在 Pamlico 湾及支流用天然饵，钩子大于 4/0 时必须用圆钩，并在离钩 6 英寸内固定 ≥2 盎司铅坠（保护产卵大红鼓）。
+      - 蓝蟹：壳宽 ≥5 英寸（约 12.7 cm），每人每日 50 只、每船不超过 100 只；未成熟母蟹任何时候不能留，4 月不能留深色抱卵母蟹；58 号公路桥以北/以东 1/1–1/31、以南/以西 3/1–3/15 禁止持有。手线和蟹网不要执照；从私人岸边放 1 个蟹笼可以免执照。
+      - 虾：只用抛网时每人每日 48 夸脱（带头）或 30 夸脱（去头），用船时按每船计算。
+      - 开车上 Cape Hatteras 国家海岸的海滩要国家公园 ORV 许可，部分路段季节性关闭（海龟、鸟类繁殖）；Fort Fisher 和 Carolina Beach 的 Freeman Park 也要买四驱车通行证。
+    gear:
+      - 码头：7–8 英尺中型竿、高低钩钓组（sea mullet、spot、黄鱼）、金属假饵（西班牙鲅、蓝鱼）、长柄网或吊网（码头很高）
+      - 冲浪钓：10–12 英尺冲浪竿、4–8 盎司金字塔铅坠、鱼饵条（虾、沙蚕、鲻鱼块、油鲱块）；钓大红鼓用圆钩鱼饵钓组
+      - 湾里：7 英尺中轻型竿、浮标（popping cork）、软饵和活虾
+      - 量鱼尺（红鼓、斑点海鳟、黑鼓都有上下限）
+      - 捕蟹：蟹网、手线、量蟹尺；抛网撒虾
+    sources:
+      - title: NCDMF 休闲鱼类尺寸和限额表（2026-11-01 生效）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-27-2026（2026 牙鲆休闲季）
+        url: https://files.nc.gov/deq/documents/2026-06/FF-27-2026_RecFlounderSeason_FINAL.pdf?VersionId=F2nydaCobu16NWf.Bv9FyLoOKdjMZ2ST
+      - title: NCDMF 公告 FF-25-2023（修订，大西洋条纹鲈）
+        url: https://files.nc.gov/deq/documents/2023-06/FF-25-2023(REVISED)%20Striped%20Bass%20Recreational%20Atlantic%20Ocean%20Amendment%207%20Emergency%20Action%20New%20Slot%20FINAL.pdf?VersionId=rv2GyWhXBwoHDVzGz2vou0XNsgGQOPco
+      - title: NCDMF 休闲执照常见问题
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses/recreational-license-faqs
+      - title: NC 渔业规则 15A NCAC 03J、03L、03M（钓具、蓝蟹、鱼类）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: Cape Hatteras 国家海岸：钓鱼（NPS）
+        url: https://www.nps.gov/caha/planyourvisit/fishing.htm
+      - title: Cape Hatteras 国家海岸：海滩驾驶 ORV 许可（NPS）
+        url: https://www.nps.gov/caha/planyourvisit/beachactivities.htm
+  boat:
+    intro: |
+      北卡出海的两大特色：一是墨西哥湾流离岸很近（Hatteras 出海单程最短），Oregon Inlet、Hatteras、Morehead City 的出租船（charter）出海钓黄鳍金枪鱼、鬼头刀、刺鲅、旗鱼，冬季还有蓝鳍金枪鱼；二是 Morehead City 的派对船（head boat）半日、全日或过夜航次到外海礁区和沉船钓黑鲈、炮弹鱼、鲷鱼和石斑。近岸小船夏秋拖钓王鲭、西班牙鲅，秋季在 Cape Lookout 追小鲔。
+      礁区鱼（鲷鱼、石斑、炮弹鱼、琥珀鱼等）由南大西洋渔业管理委员会（SAFMC）管理，北卡州水域按同样规定执行；季节一年一变，红鲷每年只开几天。
+    rules:
+      - 每个钓鱼的人要 CRFL，除非船家买了 blanket 执照（出租船一般有，订船时问清楚）；23 英尺以上北卡登记的私人船可以买 10 张 10 天执照的"船只套票"（$150）。
+      - 钓金枪鱼、旗鱼、剑鱼、鲨鱼的私人船要联邦 HMS Angling Permit；蓝鳍金枪鱼、旗鱼、剑鱼上岸前要在北卡 HMS 报告站报告。黄鳍金枪鱼 ≥27 英寸曲叉长、每人每日 3 条；蓝鳍金枪鱼 27 至不足 73 英寸，私人船每船每日 2 条（其中 1 条可为 47–73 英寸），trophy 级（73 英寸以上）2026 年已关闭。
+      - 鬼头刀每人每日 10 条、每船不超过 54 条（派对船每位付费乘客 10 条）；刺鲅每人 2 条；王鲭 ≥24 英寸叉长、3 条；西班牙鲅 ≥12 英寸叉长、15 条；cobia 2027 年 5/1–12/31、≥36 英寸叉长、每人 1 条（另有每船限额）。
+      - 礁区鱼（2027-01-01 起）：gag 石斑和黑石斑 ≥24 英寸、红石斑等 ≥20 英寸，浅水石斑 5/1–12/31、红石斑 6/1–12/31；石斑和方头鱼合计每人 3 条；大琥珀鱼 ≥28 英寸叉长、每人 1 条，4 月关闭；鲷鱼 10 条合计；灰鳞鲀 ≥12 英寸叉长，算在 20 条杂鱼合计里；红鲷只在公布的几天开放（2026 年 10/9–10/11），其余时间禁止持有。gag 2026 年已于 8/2 关闭，2027-05-01 重开。
+      - 钓礁区鱼时船上必须带下沉放流器（descending device，至少 16 盎司重、60 英尺绳）和摘钩器，用天然饵要用不偏、非不锈钢圆钩；鱼要保留头和鳍。SAFMC 划定的海洋保护区（MPA）和特别管理区（SMZ）有额外限制。
+      - 黑鲈：哈特拉斯以北 ≥13 英寸、5/1–12/31 每日 15 条（2026 年）；哈特拉斯以南 ≥13 英寸、全年每日 7 条。
+      - 同一航次同一物种不能既留联邦限额又留州限额；联邦水域（3 海里外）禁止捕条纹鲈和红鼓。
+    gear:
+      - 晕船药（湾流和外海浪大，Hatteras 外的 Diamond Shoals 风浪尤其多）
+      - 派对船一般提供竿、饵，可租竿；自带的话礁区钓用中重型竿、高低钩、8–16 盎司铅坠
+      - 下沉放流器（礁区钓必备，船家一般有）
+      - 冷藏箱和冰、防晒、手套
+      - 现金（船员小费、洗鱼费）
+    sources:
+      - title: NCDMF 休闲鱼类尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: NCDMF 公告 FF-2-2027（2027 cobia）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-2-2027_Cobia%20Open.pdf?VersionId=oS.lnUj1sdVYCY2nHBWYjowOLvg8oyPb
+      - title: SAFMC 南大西洋联邦休闲法规
+        url: https://safmc.net/regulations/
+      - title: NOAA HMS 蓝鳍金枪鱼休闲季节与限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+  dive:
+    intro: |
+      北卡外海被称为"大西洋坟场"（Graveyard of the Atlantic），有数以百计的沉船，包括二战德国潜艇 U-352；Morehead City 和 Beaufort 有专门的潜水船，主要在春末到秋季出海；越往外越受湾流暖水影响，水更清更暖。沉船上最出名的是成群的沙虎鲨（sand tiger shark，只能看，禁止捕捉）和大量入侵的狮子鱼。
+      潜水员可以用鱼枪打大多数礁区鱼，按钓鱼的尺寸和限额，16 岁以上要 CRFL；红鼓、条纹鲈、刺龙虾禁止用鱼枪，大海鲢禁止持有。
+    rules:
+      - 鱼枪打鱼要 CRFL（16 岁以上）；打到的鱼算在休闲限额里，尺寸、季节和钓鱼相同。
+      - 禁止用鱼枪、gig 或鱼钩取红鼓和条纹鲈；大海鲢禁止持有；刺龙虾（spiny lobster）≥3 英寸头胸甲长、每人每趟 2 只，只能手抓，禁止用鱼枪、鱼钩，抱卵的不能留，不能只带尾巴上岸。
+      - 州海洋人工鱼礁上只准用手线、鱼竿和鱼枪。
+      - 沙虎鲨等 20 多种鲨鱼禁止持有和骚扰捕捉。礁区鱼的季节和 gag 石斑等关闭同样适用于鱼枪。
+      - 狮子鱼是入侵种，北卡限额表里没有对它的限制，鼓励清除；鳍棘有毒，用专用夹子和防刺手套。
+    gear:
+      - 夏季 5–7 mm 湿衣，冬季干衣
+      - 潜水旗和水面标记浮标（湾流海流强，必备）
+      - 潜水灯、潜水电脑
+      - 鱼枪、狮子鱼收集筒（打狮子鱼用）、防刺手套
+      - 晕船药
+    sources:
+      - title: NCDMF 休闲鱼类尺寸和限额表（禁捕物种、龙虾）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 M-7-2022（刺龙虾 spiny lobster）
+        url: https://files.nc.gov/deq/documents/2022-04/M-7-2022_SpinyLobster-FINAL.pdf?VersionId=fgUzY9rXEK4g8jWzeI0Xpsw3Ka1Vkws6
+      - title: NC 渔业规则 15A NCAC 03J .0404（人工鱼礁）、03M（鱼类）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: Olympus Dive Center（Morehead City 潜水船）
+        url: https://olympusdiving.com/
+mpa:
+  file: mpa-nc.geojson
+  source: NCDMF
+  url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+verified: 2026-12-19

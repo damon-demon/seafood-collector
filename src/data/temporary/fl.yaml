@@ -1,0 +1,32 @@
+state: fl
+rules:
+  - id: fl-2026-nw-shellfish-red-tide
+    title: 狭长地带 St. Joseph 湾和 Panama City 一带贝类采收区因赤潮关闭
+    species: [ eastern-oyster, hard-clam ]
+    effect: restricted
+    from: 2026-08-15
+    zones: [ panhandle ]
+    area: Gulf 县 St. Joseph 湾（FDACS 采收区 1401，2026-08-15 起关闭）；Bay 县 West Bay（0822）和 North Bay（1012、1022），2026-11-01 起关闭；Bay 县 East Bay（1212），2026-11-17 起关闭。狭长地带其他采收区按 FDACS 当天状态。
+    note: 原因是赤潮藻（Karenia brevis）——会产生神经性贝毒，煮熟也去不掉。关闭期间禁止在这些采收区采牡蛎和蛤（休闲、商业都一样），要等 FDACS 检测合格后才会重新开放，没有预定结束日期。FWC 2026-12-18 报告狭长地带（Bay 县浓度高、Gulf 县很低到中等）仍有赤潮，Bay 和 Gulf 县有死鱼。另外 Escambia 湾（0222）等采收区因降雨也临时关闭，这类关闭变化很快，出发前一定查 FDACS 当天状态。
+    sources:
+      - title: FDACS 西部墨西哥湾采收区当天状态（Pensacola 湾到 Bay 县 East Bay，2026-12-18 发布）
+        url: https://shellfish.fdacs.gov/seas/seas_westgulf.htm
+      - title: FDACS 中部墨西哥湾采收区当天状态（St. Joseph 湾到 Wakulla 县，2026-12-19 发布）
+        url: https://shellfish.fdacs.gov/seas/seas_centralgulf.htm
+      - title: FWC Red Tide Current Status（全州赤潮状态）
+        url: https://myfwc.com/research/redtide/statewide/
+    verified: 2026-12-19
+  - id: fl-2026-irl-shellfish-pyrodinium
+    title: 印第安河潟湖北段两个贝类采收区因有毒甲藻关闭
+    species: [ eastern-oyster, hard-clam ]
+    effect: restricted
+    from: 2026-05-30
+    zones: [ indian-river-lagoon ]
+    area: FDACS 大西洋岸采收区 8001 Body A（Brevard 县北部，2026-05-30 起关闭）和 8201 South Volusia（Volusia 县南部，2026-07-02 起关闭）。潟湖内其他采收区按 FDACS 当天状态（部分因降雨临时关闭）。
+    note: 原因是产毒甲藻 Pyrodinium bahamense（会产生麻痹性贝毒 saxitoxin）。关闭期间禁止在这两个采收区采牡蛎和蛤，等 FDACS 检测合格后才会重新开放，没有预定结束日期。
+    sources:
+      - title: FDACS 大西洋岸采收区当天状态（Fort Pierce 海口到 Tolomato 河，2026-12-18 发布）
+        url: https://shellfish.fdacs.gov/seas/seas_atlantic.htm
+      - title: FDACS Shellfish Harvesting Area Information
+        url: https://www.fdacs.gov/Agriculture-Industry/Aquaculture/Shellfish-Harvesting-Area-Classification/Shellfish-Harvesting-Area-Information
+    verified: 2026-12-19

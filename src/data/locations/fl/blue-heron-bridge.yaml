@@ -1,0 +1,62 @@
+state: fl
+region: southeast-atlantic
+zone: southeast
+name_zh: Blue Heron 大桥岸潜点（Phil Foster 公园）
+name_en: Blue Heron Bridge (Phil Foster Memorial Park, Riviera Beach)
+kind: dive-site
+activities:
+  - dive
+  - shore
+coords:
+  lat: 26.78316
+  lng: -80.04516
+summary: Lake Worth 潟湖里、Blue Heron 大桥下的县立 Phil Foster 公园，是世界知名的浅水岸潜、浮潜点：水深 6–10 英尺，有石灰岩和礁块堆成的 2 英亩浮潜步道，县里介绍常见乌贼、章鱼、斑点鳐和海星。这里以观赏为主：公园水域禁止采集热带鱼，也禁止用刀和鱼枪捕鱼。公园西侧的钓鱼码头和两个钓台可以钓灰笛鲷、羊头鲷和 snook。
+species:
+  - id: mangrove-snapper
+    activities:
+      - shore
+    note: 钓鱼码头和钓台下，夏季和夜里多。州水域 ≥10 英寸 TL、每人 5 条（计入笛鲷合计 10 条）。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴着桥墩和桩柱用虾、蟹。≥12 英寸 TL、每人 8 条。
+  - id: snook
+    activities:
+      - shore
+    note: 桥下灯影里夜钓最多。东南区 28–32 英寸、每人 1 条，12/15–1/31 和 6/1–8/31 禁留；要 snook permit，只能钩钓。潜水时常能看到，但不能用鱼枪。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬季。14–24 英寸、每人 5 条，可含 1 条超过 24 英寸。
+  - id: lionfish
+    activities:
+      - dive
+    no_take: true
+    note: 桥下礁块偶尔能看到。佛州一般鼓励清除狮子鱼，但这里禁止用鱼枪（县公园水域、桥和公共游泳海滩 100 码内），公园规定清除入侵物种也要先拿 FWC 特别许可并经公园批准，所以只看不抓。背鳍有毒刺，不要用手碰。
+best_time: 全年都能潜，夏季水最暖、最平静；一般在高平潮（high slack tide）前后下水，水最清、流最小，具体看 Lake Worth Inlet 的潮汐表。钓鱼冬春羊头鲷，夏季灰笛鲷。
+access: Phil Foster Memorial Park（900 E. Blue Heron Blvd, Riviera Beach）就在大桥东段下面的人工岛上。海滩日出到日落开放，钓鱼码头日出到 22:00；潜水只能在日出到日落之间、救生员看守的游泳区之外进行（团体夜潜要先向县里申请潜水教学许可）。停车位有限，满了会暂时封路，不能在入口排队等。公园有下水坡道（拖车停车要买许可）。
+mpa:
+  status: partial
+  note: 不是海洋保护区，但县公园规定：Phil Foster 公园及其水域（州规则 68B-42 划定的范围）禁止采集、持有任何热带鱼和热带观赏海洋植物；县公园水域禁止用刀或鱼枪捕鱼。普通钓鱼按佛州法规可以，但游泳区、下水坡道和码头禁止钓鱼。
+  url: https://discover.pbc.gov/parks/Locations/Phil-Foster.aspx
+hazards:
+  - 桥下是繁忙的航道和下水坡道出口，一定要拖潜水旗或潜水浮标（水面上的图案至少 12×12 英寸），人待在旗子 100 英尺以内（inlet 和航道里）；船在 100 英尺内必须减到怠速。
+  - 落潮时流很急、能见度差，不要在急流时下水。
+  - 游泳区以外不能游泳，码头、堤岸和坡道都禁止下水游泳。
+tips:
+  - 潜水、浮潜不需要钓鱼执照；在码头钓鱼 16 岁以上要佛州海钓执照（居民可办免费岸钓执照）。
+  - 洗鱼只能在钓鱼码头和堤岸边的 4 个指定洗鱼台。
+  - 公园禁止酒精，也禁止带气球。
+sources:
+  - title: Palm Beach County Parks - Phil Foster Memorial Park（开放时间、潜水、采集禁令、钓鱼区）
+    url: https://discover.pbc.gov/parks/Locations/Phil-Foster.aspx
+  - title: FWC Spearing（禁止鱼枪的区域）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC Lionfish
+    url: https://myfwc.com/fishing/saltwater/recreational/lionfish/
+  - title: FWC Boating Regulations（潜水旗距离）
+    url: https://myfwc.com/boating/regulations/
+  - title: FWC Snook（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+verified: 2026-12-19
+tide_station: { id: "8722588", name: Port of Palm Beach, distance_km: 1.6 }

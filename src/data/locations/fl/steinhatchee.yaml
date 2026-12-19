@@ -1,0 +1,90 @@
+state: fl
+region: big-bend
+zone: big-bend
+name_zh: Steinhatchee 河口（扇贝小镇）
+name_en: Steinhatchee River & Village
+kind: harbor
+activities:
+  - boat
+  - dive
+  - shore
+coords:
+  lat: 29.67119
+  lng: -83.38867
+summary: Big Bend 海岸 Steinhatchee 河口的小渔村，夏季浮潜捡海湾扇贝最热闹：船开出河口到几英尺深的海草床，戴面镜下水用手捡。Fenholloway–Suwannee 扇贝区开得最早（6/15 到 Labor Day），6 月下旬限额减半。其他季节钓斑点海鳟、红鼓（Big Bend 区限额比南部宽），冬季钓羊头鲷。
+species:
+  - id: bay-scallop
+    activities:
+      - dive
+      - boat
+    note: 2027 年预计 6/15–9/6（Labor Day）开放，以 FWC 公告为准。6/15–30 每人 1 加仑带壳或 1 杯去壳、每船 5 加仑带壳或 2 品脱去壳；7/1 起每人 2 加仑带壳或 1 品脱、每船 10 加仑或半加仑。只能用手或抄网，禁止商业采捕。
+  - id: spotted-seatrout
+    activities:
+      - boat
+      - shore
+    note: Big Bend 区全年开放，15–19 英寸、每人 5 条，船上（岸钓则每人）可留 1 条超过 19 英寸。冬季在河里深水处，春秋在海草滩。
+  - id: red-drum
+    activities:
+      - boat
+    note: Big Bend 区 18–27 英寸、每人 1 条，船上合计 4 条。
+  - id: sheepshead
+    activities:
+      - boat
+      - shore
+    note: 冬春在礁石、码头桩边。≥12 英寸 TL、每人 8 条。
+  - id: black-drum
+    activities:
+      - boat
+    note: 14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 近岸浅礁有名的 gag 产地，但墨西哥湾 2027-09-01 前禁留，钓到要放生。
+  - id: spanish-mackerel
+    activities:
+      - boat
+    note: 春夏秋。≥12 英寸 FL、每人 15 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春夏偶见。≥36 英寸 FL、每人 1 条（船上 2 条）。
+  - id: stone-crab
+    activities:
+      - boat
+    note: 10/15–5/1 开放，只收 ≥2⅞ 英寸的蟹钳，每人 1 加仑或每船 2 加仑（取较少者）；最多 5 个笼，16 岁以上要先免费登记。
+best_time: 扇贝 6 月中到 9 月初（7 月起限额放宽）；斑点海鳟、红鼓春秋最好，冬季海鳟集中在河里；羊头鲷 12–3 月。
+access: 小镇在 Taylor 县与 Dixie 县交界的 Steinhatchee 河口，沿 US-19/98 转 FL-51 往海边开。河边有几家 marina 出租船（带扇贝装备）、下水坡道和钓鱼向导；扇贝床在河口外的海草滩，必须坐船去。
+mpa:
+  status: none
+  note: 河口和近岸不在禁渔保护区。远海联邦水域的 Steamboat Lumps 全年、The Edges 每年 1/1–4/30 禁止捕石斑等底鱼（FWC 石斑页）。
+  url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+hazards:
+  - 扇贝季船很多：下水一定要挂潜水旗（船上旗至少 20×24 英寸，放在最高处）。开放水域的船要尽量离潜水旗 300 英尺、河道里 100 英尺，靠近要降到怠速；下水的人在开放水域要待在旗子 300 英尺内。
+  - 夏季午后雷阵雨来得快，看到闪电就回船、回港。
+  - 海草滩水浅，退潮时注意搁浅、保护海草，别在草床上开快船。
+tips:
+  - 坐船捡扇贝要有佛州海钓执照（16 岁以上）；居民的免费 shoreline license 只适用于从岸边走下去、脚不离底的情况。
+  - 自己开船钓底鱼（reef fish）的 16 岁以上人员（65 岁以上也要）需在执照上加免费的 State Reef Fish Survey 标记；墨西哥湾钓底鱼要用非不锈钢、非偏口圆钩，船上带脱钩器和 descending device。
+  - 扇贝壳别倒在河里和近岸游玩区，带回扔垃圾桶或倒在开阔水域。
+  - FDACS 的 Big Bend 贝类采捕区列表里没有 Steinhatchee 一带（最近的南边 Horseshoe Beach 2502 区 12/14 起因降雨关闭），不在开放采捕区就不能挖蛤、采牡蛎。
+sources:
+  - title: FWC Bay Scallops 法规（扇贝区、季节、限额）
+    url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+  - title: FWC Spotted Seatrout 法规（分区）
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Red Drum 法规（分区）
+    url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+  - title: FWC Groupers 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Stone Crab 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/stone-crab/
+  - title: FWC State Reef Fish Survey
+    url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+  - title: FWC Gear Rules（底鱼钓具）
+    url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+  - title: FWC 船只与潜水旗规定
+    url: https://myfwc.com/boating/regulations/
+  - title: FDACS Big Bend 贝类采捕区每日开关状态
+    url: https://shellfish.fdacs.gov/seas/seas_bigbendgulf.htm
+verified: 2026-12-19
+tide_station: { id: "8727695", name: "Steinhatchee River ent., Deadman Bay", distance_km: 0.1 }

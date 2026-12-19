@@ -1,0 +1,144 @@
+name_zh: 大西洋黄鱼
+name_en: Atlantic Croaker
+scientific: Micropogonias undulatus
+aliases: [ 黄花鱼, 石首鱼, 叫鱼, croaker, hardhead（切萨皮克湾、弗吉尼亚叫法）, golden croaker, crocus ]
+category: fish
+fish_group: drum
+edibility: 4
+edibility_note: 和国内的黄花鱼同属石首鱼科，肉白、细嫩、蒜瓣状，味道清甜，很多华人钓友说"就是黄花鱼的味道"；刺不多，清蒸、干煎、红烧都好。肉偏软，要马上冰镇、尽快吃。
+activities: [ shore, boat ]
+summary: 美东中大西洋到墨西哥湾最常钓到的石首鱼之一，能用鱼鳔发出"咕咕"声而得名 croaker；夏秋在海湾、码头、海滩成群咬饵，新手用沙蚕、虾、鱿鱼条就能钓一桶，吃起来很像黄花鱼。
+identification: |
+  体形长椭圆、略侧扁，背部稍拱，吻钝圆、嘴在头的下方；下巴底下有 3–5 对很细的小须（颏须），要凑近才看得清。
+  体色银灰到古铜金黄（夏季产卵前更金黄），背部上半身散布许多褐色小斑点，排成斜向的波浪状细纹。前鳃盖骨后缘有一排锯齿状硬刺，摸起来扎手，所以叫 hardhead。尾鳍后缘略呈双凹（S 形）。
+  常见 8–14 英寸（约 20–35 cm）、半磅到 1 磅多，大的可到 20 英寸、4–5 磅。钓上来时常"咕咕"地叫。
+lookalikes:
+  - name: 点斑鱼（Spot）
+    species: spot
+    note: 常在同一片水域一起上钩；鳃盖后上方有一个明显的圆形大黑斑，体侧是 12–15 条斜向的黄色细条纹，下巴没有须，尾鳍分叉更明显。
+  - name: 黑鼓（Black Drum）幼鱼
+    species: black-drum
+    note: 下巴也有很多小须，但体高、背部高拱，幼鱼体侧有 4–5 条宽的黑色竖带；大个体可超过 50 磅，各州有单独的尺寸限额。
+  - name: 北方王鱼（Northern Kingfish）
+    species: northern-kingfish
+    note: 下巴只有一根粗短的须，身体细长近圆筒形，体侧是几条深色斜带，第一背鳍有一根很长的丝状棘。
+  - name: 银鲈（Silver Perch）
+    scientific: Bairdiella chrysoura
+    note: 同为石首鱼科的小鱼，下巴没有须，体侧银白带黄、没有斑点纹，很少超过 8 英寸；常和 croaker 一起上钩，多数州没有单独规定。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/728603856/medium.jpg
+      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/728603856
+habitat: 从马萨诸塞（少见）到墨西哥湾，往南到阿根廷都有，主要在新泽西以南。喜欢沙泥底、贝壳底的浅水：河口、海湾、潮汐河、码头和桥墩下、牡蛎礁和航道边、海滩碎浪区外的沙沟。春天水温回升后进湾，夏秋最多，入冬游到外海或南下越冬。耐低盐，可以上溯到半咸水河段。
+distribution:
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: 底钓为主：高低钩（top-bottom / high-low rig）或 Carolina 钓组，挂沙蚕（bloodworm）、鲜虾、鱿鱼条、软壳蟹块或人工饵条（Fishbites 一类），抛到沙沟、牡蛎礁边、航道边或码头桥墩下，绷紧线等咬口。码头夜钓在灯光下效果好。船钓在海湾的牡蛎礁、沉船、人工鱼礁和航道边下锚或慢漂。
+  gear: 6.5–7 英尺中轻型竿、10–15 磅线；#2–1/0 的圆钩或细长钩；码头和船上 1–3 盎司铅坠，海滩冲浪钓用 2–4 盎司金字塔铅。
+  best_time: 中大西洋（特拉华湾、切萨皮克湾）5–10 月，7–9 月最多；美东南和墨西哥湾春秋两季最好。傍晚到夜间、涨潮初期和潮流明显时咬口最好。
+  tips: croaker 成群活动，钓到一条就在原地多下几次。咬口是连续的拉扯，不用急着扬竿，用圆钩让它自己吃稳。各州尺寸和限额差别很大（例如有的州 8 或 9 英寸起、每日 25–50 条），先查本州规定。
+eating:
+  taste: 肉白、细嫩、蒜瓣状，带甜味，和黄花鱼、小黄鱼口感很像；大个体肉更厚实。
+  prep: 钓上后马上放血、放冰。刮鳞、去鳃去内脏，整条清蒸或两面划刀干煎。头里有两块白色的"鱼脑石"（耳石），是石首鱼的特征。肉偏软，冷冻后容易散，当天或第二天吃最好。
+  recipes: [ 清蒸黄花鱼, 雪菜黄鱼, 干煎黄鱼, 红烧黄鱼, 椒盐黄鱼, 黄鱼豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - 前鳃盖骨边缘的锯齿硬刺和背鳍棘都很尖，抓鱼时用毛巾按住或戴手套，从背后往下捋鳍。
+    - 城市港口和工业河段附近钓的鱼可能有州卫生部门的 PCB 等食用建议，吃之前查所在州的鱼类食用建议。
+regulations:
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 8 英寸（约 20 cm）全长。
+    bag_limit: 每人每日 50 条。
+    other:
+      - 夏秋在特拉华湾的码头、浅滩和 Indian River 湾常见，用沙蚕、鱿鱼条、蛤肉底钓。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放；马里兰法规表里叫 Croaker（Hardhead）。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥9 英寸（约 23 cm）。
+    bag_limit: 每人每日 25 条。
+    other:
+      - 食用建议（MDE）：上湾、中湾和下湾的 croaker 每月最多 4 餐。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 50 条；出租船另外可以按载客量每人多留 50 条当活饵。
+    other:
+      - VDH 鱼类食用建议：Little Creek（Norfolk/Virginia Beach）的黄花和斑点鱼每月最多 2 餐；Tabb Creek（Poquoson）的黄花每月最多 2 餐。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Croaker）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-1370 Pertaining to Atlantic Croaker
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1370/
+      - title: VDH 鱼类食用建议
+        url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 50 条。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-24-2021（大西洋黄鱼休闲限额）
+        url: https://files.nc.gov/deq/documents/2021-10/FF-24-2021%20ATLANTIC%20CROAKER-RECREATIONAL%20LIMIT_FINAL.pdf?VersionId=K5du88lI3b1FQq8HJK7.VWiChiDn7i_B
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 没有尺寸限制。
+    bag_limit: 大西洋黄鱼（croaker）、spot 和 whiting（王鱼类）三类合计每人每日 50 条（只算钩钓）。
+    other:
+      - 南卡说的 whiting 指王鱼属（kingfish，Menticirrhus）的几种，包括南方王鱼和北方王鱼。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 没有尺寸限制。
+    bag_limit: 每人每日 25 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放；大西洋一侧（Nassau 到 Miami-Dade 县，不含 Monroe 县）有条数限额，墨西哥湾一侧和 Monroe 县按重量算。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 无。
+    bag_limit: 大西洋州水域每人每日 50 条（2021-12-01 起，黄鱼和斑点鱼 spot 各算各的）；墨西哥湾州水域（含 Monroe 县）每人每日 100 磅。
+    sources:
+      - title: FWC Spot and Atlantic Croaker
+        url: https://myfwc.com/fishing/saltwater/recreational/spot-croaker/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/38473136/medium.jpg
+  credit: (c) NOAA Photo Library, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/38473136

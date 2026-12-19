@@ -1,0 +1,50 @@
+state: nc
+region: hatteras-ocracoke
+zone: hatteras-to-bogue
+name_zh: Ocracoke 岛南端（South Point 与 Ocracoke Inlet）
+name_en: Ocracoke Island – South Point & Ocracoke Inlet
+kind: beach
+activities: [ shore ]
+coords: { lat: 35.0642, lng: -76.0161 }
+summary: Ocracoke 是只能坐轮渡或船去的离岛，16 英里海滩几乎全是国家公园；岛南端靠 Ocracoke Inlet 的 South Point 是冲浪钓红鼓、蓝鱼、西班牙鲅的好地方，人比 Cape Point 少得多。岛后的 Pamlico 湾浅滩夏季有斑点海鳟和红鼓。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: 秋季大红鼓，春季也有；只留 18–27 英寸 1 条。
+  - id: bluefish
+    activities: [ shore ]
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季金属假饵。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: inlet 和湾边潮沟。
+  - id: southern-kingfish
+    activities: [ shore ]
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏季用沙蟹。
+  - id: cobia
+    activities: [ shore ]
+    note: 5–6 月偶有。
+  - id: spot
+    activities: [ shore ]
+best_time: 9–11 月红鼓和蓝鱼最好；4–6 月蓝鱼、cobia、红鼓；夏季清晨西班牙鲅。
+access: 从 Hatteras 村坐 NCDOT 轮渡到 Ocracoke 岛北端，再沿 NC 12 开到村子；另有从 Swan Quarter、Cedar Island 出发的长航线轮渡（时刻表和是否要预约看 NCDOT 渡轮网站）。开车上海滩要国家公园 ORV 许可，南端是否开放随鸟类和海龟繁殖季变化，以 go.nps.gov/beachaccess 和现场标志为准。
+mpa:
+  status: nearby
+  note: 在 Cape Hatteras 国家海岸内，钓鱼按北卡法规；繁殖季部分海滩封闭。
+  url: https://www.nps.gov/caha/planyourvisit/beachactivities.htm
+hazards:
+  - Ocracoke Inlet 水流非常急，不要下水游泳或涉水太深。
+  - 岛上补给有限，开车上海滩带足水、拖车绳和铲子。
+tips:
+  - 轮渡码头和村子里有渔具店；夏季轮渡排队时间长，早点出发。
+  - 大红鼓尽快放生；不要的鳐鱼、鲨鱼活着放回。
+sources:
+  - title: NPS：Cape Hatteras 国家海岸钓鱼
+    url: https://www.nps.gov/caha/planyourvisit/fishing.htm
+  - title: NPS：Cape Hatteras 海滩活动与 ORV 许可
+    url: https://www.nps.gov/caha/planyourvisit/beachactivities.htm
+verified: 2026-12-19
+tide_station: { id: TEC2793, name: Ocracoke Inlet, distance_km: 0.3 }

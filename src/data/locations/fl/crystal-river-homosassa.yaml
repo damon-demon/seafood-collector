@@ -1,0 +1,91 @@
+state: fl
+region: big-bend
+zone: big-bend
+name_zh: Crystal River 与 Homosassa（扇贝和海牛）
+name_en: Crystal River & Homosassa (Kings Bay)
+kind: harbor
+activities:
+  - boat
+  - dive
+  - shore
+coords:
+  lat: 28.89485
+  lng: -82.59747
+summary: Citrus 县两条泉水河的出海口。夏季（7/1–9/24）从 Crystal River、Homosassa 坐船出河口到海草床浮潜捡扇贝，是 Big Bend 最热门的扇贝区；平时在河口、牡蛎礁和近岸浅礁钓斑点海鳟、红鼓、羊头鲷。冬季海牛进 Kings Bay 的温泉避寒，每年 11/15–3/31 Kings Bay 的 7 个温水海牛保护区封闭禁入，湾内另有限速区。
+species:
+  - id: bay-scallop
+    activities:
+      - dive
+      - boat
+    note: Levy–Citrus–Hernando 区每年 7/1–9/24。每人 2 加仑带壳或 1 品脱去壳，每船 10 加仑带壳或半加仑去壳；只能用手或抄网。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: Big Bend 区全年开放，15–19 英寸、每人 5 条，船上可留 1 条超过 19 英寸。
+  - id: red-drum
+    activities:
+      - boat
+      - shore
+    note: Big Bend 区 18–27 英寸、每人 1 条，船上合计 4 条。
+  - id: sheepshead
+    activities:
+      - boat
+      - shore
+    note: 冬春在牡蛎礁、码头桩边。≥12 英寸 TL、每人 8 条。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 夏季近岸礁石。州水域 ≥10 英寸 TL、每人 5 条。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 近岸浅礁常见，但墨西哥湾 2027-09-01 前禁留。
+  - id: cobia
+    activities:
+      - boat
+    note: 春夏。≥36 英寸 FL、每人 1 条（船上 2 条）。
+  - id: tarpon
+    activities:
+      - boat
+    note: 春末夏初 Homosassa 外海有大海鲢。只能钓了放，超过 40 英寸必须留在水里。
+  - id: stone-crab
+    activities:
+      - boat
+    note: 10/15–5/1 开放，只收 ≥2⅞ 英寸的蟹钳，每人 1 加仑或每船 2 加仑（取较少者）；最多 5 个笼，16 岁以上要先免费登记。
+  - id: blue-crab
+    activities:
+      - boat
+      - shore
+    note: 不限大小，每人每日 10 加仑，抱卵的蟹禁留。2027 年 7/20–29 Hernando 到 Wakulla 各县禁用标准蟹笼（抄网、折叠笼仍可）。
+best_time: 扇贝 7/1–9/24（7 月最好）；海鳟、红鼓春秋最好；冬季（11 月中–3 月）看海牛，但很多水域封闭。
+access: Crystal River 市在 US-19 旁，Kings Bay 周边有多个城市和私营下水坡道、出租船、扇贝向导（Pete's Pier 等 marina）；船沿 Crystal River 往西出海；Homosassa 在南边，从 Homosassa River 出海。岸钓可去 Fort Island Trail 尽头的 Fort Island Gulf Beach。
+mpa:
+  status: partial
+  note: Crystal River 国家野生动物保护区（海牛保护区）：保护区水域（不到 Kings Bay 的 5%，包括 Three Sisters Springs 内泉、King Spring/Tarpon Hole、Warden Key 周围）全年禁止钓鱼；11/15–3/31 七处温泉海牛避难区生效，所有海牛避难区（封闭水域）禁止一切钓鱼和进入。Kings Bay 其他水域可钓。
+  url: https://www.fws.gov/locations/crystal-river-national-wildlife-refuge/fishing
+hazards:
+  - 海牛多，Kings Bay 有海牛保护限速区（见保护区网站的限速区地图），开船要盯着水面，别撞到海牛；不要追赶、打扰海牛。
+  - 扇贝季下水必须挂潜水旗，船要远离别人的潜水旗（开放水域 300 英尺、河道 100 英尺）。
+  - 夏季午后雷阵雨。
+tips:
+  - 扇贝壳别倒在 Homosassa River、Crystal River 里——堆积的壳会伤到游泳的人、压坏海草，扔垃圾桶或倒在开阔水域。
+  - 坐船捡扇贝要佛州海钓执照（16 岁以上）；居民的免费 shoreline license 只适用于从岸边走下去、脚不离底的情况。
+  - Citrus 县贝类采捕区（FDACS 3701、3702）12/14 起因降雨关闭，不要挖蛤、采牡蛎。
+  - 海牛季去 Three Sisters Springs 只能走木栈道（陆上要买票）；划船进泉只在 4/1–11/14。保护区发许可给多家商家做海牛浮潜团，名单见保护区网站。
+sources:
+  - title: USFWS Crystal River NWR（海牛季 11/15–3/31、访客信息）
+    url: https://www.fws.gov/locations/crystal-river-national-wildlife-refuge
+  - title: USFWS Crystal River NWR Fishing（禁钓水域）
+    url: https://www.fws.gov/locations/crystal-river-national-wildlife-refuge/fishing
+  - title: FWC Bay Scallops 法规（Levy–Citrus–Hernando 区、丢壳提醒）
+    url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+  - title: FWC Spotted Seatrout 法规（分区）
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Blue Crab 法规（2027 年单数年蟹笼关闭期）
+    url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
+  - title: FDACS Big Bend 贝类采捕区每日开关状态
+    url: https://shellfish.fdacs.gov/seas/seas_bigbendgulf.htm
+  - title: FWC 船只与潜水旗规定
+    url: https://myfwc.com/boating/regulations/
+verified: 2026-12-19
+tide_station: { id: "8727343", name: Kings Bay, distance_km: 0.4 }

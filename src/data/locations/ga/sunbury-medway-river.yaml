@@ -1,0 +1,65 @@
+state: ga
+region: liberty-mcintosh
+zone: statewide
+name_zh: Sunbury 与 Medway River 贝类区
+name_en: Sunbury Boat Ramp & Medway River Public Harvest Area
+kind: bay-shore
+activities:
+  - boat
+  - tidepool
+coords:
+  lat: 31.764377
+  lng: -81.278903
+summary: Liberty 县海边的历史小村 Sunbury（旁边是独立战争时期的 Fort Morris 遗址），Medway River 边有 CRD 公共船坡；往下游的 Medway River 公共采集区是 Liberty 县的休闲贝类区，秋冬到春季采牡蛎、全年挖蛤，河里钓红鼓、斑点海鳟、羊头鲷，夏秋撒网捕白虾。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在 Medway River 采集区里；6/1–9/30 关闭；≥3 英寸、每人每日 2 蒲式耳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 全年；≥¾ 英寸厚。
+  - id: red-drum
+    activities:
+      - boat
+    note: 牡蛎礁和潮沟口；2027 年起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋冬；≥14 英寸、15 条。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 码头桩、沉木边。
+  - id: black-drum
+    activities:
+      - boat
+    note: 春季；≥14 英寸。
+  - id: penaeid-shrimp
+    activities:
+      - boat
+    note: 食用虾季内用 ≥⅝ 英寸网目的手抛网；佐治亚禁止诱饵捕虾。
+  - id: blue-crab
+    activities:
+      - boat
+    note: ≥5 英寸；每人每日 1 蒲式耳。
+best_time: 采牡蛎 10 月到次年 5 月的大退潮日；钓鱼春秋最好；白虾 8–11 月。
+access: I-95 Exit 76 往东走 GA-38 约 4.4 英里到 Fort Morris Rd，左转约 3.1 英里，过 Fort Morris 遗址后走右边岔路到 Sunbury 船坡（CRD 资料，铺装坡道和停车场、有浮码头）。采集区在船坡下游，要坐船去，边界看 CRD 的 Liberty/Bryan 县地图。
+mpa:
+  status: none
+  note: 不在海洋保护区内。只能在采集区里采贝；采之前打 (912) 264-7218 确认没有临时关闭。
+hazards:
+  - 潮差大（6–9 英尺），退潮后潮沟里大片露滩，船容易搁浅。
+  - 夏季蚊子、沙蝇和雷雨多。
+tips:
+  - 要佐治亚钓鱼执照和免费 SIP（16 岁以上）。
+sources:
+  - title: 佐治亚 CRD：Liberty County - Sunbury Boat Ramp
+    url: https://coastalgadnr.org/Sunbury
+  - title: 佐治亚 CRD：Shellfish - Recreational（采集区和县地图）
+    url: https://coastalgadnr.org/Shellfish/Recreational
+  - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+    url: https://coastalgadnr.org/Limits
+verified: 2026-12-19
+tide_station: { id: "8672875", name: "Sunbury, Medway River", distance_km: 0.3 }

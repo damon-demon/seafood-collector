@@ -1,0 +1,55 @@
+state: md
+region: upper-bay
+zone: chesapeake
+waters: [ bay-mainstem ]
+name_zh: Sandy Point 州立公园
+name_en: Sandy Point State Park
+kind: bay-shore
+activities:
+  - shore
+  - boat
+coords:
+  lat: 39.0120
+  lng: -76.3944
+summary: Annapolis 东北、Chesapeake Bay Bridge 西桥头脚下的州立公园，面对切萨皮克湾湾体。沙滩上有标示的钓鱼区，可以在石头防波堤上钓，船坡旁有捕蟹码头。公园有 22 条下水坡道，是巴尔的摩—华盛顿一带最热门的岸边捕蟹、钓鱼点。夏秋用手线和折叠蟹笼捕蓝蟹，钓 spot、croaker、白鲈和蓝鱼；春秋在桥墩一带钓条纹鲈。
+species:
+  - id: blue-crab
+    activities: [ shore, boat ]
+    note: 6–10 月最好，捕蟹码头和防波堤用手线、抄网、折叠蟹笼。只留公蟹，7/15 起硬壳 ≥5¼ 英寸。这里算湾体，休闲捕蟹到下午 5 点结束（手线和抄网不限时）；星期三只能用手线和抄网。
+  - id: spot
+    activities: [ shore, boat ]
+    note: 7–10 月，沙蚕切小段配小钩，也可以抓来做活饵钓条纹鲈。
+  - id: atlantic-croaker
+    activities: [ shore, boat ]
+    note: 6–9 月，傍晚和夜里最好；≥9 英寸、每日 25 条。
+  - id: striped-bass
+    activities: [ shore, boat ]
+    note: 防波堤和 Bay Bridge 桥墩一带。湾体 5 月开放；6/1–7/31、9/1–12/5 留 19–24 英寸 1 条，8 月全面禁钓；用饵必须用圆钩。
+  - id: bluefish
+    activities: [ shore, boat ]
+    note: 夏秋偶尔有小蓝鱼成群追饵；≥8 英寸、岸钓每日 5 条。
+  - id: atlantic-menhaden
+    activities: [ shore ]
+    note: 可以用手抛网（半径 ≤10 英尺）抓来做饵，不限量。
+best_time: 6–10 月捕蟹、钓 spot 和 croaker；4–5 月和 10–11 月条纹鲈（4 月只能钓了放，以当年规定为准）。
+access: 从 US-50/301 往东，过 Bay Bridge 前最后一个出口（Exit 32）进公园。日间开放 7:00 到日落，收门票（价格以州公园官网为准）。钓鱼和下水 24 小时开放，但入园的人都必须在钓鱼，小孩也算。游泳区内禁止钓鱼，只能在沙滩标示的钓鱼区和防波堤钓。
+mpa:
+  status: none
+  note: 不在海洋保护区内。附近湾里有牡蛎保护区，但岸钓和捕蟹不受影响。
+hazards:
+  - 夏末湾里常有海荨麻水母（sea nettle），涉水捕蟹穿长裤。
+  - 防波堤石头湿滑，夏季周末停车场常满，下午可能暂停进场。
+  - Bay Bridge 下航道船多，开船注意大船和湾面风浪。
+tips:
+  - 星期三除了手线和抄网不准捕蟹，周三周四碰上假日的那一周例外。
+  - 用手线和抄网不用捕蟹执照，但只能留 2 打公硬壳蟹；用折叠蟹笼要办休闲捕蟹执照。
+  - 这里不是免执照区，16 岁以上钓鱼要 Bay and Coastal 执照。
+sources:
+  - title: Maryland Park Service：Sandy Point 州立公园（开放时间、钓鱼区、捕蟹码头）
+    url: https://dnr.maryland.gov/publiclands/Pages/southern/sandypoint.aspx
+  - title: 马里兰蓝蟹规定：切萨皮克湾
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+  - title: 马里兰 2026 条纹鲈规定
+    url: https://www.eregulations.com/maryland/fishing/striped-bass
+verified: 2026-12-19
+tide_station: { id: "8575229", name: "Mountain Point, Magothy River", distance_km: 6.5 }

@@ -1,0 +1,48 @@
+state: md
+region: middle-bay
+zone: chesapeake
+name_zh: Cambridge Long Wharf（免执照钓鱼区）
+name_en: Long Wharf Park, Cambridge
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 38.5753
+  lng: -76.0712
+summary: 东岸 Dorchester 县 Cambridge 市区、Choptank 河南岸的滨水公园。从 Cambridge Creek 市营游艇港南端的护岸，到港口入口东防波堤尽头，都是 DNR 指定的免执照钓鱼区，只要免费登记就能钓。夏秋在这里钓白鲈、spot、croaker 和条纹鲈，用手线捕蓝蟹，适合带孩子。
+species:
+  - id: blue-crab
+    activities: [ shore ]
+    note: 用手线或抄网不要捕蟹执照，每人每天 2 打公硬壳蟹、1 打软壳或 peeler。在支流，捕蟹时间到日落。
+  - id: striped-bass
+    activities: [ shore ]
+    note: Choptank 河属于支流，5 月除了下游 Holland Point–Chapel Creek 一线以下都不开放。6/1–7/31、9/1–12/5 可以留 19–24 英寸 1 条，8 月全面禁钓。秋季清晨傍晚用亮片或软饵。
+  - id: spot
+    activities: [ shore ]
+    note: 夏秋用沙蚕。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季；≥9 英寸、25 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 夏秋偶尔有小蓝鱼。
+best_time: 6–10 月。
+access: 在 Cambridge 市区 High Street 北端靠水的 Long Wharf Park，从 US-50 进城沿 High Street 往北走到底。公园有路边停车位，护岸和防波堤开放步行进入。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 护岸边没有围栏的地方小心孩子落水。
+tips:
+  - 免执照区只免执照，仍然要在 MD Outdoors 网站免费办 Maryland Saltwater Angler Registration，尺寸、限额照常适用。
+  - 白鲈（white perch）用钩钓不限尺寸、不限量，是这里最常见的鱼。
+  - MDE 对 Choptank 河的部分鱼种另有食用建议，详见 MDE 网站。
+sources:
+  - title: 马里兰免执照钓鱼区（Cambridge Long Wharf）
+    url: https://www.eregulations.com/maryland/fishing/license-free-fishing-areas
+  - title: 马里兰 2026 条纹鲈规定（5/16–31 支流开放范围）
+    url: https://www.eregulations.com/maryland/fishing/striped-bass
+  - title: 马里兰蓝蟹规定：切萨皮克湾
+    url: https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay
+verified: 2026-12-19
+tide_station: { id: "8571892", name: Cambridge, distance_km: 0.9 }

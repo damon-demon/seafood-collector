@@ -1,0 +1,59 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+name_zh: Cape Lookout 国家海岸（灯塔与 Lookout Bight）
+name_en: Cape Lookout National Seashore – Lighthouse & Lookout Bight
+kind: beach
+activities: [ shore, tidepool ]
+coords: { lat: 34.6133, lng: -76.5383 }
+summary: 没有桥、没有公路的无人离岛国家海岸，只能坐船去。灯塔南边的 Cape Lookout 尖端和 Lookout Bight 是春秋冲浪钓红鼓、蓝鱼、西班牙鲅的好地方；每年 10–11 月附近海面有成群的小鲔（false albacore），是全美飞蝇钓和轻型假饵钓小鲔的圣地。岛后浅水湾可以挖硬壳蛤。
+species:
+  - id: red-drum
+    activities: [ shore ]
+    note: 春秋；只留 18–27 英寸 1 条。
+  - id: bluefish
+    activities: [ shore ]
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏秋金属假饵。
+  - id: false-albacore
+    activities: [ shore ]
+    note: 10–11 月鱼群靠近 Lookout Bight 和海滩时可以从岸上抛小金属假饵；多数人坐船追。目前北卡不限量，鼓励放生。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋季 Lookout Bight 和岛后湾里。
+  - id: southern-kingfish
+    activities: [ shore ]
+  - id: florida-pompano
+    activities: [ shore ]
+    note: 夏季碎浪区。
+  - id: cobia
+    activities: [ shore ]
+    note: 5–6 月。
+  - id: hard-clam
+    activities: [ tidepool ]
+    note: 岛后浅水沙泥滩；壳厚 ≥1 英寸、每人 100 个；先查关闭区地图。
+  - id: whelk
+    activities: [ tidepool ]
+    note: 每人每日 10 个。
+best_time: 公园官方说春秋两季是这里最好的钓鱼季；小鲔 10–11 月，红鼓 9–11 月和 4–5 月，夏季西班牙鲅和佛州鲳鲹。
+access: 岛上没有桥，只能坐船：从 Harkers Island、Beaufort 等地坐国家公园特许的渡船，或自己开船。岛上没有钓鱼码头，也没有公园船位；Beaufort、Morehead City、Atlantic Beach 有出租船。岛上没有商店，水、食物、饵都要自己带。
+mpa:
+  status: nearby
+  note: 整个海岸是国家公园，钓鱼按北卡法规（16 岁以上要 CRFL）；鸟类和海龟繁殖区季节性封闭。
+  url: https://www.nps.gov/calo/planyourvisit/fishing.htm
+hazards:
+  - 离岛没有遮阴、淡水和医疗，夏季注意中暑和蚊虫；天气变化快，看好回程渡船时间。
+  - 尖端水流很急，不要下水游泳。
+tips:
+  - 坐渡船带鱼竿和冷藏箱前，先问渡船公司能不能带、要不要另付费。
+  - 国家公园提醒：在公园水域吃野生鱼贝有汞等风险，参考州的食用建议。
+sources:
+  - title: NPS：Cape Lookout 国家海岸钓鱼
+    url: https://www.nps.gov/calo/planyourvisit/fishing.htm
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+  - title: NCDMF 贝类水质关闭公告
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+verified: 2026-12-19
+tide_station: { id: "8656841", name: Cape Lookout Bight, distance_km: 0 }

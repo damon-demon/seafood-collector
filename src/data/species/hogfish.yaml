@@ -1,0 +1,106 @@
+name_zh: 猪齿鱼
+name_en: Hogfish
+scientific: Lachnolaimus maximus
+aliases: [ 猪鱼, 大猪齿鱼, 长鳍猪齿鱼, hogfish, hog snapper（俗称，不是笛鲷）, boca colorada, captain（大公鱼） ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 被很多人认为是美东南最好吃的礁鱼：肉雪白、细嫩、带一点像扇贝的甜味；礁岛群餐馆菜单上的"hog snapper"就是它。
+activities: [ dive, boat ]
+summary: 隆头鱼科的大个子，长着一张"猪鼻子"似的长嘴，在礁石边的沙底上拱螃蟹和贝类吃；很少咬钩，主要靠潜水用鱼枪打，是佛州礁岛群和墨西哥湾东部鱼枪手最想要的鱼之一。
+identification: |
+  身体高、侧扁，吻部长而突出，嘴能向前伸出（像猪拱地），上下颌前端有粗壮的犬齿。背鳍前面 3–4 根硬棘拉成很长的丝状，背鳍软条部、臀鳍末端和尾鳍上下叶的尖角也延长。
+  颜色变化很大：小鱼和母鱼多是白色、粉色到红褐色带斑驳；大公鱼从吻部到背鳍前部有一大块深紫褐色的"面罩"，胸鳍基部后方有一个黑斑。
+  常见 2–8 磅，最大约 3 英尺、20 磅以上。猪齿鱼"先雌后雄"，一群母鱼由一条大公鱼带领。
+lookalikes:
+  - name: 西班牙猪齿鱼（Spanish Hogfish）
+    scientific: Bodianus rufus
+    note: 小得多（一般不到 1 英尺），上半身紫蓝色、下半身鲜黄色，背鳍前面没有长丝；常在礁石上帮别的鱼清洁寄生虫。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/476038197/medium.jpg
+      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/476038197
+  - name: 羊头鲷（Sheepshead）
+    species: sheepshead
+    note: 都在礁石和桥墩边找贝类吃，但羊头鲷身上是黑白相间的竖条纹，嘴里是像人的门牙一样的板状牙，背鳍前面没有长丝。
+habitat: |
+  大西洋西部从北卡（偶尔到新英格兰）到巴西，佛州、巴哈马和加勒比最多；佛州两侧都有，以礁岛群、东南沿海礁石和墨西哥湾东部的硬底最常见。
+  在礁石、岩脊旁的沙地、碎石底和海草区觅食，吃螃蟹、海胆、蛤和其他贝类；水深从几英尺到 100 多英尺都有，墨西哥湾东部可到 200 英尺以上。
+distribution:
+  nc: [ crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    潜水：最主要的方法。用手矛（pole spear）、夏威夷弹弓（Hawaiian sling）或鱼枪，慢慢贴近在沙底觅食的鱼；猪齿鱼好奇心强，潜水员不动时它有时会自己靠过来。
+    钓鱼：猪齿鱼很少咬钩，但在礁石边用小钩挂活虾、小螃蟹贴底钓有时能钓到；前导要细、钓组要轻。
+  gear: 潜水装备（面镜、呼吸管、脚蹼或水肺）、手矛或鱼枪、潜水旗；钓鱼用轻型到中型竿、15–20 磅氟碳前导、1/0–2/0 钩、活虾。
+  best_time: 夏季水清、风浪小的日子最适合潜水；能不能留鱼看当地季节（佛州大西洋一侧每年只有 5–10 月开放）。
+  tips: 慢慢下潜、不要正面追，侧着接近；瞄准鳃盖后方。大鱼是领着整群母鱼的公鱼，少打大公鱼对种群更好。
+eating:
+  taste: 白肉、细嫩、偏甜，有类似扇贝和蟹肉的鲜味，刺少。
+  prep: 刮鳞或剥皮后切鱼排；肉很嫩，不要做得太久。
+  recipes: [ 香煎猪齿鱼排, 炸鱼块, 清蒸整鱼, 柠檬黄油烤鱼, 炸鱼玉米饼（fish tacos） ]
+safety:
+  level: low
+  notes:
+    - 犬齿和背鳍硬棘能伤手，摘钩和处理时注意。
+    - 在加勒比和佛州南部礁区，大型礁鱼（包括猪齿鱼）偶有雪卡毒报道；不吃内脏、肝和鱼卵。
+    - 潜水打鱼要挂潜水旗，注意船只往来、水流和深度。
+regulations:
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）；鱼枪打鱼也要。
+    min_size: ≥17 英寸叉长（约 43 cm）。
+    bag_limit: 每人每日 2 条。
+    other:
+      - 北卡外海较少见，多是潜水员在礁区和沉船上用鱼枪打到。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 两边规定不同：墨西哥湾 Cape Sable（北纬 25°09′）以北全年开放、每人 5 条；大西洋一侧和 Cape Sable 以南（包括整个礁岛群）只在 5/1–10/31 开放、每人 1 条。州和联邦水域规定一致。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打猪齿鱼，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 墨西哥湾（Cape Sable 以北）叉长 14 英寸；大西洋和礁岛群叉长 16 英寸。
+    bag_limit: 墨西哥湾（Cape Sable 以北）每人每日 5 条；大西洋和礁岛群每人每日 1 条。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 墨西哥湾 Cape Sable 以北全年开放。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 05-01
+            to: 10-31
+        note: 大西洋州水域和联邦水域、以及 Cape Sable 以南（礁岛群两侧）每年 5/1–10/31 开放。Biscayne 国家公园另有规定。
+    methods: 可以用鱼枪、鱼叉（gig）、钓竿、拖网（seine）和手抛网。用鱼枪要遵守佛州限制：Monroe 县 Long Key 以北到 Miami-Dade 县界、州立公园水域、公共海滩/码头/可钓鱼的桥 100 码内、露出水面的防波堤 100 英尺内都不能用；禁止使用循环呼吸器（rebreather）、动力头（powerhead）打鱼。
+    other:
+      - 大西洋礁鱼装备规定：脱钩器；州水域用非不锈钢钩，北纬 28° 以北用天然饵时要用无偏角圆钩。墨西哥湾也要带脱钩器和 descending device 或放气针。
+    sources:
+      - title: FWC Hogfish
+        url: https://myfwc.com/fishing/saltwater/recreational/hogfish/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.0036(3) 猪齿鱼限额）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: FWC Spearing（鱼枪禁用范围）
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+      - title: FWC State Reef Fish Survey
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/124637/medium.jpg
+  credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/124637

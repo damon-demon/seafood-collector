@@ -1,0 +1,68 @@
+state: va
+region: eastern-shore-seaside
+zone: coastal
+name_zh: Assateague 海滩弗吉尼亚段（冲浪钓）
+name_en: Assateague Island Beach (Virginia District)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 37.8905
+  lng: -75.3405
+summary: Chincoteague 外面 Assateague 岛的大西洋海滩，弗吉尼亚段由国家野生动物保护区和国家海岸管理。春秋冲浪钓红鼓、条纹鲈、蓝鱼，夏季钓 kingfish、斑点鱼、黄花和比目鱼。办越野车许可可以开车上南段越野车区（OSV）钓鱼。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 4–5 月和 9–11 月洄游季；只留 18–26 英寸、每日 3 条，大鱼放回。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 沿海区 1/1–3/31、5/16–12/31，只留 28–31 英寸、每日 1 条；用饵必须用圆钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋；不限尺寸、每日 5 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 夏季；不限尺寸和数量。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条、不限尺寸。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏季；每日 50 条、不限尺寸。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季在海沟（trough）里；6–12 月 ≥17.5 英寸、每日 4 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 春季 4–5 月；≥16 英寸、每日 1 条。
+best_time: 4–5 月、9–11 月（红鼓、条纹鲈、蓝鱼）；6–9 月小鱼。保护区 5–9 月 5:00–22:00、10 月 6:00–20:00、11 月到 3 月中 6:00–18:00 开放；过了时间要在 Toms Cove 游客中心办夜钓许可。
+access: 从 Chincoteague 镇沿 Maddox Blvd 进入保护区，沿 Beach Road 到海滩停车场。开车进保护区要买日票；越野车许可在 recreation.gov 网上买，到 Herbert H. Bateman 教育与管理中心（8231 Beach Road，周五到周一 10–16 点）领取。保护区内禁止带宠物（留在车里也不行）。
+mpa:
+  status: none
+  note: 不在海洋保护区内，但在 Chincoteague 国家野生动物保护区和 Assateague 国家海岸里：救生员看守的游泳区内禁止钓鱼，沙丘禁止攀爬和挖掘。
+hazards:
+  - 离岸流强、没有救生员的地段不要下水捡钓组。
+  - 风暴后海滩常被冲刷：2026-11-23 越野车区因海水漫滩关闭，12/4 南段越野车区重开、北段 fishing mile 仍关闭；出发前看 NPS 当日状况页。
+tips:
+  - 16 岁以上要有弗吉尼亚海水钓鱼执照或 PRFC 执照，而且所有钓鱼的人（包括免执照的 65 岁以上、持外州互认执照的人）都要做免费 FIP 登记。
+  - 每人最多 3 支冲浪竿，必须一直有人看着；禁止用压缩空气等气动抛饵器。
+  - 有尺寸限制的鱼不能在海滩上切到无法辨认种类或量不了长度。
+sources:
+  - title: Chincoteague NWR：Fishing（冲浪钓规定、执照、FIP、夜钓许可）
+    url: https://www.fws.gov/locations/chincoteague-national-wildlife-refuge/fishing
+  - title: Chincoteague NWR 首页（开放时间、入园费、宠物规定）
+    url: https://www.fws.gov/refuge/chincoteague
+  - title: NPS Assateague Island：Current Conditions（越野车区状态，2026-12-04 更新）
+    url: https://www.nps.gov/asis/planyourvisit/conditions.htm
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8630413", name: "Assateague Beach, Toms Cove", distance_km: 3.7 }

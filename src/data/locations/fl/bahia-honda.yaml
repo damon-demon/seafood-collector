@@ -1,0 +1,80 @@
+state: fl
+region: keys
+zone: keys
+name_zh: Bahia Honda 州立公园与 Looe Key 礁
+name_en: Bahia Honda State Park & Looe Key Reef (Lower Keys)
+kind: beach
+activities:
+  - shore
+  - dive
+  - boat
+coords:
+  lat: 24.65591
+  lng: -81.27975
+summary: 下礁岛群 Big Pine Key 东边的州立公园，有礁岛群少见的天然白沙滩和 Flagler 铁路旧桥。这里是去 Looe Key 浮潜的出发点之一：Looe Key 在公园西南 9 英里多，是经典的"沟槽-礁脊"珊瑚礁，核心区是完全禁捕的保护区（SPA）。下礁岛群也是龙虾季最热门的地区之一；公园岸边和桥边可以钓灰笛鲷，水道里春季有大海鲢。
+species:
+  - id: caribbean-spiny-lobster
+    activities:
+      - dive
+      - boat
+    note: 下礁岛群浅礁、海草床边的石头下最多。常规季 8/6–3/31，每人每日 6 只，头胸甲 >3 英寸（水里量），只能徒手或用抄网、bully net；运动季（2027 年 7/28–29）Monroe 县每人 6 只、禁止夜潜。Looe Key SPA 内禁抓；SPA 外的 Looe Key 管理区可以徒手或用手持工具抓。需要海钓执照加龙虾许可。
+  - id: mangrove-snapper
+    activities:
+      - shore
+      - boat
+    note: 旧桥下和水道边，夜里多。州水域 ≥10 英寸 TL、每人 5 条（联邦水域 ≥12 英寸、10 条）。
+  - id: yellowtail-snapper
+    activities:
+      - boat
+    note: 礁线外下锚撒饵钓。≥12 英寸 TL，计入笛鲷合计每人 10 条。SPA 内禁止钓鱼。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 礁岛群石斑按大西洋规定：≥20 英寸 TL，石斑合计每人 3 条，1/1–4/30 禁留；gag 只在 5/1–8/1 开放。
+  - id: tarpon
+    activities:
+      - boat
+    note: 春季（3–6 月）Bahia Honda 水道和桥下最多。只许钓放，超过 40 英寸必须留在水里；FWC 不建议从桥上钓大海鲢。
+  - id: hogfish
+    activities:
+      - dive
+    note: 大西洋规定：≥16 英寸 FL、每人 1 条，只在 5/1–10/31 开放。多用鱼枪打，但州立公园水域、Looe Key 管理区和 SPA 都禁止鱼枪，只能去这些区域以外、离公共游泳海滩和钓鱼桥 100 码以上的地方。
+  - id: lionfish
+    activities:
+      - dive
+    note: 入侵物种，不限量、全年可抓，用杆枪（pole spear）、夏威夷弹弓或手抄网抓狮子鱼不需要钓鱼执照。但州立公园水域和 Looe Key 管理区禁止鱼枪（只能用手抄网），SPA 内禁止任何采集。背鳍毒刺扎到用热水泡 30–90 分钟。
+best_time: 夏季（5–9 月）风浪小、能见度好，最适合去 Looe Key 浮潜；龙虾运动季（7 月底）和常规季开头（8 月）最热闹；春季大海鲢；冬季北风大，浮潜船常取消。
+access: 公园在 US 1（Overseas Hwy）约 37 英里标，Marathon 的七英里桥以西，按车收费。园内有特许经营商的浮潜船去 Looe Key，具体时刻和是否运营以 Florida State Parks 官网为准（官网本次未能抓取）。Looe Key 离 Ramrod Key 约 6.3 英里，自己开船要系 FKNMS 的系泊浮标，不能锚在活珊瑚上。
+mpa:
+  status: nearby
+  note: 公园海滩不在海洋保护区，但州立公园水域禁止鱼枪（只能把卸下、收好的鱼枪带过）。Looe Key 管理区（约 7 平方英里）禁止鱼枪（路过时鱼枪也不能拿出来）、禁止采集珊瑚和其他无脊椎动物，龙虾可按州规定徒手抓；其中的 Looe Key SPA 禁止任何钓鱼和采集、不能摸或站在珊瑚上；旁边东、西两个珊瑚苗圃恢复区禁止钓鱼，船只能不停留地直接通过。FKNMS 全区潜水、浮潜必须挂潜水旗。
+  url: https://floridakeys.noaa.gov/zones/spas/looekey.html
+hazards:
+  - Bahia Honda 水道又深又急，海滩外不要游到水道里。
+  - 去 Looe Key 要跑一段开阔海面，起风时浪大；浮潜不要踩、摸珊瑚。
+  - 2023 年夏季海水异常高温造成大面积珊瑚白化和死亡，实际景观可能不如介绍。
+tips:
+  - Bahia Honda 在 Long Key 以南，Monroe 县的"Long Key 以北禁止鱼枪"不适用，但州立公园、FKNMS 管理区和 SPA、公共游泳海滩和钓鱼桥 100 码内仍然禁止。
+  - 运动季下礁岛群人很多，提前订住宿和船位；运动季期间 Monroe 县禁止夜潜。
+  - 抓龙虾、钓鱼 16 岁以上要佛州海钓执照，抓龙虾还要龙虾许可，随身带量规。
+sources:
+  - title: FKNMS Looe Key Sanctuary Preservation Area（位置、距离、法规）
+    url: https://floridakeys.noaa.gov/zones/spas/looekey.html
+  - title: FKNMS Looe Key Management Area
+    url: https://floridakeys.noaa.gov/zones/emas/looekey.html
+  - title: FKNMS 法规摘要（SPA、管理区、潜水旗）
+    url: https://floridakeys.noaa.gov/regs/
+  - title: FWC Spiny Lobster
+    url: https://myfwc.com/fishing/saltwater/recreational/lobster/
+  - title: FWC Spearing（禁止鱼枪的区域）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC Lionfish
+    url: https://myfwc.com/fishing/saltwater/recreational/lionfish/
+  - title: FWC Hogfish
+    url: https://myfwc.com/fishing/saltwater/recreational/hogfish/
+  - title: FWC Tarpon
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Snappers
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+verified: 2026-12-19
+tide_station: { id: "8724138", name: "Bahia Honda Key, Bahia Honda Channel", distance_km: 0.2 }

@@ -1,0 +1,59 @@
+state: sc
+region: grand-strand
+zone: north
+name_zh: Myrtle Beach 州立公园钓鱼码头
+name_en: Myrtle Beach State Park Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 33.64792
+  lng: -78.92784
+summary: Myrtle Beach 市区南边州立公园里的钓鱼码头，公园有沙滩、海岸林和露营地，比市区的商业码头安静，适合一家人边玩沙滩边钓 whiting、spot 和蓝蟹。码头尽头目前因损坏关闭，其余部分开放。
+species:
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，码头和冲浪区全年有，夏秋最多。
+  - id: spot
+    activities:
+      - shore
+    note: 秋季洄游；whiting、spot、croaker 合计每日 50 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋；每日 5 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 夏季用亮片假饵；≥12 英寸叉长、每日 15 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 码头桩边；≥16 英寸，白天禁止叉。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上用蟹网或手线；≥5 英寸。
+best_time: 4–11 月；码头尽头关闭期间，最好的深水段钓不到王鲭这类大鱼。
+access: 公园在 Myrtle Beach 市区南边的 US-17 Business（Kings Hwy）旁，跟着州立公园指示牌进。门票成人 $8、南卡 65 岁以上 $5、6–15 岁 $4、5 岁以下免费，码头钓鱼另外收费（在码头店买，码头店电话 843-238-5326）。人多时（周末、节假日 10:00–14:00）公园可能暂停入园。
+mpa:
+  status: none
+  note: 不在海洋保护区内。州立公园水域里禁止用拉网（seine）和刺网，捕虾用的小手拉网和手抛网除外。
+hazards:
+  - 码头尽头因损坏关闭，不要越过封锁。
+  - 夏季雷雨、离岸流（rip current）。
+tips:
+  - 公园步道 11 月到 1 月因维修关闭。
+  - 码头钓鱼是否还需要自己的南卡执照，以码头告示和店员说明为准（持牌公共码头上不用）。
+sources:
+  - title: South Carolina State Parks：Myrtle Beach State Park（码头公告、门票）
+    url: https://southcarolinaparks.com/myrtle-beach
+  - title: 南卡 2026–27 一般规定（码头免执照、州立公园禁用渔网）
+    url: https://www.eregulations.com/southcarolina/fishing/general-information
+verified: 2026-12-19
+tide_station: { id: "8661070", name: "Springmaid Pier, Myrtle beach", distance_km: 1.2 }

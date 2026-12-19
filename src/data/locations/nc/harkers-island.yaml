@@ -1,0 +1,61 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+waters: [ internal ]
+name_zh: Harkers Island（Back 湾挖蛤、牡蛎与湾内钓鱼）
+name_en: Harkers Island – Back Sound & Core Sound
+kind: bay-shore
+activities: [ tidepool, shore ]
+coords: { lat: 34.6853, lng: -76.5266 }
+summary: Beaufort 东边的老渔村小岛，夹在 Back 湾和 Core 湾之间，东端 Shell Point 是 Cape Lookout 国家海岸游客中心和渡船码头。周围浅水湾退潮时露出大片沙泥滩和牡蛎礁，适合挖硬壳蛤、10–3 月捡牡蛎，岸边和小桥钓斑点海鳟、红鼓、羊头鲷。
+species:
+  - id: hard-clam
+    activities: [ tidepool ]
+    note: 退潮时在开放水域的沙泥浅滩用脚踩或耙子找；壳厚 ≥1 英寸、每人每日 100 个。
+  - id: eastern-oyster
+    activities: [ tidepool ]
+    note: 手采季 10/15–3/31；壳长 ≥3 英寸、每人每日 1 蒲式耳，当场挑拣，日落后禁止采。
+  - id: whelk
+    activities: [ tidepool ]
+    note: 每人每日 10 个。
+  - id: blue-crab
+    activities: [ shore ]
+    note: 夏秋用蟹网、手线；≥5 英寸、每人 50 只；1 月禁止持有。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋冬在较深的潮沟。
+  - id: red-drum
+    activities: [ shore ]
+    note: 浅滩和牡蛎礁边；只留 18–27 英寸 1 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 桥桩、码头桩边。
+  - id: black-drum
+    activities: [ shore ]
+  - id: penaeid-shrimp
+    activities: [ shore ]
+    note: 夏秋用抛网；每人每日 48 夸脱（带头）。
+best_time: 挖蛤全年都可以，夏季退潮时最舒服；牡蛎 10/15–3/31；钓斑点海鳟 10–12 月，红鼓 4–11 月。
+access: 从 Beaufort 沿 US 70 东行再转 Harkers Island Rd 过桥上岛；Shell Point 有 Cape Lookout 国家海岸游客中心和停车场，渡船从这里去 Cape Lookout。
+mpa:
+  status: none
+  note: 不在海洋保护区内。注意：2026-12-15 起 North River（含 Ward Creek，直到 The Straits 的 Harkers Island 桥）因大雨临时关闭采贝（PA-78-2026）；码头区和养殖租用区也不能采。
+hazards:
+  - 牡蛎壳非常锋利，穿潜水靴、戴厚手套。
+  - 涨潮很快淹没浅滩，留意回程路线。
+  - 生吃野生牡蛎和蛤有弧菌风险，尤其是夏季。
+tips:
+  - 采贝前一定看 DMF 贝类关闭区地图或打 252-515-5656；大雨后关闭很常见。
+  - 手采贝类不需要执照；钓鱼要 CRFL。
+  - 不要进入用木桩、浮标标出的私人贝类养殖租用区。
+sources:
+  - title: NCDMF 贝类水质关闭公告（PA-78-2026 等）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations
+  - title: NCDMF 公告 PA-78-2026（Onslow、Carteret 临时关闭）
+    url: https://files.nc.gov/deq/documents/2026-12/PA-78-2026%20CloseOnslCart.pdf?VersionId=6jf_BMZmifH.4eWbdZ0J68rz6MzaU91N
+  - title: NCDMF 公告 SF-1-2026（牡蛎手采季）
+    url: https://files.nc.gov/deq/documents/2026-10/SF-1-2026_Hand%20Harvest%20Oyster-FINAL.pdf?VersionId=nMeJXF2a3m0NXNeSJf1ufvKHj.Io93Un
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: TEC2801, name: "Shell Point, Harkers Island", distance_km: 0.7 }

@@ -1,0 +1,97 @@
+state: fl
+region: northeast-atlantic
+zone: northeast
+name_zh: Huguenot 纪念公园与 St. Johns 河北堤
+name_en: Huguenot Memorial Park & St. Johns River North Jetty (Jacksonville)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 30.40218
+  lng: -81.38981
+summary: Jacksonville 东北角、St. Johns 河口北岸的市立公园，一边是大西洋海滩，一边是河口北堤（jetty）和河岸。可以把车开上沙滩（推荐四驱）。沿堤和冲浪区钓红鼓、黑鼓、羊头鲷、鲳鲹（pompano）、whiting，河边可以放网捕蓝蟹、撒网捕虾。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 河口和堤边的主角，秋季（9–11 月）大红鼓最多。东北区 18–27 英寸、每人 1 条（每船 4 条）；只能钩钓或手抛网，禁止鱼枪、鱼叉和 snatch hooking，带天然饵时不能用多钩钓组。超过 27 英寸的种鱼要尽快放回。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春贴堤和河道深处，用虾或蟹块。14–24 英寸、每人 5 条，其中可留 1 条超过 24 英寸。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬末春初（2–4 月产卵季）贴着堤石用活虾、招潮蟹。≥12 英寸 TL、每人 8 条。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋在海滩冲浪区用 sand flea（沙蟹）。≥11 英寸 FL、每人 6 条；只能钩钓、手抛网或拉网。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 本地叫 whiting，冲浪区几乎全年有，冬春最多，适合新手。FWC 不单独管理：每人每日 2 条或 100 磅（取较多者）。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 河岸和冲浪区，夏秋多。大西洋一侧每人每日 50 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋随饵鱼群过境，用金属亮片。≥12 英寸 FL、每人 3 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 堤边沙底和河口，用活饵鱼慢拖。≥14 英寸 TL、每人 5 条；每年 10/15–11/30 禁留。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 多在河岸一侧的浅水草滩。东北区 15–19 英寸、每人 3 条，不能留超过 19 英寸的。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 河边放蟹圈、蟹网。每人每日 10 加仑，抱卵母蟹必须放回；最多 5 个注册蟹笼（16 岁以上免费登记），禁止套索（snare）。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+    note: 夏秋在河岸撒网（cast net）。每人或每船每日 5 加仑（带头）；东北区内陆水域（含 St. Johns 河）每年 4/1–5/31 禁捕。
+  - id: striped-mullet
+    activities:
+      - shore
+    note: 秋季鲻鱼洄游时沿海滩撒网，多作活饵。每人每日 50 条。
+best_time: 秋季（9–11 月）鲻鱼洄游带来红鼓、bluefish，最热闹；冬春（12–4 月）黑鼓、羊头鲷；春秋冲浪区鲳鲹；夏季蓝蟹、虾和 croaker。
+access: 公园地址 10980 Heckscher Drive（A1A 往 Mayport 渡轮方向）。全年每天开放，约 6:00 开门，冬令时 18:00、夏令时 19:00 关门（阵亡将士纪念日—劳动节周末到 20:00），入口提前 1 小时停止入园；行人和车辆分别收费。去大西洋海滩要开过很软的沙地，市府建议四驱，二驱车停 Family Beach 或指定停车场。涨潮太高、满员或天气危险时公园会整体封闭；海岸侵蚀冲坏了主路，目前走临时道路、露营暂停。
+mpa:
+  status: nearby
+  note: 不是海洋保护区，但公园部分沙滩是海鸟筑巢的关键野生动物区，季节性用绳子围起来；筑巢季（大致从阵亡将士纪念日前到劳动节后）半岛北端禁止车辆进入。公园规定特定区域（规则里称 zone 6）禁止钓鱼，以现场标识为准。
+  url: https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/oceanfront-parks/huguenot-memorial-park
+hazards:
+  - 河口流速很快，北堤是乱石堆，石头湿滑、缝隙大，不建议爬到堤上；涨潮和起浪时堤脚会被淹。
+  - 沙滩上可以开车，限速 5 英里/小时，带小孩在车道附近要看紧；不要开进鸟群。
+  - 河口是 Mayport 军港和大船航道，夜间常有直升机训练噪音。
+tips:
+  - 16 岁以上要佛州海钓执照；佛州居民可以办免费的岸钓执照（不能在船上用）。公园也提醒钓鱼要按 FWC 规定持照。
+  - 16 岁以上在岸边、堤上钓鲨鱼要先上网考 FWC 免费的岸钓鲨鱼许可（shore-based shark fishing permit）。
+  - snook 在这里不多；东北区 snook 12/15–1/31、6/1–8/31 禁留，其余时间 28–32 英寸、每人 1 条，要买 snook permit。
+  - 公园禁止酒精和玻璃容器，一日游客不能带狗；禁止无人机。
+sources:
+  - title: City of Jacksonville - Huguenot Memorial Park（开放时间、封园、沙滩驾驶、鸟类保护）
+    url: https://www.jacksonville.gov/departments/parks-and-recreation/jaxparks/oceanfront-parks/huguenot-memorial-park
+  - title: Huguenot Memorial Park Rules（2026-04-21 修订）
+    url: https://www.jacksonville.gov/getmedia/acce064d-07b5-442c-8e77-c38b8bd184b6/Huguenot-Rules-Revised-4-21-26_1.pdf
+  - title: FWC Red Drum（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+  - title: FWC Spotted Seatrout（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Sheepshead
+    url: https://myfwc.com/fishing/saltwater/recreational/sheepshead/
+  - title: FWC Flounder
+    url: https://myfwc.com/fishing/saltwater/recreational/flounder/
+  - title: FWC Shrimp
+    url: https://myfwc.com/fishing/saltwater/recreational/shrimp/
+  - title: FWC Snook
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC 海钓执照
+    url: https://myfwc.com/license/recreational/saltwater-fishing/
+verified: 2026-12-19
+tide_station: { id: "8720214", name: "Mayport Naval Station, Degausing Structure", distance_km: 0.8 }

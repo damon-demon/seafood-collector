@@ -33,6 +33,9 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ coastal ]
+  va: [ hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
 how_to:
   methods: |
     底钓：在礁石、乱石、沉船上方下锚，正对着结构垂直放饵；饵用整只或半只绿蟹（green crab）、亚洲岸蟹（Asian shore crab）、招潮蟹、贻贝或蛤肉。近年常用"tog jig"（带一只蟹的短柄铅头钩）贴着石头轻点。
@@ -171,6 +174,67 @@ regulations:
     sources:
       - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 1/1–5/15 和 7/1–12/31 开放，5/16–6/30 产卵期关闭。截至 2026-12-19 开放。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 16 英寸（约 41 cm）全长。
+    bag_limit: 每人每日 4 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 05-15
+          - from: 07-01
+            to: 12-31
+    other:
+      - Indian River Inlet 的 jetty 和石护岸、特拉华湾口和外海的沉船、人工鱼礁是主要钓场，春季 4–5 月和秋冬 10–12 月最好。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 5/16–6/30 只能钓了放；其余时间可留，每日限额按日期变。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥16 英寸（约 41 cm）。
+    bag_limit: 1/1–5/15 每人每日 4 条；7/1–10/31 每日 2 条；11/1–12/31 每日 4 条。
+    seasons:
+      - zones:
+          - atlantic-coastal
+        open:
+          - from: 01-01
+            to: 05-15
+          - from: 07-01
+            to: 12-31
+        note: 5/16–6/30 只能钓放。
+    other:
+      - 切萨皮克湾的规定相同（法规表也列了 tautog），但马里兰湾内很少有。
+    sources:
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 5/16–6/30 关闭，其余时间开放；≥16 英寸、每人每日 4 条。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: ≥16 英寸（约 41 cm）全长。
+    bag_limit: 每人每日 4 条（船上合并持有时 = 船上合法钓鱼人数 × 4）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 05-15
+          - from: 07-01
+            to: 12-31
+        note: 休闲季节 5/16–6/30 关闭。
+    methods: 竿钓、手线、鱼枪、鱼叉都可以，守同样的尺寸和限额。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，黑鲷 tautog）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-960 Pertaining to Tautog
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter960/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/180768523/medium.jpg

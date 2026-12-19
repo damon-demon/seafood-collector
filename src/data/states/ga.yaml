@@ -1,0 +1,156 @@
+name_zh: 佐治亚
+name_en: Georgia
+coast: atlantic
+order: 13
+timezone: America/New_York
+agency:
+  name: 佐治亚州自然资源局海岸资源处（Georgia DNR Coastal Resources Division，CRD）
+  url: https://coastalgadnr.org/
+license_summary: |
+  16 岁及以上在佐治亚海水钓鱼、捕虾、抓蟹、采牡蛎和蛤，都要佐治亚钓鱼执照，再加一张免费的海水信息许可（Saltwater Information Program Permit，SIP）。SIP 从申请之日起 365 天有效，每年都要重新领，持终身执照的人也一样。在公共钓鱼码头上钓鱼同样要执照。执照和 SIP 在 Georgia DNR 网上执照系统、电话 (800) 366-2661 或代理点办理（CRD 的 LicenseSIP 页面有入口）；电话、网上购买拿到的临时授权号在收到正式执照前 7 天内有效。
+  · 价格（官方合作的 eRegulations 手册）：钓鱼执照居民 1 年 $15、非居民 1 年 $50；非居民 1 天 $10、每多 1 天 +$3.50；居民的 1 天执照只有渔猎合一（Combo）的 $5、每多 1 天 +$1。65 岁以上居民有 $7 的年度 Senior Sportsman 执照，1952-06-30 以前出生的居民可免费领终身执照。16 岁以下（居民和非居民）不用钓鱼执照。
+  · 2027-01-01 起新增"礁鱼和洄游鱼附加证"（Reef and Migratory Fish Endorsement）：居民 $10、非居民 $20（终身、优惠、残障执照持有人免费但也要领）。在佐治亚上岸以下 9 种鱼的都要有：大琥珀鰤、大西洋黑鲈、军曹鱼、鬼头刀、gag 石斑、王鲭、红 porgy、红鲷、西班牙鲅，不论在哪里钓的；CRD 计划 2028 年起要求持证人 24 小时内电子报告每趟出海。
+  · 2026 年 12 月红鲷季要用 VESL App 申报和报告。
+  · 免费钓鱼日：佐治亚每年有几天免执照钓鱼日，本站未能核实 2027 年日期和是否包括海水、是否免 SIP，出发前看 Georgia DNR 野生资源处（georgiawildlife.com）公告。
+zones:
+  - id: statewide
+    name_zh: 佐治亚州水域
+    short_zh: 全州
+    name_en: Georgia state waters (0–3 nautical miles)
+    range: 萨凡纳河（南卡州界）到 St. Marys River（佛州州界）之间的佐治亚海水，包括各条河口、盐沼潮沟和离岸 0–3 海里的大西洋。佐治亚海水的季节和限额全州一样，不分区。离岸 3 海里以外是联邦水域，按 SAFMC/NOAA 规定（各物种法规里注明）。
+regions:
+  - id: savannah-tybee
+    name_zh: 萨凡纳与 Tybee 岛
+    description: Chatham 县：萨凡纳河口、Tybee 岛和 Wassaw、Skidaway 一带。Tybee 岛的码头和海滩离萨凡纳市区只有 30 分钟车程，是佐治亚最方便的岸钓地点；Lazaretto Creek 一带有船坡，附近的 Oyster Creek 是 Chatham 县唯一的休闲贝类采集区。
+    zones: [ statewide ]
+    tide_station: { id: "8670870", name: "Fort Pulaski, Savannah River Entrance", lat: 32.0347, lng: -80.903 }
+  - id: liberty-mcintosh
+    name_zh: Liberty 与 McIntosh 县（Sunbury、Sapelo、Darien）
+    description: Bryan、Liberty 和 McIntosh 县的海岸：Medway River 边的 Sunbury、Shellman Bluff、Sapelo 岛和 Darien。人少、盐沼广阔，是佐治亚最原始的一段海岸；Medway River 和 Old Teakettle Creek 有休闲贝类区，潮沟里钓红鼓、斑点海鳟、羊头鲷，夏秋撒网捕白虾。
+    zones: [ statewide ]
+    tide_station: { id: "8675761", name: "Rockdedundy River (Daymark 185)", lat: 31.3739, lng: -81.3339 }
+  - id: golden-isles
+    name_zh: Golden Isles（Brunswick、St. Simons、Jekyll）
+    description: Glynn 县的 Brunswick 和 St. Simons、Sea Island、Jekyll 三岛，合称 Golden Isles。St. Simons 和 Jekyll 都有对公众开放的钓鱼码头，夏秋在码头上钓鱼抓蓝蟹；Jekyll 西边的 Jointer Island 一带有休闲贝类区。Brunswick 附近 Turtle River 部分水域的蓝蟹有 PCB 食用警告。
+    zones: [ statewide ]
+    tide_station: { id: "8677344", name: "St. Simons Light", lat: 31.1317, lng: -81.3967 }
+  - id: camden
+    name_zh: Camden 县（St. Marys 与 Cumberland 岛）
+    description: 佐治亚最南端的 Camden 县：St. Marys 小城是去 Cumberland 岛国家海岸的渡轮码头，Crooked River 和 Cumberland 岛西侧的盐沼里有 Abraham Point、Mumford Creek、South Brickhill 三个休闲贝类区。
+    zones: [ statewide ]
+    tide_station: { id: "8679964", name: "St. Marys", lat: 30.72, lng: -81.5483 }
+alerts:
+  - title: 佐治亚 CRD 最新公告（牡蛎开关、捕虾季、红鲷季、新法规）
+    url: https://coastalgadnr.org/recent-press-release-crd
+    note: 截至 2026-12-19：休闲食用虾季 2026-06-09 开放，结束日期还没公布（一般 1 月中，最晚 2 月底）；牡蛎 2026 年因水温高延后，10/8 早上 6 点重新开放；红鲷第二季 12/1–12/31。2027-01-01 起红鼓改为每人每日 3 条、15–24 英寸，新增礁鱼和洄游鱼附加证。
+  - title: 佐治亚休闲贝类采集区（地图、季节、关闭状态电话）
+    url: https://coastalgadnr.org/Shellfish/Recreational
+    note: 牡蛎和蛤只能在 CRD 指定的 7 个休闲采集区采（Chatham、Liberty、McIntosh、Glynn、Camden 县），牡蛎每年 6/1–9/30 关闭（弧菌），蛤全年开放。CRD 每月检测水质，细菌超标就临时关闭该区；采之前打贝类与水质项目 (912) 264-7218 问当前状态。
+  - title: 佐治亚第二个休闲红鲷季（2026-12-01 至 12-31）
+    url: https://coastalgadnr.org/georgia-secures-2nd-recreational-red-snapper-season
+    note: 联邦水域每人每日 1 条、不限尺寸，出租船船长船员不能留；私人船每人每趟出海前用 VESL 申报拿授权码、回来 24 小时内报告；出发和回港都必须在佐治亚。
+activities:
+  tidepool:
+    intro: |
+      佐治亚的"赶海"是在盐沼潮沟边的牡蛎礁上采美东牡蛎、在泥滩挖硬壳蛤，只能在 CRD 指定的 7 个休闲采集区里采：Chatham 县的 Oyster Creek、Liberty 县的 Medway River、McIntosh 县的 Old Teakettle Creek、Glynn 县的 Jointer Island，以及 Camden 县的 Abraham Point、Mumford Creek 和 South Brickhill。大部分要坐船或划艇才到得了。牡蛎每年 6/1–9/30 关闭，蛤全年可挖。
+      每个区的边界看 CRD 的县地图 PDF 或休闲贝类采集区网页地图（手机上能显示自己的位置）；采之前打 (912) 264-7218 确认该区没有因细菌超标临时关闭。佐治亚潮差有 6–9 英尺，退潮时露出大片牡蛎礁，但涨潮也非常快。
+    rules:
+      - 16 岁及以上要佐治亚钓鱼执照和免费 SIP。休闲采的贝类不准卖。
+      - 只能在 CRD 指定的休闲采集区采；只准用手持工具；只准在官方日出前半小时到日落后半小时之间采。
+      - 牡蛎每年 6/1–9/30 关闭（水温超过 81°F 时副溶血弧菌多），CRD 可以提前或延后（2026 年延后到 10/8 才开）；蛤全年开放。
+      - 牡蛎从壳铰到壳口至少 3 英寸（如果小牡蛎长在合法牡蛎上、掰下会弄坏就可以一起留）；蛤两片壳之间厚度至少 ¾ 英寸。
+      - 每人每日最多 2 蒲式耳牡蛎、1 蒲式耳蛤；每船每日最多 6 蒲式耳牡蛎、1 蒲式耳蛤。
+      - CRD 建议就地分拣（cull in place）：把死壳和小牡蛎留在原地的牡蛎礁上；带回的壳送到 CRD 的牡蛎壳回收点（如 Brunswick 的 CRD 总部和 Champney River 船坡）。
+    gear:
+      - 潮汐表（大退潮、低潮前后 1–2 小时）
+      - 高筒防滑靴、厚手套（牡蛎壳非常锋利）
+      - 牡蛎锤或小撬棍、蛤耙
+      - 3 英寸量规（牡蛎）和 ¾ 英寸量规（蛤）
+      - 网袋或篮子、冷藏箱和冰
+      - 执照、SIP（手机里有电子版也可）
+      - 防蚊液（盐沼里沙蝇多）
+    sources:
+      - title: 佐治亚 CRD：Shellfish - Recreational（采集区、季节、限额）
+        url: https://coastalgadnr.org/Shellfish/Recreational
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+      - title: 佐治亚 CRD 公告：牡蛎 2026-10-08 重新开放
+        url: https://coastalgadnr.org/recent-press-release-crd
+  shore:
+    intro: |
+      佐治亚岸上的玩法：Tybee 岛、St. Simons 岛和 Jekyll 岛的公共钓鱼码头上钓 whiting（王鱼）、croaker、spot、羊头鲷、红鼓和斑点海鳟，夏秋在码头上用蟹网抓蓝蟹、用手抛网撒白虾。在码头上钓鱼，16 岁以上一样要佐治亚钓鱼执照和免费 SIP。
+      季节大致是：3–5 月羊头鲷、黑鼓、whiting；夏季 croaker、蓝蟹、鲨鱼；8–11 月白虾和秋季红鼓、斑点海鳟最好；冬季在潮沟深处钓斑点海鳟和红鼓。佐治亚禁止用饵诱虾（shrimp baiting）。
+    rules:
+      - 16 岁及以上要佐治亚钓鱼执照和免费 SIP（每 365 天重新领）。
+      - 红鼓是 gamefish，只能用竿钓或手竿（pole and line）。2026 年内每人每日 5 条、14–23 英寸；2027-01-01 起每人每日 3 条、15–24 英寸。
+      - 斑点海鳟 ≥14 英寸、每日 15 条；比目鱼 ≥12 英寸、每日 15 条；羊头鲷 ≥10 英寸叉长、15 条；黑鼓 ≥14 英寸、15 条；croaker、spot 各 25 条、不限尺寸；蓝鱼 ≥12 英寸叉长、15 条，每年 3/1–4/30 关闭；犬牙石首鱼 ≥13 英寸、1 条；松鲷 ≥18 英寸、2 条。whiting 和佛州鲳鲹州里没有限额。
+      - 鲨鱼：一般鲨鱼每人或每船（取少者）每日 1 条、≥54 英寸叉长；小型鲨（大西洋尖吻鲨、窄头双髻鲨、白斑角鲨）每人 1 条、≥30 英寸叉长；沙虎鲨、沙洲鲨、暗礁鲨等 20 多种禁止持有。
+      - 蓝蟹全年可抓：壳宽（两侧尖刺之间）≥5 英寸（peeler ≥3 英寸），抱卵母蟹不准留；每人 24 小时内最多 1 蒲式耳，船上多于 1 人时每船最多 2 蒲式耳。蟹笼最多 6 个（2×2 英尺以内），要 2 个 2⅜ 英寸逃生环、荧光绿或黄绿色浮标写 1 英寸大的姓名地址，不准放在有航标的航道里。
+      - 虾：钓饵虾（bait shrimp）全年可捕，手抛网每人随时最多 2 夸脱、每天 4 夸脱（同船 2 人以上随时 4 夸脱、每天 8 夸脱）；食用虾只在食用虾季（与商业季相同，2026 年 6/9 开放，一般到 1 月中），食用手抛网网目（bar mesh）至少 ⅝ 英寸，每人每天最多 48 夸脱带头或 30 夸脱去头，同船合计也不超过这个数。饵用手抛网网目至少 ⅜ 英寸，不准用来捕食用虾。
+      - 拉网（seine）：长 ≤12 英尺、深 ≤4 英尺、伸展网目 ≤1 英寸的可以在所有海水用；用拉网捕食用虾每人 24 小时最多 24 夸脱带头或 15 夸脱去头。禁止任何形式的诱饵捕虾。
+      - Brunswick 附近 Turtle River 中段、Purvis Creek 和 Gibson Creek 的蓝蟹 PCB 偏高：蟹肉可以吃，但不要吃蟹黄（绿色肝胰脏）和煮蟹的汤，最好先去壳去内脏再煮。
+    gear:
+      - 7 英尺中型竿（码头）、10–12 英尺冲浪竿（海滩）
+      - 钓 whiting 用高低钩钓组和虾、沙虫；钓红鼓、斑点海鳟用活虾、mud minnow 浮漂钓组
+      - 羊头鲷用招潮蟹（fiddler crab）、藤壶
+      - 量鱼尺（红鼓有 slot，量总长）
+      - 捕蟹：蟹网（ring net）或折叠蟹笼、鸡脖子、量蟹尺、篮子
+      - 手抛网：食用虾网目至少 ⅝ 英寸（bar mesh）
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+        url: https://coastalgadnr.org/shrimpregs
+      - title: 佐治亚 CRD 公告：红鼓新规定 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-new-red-drum-fishing-regulations-effective-jan-1
+      - title: 佐治亚钓鱼执照要求（Georgia DNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/georgia/fishing/license-requirements
+  boat:
+    intro: |
+      佐治亚海岸外是一片很宽的浅大陆架，礁盘和墨西哥湾流都在离岸几十英里外，出海多是请小船包船（charter）：近岸潮沟和湾里钓红鼓、斑点海鳟、松鲷、军曹鱼，离岸的 CRD 人工鱼礁钓黑鲈、羊头鲷、白鲳、王鲭，湾流航次钓鬼头刀、刺鲅和礁鱼。
+      离岸 3 海里以外是联邦水域，按 SAFMC 和 NOAA 规定：gag 石斑 2026-08-02 至 2027-04-30 关闭、黑鲈每人 7 条 ≥13 英寸（州水域 15 条 ≥12 英寸）、红鲷只在公布的季节可留。2027-01-01 起在佐治亚上岸礁鱼和洄游鱼要新的附加证。
+    rules:
+      - 自己开船钓鱼的 16 岁以上要佐治亚钓鱼执照和 SIP；2027-01-01 起在佐治亚上岸大琥珀鰤、黑鲈、军曹鱼、鬼头刀、gag、王鲭、红 porgy、红鲷、西班牙鲅还要礁鱼和洄游鱼附加证（不论在哪里钓的）。坐出租船是否免执照，本站未能核实，问船长。
+      - 州水域（0–3 海里）：大琥珀鰤 1 条 ≥28 英寸叉长；黑鲈 15 条 ≥12 英寸；gag 2 条 ≥25 英寸；红 porgy 3 条 ≥14 英寸；红鲷 2 条 ≥20 英寸（全年）；王鲭 3 条 ≥24 英寸叉长；西班牙鲅 15 条 ≥12 英寸叉长；鬼头刀 10 条 ≥20 英寸叉长（每船不超过 54 条，headboat 每位付费乘客 10 条）。
+      - 军曹鱼：3/1–10/31 开放，每人 1 条、每船 6 条、≥36 英寸叉长；联邦水域（佐治亚外海）11/1–2/28 关闭。
+      - 联邦水域按 SAFMC 规定：黑鲈 7 条 ≥13 英寸；gag 2026-08-02 至 2027-04-30 关闭；大琥珀鰤 4 月关闭；红鲷 2026 年只在 EFP 季（12/1–12/31，每人 1 条、不限尺寸）可留；钓礁鱼必须带减压下沉器（≥16 盎司配重、60 英尺线）和去钩器，用天然饵钩钓时用非不锈钢、不偏的圆钩。
+      - Gray's Reef 国家海洋保护区（Sapelo 岛外海）只准用竿钓和手线，禁止鱼枪和其他渔具、禁止下锚；其中的研究区禁止一切钓鱼。
+    gear:
+      - 晕船药（湾流航次单程 2–3 小时）
+      - 中重型竿、圆钩、减压下沉器和去钩器（自己开船钓礁鱼必须有）
+      - 量鱼尺（州水域和联邦水域尺寸不同）
+      - 冷藏箱和冰、防晒
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+      - title: 佐治亚 CRD 公告：第二个休闲红鲷季
+        url: https://coastalgadnr.org/georgia-secures-2nd-recreational-red-snapper-season
+      - title: SAFMC：军曹鱼联邦规定（佐治亚外海）
+        url: https://safmc.net/species/cobia/
+      - title: SAFMC：gag 石斑联邦规定
+        url: https://safmc.net/species/grouper-gag/
+      - title: eCFR 15 CFR 922 Subpart I（Gray's Reef 国家海洋保护区规定）
+        url: https://www.ecfr.gov/current/title-15/subtitle-B/chapter-IX/subchapter-B/part-922/subpart-I
+  dive:
+    intro: 佐治亚近岸水浑、潮流急，不适合休闲潜水；潜水主要是坐船去离岸 15–60 英里的 CRD 人工鱼礁、沉船和礁盘，夏秋能见度较好。佐治亚海水用鱼枪打鱼的具体规定，州法规手册没有单独列出，本站未能核实，下水前问 CRD。
+    rules:
+      - 红鼓是佐治亚 gamefish，只能用竿钓，不能用鱼枪打。
+      - Gray's Reef 国家海洋保护区禁止用鱼枪（鱼枪只能收好、船不停留地穿过），禁止下锚。
+      - 联邦水域的礁鱼规定同钓鱼（gag 2026-08-02 至 2027-04-30 关闭、红鲷只在公布的季节）；2027 年起在佐治亚上岸礁鱼和洄游鱼要附加证。
+      - 其他鱼的鱼枪规定本站未能核实，打之前问 CRD (912) 264-7218。
+    gear:
+      - 5–7 mm 湿衣
+      - 潜水旗和浮标、潜水灯
+      - 鱼枪（只在确认合法的地方用）
+    sources:
+      - title: eCFR 15 CFR 922 Subpart I（Gray's Reef 国家海洋保护区规定）
+        url: https://www.ecfr.gov/current/title-15/subtitle-B/chapter-IX/subchapter-B/part-922/subpart-I
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+mpa:
+  file: mpa-ga.geojson
+  source: NOAA
+  url: https://graysreef.noaa.gov/management/regulations.html
+verified: 2026-12-19

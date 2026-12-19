@@ -1,0 +1,197 @@
+name_zh: 高体鰤
+name_en: Greater Amberjack
+scientific: Seriola dumerili
+aliases: [ 大琥珀鱼, 琥珀鱼, 红甘, 红甘鱼, 间八（日本 kanpachi）, 杜氏鰤, greater amberjack, amberjack, AJ, reef donkey, kahala（夏威夷） ]
+category: fish
+fish_group: reef
+edibility: 3
+edibility_note: 中小个的肉质紧实、油脂适中，烤、煎、做刺身都不错（日本料理里的"间八"）；大鱼肉粗，尾部肌肉常有寄生虫（"意面虫"，熟了无害但影响胃口），在夏威夷和加勒比还有雪卡毒风险。
+activities: [ boat, dive ]
+summary: 鰤鱼属里个头最大的一种，全世界温暖海域的沉船、礁石和石油平台上都有，力气极大、一中鱼就往结构里拉，被钓客叫作"礁石驴子"（reef donkey）；夏威夷叫 kahala。美东南和墨西哥湾管理严，季节短。
+identification: |
+  身体长、略侧扁，背部蓝灰到橄榄褐色，腹部银白；侧面从眼睛到尾柄有一条琥珀色或黄铜色的纵带（兴奋时更明显）。从上颌经过眼睛斜到背鳍起点有一条深色斜带（"眼罩"），从头顶看像一个倒"八"字。
+  没有棱鳞（跟鲹科很多鱼不同），尾柄两侧有一条细的肉质棱；第二背鳍和臀鳍前部的鳍条比较低，不像镰刀。
+  常见 20–40 磅，最大超过 5 英尺、150 磅以上。
+lookalikes:
+  - name: 长鳍鰤（Almaco Jack）
+    scientific: Seriola rivoliana
+    note: 身体更高、更侧扁，第二背鳍和臀鳍前部高高翘起像镰刀；颜色偏深。很多地方的规定和高体鰤不同（例如佛州另算），要分清。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/166671542/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/166671542
+  - name: 小琥珀鱼（Lesser Amberjack）
+    scientific: Seriola fasciata
+    note: 个头小（一般不到 10 磅），眼睛相对大、身体较高；佛州按另一类（lesser amberjack / banded rudderfish）管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/60554359/medium.png
+      credit: |-
+        (c) 
+        Fernando Mistrorigo de Almeida, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/60554359
+  - name: 条纹鰤（Banded Rudderfish）
+    scientific: Seriola zonata
+    note: 小鱼身上有 6 条明显的深色横带，长大后变淡；个头小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/413946333/medium.jpg
+      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/413946333
+  - name: 加州黄尾鰤（Yellowtail）
+    species: yellowtail
+    note: 同属近亲，太平洋东部的加州一带；尾鳍和背鳍偏黄，没有那么粗壮。
+habitat: |
+  全世界热带和温带海域（大西洋、印度洋、太平洋，包括夏威夷）。美东南从北卡到佛州、整个墨西哥湾和加勒比都有。
+  成鱼在离岸的沉船、礁石、岩脊、人工鱼礁和石油平台周围活动，一般 60–250 英尺深，常成群在结构上方或周围巡游；小鱼有时跟着漂浮的海藻（马尾藻）在外海漂。
+distribution:
+  va: [ virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    活饵：在沉船、礁石或石油平台正上方放活的蓝鲹（blue runner）、pinfish、cigar minnow 等，用重铅把饵送到鱼群所在的水层。
+    铁板（vertical jigging）：用 6–12 盎司的长条铁板快速上下抽动，是最有效的钓法之一。
+    潜水：鱼枪打（大鱼力气大，经验不足的潜水员容易被拖走）。
+  gear: 重型船钓竿和大号渔轮、65–100 磅编织线配 80–130 磅前导、7/0–10/0 圆钩；渔轮泄力要调得很紧，用腰托（gimbal belt）。必须带脱钩器和 descending device。
+  best_time: 全年在外海沉船和平台上都有；能不能留鱼看当年季节（美东南和墨西哥湾都有禁捕期）。平潮前后、水流适中时最好。
+  tips: 中鱼的头几秒最关键，把竿压低、收紧，不让鱼钻回沉船里；拖不动时别硬扳竿，换腰力抽收。不打算留的大鱼尽快用 descending device 放回。
+eating:
+  taste: 小鱼肉色淡粉、紧实，油脂适中，口感像鲣和黄尾鰤之间；大鱼肉粗、偏干。
+  prep: 上船立刻放血、冰镇；切鱼排时检查靠尾部的肌肉，看到白色细长的寄生虫就把那段切掉。生吃（刺身）要用新鲜的小鱼，最好先冷冻处理杀死寄生虫。
+  recipes: [ 照烧琥珀鱼, 盐烤鱼排, 间八刺身（小鱼、冷冻处理后）, 鱼排烧烤, 鱼头味噌汤 ]
+safety:
+  level: caution
+  notes:
+    - 雪卡毒：在夏威夷（kahala）、加勒比和佛州南部，大型高体鰤是常见的雪卡毒鱼之一，症状包括腹泻、呕吐、手脚发麻和冷热感觉颠倒；不吃大鱼、不吃内脏和鱼卵。
+    - 尾部肌肉常有寄生虫（意面虫），煮熟后无害，但生吃要先冷冻处理。
+    - 大鱼力气很大，搏鱼时注意竿把撞伤肚子和渔轮伤手。
+regulations:
+  va:
+    status: open
+    status_note: 弗吉尼亚把 amberjack 和军曹鱼放在同一章规定（4VAC20-510），适用于所有 amberjack。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证出租船、持船执照的私人船上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: ≥32 英寸（约 81 cm）全长。
+    bag_limit: 每人每日 2 条（船上合并持有时 = 船上合法钓鱼人数 × 2）。
+    other:
+      - 主要在外海沉船和 Triangle Reef、Tower Reef 等人工鱼礁，夏秋用活饵或铁板钓。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Amberjack）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-510 Pertaining to Amberjack and Cobia
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter510/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥28 英寸叉长（约 71 cm）。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 03-31
+          - from: 05-01
+            to: 12-31
+        note: 每年 4 月关闭（产卵期）。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器和摘钩器。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: SAFMC：Greater Amberjack
+        url: https://safmc.net/species/amberjack-greater/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 28 英寸（约 71 cm）。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 05-01
+            to: 03-31
+        note: 联邦水域每年 4/1–4/30 产卵期关闭。州水域没有关闭季，但大琥珀鰤主要在离岸的沉船和礁盘上。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: SAFMC：大琥珀鰤联邦规定
+        url: https://safmc.net/species/amberjack-greater/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 叉长 28 英寸（约 71 cm）。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 05-01
+            to: 03-31
+        note: 联邦水域每年 4/1–4/30 产卵期关闭；佐治亚州水域全年开放，但大琥珀鰤主要在离岸的礁盘和沉船上。
+    other:
+      - 在联邦水域钓礁鱼（snapper-grouper 类）必须带随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），按 SAFMC 规定用去钩器和非不锈钢、不偏的圆钩（天然饵）。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：大琥珀鰤联邦规定
+        url: https://safmc.net/species/amberjack-greater/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 墨西哥湾和大西洋分开管理（礁岛群以 Key West—Dry Tortugas—US 1 号公路一线分界，海洋一侧算大西洋）。墨西哥湾 2026 年季节 9/1–10/13 已结束，2027 年日期以 FWC 和联邦公告为准；大西洋全年只有 4 月禁捕。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打高体鰤，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 墨西哥湾叉长 34 英寸；大西洋叉长 28 英寸。
+    bag_limit: 每人每日 1 条（两边都是）。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 09-01
+            to: 10-13
+        note: 2026 年墨西哥湾州水域季节 9/1–10/13（FWC 行政令，10/14 0 点关闭，与联邦水域一致）；每年按联邦配额调整，2027 年日期待公布。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 01-01
+            to: 03-31
+          - from: 05-01
+            to: 12-31
+        note: 大西洋每年 4 月禁捕（产卵期），其余月份开放。礁岛群佛罗里达湾/墨西哥湾一侧（Key West—US 1 一线以北）按墨西哥湾季节。
+    methods: 钓竿、手线、鱼枪、鱼叉（gig）、拖网（seine）和手抛网；鱼枪按佛州限制使用。
+    other:
+      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩。
+      - 小琥珀鱼（lesser amberjack）和条纹鰤（banded rudderfish）另有规定；长鳍鰤（almaco jack）在佛州州水域按"未单列物种"管理（每人每日 2 条或 100 磅，取多者）。
+    sources:
+      - title: FWC Amberjack
+        url: https://myfwc.com/fishing/saltwater/recreational/amberjack/
+      - title: FWC 新闻：2026 年墨西哥湾高体鰤季节 9/1–10/13（2026-08-07）
+        url: https://myfwc.com/news/all-news/greater-amberjack-0826/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.002 大西洋/墨西哥湾分界）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/300897123/medium.jpg
+  credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/300897123

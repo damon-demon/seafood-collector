@@ -1,0 +1,54 @@
+state: va
+region: northern-neck-middle-peninsula
+zone: chesapeake-bay
+name_zh: Belle Isle 州立公园（Rappahannock 河）
+name_en: Belle Isle State Park
+kind: bay-shore
+activities:
+  - shore
+  - boat
+coords:
+  lat: 37.7728
+  lng: -76.5925
+summary: 北颈 Rappahannock 河中游北岸的州立公园，7 英里河岸和 Mulberry、Deep 两条潮汐溪。河水是半咸水，夏秋在钓鱼码头和河滩钓斑点鱼、黄花、条纹鲈，用手线和蟹网捕蓝蟹；公园有露营地、木屋，适合全家住一两天慢慢钓。
+species:
+  - id: spot
+    activities:
+      - shore
+      - boat
+    note: 夏秋；每日 50 条、不限尺寸。
+  - id: atlantic-croaker
+    activities:
+      - shore
+      - boat
+    note: 夏季；每日 50 条、不限尺寸。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: Rappahannock 按湾内季节：5/16–6/15、10/4–12/31，只留 19–24 英寸、每日 1 条；用饵必须用圆钩。
+  - id: blue-crab
+    activities:
+      - shore
+      - boat
+    note: 6–9 月最好；鸡脖子手线、抄网或折叠蟹笼，每人每日 1 蒲式耳，硬壳公蟹 ≥5 英寸。
+best_time: 6–10 月（斑点鱼、黄花、蓝蟹）；秋季条纹鲈。
+access: 地址 1632 Belle Isle Rd., Lancaster, VA 22503。从 Warsaw 走 VA-3 东行转 SR-354，在 Somers 右转 SR-683 进公园。公园黎明到黄昏开放，入口自助缴停车费（现金或支票）。钓鱼码头在小船下水点旁边；也可以在 Humphreys、Rappahannock 两个野餐亭旁的河滩岸钓。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夏季蚊子、蜱虫多，穿长裤、用驱虫剂。
+  - Deep Creek 口低潮时只有约 2 英尺深，小船进出看潮。
+tips:
+  - 公园页面写在码头和河岸钓鱼都要有效的弗吉尼亚海水钓鱼执照（16–64 岁）。
+  - 公园小卖部（季节性）卖饵和捕蟹用品；夏季有管理员带的捕蟹活动。
+sources:
+  - title: Virginia DCR Belle Isle 州立公园（钓鱼码头、执照、开放时间）
+    url: https://www.dcr.virginia.gov/state-parks/belle-isle
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+  - title: VMRC 休闲捕蟹规定
+    url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+verified: 2026-12-19
+tide_station: { id: "8636261", name: Bayport, distance_km: 7.4 }

@@ -1,0 +1,64 @@
+state: de
+region: lower-bay
+zone: atlantic-inland-bays
+name_zh: Cape Henlopen 冲浪钓沙滩（Herring Point、Gordons Pond）
+name_en: Cape Henlopen State Park Surf Fishing Beaches (Herring Point / Gordons Pond)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 38.7660
+  lng: -75.0814
+summary: Cape Henlopen 州立公园海洋一侧的冲浪钓沙滩，Herring Point、Gordons Pond、Navy Crossing、Point Crossing 几处可以凭 Surf Fishing Vehicle Permit 开四驱车上沙滩。春秋条纹鲈、蓝鱼迁徙，夏季 kingfish、spot、croaker，5–6 月偶有黑鼓。属大西洋沿岸规定。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 4–5 月和 10–12 月；只留 28–31 英寸、每日 1 条；天然饵必须用圆钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋；岸钓每日 5 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 6–9 月，小钩配沙蚕或 Fishbites，就在近岸的浪槽里。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；≥8 英寸、每日 50 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6/1–12/31 ≥17.5 英寸、每日 4 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 5–6 月，用浪蛤肉；≥16 英寸、每日 3 条。
+best_time: 春秋（4–5 月、9–11 月）条纹鲈和蓝鱼；夏季清晨、傍晚钓小型底鱼。
+access: 进 Cape Henlopen 州立公园（3/1–11/30 收入园费），Herring Point 在公园南侧，有停车场，可以从停车场走上沙滩钓。开车上沙滩要 Surf Fishing Vehicle Permit（2027 年一年期居民 $90、非居民 $180，可当州立公园年票用；只限上路合法、离地间隙至少 7 英寸的四驱车，车上的人要在钓鱼）。2026 年 Memorial Day 到 Labor Day 的周末和假日 8:00–16:00，Gordons Pond、Herring Point、Navy Crossing、Point Crossing 四个车道要提前预约。
+mpa:
+  status: none
+  note: 不在海洋保护区内。公园北端 The Point 每年 3/1–8/31（湾侧到 9/30）为保护海鸟封闭；沙丘和围栏内全年禁止进入。
+hazards:
+  - 离岸流强，夏季游泳区内不能钓鱼，听救生员指挥。
+  - 开车上沙滩前给轮胎放气，带拖车绳和铲子；涨潮时不要停在潮线附近。
+tips:
+  - 持 Surf Fishing Vehicle Permit 的司机本人在指定冲浪钓沙滩上免钓鱼执照，同车其他人仍要执照和 FIN。
+sources:
+  - title: DNREC 新闻：2026 年 5 个热门冲浪钓车道周末和假日需预约（2026-05-13）
+    url: https://news.delaware.gov/2026/05/13/required-reservations-for-five-most-popular-drive-on-surf-fishing-beaches-begin-may-23/
+  - title: DNREC 新闻：2027 年州立公园年票和冲浪钓许可发售（2026-11-24）
+    url: https://news.delaware.gov/2026/11/24/delaware-state-parks-launches-2027-sale-of-annual-and-surf-fishing-passes/
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（Surf Fishing）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC 新闻：The Point at Cape Henlopen 3/1 起封闭（2026-02-26）
+    url: https://news.delaware.gov/2026/02/26/dnrec-closes-the-point-at-cape-henlopen-march-1-to-protect-nesting-migrating-birds/
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8557380", name: LEWES (BREAKWATER HARBOR), distance_km: 3.8 }

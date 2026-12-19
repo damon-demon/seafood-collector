@@ -1,0 +1,105 @@
+state: sc
+region: grand-strand
+zone: north
+name_zh: Little River 渔港
+name_en: Little River Waterfront
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 33.8689
+  lng: -78.6183
+summary: 南卡最北端、紧挨北卡州界的老渔村，Intracoastal Waterway 边的码头是 Grand Strand 北部 headboat 和出海船的主要出发地，从 North Myrtle Beach 开车十几分钟；半日船在近岸礁上钓黑鲈，11 小时船去墨西哥湾流。
+species:
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 半日 headboat 的主要渔获；≥13 英寸、每日 7 条，小的很多要放。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 近岸礁和湾流航次都有；≥12 英寸叉长。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 春秋近岸拖钓；≥24 英寸叉长、每日 3 条。
+  - id: dorado
+    activities:
+      - boat
+    note: 湾流航次，春末到秋季；≥20 英寸叉长。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 湾流航次的沉船和礁盘；4 月关闭，≥28 英寸叉长、每日 1 条。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 联邦水域 2026-08-02 至 2027-04-30 关闭，只能放生。
+  - id: red-snapper
+    activities:
+      - boat
+    note: 只在公布的季节、持试验许可时可留（2026 年 12/1–12/31）。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: Intracoastal 和 Little River Inlet 的潮沟；18–25 英寸、每人 1 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: 秋冬潮沟；≥14 英寸、每日 10 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头边手线抓；≥5 英寸。
+best_time: headboat 4–10 月班次最多，冬季看天气；湾流航次 5–10 月鬼头刀、刺鲅最好；Intracoastal 潮沟秋冬钓红鼓和斑点海鳟。
+access: 从 US-17 进 Little River，码头区在 Intracoastal Waterway 边。Little River Fishing Fleet 说明上船地点在 marina、不在它的门市，具体哪个码头按船和航次不同，订票时确认。没有公共交通，Myrtle Beach 国际机场（MYR）开车约 40 分钟。
+mpa:
+  status: none
+  note: 不在海洋保护区内。外海 Little River Offshore 等人工鱼礁是特别管理区（SMZ），只能手持钩钓和鱼枪；北部还有联邦 Northern SC 海洋保护区，禁止钓礁鱼。
+hazards:
+  - Little River Inlet 落潮时浪大、水流急，小船出入口要看天气和潮水。
+  - 湾流航次单程约 2 小时以上，风浪大时容易晕船。
+tips:
+  - 坐持牌 headboat 不用自己买执照；船上一般提供竿和饵。
+  - 半日船上钓到的黑鲈很多不到 13 英寸，要放回，别对带回的数量期望太高。
+operators:
+  - name: Little River Fishing Fleet
+    url: https://littleriverfleet.com/
+    phone: "(843) 361-3323"
+    landing: Little River 码头区（门市地址 1522 Watson Ave, Little River；上船码头按船和航次不同）
+    trips:
+      - type: half-day
+        name: Half Day Headboat Fishing
+        duration: 约 4 小时
+        targets:
+          - black-sea-bass
+          - summer-flounder
+          - bluefish
+        note: 离岸 3–10 英里的礁和沉船，适合家庭和新手；船方说明 porgy、比目鱼等很多鱼有季节和尺寸限制，可能要放生。
+      - type: full-day
+        name: Gulf Stream Headboat Fishing
+        duration: 约 11 小时
+        targets:
+          - gag-grouper
+          - gray-triggerfish
+          - greater-amberjack
+          - king-mackerel
+        note: 离岸 35–50 英里；石斑和红鲷要看联邦当时是否开放。
+      - type: specialty
+        name: Shark & Bottom / 4–11 小时特别航次
+        duration: 4、6、8 或 11 小时
+        targets:
+          - black-sea-bass
+        note: 船方另有鲨鱼与底栖鱼航次和近岸包船（inshore charter），航次和季节看官网。
+sources:
+  - title: Little River Fishing Fleet 官网（航次说明）
+    url: https://littleriverfleet.com/
+  - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+    url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+  - title: 南卡 2026–27 一般规定（SMZ、海洋保护区）
+    url: https://www.eregulations.com/southcarolina/fishing/general-information
+verified: 2026-12-19
+tide_station: { id: "8660121", name: Little River (town), distance_km: 0.9 }

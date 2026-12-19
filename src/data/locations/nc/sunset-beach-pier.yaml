@@ -1,0 +1,48 @@
+state: nc
+region: brunswick
+zone: south-of-bogue
+name_zh: Sunset Beach Pier（北卡最南端码头）
+name_en: Sunset Beach Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 33.866, lng: -78.5064 }
+summary: 北卡最南端的钓鱼码头，在 Sunset Beach 岛中央，紧邻南卡 Myrtle Beach 一带；夏秋钓西班牙鲅、蓝鱼、王鲭、佛州鲳鲹，春秋 sea mullet、spot、红鼓。目前已关闭过冬，2027 年 3 月重新开放。
+species:
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: 当地叫 whiting。
+  - id: spot
+    activities: [ shore ]
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: spanish-mackerel
+    activities: [ shore ]
+  - id: bluefish
+    activities: [ shore ]
+  - id: king-mackerel
+    activities: [ shore ]
+    note: 夏秋偶有；码头是否设 king 钓区问码头。
+  - id: florida-pompano
+    activities: [ shore ]
+  - id: red-drum
+    activities: [ shore ]
+    note: 只留 18–27 英寸 1 条。
+  - id: sheepshead
+    activities: [ shore ]
+best_time: 码头 3 月到秋季开放；4–5 月和 9–11 月最好，夏季西班牙鲅和蓝鱼。
+access: 101 W. Main Street, Sunset Beach（过桥上岛后直走到海边，岛中央）。2026 年季节已结束，官网写 2027 年 3 月重新开放；营业时间和收费看官网"Hours/Fees"。电话 910-579-6630。附近海滩停车按镇规定收费。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夏季游客多；海滩有离岸流，下水注意。
+tips:
+  - 北卡海洋码头的执照都含 blanket 权利，买码头钓鱼票一般就不用自己办 CRFL；买票时确认一下。
+  - 码头关闭期间可以在海滩冲浪钓，但要自己的 CRFL。
+sources:
+  - title: Sunset Beach Pier 官网（2027 年 3 月重开、地址）
+    url: https://www.sunsetbeachpier.com/
+  - title: NCDMF 休闲执照常见问题（码头 blanket 执照）
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/licenses-permits-and-leases/recreational-fishing-licenses/recreational-license-faqs
+verified: 2026-12-19
+tide_station: { id: "8659897", name: Sunset Beach Pier, distance_km: 0.1 }

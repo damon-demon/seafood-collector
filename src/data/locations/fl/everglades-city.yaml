@@ -1,0 +1,80 @@
+state: fl
+region: southwest-gulf
+zone: southwest
+name_zh: Everglades City 与万岛群
+name_en: Everglades City, Chokoloskee & Ten Thousand Islands
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 25.84556
+  lng: -81.38681
+summary: 佛州西南角的老渔村，以石蟹出名，是大沼泽国家公园（Everglades National Park）墨西哥湾一侧的入口。往南是万岛群（Ten Thousand Islands）——一大片红树林小岛和水道，只能坐船进去，钓 snook、红鼓、斑点海鳟、大海鲢，冬季钓羊头鲷。公园水域按国家公园规定：禁抓龙虾，鱼的总持有量每人 20 条。
+species:
+  - id: snook
+    activities:
+      - boat
+    note: 红树林边、水道口。西南区只在 3/1–4/30、10/1–11/30 可留，28–33 英寸、每日 1 条，需 snook permit。
+  - id: red-drum
+    activities:
+      - boat
+    note: 西南区 18–27 英寸、每人 1 条，船上合计 2 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 15–19 英寸、每人 3 条，可留 1 条超过 19 英寸。
+  - id: tarpon
+    activities:
+      - boat
+    note: 春夏在河口、水道里。只能钓了放，超过 40 英寸必须留在水里。
+  - id: sheepshead
+    activities:
+      - boat
+      - shore
+    note: 冬季牡蛎礁、码头边。≥12 英寸 TL、每人 8 条。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 红树林根下。州水域 ≥10 英寸 TL、每人 5 条。
+  - id: black-drum
+    activities:
+      - boat
+    note: 14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: stone-crab
+    activities:
+      - boat
+    note: 10/15–5/1 开放，只收蟹钳（≥2⅞ 英寸），母蟹抱卵不能取，取钳后放回活蟹；每人 1 加仑钳或每船 2 加仑（取较少者）；16 岁以上用笼要先免费登记。国家公园内只能用有人看守的工具（星形笼、饵线、抄网等），每人最多 5 个笼，人要在笼子 100 英尺内。
+  - id: blue-crab
+    activities:
+      - boat
+      - shore
+    note: 不限大小，每人每日 10 加仑。国家公园内同样只能用有人看守的工具、最多 5 个笼。2027 年 7/10–19 Broward 到 Pasco 各县禁用标准蟹笼。
+best_time: 冬春（12–4 月）天气凉爽、蚊子少，羊头鲷、红鼓、海鳟好钓，也是石蟹季；snook 3–4 月和 10–11 月可留；大海鲢春夏。
+access: 走 FL-29 南下到 Everglades City，再往南过堤道到 Chokoloskee 岛。国家公园 Marjory Stoneman Douglas 游客中心（墨西哥湾海岸）在 Everglades City，2026 年新开，每天 9–17 点，有独木舟/皮艇下水点，但不卖公园门票（要网上买或去 Shark Valley、Homestead 入口）。商家都在公园外的镇上。
+mpa:
+  status: partial
+  note: 镇子在公园外，万岛群南半部和 Chokoloskee 湾以南属于 Everglades 国家公园：钓鱼要佛州执照，州规定照用，另加公园规定——禁止抓龙虾和女王凤凰螺；鱼的每日总持有量每人 20 条、单种不超过 10 条；禁止捡贝壳、海星、海马等任何动植物；捕蟹只能用有人看守的工具。
+  url: https://www.nps.gov/ever/planyourvisit/fishing.htm
+hazards:
+  - 万岛群小岛长得都一样，很容易迷路；带 GPS 和海图，看好潮汐——退潮时很多水道会搁浅。
+  - 蚊子、沙蝇夏季很多；夏季午后雷阵雨。
+  - 公园墨西哥湾海岸码头和下水坡道一带，日出到日落禁止钓鱼。
+tips:
+  - 公园内淡水区要佛州淡水执照，海水区要海钓执照，16 岁以下免执照。
+  - 饵鱼（虾、小鲻鱼、小鱼等）在公园内只能用竿钓、宽度不超过 3 英尺的抄网或手抛网取；手抛网直径不超过 20 英尺。
+  - 在州或联邦水域合法捕到、但公园里不能持有的渔获，只能走 Indian Key Pass、Sand Fly Pass、Rabbit Key Pass、Chokoloskee Pass 和 Chokoloskee 湾直接回 Everglades City 或 Chokoloskee。
+  - 镇上有很多向导船、出租船、坡道；国家公园另有特许的万岛群观光船（不是钓鱼船），从游客中心出发。
+sources:
+  - title: NPS Everglades National Park Fishing（公园钓鱼规定）
+    url: https://www.nps.gov/ever/planyourvisit/fishing.htm
+  - title: NPS Everglades Gulf Coast（Marjory Stoneman Douglas 游客中心）
+    url: https://www.nps.gov/ever/planyourvisit/gcdirections.htm
+  - title: FWC Snook 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC Stone Crab 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/stone-crab/
+  - title: FWC Blue Crab 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
+verified: 2026-12-19
+tide_station: { id: "8724948", name: "Everglades City, Barron River", distance_km: 1.4 }

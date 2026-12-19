@@ -1,0 +1,69 @@
+state: sc
+region: grand-strand
+zone: north
+name_zh: Huntington Beach 州立公园防波堤
+name_en: Huntington Beach State Park Jetty (Murrells Inlet South Jetty)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 33.52557
+  lng: -79.0325
+summary: Murrells Inlet 入海口南侧的石砌防波堤，在 Huntington Beach 州立公园北端，从公园停车场沿海滩走过去；州立公园自己称这里有南卡最好的冲浪钓，防波堤上钓羊头鲷、黑鼓、红鼓、比目鱼，公园大片未开发海滩和盐沼也是东海岸有名的观鸟点。
+species:
+  - id: sheepshead
+    activities:
+      - shore
+    note: 石缝里用藤壶、招潮蟹（fiddler crab）垂直钓；≥14 英寸、每人 10 条，春季最好。
+  - id: black-drum
+    activities:
+      - shore
+    note: 春秋；14–27 英寸、每日 5 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季入海口；18–25 英寸、每人 1 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 防波堤内侧沙底；≥16 英寸。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 海滩冲浪钓 whiting。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 夏秋浪区，用沙蟹（mole crab）作饵。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋季入海口内侧；≥14 英寸。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 公园盐沼一侧的潮沟边可以手线抓；≥5 英寸。
+best_time: 春季（3–5 月）羊头鲷和黑鼓，秋季（9–11 月）红鼓、比目鱼和冲浪钓；落潮转涨潮前后最好。
+access: 从 US-17 进 Huntington Beach 州立公园（Murrells Inlet 以南），开到北边海滩停车场（Jetty Drive 方向），再沿海滩往北走到防波堤。门票成人 $8、南卡 65 岁以上 $5、6–15 岁 $4、5 岁以下免费。大潮（king tide）时 Jetty Drive 和 Oyster Landing 一带会被淹、临时封路；周末节假日人多可能暂停入园。
+mpa:
+  status: none
+  note: 不在海洋保护区内。州立公园水域里禁止用拉网（seine）和刺网，捕虾用的小手拉网和手抛网除外；北端海滩禁止带狗，注意公园告示。
+hazards:
+  - 防波堤石头湿滑、长满藤壶，必须穿防滑鞋，浪大时不要上去。
+  - 入海口水流非常急，不要下水游泳。
+tips:
+  - 需要南卡海水执照（16 岁以上）。
+  - 防波堤附近的公园沼泽一侧（Oyster Landing）以观察为主，采贝前查 SCDNR 贝类区地图，公园范围内不一定是开放的贝类区。
+sources:
+  - title: South Carolina State Parks：Huntington Beach State Park（门票、大潮封路公告）
+    url: https://southcarolinaparks.com/huntington-beach
+  - title: 南卡 2026–27 鱼类尺寸和限额
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+  - title: 南卡 2026–27 一般规定（州立公园禁用渔网）
+    url: https://www.eregulations.com/southcarolina/fishing/general-information
+verified: 2026-12-19
+tide_station: { id: "8661609", name: "Oaks Creek, 0.5 mi. above entrance", distance_km: 1.1 }

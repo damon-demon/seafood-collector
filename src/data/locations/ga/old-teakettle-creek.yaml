@@ -1,0 +1,62 @@
+state: ga
+region: liberty-mcintosh
+zone: statewide
+name_zh: Old Teakettle Creek 贝类区（McIntosh 县）
+name_en: Old Teakettle Creek Recreational Harvest Area, McIntosh County
+kind: mudflat
+activities:
+  - tidepool
+  - boat
+coords:
+  lat: 31.4558
+  lng: -81.2951
+summary: McIntosh 县 Darien 东北、Sapelo 岛西边的大片盐沼潮沟，Old Teakettle Creek 采集区约 1,974 英亩，是 McIntosh 县的休闲贝类区；只能坐船或划艇进去，秋冬到春季采牡蛎、全年挖蛤，潮沟里钓红鼓、斑点海鳟，夏秋撒网捕白虾。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在采集区里；6/1–9/30 关闭；≥3 英寸、每人每日 2 蒲式耳、每船 6 蒲式耳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 全年；≥¾ 英寸厚、每人每日 1 蒲式耳。
+  - id: red-drum
+    activities:
+      - boat
+    note: 2026 年 14–23 英寸、5 条；2027 年起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋冬；≥14 英寸。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 牡蛎礁边。
+  - id: penaeid-shrimp
+    activities:
+      - boat
+    note: 食用虾季内撒网；每人每天最多 48 夸脱带头。
+  - id: blue-crab
+    activities:
+      - boat
+    note: ≥5 英寸。
+best_time: 采牡蛎 10 月到次年 5 月的大退潮日；钓鱼 3–5 月和 9–11 月。
+access: 坐标是采集区中心（盐沼里）。从 Darien 或 Shellman Bluff 一带的公共船坡（CRD 船坡清单里 McIntosh 县有 Darien River、Champney River 等好几个）开船进去，边界看 CRD 的 McIntosh 县地图或网页地图。附近没有能步行下滩的公共通道。
+mpa:
+  status: none
+  note: 不在海洋保护区内。只能在采集区里采贝；采之前打 (912) 264-7218 确认没有临时关闭。
+hazards:
+  - 潮差大、潮流急，退潮后船容易搁浅；一定带潮汐表和导航。
+  - 牡蛎礁锋利、泥滩会陷人。
+tips:
+  - 要佐治亚钓鱼执照和免费 SIP（16 岁以上）。
+  - Darien 是佐治亚的老捕虾港，河边有虾船码头和海鲜餐厅。
+sources:
+  - title: 佐治亚 CRD：Shellfish - Recreational（采集区和县地图）
+    url: https://coastalgadnr.org/Shellfish/Recreational
+  - title: 佐治亚 CRD：Coastal Boat Ramps
+    url: https://coastalgadnr.org/AllBoatRamps
+  - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations
+    url: https://coastalgadnr.org/shrimpregs
+verified: 2026-12-19
+tide_station: { id: "8675365", name: Old Tea Kettle Creek (Daymark 173), distance_km: 2.9 }

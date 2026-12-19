@@ -350,5 +350,213 @@
     "url": "https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations",
     "start": "Regulations in red are new this year.",
     "end": "Interstate Wildlife Violator Compact"
+  },
+  {
+    "id": "dnrec-tidal-seasons-limits",
+    "state": "de",
+    "name": "DE 潮汐水域季节、尺寸和限额（DNREC 钓鱼指南网页版）",
+    "url": "https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "dnrec-crabs-clams-conchs-oysters",
+    "state": "de",
+    "name": "DE 蓝蟹、蛤、海螺和牡蛎规定（DNREC 钓鱼指南网页版）",
+    "url": "https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "dnrec-shellfish-program",
+    "state": "de",
+    "name": "DE 贝类采集区与紧急关闭（DNREC Shellfish Program）",
+    "url": "https://dnrec.delaware.gov/watershed-stewardship/assessment/shellfish/",
+    "start": "Shellfish are Filter Feeders",
+    "end": "Related Topics"
+  },
+  {
+    "id": "md-striped-bass",
+    "state": "md",
+    "name": "MD 条纹鲈季节与规定（DNR 钓鱼指南网页版）",
+    "url": "https://www.eregulations.com/maryland/fishing/striped-bass",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "md-blue-crab-chesapeake",
+    "state": "md",
+    "name": "MD 切萨皮克湾蓝蟹规定（DNR 钓鱼指南网页版）",
+    "url": "https://www.eregulations.com/maryland/fishing/blue-crabs-chesapeake-bay",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "md-dnr-regulation-changes",
+    "state": "md",
+    "name": "MD DNR 渔业法规变更（年内新规定和征求意见）",
+    "url": "https://dnr.maryland.gov/fisheries/pages/regulations/changes.aspx",
+    "start": "Changes to Fishing Regulations",
+    "end": "580 Taylor Ave."
+  },
+  {
+    "id": "mde-shellfish-emergency-closures",
+    "state": "md",
+    "name": "MD 贝类采捕水域紧急关闭（MDE）",
+    "url": "https://mde.maryland.gov/programs/marylander/fishandshellfish/Pages/Emergency-Closures.aspx",
+    "start": "Emergency Closures",
+    "end": "Follow"
+  },
+  {
+    "id": "vmrc-rec-fishing-rules",
+    "state": "va",
+    "name": "VA 海水休闲钓鱼规定（VMRC，各鱼种尺寸、限额、季节）",
+    "url": "https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php",
+    "start": "Virginia's Recreational Fishing Regulations For Marine Waters",
+    "end": "Important Links"
+  },
+  {
+    "id": "vmrc-agency-news",
+    "state": "va",
+    "name": "VA VMRC 机构新闻（紧急规定、季节调整、贝类关闭通知）",
+    "url": "https://mrc.virginia.gov/whatsnew.shtm",
+    "start": "Note: to see public notices for proposed regulatory actions",
+    "end": "MRC Jobs"
+  },
+  {
+    "id": "vdh-shellfish-emergency",
+    "state": "va",
+    "name": "VA 卫生局贝类紧急关闭与召回（VDH Shellfish Safety）",
+    "url": "https://www.vdh.virginia.gov/environmental-health/shellfish-safety/",
+    "start": "Emergency Shellfish Condemnations and Shellfish Recalls",
+    "end": "The Division of Shellfish Safety works"
+  },
+  {
+    "id": "vdh-conditional-areas",
+    "state": "va",
+    "name": "VA 雨后有条件开放贝类区当前状态（VDH）",
+    "url": "https://www.vdh.virginia.gov/environmental-health/shellfish-safety/conditional-shellfish-harvesting-status/",
+    "start": "Yeocomico River and tributaries",
+    "end": "Rainfall Decision Support Tool"
+  },
+  {
+    "id": "ncdmf-rec-size-bag-limits",
+    "state": "nc",
+    "name": "NC 休闲鱼类尺寸和限额表（NCDMF）",
+    "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits",
+    "start": "Persons engaged in recreational fishing in North Carolina coastal waters are required to possess",
+    "end": "On This Page Jump Links"
+  },
+  {
+    "id": "ncdmf-fisheries-proclamations",
+    "state": "nc",
+    "name": "NC 渔业管理公告（季节开关、限额变更，NCDMF Proclamations）",
+    "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/fisheries-management-proclamations",
+    "start": "Proclamations are a tool used by the state to manage fisheries.",
+    "end": "On This Page Jump Links"
+  },
+  {
+    "id": "ncdmf-polluted-area-proclamations",
+    "state": "nc",
+    "name": "NC 贝类水质临时关闭/重开公告（Polluted Area Proclamations）",
+    "url": "https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/polluted-area-proclamations",
+    "start": "Polluted area proclamations include temporary closures and re-openings to shellfish harvest",
+    "end": "On This Page Jump Links"
+  },
+  {
+    "id": "scdnr-red-snapper",
+    "state": "sc",
+    "name": "SCDNR 南卡红鲷季（EFP 季节、许可和申报）",
+    "url": "https://dnr.sc.gov/redsnapper/",
+    "start": "Get Started Fishing",
+    "end": "Resources"
+  },
+  {
+    "id": "scdnr-shellfish",
+    "state": "sc",
+    "name": "SCDNR 贝类季节公告（牡蛎、蛤开放和关闭）",
+    "url": "https://www.dnr.sc.gov/marine/shellfish/",
+    "start": "Marine - Shellfish",
+    "end": "Harvesting Shellfish"
+  },
+  {
+    "id": "sc-eregs-finfish",
+    "state": "sc",
+    "name": "南卡鱼类尺寸和限额（eRegulations 官方合作版）",
+    "url": "https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "sc-eregs-crustaceans",
+    "state": "sc",
+    "name": "南卡甲壳类和贝类尺寸、限额（含诱饵捕虾季）",
+    "url": "https://www.eregulations.com/southcarolina/fishing/crustaceans-shellfish-size-catch-limits",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "ga-crd-press",
+    "state": "ga",
+    "name": "佐治亚 CRD 最新公告（牡蛎开关、捕虾季、红鲷季、新法规）",
+    "url": "https://coastalgadnr.org/recent-press-release-crd",
+    "start": "Recent Press Releases",
+    "end": "Pagination"
+  },
+  {
+    "id": "ga-crd-limits",
+    "state": "ga",
+    "name": "佐治亚海水鱼类季节、尺寸和限额（CRD）",
+    "url": "https://coastalgadnr.org/Limits",
+    "start": "Recreational finfish season, limits, and sizes",
+    "end": "Recreational Saltwater Fishing"
+  },
+  {
+    "id": "ga-crd-shellfish-rec",
+    "state": "ga",
+    "name": "佐治亚休闲贝类采集区与季节（CRD）",
+    "url": "https://coastalgadnr.org/Shellfish/Recreational",
+    "start": "Shellfish - Recreational",
+    "end": "Recreational Saltwater Fishing"
+  },
+  {
+    "id": "ga-crd-shrimp-crab",
+    "state": "ga",
+    "name": "佐治亚虾、蟹、贝类规定（CRD）",
+    "url": "https://coastalgadnr.org/shrimpregs",
+    "start": "Shrimp, Crab, Shellfish & Bait Minnow Regulations",
+    "end": "Recreational Saltwater Fishing"
+  },
+  {
+    "id": "fl-fwc-red-tide-status",
+    "state": "fl",
+    "name": "FWC 全州赤潮状态（Red Tide Current Status，每周五更新）",
+    "url": "https://myfwc.com/research/redtide/statewide/",
+    "start": "Red Tide Status Update for",
+    "end": "Latest Red Tide Status Report Available by Phone"
+  },
+  {
+    "id": "fl-fwc-bay-scallops",
+    "state": "fl",
+    "name": "FWC 海湾扇贝采收区与季节（含行政令关闭）",
+    "url": "https://myfwc.com/fishing/saltwater/recreational/bay-scallops/",
+    "start": "Seasons and Harvest Zones",
+    "end": "More Information"
+  },
+  {
+    "id": "fl-fwc-snappers",
+    "state": "fl",
+    "name": "FWC 笛鲷类规定（红鲷墨西哥湾/大西洋季节）",
+    "url": "https://myfwc.com/fishing/saltwater/recreational/snappers/",
+    "start": "Snappers",
+    "end": "More Information"
+  },
+  {
+    "id": "fl-fwc-groupers",
+    "state": "fl",
+    "name": "FWC 石斑类规定（灰石斑等季节与行政令）",
+    "url": "https://myfwc.com/fishing/saltwater/recreational/groupers/",
+    "start": "Groupers",
+    "end": "Additional Grouper Resources"
   }
 ]

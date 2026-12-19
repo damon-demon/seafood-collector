@@ -25,13 +25,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/467812847
   - name: 南方牙鲆（Southern Flounder）
-    scientific: Paralichthys lethostigma
     note: 同属，主要在北卡以南和墨西哥湾，身上没有清楚的眼状斑（只有模糊的斑块）；南方各州按"flounder"另定规定。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70711277/medium.jpg
-      credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/70711277
+    species: southern-flounder
   - name: 加州比目鱼（California Halibut）
     species: california-halibut
     note: 西岸的同属近亲，长相、习性、吃法都很像，只分布在太平洋。
@@ -45,6 +40,12 @@ distribution:
   ct: [ west, central, east ]
   ny: [ nyc, south-shore, north-shore, east-end ]
   nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
 how_to:
   methods: |
     船钓：顺着潮流或风漂流，用 bucktail（鹿毛钩）加 Gulp 软饵或鱿鱼条贴底跳动，或用带亮片的钓组挂鱿鱼条、silverside、活 killifish（mummichog）拖底。
@@ -200,6 +201,97 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
       - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
         url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 特拉华全年开放；尺寸分两段（1–5 月 16 英寸、6–12 月 17.5 英寸），属 Delmarva 区域规定，联邦水域也按上岸州规定。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 1/1–5/31 ≥16 英寸（约 41 cm）全长；6/1–12/31 ≥17.5 英寸（约 44 cm）全长。
+    bag_limit: 每人每日 4 条。
+    methods: 钩钓；持有切下来的 fluke 肉块时，必须同时带着它的头、脊骨和尾巴（以便量尺寸）。
+    other:
+      - 2024 年起为满足 ASMFC/MAFMC 减捕要求采用这套规定，2026 年指南沿用；年内变更看 DNREC 公告。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域一般规定（fluke 切片）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-regulations
+      - title: DNREC 新闻：2024 年 fluke 和 scup 规定调整（16/17.5 英寸、4 条）
+        url: https://news.delaware.gov/2024/03/01/dnrec-announces-changes-to-2024-summer-flounder-and-scup-recreational-fishing-regs/
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放，切萨皮克湾和大西洋规定相同；尺寸按日期分两段。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 1/1–5/31 ≥16 英寸（约 41 cm）；6/1–12/31 ≥17½ 英寸（约 44 cm）。
+    bag_limit: 每人每日 4 条。
+    other:
+      - 上湾少见，主要在下湾、Tangier Sound、Ocean City 入海口和沿海湾。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 全年开放。1/1–5/31 最小 16 英寸，6/1–12/31 最小 17.5 英寸，每人每日 4 条。2026–2027 年联邦水域（3 海里外）钓到的夏季比目鱼按上岸州（弗吉尼亚）的规定。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 1/1–5/31 ≥16 英寸（约 41 cm），6/1–12/31 ≥17.5 英寸（约 44 cm），量全长。
+    bag_limit: 每人每日 4 条。
+    other:
+      - 弗吉尼亚境内 Potomac 河支流的尺寸、季节和限额按 PRFC 的干流规定。
+      - 当地叫 flounder 或 fluke；船上不能切到量不出全长。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，夏季比目鱼）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-620 Pertaining to Summer Flounder
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter620/
+      - title: VMRC 2026-04-30 备忘：联邦水域黑鲈和夏季比目鱼按弗吉尼亚规定
+        url: https://mrc.virginia.gov/Notices/2026/2026-04-30-BSB-SF-Memo.pdf
+    verified: 2026-12-19
+  nc:
+    status: restricted
+    status_note: 北卡把所有牙鲆合并管理，夏牙鲆和南方牙鲆同一季节；2026 年休闲季只有 9/1–9/14（FF-27-2026），现在禁止持有。2027 年季节要等 DMF 公告。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥15 英寸全长（约 38 cm）。
+    bag_limit: 季节内每人每日 1 条（所有牙鲆合计）。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 09-14
+        note: 2026 年休闲季（FF-27-2026）；2027 年日期未公布，以 DMF 公告为准。
+    other:
+      - 留下的牙鲆要当天上报（Mandatory Harvest Reporting）。
+      - 联邦对夏牙鲆采用各州等效管理，3 海里外钓的夏牙鲆按上岸州的规定；在北卡上岸就按北卡季节（本站理解，出海前可问 DMF 252-515-5500）。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-27-2026（2026 年牙鲆休闲季）
+        url: https://files.nc.gov/deq/documents/2026-06/FF-27-2026_RecFlounderSeason_FINAL.pdf?VersionId=F2nydaCobu16NWf.Bv9FyLoOKdjMZ2ST
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 16 英寸（约 41 cm）。
+    bag_limit: 南方、夏季、海湾比目鱼合计每人每日 5 条、每船每日不超过 10 条（钩钓和叉都算）。
+    methods: 钩钓或 gig；白天禁止叉比目鱼（水下鱼枪不算 gig）。Georgetown 县 North Island 北端到 Magnolia Beach 北端之间白天禁止叉任何鱼。
+    other:
+      - 南卡沿岸常见的是南方比目鱼（southern flounder），夏季比目鱼和海湾比目鱼（gulf flounder）少一些，三种合算一个限额。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 一般规定（执照、钓法、gamefish）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 12 英寸（约 30 cm）。
+    bag_limit: 比目鱼（各种合计）每人每日 15 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/188156909/medium.jpg

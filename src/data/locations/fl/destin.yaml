@@ -1,0 +1,153 @@
+state: fl
+region: panhandle
+zone: panhandle
+name_zh: Destin 港（"世界最幸运的渔村"）
+name_en: Destin Harbor (HarborWalk)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 30.39483
+  lng: -86.50935
+summary: 狭长地带的出海渔港，港口沿 Harbor Blvd 一排出租船、派对船，东口 East Pass 出去不远海就深了。派对船主要底钓 mingo（vermilion snapper）、红鲷、灰鳞鲀，长航次去 25–30 英里外的深水礁钓石斑、琥珀鱼。12 月只剩 6 小时航次每天早上出发。注意 Destin 用中部时间。
+species:
+  - id: red-snapper
+    activities:
+      - boat
+    note: 墨西哥湾 ≥16 英寸 TL、每人 2 条，计入 10 条笛鲷合计。2026 年州延长季 12/1–31 加 2027 年 1/1–4，但只适用于私人船和没有联邦许可、只在州水域钓的出租船；派对船去联邦水域，能不能留红鲷按联邦 for-hire 季节，以船家说明为准。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 墨西哥湾州水域 ≥15 英寸 FL、每人 1 条；3/1–5/31、8/1–12/31 开放，1–2 月禁留。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 墨西哥湾 ≥34 英寸 FL、每人 1 条；2026 季（9/1–10/13）已结束，2027 年日期待公布。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 长航次深水礁。≥20 英寸 TL、每人 2 条，全年开放。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 墨西哥湾 2027-09-01 前禁留，钓到要放生。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 春夏秋。墨西哥湾 ≥24 英寸 FL、每人 3 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春季沿岸洄游。≥36 英寸 FL、每人 1 条（船上 2 条）。
+  - id: dorado
+    activities:
+      - boat
+    note: 夏季长航次偶尔遇到。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 州水域 ≥10 英寸 TL、每人 5 条（联邦水域 12 英寸、10 条）。
+best_time: 派对船全年出航，冬季航次少、只看天气；春夏航次最多，长航次（10–18 小时）只在旺季开。红鲷能不能留看季节（问船家）。
+access: 船从 Destin Harbor 的 Destin Fishing Fleet Marina（210 Harbor Blvd, Destin）出发，在 HarborWalk Village 一带；停车和上船说明在确认邮件里。
+mpa:
+  status: none
+  note: 港口和派对船常去的近海礁石不在海洋保护区，按普通州/联邦规定。
+hazards:
+  - 冬季冷锋过后风浪大，出不了海；容易晕船的人船家建议前一晚和当天早上各吃一次不嗜睡的晕船药。
+  - 12/18 FWC 报告 Okaloosa 县有极低浓度的赤潮藻，东边 Walton、Bay 县有呼吸道刺激报告。
+tips:
+  - 坐派对船不用自己办执照，船票含执照、饵、竿和钓具；自带竿可以，但不能用编织线（braid）。
+  - 船上不卖吃喝，自带零食饮料和小冷藏箱装鱼；码头有杀鱼服务，现场餐厅 Brotula's 可以代煮渔获。
+  - mingo（vermilion snapper）墨西哥湾州水域 ≥10 英寸 TL、每人 10 条，全年开放，是冬季派对船的主角。
+  - 自己开船钓底鱼的 16 岁以上人员（65 岁以上也要）需加免费的 State Reef Fish Survey 标记；墨西哥湾钓底鱼要用非不锈钢、非偏口圆钩，带脱钩器和 descending device。
+operators:
+  - name: Destin Princess & Destiny（Destin Party Boat Fishing）
+    url: https://destinpartyboatfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/destinpartyboatfishing/?full-items=yes
+    phone: "(850) 837-5088"
+    landing: Destin Fishing Fleet Marina，210 Harbor Blvd, Destin, FL（Destin Harbor）
+    boats:
+      - Destin Princess
+      - Destiny
+    trips:
+      - type: half-day
+        name: 4-Hour Kids Fishing Trip
+        depart: "08:00"
+        duration: 约 4 小时（钓 2 小时、航行 2 小时）
+        targets:
+          - mangrove-snapper
+          - gray-triggerfish
+        season: 季节性；FareHarbor 上 12 月只有 12/24 一班
+        note: 5 岁以上，离岸 8–10 英里、水深 80–100 英尺，以 mingo、灰笛鲷为主；船上备儿童救生衣。
+      - type: half-day
+        name: 6-Hour Fishing Trip
+        depart: "07:00"
+        duration: 约 6 小时（钓 3 小时、航行 3 小时）
+        targets:
+          - red-snapper
+          - gray-triggerfish
+        season: 全年最常开；2026-12-20 到 2027-01-03 FareHarbor 上 Destiny 和 Destin Princess 每天 07:00（中部时间）出发
+        note: 5 岁以上，最远约 15 英里，最受欢迎的航次，主要钓 mingo、红鲷、灰鳞鲀（12 月灰鳞鲀可留，1 月起禁留）。
+      - type: full-day
+        name: 10-Hour Fishing Trip
+        duration: 约 10 小时（钓 6 小时）
+        targets:
+          - red-snapper
+          - greater-amberjack
+          - red-grouper
+          - gray-triggerfish
+        season: 季节性；2026-12-20 到 2027-01-03 FareHarbor 上没有排班
+        note: 5 岁以上，离岸约 25 英里、水深 150–260 英尺。
+      - type: full-day
+        name: 12-Hour Fishing Trip
+        duration: 约 12 小时（钓 8 小时）
+        targets:
+          - red-grouper
+          - gag-grouper
+          - greater-amberjack
+          - red-snapper
+        season: 季节性；2026-12-20 到 2027-01-03 FareHarbor 上没有排班
+        note: 13 岁以上，离岸约 30 英里、水深 280 英尺以上；偶有鬼头刀、黑鳍金枪鱼。gag 2027-09-01 前禁留。
+      - type: overnight
+        name: 18-Hour Fishing Rodeo Trip
+        depart: "00:01（23:30 报到）"
+        duration: 约 18 小时
+        targets:
+          - red-snapper
+          - gray-triggerfish
+        season: 季节性；2026-12-20 到 2027-01-03 FareHarbor 上没有排班
+        note: 建议 16 岁以上，13 岁以上须有成人陪同；跑更远的深水，求大不求多。回港可能要排队过磅。
+    note: 另有 8、14 小时航次和包船。船票含执照、饵、冰、竿和钓具（不写价格）。邮箱 info@DestinPartyBoatFishing.com。
+sources:
+  - title: Destin Party Boat Fishing 首页
+    url: https://destinpartyboatfishing.com/
+  - title: Destin Party Boat Fishing 航次列表
+    url: https://destinpartyboatfishing.com/fishing-trips/
+  - title: Destin Party Boat Fishing FAQ（上船地点、执照、自带装备）
+    url: https://destinpartyboatfishing.com/faqs/
+  - title: 4-Hour Kids Fishing Trip
+    url: https://destinpartyboatfishing.com/4-hour-fishing-trips/
+  - title: 6-Hour Fishing Trip
+    url: https://destinpartyboatfishing.com/6-hour-fishing-trips/
+  - title: 10-Hour Fishing Trip
+    url: https://destinpartyboatfishing.com/10-hour-fishing-trips/
+  - title: 12-Hour Fishing Trip
+    url: https://destinpartyboatfishing.com/12-hour-fishing-trips/
+  - title: 18-Hour Fishing Rodeo Trip
+    url: https://destinpartyboatfishing.com/18-hour-fishing-rodeo-extended-deep-sea-fishing-trip/
+  - title: Destin Party Boat Fishing 关于我们（船长、船只）
+    url: https://destinpartyboatfishing.com/about/
+  - title: FareHarbor 预订页（2026-12-20 至 2027-01-03 可订班次）
+    url: https://fareharbor.com/embeds/book/destinpartyboatfishing/?full-items=yes
+  - title: FWC Snappers 法规（红鲷 2026 延长季与适用范围）
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Triggerfish 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/triggerfish/
+  - title: FWC Amberjack 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/amberjack/
+  - title: FWC Groupers 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC 赤潮现况（2026-12-18）
+    url: https://myfwc.com/research/redtide/statewide/
+verified: 2026-12-19
+tide_station: { id: "8729511", name: East Pass (Destin), distance_km: 0.4 }

@@ -1,0 +1,69 @@
+state: de
+region: lower-bay
+zone: delaware-river-bay
+name_zh: Cape Henlopen 州立公园钓鱼码头
+name_en: Cape Henlopen State Park Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 38.7882
+  lng: -75.1025
+summary: Lewes 旁 Cape Henlopen 州立公园湾侧的二战时期长码头（约 1,300 英尺），伸进特拉华湾口的 Breakwater Harbor，夏秋钓 croaker、spot、kingfish、fluke，傍晚有蓝鱼和小条纹鲈，也能在码头上用手线和折叠蟹笼捕蓝蟹。特拉华湾这一侧属湾区规定。
+species:
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 7–9 月最多；≥8 英寸、每日 50 条。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋，小钩配沙蚕或 Fishbites；每日 50 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 夏季，沙底贴底钓；特拉华不限尺寸和数量。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6/1–12/31 ≥17.5 英寸、每日 4 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 夜里灯下；≥13 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋；每日 5 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋；这里属特拉华湾，7/1–8/31 只能留 20–24 英寸，其余时间 28–31 英寸，每日 1 条；天然饵必须用圆钩。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 6–10 月，手线、折叠蟹笼；硬壳 ≥5 英寸，每人每日 1 蒲式耳。
+best_time: 6–10 月最好；涨潮前后和傍晚咬口好。
+access: 从 Lewes 走 Cape Henlopen Dr 进 Cape Henlopen 州立公园，按指示牌去钓鱼码头停车场（码头旁有洗手间）。州立公园 3/1–11/30 收入园费（年票居民 $50、非居民 $100；Surf Fishing Permit 也可当年票用）。码头最外端约 145 英尺自 2023 年 11 月起因结构问题封闭，2026 年是否已修复本站未能核实，以现场为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。附近 The Point（公园最北端沙嘴）每年 3/1 起为保护笛鸻等海鸟封闭，海洋一侧 9/1、湾侧 10/1 才重新开放。
+hazards:
+  - 码头部分区段标有"no standing zone"，不要越过围栏。
+  - 夏季中午日晒强，码头上没有遮阴。
+tips:
+  - 16 岁以上钓鱼要特拉华执照和免费 FIN；只捕蟹不用 FIN。
+  - 码头离 Lewes 的 Cape May–Lewes 渡轮码头很近，从新泽西坐渡轮过来也方便。
+sources:
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（#33 Cape Henlopen Fishing Pier）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC 新闻：Cape Henlopen 钓鱼码头末端继续封闭等待修复（2024-06-12）
+    url: https://news.delaware.gov/2024/06/12/end-of-cape-henlopen-fishing-pier-to-remain-closed-for-structural-repairs/
+  - title: DNREC 新闻：2027 年州立公园年票和冲浪钓许可发售（2026-11-24）
+    url: https://news.delaware.gov/2026/11/24/delaware-state-parks-launches-2027-sale-of-annual-and-surf-fishing-passes/
+  - title: DNREC 新闻：The Point at Cape Henlopen 3/1 起封闭（2026-02-26）
+    url: https://news.delaware.gov/2026/02/26/dnrec-closes-the-point-at-cape-henlopen-march-1-to-protect-nesting-migrating-birds/
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8557380", name: LEWES (BREAKWATER HARBOR), distance_km: 1.6 }

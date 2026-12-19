@@ -1,0 +1,53 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+name_zh: Fort Macon 州立公园防波堤（Beaufort Inlet）
+name_en: Fort Macon State Park – Beaufort Inlet Jetty
+kind: jetty
+activities: [ shore ]
+coords: { lat: 34.6938, lng: -76.6764 }
+summary: Bogue Banks 东端的州立公园，有修复的南北战争前古堡；公园沿 Beaufort Inlet 一侧有石头防波堤和入海口海滩，免费进入，是 Atlantic Beach 一带岸钓羊头鲷、黑鼓、红鼓、斑点海鳟和西班牙鲅的热门点。
+species:
+  - id: sheepshead
+    activities: [ shore ]
+    note: 贴防波堤石缝用招潮蟹、藤壶；≥14 英寸、5 条。
+  - id: black-drum
+    activities: [ shore ]
+    note: 14–25 英寸，另可留 1 条 25 英寸以上。
+  - id: red-drum
+    activities: [ shore ]
+    note: 只留 18–27 英寸 1 条；秋季 inlet 里有大红鼓经过。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋冬防波堤边用浮标活虾或软饵。
+  - id: spanish-mackerel
+    activities: [ shore ]
+    note: 夏季 inlet 口抛金属假饵。
+  - id: bluefish
+    activities: [ shore ]
+  - id: false-albacore
+    activities: [ shore ]
+    note: 秋季鱼群偶尔冲进 inlet。
+  - id: atlantic-spadefish
+    activities: [ shore ]
+    note: 夏季防波堤边偶有。
+  - id: southern-flounder
+    activities: [ shore ]
+    note: 目前禁止持有，只在公告的短季可留。
+best_time: 9–12 月最好（羊头鲷、红鼓、斑点海鳟、小鲔）；4–6 月黑鼓、蓝鱼；夏季西班牙鲅。
+access: 2303 E. Fort Macon Rd, Atlantic Beach（Bogue Banks 最东端），公园白天免费进入，圣诞节关闭；古堡和游客中心 9:00–17:00。从停车场走到入海口一侧的海滩和防波堤。
+mpa:
+  status: none
+  note: 不在海洋保护区内；州立公园内钓鱼按北卡法规，游泳区不要钓鱼。
+hazards:
+  - 防波堤石头湿滑、长满藤壶，浪大时不要上；Beaufort Inlet 水流急、船多，禁止下水。
+tips:
+  - 钓羊头鲷带短硬竿和小而结实的钩，饵贴着石头放。
+  - 留下的红鼓、斑点海鳟要当天上报。
+sources:
+  - title: NC State Parks：Fort Macon State Park（地址、开放时间、活动）
+    url: https://www.ncparks.gov/state-parks/fort-macon-state-park
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: "8656571", name: "Fort Macon, USCG Station", distance_km: 0.7 }

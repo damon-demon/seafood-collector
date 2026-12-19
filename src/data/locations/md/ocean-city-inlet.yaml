@@ -1,0 +1,63 @@
+state: md
+region: coastal
+zone: atlantic-coastal
+name_zh: Ocean City Inlet 防波堤与 Oceanic 码头
+name_en: Ocean City Inlet (Inlet Park & Oceanic Fishing Pier)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 38.3247
+  lng: -75.0880
+summary: Ocean City 木栈道南端、连通大西洋和 Sinepuxent 湾的入海口，是马里兰海岸最好的岸钓点。Inlet Park 的石堤和护岸可以钓 fluke、条纹鲈、tautog、sheepshead、蓝鱼、spot 和 croaker。旁边的 Oceanic Fishing Pier 是一座 450 多英尺的木码头，伸进入海口，属于持照商业码头，在上面钓鱼不用个人执照。
+species:
+  - id: summer-flounder
+    activities: [ shore ]
+    note: 5–9 月用 Gulp 软饵或活小鱼贴底；6/1 起 ≥17½ 英寸、每日 4 条。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 大西洋一侧全年开放，只能留 28–31 英寸 1 条；春秋夜里用软饵或活鳗鱼最好。用饵必须用不偏圆钩。
+  - id: tautog
+    activities: [ shore ]
+    note: 春秋在石堤缝里用绿蟹或沙蟹；≥16 英寸，5/16–6/30 只能钓放，7/1–10/31 每日 2 条，其余时间 4 条。
+  - id: sheepshead
+    activities: [ shore ]
+    note: 夏秋贴着石堤和桥墩用沙蟹、藤壶；≥12 英寸、4 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 春秋过境，金属亮片；≥8 英寸，岸钓每日 5 条。
+  - id: black-sea-bass
+    activities: [ shore ]
+    note: 石堤边多是小鱼；5/1–12/31，≥12½ 英寸、15 条。
+  - id: spot
+    activities: [ shore ]
+    note: 夏秋；每日 50 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+    note: 夏季；≥9 英寸、25 条。
+  - id: northern-kingfish
+    activities: [ shore ]
+    note: 夏季码头和沙底；马里兰没有列出这种鱼的限额。
+best_time: 4–6 月和 9–12 月条纹鲈、tautog；6–9 月 fluke、sheepshead。Oceanic 码头只在 Memorial Day 到 Labor Day 开 24 小时，2026 年已关闭，2027 年再开。
+access: Ocean City 木栈道南端，Inlet Parking Lot（收费停车场）旁就是 Inlet Park 和石堤；Oceanic Fishing Pier 在旁边，从入海口北岸伸进水里。码头收入场费，可以租竿、买饵，价格以码头官网为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 入海口退潮流速很快，石堤湿滑长青苔，不要下到水边石头上。
+  - 夏季游客多，抛竿注意身后行人。
+tips:
+  - Inlet Park 石堤要 Bay and Coastal 执照；Oceanic 码头是持照商业码头，在上面钓不用执照。
+  - 附近 Chicago Ave 2–4 街的护岸（湾侧）是免执照钓鱼区，要免费登记。
+  - 在沿海湾捕蟹不要执照，入海口一带水深流急，捕蟹去后湾更好。
+sources:
+  - title: Oceanic Fishing Pier 官网（不用执照、开放季节、2026 年已关闭）
+    url: https://www.oceanicpier.com/
+  - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+  - title: 马里兰执照与收费（持照码头免执照）
+    url: https://www.eregulations.com/maryland/fishing/licenses-fees
+  - title: 马里兰免执照钓鱼区（Ocean City Chicago Ave 护岸）
+    url: https://www.eregulations.com/maryland/fishing/license-free-fishing-areas
+verified: 2026-12-19
+tide_station: { id: "8570280", name: OCEAN CITY (FISHING PIER), distance_km: 0.5 }

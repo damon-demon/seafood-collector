@@ -1,0 +1,200 @@
+name_zh: 弗吉尼亚
+name_en: Virginia
+coast: atlantic
+order: 10
+timezone: America/New_York
+agency:
+  name: 弗吉尼亚海洋资源委员会（VMRC，Virginia Marine Resources Commission）
+  url: https://mrc.virginia.gov/recreational/
+license_summary: |
+  16–64 岁在弗吉尼亚潮汐水域（切萨皮克湾及各河潮汐段、东岸海侧各湾、大西洋 0–3 海里）钓鱼要买海水休闲钓鱼执照（Saltwater Recreational Fishing License）：年度居民 $17.50、非居民 $25；10 天临时执照居民非居民都是 $10；淡水海水通用年度执照居民 $39.50、非居民 $71。执照由州野生动物资源局（DWR）网上、电话 1-866-721-6911 或代理点出售。用竿钓、手线、鱼枪/鱼叉（spear、gig）、抛网和最多 2 个鳗鱼笼都包括在这张执照里。
+  · 免执照：16 岁以下（也不用登记）；65 岁及以上；在持 VMRC 码头执照的收费码头、持证出租船（charter/head boat）、持海水休闲船执照（boat license）的私人船上钓；在自己的私人土地/码头上钓；持马里兰或 Potomac River Fisheries Commission（PRFC）有效执照（互认）。除了出租船的付费乘客和 16 岁以下，这些免执照的人每年都要先在 VMRC 免费登记 FIP（Fisherman Identification Program，mrc.virginia.gov/FIP）。
+  · 免费钓鱼日：VMRC 每年宣布（2026 年为 6/5–6/7），期间不需要海水执照，但出租船、租船和收费码头不适用。
+  · 捕蓝蟹：用手线（"chicken necking"）、抄网、可折叠休闲蟹笼或最多 2 个商业式蟹笼，每人每日 1 蒲式耳硬壳蟹加 2 打 peeler 蟹，不要执照；3–5 个蟹笼要买休闲蟹笼执照（装防龟装置 $36、不装 $46），trotline $10。
+  · 挖蛤、采牡蛎（自家吃）：每人每日最多 250 个蛤、在开放的公共蚝床当季最多 1 蒲式耳牡蛎，用手或普通夹钳（ordinary tongs）不要执照。
+  · 联邦许可：私人船钓金枪鱼、鲨鱼、旗鱼要 NOAA HMS Angling 许可；弗吉尼亚/北卡州界以北私人船钓金方头鱼、蓝线方头鱼要 NOAA 休闲方头鱼许可并报告航次。
+  · Potomac 河干流（马里兰岸与弗吉尼亚岸之间）归 PRFC 管，规定和执照另算。
+zones:
+  - id: chesapeake-bay
+    name_zh: 切萨皮克湾及支流
+    short_zh: 切萨皮克湾
+    name_en: Chesapeake Bay and its tributaries
+    range: 弗吉尼亚境内领海向岸边界（湾口 Cape Charles/Fisherman Island 至 Cape Henry 一线）以西的切萨皮克湾全部潮汐水域：湾的主体、James、York、Rappahannock 等河的潮汐段、Hampton Roads、Norfolk、东岸的湾侧，以及 Virginia Beach 面向切萨皮克湾的一侧（Lynnhaven、Little Creek、Ocean View 一带）；切萨皮克湾跨海大桥隧道（CBBT）在湾口内侧，也属这一区。弗吉尼亚境内的 Potomac 河支流（Flag Pond 往上）条纹鲈、夏季比目鱼按 PRFC 的干流规定，本站未单列。
+  - id: coastal
+    name_zh: 沿海区（大西洋与东岸海侧）
+    short_zh: 沿海区
+    name_en: Coastal Area
+    range: 弗吉尼亚的领海（大西洋离岸 0–3 海里），加上东岸 Accomack、Northampton 两县海侧（seaside）的所有溪流、海湾、入海口（含 Fisherman Island 到大陆堤道以东），以及 Virginia Beach 面向大西洋、Cape Henry 以东以南的水域（Rudee Inlet、海滨、Sandbridge）。条纹鲈在这里只留 28–31 英寸（湾内是 19–24 英寸）。3 海里外是联邦水域。
+regions:
+  - id: northern-neck-middle-peninsula
+    name_zh: 北颈与中半岛（湾西岸北部）
+    description: Potomac 河口以南到 York 河的切萨皮克湾西岸：北颈（Northern Neck，Reedville、Great Wicomico 河）和中半岛（Deltaville、Mathews、Gloucester）。Smith Point 和湾中部的浅滩、Great Wicomico 河口是条纹鲈、黄花、斑点鱼、军曹鱼的渔场，Reedville 一带有出海船。
+    zones: [ chesapeake-bay ]
+    tide_station: { id: "8636580", name: "Windmill Point", lat: 37.6155, lng: -76.2898 }
+  - id: hampton-roads
+    name_zh: 汉普顿锚地与湾口南岸
+    description: Hampton、Norfolk 到 Virginia Beach 面向切萨皮克湾的一侧（Ocean View、Little Creek、Lynnhaven Inlet、First Landing 州立公园），以及横跨湾口的切萨皮克湾跨海大桥隧道（CBBT）。CBBT 的人工岛和桥桩是全州最有名的钓点之一：夏季羊头鲷、大西洋白鲳、灰鳞鲀，秋冬条纹鲈、黑鲷；Lynnhaven 的码头和桥边夏秋捕蓝蟹。
+    zones: [ chesapeake-bay ]
+    tide_station: { id: "8638863", name: "Chesapeake Bay Bridge Tunnel", lat: 36.9667, lng: -76.1133 }
+  - id: virginia-beach
+    name_zh: Virginia Beach 大西洋海岸
+    description: Cape Henry 以南的 Virginia Beach 海滨到 Sandbridge。Rudee Inlet 是全州最大的出海船队所在地，近海沉船钓黑鲈、方头鱼深投，远海到 Norfolk Canyon 钓金枪鱼、鬼头刀；海滨码头和海滩夏季钓黄花、斑点鱼、kingfish，秋季钓红鼓。
+    zones: [ coastal ]
+    tide_station: { id: "8639207", name: "Rudee Inlet, interior channel", lat: 36.8317, lng: -75.9733 }
+  - id: eastern-shore-bayside
+    name_zh: 东岸湾侧
+    description: 弗吉尼亚东岸（Delmarva 半岛南端）面向切萨皮克湾的一侧：Kiptopeke 州立公园、Cape Charles 到 Onancock、Saxis。湾口北岸的浅滩和航道是春季大黑鼓、夏季军曹鱼、秋季红鼓的经典渔场，Kiptopeke 外面的混凝土沉船是好钓点。
+    zones: [ chesapeake-bay ]
+    tide_station: { id: "8632200", name: "Kiptopeke Beach", lat: 37.1652, lng: -75.9884 }
+  - id: eastern-shore-seaside
+    name_zh: 东岸海侧（Chincoteague 至 Fisherman Island）
+    description: 东岸面向大西洋的屏障岛和后湾：Chincoteague、Assateague 岛（弗吉尼亚段）、Wachapreague、Quinby、Oyster。后湾盐沼里出夏季比目鱼（Wachapreague 号称"比目鱼之都"）、蓝蟹、硬壳蛤和野生牡蛎；Chincoteague 的 Toms Cove 可以挖蛤，Assateague 海滩冲浪钓红鼓、条纹鲈。
+    zones: [ coastal ]
+    tide_station: { id: "8631044", name: "Wachapreague, Wachapreague Channel", lat: 37.6078, lng: -75.6858 }
+alerts:
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（尺寸、限额、季节）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+    note: 截至 2026-12-19：湾内条纹鲈秋季季节开到 12/31（19–24 英寸、每日 1 条），沿海区 28–31 英寸 1 条；黑鲈开到 12/31（13 英寸、15 条），2027 年 4/1 开；夏季比目鱼全年开放（6–12 月 17.5 英寸、4 条）；军曹鱼已于 9/20 结束。年内变更常在委员会月会后生效，出发前先看这一页。
+  - title: VMRC 机构新闻（紧急规定、季节调整、贝类关闭通知）
+    url: https://mrc.virginia.gov/whatsnew.shtm
+    note: 按 VMRC 紧急规定，2026 年硬壳蟹笼季节到 12/19 为止，12/20 至 2027-03-16 所有硬壳蟹笼都必须出水；2027 年蟹笼季节为 3/17–11/30。VMRC 24 小时热线 1-800-541-4646。
+  - title: VDH 贝类关闭区（Shellfish Closures）与采贝区域地图
+    url: https://www.vdh.virginia.gov/environmental-health/shellfish-safety/shellfish-closures/
+    note: 卫生局（VDH）划定的禁采区（condemned area）任何人都不能采蛤、牡蛎、贻贝。2026-11-08 起 Little Wicomico 河上游（北颈，沙门氏菌疫情后）列为禁采区。采之前按县市查关闭图，或用 VMRC 网上地图（webapps.mrc.virginia.gov/public/maps/chesapeakebay_map.php）找公共蚝床。
+  - title: VDH 雨后有条件开放区当前状态（Conditionally Approved Areas）
+    url: https://www.vdh.virginia.gov/environmental-health/shellfish-safety/conditional-shellfish-harvesting-status/
+    note: Lynnhaven、Back River、Yeocomico、Nansemond、Onancock、Pungoteague、Nandua 等水域 24 小时降雨超过阈值后关闭 10 天，第 11 天重开。2026-12-19 全部为 OPEN。
+activities:
+  tidepool:
+    intro: |
+      弗吉尼亚没有礁石潮池，"赶海"主要是两样：在浅水沙泥滩用手、脚或蛤耙找硬壳蛤（每人每日 250 个、自家吃不要执照），以及在东岸海侧的公共蚝床当季徒手捡野生牡蛎（11/1–次年 5/31，每人每日 1 蒲式耳）。游客最方便的是 Chincoteague 国家野生动物保护区（Assateague 岛弗吉尼亚段）的 Toms Cove，低潮时整片浅滩都可以挖蛤。
+      采之前一定要确认三件事：不是卫生局（VDH）的禁采区，不是别人租用的私人养殖区（插着木桩、PVC 管或有标牌），涨潮线以上的滩地要有岸上地主同意。大雨后很多河口会临时关闭 10 天。
+    rules:
+      - 硬壳蛤：每人每日最多 250 个，自家吃用手或普通夹钳采不要执照；只能在开放区域（非 VDH 禁采区、非私人租用地）。公共和未分配水底只准用普通蛤耙（耙口 ≤16 英寸、齿长 ≤7 英寸、篮子 ≤1/10 蒲式耳、柄长 ≤10 英尺），宽口的 bull rake 只准在东岸海侧 10/1–4/30 用，耙子只能手拉，不能绑在船上拖。禁止水力挖掘。
+      - 牡蛎：在当季开放的公共蚝床（public oyster grounds），每人每日最多 1 蒲式耳，用手或普通夹钳采，不要执照；东岸海侧公共蚝床 2026–27 季为 11/1–2027-05/31，只准徒手或手钳；湾内各手钳区多为 10/1–5/31，范围和日期见 VMRC 4VAC20-720。低潮线以下只有东岸海侧准许徒手采；低潮线以上的滩地要地主同意且不在禁采区。
+      - 休闲采牡蛎也要守拣选（culling）规定：在原地挑掉小蚝和空壳放回，公共蚝床上只留壳长 ≥3 英寸的 clean cull 牡蛎；只能自家吃、不能卖，也不能和商业采捕混在一起。休闲采捕一周 7 天都可以（时间限制见下条）。
+      - 时间：日出前、日落后不准采蛤和牡蛎；星期日只准徒手（牡蛎）或手/手耙（蛤）采自家吃的量；手钳采牡蛎下午 2 点以后不准。
+      - 不准进入别人的养殖租用地（Baylor 公共蚝床以外插桩标出的租地）或私人土地前的潮间带采贝；Chincoteague 一带有大量商业和私人蛤床，保护区只准在 Toms Cove 挖蛤，挖到的不准转卖。
+      - 海湾扇贝（bay scallop）在弗吉尼亚禁止采捕和持有（孵化场养殖的除外）。
+      - 食品安全：只在 VDH 认可的开放水域采；5–10 月水温高，牡蛎、蛤容易带弧菌（Vibrio），采完马上放冰、尽快煮熟吃，肝病和免疫力低的人不要生吃。
+    gear:
+      - 潮汐表（低潮前 1–2 小时到）
+      - 旧运动鞋或潜水靴（防牡蛎壳割脚）、手套
+      - 蛤耙（耙口不超过 16 英寸）或园艺手耙、漂浮篮
+      - 冷藏箱和冰
+      - 手机里存好 VDH 关闭图和 VMRC 网上地图
+    sources:
+      - title: VMRC 休闲采贝与其他渔具规定（Rules for Alternative Recreational Gears）
+        url: https://mrc.virginia.gov/regulations/VA-recreational-shellfish-non-HL-fish-gears.shtm
+      - title: Code of Virginia § 28.2-226（免执照：蓝蟹、牡蛎 1 蒲式耳、蛤 250 个）
+        url: https://law.lis.virginia.gov/vacode/title28.2/chapter2/section28.2-226/
+      - title: 4VAC20-720 Pertaining to Restrictions on Oyster Harvest（2026-08-25 版，含 2026–27 季公共蚝床日期）
+        url: https://mrc.virginia.gov/regulations/MRC_Scanned_Regs/Oyster/FR_720-08-25-2026.pdf
+      - title: 4VAC20-70 Pertaining to the Harvesting of Clams（蛤耙规格）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter70/
+      - title: Code of Virginia § 28.2-530、§ 28.2-531（星期日和夜间采牡蛎、采蛤）
+        url: https://law.lis.virginia.gov/vacode/title28.2/chapter5/section28.2-531/
+      - title: 4VAC20-1020 Pertaining to Bay Scallops（禁止采捕）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1020/
+      - title: Chincoteague 国家野生动物保护区 Shell fishing（Toms Cove 挖蛤）
+        url: https://www.fws.gov/locations/chincoteague-national-wildlife-refuge/shell-fishing
+      - title: VDH 贝类关闭区
+        url: https://www.vdh.virginia.gov/environmental-health/shellfish-safety/shellfish-closures/
+  shore:
+    intro: |
+      弗吉尼亚岸上最普及的是两样：夏秋在码头、桥边、海湾岸用鸡脖子手线或折叠蟹笼捕蓝蟹（自家吃不要执照），以及在收费钓鱼码头钓黄花（croaker）、斑点鱼（spot）、比目鱼、kingfish——持 VMRC 码头执照的收费码头上钓鱼不用自己买执照（16 岁以上要做免费 FIP 登记）。
+      季节大致是：4–6 月东岸海侧和 Assateague 冲浪钓黑鼓、红鼓，比目鱼进湾；6–9 月黄花、斑点鱼、kingfish、西班牙鲭、蓝蟹；9–11 月秋季斑点鱼大汛、红鼓（puppy drum）、斑点海鳟；10–12 月湾内条纹鲈。冬季岸钓很淡。
+    rules:
+      - 16–64 岁要海水钓鱼执照（年度居民 $17.50、非居民 $25，10 天 $10），在持证收费码头、自家土地上钓免执照但要 FIP 登记；65 岁以上免执照也要 FIP 登记；16 岁以下都不用。
+      - 尺寸一律量全长（total length，嘴合拢、尾鳍压拢量到最长一叶尖端，直线量）。船上或码头上不能把有尺寸限制的鱼切到无法辨认或量不了长度。休闲钓到的鱼不能卖或交换。除油鲱和鲻鱼外禁止钩挂（snagging）。
+      - 条纹鲈：湾内 5/16–6/15、10/4–12/31，19–24 英寸、每日 1 条；沿海区 1/1–3/31、5/16–12/31，28–31 英寸 1 条；用饵钓必须用不偏、可锈蚀的非不锈钢圆钩；禁止用鱼钩（gaff）挑；不同区域/季节的限额不能合并。
+      - 夏季比目鱼全年开放、每日 4 条，1–5 月 ≥16 英寸、6–12 月 ≥17.5 英寸。黄花、斑点鱼各每日 50 条、不限尺寸；kingfish 不限。红鼓只留 18–26 英寸、每日 3 条；黑鼓 ≥16 英寸、每日 1 条；斑点海鳟 ≥14 英寸、每日 5 条（其中最多 1 条超过 24 英寸，2026 年 4/1–6/30 曾因冻死事件临时关闭）；犬牙石首鱼（grey trout）≥12 英寸、1 条；蓝鱼每日 5 条；西班牙鲭 ≥14 英寸、15 条；羊头鲷、大西洋白鲳各 4 条、不限尺寸。
+      - 鲟鱼、美洲西鲱、河鲱（alewife、blueback herring）一律禁止持有。鲨鱼只能用竿钓或手线，大型沿岸鲨 5/15–7/15 关闭，沙虎鲨、沙洲鲨（sandbar）、暗礁鲨（dusky）等禁捕，岸钓常见的鲨鱼先查清种类。
+      - 抛网：自己当饵用的小鲻鱼、油鲱、小鱼不要执照；持海水钓鱼执照的人也可以用抛网抓其他鱼（守尺寸和限额）。
+      - 蓝蟹：每人每日最多 1 蒲式耳硬壳蟹和 2 打 peeler 蟹；硬壳公蟹和未成熟母蟹 ≥5 英寸（量两侧尖刺之间），成熟母蟹不限尺寸；peeler 3/17–7/15 ≥3¼ 英寸、7/16–11/30 ≥3½ 英寸（东岸海侧全年 3¼）；软壳蟹 ≥3½ 英寸。抱卵母蟹（sponge crab）3/17–6/15 只能留卵块亮橙色的，褐色、黑色的要放回；6/16–3/16 可以留。
+      - 蟹笼：手线、抄网、可折叠休闲蟹笼、抛网全年可用；最多 2 个商业式（Chesapeake 式）硬壳蟹笼不要执照，2026 年季节 3/17–12/19，12/20–2027-03/16 不准放任何硬壳蟹笼，2027 年季节 3/17–11/30。每个蟹笼上层两侧要各有一个内径 ≥2⅜ 英寸的逃生环（东岸海侧为 2 5/16 和 2 3/16 英寸各一）。3–5 个蟹笼要执照、星期日不准用；浮标写"R"加证件号后 4 位（字高 ≥1 英寸）。
+      - 蓝蟹保护区：湾口的 Blue Crab Sanctuary 1A（6/1–9/15）、1B（5/16–9/15）、3 号（5/9–9/15）期间禁止休闲捕蟹，坐标见 4VAC20-752。Back Bay 和 North Landing 河（Virginia Beach 南部，属 Albemarle–Currituck 水系）只准用硬壳蟹笼或 peeler 蟹笼抓蟹，手线、抄网都不行（4VAC20-270-52）。CBBT 两侧 250 码内不准放刺网、鱼笼、鳗鱼笼。
+    gear:
+      - 7 英尺中型竿（码头）、10–12 英尺冲浪竿（海滩）
+      - 高低钩钓组（double-drop bottom rig）、沙蚕（bloodworm）、鱿鱼条、虾、FishBites 人工饵（钓黄花、斑点鱼）
+      - 比目鱼：bucktail 或铅头钩配软饵、斑点鱼/米诺活饵
+      - 捕蟹：鸡脖子、手线、长柄抄网、折叠方笼或环形网、量蟹尺、蒲式耳篮
+      - 量鱼尺、冷藏箱和冰、头灯
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: VMRC 2026 休闲钓鱼规定卡（2026 年 5 月版，PDF）
+        url: https://webapps.mrc.virginia.gov/public/reports/FinfishRegCardMay2026.pdf
+      - title: VMRC 海水休闲钓鱼执照规定与免执照情形
+        url: https://mrc.virginia.gov/Regulations/recfishh&l_licensing.shtm
+      - title: VMRC 休闲捕蟹规定（Recreational Crabbing Rules，2026-10-14 更新）
+        url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+      - title: 4VAC20-270 蓝蟹紧急规定（2026-12-20 生效，2026/2027 蟹笼季节）
+        url: https://mrc.virginia.gov/regulations/MRC_Scanned_Regs/Crab/ER270_12-08-26.pdf
+      - title: VMRC 2026 免费钓鱼日公告（6/5–6/7）
+        url: https://mrc.virginia.gov/Notices/2026/2026-Free-Fishing-Days.pdf
+      - title: VMRC 休闲采贝与其他渔具规定（抛网、刺网）
+        url: https://mrc.virginia.gov/regulations/VA-recreational-shellfish-non-HL-fish-gears.shtm
+  boat:
+    intro: |
+      弗吉尼亚出海有三种：切萨皮克湾内（Hampton Roads、Cape Charles、Reedville 一带）钓条纹鲈、黄花、比目鱼，夏季在湾口看鱼抛投军曹鱼、在 CBBT 桥墩钓羊头鲷和大西洋白鲳；Virginia Beach 的 Rudee Inlet 有全州最大的派对船（head boat）和包船队，近海沉船钓黑鲈、黑鲷、灰鳞鲀，夏秋 17 小时深投钓方头鱼；远海 60–90 英里外的 Norfolk Canyon 一带钓黄鳍金枪鱼、鬼头刀、wahoo，冬季 Virginia Beach 外海还有蓝鳍金枪鱼。
+      坐持证出租船不用自己买执照、也不用 FIP 登记；自己开船的，船主可以买海水休闲船执照，船上所有人都不用再买（但要 FIP 登记）。
+    rules:
+      - 船上合并持有：大多数鱼（条纹鲈、黑鼓、黑鲈、黑鲷、羊头鲷、白鲳、鲭鱼、方头鱼等）在同一个鱼舱里时，船的限额 = 船上合法钓鱼人数 × 个人限额，船长负责。
+      - 黑鲈：2026 年 5/11–12/31、2027 年 4/1–12/31，≥13 英寸（不含尾丝）、每日 15 条；2 月有时开特别季节，要 VMRC 免费许可、出发前后打电话报告。2026–27 年联邦水域的黑鲈和夏季比目鱼按上岸州（弗吉尼亚）的规定。
+      - 军曹鱼：6/15–9/20，≥43 英寸全长，每人 1 条、每船每日最多 2 条（取更严的），禁止用鱼钩挑。2023 年起不再需要军曹鱼许可。
+      - 黑鲷 ≥16 英寸、每日 4 条，5/16–6/30 关闭；amberjack ≥32 英寸、2 条；石斑类每人 1 条；王鲭 ≥27 英寸全长、3 条；红鼓 18–26 英寸、3 条（联邦水域禁止持有红鼓）。
+      - 条纹鲈在联邦水域（离岸 3 海里外）全年禁止钓捕和持有。
+      - 方头鱼：金方头鱼全年、每人 8 条；蓝线方头鱼 5/15–11/15（联邦 5/15–11/14），私人船每人 3 条、无检验的出租船 5 条、海岸警卫队检验过的出租船 7 条。私人船要 NOAA 休闲方头鱼许可并在航次后报告。
+      - 金枪鱼、鲨鱼、旗鱼等高度洄游鱼类（HMS）：私人船要 NOAA HMS Angling 许可（出租船由船方持 Charter/Headboat 许可），黄鳍金枪鱼 ≥27 英寸弯叉长、每人每日 3 条；蓝鳍金枪鱼 27 至不足 73 英寸每船每日最多 2 条（其中 47–73 英寸最多 1 条），南区 trophy（73 英寸以上）2026 年已于 1/13 关闭。鬼头刀联邦每人每日 10 条、每船 54 条；wahoo 每人 2 条。
+      - 鲨鱼：只能竿钓或手线、必须带头带鳍上岸，大多数可留种类 ≥54 英寸叉长、每船 1 条，锤头鲨 ≥78 英寸，钓鲨鱼要用不偏的非不锈钢圆钩；州水域大型沿岸鲨 5/15–7/15 关闭。
+    gear:
+      - 晕船药（湾口和外海风浪变化快）
+      - 派对船提供竿和饵；自带：7 英尺中型竿、高低钩钓组、4–16 盎司铅坠（看水深和流）
+      - 钓军曹鱼：抄网（禁止鱼钩）、bucktail 和软胶鳗鱼、偏光镜
+      - 深投航次：船家提供电动绞线轮，自备保暖防水衣
+      - 冷藏箱和冰、手套、现金（船员小费、洗鱼费）
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: VMRC 2026-05-01 备忘：联邦水域黑鲈和夏季比目鱼按弗吉尼亚规定
+        url: https://mrc.virginia.gov/Notices/2026/2026-04-30-BSB-SF-Memo.pdf
+      - title: 4VAC20-950 黑鲈（2026、2027 季节；2 月特别季节许可）
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter950/
+      - title: 4VAC20-510 Amberjack 和军曹鱼
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter510/
+      - title: 4VAC20-1120 方头鱼和石斑
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1120/
+      - title: NOAA Fisheries 大西洋东北部（含中大西洋）休闲规定（方头鱼许可、条纹鲈联邦水域）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NOAA Fisheries 休闲蓝鳍金枪鱼渔季状态和限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: SAFMC 鬼头刀（Dolphin）休闲规定
+        url: https://safmc.net/species/dolphin/
+  dive:
+    intro: 弗吉尼亚潜水以船潜为主：近海的沉船和州人工鱼礁（VMRC 管理 20 多处，如海上的 Triangle Reef、Tower Reef，湾内的 The Cell、Cabbage Patch）夏季能见度较好，有黑鲷、黑鲈、大西洋白鲳、灰鳞鲀、羊头鲷；CBBT 人工岛和桥墩附近鱼很多，但水流急、船多、能见度差，只适合有经验的潜水员。可以用鱼枪打大多数鱼，按钓鱼的尺寸和限额。
+    rules:
+      - 在切萨皮克湾或潮汐水域用鱼枪、鱼叉要海水钓鱼执照（免执照情形同钓鱼）。
+      - 用鱼枪打的鱼守钓鱼的尺寸、限额和季节（如黑鲷 ≥16 英寸、4 条、5/16–6/30 关闭；条纹鲈也可以用鱼枪，按所在区域季节和窗口尺寸）。
+      - 禁止用鱼枪或弓箭打鲨鱼；禁止持有任何鲟鱼；被刺穿外壳的龙虾不准持有。
+      - 休闲渔获不能卖；不能用鱼枪做商业捕捞。
+      - 在 CBBT 一带潜水要避开航道和 Parallel Thimble Shoal 隧道施工区（1、2 号岛），挂潜水旗；具体限制本站未能核实，下水前问 CBBT 管理处和潜水船。
+    gear:
+      - 5–7 mm 湿衣（夏季温跃层以下仍冷），春秋要干衣
+      - 潜水旗和浮标、潜水灯、潜水刀
+      - 鱼枪、网袋或鱼串、量鱼尺
+      - 有经验的潜伴——湾口水流急、能见度常不到 10 英尺
+    sources:
+      - title: VMRC 鱼枪规定（Virginia Spear Fishing Restrictions，2026-08-12 更新）
+        url: https://mrc.virginia.gov/regulations/spearfishing-rules.shtm
+      - title: VMRC 人工鱼礁地图与列表
+        url: https://webapps.mrc.virginia.gov/public/maps/artificial_reefs.php
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: CBBT Explore（人工岛、渔场与施工说明）
+        url: https://www.cbbt.com/explore/
+mpa:
+  file: mpa-va.geojson
+  source: VMRC
+  url: https://law.lis.virginia.gov/admincode/title4/agency20/chapter752/
+verified: 2026-12-19

@@ -1,0 +1,85 @@
+state: fl
+region: panhandle
+zone: panhandle
+name_zh: St. Joseph 湾（Port St. Joe）
+name_en: St. Joseph Bay & Port St. Joe
+kind: bay-shore
+activities:
+  - shore
+  - boat
+  - dive
+coords:
+  lat: 29.81086
+  lng: -85.30426
+summary: 狭长地带东段被 St. Joseph 半岛围起来的清水浅湾，海草床很大，原本是 Panhandle 最有名的扇贝产地，但 2025 年 10–12 月赤潮持续正赶上扇贝产卵期，2026 年夏季调查扇贝极少，FWC 关闭了 2026 整季。湾里照样可以钓斑点海鳟、红鼓、比目鱼，冬季钓羊头鲷。近期赤潮：12/18 FWC 报告 Gulf 县有极低到中等浓度的赤潮藻，并有死鱼和呼吸道刺激报告；湾内贝类采捕区 8/15 起因赤潮关闭。
+species:
+  - id: bay-scallop
+    activities:
+      - dive
+      - boat
+      - shore
+    note: Gulf County 扇贝区（Bay 县 Mexico Beach Canal 到 Franklin 县 St. Vincent 岛最西端）2026 季关闭（FWC 行政令 EO 26-28，已于 2026-09-25 到期）。常规规则是每年 8/16–9/24，限额每人 2 加仑带壳或 1 品脱去壳、每船 10 加仑或半加仑；2027 年会不会再关要看 FWC 公告。
+  - id: spotted-seatrout
+    activities:
+      - shore
+      - boat
+    note: Panhandle 区每年 2 月禁留；15–19 英寸、每人 3 条，船上（岸钓则每人）可留 1 条超过 19 英寸。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: Panhandle 区 18–27 英寸、每人 1 条，船上合计 4 条。
+  - id: southern-flounder
+    activities:
+      - shore
+      - boat
+    note: ≥14 英寸 TL、每人 5 条；每年 10/15–11/30 禁留。
+  - id: sheepshead
+    activities:
+      - shore
+      - boat
+    note: 冬春。≥12 英寸 TL、每人 8 条。
+  - id: black-drum
+    activities:
+      - shore
+      - boat
+    note: 14–24 英寸、每人 5 条，可留 1 条超过 24 英寸。
+  - id: spanish-mackerel
+    activities:
+      - boat
+      - shore
+    note: 春夏秋。≥12 英寸 FL、每人 15 条。
+  - id: blue-crab
+    activities:
+      - shore
+      - boat
+    note: 不限大小，每人每日 10 加仑，抱卵的蟹禁留。2027 年 1/5–14 Franklin 县到阿拉巴马州界禁用标准蟹笼（抄网、折叠笼仍可）。
+best_time: 海鳟、红鼓春秋最好（2 月海鳟禁留）；冬季羊头鲷；扇贝季视 FWC 公告（常规 8/16–9/24）。
+access: Port St. Joe 市区海边有 Frank Pate Park 和 Port St. Joe Marina；湾的西侧是 St. Joseph 半岛，经 Cape San Blas 可到半岛尖的 T.H. Stone Memorial St. Joseph Peninsula 州立公园（州立公园官网本次拒绝访问，开放和收费请自行查 floridastateparks.org）。这里属于东部时间。
+mpa:
+  status: partial
+  note: 湾内不是禁渔区，钓鱼照常。半岛尖的州立公园水域禁止鱼叉捕鱼。2026 年扇贝季整季关闭；FDACS 1401 St. Joe Bay 贝类采捕区 2026-08-15 起因赤潮藻（K. brevis）关闭，不能采牡蛎、蛤。
+  url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+hazards:
+  - 赤潮：12/18 FWC 报告 Gulf 县极低到中等浓度，Bay、Gulf 县有死鱼，Walton、Bay、Gulf 县有呼吸道刺激报告。去之前看 FWC 赤潮地图，有咳嗽、眼睛刺痛就离开海边；不要吃死鱼或病鱼。
+  - 湾里水浅、海草床大，退潮时小船容易搁浅，别在草床上开快船。
+tips:
+  - 现在湾里贝类（扇贝、牡蛎、蛤）都不能采，只钓鱼。
+  - 16 岁以上需佛州海钓执照；佛州居民从岸上钓可办免费 shoreline license（坐船去的岸边不算）。
+sources:
+  - title: FWC Bay Scallops 法规（St. Joseph 湾与 Gulf 县 2026 季关闭）
+    url: https://myfwc.com/fishing/saltwater/recreational/bay-scallops/
+  - title: FWC 行政令 EO 26-28（关闭 2026 年 Gulf County 区扇贝季）
+    url: https://myfwc.com/media/k3yhhn11/eo-26-28.pdf
+  - title: FWC 赤潮现况（2026-12-18）
+    url: https://myfwc.com/research/redtide/statewide/
+  - title: FDACS Central Gulf 贝类采捕区每日开关状态
+    url: https://shellfish.fdacs.gov/seas/seas_centralgulf.htm
+  - title: FWC Spotted Seatrout 法规（分区）
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Red Drum 法规（分区）
+    url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+  - title: FWC Blue Crab 法规（2027 年单数年蟹笼关闭期）
+    url: https://myfwc.com/fishing/saltwater/recreational/blue-crab/
+verified: 2026-12-19
+tide_station: { id: "8728912", name: "Port Saint Joe, St. Joseph Bay", distance_km: 1 }

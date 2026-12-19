@@ -1,0 +1,57 @@
+state: ga
+region: golden-isles
+zone: statewide
+name_zh: Jointer Island 贝类区（Glynn 县）
+name_en: Jointer Island Recreational Harvest Area, Glynn County
+kind: mudflat
+activities:
+  - tidepool
+  - boat
+coords:
+  lat: 31.0824
+  lng: -81.4863
+summary: Brunswick 南边、Jekyll 岛西侧的盐沼潮沟，Jointer Island 采集区约 1,888 英亩，是 Glynn 县的休闲贝类区；坐船或划艇进去，秋冬到春季采牡蛎、全年挖蛤，潮沟里钓红鼓、斑点海鳟、羊头鲷。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在采集区里；6/1–9/30 关闭；≥3 英寸、每人每日 2 蒲式耳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 全年；≥¾ 英寸厚、每人每日 1 蒲式耳。
+  - id: red-drum
+    activities:
+      - boat
+    note: 2027 年起 15–24 英寸、每人 3 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 秋冬；≥14 英寸。
+  - id: sheepshead
+    activities:
+      - boat
+    note: 牡蛎礁边。
+  - id: blue-crab
+    activities:
+      - boat
+    note: ≥5 英寸。
+best_time: 采牡蛎 10 月到次年 5 月的大退潮日；钓鱼春秋。
+access: 坐标是采集区中心（盐沼里）。可以从 Jekyll 岛船坡（CRD 资料：铺沙石停车场、有浮码头，上岛要交停车费）或 Brunswick 一带的公共船坡开船去，边界看 CRD 的 Glynn 县地图或网页地图。
+mpa:
+  status: none
+  note: 不在海洋保护区内。只能在采集区里采贝；采之前打 (912) 264-7218。Brunswick 附近 Turtle River 中段、Purvis Creek、Gibson Creek 的蓝蟹有 PCB 食用警告（不吃蟹黄和煮蟹汤）。
+hazards:
+  - 潮差大、潮流急，退潮后船容易搁浅。
+  - 牡蛎礁锋利、泥滩会陷人。
+tips:
+  - 要佐治亚钓鱼执照和免费 SIP（16 岁以上）。
+sources:
+  - title: 佐治亚 CRD：Shellfish - Recreational（采集区和县地图）
+    url: https://coastalgadnr.org/Shellfish/Recreational
+  - title: 佐治亚 CRD：Glynn County - Jekyll Island Boat Ramp
+    url: https://coastalgadnr.org/Jekyll
+  - title: 佐治亚 CRD：Shrimp, Crab, Shellfish & Bait Minnow Regulations（PCB 警告）
+    url: https://coastalgadnr.org/shrimpregs
+verified: 2026-12-19
+tide_station: { id: "8677576", name: "Jointer Island, Jointer Creek", distance_km: 2.3 }

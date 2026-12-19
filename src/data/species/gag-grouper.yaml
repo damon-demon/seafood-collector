@@ -1,0 +1,188 @@
+name_zh: 灰石斑
+name_en: Gag Grouper
+scientific: Mycteroperca microlepis
+aliases: [ 灰石斑鱼, 小鳞喙鲈, gag, gag grouper, grouper, gray grouper, copperbelly（大公鱼）, black grouper（俗称误用） ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉白、紧实、大片，味道清甜不腥，佛州招牌的"grouper sandwich（炸石斑三明治）"多用它；清蒸、红烧、煎都好。
+activities: [ boat, dive ]
+summary: 美东南和墨西哥湾礁石、岩脊上的明星石斑，力气大、一中鱼就往石洞里钻；佛州墨西哥湾一侧（Big Bend、坦帕湾外）秋冬季还会游到二三十英尺的浅水礁上。开放季节很短、每年都可能调整。
+identification: |
+  身体长、比红石斑修长，灰色到灰褐色，侧面布满深色的"虫纹"或"吻痕"状斑块（像一个个模糊的鸟爪印）；尾鳍后缘平或微凹，尾鳍、臀鳍、背鳍软条部边缘发黑，尾鳍外缘有一条白边。
+  前鳃盖下角有一个明显的骨突（"缺口"）。大公鱼会变成深灰黑色，腹部带一片铜色或黑色（copperbelly）。
+  常见 5–30 磅，最大可超过 4 英尺、70 磅以上。灰石斑"先雌后雄"：多数个体先当母鱼，长大后少数转为公鱼，所以大公鱼很少。
+lookalikes:
+  - name: 黑石斑（Black Grouper）
+    scientific: Mycteroperca bonaci
+    note: 很像，但侧面是黄铜色的长方形块斑（像一格格砖块），没有灰石斑的虫纹；佛州南部和礁岛群更多，个头可以更大。佛州大西洋一侧（含礁岛群）黑石斑和灰石斑合在一起算限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/61367578/medium.jpg
+      credit: (c) Bernat Garrigós, some rights reserved (CC BY-NC), uploaded by Bernat Garrigós
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/61367578
+  - name: 巨石斑（Goliath Grouper）
+    scientific: Epinephelus itajara
+    note: 体形极粗壮、头宽、眼小，黄褐色带深色斑点和模糊横带，尾鳍圆；成鱼可达数百磅，小鱼也常在码头、桥墩和沉船上出现。佛州没有专门抽签许可（Goliath Harvest Program）不能留，钓到要在水里放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/98481122/medium.jpg
+      credit: (c) victorbach, some rights reserved (CC BY-NC), uploaded by victorbach
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/98481122
+  - name: 斑点喙鲈（Scamp）
+    scientific: Mycteroperca phenax
+    note: 体色偏棕、带小深色斑点，大鱼尾鳍的鳍条长短不齐、像"梳子边"；限额和季节可能跟灰石斑不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/439727547/medium.jpg
+      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/439727547
+  - name: 红点石斑（Red Grouper）
+    species: red-grouper
+    note: 身体更短胖、偏红褐色带浅色斑块，尾鳍后缘平直，背鳍硬棘部上缘平直（第二根硬棘最长）；嘴里是鲜橘红色。
+habitat: |
+  大西洋从北卡（偶尔更北）到佛州，整个墨西哥湾东部和北部最多，向南到尤卡坦。
+  幼鱼在海湾和河口的海草床（佛州 Big Bend 一带是重要的育幼场）长大，成鱼移到近岸和外海的岩脊、礁石、沉船、人工鱼礁，一般 60–250 英尺深；墨西哥湾东部秋冬季常游到很浅的礁石和硬底上。冬末到春初在外海产卵聚群。
+distribution:
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    底钓：在岩脊、礁石、沉船上方下锚或定位，用重铅卡罗来纳钓组挂活的 pinfish、grunt、沙丁鱼、cigar minnow，或冻的整条鱼、鱿鱼；中鱼后马上收紧拉离海底。
+    拖钓：墨西哥湾东部秋冬季在 20–60 英尺的浅礁上慢速拖深潜米诺（deep diving plug）。
+    潜水：鱼枪打（佛州允许用鱼枪打石斑，但有些区域和保护区不行）。
+  gear: 重型船钓竿、50–80 磅编织线配 60–100 磅氟碳前导、7/0–10/0 圆钩、4–16 盎司铅坠；渔轮泄力调紧。必须带脱钩器和 descending device（下沉放流器）或放气针（佛州和联邦礁鱼规定）。
+  best_time: |
+    能不能留鱼完全看当年季节：联邦和佛州对墨西哥湾、大西洋两边分别定季节，最近几年都只开一两个月，出海前一定要查。
+    墨西哥湾东部秋冬季（10 月以后）鱼游到浅水礁，船小也能钓到；大西洋一侧多在外海。平潮前后、潮流适中时最好。
+  tips: 石斑一中鱼会立刻往洞里钻，"头一下"就要把它拉离海底；钻进洞了先放松线等一会儿，鱼有时会自己出来。从深水拉上来的鱼鱼鳔胀气，要放回的尽快用 descending device 送回海底附近。
+eating:
+  taste: 白肉、紧实、大片蒜瓣，味道清甜。
+  prep: 上船放血、冰镇；剥皮切鱼排（石斑皮厚，炸鱼通常去皮），或刮鳞整条清蒸、红烧；鱼头和骨架熬汤很鲜。
+  recipes: [ 炸石斑三明治（grouper sandwich）, 清蒸石斑, 红烧石斑, 石斑鱼片粥, 美式黑椒烤石斑（blackened grouper）, 石斑鱼头豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘和鳃盖尖棘锋利，摘钩时用钳子或脱钩器。
+    - 在加勒比和佛州南部礁区，大型掠食性礁鱼（包括石斑）偶尔有雪卡毒（ciguatera）报道；墨西哥湾北部很少见。
+    - 汞含量属于中等，孕妇和儿童参考 FDA 和各州卫生部门的建议适量吃。
+regulations:
+  nc:
+    status: open
+    status_note: 浅水石斑季节每年 5/1–12/31，但 gag 会因年度配额用完提前关闭：2026 年 gag 只开到 8/1，8/2 起关闭到年底；2027-05-01 重开（FF-6-2027）。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥24 英寸全长（约 61 cm）。
+    bag_limit: 每人每日 1 条 gag 或 1 条黑石斑（二选一）；私人船每船每日 gag 和黑石斑合计不超过 2 条；出租船每船每趟合计 2 条，船长和船员不能留。算在石斑/方头鱼每人每日 3 条合计里。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+        note: 一般季节 5/1–12/31；可能因配额提前关闭（2026 年 8/2 起关闭）。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器（≥16 盎司重物、≥60 英尺绳）和摘钩器。
+    other:
+      - 鱼要保留头和鳍。北卡州水域和联邦水域（SAFMC）规定相同。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: NCDMF 公告 FF-45-2026（2026 礁区鱼：gag 只开到 8/1）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: SAFMC：Gag Grouper
+        url: https://safmc.net/species/grouper-gag/
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 联邦水域 2026-08-02 至 2027-04-30 关闭（gag 一般只在联邦水域钓得到）；州水域（3 海里内）没有关闭季。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 24 英寸（约 61 cm）。
+    bag_limit: 每人每日 1 条 gag 或黑石斑（二选一），算在每人每日 3 条石斑合计里；联邦水域每船每日 2 条；出租船船长和船员不能留。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 05-01
+            to: 08-01
+        note: 按联邦水域：2026 年 5/1–8/1 开放，8/2 起关闭到 2027-04-30。联邦每年会因限额调整关闭日期，出海前查 safmc.net。州水域没有关闭季，但 gag 主要在离岸 3 海里以外。黑石斑 1/1–4/30 关闭。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: SAFMC：gag 石斑联邦规定
+        url: https://safmc.net/species/grouper-gag/
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 联邦水域 2026-08-02 至 2027-04-30 关闭（gag 一般只在联邦水域钓得到）；佐治亚州水域全年开放。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 州水域总长 25 英寸（约 64 cm）；联邦水域 24 英寸。
+    bag_limit: 州水域每人每日 2 条；联邦水域每人每日 1 条（gag 或黑石斑二选一）、每船 2 条，出租船船长船员不能留。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        open:
+          - from: 05-01
+            to: 08-01
+        note: 按联邦水域：2026 年 5/1–8/1 开放，8/2 起关闭到 2027-04-30；联邦每年会因限额调整，出海前查 safmc.net。佐治亚州水域（0–3 海里）全年开放，但 gag 主要在离岸更远的礁盘上。
+    other:
+      - 在联邦水域钓礁鱼（snapper-grouper 类）必须带随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），按 SAFMC 规定用去钩器和非不锈钢、不偏的圆钩（天然饵）。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：gag 石斑联邦规定
+        url: https://safmc.net/species/grouper-gag/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 墨西哥湾和大西洋两边分开管理，季节都很短。墨西哥湾（不含 Monroe 县）2026 年只开 9/1–9/30，FWC 页面写"关闭到 2027-09-01"；大西洋和整个礁岛群（Monroe 县两侧都算大西洋）2026 年开 5/1–8/1，2027 年 5/1 开放、结束日期待公布。规定同时适用于州和联邦水域。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打灰石斑，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 全长 24 英寸。
+    bag_limit: 墨西哥湾（不含 Monroe 县）：每人每日最多 2 条灰石斑，计入每人 4 条石斑合计；大西洋和整个 Monroe 县：灰石斑和黑石斑合计每人每日 1 条、每船每日 2 条（2026-10-28 起），计入每人 3 条石斑/方头鱼合计。出租船的船长和船员不能留。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 09-01
+            to: 09-30
+        note: 2026 年季节 9/1–9/30（FWC 行政令，与联邦水域一致），已结束；规章的默认季节是 9/1–11/10（68B-14.0039），每年按联邦配额用行政令调整，2027 年日期以 FWC 公告为准。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 05-01
+            to: 08-01
+        note: 2026 年季节 5/1–8/1（联邦按配额提前于 8/2 0 点关闭）；州规章固定 1/1–4/30 禁捕，2027 年 5/1 开放、何时结束待联邦公布。礁岛群（Monroe 县）墨西哥湾一侧也按这条。
+    methods: 钓竿、手线和鱼枪（按佛州鱼枪限制：Monroe 县 Long Key 以北、州立公园、公共海滩/码头/桥 100 码内等地禁止用鱼枪）；禁止使用循环呼吸器（rebreather）打鱼。
+    other:
+      - 礁鱼装备规定：要随身带脱钩器；墨西哥湾和大西洋都要带好随时可用的 descending device（下沉放流器）或放气针；墨西哥湾和北纬 28° 以北的大西洋用天然饵钓时要用非不锈钢、无偏角的圆钩，北纬 28° 以南的大西洋要用非不锈钢钩。
+      - 上岸时鱼头和鳍要保持完整。
+      - 墨西哥湾联邦水域的 Madison-Swanson、Steamboat Lumps 等区域对礁鱼有全年或季节性禁渔，出海前查联邦规定。
+    sources:
+      - title: FWC Groupers（墨西哥湾与大西洋规定、2026 季节、2026-10-28 新规）
+        url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.0036 限额、68B-14.0039 季节、68B-14.002 大西洋/墨西哥湾分界）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC State Reef Fish Survey
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: FWC Spearing
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/423220135/medium.jpeg
+  credit: (c) Squidpastry, some rights reserved (CC BY-NC), uploaded by Squidpastry
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/423220135

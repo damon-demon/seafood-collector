@@ -1,0 +1,181 @@
+name_zh: 红鼓
+name_en: Red Drum (Redfish)
+scientific: Sciaenops ocellatus
+aliases: [ 红鱼, 美国红鱼, 眼斑拟石首鱼, redfish, red drum, channel bass, spottail bass, puppy drum（小鱼）, bull red（大鱼） ]
+category: fish
+fish_group: drum
+edibility: 4
+edibility_note: 尺寸窗口内（约 18–27 英寸）的红鼓肉白、清甜、紧实，是美国南部最有名的食用鱼之一；超过窗口的大鱼（bull red）肉粗，而且各州基本都要放生。
+activities: [ shore, boat ]
+summary: 美东南和墨西哥湾最受欢迎的近岸游钓鱼，尾巴上有黑色"眼斑"；在浅滩翻尾找食、在冲浪带和入海口追鱼，岸钓船钓都能抓，各州都用"只留中间尺寸"的窗口管理。
+identification: |
+  身体修长、略圆，背部铜红、青铜到灰金色，腹部白；尾柄靠近尾鳍处有一个或多个黑色圆斑（偶尔全身好多个斑，也有没有斑的），像一只"假眼睛"。
+  嘴在头部下方（下位），下巴没有须；尾鳍后缘平截。浑浊海湾里的鱼颜色偏淡，草滩和清水里的颜色偏红。
+  窗口内的鱼一般 3–8 磅，超过 27 英寸的大鱼（bull red）常见 20–40 磅，纪录超过 90 磅。
+lookalikes:
+  - name: 黑鼓（Black Drum）
+    species: black-drum
+    note: 同科，常一起出现；黑鼓下巴有一圈须、背部高拱、尾巴没有黑斑，颜色偏灰黑。
+  - name: 斑点海鳟（Spotted Seatrout）
+    species: spotted-seatrout
+    note: 也在同样的海草滩、河口活动，但身上和尾鳍布满小黑点，上颚有两颗大犬牙，体色银灰不发红。
+habitat: |
+  大西洋西部从马萨诸塞（少见）到墨西哥北部，以切萨皮克湾以南到佛罗里达、整个墨西哥湾（尤其路易斯安那和得州）最多。
+  幼鱼和"窗口鱼"（约 1–4 岁）生活在河口、盐沼草滩、牡蛎礁、浅水海湾和潮汐溪流里，涨潮时进草滩找蟹和虾，常在浅水露出背鳍和尾巴（tailing）。约 4 岁以后的大鱼大多离开海湾，在入海口、海峡口、冲浪带和近岸海域成群活动，夏末到秋季在入海口附近产卵。
+distribution:
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    浅滩看鱼（sight fishing）：涨潮淹进草滩或浅水平滩时，找翻尾、推水的红鼓，用金色勺子、软胶虾/鱼、铅头钩配软饵、小号表层饵或活虾、泥鳅（mud minnow）抛到鱼前方。
+    海湾和入海口：在牡蛎礁、码头桩、潮流交汇处用活虾（浮标钓）、活鱼或切块的鲻鱼、油鲱贴底钓。
+    冲浪钓：用 fish-finder 钓组配切块鲻鱼、油鲱、斑点鱼（spot）鱼头，在海滩深槽（slough）和沙洲口钓大鱼，秋季最好。
+  gear: 窗口鱼用 7–7.5 英尺中型直柄竿、10–20 磅编织线加 20–30 磅氟碳前导；冲浪钓大鱼用 10–12 英尺冲浪竿、20–30 磅线、50–80 磅前导、7/0 以上圆钩（不少州规定钓大红鼓要用圆钩）。
+  best_time: 全年都能钓，最经典的是秋季（9–11 月）：大鱼在入海口和冲浪带集结，小鱼在海湾里狂吃。春季也不错；冬季在南方浅湾里水清，适合看鱼抛投。涨潮初期和退潮末段潮水流动时最好。
+  tips: 大鱼放生时尽量留在水里、托住腹部，不要竖着只拎下巴，恢复好再放。联邦水域（各州州水域之外）不准持有红鼓；各州窗口尺寸和限额不同，先查本州。
+eating:
+  taste: 肉白、蒜瓣状、清甜带一点韧性，不腥。
+  prep: 鳞片大而硬。窗口鱼可以连皮带鳞切片，皮朝下直接烤（路易斯安那的 "redfish on the half shell"），也可以去皮切片。切掉暗红色血线。大鱼肉粗，不建议留。
+  recipes: [ 清蒸红鼓, 卡津黑椒烤红鱼（blackened redfish）, 连皮烤鱼排（redfish on the half shell）, 酸菜鱼, 红鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 鳃盖边缘和背鳍棘锋利，徒手握鱼小心。
+    - 大鱼偶见寄生虫，充分煮熟。
+regulations:
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 只留 20–27 英寸（约 51–69 cm）全长（slot）。
+    bag_limit: 每人每日 5 条。
+    other:
+      - 在特拉华属偶见鱼种，多在夏末秋初的冲浪区和 Indian River Inlet、内湾出现。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放。2026-08-03 起改为 18–26 英寸、每人每日 3 条（原来是 18–27 英寸、1 条）；DNR 以后可以用公告（public notice）调整限额和季节。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 只留 18–26 英寸（约 46–66 cm）全长，超过 26 英寸的大红鼓要放生。
+    bag_limit: 每人每日 3 条。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: DNR 渔业法规变更（红鼓限额，2026-08-03 生效）
+        url: https://dnr.maryland.gov/fisheries/pages/regulations/changes.aspx
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 全年开放，只留 18–26 英寸（slot）；大红鼓（bull red）只能钓了放。离岸 3 海里外的联邦水域禁止持有红鼓。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 只留 18–26 英寸（约 46–66 cm）全长。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 当地也叫 channel bass、redfish、puppy drum（小鱼）。
+      - 大鱼放流时尽量不离水、用圆钩，减少伤害。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Red Drum）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-1400 Pertaining to Red Drum
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1400/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 只能留 18–27 英寸全长（约 46–69 cm）；超过 27 英寸的大红鼓必须放生。
+    bag_limit: 每人每日 1 条。
+    methods: 禁止用 gig、鱼叉、鱼钩（gaff）取红鼓。
+    other:
+      - 7/1–9/30 晚 7 点到早 7 点在 Pamlico 湾及支流用天然饵时，钩子大于 4/0 必须用圆钩，并在离钩 6 英寸内固定 ≥2 盎司铅坠（15A NCAC 03J .0306）。
+      - 留下的红鼓要当天上报（Mandatory Harvest Reporting）。
+      - 联邦水域（3 海里外）禁止捕捞红鼓；秋季在海滩和 inlet 钓到的大红鼓（bull red）要尽快放回。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则（15A NCAC 03J .0306、03M .0501）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
+      - title: NCDMF 休闲渔获强制上报
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/science-and-statistics/mandatory-harvest-reporting
+    verified: 2026-12-19
+  sc:
+    status: open
+    status_note: 2026-07-01 起新规定：只留 18–25 英寸、每人每日 1 条、每船 2 条；联邦水域禁止留。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 18–25 英寸（约 46–64 cm，slot，小于 18 或大于 25 英寸都要放）。
+    bag_limit: 州水域每人每日 1 条、每船每日不超过 2 条。
+    methods: 只能用竿钓（rod & reel）或 gig（叉）；12/1–2/28 禁止用 gig。用 4/0 以上的钩和天然饵时必须用非不锈钢、不偏的圆钩。
+    other:
+      - 红鼓是南卡 gamefish，不准卖。
+      - 联邦水域（离岸 3 海里以外）禁止捕捞和持有红鼓。
+      - 2026-07-01 以前是 15–23 英寸、每人 2 条、每船 6 条（Act No. 231 修改）。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: 南卡 2026–27 一般规定（执照、钓法、gamefish）
+        url: https://www.eregulations.com/southcarolina/fishing/general-information
+    verified: 2026-12-19
+  ga:
+    status: open
+    status_note: 2027-01-01 起改为每人每日 3 条、15–24 英寸（总长）；2026 年 12/31 以前仍是 5 条、14–23 英寸。
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 14–23 英寸（slot，约 36–58 cm）；2027-01-01 起 15–24 英寸（约 38–61 cm）。
+    bag_limit: 每人每日 5 条；2027-01-01 起每人每日 3 条。
+    methods: 红鼓是佐治亚 gamefish，只能用竿钓或手竿（pole and line）。
+    other:
+      - 改规定的原因：大西洋州际渔业委员会（ASMFC）2024 年评估认为包括佐治亚、南卡、佛州的南部红鼓种群过度捕捞，各州要减少捕捞死亡率。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: 佐治亚 CRD 公告：红鼓新规定 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-new-red-drum-fishing-regulations-effective-jan-1
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 按 FWC 红鼓管理区管理，大部分区全年开放、只能留 18–27 英寸；印第安河潟湖区（New Smyrna Beach 到 Palm Beach 县界，含这几个县的大西洋海滩）只准钓放。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 只能留全长 18–27 英寸的鱼（嘴闭合、尾鳍捏拢量）。
+    bag_limit: 每人每日 1 条；每船：狭长地带、Big Bend、东北区 4 条，坦帕湾、萨拉索塔湾、夏洛特港、西南区（含礁岛群）、东南区 2 条。离开钓点在路上开车运输时每人最多 4 条。出租船的船长和船员不能留。
+    seasons:
+      - zones:
+          - indian-river-lagoon
+        open: []
+        note: 印第安河潟湖区只准钓放，全年不能留。
+      - zones:
+          - northeast
+          - southeast
+          - keys
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放（限额见上，各区每船限额不同）。Biscayne 国家公园另有规定。
+    methods: 只能用钓竿/手线和手抛网。禁止任何刺穿方式（鱼枪、鱼叉 gig、弓箭）和钩挂（snatch hooking），禁止多钩钓组配天然饵。
+    other:
+      - 上岸前必须保持整条。
+      - 禁止商业捕捞和买卖。
+      - 限额在钓点附近（码头、停车场等）同样适用。
+    sources:
+      - title: FWC Red Drum（Redfish）管理区与规定
+        url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+      - title: F.A.C. 68B-22 Red Drum
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-22
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/66376342/medium.jpg
+  credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/66376342

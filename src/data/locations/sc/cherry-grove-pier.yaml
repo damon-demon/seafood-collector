@@ -1,0 +1,73 @@
+state: sc
+region: grand-strand
+zone: north
+name_zh: Cherry Grove 钓鱼码头
+name_en: Cherry Grove Pier, North Myrtle Beach
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 33.82873
+  lng: -78.63268
+summary: North Myrtle Beach 北端的老牌付费钓鱼码头，1950 年代建、Hugo 飓风后重建，码头上有租竿、饵料店和餐厅；钓 whiting、spot、croaker、蓝鱼、西班牙鲅，尽头可以放活饵钓王鲭和军曹鱼，这里出过 1780 磅虎鲨的世界纪录。
+species:
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 南卡叫 whiting，码头上最常见；沙虫或虾、沉底钓。
+  - id: spot
+    activities:
+      - shore
+    note: 秋季（9–11 月）洄游时最多；whiting、spot、croaker 合计每日 50 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋，沉底钓。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋成群；每日 5 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 5–10 月用亮片假饵（Gotcha plug）快收；≥12 英寸叉长、每日 15 条。
+  - id: king-mackerel
+    activities:
+      - shore
+    note: 码头尽头放活饵（king rig），春末和秋季；≥24 英寸叉长、每日 3 条。
+  - id: cobia
+    activities:
+      - shore
+    note: 5–6 月偶尔有；≥36 英寸叉长、每人 1 条，北部州水域每船 6 条、没有关闭季。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 夏秋码头近岸的浪区；南卡没有尺寸和限额。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 码头桩边；≥16 英寸、每人 5 条（比目鱼合计）。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏季偶有；南卡留 1 条要 ≥77 英寸叉长，基本都放生。
+best_time: 4–11 月；春秋（4–5 月、9–11 月）鱼最多，秋季 spot 洄游最热闹。
+access: North Myrtle Beach 北部的 Cherry Grove 区，码头在 Ocean Blvd 边的海滩上，停车以现场为准。官网写码头每天 8:00–17:00 开放（圣诞节关闭），钓鱼要买码头票。没有公共交通。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - Horry 县禁止在海上钓鱼码头下面、码头两侧 50 英尺内和码头尽头以外岸钓；海滩上冲浪钓要离码头 50 英尺以上。
+  - 码头上抛竿注意身后行人；夏季雷雨时离开码头。
+tips:
+  - 南卡规定在持牌公共钓鱼码头上钓鱼不用自己买执照；这座码头是否持牌、码头票是否包含，以码头告示和店员说明为准。
+  - 码头店可以租竿、买饵，新手空手去也行。
+sources:
+  - title: Cherry Grove Pier 官网（开放时间、租竿）
+    url: https://cherrygrovepier.com/
+  - title: 南卡 2026–27 一般规定（码头免执照、Horry 县码头附近禁钓）
+    url: https://www.eregulations.com/southcarolina/fishing/general-information
+  - title: 南卡 2026–27 鱼类尺寸和限额
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: "8660265", name: Cherry Grove (inside), distance_km: 0.7 }

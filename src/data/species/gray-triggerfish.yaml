@@ -1,0 +1,163 @@
+name_zh: 灰鳞鲀
+name_en: Gray Triggerfish
+scientific: Balistes capriscus
+aliases: [ 灰扳机鲀, 炮弹鱼, 剥皮鱼, triggerfish, trigger, grey triggerfish, leatherjacket（俗称） ]
+category: fish
+fish_group: reef
+edibility: 5
+edibility_note: 肉雪白、紧实、带甜味，口感有点像蟹肉，是礁区船钓最受欢迎的食用鱼之一；皮像砂纸一样厚硬，要剥皮取肉。
+activities: [ boat, dive ]
+summary: 美东南和墨西哥湾礁石、沉船上的常见底层鱼，嘴小牙利、很会偷饵；背鳍第一根硬棘能竖起锁住（像扳机），肉质非常好吃。
+identification: |
+  身体高、侧扁，近菱形，体色灰色到灰褐、橄榄色，常有几条模糊的深色横带和淡蓝色小点；眼睛长在头的高处，嘴小、有一排凿子状的硬牙。
+  第一背鳍有 3 根硬棘，第一根粗大，竖起后能被第二根"锁住"，按下第二根（扳机）才能放倒。皮又厚又硬，鳞片像小骨板。常见 1–4 磅（约 30–45 cm），最大约 2 英尺、13 磅。
+lookalikes:
+  - name: 女王鳞鲀（Queen Triggerfish）
+    scientific: Balistes vetula
+    note: 体色鲜艳，头部有两条亮蓝色斜纹，尾鳍上下叶拉成长丝；多在佛罗里达南部和加勒比海礁区。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/178657934/medium.jpg
+      credit: (c) François Libert, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/178657934
+  - name: 黑鳞鲀（Ocean Triggerfish）
+    scientific: Canthidermis sufflamen
+    note: 体色灰到灰褐、没有斑纹，胸鳍基部有一个黑斑，常在礁区上方的中层水游动。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/229031359/medium.jpg
+      credit: (c) François Libert, some rights reserved (CC BY-NC), uploaded by François Libert
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/229031359
+  - name: 革鲀类（Filefish）
+    scientific: Aluterus schoepfii
+    note: 第一背鳍只有一根细长的棘（不能锁住），身体更薄；同样要剥皮，但多数州没有单独规定。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/32709549/medium.jpg
+      credit: (c) daphodilll, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/32709549
+habitat: 西大西洋从新斯科舍到阿根廷（以美东南和墨西哥湾最多），东大西洋也有。成鱼在礁石、沉船、人工鱼礁、硬底和海底台地上，水深约 30–300 英尺；幼鱼常躲在漂浮的马尾藻下面，会随海流漂到很远。
+distribution:
+  va: [ hampton-roads, virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    船钓：在礁石、沉船上方下锚或定点，用高低钩（hi-lo rig）挂小块鱿鱼、蛤肉或切鱼条，钩子要小而结实；它咬饵会先"啄"，感觉到连续轻敲后马上扬竿。
+    潜水：鱼枪打礁区、沉船上的大个体（各州和联邦水域都有限额和尺寸规定）。
+  gear: 中型船钓竿、30–50 磅线（礁区容易挂底），小号结实的圆钩（#1–2/0），铅坠按水深 4–12 盎司。
+  best_time: 美东南近岸礁区春季到秋季最好（约 4–10 月），墨西哥湾部分州有季节性关闭；潮流较缓时最好钓。
+  tips: 很会偷饵，饵切小、挂紧，钩尖露出来。联邦水域钓礁鱼要带下沉放流器（descending device），用天然饵时要用非不锈钢圆钩（具体看海域）。
+eating:
+  taste: 肉雪白、紧实、清甜，没有腥味。
+  prep: 皮厚硬，先从鳃后沿背部切开，用刀和手把整块皮剥掉，再取两片鱼柳；鱼头和鱼骨可以熬汤。
+  recipes: [ 椒盐炮弹鱼, 清蒸鱼柳, 香煎鱼柳配黄油, 炸鱼块, 鱼片豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - 牙齿非常硬利，咬手很痛，不要把手指伸到嘴前；用钳子摘钩。
+    - 背鳍第一根棘竖起后很硬，按下第二根棘才能放倒。
+    - 佛罗里达南部和加勒比海的礁鱼偶有雪卡毒（ciguatera）报告，灰鳞鲀风险一般被认为很低。
+regulations:
+  va:
+    status: open
+    status_note: VMRC 的休闲规定表没有单列灰鳞鲀（gray triggerfish），本站没查到弗吉尼亚州水域的尺寸和限额；本站也没有查到适用于弗吉尼亚外海联邦水域的灰鳞鲀规定。出海前问船家或 VMRC（757-247-2200）确认。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 未能核实（VMRC 未列出）。
+    bag_limit: 未能核实（VMRC 未列出）。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，未列灰鳞鲀）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥12 英寸叉长（约 30 cm）。
+    bag_limit: 算在礁区"20 条杂鱼合计"里（porgy 类、南方 scup、灰鳞鲀、bar jack、almaco jack、lesser amberjack、white grunt、margate、sailor's choice、大西洋白鲳），每人每日合计 20 条，其中任何一种不超过 10 条。
+    methods: 钓礁区鱼用天然饵时必须用不偏、非不锈钢圆钩；船上必须备下沉放流器（≥16 盎司重物、≥60 英尺绳）和摘钩器。
+    other:
+      - 鱼要保留头和鳍。北卡州水域和联邦水域（SAFMC）规定相同。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: NCDMF 公告 FF-45-2026（2026 礁区鱼休闲规定，现行到 12/31）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: SAFMC：Gray Triggerfish
+        url: https://safmc.net/species/triggerfish-gray/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 12 英寸（约 30 cm）。
+    bag_limit: 联邦水域每人每日 10 条，算在每人每日 20 条"其他礁鱼"合计里（任何一种不超过 10 条）。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+      - title: SAFMC：灰鳞鲀联邦规定
+        url: https://safmc.net/species/triggerfish-gray/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 州水域没有尺寸限制；联邦水域叉长 12 英寸（约 30 cm）。
+    bag_limit: 州水域没有限额；联邦水域每人每日 10 条，算在每人 20 条"其他礁鱼"合计里。
+    other:
+      - CRD 州水域限额表里没有列这种鱼；离岸 3 海里以外按 SAFMC 联邦规定，这种鱼主要在联邦水域钓到。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：灰鳞鲀联邦规定
+        url: https://safmc.net/species/triggerfish-gray/
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 墨西哥湾和大西洋分开管理（礁岛群以 Key West—Dry Tortugas—US 1 号公路一线分界，海洋一侧算大西洋）。墨西哥湾每年 3/1–5/31、8/1–12/31 开放（联邦可能按配额提前关闭）；大西洋全年开放。2026-12-19 当天两边都开放。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或潜水打灰鳞鲀，16 岁及以上（包括免执照的 65 岁以上居民）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐出租船不用。
+    min_size: 墨西哥湾叉长 15 英寸；大西洋叉长 12 英寸。
+    bag_limit: 墨西哥湾每人每日 1 条（联邦水域计入 20 条礁鱼合计）；大西洋每人每日 10 条（联邦水域计入 20 条"其他 snapper-grouper"合计）。
+    seasons:
+      - zones:
+          - southwest
+          - charlotte-harbor
+          - sarasota-bay
+          - tampa-bay
+          - big-bend
+          - panhandle
+        open:
+          - from: 03-01
+            to: 05-31
+          - from: 08-01
+            to: 12-31
+        note: 墨西哥湾州水域每年 3/1–5/31、8/1–12/31；1–2 月和 6–7 月禁捕。联邦水域季节相同，但可能因配额提前关闭。
+      - zones:
+          - northeast
+          - indian-river-lagoon
+          - southeast
+          - keys
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 大西洋全年开放；礁岛群佛罗里达湾/墨西哥湾一侧按墨西哥湾规定。
+    methods: 钓竿/手线、鱼枪、鱼叉（gig）；鱼枪按佛州限制使用。
+    other:
+      - 礁鱼装备规定：脱钩器、descending device 或放气针随时可用；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩，北纬 28° 以南大西洋用非不锈钢钩。
+      - 灰鳞鲀和大洋鳞鲀（ocean triggerfish）以外的鳞鲀属于观赏鱼类，不能用鱼枪打。
+    sources:
+      - title: FWC Triggerfish
+        url: https://myfwc.com/fishing/saltwater/recreational/triggerfish/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.002 大西洋/墨西哥湾分界）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC Spearing
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/274989805/medium.jpg
+  credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/274989805

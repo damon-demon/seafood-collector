@@ -1,0 +1,82 @@
+name_zh: 松鲷
+name_en: Tripletail
+scientific: Lobotes surinamensis
+aliases: [ 三尾鱼, 松鲷鱼, tripletail, triple-tail, blackfish（佛州、墨西哥湾部分地区俗称）, buoy fish ]
+category: fish
+fish_group: nearshore
+edibility: 5
+edibility_note: 肉雪白、厚实、片状分明，口感像石斑鱼，几乎没有腥味，在美东南被认为是最好吃的近岸鱼之一。
+activities: [ boat, shore ]
+summary: 夏天浮在浮标、蟹笼浮子、航标和漂浮杂物旁边"装死"的怪鱼，常侧躺在水面像一片枯叶；看见了抛一只活虾过去就会咬，是美东南和墨西哥湾很有意思的"看鱼钓鱼"（sight fishing）。
+identification: |
+  身体高、侧扁，轮廓近似椭圆；头小、额头微凹。背鳍和臀鳍后部的软条部分又大又圆，向后伸到尾鳍两侧，加上尾鳍看起来像有三条尾巴，所以叫 tripletail（三尾）。
+  体色从深褐、黑褐到黄褐、斑驳的金黄色，会随环境很快变色；胸鳍浅黄色。前鳃盖后缘有一排锯齿，背鳍有粗硬的棘。
+  常见 2–10 磅、16–24 英寸，最大可超过 40 磅。小鱼常侧着身子漂在水面，模仿漂浮的落叶或马尾藻。
+lookalikes:
+  - name: 黑鲈（Black Sea Bass）
+    species: black-sea-bass
+    note: 也是深色，但身体长、嘴大，鳞片有网格纹，住在海底礁石上，不会漂在水面；没有松鲷那种向后伸的圆形大鳍。
+  - name: 大西洋白鲳（Atlantic Spadefish）
+    note: 身体更扁更高、近圆盘形，银白底色上有几条黑色竖带，成群绕着礁石和桥墩游；松鲷多单独或几条一起漂在漂浮物旁。
+    species: atlantic-spadefish
+habitat: |
+  全世界热带、亚热带近岸海域都有。美国东岸夏季从切萨皮克湾（偶见更北）到佛罗里达，以及整个墨西哥湾；佛州南部全年都有，越往北越只在暖季出现。
+  喜欢近岸、海湾口和潮流强的水道里有遮蔽的漂浮物或竖立结构：浮标、蟹笼浮子、航标和航标桩、码头桩、漂浮的木头和马尾藻（sargassum）线，常浮在水面到几英尺深处，涨潮时也会靠近海滩。
+distribution:
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    船上"看鱼钓"：天气好、水面平的时候，沿着一排蟹笼浮子、航标慢慢开过去，用偏光镜找浮在旁边的鱼；看到后在上流方向几米外停船，把活虾（挂在浮标 popping cork 下）或小软饵抛到鱼的上流，让饵随水漂到鱼面前。不要把船开太近，鱼一惊就沉下去。
+    码头/桥边：从码头、桥墩旁往桩子边放活虾浮标钓，夏季偶尔能钓到。
+    规定要点：多数州有最小尺寸（常见 18 英寸全长）和较小的每日限额，见各州规定。
+  gear: 7 英尺中轻到中型竿、10–20 磅主线配 20–30 磅氟碳前导、1/0–3/0 圆钩或活饵钩、popping cork 浮标；活虾最好，也可以用小 jig 头配软胶虾。大抄网——鱼身扁，在船边容易挣脱。
+  best_time: |
+    美东南（南卡、佐治亚）大约 5–9 月，6–7 月最多，蟹笼浮子多的海湾口、海峡（sound）和海滩外围最好；佛州南部全年，冬季也有。墨西哥湾北部（密西西比、路易斯安那、亚拉巴马）主要是夏季。
+    天气晴朗、风小、水面平静时最好找；潮流适中的时候鱼更愿意浮在浮标旁。
+  tips: 先找漂在水面的"枯叶"——侧躺的松鲷常被误认为垃圾。同一个浮标上常常不止一条，钓上一条后再等一会。不要拉动或靠在别人的蟹笼浮子上，更不能动别人的蟹笼。
+eating:
+  taste: 肉雪白、厚实、片状，清甜，口感介于石斑和鲈鱼之间。
+  prep: 鳞片厚实，刮鳞费力，多数人直接切片去皮；鱼身高，取两大片厚鱼排。头和骨架可以熬汤。
+  recipes: [ 清蒸松鲷鱼片, 椒盐松鲷, 香煎鱼排配柠檬黄油, 酸菜鱼, 炸鱼块 ]
+safety:
+  level: low
+  notes:
+    - 前鳃盖后缘的锯齿和背鳍硬棘非常锋利，抓鱼时用毛巾或手套，从背后握住；摘钩用钳子。
+    - 在蟹笼浮子、航标旁边操船要小心螺旋桨缠绳；不得把船系在航标上。
+regulations:
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 18 英寸（约 46 cm）。
+    bag_limit: 每人每日 3 条、每船每日不超过 9 条。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 18 英寸（约 46 cm）。
+    bag_limit: 每人每日 2 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋州水域规定相同。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 18 英寸。
+    bag_limit: 每人每日 2 条。
+    methods: 只能用钓竿/手线（不能用网、不能用鱼枪）；禁止多钩钓组配天然饵，禁止钩挂（snatching）。
+    sources:
+      - title: FWC Tripletail
+        url: https://myfwc.com/fishing/saltwater/recreational/tripletail/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/9645532/medium.jpg
+  credit: (c) Ria Tan, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/9645532

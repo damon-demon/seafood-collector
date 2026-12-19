@@ -1,0 +1,151 @@
+name_zh: 西班牙马鲛
+name_en: Spanish Mackerel
+scientific: Scomberomorus maculatus
+aliases: [ 西班牙鲅, 斑点马鲛, 大西洋马鲛, Spanish, spanish mackerel, spanish mack ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 比王鲭细嫩、味道温和，新鲜的煎、烤、红烧都好吃，当天吃最好；冷冻后容易变腥。
+activities: [ shore, boat ]
+summary: 夏季美东南和墨西哥湾海滩、码头和防波堤上最常见的"银色快枪手"，成群追小鱼，从码头抛金属假饵就能连竿上鱼，鲜鱼好吃。
+identification: |
+  体形修长、侧扁，背部蓝绿色，体侧银白，体侧有三排左右的金黄色到橙色椭圆斑点（没有纵线）。
+  第一背鳍前部是黑色的；侧线从前往后平缓地向下弯，没有王鲭那种急弯。嘴里有一排锋利的三角形牙齿，背鳍和臀鳍后有一串小鳍。常见 1–4 磅（约 35–55 cm），最大十几磅。
+lookalikes:
+  - name: 王鲭（King Mackerel）
+    species: king-mackerel
+    note: 侧线在第二背鳍下急剧下弯，第一背鳍前部不黑；幼王鲭体侧也有黄斑，容易被当成西班牙鲅，但各州王鲭尺寸限制更大，要看清楚。
+  - name: 王鲅（Cero）
+    scientific: Scomberomorus regalis
+    note: 体侧中线有一条金黄色纵带，纵带上下夹着斑点；多在佛罗里达南部礁区。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/85940956/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/85940956
+  - name: 蓝鱼（Bluefish）
+    species: bluefish
+    note: 体侧没有斑点、没有小鳍，胸鳍基部有黑斑；经常和西班牙鲅一起追鱼群。
+habitat: |
+  从切萨皮克湾（夏季偶到纽约、新英格兰）沿美东南到佛罗里达，再沿墨西哥湾到尤卡坦半岛。近岸鱼：沙滩外、码头末端、inlet、防波堤、沙洲边和湾口，追逐银汉鱼、鳀鱼、小鲱鱼；水温约 70°F（21°C）以上才多。
+  春季北上、秋季南下，冬天集中在佛罗里达。北卡大约 5–10 月最多。
+distribution:
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    码头、防波堤：抛投 1/2–1 盎司的子弹形金属假饵（Got-Cha plug 一类）或金属勺，快速抽收；清晨鱼群靠近码头时最好。
+    船上：6–8 节拖钓小号 Clark spoon、Drone spoon，配潜水板或拖钓铅；看到鸟群、翻水时抛投小金属假饵。
+  gear: 7 英尺中轻型竿、10–15 磅线，前导用 30–40 磅粗氟碳或很短的细钢丝（牙齿锋利），假饵颜色亮一点。
+  best_time: 美东南约 5–10 月，墨西哥湾北部约 4–10 月，佛罗里达南部冬季也有；清晨和傍晚、水清的时候最好。
+  tips: 收线要快，慢了鱼就不追；前导太细会被咬断。尺寸按叉长（吻端到尾叉中点）量。
+eating:
+  taste: 肉白中带浅粉、细嫩、味道温和鲜美，比王鲭清淡。
+  prep: 钓上马上放血冰镇；当天去鳞或去皮切片，剔掉侧线下的深色肉。
+  recipes: [ 香煎鲅鱼, 红烧鲅鱼, 鲅鱼饺子, 椒盐鱼块, 烤鲅鱼配柠檬 ]
+safety:
+  level: caution
+  notes:
+    - 牙齿锋利，摘钩用钳子，不要把手伸到嘴边。
+    - FDA/EPA 把西班牙鲅列为"Good Choices"（中等汞，每周 1 份），比王鲭低很多。
+    - 常温放置容易产生组胺（鲭鱼毒素中毒），钓上就冰镇。
+regulations:
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 14 英寸（约 36 cm）全长。
+    bag_limit: 每人每日 15 条。
+    other:
+      - 盛夏（7–9 月）水温高时在近岸和湾口出现，多用小亮片拖钓。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放；7–9 月进湾，中湾以南最多。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥14 英寸（约 36 cm）。
+    bag_limit: 每人每日 15 条。
+    other:
+      - 在切萨皮克湾必须带头带鳍上岸（不能在船上切头去鳍）。
+      - 出租船在联邦水域作业要有 NOAA 东南区的 Coastal Migratory Pelagic charter/headboat 许可，由船方负责。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 州水域 ≥14 英寸（约 36 cm）全长；联邦水域 ≥12 英寸叉长。
+    bag_limit: 每人每日 15 条。
+    other:
+      - 夏季（7–9 月）鱼群进湾口和 Virginia Beach 近岸，船上拖小亮片或在码头末端抛投。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Spanish Mackerel）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-540 Pertaining to Spanish and King Mackerel
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter540/
+      - title: SAFMC Spanish Mackerel（联邦休闲规定）
+        url: https://safmc.net/species/mackerel-spanish/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥12 英寸叉长（约 30 cm，吻端量到尾叉中点）。
+    bag_limit: 每人每日 15 条。
+    other:
+      - 联邦水域（SAFMC）同为 12 英寸叉长、每日 15 条；同一航次不能既留联邦限额又留州限额。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: SAFMC：Spanish Mackerel（联邦休闲规定）
+        url: https://safmc.net/species/mackerel-spanish/
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 叉长 12 英寸（约 30 cm）。
+    bag_limit: 每人每日 15 条。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+      - title: SAFMC：西班牙鲅联邦规定
+        url: https://safmc.net/species/mackerel-spanish/
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费 SIP；2027-01-01 起在佐治亚上岸这种鱼（不论在哪里钓的）还要礁鱼和洄游鱼附加证（Reef and Migratory Fish Endorsement，居民 $10、非居民 $20）。
+    min_size: 叉长 12 英寸（约 30 cm）。
+    bag_limit: 每人每日 15 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+      - title: SAFMC：西班牙鲅联邦规定
+        url: https://safmc.net/species/mackerel-spanish/
+      - title: 佐治亚 CRD 公告：礁鱼和洄游鱼附加证 2027-01-01 生效
+        url: https://coastalgadnr.org/georgia-board-natural-resources-approves-reef-and-migratory-fish-endorsement-rules
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋州水域规定相同。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 叉长 12 英寸。
+    bag_limit: 每人每日 15 条。
+    methods: 海滩拖网（beach / haul seine）、手抛网、钓竿/手线、鱼枪。
+    sources:
+      - title: FWC Spanish Mackerel
+        url: https://myfwc.com/fishing/saltwater/recreational/spanish-mackerel/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/414572804/medium.jpg
+  credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/414572804

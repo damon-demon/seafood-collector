@@ -1,0 +1,65 @@
+state: de
+region: ocean-inland-bays
+zone: atlantic-inland-bays
+name_zh: Delaware Seashore 州立公园 3R's 冲浪钓沙滩
+name_en: 3R's Beach, Delaware Seashore State Park
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 38.6640
+  lng: -75.0667
+summary: Dewey Beach 和 Indian River Inlet 之间的长沙洲海滩，3R's 是 Delaware Seashore 州立公园最热门的开车上沙滩冲浪钓点。春秋条纹鲈和蓝鱼，夏季 kingfish、spot、croaker，偶有黑鼓和红鼓。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 4–5 月和 10–12 月；只留 28–31 英寸、每日 1 条；天然饵用圆钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋；岸钓每日 5 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: 6–9 月浪槽里；特拉华不限尺寸和数量。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋；≥8 英寸、50 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6/1–12/31 ≥17.5 英寸、4 条。
+  - id: black-drum
+    activities:
+      - shore
+    note: 5–6 月；≥16 英寸、3 条。
+  - id: red-drum
+    activities:
+      - shore
+    note: 偶见，多在夏末秋初；只留 20–27 英寸、5 条。
+best_time: 春秋最好；夏季清晨和傍晚（白天游泳区不能钓）。
+access: DE-1 上 Dewey Beach 和 Indian River Inlet 之间的 3R's Road 路口，有停车场和沙滩通道（州立公园 3/1–11/30 收入园费）。开车上沙滩要 Surf Fishing Vehicle Permit（2027 年一年期居民 $90、非居民 $180），2026 年 Memorial Day 到 Labor Day 周末和假日 8:00–16:00 要提前预约。
+mpa:
+  status: none
+  note: 不在海洋保护区内；海滩有海鸟筑巢区时会围起来。
+hazards:
+  - 离岸流强，不要下水；风暴后海滩会被冲窄，开车注意潮位。
+tips:
+  - 持车证的司机本人免钓鱼执照，同车其他人仍要执照和 FIN。
+sources:
+  - title: DNREC 新闻：2026 年 5 个热门冲浪钓车道周末和假日需预约（含 3R's）
+    url: https://news.delaware.gov/2026/05/13/required-reservations-for-five-most-popular-drive-on-surf-fishing-beaches-begin-may-23/
+  - title: DNREC 新闻：2027 年州立公园年票和冲浪钓许可发售（2026-11-24）
+    url: https://news.delaware.gov/2026/11/24/delaware-state-parks-launches-2027-sale-of-annual-and-surf-fishing-passes/
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（Surf Fishing）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8558690", name: Indian River Inlet (Coast Guard Station), distance_km: 6 }

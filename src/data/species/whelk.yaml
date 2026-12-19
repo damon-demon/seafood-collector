@@ -14,14 +14,9 @@ identification: |
   闪电峨螺（lightning whelk，Sinistrofulgur sinistrum，旧称 Busycon sinistrum / contrarium）：左旋（开口在左边），壳上有闪电状的褐紫色纵纹；佛罗里达和墨西哥湾为主，往北到北卡。
   卵是一长串扁圆的卵囊（像一串纸钱或项链，"mermaid's necklace"），常被冲上海滩。
 lookalikes:
-  - name: 皇后凤凰螺（Queen Conch）
-    scientific: Aliger gigas
+  - name: 女王凤螺（Queen Conch）
     note: 加勒比海和佛罗里达礁岛的大型凤凰螺，壳口外唇向外大大翻开、内面粉红色，和峨螺的梨形壳完全不同。佛罗里达州水域和联邦水域都禁止采集活螺，不要和"conch"这个俗名搞混。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/428264530/medium.jpg
-      credit: (c) H. Zell, some rights reserved (CC BY-SA)
-      license: CC-BY-SA
-      source_url: https://www.inaturalist.org/photos/428264530
+    species: queen-conch
   - name: 北方玉螺（Atlantic Moon Snail / Shark Eye）
     scientific: Neverita duplicata
     note: 圆球形、光滑，没有长水管沟，脐孔处有一块深色胼胝；同样在沙滩上找蛤蜊吃，常一起出现。
@@ -46,6 +41,8 @@ distribution:
   ri: [ upper-bay, lower-bay, south-shore, block-island ]
   ct: [ west, central, east ]
   ny: [ south-shore, north-shore, east-end ]
+  de: [ lower-bay, ocean-inland-bays ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
 how_to:
   methods: |
     徒手捡：退大潮时在海湾的沙泥滩、潮沟边找半埋在沙里的螺（沙面上一道拖痕的尽头常有一只），或者在浅水里涉水、浮潜捡。
@@ -127,6 +124,33 @@ regulations:
     sources:
       - title: DEC 休闲海钓法规（2026-05-12 更新）
         url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+    verified: 2026-12-19
+  de:
+    status: restricted
+    status_note: 特拉华休闲抓海螺（conch，即 knobbed whelk 和 channeled whelk）只能用海螺笼，徒手、潜水捡或其他方法都不合法。
+    license: 要特拉华钓鱼执照（16 岁以下、65 岁以上居民免）。
+    min_size: knobbed whelk 壳长（沿螺轴）≥5 英寸或螺环直径 ≥3 英寸；channeled whelk 壳长 ≥6 英寸或螺环直径 ≥3⅛ 英寸。
+    bag_limit: 官方表列每日 5 蒲式耳（两种分别列）。
+    methods: 只能用海螺笼（conch pot），每人最多 2 个，只能本人放、本人收；笼顶或 parlor 部分至少要有一个 5×10 英寸的逃生口；浮标全白并写上全名和永久通讯地址；至少每 72 小时收一次。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：蓝蟹、蛤、海螺和牡蛎（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/blue-crabs-clams-conchs-oysters
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 北卡官方把 conch 和 whelk 合并管理。
+    license: 手采不需要执照。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 10 个，每船每日不超过 20 个。
+    other:
+      - 捡活螺前也要看贝类水质关闭区（本站理解，海螺同属贝类卫生管理）；空壳不受限制。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表（Conchs and Whelks）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NC 渔业规则 15A NCAC 03K .0105（休闲贝类限额）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/marine-fisheries-commission-rules
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/126787091/medium.jpg

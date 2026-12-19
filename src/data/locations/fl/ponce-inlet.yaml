@@ -1,0 +1,154 @@
+state: fl
+region: northeast-atlantic
+zone: northeast
+name_zh: Ponce Inlet（灯塔角公园北堤与渔港）
+name_en: Ponce de Leon Inlet (Lighthouse Point Park & Ponce Inlet harbor)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 29.07946
+  lng: -80.92256
+summary: Daytona Beach 以南的 Ponce de Leon 河口。北岸的县立 Lighthouse Point Park 有一条 800 英尺长的 jetty 步道，可以岸钓羊头鲷、红鼓、黑鼓、比目鱼，海滩冲浪区钓鲳鲹和 whiting；Ponce Inlet 镇 Front St 一带是渔港，派对船出海底钓红鲷、黑鲈、灰鳞鲀和琥珀鱼。
+species:
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春贴着 jetty 石头用活虾、招潮蟹。≥12 英寸 TL、每人 8 条。
+  - id: red-drum
+    activities:
+      - shore
+      - boat
+    note: Ponce Inlet 在 New Smyrna 的 Lytle Ave 以北，属东北区：18–27 英寸、每人 1 条（每船 4 条），只能钩钓或手抛网，禁止鱼枪。出租船上船长、船员不能留。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬春。14–24 英寸、每人 5 条，可含 1 条超过 24 英寸。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: jetty 内侧沙底和河口。≥14 英寸 TL、每人 5 条；每年 10/15–11/30 禁留。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 河口内侧草滩。东北区 15–19 英寸、每人 3 条，不能留超过 19 英寸的（往南过了 New Smyrna 就是印第安河区，规定更严）。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 春秋在海滩冲浪区用 sand flea。≥11 英寸 FL、每人 6 条；只能钩钓、手抛网或拉网。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，海滩全年有。每人每日 2 条或 100 磅（取较多者）。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 大西洋一侧每人每日 50 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋过境。≥12 英寸 FL、每人 3 条。
+  - id: snook
+    activities:
+      - shore
+    note: 河口 jetty 夜里有。东北区 12/15–1/31 和 6/1–8/31 禁留，其余时间 28–32 英寸、每人 1 条，要 snook permit；只能钩钓。
+  - id: red-snapper
+    activities:
+      - boat
+    note: 大西洋红鲷 2026 年在 FWC 的联邦试验许可（EFP）下开了 10/9–22 和 12/1–31（州和联邦水域）：对所有人开放，每人 1 条、不限尺寸，但 16 岁以上的钓客每次出海前都要在 FWC 网上申报行程（付费出租船的乘客不用申报）；私人船还要执照和 SRFS 登记。坐 Sea Spirit 这类已登记的出租船最省事；2027 年的安排待公布。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 近岸礁石常见。大西洋 ≥13 英寸 TL、每人 7 条。
+  - id: gray-triggerfish
+    activities:
+      - boat
+    note: 大西洋 ≥12 英寸 FL、每人 10 条，全年开放。
+  - id: greater-amberjack
+    activities:
+      - boat
+    note: 大西洋 ≥28 英寸 FL、每人 1 条，每年 4 月禁留。
+  - id: red-grouper
+    activities:
+      - boat
+    note: 大西洋 ≥20 英寸 TL，计入每人 3 条石斑合计；每年 1/1–4/30 禁留，5/1–12/31 开放。
+  - id: gag-grouper
+    activities:
+      - boat
+    note: 大西洋 gag 只在 5/1–8/1 开放，≥24 英寸 TL，gag 和黑石斑合计每人 1 条、每船 2 条；其余时间钓到要用 descending device 放回。
+  - id: king-mackerel
+    activities:
+      - boat
+    note: 春秋近岸多。大西洋 ≥24 英寸 FL、每人 2 条。
+  - id: cobia
+    activities:
+      - boat
+    note: 春季北上洄游。≥36 英寸 FL、每人 1 条（每船 2 条）。
+best_time: 冬春（12–4 月）jetty 羊头鲷、黑鼓最好；秋季鲻鱼洄游时红鼓、bluefish、比目鱼多；派对船全年出海看天气，12 月有红鲷特别季。
+access: Lighthouse Point Park（5000 S. Atlantic Ave, Ponce Inlet）在河口北岸、Ponce 灯塔旁，县立公园，全年开放，开放时间随季节变：12/1–2/9 为 6:00–18:00，夏令时期间最晚到 21:00；按车收费，海滩停车证不能用于 inlet 公园。公园有高架木栈道、观景塔和 800 英尺的 jetty 步道；宠物只能在河口内侧沙滩，不能上大西洋海滩。派对船在镇上 Front St 的 Halifax 河边码头上船。
+mpa:
+  status: none
+  note: 不在海洋保护区。公园土地属佛州环保部（DEP），由 Volusia 县管理。
+hazards:
+  - Ponce Inlet 口门浪大、沙洲多，退潮遇东风时尤其危险；小船出入前看海况和小船警报。
+  - jetty 石头湿滑，起浪时浪会打上步道。
+  - 河口流急，不要在 jetty 附近下水游泳。
+tips:
+  - 16 岁以上要佛州海钓执照；坐派对船不用另办（船家执照已含）。
+  - 自己开船钓石斑、红鲷、琥珀鱼、灰鳞鲀等礁鱼要在 FWC 免费登记 State Reef Fish Angler；大西洋船上必须带 descending device 或泄气针，并用非不锈钢钩（北纬 28° 以北用不偏位的圆形钩钓天然饵）。
+  - 大西洋笛鲷（灰笛鲷、红鲷、黄尾等）合计每人每日 10 条，石斑另计每人合计 3 条。
+operators:
+  - name: Sea Spirit Fishing
+    url: https://seaspiritfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/seaspiritfishing/?full-items=yes&flow=1423520
+    phone: 386-763-4388
+    landing: 4884 Front St, Ponce Inlet（Halifax 河边，Down the Hatch 餐厅旁）
+    boats:
+      - Sea Spirit
+    trips:
+      - type: half-day
+        name: Deep Sea Fishing（Half Day）
+        depart: "07:00"
+        duration: 约 5 小时（7:00–12:00）
+        targets:
+          - red-snapper
+          - black-sea-bass
+          - gray-triggerfish
+          - greater-amberjack
+        season: 全年看天气；2026 年 12 月有红鲷特别季
+        note: 底钓为主。12/1–31 红鲷季由船家负责登记和上报，付费乘客不用自己网上申报。竿、饵、钓组和执照都含在内。
+      - type: full-day
+        name: Deep Sea Fishing（Full Day）
+        depart: "07:00"
+        duration: 约 9 小时（7:00–16:00）
+        targets:
+          - red-snapper
+          - greater-amberjack
+          - red-grouper
+          - gray-triggerfish
+          - black-sea-bass
+        season: 全年看天气
+        note: 跑更远的礁石。船家列出的渔获还有梭鱼（barracuda）、军曹鱼、鬼头刀、鲭鱼、鲨鱼、比目鱼等。红石斑 1/1–4/30 禁留，gag 只在 5/1–8/1 开放。
+    note: 不写价格。美国海岸警卫队检验认证的船，家族经营。FareHarbor 上 2026-12-22 起可订，红鲷季名额有限。
+sources:
+  - title: Volusia County - James Milton Hunt Lighthouse Point Park
+    url: https://www.volusia.org/services/public-works/coastal-division/coastal-parks/james-milton-hunt-lighthouse-point-park.stml
+  - title: Sea Spirit Fishing 首页（航次、地址、电话）
+    url: https://seaspiritfishing.com/
+  - title: Sea Spirit Fishing - Deep Sea Fishing / 12 月红鲷特别季
+    url: https://seaspiritfishing.com/october-red-snapper-special-season/
+  - title: FWC Snappers（含大西洋红鲷 2026 年 12 月季）
+    url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+  - title: FWC Groupers
+    url: https://myfwc.com/fishing/saltwater/recreational/groupers/
+  - title: FWC Red Drum（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+  - title: FWC Spotted Seatrout（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Snook
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC State Reef Fish Survey
+    url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+verified: 2026-12-19
+tide_station: { id: "8721138", name: "Ponce Inlet, Halifax River", distance_km: 1.4 }

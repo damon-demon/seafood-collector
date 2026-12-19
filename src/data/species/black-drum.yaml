@@ -1,0 +1,137 @@
+name_zh: 黑鼓
+name_en: Black Drum
+scientific: Pogonias cromis
+aliases: [ 黑石首鱼, 黑鼓鱼, black drum, drum, drumfish, puppy drum（小鱼）, big ugly（大鱼） ]
+category: fish
+fish_group: drum
+edibility: 4
+edibility_note: 10 磅以下的小黑鼓（puppy drum）肉白、紧实、清甜，很好吃；30 磅以上的大鱼肉粗，尾部常有寄生虫，一般放生。
+activities: [ shore, boat ]
+summary: 石首鱼科里个头最大的鱼之一，下巴一圈胡须、背部高高拱起，用蛤、蟹当饵底钓；春季在海湾口成群产卵时能钓到几十磅的大鱼，小鱼则是很好的食用鱼。
+identification: |
+  身体短而高，背部明显拱起，侧扁；嘴在头部下方，下巴有 10 多对短小的须（chin barbels），这是和红鼓最大的区别。喉部有一对巨大的铺路石状咽齿，可以压碎蛤、牡蛎和螃蟹壳。
+  体色银灰、青铜到近黑，大鱼偏暗；幼鱼（约 1 英尺以下）身上有 4–5 条明显的黑色竖带，长大后消失。鳞片大而硬。会用鳔发出"咕咕"的敲鼓声，名字由此而来。
+  常见 5–30 磅，大的超过 80 磅、4 英尺以上，寿命可达 60 年。
+lookalikes:
+  - name: 红鼓（Red Drum）
+    species: red-drum
+    note: 同科近亲，常在同一片水域；红鼓体色铜红、尾柄有黑色圆斑、下巴没有须，身体也比黑鼓修长。
+  - name: 羊头鲷（Sheepshead）
+    species: sheepshead
+    note: 小黑鼓和羊头鲷都有黑色竖带、都在桥墩礁石边吃贝类，很容易搞混；羊头鲷没有下巴须，嘴里是像人一样的门牙，背鳍棘又硬又尖。
+  - name: 大西洋黄鱼（Atlantic Croaker）
+    species: atlantic-croaker
+    note: 也有下巴小须，但个头小得多（一般 1 磅左右），体侧有斜向的褐色斑点细纹，背部不拱。
+habitat: |
+  大西洋西部从新英格兰南部（偶见）到阿根廷，包括整个墨西哥湾；在美国以中大西洋到得州最多。生活在河口、海湾、潮汐溪流、牡蛎礁、桥墩码头周围、入海口和冲浪带，耐低盐，幼鱼常在泥底浅湾里长大。
+  成鱼春季（中大西洋约 4–6 月）在大海湾口和入海口外的浅滩集结产卵，例如特拉华湾、切萨皮克湾口的东岸浅滩；墨西哥湾北部则在冬末早春（约 2–4 月）在海峡口（pass）和近岸产卵。主食蛤、牡蛎、贻贝、螃蟹和虾。
+distribution:
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+  ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
+how_to:
+  methods: |
+    底钓：用新鲜的大西洋浪蛤（surf clam）、硬壳蛤肉、蓝蟹块（去壳切半）、peeler 蟹或虾，fish-finder 滑动铅钓组贴底放，鱼咬饵很慢很稳，等竿子明显压下再收线。
+    码头和桥墩：在桥墩、码头桩边用蟹块、虾钓小黑鼓。
+    墨西哥湾浅滩：风平浪静时可以看到在浅水"翻尾"觅食的黑鼓，用虾或软饵抛投。
+  gear: 钓小鱼用 7 英尺中型竿、15–20 磅线；春季钓大鱼用 7–8 英尺重型竿或冲浪竿，30–50 磅线，5/0–8/0 圆钩，3–8 盎司铅坠（看水流）。
+  best_time: 中大西洋春季 4–6 月大鱼集结最好，秋季也有；墨西哥湾冬末早春产卵期和秋冬。涨退潮流动时比平潮好，夜钓也很好。
+  tips: 大鱼要用圆钩、尽快放生，托住腹部不要只拎下巴；春季产卵大鱼对资源很重要。量尺寸看各州规定，有的州设上限（slot）。
+eating:
+  taste: 小鱼肉白、紧实、清甜，像黄花鱼但更厚实；大鱼肉粗、纤维感强。
+  prep: 鳞片大而硬，通常不刮鳞，直接连皮切片后去皮；切掉暗红色血线。大鱼尾部肉里常见白色细长的"spaghetti worm"（绦虫幼虫），对人无害、煮熟即可，但看着不舒服，挑掉或不吃那部分。
+  recipes: [ 红烧鼓鱼, 清蒸小黑鼓, 酸菜鱼, 椒盐鱼块, 卡津烤鱼（blackened drum） ]
+safety:
+  level: low
+  notes:
+    - 鳍棘和鳃盖边缘锋利，大鱼很重，抬鱼注意腰背。
+    - 大鱼常有寄生虫，煮熟食用无害；不要生吃。
+regulations:
+  de:
+    status: open
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 16 英寸（约 41 cm）全长。
+    bag_limit: 每人每日 3 条。
+    other:
+      - 5–6 月大群黑鼓进入特拉华湾，湾岸沙滩（Broadkill Beach、Slaughter Beach 一带）和湾里的浅滩是主要钓场，常用浪蛤（surf clam）肉作饵。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 全年开放；5 月下旬到 6 月初 Bay Bridge 一带有大鱼，春秋 Assateague 冲浪钓也有。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: ≥16 英寸（约 41 cm）。
+    bag_limit: 每人每日 1 条，每船最多 6 条。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+    verified: 2026-12-19
+  va:
+    status: open
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: ≥16 英寸（约 41 cm）全长。
+    bag_limit: 每人每日 1 条（船上合并持有时 = 船上合法钓鱼人数 × 1）。
+    other:
+      - 4–6 月东岸湾侧和湾口浅滩有大黑鼓群，大鱼肉粗、多寄生虫，多数人钓了放。
+      - 5/1–6/7 每天 7:00–20:30，湾口东南部（Cape Charles 防波堤—CBBT 第四岛—Fisherman Island 一带）禁止放刺网和 trotline，给钓黑鼓的人让出渔场。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Black Drum）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-320 Pertaining to the Taking of Black Drum
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter320/
+    verified: 2026-12-19
+  nc:
+    status: open
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 只能留 14–25 英寸全长（约 36–64 cm），另外每人每日可留 1 条超过 25 英寸的。
+    bag_limit: 每人每日 10 条。
+    other:
+      - 2027-01-01 起由新公告 FF-5-2027 延续同样的尺寸和限额。
+    sources:
+      - title: NCDMF 休闲尺寸和限额表
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+      - title: NCDMF 公告 FF-5-2027（黑鼓，2027-01-01 生效）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-5_2026_Black_Drum_Final.pdf?VersionId=ohBmPr53zB.zOhrddq7hWggS3hB4QKsv
+    verified: 2026-12-19
+  sc:
+    status: open
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 总长 14–27 英寸（slot，约 36–69 cm）。
+    bag_limit: 每人每日 5 条。
+    sources:
+      - title: 南卡 2026–27 鱼类尺寸和限额（SCDNR 官方合作 eRegulations）
+        url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+    verified: 2026-12-19
+  ga:
+    status: open
+    license: 16 岁及以上要佐治亚钓鱼执照和免费海水信息许可（SIP）。
+    min_size: 总长 14 英寸（约 36 cm）。
+    bag_limit: 每人每日 15 条。
+    sources:
+      - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+        url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放，墨西哥湾和大西洋州水域规定相同。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客、在持 Saltwater Pier License 的码头上钓等免）；岸上或涉水钓的居民可用免费的 Shoreline License。
+    min_size: 全长 14–24 英寸，另外可以留 1 条超过 24 英寸的。
+    bag_limit: 每人每日 5 条（可以包含 1 条超过 24 英寸的）。
+    methods: 钓竿/手线、手抛网、拖网（seine）、鱼枪或鱼叉（gig）；禁止多钩钓组配天然饵，禁止钩挂（snatching）。
+    sources:
+      - title: FWC Black Drum
+        url: https://myfwc.com/fishing/saltwater/recreational/black-drum/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/320937853/medium.jpeg
+  credit: (c) Emilio Concari, some rights reserved (CC BY-NC), uploaded by Emilio Concari
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/320937853

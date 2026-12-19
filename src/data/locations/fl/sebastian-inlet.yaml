@@ -1,0 +1,95 @@
+state: fl
+region: northeast-atlantic
+zone: indian-river-lagoon
+name_zh: Sebastian Inlet 州立公园南北堤
+name_en: Sebastian Inlet State Park North & South Jetties
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 27.86
+  lng: -80.44684
+summary: Brevard 和 Indian River 两县交界处、连通印第安河潟湖和大西洋的河口，两岸都是州立公园。北堤长约 1000 英尺，有混凝土堤面、栏杆和格栅；南堤约 575 英尺。东海岸最有名的 snook 岸钓点之一，也钓红鼓（本区只能钓放）、黑鼓、羊头鲷，冬季两侧海滩冲浪区钓鲳鲹。
+species:
+  - id: snook
+    activities:
+      - shore
+    note: 招牌鱼，堤头、桥下和潮水口用活 pinfish、pigfish、鲻鱼，涨潮和刚开始退潮最好。印第安河区 28–32 英寸、每人 1 条，12/15–1/31 和 6/1–8/31 禁留；要 snook permit，只能钩钓，禁止鱼枪和 snatch hooking。
+  - id: red-drum
+    activities:
+      - shore
+    note: 印第安河区红鼓只许钓放，一条都不能留。
+  - id: black-drum
+    activities:
+      - shore
+    note: 冬季潮池（tide pool）以西的石岸和红树林边用活虾。14–24 英寸、每人 5 条，可含 1 条超过 24 英寸。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 冬春堤边和 T-Dock 用活虾。≥12 英寸 TL、每人 8 条。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 冬季北侧海滩冲浪区是热点，sand flea 最好，也可用虾块、Fishbites。≥11 英寸 FL、每人 6 条；只能钩钓、手抛网或拉网。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，两侧冲浪区。每人每日 2 条或 100 磅（取较多者）。
+  - id: bluefish
+    activities:
+      - shore
+    note: 冬季堤上和冲浪区用亮片、jig。≥12 英寸 FL、每人 3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 印第安河区每年 11/1–12/31 禁留；开放时 15–19 英寸、每人 2 条，不能留超过 19 英寸的。
+  - id: mangrove-snapper
+    activities:
+      - shore
+    note: 河口内侧，夏季多，冬季多是小鱼。州水域 ≥10 英寸 TL、每人 5 条。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: 冬季河口沙底。≥14 英寸 TL、每人 5 条；每年 10/15–11/30 禁留。
+  - id: tarpon
+    activities:
+      - shore
+    note: 夏秋鲻鱼洄游时在河口出现。只许钓放，超过 40 英寸必须留在水里；FWC 不建议从码头、桥上钓大海鲢。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 春秋过境，用亮片。≥12 英寸 FL、每人 15 条。
+best_time: 秋季（9–11 月）鲻鱼洄游时 snook、红鼓、大海鲢最热闹（snook 9/1–12/14 可留）；冬季（12–3 月）海滩鲳鲹、黑鼓、羊头鲷和 bluefish；春季 2/1 snook 重开、西班牙鲭过境。涨潮和刚开始退潮时最好。
+access: 公园在 A1A 上、横跨 Sebastian Inlet 大桥两岸，北岸堤边有饵料店和洗鱼台。州立公园按车收费，开放时间以 Florida State Parks 官网为准（官网本次未能抓取）。重要：Sebastian Inlet District 公告北堤改造工程第 2、3 期预计 2027 年 1 月动工，届时北堤对公众封闭，预计 2028 年 7 月完工；施工期间去南堤、T-Dock 和两侧海滩。T-Dock 修复中，目前只开放到末段之前。
+mpa:
+  status: nearby
+  note: 不是海洋保护区。河口两侧是 Archie Carr 国家野生动物保护区（海龟筑巢），河口以南有近岸硬底礁、西侧浅滩有海草床，都受监测保护。州立公园水域禁止用鱼枪（只能把卸下、收好的鱼枪带过）。
+  url: https://www.sitd.us/frequently-asked-questions
+hazards:
+  - 河口流速极快，潮水口浪大，不要在堤边下水；小船出入 Sebastian Inlet 要看海况。
+  - 堤上湿滑，人多时注意抛竿和别人的线。
+  - 夏季海滩是海龟筑巢区，夜里不要用强光照沙滩。
+tips:
+  - 16 岁以上要佛州海钓执照；留 snook 还要 snook permit（岸钓也要）。
+  - T-Dock 现已贴出告示禁止撒网（cast net），是佛州公园管理局和 DEP 的规定。
+  - 16 岁以上在岸边、堤上钓鲨鱼要先拿 FWC 免费的岸钓鲨鱼许可。
+  - Sebastian Inlet District 每周一在官网发布钓况（由当地老钓手写），出发前可以看一下。
+sources:
+  - title: Sebastian Inlet District - 常见问题（南北堤长度、州立公园管理）
+    url: https://www.sitd.us/frequently-asked-questions
+  - title: Sebastian Inlet District - North Jetty Improvement Project Phases 2 and 3（北堤 2027-01 起封闭）
+    url: https://www.sitd.us/north-jetty-improvement-project-phases-2-and-3
+  - title: Sebastian Inlet District - 每周钓况（2026-12-14：T-Dock 禁撒网、潮水与鱼种）
+    url: https://www.sitd.us/a-decent-mix-of-species-being-caught-but-be-prepared-for-rough-weather-early-in-the-week
+  - title: FWC Snook（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC Red Drum（印第安河区只许钓放）
+    url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+  - title: FWC Spotted Seatrout（分区规定）
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Tarpon
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Spearing（禁止鱼枪的区域）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+verified: 2026-12-19
+tide_station: { id: "8722004", name: Sebastian Inlet bridge, distance_km: 0.1 }

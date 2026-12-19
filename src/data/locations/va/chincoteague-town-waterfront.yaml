@@ -1,0 +1,66 @@
+state: va
+region: eastern-shore-seaside
+zone: coastal
+name_zh: Chincoteague 镇免执照钓鱼码头（Robert Reed 公园、Veterans Memorial 公园）
+name_en: Chincoteague Town Piers (Robert N. Reed Downtown Waterfront Park & Veterans Memorial Park)
+kind: pier
+activities:
+  - shore
+  - boat
+coords:
+  lat: 37.9318
+  lng: -75.3812
+summary: Chincoteague 镇替游客买了"统一钓鱼执照"（blanket license），在市中心的 Robert N. Reed Sr. 滨水公园钓鱼码头、Town Dock、Curtis Merritt 港和 Veterans Memorial 公园的钓鱼/捕蟹码头钓鱼都不需要个人执照（但要做 FIP 登记）。夏季在码头上用鸡脖子捕蓝蟹、钓比目鱼和斑点鱼，是带孩子最省事的地方；岛南端 Curtis Merritt 港有公共下水坡道。
+species:
+  - id: blue-crab
+    activities:
+      - shore
+      - boat
+    note: 6–9 月最好；手线、抄网、可折叠蟹笼不要执照，每人每日 1 蒲式耳。硬壳公蟹 ≥5 英寸，peeler 东岸海侧全年 ≥3¼ 英寸。
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 4–6 月 Chincoteague 后湾是早季比目鱼好地方；1–5 月 ≥16 英寸、6–12 月 ≥17.5 英寸，每日 4 条。
+  - id: spot
+    activities:
+      - shore
+      - boat
+    note: 夏秋；每日 50 条、不限尺寸。
+  - id: atlantic-croaker
+    activities:
+      - shore
+      - boat
+    note: 夏季；每日 50 条、不限尺寸。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏秋小蓝鱼；不限尺寸、每日 5 条。
+  - id: striped-bass
+    activities:
+      - boat
+    note: 沿海区 1/1–3/31、5/16–12/31，只留 28–31 英寸、每日 1 条。
+best_time: 捕蟹 6–9 月；比目鱼 4–6 月和 9–10 月。秋季有 Chincoteague 牡蛎节（日期看商会活动页）。
+access: Robert N. Reed Sr. 滨水公园在市中心 Main Street；Town Dock 在 Main Street 消防站对面、American Legion 后面；Veterans Memorial 公园在 Eastside Road（有钓鱼/捕蟹码头、下水坡道、厕所）；Curtis Merritt 港在岛南端 Main Street 尽头。用镇上的下水坡道要买年度坡道许可（4/15 起算一年），在镇政府或警察局买，要有拖车登记。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Chincoteague 周围有大量私人和商业蛤床、牡蛎养殖租地，镇码头一带不要采贝；挖蛤去保护区的 Toms Cove。
+hazards:
+  - 码头边水流随潮变化快，孩子在码头上捕蟹要看好。
+  - 夏季蚊子、绿头蝇多。
+tips:
+  - 镇统一执照只覆盖这四处（Robert Reed 公园码头、Town Dock、Curtis Merritt 港、Veterans Memorial 公园）；私人码头、船上、Assateague 冲浪钓都要自己的执照。
+  - 16 岁以上没有个人执照的人钓鱼前要先在 VMRC 网站做免费 FIP 登记。
+  - 想出海可以通过 Chincoteague 商会的 Fishing Charters 名录找当地船长。
+sources:
+  - title: Chincoteague Chamber：Fishing & Hunting（镇统一钓鱼执照覆盖地点、FIP）
+    url: https://www.chincoteaguechamber.com/Fishing-Hunting
+  - title: Town of Chincoteague：Recreation（Veterans Memorial 公园钓鱼码头、下水坡道许可、Robert Reed 公园）
+    url: https://chincoteague-va.gov/recreation/
+  - title: VMRC 休闲捕蟹规定
+    url: https://mrc.virginia.gov/regulations/VA-recreational-crabbing-rules.shtm
+  - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026）
+    url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+verified: 2026-12-19
+tide_station: { id: "8630249", name: "Chincoteague Island, USCG Station", distance_km: 0.2 }

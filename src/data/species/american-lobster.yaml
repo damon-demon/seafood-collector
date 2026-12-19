@@ -34,6 +34,8 @@ distribution:
   ct: [ west, central, east ]
   ny: [ south-shore, north-shore, east-end ]
   nj: [ north, central, south ]
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ coastal ]
 how_to:
   methods: 休闲捕龙虾主要两种方式：一是用龙虾笼（trap/pot）从船上下笼、隔一两天收笼，笼里挂鱼头、鲱鱼等饵；二是潜水徒手抓（只在允许潜水捕龙虾的州，缅因和新罕布什尔都不允许）。各州都要求笼上有逃逸口（escape vent）和会腐烂断开的"幽灵板"（ghost panel），浮标绳要符合联邦保护露脊鲸的规定。捕到后马上用量规量头胸甲长，不合尺寸的、抱卵的、尾扇有 V 形缺口的母虾当场放回。
   gear: 合规龙虾笼（带逃逸口、可降解板）、按州登记颜色涂装的浮标、合规浮标绳、头胸甲量规（double gauge）、橡皮筋（绑螯）、厚手套、装虾的箱子和湿海藻；潜水需干衣、手套、捕捞袋和量规。
@@ -246,6 +248,40 @@ regulations:
         url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
       - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
         url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  de:
+    status: open
+    license: 要特拉华钓鱼执照（16 岁以下、65 岁以上居民免）。
+    min_size: 头胸甲长 3⅜–5¼ 英寸（约 8.6–13.3 cm，slot）。
+    bag_limit: 每人每日 2 只。
+    other:
+      - V 形缺刻（V-notched）的母龙虾禁止留。
+      - 特拉华的龙虾主要在外海沉船和人工鱼礁上，数量不多。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 4/1–1/31 开放（跨年），2/1–3/31 不能抓。马里兰龙虾不多，主要在 Ocean City 外海的沉船和人工鱼礁。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 头胸甲长 3⅜–5¼ 英寸（约 86–133 mm），只留这个范围内的。
+    bag_limit: 法规表写"不用龙虾笼时每人每 24 小时 100 只，5 天以上的航次 500 只"（原文照录）。
+    seasons:
+      - zones:
+          - atlantic-coastal
+        open:
+          - from: 04-01
+            to: 01-31
+    methods: 只能手抓或用其他合法工具；禁止用鱼枪、gig 或弓箭。
+    other:
+      - 必须整只上岸，不能在船上去头或只留尾。
+      - 抱卵的母龙虾不能留。
+    sources:
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰潮汐水域钓具规定（鱼枪不能打龙虾）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/75691769/medium.jpg

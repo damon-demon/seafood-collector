@@ -1,0 +1,85 @@
+state: fl
+region: southwest-gulf
+zone: charlotte-harbor
+name_zh: Boca Grande 海峡与 Gasparilla 岛
+name_en: Boca Grande Pass & Gasparilla Island State Park
+kind: beach
+activities:
+  - shore
+  - boat
+coords:
+  lat: 26.71733
+  lng: -82.26086
+summary: Gasparilla 岛南端、Charlotte Harbor 的出海口，号称"世界大海鲢之都"：每年 4–7 月成群大海鲢聚在 Boca Grande Pass 深水里，船多到排队。海鲢只能钓了放，FWC 对海峡内的钓组、线数有专门规定。岛南端 Gasparilla Island State Park 有灯塔和海滩，可以冲浪钓鲳鲹、whiting，海峡边钓羊头鲷、灰笛鲷。
+species:
+  - id: tarpon
+    activities:
+      - boat
+    note: 4–7 月海峡里最多，多由向导船带。只能钓了放，超过 40 英寸必须留在水里；破纪录才可买标签（每人每年 1 个）留 1 条。海峡内的钓组、线数限制见下方提示。
+  - id: snook
+    activities:
+      - shore
+      - boat
+    note: 夏季常在海滩浪区。夏洛特港区只在 3/1–4/30、10/1–11/30 可留，28–33 英寸、每日 1 条，需 snook permit。
+  - id: red-drum
+    activities:
+      - boat
+      - shore
+    note: 港湾内海草滩、红树林边。夏洛特港区 18–27 英寸、每人 1 条，船上合计 2 条。
+  - id: spotted-seatrout
+    activities:
+      - boat
+    note: 港湾内海草滩。15–19 英寸、每人 3 条，船上只能有 1 条超过 19 英寸。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 海滩冲浪区，用沙蟹（sand flea）。≥11 英寸 FL、每人 6 条。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: 海滩冲浪钓常见（当地叫 whiting）。
+  - id: spanish-mackerel
+    activities:
+      - shore
+      - boat
+    note: 春秋。≥12 英寸 FL、每人 15 条。
+  - id: sheepshead
+    activities:
+      - shore
+      - boat
+    note: 冬春在海峡边、桥桩旁。≥12 英寸 TL、每人 8 条。
+  - id: mangrove-snapper
+    activities:
+      - boat
+    note: 海峡深水和礁石处。州水域 ≥10 英寸 TL、每人 5 条。
+best_time: 大海鲢 4–7 月（海峡内此时另有线数和断线钓具限制）；冲浪钓鲳鲹、whiting 冬春最好；snook 夏季在海滩。
+access: 从大陆走 Boca Grande Causeway 上 Gasparilla 岛，一直往南到岛尖的 Gasparilla Island State Park（灯塔）；公园开放时间和收费本次未能从州立公园官网核实。海峡内大海鲢一般要坐向导船或自己有船；岛上也可以从海滩岸钓。
+mpa:
+  status: partial
+  note: 不是禁渔区。岛南端是州立公园，公园水域禁止鱼叉捕鱼。Boca Grande Pass 全年有 FWC 专门渔具规定（见提示）。岛的南部属于 Lee 县：除牡蛎、硬壳蛤、sunray venus 蛤、coquina 外，不能捡、不能持有里面有活体的贝壳。
+  url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+hazards:
+  - 海峡水深流急、船很多，4–7 月更拥挤；小船进出要看潮流和海况。
+  - 搏鱼时鲨鱼常来咬大海鲢。FWC 建议：看到鲨鱼就尽快把鱼拉到船边、在靠近钩子处剪线放走，并换个地方钓。
+tips:
+  - Boca Grande Pass 全年禁用"坠子挂在钩子下面"的钓组：竿子竖着提起时，如果铅坠低于钩、飞钓饵或假饵，就是违规；能顺着钩柄滑到钩底的 jig 也算。这种钓组在海峡里不能挂在线上，必须收起来。真饵不算坠子。
+  - 每年 4–6 月，海峡内每条船同时最多下 3 根线，而且任何人都不能用断线钓具（breakaway gear）。
+  - 拿不准钓组合不合规，可打 FWC 区域办公室 863-648-3200。
+  - 16 岁以上需佛州海钓执照；佛州居民从岸上钓可办免费 shoreline license（坐船去的岸边不算）。
+sources:
+  - title: FWC Tarpon 法规（含 Boca Grande Pass 渔具规定与边界）
+    url: https://myfwc.com/fishing/saltwater/recreational/tarpon/
+  - title: FWC Sea Shells 规定（Lee 县活体贝壳禁采）
+    url: https://myfwc.com/fishing/saltwater/recreational/sea-shells/
+  - title: FWC Snook 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/snook/
+  - title: FWC Red Drum 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/red-drum/
+  - title: FWC Spotted Seatrout 法规
+    url: https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/
+  - title: FWC Spearing 规定（州立公园水域禁用鱼叉）
+    url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+  - title: FWC 海钓执照
+    url: https://myfwc.com/license/recreational/saltwater-fishing/
+verified: 2026-12-19
+tide_station: { id: "8725577", name: "Port Boca Grande, Charlotte Harbor", distance_km: 0.4 }

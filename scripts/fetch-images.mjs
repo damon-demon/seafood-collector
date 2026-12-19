@@ -30,8 +30,16 @@ function searchName(scientific) {
 async function findPhoto(scientific) {
   const name = searchName(scientific);
   const q = await getJson(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&is_active=true&per_page=10`);
-  const taxon =
-    q.results.find((t) => t.name.toLowerCase() === name.toLowerCase()) ?? q.results[0];
+  const exact = (rs) => rs.find((t) => t.name.toLowerCase() === name.toLowerCase());
+  let taxon = exact(q.results);
+  if (!taxon) {
+    // taxa?q= 有时找不到精确学名（如 Sarda sarda 会先返回 Clupeiformes），再用 autocomplete 查一次
+    await sleep(1100);
+    taxon = exact((await getJson(`https://api.inaturalist.org/v1/taxa/autocomplete?q=${encodeURIComponent(name)}&per_page=10`)).results);
+  }
+  // 都没有精确匹配时，只接受同属的第一个结果，避免配上完全无关的图
+  const genus = name.split(/\s+/)[0].toLowerCase();
+  taxon ??= q.results.find((t) => t.name.toLowerCase().split(/\s+/)[0] === genus);
   if (!taxon) return null;
   await sleep(1100);
   const full = (await getJson(`https://api.inaturalist.org/v1/taxa/${taxon.id}`)).results[0];

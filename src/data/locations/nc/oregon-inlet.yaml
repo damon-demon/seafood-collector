@@ -1,0 +1,119 @@
+state: nc
+region: northern-obx
+zone: north-of-hatteras
+waters: [ internal ]
+name_zh: Oregon Inlet（Oregon Inlet Fishing Center、Bonner Bridge 码头与 Manteo 船队）
+name_en: Oregon Inlet – Oregon Inlet Fishing Center, Bonner Bridge Pier & Pirate's Cove (Manteo)
+kind: harbor
+activities: [ shore, boat ]
+coords: { lat: 35.7971, lng: -75.5479 }
+summary: 北外滩出海的大本营。Oregon Inlet Fishing Center 在 Marc Basnight 大桥北端，是国家公园的特许经营码头，号称东海岸最大的出租船队，湾内、近岸、湾流航次都有；大桥南侧保留的 1,000 英尺 Bonner Bridge 老桥改成了 24 小时免费钓鱼码头。往北约 15 分钟车程的 Manteo 还有 Pirate's Cove 船队。
+species:
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    waters: []
+    note: 湾流航次主打，3–11 月；≥27 英寸曲叉长、每人每日 3 条，私人船要 HMS 许可。
+  - id: atlantic-bluefin-tuna
+    activities: [ boat ]
+    waters: []
+    note: 11–3 月旺季；休闲只能留 27–73 英寸，trophy 级 2026 年已关闭。
+  - id: dorado
+    activities: [ boat ]
+    waters: []
+    note: 6–9 月最多；每人 10 条、每船 54 条。
+  - id: wahoo
+    activities: [ boat ]
+    waters: []
+    note: 6–9 月和秋季；每人每日 2 条。
+  - id: king-mackerel
+    activities: [ boat ]
+    waters: []
+    note: 近岸航次；≥24 英寸叉长、3 条。
+  - id: spanish-mackerel
+    activities: [ boat ]
+    waters: []
+    note: 5–9 月近岸航次拖小勺。
+  - id: cobia
+    activities: [ boat ]
+    waters: []
+    note: 5–6 月最多；5/1–12/31、≥36 英寸叉长、每人 1 条，另有每船限额。
+  - id: bluefish
+    activities: [ shore, boat ]
+    note: 大蓝鱼 10–12 月和 3–5 月；出租船上每人 7 条。
+  - id: red-drum
+    activities: [ shore, boat ]
+    note: 4–11 月，inlet 和 Bonner 码头；只留 18–27 英寸 1 条。
+  - id: spotted-seatrout
+    activities: [ shore, boat ]
+    note: 湾内航次和码头；14–20 英寸、另可留 1 条 26 英寸以上，每日 3 条。
+  - id: striped-bass
+    activities: [ boat ]
+    waters: []
+    note: 只有出到大西洋 0–3 海里才能留（28–31 英寸、1 条）；湾内（Roanoke 湾、Albemarle 湾）不准留。
+  - id: sheepshead
+    activities: [ shore ]
+    note: Bonner Bridge 码头桥桩边；≥14 英寸、5 条。
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: spot
+    activities: [ shore ]
+  - id: blue-crab
+    activities: [ shore ]
+    note: 湾边浅水用蟹网；≥5 英寸、每人 50 只；1 月禁止持有。
+best_time: 湾流航次春夏秋都有（黄鳍金枪鱼 3–11 月、鬼头刀和刺鲅 6–9 月）；冬季 11–3 月蓝鳍金枪鱼。岸钓和湾内 4–11 月最好。冬季风大，很多航次因天气取消。
+access: Oregon Inlet Fishing Center：8770 Oregon Inlet Rd, Nags Head，在 Whalebone Junction 以南约 8 英里的 NC 12 上、Marc Basnight 大桥北端。Bonner Bridge 码头在大桥南侧（Hatteras 岛一侧），有停车场和厕所，24 小时开放、免费，但钓鱼要自己的 CRFL。Pirate's Cove Marina：2000 Sailfish Dr, Manteo（Nags Head–Manteo 堤道旁）。
+mpa:
+  status: nearby
+  note: 位于 Cape Hatteras 国家海岸和 Pea Island 国家野生动物保护区旁边；钓鱼按北卡法规，国家公园内另有海滩驾驶和鸟类、海龟保护的季节性关闭。
+hazards:
+  - Oregon Inlet 水流急、浅滩多，是东海岸有名的危险入海口，风浪大时船家会取消航次。
+  - 湾流航次单程 1.5–2 小时以上，容易晕船，提前吃药。
+  - Bonner Bridge 码头禁止从码头跳水或爬到桥墩上，车辆（含高尔夫球车）不准上码头。
+tips:
+  - Bonner Bridge 码头每人最多 2 根竿，钓具和鱼竿不能无人看管；不要的鱼活着放回，钓到海龟用抄网捞上来并报告。
+  - 坐出租船一般不用自己办 CRFL（船家有 blanket 执照），订船时问清楚；私人船钓金枪鱼要联邦 HMS 许可。
+  - 想在附近挖贝先查 DMF 贝类关闭区地图；码头区（marina）一带一般是关闭区。
+operators:
+  - name: Oregon Inlet Fishing Center
+    url: https://www.oregon-inlet.com/
+    phone: (800) 272-5199
+    landing: 8770 Oregon Inlet Rd, Nags Head（Marc Basnight 大桥北端）
+    trips:
+      - type: half-day
+        name: Inshore（湾内、inlet）
+        targets: [ spotted-seatrout, red-drum, bluefish ]
+        season: 约 4–11 月
+        note: 适合家庭和新手，水面较平。
+      - type: half-day
+        name: Nearshore（近岸）
+        targets: [ spanish-mackerel, king-mackerel, cobia, bluefish ]
+        season: 春到秋
+      - type: full-day
+        name: Offshore（湾流）
+        targets: [ yellowfin-tuna, dorado, wahoo, atlantic-bluefin-tuna ]
+        season: 全年（蓝鳍金枪鱼 11–3 月，鬼头刀、刺鲅 6–9 月）
+        note: 另有拼船（make-up charter）可以单人加入。
+    note: 国家公园特许经营的码头，东海岸最大的出租船队之一；码头有渔具店、饵、冰和收费洗鱼服务。另有 Miss Oregon Inlet II 派对船（钓鱼和观海豚航次），时间看官网。不写价格。
+  - name: Pirate's Cove Marina（Manteo）
+    url: https://www.fishpiratescove.com/
+    phone: 252-473-3906
+    landing: 2000 Sailfish Dr, Manteo, NC 27954
+    trips:
+      - type: full-day
+        name: Offshore Charter（湾流）
+        targets: [ yellowfin-tuna, wahoo, dorado ]
+        note: 2026 年 10–11 月仍有金枪鱼、刺鲅渔获报告。
+    note: 出租船码头，冬季营业时间 8:00–17:00；有拼船（make-up charter）。不写价格。
+sources:
+  - title: Oregon Inlet Fishing Center（首页、钓鱼报告）
+    url: https://www.oregon-inlet.com/
+  - title: Oregon Inlet Fishing Center：Species Fished（各鱼种旺季）
+    url: https://www.oregon-inlet.com/species-fished/
+  - title: NPS：Bonner Bridge Pier
+    url: https://www.nps.gov/places/bonner-bridge-pier.htm
+  - title: NPS：Cape Hatteras 国家海岸钓鱼
+    url: https://www.nps.gov/caha/planyourvisit/fishing.htm
+  - title: Pirate's Cove Marina（钓鱼报告、营业时间）
+    url: https://www.fishpiratescove.com/
+verified: 2026-12-19
+tide_station: { id: "8652587", name: OREGON INLET MARINA, distance_km: 0.2 }

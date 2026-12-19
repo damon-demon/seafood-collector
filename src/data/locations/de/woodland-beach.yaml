@@ -1,0 +1,58 @@
+state: de
+region: upper-bay
+zone: delaware-river-bay
+name_zh: Woodland Beach 钓鱼码头（Kent 县特拉华湾）
+name_en: Woodland Beach Fishing Pier (Bayside), Kent County
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 39.3324
+  lng: -75.4717
+summary: Smyrna 以东、Woodland Beach 野生动物区边上的 DNREC 免费钓鱼码头，伸进上特拉华湾，夏秋钓 croaker、spot、犬牙石首鱼，春秋条纹鲈，也是捕蓝蟹的好地方；旁边 Duck Creek 一侧有下水坡道。
+species:
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 7–9 月；≥8 英寸、50 条。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 5–6 月和秋季；≥13 英寸、1 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 这里不属产卵场（在 C&D 运河口以南），但特拉华湾 7/1–8/31 只留 20–24 英寸，其余 28–31 英寸，每日 1 条；天然饵用圆钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋小蓝鱼；每日 5 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 6–10 月，手线、折叠蟹笼；硬壳 ≥5 英寸、每人每日 1 蒲式耳。
+best_time: 5–10 月；涨潮前后和傍晚。
+access: 从 Smyrna 走 DE-6（Woodland Beach Rd）往东到底，码头在海湾一侧（DNREC 潮汐钓鱼点 #9，Duck Creek 一侧 #10 是两车道坡道）。DNREC 的潮汐钓鱼点不需要 Conservation Access Pass。
+mpa:
+  status: none
+  note: 不在海洋保护区内。周围是 Woodland Beach 州野生动物区，野生动物区的堤坝、水闸和蓄水区内任何时候都禁止钓鱼、捕蟹。
+hazards:
+  - 夏季绿头蝇和蚊子多。
+  - 风暴潮时 DE-6 末段容易被淹。
+tips:
+  - 上特拉华湾的条纹鲈、白鲈、鲶鱼有 PCB 食用建议，条纹鲈成人每年最多 3 餐，育龄女性和儿童不要吃。
+sources:
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐钓鱼点（#9、#10 Woodland Beach）
+    url: https://www.eregulations.com/delaware/fishing/tidal-fishing-access-areas
+  - title: DNREC Conservation Access Pass（潮汐钓鱼点不需要）
+    url: https://dnrec.delaware.gov/fish-wildlife/conservation-access-pass/
+  - title: DNREC 2026 特拉华钓鱼指南：鱼类食用建议
+    url: https://www.eregulations.com/delaware/fishing/fish-consumption-advisories
+  - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额
+    url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+verified: 2026-12-19
+tide_station: { id: "8553501", name: "Woodland Beach, Del.", distance_km: 0.4 }

@@ -1,0 +1,49 @@
+state: nc
+region: crystal-coast
+zone: hatteras-to-bogue
+name_zh: Bogue Inlet Pier（Emerald Isle）
+name_en: Bogue Inlet Pier, Emerald Isle
+kind: pier
+activities: [ shore ]
+coords: { lat: 34.6594, lng: -77.0336 }
+summary: Emerald Isle 的家族经营钓鱼码头（1971 年起），sea mullet 的北卡州纪录（1971 年）就出自这里；夏季西班牙鲅、蓝鱼，秋季 spot、sea mullet、红鼓。2026 年季节已结束，2027-03-12 重新开放。
+species:
+  - id: southern-kingfish
+    activities: [ shore ]
+    note: sea mullet；码头保持着 3 磅 8 盎司的北卡州纪录。
+  - id: spot
+    activities: [ shore ]
+  - id: atlantic-croaker
+    activities: [ shore ]
+  - id: spanish-mackerel
+    activities: [ shore ]
+  - id: king-mackerel
+    activities: [ shore ]
+    note: 夏秋偶有；码头是否设 king 钓区、要不要另买票，问码头。
+  - id: bluefish
+    activities: [ shore ]
+  - id: red-drum
+    activities: [ shore ]
+    note: 只留 18–27 英寸 1 条。
+  - id: spotted-seatrout
+    activities: [ shore ]
+    note: 秋末到初春码头附近有。
+  - id: florida-pompano
+    activities: [ shore ]
+best_time: 码头 3 月中到秋季开放；4–5 月 sea mullet、蓝鱼，6–9 月西班牙鲅，9–11 月 spot 和红鼓。
+access: 100 Bogue Inlet Dr, Emerald Isle。2026 年季节已结束，2027 年 3 月 12 日重新开放；码头旁的 Surf's Up 餐厅冬季照常营业。夏季（4/15–9/1）海滩停车按小时收费。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夏季码头人多，抛竿注意身后的人。
+tips:
+  - 北卡海洋码头的执照都含 blanket 权利，买码头钓鱼票一般就不用自己办 CRFL。
+  - 码头关闭期间可以在附近海滩冲浪钓，但要自己的 CRFL。
+sources:
+  - title: Bogue Inlet Pier 官网（2027 年开放日期、州纪录）
+    url: https://www.bogueinletpier.com/
+  - title: NCDMF 休闲尺寸和限额表
+    url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+verified: 2026-12-19
+tide_station: { id: TEC2837, name: Bogue Inlet, distance_km: 6.2 }

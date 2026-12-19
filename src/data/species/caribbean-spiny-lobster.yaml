@@ -1,0 +1,121 @@
+name_zh: 加勒比龙虾
+name_en: Caribbean Spiny Lobster
+scientific: Panulirus argus
+aliases: [ 佛州龙虾, 加勒比刺龙虾, 刺龙虾, Florida lobster, spiny lobster, Caribbean spiny lobster, bug, crawfish, langosta ]
+category: shrimp-lobster
+edibility: 5
+edibility_note: 没有大钳子，肉几乎全在尾部，紧实、清甜，烤、蒸、黄油蒜蓉都好吃；是佛州礁岛群夏天最受欢迎的"自己抓的海鲜"。
+activities: [ dive, boat ]
+summary: 佛罗里达南部、礁岛群和加勒比最重要的龙虾，白天躲在礁石缝、岩脊下，夜里出来觅食；浮潜、水肺潜水用"挠杆"把它赶进网里，或夜里在浅滩用 bully net 捞。佛州每年 7 月底有两天"迷你季"，8 月 6 日开始正式季。
+identification: |
+  身体长圆筒形，没有大钳子；头胸甲上布满向前的尖刺，眼睛上方有两根粗大、向前弯的"角"；两根触角很长、带刺，基部粗。
+  整体黄褐到红褐色，夹杂深褐色和奶白色斑点；尾部（腹部）第二节两侧各有一对大的奶黄色圆斑，第四、五节也有较小的斑，这是辨认它的关键。尾扇宽大。
+  母龙虾第五对步足末端有一个小钳，抱卵时腹部下面挂着一大团橘红色的卵（"berried"）。
+  一般 1–3 磅，大的可以超过 10 磅。
+lookalikes:
+  - name: 斑点刺龙虾（Spotted Spiny Lobster）
+    scientific: Panulirus guttatus
+    note: 个头小（很少超过 1 磅），深褐紫色身体上布满白色小圆点；整天躲在礁石洞的深处，一般不出来。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/150845385/medium.jpg
+      credit: (c) terence zahner, some rights reserved (CC BY-NC), uploaded by terence zahner
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/150845385
+  - name: 西班牙蝉虾（Spanish Slipper Lobster）
+    scientific: Scyllarides aequinoctialis
+    note: 身体扁平、像一块板，没有长触角（触角变成扁平的"铲子"），颜色偏红褐带斑；也在礁石和岩脊下。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/18102907/medium.jpg
+      credit: (c) yannickvm, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/18102907
+  - name: 加州龙虾（California Spiny Lobster）
+    species: spiny-lobster
+    note: 同属近亲，生活在太平洋的南加州和墨西哥下加利福尼亚；颜色偏红褐，尾部没有那对奶黄色大圆斑。
+  - name: 夏威夷龙虾（Ula）
+    species: hawaiian-spiny-lobster
+    note: 同属近亲，生活在夏威夷；尾部有白色横纹或绿色调，没有加勒比龙虾尾部的大圆斑。
+habitat: |
+  大西洋西部的热带和亚热带：北卡（少）到巴西，包括百慕大、巴哈马、加勒比和墨西哥湾；美国以佛州南部和礁岛群最多，东南沿海（棕榈滩到迈阿密）的礁石上也很多，墨西哥湾东南部较少。
+  幼体在外海漂流几个月后，在佛罗里达湾等浅水的海草、海绵和硬底区定居；成体在礁石缝、岩脊下、珊瑚头、海堤和桥墩的乱石里，白天群居躲藏，夜里出来觅食。秋冬季成群向较深的外礁移动。
+distribution:
+  nc: [ crystal-coast, cape-fear, brunswick ]
+  fl: [ southeast-atlantic, keys, southwest-gulf ]
+how_to:
+  methods: |
+    潜水（浮潜或水肺）：找到岩脊或礁石缝里露出的触角，用挠杆（tickle stick）从龙虾后面轻轻拍它的尾部，把它赶出洞，再用网从后面兜住（龙虾受惊会往后弹）。
+    bully net：夜里在浅滩（水深几英尺）开船、用强光照水面，发现龙虾后用长柄的扁平网扣住。
+    抓到后马上在水里用量规量头胸甲，不够尺寸或抱卵的立刻放回。
+  gear: 面镜、呼吸管、脚蹼（水肺另备）、潜水旗、挠杆、网、手套、量规（gauge，佛州规定必须随身携带）、网兜；夜间 bully net 要强光灯和长柄网。
+  best_time: |
+    佛州：7 月底的迷你季（两天）和 8 月 6 日开始的正式季开头几周最多，之后数量下降；夏季水清、风浪小，最适合潜水。夜里龙虾出洞，bully net 效果最好。具体日期每年按法规公布，详见佛州规定。
+  tips: |
+    不要徒手往洞里掏，也不要碰珊瑚；用网接住时网口对准龙虾后方。迷你季礁石上人和船非常多，一定要挂潜水旗、浮出水面时抬头看船。
+    量尺寸要在水里做（佛州规定必须在水里量），不确定就放回。
+eating:
+  taste: 尾肉紧实、清甜，带一点海水的鲜味。
+  prep: 抓到后保持活的放在冰上（佛州规定上岸前必须保持整只，不能在船上先拧尾）；吃之前从头和尾的连接处拧下尾部，剪开尾壳背面，抽掉肠线。整只蒸或煮约 8–10 分钟，或尾部对半剖开烤。
+  recipes: [ 蒜蓉黄油烤龙虾尾, 芝士焗龙虾, 清蒸龙虾, 上汤龙虾, 龙虾沙拉, 龙虾意面 ]
+safety:
+  level: caution
+  notes:
+    - 头胸甲和触角上的刺很尖，抓龙虾要戴手套。
+    - 迷你季礁石上人和船都很多，潜水事故时有发生：一定挂潜水旗、结伴下水，不要超出自己的潜水能力，注意水流和深度。
+    - 死了的龙虾很快变质，要活着冰镇或尽快烹煮。
+regulations:
+  nc:
+    status: open
+    status_note: 北卡外海礁区和沉船上偶尔有，数量很少，主要是潜水员手抓。
+    license: 官方 FAQ 没有专门说明抓龙虾是否需要 CRFL（本站理解不需要）；同时用鱼枪打鱼就要 CRFL。
+    min_size: 头胸甲长 ≥3 英寸（约 7.6 cm，从两眼之间的角刺前缘量到头胸甲后缘）。
+    bag_limit: 每人每趟 2 只。
+    methods: 只能手抓或用手抄网；禁止用鱼钩（gaff）、鱼叉等穿刺工具，禁止用笼子、网具、毒药。
+    other:
+      - 抱卵的、卵被刷掉的龙虾不能留；不准在船上或上岸时只带分离的龙虾尾。
+    sources:
+      - title: NCDMF 公告 M-7-2022（刺龙虾）
+        url: https://files.nc.gov/deq/documents/2022-04/M-7-2022_SpinyLobster-FINAL.pdf?VersionId=fgUzY9rXEK4g8jWzeI0Xpsw3Ka1Vkws6
+      - title: NCDMF 休闲尺寸和限额表（注释 K、L）
+        url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
+    verified: 2026-12-19
+  fl:
+    status: restricted
+    status_note: 每年两段：7 月底两天的运动季（迷你季），和 8/6–3/31 的常规季。2026-12-19 当天在常规季内。很多保护区全年禁抓，Pennekamp 州立公园在运动季禁抓。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47），另加 Spiny Lobster Permit（$5/年）；65 岁以上居民等免执照的人不用买。
+    min_size: 头胸甲长必须大于 3 英寸，而且要在水里量；随时都必须带着并使用量规。
+    bag_limit: 常规季每人每日 6 只；运动季在 Monroe 县和 Biscayne 国家公园每人每日 6 只、其他地方 12 只。水上持有量等于每日限额。
+    seasons:
+      - open:
+          - from: 07-28
+            to: 07-29
+          - from: 08-06
+            to: 03-31
+        note: 运动季 2027 年是 7/28–7/29（每年 7 月最后一个连续的周三和周四，居民和非居民都可以），常规季每年 8/6–次年 3/31。运动季期间 Monroe 县禁止夜潜（夜间在水面或水下游泳都算）。
+      - waters:
+          - pennekamp
+        open:
+          - from: 08-06
+            to: 03-31
+        note: John Pennekamp 珊瑚礁州立公园在运动季禁抓龙虾；常规季按一般规定，但公园外侧礁石大多属于 FKNMS 的 Key Largo 管理区和保护区（SPA），SPA 内禁止采捕，下水前查分区图。
+    methods: 只能用手、抄网（landing / dip net）、直径不超过 3 英尺的 bully net、直径不超过 10 英尺的 hoop net。禁止任何会刺穿、压碎外壳或虾肉的工具（鱼枪、钩等），禁止用漂白水等化学品，禁止休闲用蟹笼/龙虾笼，禁止从未经许可的人工栖息物（casitas 等）上抓。
+    other:
+      - 上岸前必须保持整只，州水域内禁止在船上拧下龙虾尾。
+      - 禁止采捕和持有抱卵的龙虾（包括蝉虾、毛龙虾等所有刺龙虾科、蝉虾科、Synaxidae 科龙虾）。
+      - 全年禁抓的区域：Everglades 国家公园、Dry Tortugas 国家公园、礁岛群国家海洋保护区（FKNMS）的禁采区、Biscayne Bay/Card Sound 龙虾保护区、Biscayne 国家公园的 5 个珊瑚礁保护区。
+      - 不能代没在抓或没有执照的人（包括小孩）占用限额。
+      - 礁岛群问题可打 FWC Marathon 办公室 305-289-2320；FKNMS 禁采区信息 305-852-7717。
+    sources:
+      - title: FWC Spiny Lobster（运动季、常规季、Monroe 县和禁抓区域）
+        url: https://myfwc.com/fishing/saltwater/recreational/lobster/
+      - title: F.A.C. 68B-24 Spiny Lobster
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-24
+      - title: FKNMS Regulations
+        url: https://floridakeys.noaa.gov/regs/
+      - title: FWC Recreational Saltwater Fishing Licenses & Permits（Spiny Lobster Permit）
+        url: https://myfwc.com/license/recreational/saltwater-fishing/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/30862642/medium.jpg
+  credit: (c) terence zahner, some rights reserved (CC BY-NC), uploaded by terence zahner
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/30862642

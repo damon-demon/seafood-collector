@@ -1,0 +1,63 @@
+state: sc
+region: charleston
+zone: north
+name_zh: Folly Beach 钓鱼码头
+name_en: Edwin S. Taylor Folly Beach Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 32.65351
+  lng: -79.93881
+summary: Charleston 南边 Folly Beach 海滩中段的郡公园钓鱼码头，是 Charleston 一带伸进大西洋的主要钓鱼码头，码头上有租竿、饵料店和餐厅 Pier 101；钓 whiting、spot、蓝鱼、西班牙鲅，桩边钓羊头鲷，秋季有红鼓。
+species:
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，最常见；沙虫或虾沉底钓。
+  - id: spot
+    activities:
+      - shore
+    note: 秋季洄游；whiting、spot、croaker 合计每日 50 条。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋；每日 5 条。
+  - id: spanish-mackerel
+    activities:
+      - shore
+    note: 5–10 月亮片假饵；≥12 英寸叉长、每日 15 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头桩边用招潮蟹或藤壶；≥14 英寸。
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季；18–25 英寸、每人 1 条。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 夏秋浪区。
+best_time: 4–11 月；秋季（9–11 月）spot 和红鼓最好。
+access: 从 Charleston 走 SC-171（Folly Rd）过桥到 Folly Beach，码头在镇中心 Center St 附近的海滩上。由 Charleston 郡公园处（CCPRC）管理，开放时间、钓鱼费用和停车看 CCPRC 官网；夏季周末停车非常难。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 夏季雷雨、离岸流；码头上抛竿注意行人。
+  - 码头附近冲浪的人多，冲浪钓要远离码头和泳区。
+tips:
+  - 码头提供租竿和冷冻饵；码头上是否还要自己的南卡执照，以码头告示和工作人员说明为准。
+  - 风暴后码头可能临时封闭，出发前看 CCPRC 官网。
+sources:
+  - title: Charleston County Parks：The Folly Beach & Mount Pleasant Piers
+    url: https://www.ccprc.com/parks/piers/
+  - title: 南卡 2026–27 鱼类尺寸和限额
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: TEC3127, name: Folly Island (outer coast), distance_km: 0.6 }

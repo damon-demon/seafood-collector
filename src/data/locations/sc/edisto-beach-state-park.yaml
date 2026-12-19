@@ -1,0 +1,78 @@
+state: sc
+region: edisto-beaufort
+zone: south
+name_zh: Edisto Beach 州立公园
+name_en: Edisto Beach State Park
+kind: beach
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 32.50731
+  lng: -80.30414
+summary: ACE 盆地出海口的 Edisto 岛海滩，人少、没有高楼，海滩上有一排木质防浪堤（groin），可以冲浪钓 whiting、红鼓、比目鱼和羊头鲷，海滩上常能捡到化石和鲨鱼牙；公园背后的 Big Bay Creek 盐沼和附近 S140 Pine Island 州立贝类区秋冬可以采牡蛎、挖蛤。在 Jeremy Inlet 以南，属于南部州水域。
+species:
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting，冲浪钓最常见。
+  - id: red-drum
+    activities:
+      - shore
+    note: 春秋防浪堤和潮沟口；18–25 英寸、每人 1 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 防浪堤的木桩和石头边。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: ≥16 英寸，白天禁止叉。
+  - id: florida-pompano
+    activities:
+      - shore
+    note: 夏秋浪区。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋冬潮沟口；≥14 英寸。
+  - id: cobia
+    activities:
+      - shore
+    note: 南部州水域 5/1–5/31 关闭、每船 3 条；岸上很少钓到。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 公园盐沼一侧的潮沟；≥5 英寸。
+  - id: penaeid-shrimp
+    activities:
+      - shore
+    note: 夏秋在潮沟撒手抛网（州立公园水域里只准用手抛网和捕虾的小手拉网）。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 只在标了牌子的州立/公共贝类区（附近的 S140 Pine Island 等），10/1 到次年 5 月中；位置看 SCDNR 贝类区地图（Colleton 分区）。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 同季节；≥1 英寸厚。
+best_time: 春秋（3–5 月、9–11 月）冲浪钓最好；采牡蛎 10 月到次年 5 月中。
+access: 从 US-17 转 SC-174 一直往南开到 Edisto 岛尽头的 Edisto Beach，约 1 小时（从 Charleston）。门票成人 $8、南卡 65 岁以上 $5、6–15 岁 $4、5 岁以下免费。公园有露营地和木屋。
+mpa:
+  status: none
+  note: 不在海洋保护区内。州立公园水域里禁止用拉网（seine）和刺网，捕虾用的小手拉网和手抛网除外。
+hazards:
+  - 防浪堤上长满藤壶、湿滑；离岸流。
+  - 夏季雷雨、蚊子和沙蝇。
+tips:
+  - 要南卡海水执照（16 岁以上）。
+  - Edisto Beach 在 Jeremy Inlet 南边，军曹鱼按南部州水域规定（5 月关闭）。
+sources:
+  - title: South Carolina State Parks：Edisto Beach State Park（门票）
+    url: https://southcarolinaparks.com/edisto-beach
+  - title: SCDNR 休闲贝类区地图（Colleton 分区）
+    url: https://www.dnr.sc.gov/marine/shellfish/shellfishmaps.html
+  - title: 南卡 2026–27 鱼类尺寸和限额（军曹鱼分区）
+    url: https://www.eregulations.com/southcarolina/fishing/finfish-size-catch-limits
+verified: 2026-12-19
+tide_station: { id: "8667630", name: "Edisto Beach, Edisto Island", distance_km: 0.9 }

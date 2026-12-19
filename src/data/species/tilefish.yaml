@@ -1,0 +1,157 @@
+name_zh: 方头鱼
+name_en: Tilefish (Golden & Blueline)
+scientific: Lopholatilus chamaeleonticeps, Caulolatilus microps
+aliases: [ 金方头鱼, 蓝线方头鱼, golden tilefish, blueline tilefish, gray tilefish, tile, 马头鱼 ]
+category: fish
+fish_group: groundfish
+edibility: 5
+edibility_note: 以螃蟹、虾为主食，肉雪白、紧实、清甜，常被形容为"像龙虾肉"；新鲜的可以做刺身。金方头鱼和蓝线方头鱼都很好吃。
+activities: [ boat ]
+summary: 大陆架边缘和海底峡谷几百英尺深处的深水底栖鱼，要坐"深投"（deep drop）航次用电动绞线轮钓上来；本站把金方头鱼和蓝线方头鱼合为一条，两种法规不同，注意区分。
+identification: |
+  金方头鱼（Golden tilefish）：个头大，常见 10–30 磅、纪录 60 磅左右；背部蓝绿到橄榄色，体侧和背部布满金黄色斑点，腹部黄白到粉白；头顶后方（背鳍前）有一块明显的肉质冠状突起，是最好认的特征。
+  蓝线方头鱼（Blueline tilefish，也叫 gray tilefish）：个头小，一般 3–10 磅；体色灰褐到橄榄，眼睛下方有一条从吻部到眼下的蓝色细线，背鳍和尾鳍带金黄色边，头上没有冠状突起。
+  两种的背鳍都长而连续，头部轮廓方圆（所以叫"方头鱼"）。
+lookalikes:
+  - name: 沙方头鱼（Sand Tilefish）
+    scientific: Malacanthus plumieri
+    note: 同科，身体细长、尾鳍上下叶延长，多在南方浅一些的沙底挖洞；个头小，各州有的把它和其他方头鱼合并管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/30905194/medium.jpg
+      credit: (c) terence zahner, some rights reserved (CC BY-NC), uploaded by terence zahner
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/30905194
+  - name: 黑腹鲉（Blackbelly Rosefish）
+    scientific: Helicolenus dactylopterus
+    note: 深投航次常一起上来的红色鲉鱼，头上有棘、口腔内黑色；鳍棘有毒，抓的时候小心。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/256319001/medium.jpg
+      credit: (c) Andrzej Otrębski, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/256319001
+  - name: 雪石斑（Snowy Grouper）
+    scientific: Hyporthodus niveatus
+    note: 同一深度的石斑鱼，体色深褐、身上有白色斑点（幼鱼明显），嘴大；归石斑类管理，限额通常更严。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/132005/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/132005
+habitat: |
+  金方头鱼：大西洋西部从加拿大新斯科舍到墨西哥湾，栖息在大陆架外缘和上陆坡约 250–1,500 英尺（80–450 米）深、水温约 9–14°C 的泥质海底，在峡谷壁的黏土里挖洞居住，美国中大西洋的 Hudson、Baltimore、Norfolk 等海底峡谷是主要渔场。寿命长、长得慢。
+  蓝线方头鱼：从弗吉尼亚/马里兰外海到佛罗里达和墨西哥湾，在约 150–800 英尺深的大陆架边缘硬底、礁石和陡坡附近。
+distribution:
+  de: [ lower-bay, ocean-inland-bays ]
+  md: [ coastal ]
+  va: [ virginia-beach, eastern-shore-seaside ]
+  nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
+how_to:
+  methods: 深投（deep drop）：船在峡谷边缘或陆架陡坡上漂流或定点，用多钩钓组（3–5 个圆钩，常加闪灯）配鱿鱼、蛤肉、鲭鱼条，挂 2–8 磅重的铅坠直接放到底，感觉到咬口后用电动绞线轮或大型卷线器绞上来。金方头鱼多在泥底，蓝线方头鱼多在硬底陡坡。
+  gear: 电动绞线轮（electric reel）或 50–80 磅级大型鼓轮，65–100 磅编织线，短而硬的深投竿；6/0–8/0 圆钩，多备铅坠和钓组（会挂底丢失）。一般坐专门的深投航次，船家提供装备。
+  best_time: 夏季到秋季海况平稳时出海最多。金方头鱼全年都有；蓝线方头鱼在中大西洋只有 5 月中到 11 月中开放。离岸 60–100 英里，单程要 3–5 小时。
+  tips: 从几百英尺深拉上来的鱼几乎都会因气压伤（barotrauma）死亡，放生存活率很低，钓够限额就换别的鱼或返航。弗吉尼亚/北卡州界以北，私人船钓方头鱼要有 NOAA 休闲方头鱼许可并报告每个航次。
+eating:
+  taste: 肉雪白、紧实、清甜，带一点贝类、蟹肉的鲜味，煮后不散。
+  prep: 上船即放血、加冰。鳞小，去鳞去皮切片均可；鱼头大，熬汤很鲜。适合刺身、清蒸、油炸、烤。
+  recipes: [ 方头鱼刺身, 清蒸方头鱼, 椒盐方头鱼块, 方头鱼头豆腐汤, 日式盐烤 ]
+safety:
+  level: caution
+  notes:
+    - 汞：美国 FDA/EPA 把墨西哥湾的方头鱼列为"不要吃"（汞很高），大西洋的方头鱼属于可以适量吃的一类；孕妇、哺乳期妇女和儿童尤其要注意，并看所在州的食用建议。
+    - 深投航次风浪大、时间长，晕船的人提前吃药；绞线时手不要靠近收紧的编织线。
+regulations:
+  de:
+    status: open
+    status_note: golden tilefish 全年开放；blueline tilefish 特拉华规定 5/1–10/31、联邦规定 5/15–11/14，在联邦水域钓、在特拉华上岸要同时遵守两者（本站理解，实际可留 5/15–10/31）。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；私人船还要联邦 Private Recreational Tilefish Permit（并报告每趟渔获）；出租船由船方持证。
+    min_size: 不限尺寸。
+    bag_limit: golden tilefish 每人 8 条；blueline tilefish 私人船每人 3 条、无检验的出租船（6 人包船）每人 5 条、经海岸警卫队检验的出租船（派对船）每人 7 条。
+    other:
+      - 两种都在离岸 60 英里左右的大陆架边缘、海底峡谷 300–900 英尺深处，坐过夜或深夜出发的长航次。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: NOAA Fisheries：Blueline tilefish（联邦休闲限额、季节和许可）
+        url: https://www.fisheries.noaa.gov/species/blueline-tilefish
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 马里兰要求按联邦规定执行：golden tilefish 全年开放；blueline tilefish 5/15–11/14 开放。都在离岸 60 英里以上的大陆架边缘，只有出海船能去。
+    license: 16 岁及以上要马里兰 Bay and Coastal 执照（在马里兰上岸）；私人船出海前要有联邦 Private Recreational Tilefish Vessel Permit，以 tilefish 为目标或留了 tilefish 的航次，回港 24 小时内用 eVTR 报告；出租船由船方持证。
+    min_size: 不限尺寸。
+    bag_limit: golden tilefish 每人 8 条；blueline tilefish 私人船每人 3 条、无检验的出租船（6 人包船）每人 5 条、经海岸警卫队检验的出租船每人 7 条。
+    seasons:
+      - zones:
+          - atlantic-coastal
+        open:
+          - from: 01-01
+            to: 12-31
+        note: golden 全年；blueline 只在 5/15–11/14。
+    sources:
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: NOAA 大西洋东北部休闲法规（tilefish，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 金方头鱼全年开放、每人每日 8 条；蓝线方头鱼 5/15–11/15 开放（联邦水域 5/15–11/14），按船的类型限额。截至 2026-12-19 蓝线方头鱼已关闭，金方头鱼开放。
+    license: 弗吉尼亚海水钓鱼执照（或坐持证出租船）；在弗吉尼亚/北卡州界以北的联邦水域私人船钓金、蓝线方头鱼，船要有 NOAA 休闲方头鱼许可（Private Recreational Tilefish Permit），每趟出海后报告（VTR）。出租船由船方持许可。
+    min_size: 两种都不限尺寸。
+    bag_limit: 金方头鱼每人每日 8 条；蓝线方头鱼私人船每人 3 条、未经海岸警卫队检验的出租船（6 人包船）每人 5 条、经检验的出租船（派对船）每人 7 条。
+    methods: 主要在离岸 50–70 英里、水深 300–800 英尺用电动绞线轮深投（deep drop）。
+    other:
+      - 蓝线方头鱼季节：弗吉尼亚 5/15–11/15，联邦水域 5/15–11/14，其余时间钓到要放回；金方头鱼全年开放（本站季节条按金方头鱼显示为全年开放）。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，Tilefish, Blueline / Golden）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-1120 Pertaining to Tilefish and Grouper
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter1120/
+      - title: NOAA Fisheries 大西洋东北部（含中大西洋）休闲规定（方头鱼季节、限额）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NOAA Fisheries 蓝线与金方头鱼休闲许可
+        url: https://www.fisheries.noaa.gov/permit/blueline-and-golden-tilefish-includes-recreational
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 金方头鱼（golden tilefish）全年开放，但 2026 年因休闲配额用完从 3/27 起关闭到 12/31，2027-01-01 重开；蓝线方头鱼（blueline tilefish）只在每年 5/1–8/31 开放。两种都在离岸大陆架边缘几百英尺深处，坐深投（deep drop）航次。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: 不限尺寸。
+    bag_limit: 算在石斑/方头鱼每人每日 3 条合计里，其中金方头鱼每人不超过 1 条、蓝线方头鱼每人不超过 2 条；出租船船长和船员不能留蓝线方头鱼。
+    methods: 天然饵用不偏、非不锈钢圆钩；船上必须备下沉放流器和摘钩器。
+    sources:
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: NCDMF 公告 FF-45-2026（2026：金方头鱼关闭到年底）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: SAFMC：Golden Tilefish
+        url: https://safmc.net/species/tilefish-golden/
+    verified: 2026-12-19
+  sc:
+    status: restricted
+    status_note: 联邦水域 golden tilefish 2026-03-21 至 12-31 关闭；blueline tilefish 2026-09-01 至 2027-04-30 关闭。两种目前都不能留。
+    license: 16 岁及以上要南卡海水休闲钓鱼执照（在持牌付费钓鱼码头上、坐持牌出租船钓鱼免）。
+    min_size: 没有尺寸限制。
+    bag_limit: golden tilefish 每人每日 1 条；blueline tilefish 联邦水域每人每日 2 条、州水域 3 条；都算在每人每日 3 条石斑合计里。
+    seasons:
+      - activities:
+          - boat
+        open:
+          - from: 01-01
+            to: 03-20
+          - from: 05-01
+            to: 08-31
+        note: 按 2026 年联邦关闭季：golden tilefish 1/1–3/20 开放（3/21 起关闭到年底），blueline tilefish 5/1–8/31 开放（9/1 起关闭到次年 4/30）；两段时间分别只适用于其中一种。关闭日期每年按限额调整，出海前查 safmc.net。
+    other:
+      - 钓礁鱼（snapper-grouper 类）必须带去钩器和随时可用的减压下沉器（至少 16 盎司配重、60 英尺线），用天然饵钩钓时必须用非不锈钢、不偏的圆钩；必须带头带尾上岸，不准卖。
+      - 南卡的 tilefish 在湾流边几百英尺深的泥底，只有专门的深海航次能钓到。
+    sources:
+      - title: 南卡 2026–27 礁鱼（snapper-grouper）尺寸和限额
+        url: https://www.eregulations.com/southcarolina/fishing/snapper-grouper-complex-size-catch-limits
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/82896436/medium.jpg
+  credit: (c) crawfishking, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/82896436

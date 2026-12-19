@@ -1,0 +1,56 @@
+state: va
+region: eastern-shore-seaside
+zone: coastal
+name_zh: Toms Cove 与 Swan Cove（Chincoteague 保护区挖蛤、捕蟹）
+name_en: Toms Cove & Swan Cove, Chincoteague National Wildlife Refuge
+kind: mudflat
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 37.8779
+  lng: -75.3663
+summary: Assateague 岛弗吉尼亚段南端、Chincoteague 国家野生动物保护区里的浅水海湾。Toms Cove 是保护区唯一准许挖蛤的地方，低潮时在沙泥浅滩用蛤耙找硬壳蛤，每人每日最多 250 个、不要执照；Swan Cove 指定区域、Beach Road 沿路和入口附近的木栈道可以用手线、蟹网捕蓝蟹。全家一起来最合适。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 只在 Toms Cove；看泥面上的"钥匙孔"小洞，或者直接用蛤耙在浅水耙。每人每日 250 个，挖到的不能卖；周围的商业和私人蛤床（插桩标出）禁止进入。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 6–9 月最好，用鸡脖子手线和抄网；蟹笼要一直守着。硬壳公蟹 ≥5 英寸，peeler 全年 ≥3¼ 英寸（东岸海侧），每人每日 1 蒲式耳。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 春夏在 Toms Cove 指定钓区；6–12 月 ≥17.5 英寸、每日 4 条。
+  - id: spot
+    activities:
+      - shore
+    note: 夏秋；每日 50 条、不限尺寸。
+best_time: 挖蛤 5–10 月水暖的低潮（大潮低潮最好）；捕蟹 6–9 月。保护区 5–9 月 5:00–22:00 开放，10 月 6:00–20:00，11 月到 3 月中 6:00–18:00。
+access: 从 Chincoteague 镇沿 Maddox Blvd 过桥进入保护区，沿 Beach Road 往海滩方向，Swan Cove 在路旁，Toms Cove 在海滩停车场南侧。开车进保护区要买日票（步行、骑车免费）；保护区内禁止带宠物，留在车里也不行。
+mpa:
+  status: none
+  note: 不在海洋保护区内，但在 Chincoteague 国家野生动物保护区和 Assateague 国家海岸里：只能在指定区域挖蛤、捕蟹、钓鱼，沙丘和未标明开放的地方禁止进入。
+hazards:
+  - 泥滩有牡蛎壳和蛏子壳，穿潜水靴或旧运动鞋；涨潮快，注意别被困在沙洲上。
+  - 夏季蚊子、绿头蝇多，带驱虫剂。
+  - 2026 年 9 月和感恩节风暴造成海滩冲刷，部分停车场和越野车区关闭，出发前看 NPS 当日状况。
+tips:
+  - 挖蛤和用手线、抄网、2 个以内蟹笼捕蟹都不需要执照；在这里钓鱼的 16 岁以上要有弗吉尼亚海水执照（或 PRFC 执照），而且所有钓鱼的人都要做 FIP 登记。
+  - 采到的蛤放冰里尽快吃完；VDH 发布紧急贝类关闭时不要采（看 VDH 贝类关闭页）。
+  - 这里还能挖到软壳蛤和竹蛏（razor clam），保护区按 VMRC 每人每日 250 个蛤计算。
+sources:
+  - title: Chincoteague NWR：Shell fishing（Toms Cove 挖蛤 250 个、Swan Cove 捕蟹）
+    url: https://www.fws.gov/locations/chincoteague-national-wildlife-refuge/shell-fishing
+  - title: Chincoteague NWR：Fishing（指定钓区、执照、FIP、钓竿限制）
+    url: https://www.fws.gov/locations/chincoteague-national-wildlife-refuge/fishing
+  - title: Chincoteague NWR 首页（开放时间、入园费、宠物规定）
+    url: https://www.fws.gov/refuge/chincoteague
+  - title: NPS Assateague Island：Current Conditions（2026-12-04 更新）
+    url: https://www.nps.gov/asis/planyourvisit/conditions.htm
+  - title: VMRC 休闲采贝与其他渔具规定
+    url: https://mrc.virginia.gov/regulations/VA-recreational-shellfish-non-HL-fish-gears.shtm
+verified: 2026-12-19
+tide_station: { id: "8630413", name: "Assateague Beach, Toms Cove", distance_km: 1.4 }

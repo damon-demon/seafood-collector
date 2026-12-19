@@ -1,0 +1,61 @@
+state: ga
+region: golden-isles
+zone: statewide
+name_zh: Jekyll 岛钓鱼码头
+name_en: Jekyll Island Fishing Pier
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 31.11765
+  lng: -81.41799
+summary: Jekyll 岛北端伸进 St. Simons Sound 的钓鱼码头，和对岸的 St. Simons 码头隔水相望；岛是州属度假岛，开车上岛要交停车费。码头上钓红鼓、斑点海鳟、羊头鲷、黑鼓、whiting 和鲨鱼，夏秋抓蓝蟹。
+species:
+  - id: red-drum
+    activities:
+      - shore
+    note: 秋季最好；2026 年 14–23 英寸、5 条，2027 年起 15–24 英寸、3 条。
+  - id: spotted-seatrout
+    activities:
+      - shore
+    note: 秋冬；≥14 英寸、15 条。
+  - id: sheepshead
+    activities:
+      - shore
+    note: 码头桩边。
+  - id: black-drum
+    activities:
+      - shore
+    note: 春季；≥14 英寸。
+  - id: southern-kingfish
+    activities:
+      - shore
+    note: whiting。
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: 夏秋。
+  - id: southern-flounder
+    activities:
+      - shore
+    note: ≥12 英寸、15 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 码头上用蟹网；≥5 英寸。
+best_time: 春秋最好；夏季清晨和傍晚。
+access: 从 Brunswick 走 US-17 转 Jekyll Island Causeway 上岛，上岛要交停车费（CRD 船坡资料注明 Jekyll Island Parking Fee Required）；码头在岛北端，跟岛上指示牌走。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 潮流急；码头尽头水深、浪大时别靠边。
+tips:
+  - 码头上钓鱼 16 岁以上也要佐治亚钓鱼执照和免费 SIP。
+sources:
+  - title: 佐治亚 CRD：Glynn County - Jekyll Island Boat Ramp（上岛停车收费）
+    url: https://coastalgadnr.org/Jekyll
+  - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
+    url: https://coastalgadnr.org/Limits
+verified: 2026-12-19
+tide_station: { id: "8677344", name: St. Simons Light, distance_km: 2.6 }

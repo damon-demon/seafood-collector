@@ -1,0 +1,76 @@
+name_zh: 女王凤螺
+name_en: Queen Conch
+scientific: Aliger gigas
+aliases: [ 女王凤凰螺, 粉红凤螺, 大凤螺, 加勒比海螺, queen conch, pink conch, conch, Strombus gigas, Lobatus gigas, caracol rosado, lambi ]
+category: snail
+edibility: 4
+edibility_note: 加勒比和巴哈马的国民海鲜，肉紧实有嚼劲、清甜，做海螺沙拉（conch salad）、炸海螺球（conch fritters）和海螺浓汤；美国（包括佛州）餐馆里的海螺肉都是从加勒比进口的，佛州水域不能采。
+activities: [ dive ]
+summary: 加勒比最有名的大海螺，壳又厚又重、开口里是亮粉红色；佛州礁岛群的人因此被叫作"Conchs"。佛州因为过度捕捞，1975 年禁止商业采捕、1985 年起连休闲采集也全面禁止；2024 年 NOAA 又把它列为《濒危物种法》（ESA）的受威胁物种。在佛州只能看、不能拿。
+identification: |
+  壳大而厚重，成螺一般 6–12 英寸（15–30 cm），表面浅褐色、常长满藻类；螺塔有一圈圈钝刺。成螺外唇向外展开成宽大的厚边，开口内侧是光亮的粉红、橘红色。
+  幼螺（"roller"）还没有展开的外唇，壳较薄、尖刺明显，常在海草里滚来滚去。
+  螺本身有一对带柄的眼睛和一个像爪子一样的硬口盖，靠口盖撑地"跳跃"着前进。
+lookalikes:
+  - name: 佛州马螺（Florida Horse Conch）
+    scientific: Triplofusus giganteus
+    note: 佛州的州螺，壳长纺锤形、可以超过 2 英尺，没有展开的厚外唇，螺肉是鲜橘红色；也在礁岛群和海草床出现。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/44818533/medium.jpeg
+      credit: (c) Matthew Salkiewicz, some rights reserved (CC BY-NC), uploaded by Matthew Salkiewicz
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/44818533
+  - name: 斗士凤螺（Florida Fighting Conch）
+    scientific: Strombus alatus
+    note: 同科的小个子（一般 3–4 英寸），壳红褐色到橘色，开口也偏橘；佛州海滩和浅水很常见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/27805197/medium.jpg
+      credit: (c) Wayne Fidler, some rights reserved (CC BY-NC), uploaded by Wayne Fidler
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/27805197
+  - name: 峨螺（Whelks）
+    species: whelk
+    note: 佛州的闪电峨螺（lightning whelk）等壳也大，但呈梨形，开口下端延伸成一条长长的水管沟，没有女王凤螺那种展开的粉红色厚外唇。
+habitat: |
+  加勒比、巴哈马、百慕大和佛州南部（礁岛群到比斯坎湾）最多，往南到委内瑞拉和巴西北部。
+  生活在清澈浅海的海草床（turtle grass）、沙地和珊瑚碎石底，一般 1–30 m 深，吃海草上的藻类。成螺夏季在海草床和沙地上聚集交配产卵，需要足够的密度才能繁殖。
+distribution:
+  fl: [ southeast-atlantic, keys ]
+how_to:
+  methods: |
+    佛州全面禁止采集活的女王凤螺，只能浮潜或潜水时观赏、拍照。看到时不要翻动、搬动，也不要带出水面。
+    佛州允许捡里面没有活螺的空壳，但壳不能是为了取壳而杀死的，螺塔上也不能有取肉留下的偏心小孔（详见佛州规定）。
+  gear: 面镜、呼吸管、脚蹼，水下相机；潜水旗。
+  best_time: 夏季风浪小、能见度好时浮潜最舒服；礁岛群的海草床和沙地浅水就能看到。
+  tips: 海螺是禁捕的受保护动物，遇到执法人员检查时，空壳和活螺很难当场说清，最好不要把任何女王凤螺壳从水里带上来。
+eating:
+  taste: 肉紧实、有嚼劲，清甜，略带海水的鲜味。
+  prep: 在加勒比，取肉后要去掉外面深色的"皮"和消化腺，用肉锤敲松或切薄片；生吃（沙拉）用青柠汁腌，熟吃炸或煮汤。佛州只能用合法进口的螺肉。
+  recipes: [ 巴哈马海螺沙拉（conch salad）, 炸海螺球（conch fritters）, 海螺浓汤（conch chowder）, 炸海螺排（cracked conch） ]
+safety:
+  level: low
+  notes:
+    - 生吃的海螺沙拉有弧菌等细菌风险，免疫力低、有肝病的人要吃熟的。
+    - 女王凤螺是 ESA 受威胁物种、CITES 附录 II 物种，从国外带螺壳或螺肉入境要符合进口规定，不确定就别带。
+regulations:
+  fl:
+    status: closed
+    status_note: 佛州任何时候都禁止持有活的女王凤螺（1975 年禁商业采捕，1985 年起休闲采集也全面禁止）；2024 年 NOAA 把女王凤螺列为 ESA 受威胁物种。
+    license: 不适用（全面禁采）。
+    methods: 禁止采集活螺。可以捡空壳，但前提是捡的时候壳里没有活螺，而且螺不是为了取壳被杀死、弄伤或从壳里取出的。
+    other:
+      - 禁止持有海螺肉，也禁止持有螺塔上有直径超过 1/16 英寸偏心孔（取肉留下的孔）的女王凤螺壳。
+      - 州立公园、国家公园、国家野生动物保护区和 FKNMS 部分区域连空壳也可能禁止采集，按各区规定。
+    sources:
+      - title: FWC Recreational Sea Shell Collecting（Prohibited Species：Queen Conch）
+        url: https://myfwc.com/fishing/saltwater/recreational/sea-shells/
+      - title: FWC FWRI Queen Conch（佛州禁捕历史）
+        url: https://myfwc.com/research/saltwater/mollusc/queen-conch/
+      - title: NOAA Fisheries Queen Conch（ESA Threatened）
+        url: https://www.fisheries.noaa.gov/species/queen-conch
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/428264530/medium.jpg
+  credit: (c) H. Zell, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/428264530
