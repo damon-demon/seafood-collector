@@ -1,0 +1,205 @@
+name_zh: 缅因
+name_en: Maine
+coast: atlantic
+order: 1
+timezone: America/New_York
+agency:
+  name: 缅因海洋资源局（Maine Department of Marine Resources，DMR）
+  url: https://www.maine.gov/dmr
+license_summary: |
+  缅因海钓门槛很低，但龙虾、扇贝、挖蛤各有一套特殊规定，很多只对本州居民开放。
+  · 钓鱼：在缅因海水（含感潮河段）休闲钓鱼、叉鱼，或上岸、持有在缅因海水钓到的鱼，都要先在 Saltwater Recreational Fishing Registry 登记，每年一次。登记本身免费，居民和非居民一样；在 DMR 网上系统或 DMR 办公室办收 $1 手续费，在内陆渔猎局（IF&W）代理点办收 $2。钓鱼时要带登记证明。免登记的人：16 岁以下；持有效缅因淡水钓鱼执照（终身执照 Lifetime License 除外）；持 DMR 商业执照；坐持证出租船（charter/party boat）的乘客；租用持证胡瓜鱼（smelt）营地或在持证营业者码头钓的；已在与缅因互认的州或联邦 National Saltwater Angler Registry 登记的人；部落成员；缅因居民在阵亡将士纪念日周末、7 月 4 日、劳动节周末钓鱼。
+  · 免费钓鱼日：缅因海钓没有面向所有人的"免费钓鱼日"，只有上面三个节日对居民免登记。
+  · 龙虾和螃蟹：休闲用的 Noncommercial Lobster and Crab License 只发给缅因居民（在缅因有住所满 6 个月），8 岁以上，第一次申请要通过笔试；2026 年 $65，最多 5 个笼，只能用笼从船上捕。非居民不能在缅因休闲捕龙虾，任何人都不能潜水抓龙虾。徒手或用钓线抓螃蟹不需要执照。
+  · 扇贝：Noncommercial Scallop License 只限居民（$58），潜水徒手或用小拖网，每人每日最多 1½ 蒲式耳带壳或 1 加仑去壳，只能在 DMR 公布的开放日捕。
+  · 挖蛤：州法允许不持州执照自用采贝（每人每日 1 peck 软壳蛤、硬壳蛤或牡蛎，贻贝 2 蒲式耳），但沿海大多数城镇有自己的贝类保育条例，要先买镇执照（多数镇对非居民也卖，名额有限），镇规定可以更严、还会封滩。DMR 的贝毒和污染关闭随时生效，出发前查地图或打热线 1-800-232-4733。
+  · 海藻：每人每日 50 磅以内自用、或拾取自然脱落的死海藻，不需要许可。
+  · 金枪鱼、鲨鱼：联邦 HMS 许可（船只办）；缅因州水域禁止留沿岸鲨鱼（含尖吻鲭鲨）。钓大西洋大比目鱼要在登记时另领上岸标签。
+zones:
+  - id: zone-1
+    name_zh: 1 区（New Hampshire 州界–Penobscot 湾西岸）
+    short_zh: 1 区
+    name_en: Zone 1 (DMR scallop / sea urchin management zone)
+    range: DMR 扇贝和海胆的管理分区，也是本站季节图的分区。以 Fort Point 州立公园（Stockton Springs 的 Cape Jellison）经 Sears Island、Northport、Camden、Rockland 东面的 PB 浮标、Junken Ledge、Foster Ledges 再向正南的连线为界，线以西全部：Kittery、York、Portland、Casco 湾、Boothbay、Pemaquid、Rockland、Camden、Belfast。
+  - id: zone-2
+    name_zh: 2 区（Penobscot 湾东岸–Lubec 大桥）
+    short_zh: 2 区
+    name_en: Zone 2 (DMR scallop / sea urchin management zone)
+    range: 上述分界线以东到 Lubec–Campobello 大桥：Fort Point 以北的 Penobscot 河、Castine、Deer Isle、Blue Hill、Mount Desert 岛（Bar Harbor、Southwest Harbor）、Schoodic、Jonesport、Machias、Cutler，以及 Machias Seal Island、North Rock 周边。
+  - id: zone-3
+    name_zh: 3 区（Cobscook 湾）
+    short_zh: 3 区
+    name_en: Zone 3 (DMR scallop / sea urchin management zone)
+    range: Lubec–Campobello 大桥以北、以东：Cobscook 湾、Eastport、Passamaquoddy 湾和 St. Croix 河。潮差全州最大。
+regions:
+  - id: south-coast
+    name_zh: 南部海岸
+    description: Kittery 到 Scarborough（York 县沿海）。沙滩连片，河口有成对的石砌防波堤：York、Ogunquit、Wells、Kennebunk、Saco（Camp Ellis）、Scarborough（Pine Point）。春末到秋季岸钓条纹鲈、鲭鱼；Ogunquit 的 Perkins Cove 有出海钓底鱼的大船。
+    zones: [ zone-1 ]
+    tide_station: { id: "8418911", name: "Kennebunkport", lat: 43.3583, lng: -70.4767 }
+  - id: casco-bay
+    name_zh: Portland 与 Casco 湾
+    description: Cape Elizabeth、South Portland、Portland 到 Harpswell、Brunswick。Fort Williams（Portland Head Light）、Two Lights 一带礁岸，Bug Light 和 Spring Point 防波堤守着 Portland 港口；Casco 湾两百多个岛之间的泥滩产软壳蛤。
+    zones: [ zone-1 ]
+    tide_station: { id: "8418150", name: "Portland", lat: 43.6581, lng: -70.2442 }
+  - id: midcoast
+    name_zh: 中部海岸
+    description: Kennebec 河口（Phippsburg、Popham）到 Boothbay、Pemaquid、Rockland、Camden、Belfast。Kennebec 流域有条纹鲈特别规定；Boothbay Harbor 有出海钓鲭鱼的船；Rockland 一英里长的花岗岩防波堤是岸钓热点。
+    zones: [ zone-1 ]
+    tide_station: { id: "8415490", name: "Rockland", lat: 44.105, lng: -69.1017 }
+  - id: penobscot-acadia
+    name_zh: Penobscot 湾东岸与阿卡迪亚
+    description: Castine、Deer Isle、Blue Hill 到 Mount Desert 岛和 Schoodic 半岛。阿卡迪亚国家公园的礁岸潮池只准看不准采；Bar Harbor 有家庭钓鲭鱼的游船。
+    zones: [ zone-2 ]
+    tide_station: { id: "8413320", name: "Bar Harbor", lat: 44.3922, lng: -68.2043 }
+  - id: downeast
+    name_zh: Downeast（华盛顿县）
+    description: Schoodic 以东到 Jonesport、Machias、Lubec、Eastport 和 Cobscook 湾。人少、海冷、潮差大（Eastport 平均潮差约 5.6 米），岸钓鲭鱼、青鳕，泥滩挖蛤。
+    zones: [ zone-2, zone-3 ]
+    tide_station: { id: "8410140", name: "Eastport", lat: 44.9046, lng: -66.9829 }
+waters:
+  - id: kennebec-watershed
+    name_zh: Kennebec 流域（条纹鲈特别规定区）
+    short_zh: Kennebec 流域
+    zone: zone-1
+    description: 从 Phippsburg 的 Cape Small 经 Salter Island 到 Southport 的 Cape Newagen 连线以内的全部沿海水域，含 Popham Beach 州立公园、Reid 州立公园海滩，以及 Kennebec、Sheepscot、Androscoggin 河和各支流直到感潮上限。条纹鲈 12/1–4/30 禁钓，5/1–6/30 只准用单钩假饵钓了马上放、禁止持有任何海饵，7/1–11/30 按全州规定。
+alerts:
+  - title: DMR 贝类关闭（Shellfish Closures，热线 1-800-232-4733 / 207-624-7727）
+    url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+    note: 贝毒（PSP、ASP）和污染关闭以法律公告（按 WA、WB… 海域编号）发布，生效即违法。夜间和周末可打州警：NH 州界–Brunswick 1-800-228-0857，Cushing/Boothbay–Lincolnville/Belfast 1-800-452-4664，Belfast–加拿大 1-800-432-7381。另有 24 小时内降雨超过 2 英寸时的紧急关闭（Area 500）。2026-12-19 查 DMR 地图服务：贝毒和紧急关闭 0 处。
+  - title: DMR 贝类关闭与养殖租区地图（MaineDMR Public Health & Aquaculture Web App）
+    url: https://experience.arcgis.com/experience/9a77c51d546247739a7cfc5ed11bd0bf
+    note: 按物种（软壳蛤/硬壳蛤、贻贝、全部贝类、牡蛎）显示当前贝毒关闭、污染分级关闭和各镇保育关闭。手机上也能用。
+  - title: DMR 紧急法规（Emergency Regulations）
+    url: https://www.maine.gov/dmr/rules-enforcement/regulations-rules/emergency-regulations
+    note: 鳕鱼、黑线鳕等底鱼规定和扇贝紧急封区都常以紧急法规改动，出海前先看这里。
+  - title: DMR 休闲钓鱼法规与提示（Fishing Regulations and Tips）
+    url: https://www.maine.gov/dmr/fisheries/recreational/fishing-regulations-tips
+    note: 当年的底鱼及其他鱼、条纹鲈、溯河鱼类、胡瓜鱼单页 PDF 都在这里。本站从外部无法直接访问 maine.gov（返回 403），法规内容来自 Internet Archive 存档和州法典，出发前请以 DMR 网页为准。
+activities:
+  tidepool:
+    intro: 缅因的"赶海"分三类：在河口泥滩挖软壳蛤（steamer），在礁岸和防波堤上采紫贻贝、拾玉黍螺、采海藻，以及在潮池里看海星、海胆、寄居蟹。潮差大（Portland 平均约 2.8 米，Eastport 约 5.6 米），大退潮时露出的范围很大，但涨潮也快。挖蛤先要过两关：所在城镇的执照，和 DMR 的贝毒/污染关闭。阿卡迪亚国家公园和很多私人岸段的潮池只能看，不能采。
+    rules:
+      - 州法允许不持州执照、为自家食用采贝：每人每日最多 1 peck（约 8.8 升）带壳软壳蛤、硬壳蛤（quahog）或牡蛎，或 3 蒲式耳浪蛤（surf/hen clam）；贻贝每日最多 2 蒲式耳。前提是所在城镇没有更严的规定。
+      - 城镇执照：沿海大多数城镇（Kittery、York、Wells、Scarborough、Freeport、Brunswick、Harpswell、Phippsburg、Bar Harbor、Lubec 等五十多个）有 DMR 批准的贝类保育条例，在镇里的滩涂挖软壳蛤、硬壳蛤要买镇的休闲执照，限额、开放的滩和日期以镇规定为准（例如 Scarborough 2026 年休闲执照每日限 1 peck）。卖执照给居民的镇必须同时卖非居民执照，至少是居民名额的 10%，非居民价最多是居民价的 2 倍。查法：先看 DMR"General Town Shellfish Information"页上该镇的条例和年度配额，再打电话给镇办公室（Town Clerk）或镇贝类管理员（Shellfish Warden）确认怎么买、哪些滩开放。
+      - 软壳蛤最小 2 英寸（约 5.1 cm，量最长处），每批允许不超过 10% 的小个；只能用手或手持工具挖，不能用呼吸器材潜水挖。
+      - DMR 关闭：贝毒（PSP、ASP）关闭、污染分级关闭（Prohibited、Restricted、Conditionally Approved）和降雨紧急关闭（24 小时降雨超过 2 英寸）在关闭区内采贝一律违法，不论有没有镇执照。查 DMR 关闭地图或打热线 1-800-232-4733 / 207-624-7727。
+      - 全州公告（Area 1001）：除波纹峨螺、Stimpson 峨螺和北方玉螺外，所有肉食性螺（峨螺、荔枝螺等）全州关闭禁采。草食的玉黍螺不在关闭之列。
+      - 海藻：每人每日 50 磅（约 23 kg）以内自用、或拾取自然脱落的死海藻，不需要许可；超过或要卖的，要办海藻采集许可。Cobscook 湾有岩藻（rockweed）管理区。
+      - 海胆只开放给持商业徒手采海胆执照的人（限居民、名额有限），休闲不能采。
+      - 阿卡迪亚国家公园的潮池（Ship Harbor、Wonderland、Bar Island、Schoodic 等）"禁止采集"，看完把动物放回原处。缅因潮间带很多属于岸上地主，在私人岸段采集前先取得同意。
+    gear:
+      - 潮汐表（大退潮前 1.5 小时到场，涨潮前离开）
+      - 齿耙（clam hoe / clam rake）或短柄叉，挖软壳蛤用
+      - 2 英寸量规（clam gauge）和 1 peck 的桶或篮
+      - 防滑潮靴或涉水裤、手套（藤壶和贻贝壳很割手）
+      - 镇执照、州海钓登记证明（钓鱼时）
+    sources:
+      - title: 12 MRSA §6601 软壳蛤等贝类执照与个人自用例外（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6601.html
+      - title: 12 MRSA §6671 城镇贝类保育条例与执照
+        url: https://legislature.maine.gov/statutes/12/title12sec6671.html
+      - title: 12 MRSA §6745 贻贝执照（自用每日 2 蒲式耳免执照）
+        url: https://legislature.maine.gov/statutes/12/title12sec6745.html
+      - title: 12 MRSA §6681 软壳蛤最小尺寸
+        url: https://legislature.maine.gov/statutes/12/title12sec6681.html
+      - title: 12 MRSA §6803 海藻采集许可
+        url: https://legislature.maine.gov/statutes/12/title12sec6803.html
+      - title: DMR 贝类关闭（Shellfish Closures，2026-06 存档）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+      - title: DMR General Town Shellfish Information（各镇条例、配额、保育关闭）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+      - title: DMR 公告 Area 1001（肉食性螺全州关闭）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/closures/1001.pdf
+      - title: 阿卡迪亚国家公园：Tidepooling
+        url: https://www.nps.gov/acad/planyourvisit/tidepooling.htm
+  shore:
+    intro: 缅因岸钓的主角是条纹鲈和大西洋鲭：条纹鲈 5 月下旬随鲱鱼进入河口，夏季在沙滩冲浪区、河口防波堤和礁岸活动，10 月南下；鲭鱼 6 月底到 9 月成群进港，码头、防波堤上用串钩就能连竿。北部和 Downeast 码头上还常钓到小青鳕（harbor pollock）、隆头鱼（cunner）和比目鱼。钓鱼前先在 DMR 免费登记。
+    rules:
+      - 16 岁及以上要有缅因海水休闲钓鱼登记（Saltwater Recreational Fishing Registry，免费，代办收 $1–2）；持有效缅因淡水执照的人，以及居民在阵亡将士纪念日周末、7 月 4 日、劳动节周末免登记。
+      - 条纹鲈：每人每日 1 条，只能留全长 28–31 英寸（约 71–79 cm，含两端，尾鳍捏拢量）；只能用钩钓，禁止用鱼钩（gaff）；用天然饵必须用 non-offset circle hook，三本钩不能挂饵，每个假饵最多 2 个三本钩。必须整条带走、不能卖。Kennebec 流域 12/1–6/30 有特别规定（见上方"Kennebec 流域"），Saco 河 Route 9 大桥以上禁钓。
+      - 鲭鱼：缅因 2025 年规定每人每日 20 条；联邦水域 2026-04-27 起私人钓友每人每航次 25 条。2026 年州规定单页本站未能核实，按 20 条执行最稳妥。
+      - 比目鱼：美首鲽（winter flounder）最小 12 英寸、每人 8 条；鳕鱼、黑线鳕的规定见出海一节。
+      - 挖沙蚕、血虫作饵要有海虫采挖执照（Marine Worm Digger's License，只发给居民）；本站在州法 §6751 中没有找到个人自用的例外。
+      - 鱼道所在水坝周围 150 英尺内、鱼道 150 英尺内禁止钓任何鱼。
+      - 钓到的鱼不能卖；所有最小尺寸都按全长（total length）量。
+      - 码头和防波堤多属城镇所有，开放时间、夜钓和停车按各镇规定（例如 York 镇码头只准白天钓）。阿卡迪亚国家公园内游泳海滩、公共码头和公路桥 200 英尺内禁钓（另有指定例外）。
+    gear:
+      - 鲭鱼：7–9 英尺海钓竿、串钩（mackerel tree，3–6 个彩色亮片钩）加 1–2 盎司铁板或铅坠
+      - 条纹鲈：9–11 英尺海岸竿、铅笔型浮水米诺、软胶鱼、bucktail；用沙蚕、鲭鱼块作饵时配 non-offset circle hook
+      - 量尺（条纹鲈 28–31 英寸的窗口要量准）
+      - 头灯、防滑鞋（防波堤花岗岩块缝隙大、长海藻很滑）
+    sources:
+      - title: DMR 2025 Maine Striped Bass Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+      - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
+      - title: DMR 休闲钓鱼法规与提示（列有 2026 年各单页 PDF）
+        url: https://www.maine.gov/dmr/fisheries/recreational/fishing-regulations-tips
+      - title: DMR Saltwater Recreational Fishing Registry
+        url: https://www.maine.gov/dmr/fisheries/recreational/licenses-registry/saltwater-recreational-fishing-registry-license
+      - title: 12 MRSA §6312 海水休闲钓鱼登记（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6312.html
+      - title: DMR Angler's Guide（岸钓地点：Kittery–Cape Elizabeth、South Portland–Blue Hill、Ellsworth–Calais）
+        url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/where-to-fish
+      - title: ASMFC 条纹鲈（2026 年维持现行休闲规定）
+        url: https://asmfc.org/species/atlantic-striped-bass/
+  boat:
+    intro: 缅因出海钓鱼以底鱼为主：Ogunquit、Portland 等港口的大船去外海礁区钓黑线鳕、青鳕、鲉鱼（redfish）和单鳍鳕（cusk），鳕鱼只在 9–10 月能留 1 条；夏季在近岸礁石钓鲭鱼的家庭游船很多（Boothbay Harbor、Bar Harbor、Eastport）。外海还有蓝鳍金枪鱼和鲨鱼，需要联邦许可。休闲捕龙虾只限缅因居民。
+    rules:
+      - 坐持证出租船（charter/party boat）的乘客不用登记；自己开船钓鱼的 16 岁及以上要登记。离岸 3 英里外是联邦水域，按 NOAA 规定；两边不同时按更严的执行。
+      - 鳕鱼：每人每日 1 条、最小 23 英寸（约 58 cm），只有 9/1–10/31 可以留（州水域和缅因湾、Georges Bank 联邦水域相同）。
+      - 黑线鳕：每人每日 15 条、最小 17 英寸（约 43 cm），3/1–3/31 不能留。
+      - 青鳕：州水域不限尺寸和数量；联邦水域最小 19 英寸、不限数量。
+      - 狼鳚（Atlantic wolffish）、鳕鳚（ocean pout）、窗斑鲆（windowpane）禁止留；鲉鱼最小 9 英寸。
+      - 大西洋大比目鱼最小 41 英寸，要先领 DMR 标签，州水域只在 5/18 日出到 6/13 日落开放，周三、周四禁钓，必须用 14/0–16/0 circle hook，联邦水域每船每航次 1 条。
+      - 蓝鳍金枪鱼、剑鱼、鲨鱼要联邦 HMS 许可（hmspermits.noaa.gov，1-888-872-8862），限额由 NOAA 随时调整；缅因州水域禁止留沿岸鲨鱼（含尖吻鲭鲨）。
+      - 条纹鲈在联邦水域（离岸 3 英里外）禁止钓和持有。
+      - 龙虾：只有持非商业龙虾/蟹执照的缅因居民能用笼捕（每人最多 5 个），只能从申报的船上放收笼；尺寸、V 形缺口、带卵母虾和收笼时间规定见美洲龙虾页。
+    gear:
+      - 底鱼：中重型船竿、30–50 磅编织线、8–16 盎司铁板（jig）加一个挑钩（teaser），或高低钓组挂蛤肉、鱿鱼
+      - 鲭鱼：轻型竿和串钩（出租船一般提供钓具）
+      - 保暖防水衣（外海夏天也冷）、晕船药
+      - 冰箱或冰袋（鲭鱼要马上冰）
+    sources:
+      - title: DMR Chapter 34 Groundfish Regulations（2026-04 紧急修订版，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter34.pdf
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: Federal Register 2026-08134：鲭鱼 Framework Adjustment 17（休闲限额，2026-04-27 生效）
+        url: https://www.federalregister.gov/documents/2026/04/27/2026-08134/fisheries-of-the-northeastern-united-states-framework-adjustment-17-to-the-mackerel-squid-and
+      - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
+      - title: DMR Charter & Head Boats for Hire
+        url: https://www.maine.gov/dmr/fisheries/recreational/charter-head-boats-for-hire
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+  dive:
+    intro: 缅因潜水水冷（夏季水面约 12–16°C，冬季 2–5°C），能见度多在 3–10 米，需要干衣或厚湿衣。礁岸潜点海藻林里有龙虾、石蟹、约拿蟹、海胆、海星和狼鳚，但龙虾不准潜水抓，海胆休闲不能采。合法的潜水收获主要是徒手抓螃蟹、叉鱼，以及缅因居民持非商业扇贝执照在冬季开放日潜水采扇贝。
+    rules:
+      - 叉鱼：需要海钓登记。可以叉的有美首鲽、夏牙鲆、隆头鱼（cunner）、黑鲷（tautog）、黑线鳕、鳕鱼、青鳕、蓝鱼、油鲱等，同样遵守尺寸、限额和季节；禁止叉条纹鲈、黑鲈（black sea bass）、大比目鱼、鲟鱼、大西洋鲑、美洲西鲱。
+      - 龙虾：只能用龙虾笼从船上捕，任何人都不能潜水徒手抓、叉或用网捕。
+      - 螃蟹：徒手抓石蟹、约拿蟹不需要执照。约拿蟹最小 4.75 英寸（约 12.1 cm）、每人每日 50 只，带卵母蟹不能留；Sheepscot、Damariscotta、Medomak 河上游 12/1–4/30 禁捕螃蟹（青蟹除外）。
+      - 扇贝：只有持 Noncommercial Scallop License 的缅因居民能潜水采，最小壳径 4 英寸，每日 1½ 蒲式耳带壳或 1 加仑去壳，只在 DMR 公布的开放日、日出到日落之间；用水肺的要有潜水证书，潜水采的不能同时拖网。
+      - 海胆：只开放给持商业徒手采海胆执照的人，休闲不能采。海参是商业渔业，本站没有核实休闲规定，不建议采。
+      - 软壳蛤不能用呼吸器材潜水挖。
+      - 阿卡迪亚国家公园内按州法，但公园潮池禁止采集。
+    gear:
+      - 干衣（或 7 mm 以上湿衣加头套、手套）
+      - 潜水旗和浮标（港口船多）
+      - 潜水刀、捕捞袋、扇贝量规（4 英寸）、约拿蟹量规
+      - 潮汐表（河口和港湾流急，平潮下水）
+    sources:
+      - title: DMR Spearfishing FAQ（2026-08 存档）
+        url: https://www.maine.gov/dmr/fisheries/recreational/fishing-regulations-tips/spearfishing-FAQ
+      - title: DMR Chapter 25 Lobster and Crab Regulations（25.45 约拿蟹、25.65 Penobscot 河关闭，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter25_11052023_1.pdf
+      - title: 12 MRSA §6421 龙虾和螃蟹执照（徒手或钓线抓螃蟹免执照）
+        url: https://legislature.maine.gov/statutes/12/title12sec6421.html
+      - title: 12 MRSA §6703 扇贝执照（含非商业扇贝执照）
+        url: https://legislature.maine.gov/statutes/12/title12sec6703.html
+      - title: DMR Chapter 11 Scallop Regulations（2026-02-01 紧急修订，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter11_%20ER_02012026.pdf
+      - title: 12 MRSA §6749 海胆执照
+        url: https://legislature.maine.gov/statutes/12/title12sec6749.html
+verified: 2026-12-19

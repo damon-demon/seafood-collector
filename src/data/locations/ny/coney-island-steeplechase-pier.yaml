@@ -1,0 +1,65 @@
+state: ny
+region: nyc
+zone: ny-bight
+name_zh: Coney Island 的 Steeplechase Pier
+name_en: Steeplechase Pier, Coney Island (Brooklyn)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 40.5712
+  lng: -73.9837
+summary: Coney Island 木栈道中段伸进大西洋的长码头，地铁终点站走几分钟就到，是纽约市最方便的海边钓点之一。夏天钓 fluke、porgy、小蓝鱼，春秋有条纹鲈和蓝鱼，夏秋也有人放蟹网捕蓝蟹。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6–9 月最多；2026 年 5/4–8/1 ≥19 英寸、8/2–10/15 ≥19½ 英寸，每日 3 条。码头上钓到的多数不够尺寸。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 ≥9½ 英寸、每日 30 条，5/1–12/31。用蛤肉、沙蚕配高低钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初小蓝鱼（snapper）成群，用小假饵或 spearing；每日 5 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋迁徙季；只能留 28–31 英寸、每日 1 条，4/15–12/15。用饵要用直圆钩。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 码头桩柱附近偶尔有，≥16 英寸的很少。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初偶有；≥16 英寸、每日 1 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋用蟹网（crab ring）或折叠蟹笼；硬壳 ≥4½ 英寸，抱卵母蟹放回。城市水域的蟹吃之前看 DOH 食用建议。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 夏秋成群靠岸时有人用挂钩钓来当条纹鲈的饵；每日 100 条。
+best_time: 5–10 月最好；fluke 6–9 月，蓝鱼、条纹鲈 9–11 月。早晚和涨潮前后人少鱼多。
+access: 坐地铁 D、N、F、Q 线到终点 Coney Island–Stillwell Av，往南走到木栈道（Riegelmann Boardwalk），往西到 MCU Park（Maimonides Park 棒球场）对面就是码头入口。开车走 Belt Parkway，附近有收费停车场，夏季周末很难停。
+mpa:
+  status: none
+  note: 不在海洋保护区内。纽约市所有海湾全年禁止采贝，这里只钓鱼、捕蟹。
+hazards:
+  - 夏季周末游客多，抛竿注意身后行人；不要在游泳区和救生员值守的海滩钓鱼。
+  - 冬季风大浪大，码头面结冰湿滑。
+tips:
+  - 钓鱼的 16 岁以上要先做 DEC 免费海钓登记，捕蟹不用。
+  - 纽约市水域的鱼蟹有州卫生局（DOH）食用建议，条纹鲈、蓝鱼、蓝蟹尤其要少吃，孕妇和儿童更要注意。
+sources:
+  - title: DEC I FISH NY 纽约市钓鱼地图（Steeplechase Pier、地铁）
+    url: https://dec.ny.gov/media/12866
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+  - title: DEC 纽约捕蟹入门
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/crabbing
+verified: 2026-12-19
+tide_station: { id: "8517741", name: Coney Island, distance_km: 0.1 }

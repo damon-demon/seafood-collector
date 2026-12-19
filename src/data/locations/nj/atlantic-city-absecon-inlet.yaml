@@ -1,0 +1,50 @@
+state: nj
+region: south
+zone: atlantic-coast
+name_zh: Atlantic City 的 Absecon Inlet
+name_en: Absecon Inlet, Atlantic City
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 39.3740
+  lng: -74.4135
+summary: Atlantic City 北端、Absecon 灯塔附近的入海口，沿岸护堤和防波堤可以岸钓条纹鲈、黑鱼、蓝鱼和 fluke；从赌场区步行可到，是南部海岸交通最方便的钓点之一。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋夜间涨潮；只留 28–31 英寸、每日 1 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 石堤石缝用绿蟹；≥15 英寸，11/16–12/31 每日 5 条，1/1–2/28 每日 4 条，3 月关闭。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初；≥13 英寸、每日 1 条。
+best_time: 4–12 月；秋季条纹鲈和黑鱼最好。
+access: Atlantic City Expressway 或 US-30 进城，沿 Pacific Ave 往北到城市北端的 Absecon 灯塔和 Gardner's Basin 一带，就是入海口岸边。NJ Transit Atlantic City Line 火车和纽约、费城来的长途大巴都到 Atlantic City，再打车或坐市内公交。具体哪段护堤允许钓鱼、停车规定本站未能核实，以现场标示为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。入海口一带不要采贝，除非分类图确认是 Approved 水域。
+hazards:
+  - 入海口水流急、浪大；石堤湿滑。
+  - 夜间注意人身安全，结伴前往。
+tips:
+  - 16 岁以上要 NJ 免费登记。
+sources:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers（岸钓与防波堤）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
+verified: 2026-12-19
+tide_station: { id: "8534638", name: "Absecon Channel, State Route 87 bridge", distance_km: 1.6 }

@@ -1,0 +1,64 @@
+state: me
+region: penobscot-acadia
+zone: zone-2
+name_zh: Bar Harbor 镇码头与 Bar Island
+name_en: Bar Harbor Town Pier & Bar Island
+kind: harbor
+activities: [ shore, boat, tidepool ]
+coords: { lat: 44.39209, lng: -68.20406 }
+summary: Mount Desert 岛上阿卡迪亚国家公园的门户小镇。镇码头（Town Pier）允许岸钓，夏季有家庭钓鱼船去 Frenchman 湾钓鲭鱼和青鳕；退潮时可以沿沙洲走到属于国家公园的 Bar Island 看潮池（只准看、不准采）。
+species:
+  - id: atlantic-mackerel
+    activities: [ shore, boat ]
+    note: 夏季码头和船上用串钩钓。
+  - id: pollock
+    activities: [ shore, boat ]
+  - id: periwinkle
+    activities: [ tidepool ]
+    no_take: true
+    note: Bar Island 属阿卡迪亚国家公园，潮池禁止采集，看完放回原处。
+  - id: atlantic-rock-crab
+    activities: [ tidepool ]
+    no_take: true
+    note: Bar Island 潮池里常见，只能看。
+  - id: atlantic-seaweed
+    activities: [ tidepool ]
+    no_take: true
+best_time: 鲭鱼 7–9 月；Bar Island 沙洲只在低潮前后约 1.5 小时露出，看准潮汐表（NPS 推荐查 Bar Harbor 潮汐）。
+access: 镇码头是市区海边、Main Street 北端的 Bar Harbor Town Landing，港务长办公室在旁边，船坡低潮和强东风时不能用，停车非常紧张。Bar Island 沙洲入口在 Bridge Street 尽头。
+mpa:
+  status: nearby
+  note: Bar Island 属阿卡迪亚国家公园，公园潮池"禁止采集"；国家公园内游泳海滩、公共码头和公路桥 200 英尺内禁止钓鱼（另有指定例外）。镇码头不属于国家公园，DMR 说可以岸钓。
+  url: https://www.nps.gov/acad/planyourvisit/tidepooling.htm
+hazards:
+  - Bar Island 沙洲涨潮后会被淹没，水流很急，很多游客被困——一定在涨潮前回来，车也不要停在沙洲上。
+  - 夏季游轮季节码头人极多。
+tips:
+  - 坐持证出租船钓鱼的乘客不需要缅因海钓登记；自己在码头钓的要登记。
+operators:
+  - name: Downeast Windjammer Cruise Lines（Vagabond）
+    url: https://downeastwindjammer.com/bay-fishing-trips/
+    phone: "(207) 288-4585"
+    landing: Bar Harbor Inn Pier（Bar Harbor 市区）
+    boats:
+      - Vagabond
+    trips:
+      - type: specialty
+        name: Family Fishing Trip（Frenchman Bay）
+        duration: 约 2.5–3 小时
+        targets:
+          - atlantic-mackerel
+          - pollock
+        season: 夏季，以官网日程为准
+        note: Vagabond 是 Mount Desert 岛本地造的 MDI 45 渔船，每趟限 30 位客人，提供全部钓具，适合家庭和初学者。
+sources:
+  - title: DMR Angler's Guide：Ellsworth to Calais（Bar Harbor Town Landing）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/ellsworth-to-calais
+  - title: 阿卡迪亚国家公园：Tidepooling
+    url: https://www.nps.gov/acad/planyourvisit/tidepooling.htm
+  - title: 阿卡迪亚国家公园：Fishing
+    url: https://www.nps.gov/acad/planyourvisit/fishing.htm
+  - title: Downeast Windjammer Cruise Lines：Bay Fishing Trips
+    url: https://downeastwindjammer.com/bay-fishing-trips/
+verified: 2026-12-19
+tide_station: { id: "8413320", name: BAR HARBOR, distance_km: 0 }

@@ -1,0 +1,57 @@
+state: ma
+region: south-coast
+zone: southern-new-england
+name_zh: Westport Gooseberry Island（与 Horseneck Beach）
+name_en: Gooseberry Island & Horseneck Beach, Westport
+kind: rocky-intertidal
+activities:
+  - shore
+coords:
+  lat: 41.48634
+  lng: -71.03749
+summary: 罗得岛州界旁的 Westport，Gooseberry Island 是一条堤路连着的小礁石岛，四周礁石和急流是岸钓条纹鲈、黑鲷的好地方；旁边的 Horseneck Beach 长沙滩可以冲浪钓。夏季礁石边也能钓到鲷、黑鲈和夏牙鲆。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 岛的外侧礁石和急流，春秋清晨、黄昏和夜里最好。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初。每日 5 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 礁石区，春季 4–5 月和秋季用绿蟹、蛤作饵。至少 16 英寸，每天只能留 1 条超过 21 英寸；1–3 月关闭。
+  - id: scup
+    activities:
+      - shore
+    note: 夏季礁石边。岸钓至少 9.5 英寸，5/1–12/31 每日 30 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 礁石周围。至少 16 英寸，5/16–8/31 每日 4 条，9/1–10/14 每日 2 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 沙底处。岸钓至少 16.5 英寸，5/24–9/23 每日 5 条。
+best_time: 黑鲷 4–5 月、9–11 月；条纹鲈 5–6 月、9–10 月；鲷、黑鲈、夏牙鲆 5–9 月。
+access: 从 Rt 88 南下到 Horseneck Beach，沿 East Beach Road 往东到 Gooseberry Neck 堤路，路口有停车场（是否收费未能核实）。DMF 公共钓点表也列出 Westport 的 Rt 88 大桥钓点。
+mpa:
+  status: none
+  note: 不在保护区。Horseneck Beach 是州立保护区（DCR），夏季游泳区可能限制钓鱼（未能核实，看现场告示）。
+hazards:
+  - 外侧礁石湿滑、浪大，涌浪天容易被浪打下水；夜钓结伴，穿防滑鞋。
+  - 堤路两侧水流急。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）；持罗得岛有效执照的人也可以在 MA 钓（双向互认）。
+  - 黑鲷挂底多，多带铅坠和钩。
+sources:
+  - title: eRegulations：MA Where to Fish in South Shore（DMF 公共钓点表，Westport Gooseberry Island、Rte. 88 Bridge）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-south-shore
+  - title: eRegulations：MA Commonly Caught Species（黑鲷、鲷、黑鲈地点与季节）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/commonly-caught-species
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8447975", name: Westport Harbor, distance_km: 5.3 }

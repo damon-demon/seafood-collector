@@ -1,0 +1,68 @@
+state: nh
+region: great-bay
+zone: state-waters
+name_zh: Great Bay：Adams Point 与天然牡蛎床
+name_en: Great Bay at Adams Point (Durham) – Oyster Beds & Little Bay
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+  - boat
+coords:
+  lat: 43.0908
+  lng: -70.8643
+summary: Great Bay 是新罕布什尔的内海河口，NH 居民持牡蛎执照可以在 9/1–6/30 拾野生牡蛎（Woodman Point、Nannie Island 一带的天然蚝床），也能在开放区挖软壳蛤。Adams Point 是 Great Bay 和 Little Bay 的分界，有下水坡道，春季条纹鲈追鲱鱼进湾，可以划皮划艇或小船去钓。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+      - boat
+    note: 只限居民、持牡蛎执照；9/1–6/30 日出到日落，每日半蒲式耳带壳，徒手、手耙或手钳，不能破冰采。Adams Point 以北的 Little Bay 开放区只在周六 9:00 至日落。Nannie Island 附近 15 英亩、Woodman Point 附近 5 英亩恢复区（橙色浮标）禁采到 2031-10-31，旁边的天然蚝床照常开放。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 只限居民、持挖蛤执照；劳动节次日至 5/31 的周六（Little Bay、Oyster River、Bellamy River 开放区为周六 9:00 至日落），每日 10 夸脱带壳。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 只限居民，不用执照；Little Bay 开放区只在周六 9:00 至日落。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 春季（5–6 月）随河鲱进湾，秋季也有；每日 1 条，28–<31 英寸。
+  - id: winter-flounder
+    activities:
+      - boat
+  - id: hard-clam
+    activities:
+      - tidepool
+    no_take: true
+    note: 硬壳蛤（quahog）在 NH 没有开放季，全年禁采。
+best_time: 牡蛎 9–11 月和春季（7、8 月禁采）；挖蛤要大退潮的周六；条纹鲈 5–6 月最好。冬季湾里会结冰，不能破冰采牡蛎。
+access: Adams Point 在 Durham，Adams Point Rd 尽头，停车位有限，船坡低潮时不能用。湾东岸 Greenland 的 Great Bay Discovery Center（89 Depot Rd）只能放皮划艇、也不是每个潮位都能下水；Newmarket、Chapman's Landing（Stratham，各潮位可用）等处也有下水点。天然蚝床多要坐船或划艇去。
+mpa:
+  status: partial
+  note: 整个 Great Bay 属 Great Bay 国家河口研究保护区（NH Fish and Game 与 NOAA 共管），保护区土地开放钓鱼和狩猎；牡蛎恢复区（橙色浮标）禁采所有双壳贝到 2031-10-31；黄色角浮标的养殖场禁入。Cocheco、Salmon Falls 河到感潮上限禁采贝类。
+  url: https://greatbay.org/
+hazards:
+  - 泥滩很软，退潮后湾里大片露滩，小船、皮划艇容易搁浅，注意涨潮时间。
+  - 春秋水冷、风大，划艇要穿救生衣。
+tips:
+  - 去 Little Bay 开放区的周六 9 点后再听一次热线 1-800-43-CLAMS，看有无临时关闭。
+  - 冬季（12–3 月）在 Squamscott、Lamprey 等支流冰钓胡瓜鱼（rainbow smelt）是当地传统，每人每日 4 液夸脱，鱼要保留头尾。
+sources:
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，Great Bay 保护区第 19 页；访问点第 21–23 页；贝类与牡蛎恢复区第 24–26 页；胡瓜鱼第 15 页）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: eRegulations：NH Shellfish
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+  - title: eRegulations：NH Shellfish Areas（Great Bay 开放/关闭区）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+  - title: eRegulations：NH Coastal Access Sites（Great Bay 访问点）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: eRegulations：NH Great Bay National Estuarine Research Reserve
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/great-bay-national-estuarine-research-reserve
+  - title: N.H. Admin. Code Fis 605.01 Taking of Oysters（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-605.01
+verified: 2026-12-19
+tide_station: { id: "8421897", name: Dover Point, distance_km: 4.3 }

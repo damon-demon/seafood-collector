@@ -1,0 +1,102 @@
+name_zh: 绿青鳕
+name_en: Pollock (Atlantic Pollock)
+scientific: Pollachius virens
+aliases: [ 青鳕, 大西洋青鳕, 绿鳕, Atlantic pollock, Boston bluefish, coalfish, saithe, coley, harbor pollock（幼鱼） ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 肉偏灰、油脂比鳕鱼多、味道更浓，煮熟后变白；新鲜放血的很好吃，炸、炖、做鱼饼都合适。
+activities: [ shore, boat ]
+summary: 鳕科里最爱游动、最能拉的一种：成鱼在外海礁区成群追食，船钓用铁板一次上一串；幼鱼（harbor pollock）夏秋成群进港，在缅因、新罕布什尔的码头和防波堤上很容易钓到。
+identification: |
+  体型流线、比鳕鱼瘦长；下颌略长于上颌（突出），下巴的须很小甚至看不到。三个背鳍、两个臀鳍；尾鳍明显内凹分叉。
+  背面橄榄绿到深绿褐，体侧渐变为黄灰到银灰，腹部白，没有斑点；侧线浅色（灰白）、几乎笔直。
+  外海成鱼常见 5–20 磅（约 60–100 cm），港湾里的幼鱼多为 15–30 cm。
+lookalikes:
+  - name: 大西洋鳕（Atlantic Cod）
+    species: atlantic-cod
+    note: 上颌长于下颌、下巴须明显，全身有密集斑点，侧线浅色但在胸鳍上方明显上弯。
+  - name: 黑线鳕（Haddock）
+    species: haddock
+    note: 黑色侧线和黑色肩斑，体色灰紫，不是绿色。
+  - name: 阿拉斯加狭鳕（明太鱼，Alaska Pollock）
+    scientific: Gadus chalcogrammus
+    note: 名字里也有 pollock，但是北太平洋的另一种鱼（鱼柳、蟹柳的原料），大西洋沿岸没有。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/86096392/medium.jpg
+      credit: (c) George Berninger Jr., some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/86096392
+habitat: 北大西洋两岸，北美从拉布拉多到新泽西，缅因湾和 Scotian Shelf 最多。比鳕鱼更常在中上层游动，成群在岩礁、海脊、沉船上方追鲱鱼、玉筋鱼和磷虾；水深从近岸到 200 米以上。幼鱼前两年在近岸港湾、岩岸和海藻区生活，夏秋常聚在码头桩和防波堤周围。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, south-shore, cape-cod ]
+how_to:
+  methods: 船钓：在外海礁区和海脊上方用铁板（jig）或大号软胶鱼（shad）落底后快速抽动收线，青鳕常在离底几米到中层咬钩；鱼群浮起时抛投也行。岸钓：港口码头、防波堤上用小铁板、亮片、小软饵或鲭鱼串钩钓幼鱼，也可用小块鱼肉。
+  gear: 船钓用中重型竿、30–50 磅编织线、8–16 盎司铁板或大软饵；岸钓用 7–9 英尺轻中型竿、1/2–1 盎司铁板或串钩。
+  best_time: 外海全年有，春秋最好；港湾幼鱼夏末到秋季（约 7–10 月）最多，涨潮和清晨傍晚活跃。
+  tips: 大青鳕拉力强、冲刺猛，泄力要调好。幼鱼很多但个头小，留够吃的就行（各地尺寸规定不同）。
+eating:
+  taste: 肉色偏灰、片状大，油脂较多，味道比鳕鱼浓一些，带一点"鱼味"。
+  prep: 一定要上船马上放血、冰藏，可以去掉沿侧线的深色血合肉，味道会清爽很多。适合炸鱼块、红烧、咖喱、鱼饼、熏制。
+  recipes: [ 炸青鳕鱼块, 咖喱鱼块, 鱼饼（fish cake）, 红烧青鳕, 熏青鳕 ]
+safety:
+  level: low
+  notes:
+    - 和其他鳕科鱼一样可能有线虫类寄生虫，煮熟即可；生吃前必须先冷冻。
+    - 汞含量低到中等。
+regulations:
+  me:
+    status: open
+    status_note: 全年开放。缅因州水域（离岸 3 英里内）不限尺寸、不限数量；联邦水域最小 19 英寸、不限数量。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
+    min_size: 州水域没有最小尺寸；联邦水域全长 19 英寸（约 48 cm）。
+    bag_limit: 不限。
+    methods: 钩钓；也可以叉鱼。
+    other:
+      - 州水域"不限尺寸、不限数量"来自 DMR 2025 年休闲钓鱼单页和 Chapter 34（2026-04 版未另设青鳕限额）；DMR 2026 年 7 月发布的新单页本站未能下载核对。
+      - 码头上钓到的小青鳕（harbor pollock）虽然不限量，也请留够吃的就好。
+    sources:
+      - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
+      - title: DMR Chapter 34 Groundfish Regulations（2026-04 紧急修订，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter34.pdf
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nh:
+    status: open
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 州水域没有最小尺寸；联邦水域（离岸 3 英里外）全长 19 英寸（约 48 cm）。
+    bag_limit: 不限量。
+    other:
+      - 切片去皮后每片要保留至少 2 平方英寸连在一起的皮以便辨认。
+      - 出租船钓的青鳕多数来自联邦水域，按 19 英寸最小尺寸。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 14 页 Pollock）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: open
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 州水域不限；联邦水域至少 19 英寸（48 cm）。
+    bag_limit: 不限。
+    other:
+      - 冬季鳕鱼保护关闭区 11/15–1/31 禁止钩钓（范围见 322 CMR 8.07 地图）。
+      - 岸边防波堤的青鳕多半较小，外海的大。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/347681001/medium.jpg
+  credit: (c) Tino Strauss, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/347681001

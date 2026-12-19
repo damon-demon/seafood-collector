@@ -1,0 +1,46 @@
+state: nj
+region: delaware-bay
+zone: delaware-bay
+name_zh: Cape May Point 的 Sunset Beach（特拉华湾口）
+name_en: Sunset Beach, Cape May Point (Delaware Bay)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 38.9496
+  lng: -74.9685
+summary: Cape May Point 西侧面向特拉华湾的海滩，海边有一战时期的混凝土船 SS Atlantus 残骸，日落很有名。这里属特拉华湾：fluke 最小尺寸 17 英寸；秋季条纹鲈、蓝鱼绕过 Cape May Point 进湾。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25；特拉华湾区 ≥17 英寸、每日 3 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 特拉华湾 3/1–12/31，只留 28–31 英寸、每日 1 条；1–2 月关闭。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋，每日 5 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初；≥13 英寸、每日 1 条。
+best_time: 秋季 9–11 月；夏季 fluke。傍晚看日落顺便钓。
+access: 从 Cape May 市沿 Sunset Blvd（CR-606）往西开到尽头就是海滩，有停车场。没有公共交通直达。
+mpa:
+  status: none
+  note: 不在海洋保护区内。5–6 月鲎（马蹄蟹）上岸产卵，禁止捕捉。
+hazards:
+  - 湾口水流急、离岸流强，不要下水。
+  - 不要爬到混凝土船残骸上。
+tips:
+  - 海滩上的 "Cape May 钻石"（被冲圆的石英卵石）可以捡，是当地特色纪念品。
+sources:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额（特拉华湾 fluke 17 英寸、条纹鲈季节）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ 鱼类规定（禁捕物种）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+verified: 2026-12-19
+tide_station: { id: "8536021", name: "Cape May Point, Sunset Beach", distance_km: 0.4 }

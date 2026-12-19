@@ -1,0 +1,147 @@
+state: ny
+region: east-end
+zone: ny-bight
+name_zh: Montauk 港（West Lake Drive 派对船码头）
+name_en: Montauk Harbor (Lake Montauk), West Lake Drive Docks
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 41.0715
+  lng: -71.9373
+summary: 长岛最东端的 Montauk 是纽约州最有名的休闲出海港之一，West Lake Drive 一带的派对船常年出海：夏季 fluke，夏秋黑鲈、porgy，秋冬黑鱼，冬季去 Block Island 附近和 Cox Ledge 底钓，还有远海 tilefish、金枪鱼长航次。
+species:
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 5–10 月主打，Montauk 以大 fluke（doormat）出名；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 夏季到 12 月；≥16 英寸，9/1–12/31 每日 6 条。
+  - id: scup
+    activities:
+      - boat
+    note: 夏秋，秋季常是混合航次；船上 ≥11 英寸，出租船乘客 9/1–10/31 每日 40 条。
+  - id: tautog
+    activities:
+      - boat
+    note: 秋季到初冬；Montauk 船家按 NY Bight 区季节（10/15–12/22 每日 4 条），≥16 英寸。在罗得岛 Block Island 州水域钓的还要符合罗得岛规定。
+  - id: striped-bass
+    activities:
+      - boat
+    note: 秋季 Montauk Point 外用 diamond jig；28–31 英寸、每日 1 条，4/15–12/15，离岸 3 海里外禁钓。
+  - id: bluefish
+    activities:
+      - boat
+    note: 夏秋；出租船上每日 7 条。
+  - id: atlantic-cod
+    activities:
+      - boat
+    note: 秋冬 Block Island 西南、Cox Ledge 和沉船点会钓到鳕鱼，但这些多在联邦南新英格兰资源区，按 NOAA 规定禁止保留，钓到要放回；只有纽约州水域内（3 海里内）9/1–5/31 可留 ≥23 英寸、每日 5 条。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋远海长航次；≥27 英寸、每人每日 3 条，船方持联邦 HMS 许可。
+  - id: atlantic-bluefin-tuna
+    activities:
+      - boat
+    note: 夏秋近海和远海；按 NOAA 当年公告，2026 年每船每日 2 条（27–73 英寸），trophy 已关闭。
+best_time: 全年有船；fluke 5–10 月，黑鲈、porgy 7–11 月，黑鱼 10–12 月，金枪鱼和 tilefish 长航次夏秋。
+access: 开车走 NY-27（Montauk Hwy）到 Montauk 村，过村子往北走 West Lake Drive 到港口，各船码头有停车场。不开车可坐 LIRR Montauk 线到终点 Montauk 站，再打车约 5 分钟。从纽约市开车约 3 小时。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Lake Montauk（Montauk 港）入口和码头一带是 DEC 全年或 5/1–11/30 季节性不认证贝类区，不要在港内采贝。
+hazards:
+  - Montauk Point 外的 rip（急流区）和 Block Island Sound 浪大，晕船的人提前吃药。
+  - 冬季航次常因风浪取消，出发前打电话确认。
+tips:
+  - 坐纽约持牌派对船不用做海钓登记。
+  - 去罗得岛水域钓鱼的航次，船家一般按两州较严的规定执行。
+operators:
+  - name: Viking Fleet
+    url: https://www.vikingfleet.com/
+    booking_url: https://vikingfleet.com/fishing-trips/
+    phone: 631-668-5700
+    landing: 462 West Lake Drive, Montauk, NY 11954（Montauk 港）
+    boats:
+      - Viking Star
+      - Viking Starship
+    trips:
+      - type: full-day
+        name: Block Island Mixed Bag
+        duration: 约 10 小时
+        targets:
+          - tautog
+          - black-sea-bass
+          - scup
+        note: 在 Block Island 周围底钓黑鱼、黑鲈、porgy 等，用 Viking Star。
+      - type: full-day
+        name: Block Island Blackfish & Sea Bass
+        duration: 约 10 小时
+        targets:
+          - tautog
+          - black-sea-bass
+        season: 秋季（网站写周三到周日出航）
+      - type: specialty
+        name: Coxes Ledge Special
+        duration: 约 12 小时
+        targets:
+          - black-sea-bass
+          - scup
+        note: 周三、周六出航，Viking Star。Cox Ledge 属联邦南新英格兰鳕鱼资源区，鳕鱼禁止保留。
+      - type: multi-day
+        name: Offshore Fishing Trips
+        duration: 30 小时以上
+        targets:
+          - yellowfin-tuna
+          - summer-flounder
+        note: Viking Starship 和 Viking Star 的远海多日航次，钓 tilefish、金枪鱼、wreckfish 和深水底鱼；2027 年时间表已开放预订。
+    note: Montauk 老牌船队，也经营去 Block Island 等地的季节性客运快船。不写价格。
+  - name: Miss Montauk II
+    url: https://www.missmontauk.com/
+    phone: (631) 668-1545
+    landing: 426 West Lake Drive, Montauk（Montauk 港）
+    boats:
+      - Miss Montauk II
+    trips:
+      - type: full-day
+        name: Full Day Fluke
+        depart: "07:00"
+        duration: 约 9 小时（7:00–16:00）
+        targets:
+          - summer-flounder
+          - black-sea-bass
+          - scup
+        season: fluke 开放期间（2026 年 5/4–10/15）
+        note: 另有 6:00–18:00 的加长 fluke 航次。2026 年所有散客航次限人数、需预约（电话或短信），没满可现场上船。
+      - type: full-day
+        name: Fall Bottom Fishing / Blackfish
+        targets:
+          - tautog
+          - black-sea-bass
+          - scup
+        season: 秋季到初冬
+        note: 船上提供绿蟹或白蟹当饵；秋季底钓航次常混有鳕鱼，但在联邦南新英格兰资源区钓到的鳕鱼要放回。
+      - type: specialty
+        name: Striped Bass（Montauk Point）
+        targets:
+          - striped-bass
+        season: 秋季
+        note: 白天在 Montauk Point 用 6–8 盎司 diamond jig；只能留 28–31 英寸、每日 1 条。
+    note: 另有春秋 24 或 36 小时的远海 tilefish 航次（水深可达 900 英尺；tilefish 限额见 NOAA，需船方联邦许可）和剑鱼特别航次。多数航次可租竿，饵和钓具包含在船票内；夏季日间只跑散客，包船在傍晚。不写价格。
+sources:
+  - title: Viking Fleet 首页（码头、电话）
+    url: https://www.vikingfleet.com/
+  - title: Viking Fleet Fishing Trips
+    url: https://vikingfleet.com/fishing-trips/
+  - title: Miss Montauk II（2026 年航次与预约）
+    url: https://www.missmontauk.com/
+  - title: NOAA Fisheries 大西洋东北部休闲法规（南新英格兰鳕鱼禁留，2026-10-02 更新）
+    url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+  - title: DEC 贝类关闭区 Part 41（Lake Montauk）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8510448", name: Lake Montauk, distance_km: 0.3 }

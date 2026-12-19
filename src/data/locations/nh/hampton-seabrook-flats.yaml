@@ -1,0 +1,58 @@
+state: nh
+region: hampton-seabrook
+zone: state-waters
+waters:
+  - hampton-seabrook-estuary
+name_zh: Hampton–Seabrook 河口挖蛤泥滩
+name_en: Hampton-Seabrook Estuary Clam Flats
+kind: mudflat
+activities:
+  - tidepool
+coords:
+  lat: 42.8999
+  lng: -70.8210
+summary: 新罕布什尔最主要的软壳蛤（steamer）产区，Hampton Harbor 大桥内侧两岸退潮后露出大片泥沙滩。只有 NH 居民能挖：每年 11/1–5/31 的周六开放，每人每天 10 夸脱带壳。降雨后常因细菌临时关闭，出发前必打热线。
+species:
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 本河口只在 11/1–5/31 的周六开放（日出前半小时到日落），比其他开放区晚两个月。居民执照放在显眼处，桶上写执照号，每日 10 液夸脱带壳，柄长不超过 18 英寸的手叉。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 只限居民、不用执照；本河口的贻贝只在劳动节次日至 5/31 的周六开放。
+  - id: atlantic-razor-clam
+    activities:
+      - tidepool
+    note: 只限居民、自用，不用执照、不限量，徒手或手持工具。
+  - id: atlantic-rock-crab
+    activities:
+      - tidepool
+    note: 任何人不用执照每日 12 只（徒手或钓），抱卵母蟹放回。
+best_time: 11 月到次年 5 月周六的大退潮（低潮前 1–2 小时到场）。冬季泥滩可能结冰。热线每周五下午更新当周状态。
+access: 河口两岸都能下滩：Hampton 一侧从 Hampton Harbor State Park / State Marina（季节性收费）一带，Seabrook 一侧从 1A 公路大桥南端和 Seabrook 镇船坡（停车只限 Seabrook 居民）一带。大桥附近停车位很少。任何机动车都不能开上泥滩。
+mpa:
+  status: none
+  note: 不在保护区，但只能在 NHDES 划为开放的区域挖；插红桩或贴关闭告示的地方不能挖。Seabrook 镇污水排放口周边长期关闭。
+  url: https://www4.des.state.nh.us/CoastalAtlas/Atlas.html
+hazards:
+  - 涨潮很快，泥滩中间的水道会先灌满，注意退路。
+  - 软泥容易陷脚，不要独自去。
+  - 冬季低温、大风，注意保暖防滑。
+tips:
+  - 出发前打 Clam Flat Hotline 1-800-43-CLAMS 或看 NHDES Coastal Atlas 地图：降雨后细菌超标、红潮都会临时关闭。
+  - 非居民不能采任何贝类，可以抓螃蟹（岩蟹、Jonah 蟹每日 12 只，欧洲青蟹不限）。
+  - 正确挖法：切出一块泥，整块翻过来放回挖出的沟里，挑出够大的蛤，小蛤留在翻过来的泥块里，免得被螃蟹和海鸥吃掉或闷死。
+sources:
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，贝类第 24–27 页，含挖蛤方法）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: eRegulations：NH Shellfish
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+  - title: eRegulations：NH Shellfish Areas（Clam Flat Hotline、开放/关闭区地图）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+  - title: eRegulations：NH Coastal Access Sites
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: N.H. Admin. Code Fis 606.02 Taking of Mollusks（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.02
+verified: 2026-12-19
+tide_station: { id: "8429489", name: Hampton Harbor, distance_km: 0.6 }

@@ -1,0 +1,88 @@
+state: nj
+region: central
+zone: atlantic-coast
+name_zh: Barnegat Light（灯塔防波堤与出海码头）
+name_en: Barnegat Lighthouse State Park Jetty & Barnegat Light Docks
+kind: jetty
+activities:
+  - shore
+  - boat
+coords:
+  lat: 39.7636
+  lng: -74.1052
+summary: Long Beach Island 北端的 Barnegat 灯塔下有一条长防波堤伸向 Barnegat Inlet，岸钓黑鱼、条纹鲈、蓝鱼和 fluke；岛上 Barnegat Light 镇的码头有出海船，夏季钓 fluke、黑鲈，秋冬钓条纹鲈，还有 30 小时的峡谷金枪鱼航次。
+species:
+  - id: tautog
+    activities:
+      - shore
+      - boat
+    note: 防波堤石缝用绿蟹；≥15 英寸，11/16–12/31 每日 5 条，8/1–11/15 只 1 条，3 月和 5–7 月关闭。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 春秋在入海口；只留 28–31 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏秋；出租船上每日 7 条，岸上 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: ≥12.5 英寸；限额按时段 1–15 条。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋峡谷航次；≥27 英寸、每人每日 3 条。
+best_time: 防波堤 4–12 月，秋季条纹鲈和黑鱼最好；出海船夏秋。
+access: 开车走 Garden State Pkwy 63 出口转 NJ-72 过桥上 Long Beach Island，左转沿 Long Beach Blvd 一直往北到 Barnegat Light 镇和灯塔州立公园。没有公共交通直达。州立公园的开放时间和停车规定本站未能核实（NJ 州立公园网站有机器人防护），去之前打电话确认。
+mpa:
+  status: none
+  note: 不在海洋保护区内。入海口和码头一带不要采贝。
+hazards:
+  - 防波堤石头湿滑、缝隙大，穿防滑鞋，浪大时不要走到外端。
+  - Barnegat Inlet 水流急、浅滩多，退潮遇东风时浪很大，小船出入要看海况。
+tips:
+  - 坐登记过的出租船不用自己做 NJ 海钓登记；岸钓 16 岁以上要登记。
+operators:
+  - name: Miss Barnegat Light
+    url: https://www.missbarnegatlight.com/
+    phone: (609) 494-2094
+    landing: 1801 Bayview Ave, Barnegat Light, NJ 08006
+    boats:
+      - Miss Barnegat Light
+    trips:
+      - type: full-day
+        name: Fluke & Sea Bass
+        targets:
+          - summer-flounder
+          - black-sea-bass
+        season: 夏秋
+        note: 日常钓鱼航次不需要预约。
+      - type: specialty
+        name: Striped Bass
+        targets:
+          - striped-bass
+          - bluefish
+        season: 秋冬（2026 年 12/19–20 为当季最后的条纹鲈航次）
+        note: 只留 28–31 英寸、每日 1 条。
+      - type: overnight
+        name: 30 Hour Canyon Tuna
+        duration: 约 30 小时
+        targets:
+          - yellowfin-tuna
+        season: 夏秋
+    note: 1962 年起营业，夏季另有日落游船、海豚和海洋生物观察航次。不写价格。
+sources:
+  - title: Miss Barnegat Light 首页（航次、2026 年 12 月条纹鲈航次）
+    url: https://www.missbarnegatlight.com/
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+verified: 2026-12-19
+tide_station: { id: "8533615", name: "Barnegat Inlet, USCG Station", distance_km: 0.6 }

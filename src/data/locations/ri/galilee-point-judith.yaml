@@ -1,0 +1,138 @@
+state: ri
+region: south-shore
+zone: coastal
+waters:
+  - pj-ponds
+name_zh: Galilee / Point Judith 出海港（Narragansett）
+name_en: Galilee & Point Judith Port, Narragansett
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 41.3790
+  lng: -71.5105
+summary: Point Judith Pond 出海口的 Galilee 是罗得岛最大的渔港，也是 Block Island 渡轮码头。party boat 夏季跑 fluke、黑鲈，春季夜钓鱿鱼，秋冬转 tautog、黑鲈、scup；船程短，适合新手。对岸的 Jerusalem 有州立钓鱼码头（State Pier）。
+species:
+  - id: summer-flounder
+    activities:
+      - boat
+    waters: []
+    note: 船钓 19 英寸，每日 6 条，4/1–12/31；船家夏季每天都有 fluke 航次。
+  - id: black-sea-bass
+    activities:
+      - boat
+    waters: []
+    note: 16 英寸；party/charter 船 5/16–8/31 每日 4 条，9/1–12/31 每日 6 条。
+  - id: scup
+    activities:
+      - boat
+    waters: []
+    note: 船上 11 英寸；party/charter 船 9/1–10/31 每日 40 条，其余开放期 30 条。
+  - id: tautog
+    activities:
+      - boat
+    waters: []
+    note: 秋冬底钓主角，10/15–12/31 每日 5 条，16 英寸；1/1–3/31 关闭。
+  - id: longfin-squid
+    activities:
+      - boat
+    waters: []
+    note: 春季（约 4–6 月）夜钓，船上开灯集鱿鱼；不限量，但要执照（坐持证 party 船的乘客免执照）。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 水道两侧的防波堤和码头岸边，春秋清晨、夜里；28 至不足 31 英寸。
+best_time: 6–9 月 fluke 和黑鲈；4–6 月夜钓鱿鱼；10–12 月 tautog、黑鲈、scup。冬季（1–3 月）黑鲈、scup、tautog 和鳕鱼都不能留，出船前问清楚目标鱼。
+access: Galilee 在 Narragansett 南端，沿 Great Island Road 进港，港区有收费停车场（Block Island 渡轮旺季车位紧张）。州立下水坡道在 Great Island 桥东南侧（DEM 出入点 #5）。
+mpa:
+  status: none
+  note: 不在海洋保护区。Galilee 和 Jerusalem 渔港沿岸 500 英尺内是永久贝类禁止区；Point Judith Pond 和 Harbor of Refuge 全年禁捕冬季比目鱼。
+hazards:
+  - 港内和水道渔船、渡轮进出频繁，水道水流急，划艇、SUP 要远离航道。
+  - 秋冬出海风浪大、气温低，带防水防寒衣物和晕船药。
+tips:
+  - 坐持证 party/charter 船不用买执照；船家一般提供钓具和饵，可另付费租竿、帮忙收拾鱼。所有航次都要先订位。
+  - 船上渔获也要守尺寸、限额，私人船的 tautog 每船每日最多 10 条（party/charter 船不受这条限制）。
+  - 冬季比目鱼在 Point Judith Pond、Potter Pond、Harbor of Refuge 全年禁捕；港外开放水域 3/1–12/31 每日 2 条。
+operators:
+  - name: Frances Fleet
+    url: https://www.francesfleet.com/
+    booking_url: https://booking.attractionsuite.com/Attraction/ec/selectTourDate.action?sid=64&calendarType=PrimaryCalendar
+    phone: (401) 783-4988
+    landing: 33 State Street, Narragansett（Galilee）
+    trips:
+      - type: full-day
+        name: Full Day Fluke & Black Sea Bass
+        depart: "07:00"
+        duration: 约 9 小时（7:00–16:00）
+        targets:
+          - summer-flounder
+          - black-sea-bass
+        season: 夏季每天（约 5 月初至 9 月中）
+      - type: half-day
+        name: 1/2 Day Fluke Fishing
+        depart: 08:00 / 13:00
+        duration: 约 4 小时
+        targets:
+          - summer-flounder
+          - scup
+          - black-sea-bass
+        season: 5 月下旬–6 月下旬周末，6 月下旬–劳动节每天
+      - type: full-day
+        name: Fall Bottom Fishing（黑鲈、scup）
+        depart: "07:00"
+        duration: 约 9 小时（7:00–16:00）
+        targets:
+          - black-sea-bass
+          - scup
+        season: 秋季（11/1–12/31 每天出船）
+      - type: full-day
+        name: Black Fish / Tautog
+        depart: "06:00"
+        duration: 约 9 小时（6:00–15:00）
+        targets:
+          - tautog
+        season: 10/15–12/31 每天
+      - type: twilight
+        name: Night Squid Fishing
+        depart: "19:00"
+        duration: 约 5 小时（19:00–24:00）
+        targets:
+          - longfin-squid
+        season: 约 4 月底–6 月下旬，每周三、五、六晚上
+    note: 官网目前写的鳕鱼航次是往年的——联邦和罗得岛水域现在都不准留鳕鱼，船家说明秋冬航次改钓黑鲈、scup 或 tautog；1–3 月黑鲈、scup、tautog 在罗得岛都关闭（tautog 4/1 才开），冬春航次出发前先打电话问目标鱼。官网的鱿鱼夜钓日期是 2025 年的，金枪鱼航次暂停。另有观鲸船。
+  - name: Island Current Fleet
+    url: https://islandcurrent.com/rhode-island-fishing-charters-ri/
+    booking_url: https://fareharbor.com/embeds/book/islandcurrent/items/calendar/
+    phone: (888) 689-1285
+    landing: Snug Harbor Marina，Wakefield（South Kingstown，Point Judith Pond 西岸；具体集合地点订票后告知）
+    boats:
+      - Island Current III
+    trips:
+      - type: full-day
+        name: Rhode Island Blackfishing
+        depart: "05:00"
+        duration: 约 10 小时
+        targets:
+          - tautog
+          - black-sea-bass
+        season: 秋冬至 12/31（2026 年 12 月每天都有班次）
+    note: 船队主要在纽约 City Island 作业，秋冬到罗得岛 Snug Harbor 跑 76 英尺的 Island Current III。官网仍写着钓鳕鱼，但罗得岛和南新英格兰联邦水域都不准留鳕鱼。包船电话 (917) 417-7557。
+sources:
+  - title: Frances Fleet：Full Day Fishing（2026-10-31 更新）
+    url: https://www.francesfleet.com/trips/full-day-fishing/
+  - title: Frances Fleet：Half Day Fishing
+    url: https://www.francesfleet.com/trips/half-day-fishing/
+  - title: Frances Fleet：Night Trips
+    url: https://www.francesfleet.com/trips/night-trips/
+  - title: Island Current Fleet：Rhode Island
+    url: https://islandcurrent.com/rhode-island-fishing-charters-ri/
+  - title: RI DEM 2026 手册：Party/Charter Boat Directory
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/party-charter-boat-directory
+  - title: RI DEM 2026 手册：Access Sites（Galilee 下水坡道）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/access-sites
+  - title: RI DEM 2026 污染贝类区公告（GA10-5、GA10-6 Galilee、Jerusalem 渔港）
+    url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+verified: 2026-12-19
+tide_station: { id: "8455083", name: "Point Judith, Harbor of Refuge", distance_km: 2.4 }

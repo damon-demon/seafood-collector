@@ -1,0 +1,120 @@
+state: nj
+region: north
+zone: atlantic-coast
+name_zh: Manasquan Inlet（Point Pleasant Beach 与 Brielle 派对船）
+name_en: Manasquan Inlet – Point Pleasant Beach & Brielle
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 40.1026
+  lng: -74.0345
+summary: Manasquan 河入海口两侧是 Manasquan 和 Point Pleasant Beach，内侧 Point Pleasant Beach 的 Broadway Basin 和 Brielle 的 Bogan's 码头停着几条有名的大派对船，全年出海；入海口两侧的长防波堤可以岸钓条纹鲈、黑鱼和蓝鱼。
+species:
+  - id: tautog
+    activities:
+      - shore
+      - boat
+    note: 防波堤和近岸礁石；≥15 英寸，11/16–12/31 每日 5 条，1/1–2/28 每日 4 条，3 月关闭。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 全年主打之一，冬季远海沉船大黑鲈；≥12.5 英寸，限额按时段 1–15 条。
+  - id: scup
+    activities:
+      - boat
+    note: ≥10 英寸、每日 30 条；7–8 月关闭。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 秋冬在入海口和海滩外；大西洋 0–3 海里全年开放，只留 28–31 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏秋；出租船上每日 7 条，岸上 5 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋 24 小时峡谷航次；≥27 英寸、每人每日 3 条。
+best_time: 派对船全年；冬季黑鱼、黑鲈和条纹鲈，夏季 fluke，秋季金枪鱼。防波堤岸钓 10–12 月最好。
+access: 开车走 Garden State Pkwy 再转 NJ-35 到 Point Pleasant Beach 或 Brielle；NJ Transit North Jersey Coast Line 有 Point Pleasant Beach 站，走到 Broadway Basin 约 10 分钟。南防波堤在 Point Pleasant Beach 一侧，北防波堤在 Manasquan 一侧（夏季海滩停车可能收费）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。入海口和码头一带不要采贝。
+hazards:
+  - 防波堤石头湿滑，浪大时不要站在外端；入海口船多、水流急。
+  - 冬季航次常因风浪取消，出发前看船家网站。
+tips:
+  - 坐登记过的出租船不用自己做 NJ 海钓登记。
+  - 岸钓 16 岁以上要 NJ 免费登记。
+operators:
+  - name: Dauntless
+    url: https://www.dauntlessfishing.com/
+    phone: 732-892-4298
+    landing: 47 Broadway（Broadway Basin），Point Pleasant Beach, NJ 08742
+    boats:
+      - Dauntless
+    trips:
+      - type: full-day
+        name: Daily Trip
+        depart: "07:30"
+        duration: 约 8 小时（7:30–15:30）
+        targets:
+          - tautog
+          - black-sea-bass
+          - scup
+        season: 全年每天出航（看天气）
+        note: 2026 年 12 月主打黑鱼，兼钓黑鲈和 porgy；可短信或电话咨询。
+    note: 不写价格。
+  - name: Jamaica（125 英尺）
+    url: https://www.bigjamaica.com/
+    phone: (732) 528-5014
+    landing: Bogan's Deep Sea Fishing Center，800 Ashley Ave, Brielle, NJ 08730
+    boats:
+      - Jamaica
+      - Paramount（100 英尺）
+    trips:
+      - type: overnight
+        name: Offshore Giant Sea Bass / Offshore Wreck Sea Bass
+        depart: "22:00"
+        duration: 17–18 小时
+        targets:
+          - black-sea-bass
+        note: 远海沉船大黑鲈；2026 年 12 月 17–22 日每晚 10 点出航。Paramount 另有 22 小时远海沉船航次。
+      - type: three-quarter
+        name: Striped Bass Special
+        depart: "06:30"
+        duration: 约 8 小时（6:30–14:30）
+        targets:
+          - striped-bass
+          - bluefish
+        note: 只留 28–31 英寸、每日 1 条。
+      - type: full-day
+        name: Sea Bass – 12 Hour Mid-Range Wrecks
+        duration: 约 12 小时
+        targets:
+          - black-sea-bass
+      - type: overnight
+        name: Offshore Tuna Trips
+        duration: 约 24 小时
+        targets:
+          - yellowfin-tuna
+        season: 夏秋
+        note: 峡谷金枪鱼；另有 25 小时和 1.5 天的 tilefish 航次。
+    note: 全年出航，按季节换目标鱼种。不写价格。
+sources:
+  - title: Dauntless 首页（每日航次、2026 年 12 月渔获报告）
+    url: https://www.dauntlessfishing.com/
+  - title: Jamaica 首页（航次与 2026 年 12 月出航日期）
+    url: https://www.bigjamaica.com/
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+verified: 2026-12-19
+tide_station: { id: "8532591", name: "Manasquan Inlet, USCG Station", distance_km: 0.1 }

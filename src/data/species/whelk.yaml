@@ -1,0 +1,135 @@
+name_zh: 峨螺
+name_en: Whelks (Channeled, Knobbed & Lightning)
+scientific: Busycotypus canaliculatus, Busycon carica, Sinistrofulgur sinistrum
+aliases: [ 海螺, 响螺, 美洲响螺, 大海螺, conch, whelk, channeled whelk, knobbed whelk, lightning whelk, scungilli, Busycon sinistrum, Busycon contrarium ]
+category: snail
+edibility: 3
+edibility_note: 吃的是大块的足部肌肉，口感爽脆有嚼劲，切薄片白灼、凉拌或做意式 scungilli 沙拉都好吃；煮久了会很韧。新英格兰俗称 conch，但和加勒比海的皇后凤凰螺不是一类。
+activities: [ tidepool, dive, boat ]
+summary: 美国东岸和墨西哥湾海湾里的大型肉食海螺，专门撬开蛤蜊吃，退潮时在沙泥滩上能捡到，也能用饵笼诱捕；长得慢、成熟晚，各州尺寸规定越来越严。
+identification: |
+  大型梨形螺壳，长 4–9 英寸（约 10–23 cm），螺塔较矮，体螺层很大，下端拖着一条长长的前水管沟。口盖（operculum）是褐色角质的。东岸常见三种（本条一起收录）：
+  沟纹峨螺（channeled whelk，Busycotypus canaliculatus）：右旋（螺口朝下放、开口在右边），壳面较光滑、灰黄色，每层螺肩上有一道深沟（螺层缝很深像一条渠），新鲜的外面有一层毛茸茸的壳皮；最长约 8 英寸。马萨诸塞科德角到佛罗里达东北部。
+  瘤峨螺（knobbed whelk，Busycon carica）：右旋，壳厚重，螺肩上有一圈大的瘤状突起，壳口内面橘红色到黄色；个头最大，可超过 9 英寸。科德角到佛罗里达东北部。
+  闪电峨螺（lightning whelk，Sinistrofulgur sinistrum，旧称 Busycon sinistrum / contrarium）：左旋（开口在左边），壳上有闪电状的褐紫色纵纹；佛罗里达和墨西哥湾为主，往北到北卡。
+  卵是一长串扁圆的卵囊（像一串纸钱或项链，"mermaid's necklace"），常被冲上海滩。
+lookalikes:
+  - name: 皇后凤凰螺（Queen Conch）
+    scientific: Aliger gigas
+    note: 加勒比海和佛罗里达礁岛的大型凤凰螺，壳口外唇向外大大翻开、内面粉红色，和峨螺的梨形壳完全不同。佛罗里达州水域和联邦水域都禁止采集活螺，不要和"conch"这个俗名搞混。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/428264530/medium.jpg
+      credit: (c) H. Zell, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/428264530
+  - name: 北方玉螺（Atlantic Moon Snail / Shark Eye）
+    scientific: Neverita duplicata
+    note: 圆球形、光滑，没有长水管沟，脐孔处有一块深色胼胝；同样在沙滩上找蛤蜊吃，常一起出现。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/12851688/medium.jpeg
+      credit: (c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/12851688
+  - name: 北方峨螺（Waved Whelk / Neptunea）
+    scientific: Buccinum undatum
+    note: 缅因、加拿大冷水里的小型峨螺（多不到 4 英寸），壳面有波浪状纵肋，没有长水管沟；同科的 Neptunea 属唾液腺含四胺毒素（tetramine），处理要去掉唾液腺。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/4405193/medium.jpg
+      credit: (c) licensed media from BioImages DwCA without owner, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/4405193
+habitat: |
+  从科德角到佛罗里达、墨西哥湾的海湾、河口、潮沟和近岸沙泥底，从潮间带低处到二三十米深都有，在硬壳蛤、牡蛎多的地方最常见。白天多半埋在沙里，涨潮和夜里出来觅食；冬季和夏季最热时会钻进沙里不动。
+  它是捕食蛤蜊的高手：用脚抱住蛤，再用螺口的边缘一点点撬开或磨开蛤壳。生长慢，雌螺要好几年（研究多在 5–10 年）才成熟，所以很容易被捕光；多数州有最小尺寸，而且近年都在逐步提高。
+distribution:
+  ma: [ cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+how_to:
+  methods: |
+    徒手捡：退大潮时在海湾的沙泥滩、潮沟边找半埋在沙里的螺（沙面上一道拖痕的尽头常有一只），或者在浅水里涉水、浮潜捡。
+    饵笼（whelk pot）：把装着鲎（horseshoe crab）、鱼头或碎蛤的网袋放进笼里沉到海湾底，隔一两天来收，这是商业捕捞的主要方式；休闲用笼的规定各州差别很大（有的只限居民、要标记、限笼数），先查本州。
+  gear: 网袋或桶、尺寸量规（各州量法不同，有的量壳宽、有的量壳长或"壳高"）、手套、防水靴；用笼的话要符合州规定的笼子、浮标和标记。
+  best_time: 春季到秋季水温回升后最活跃，涨潮和夜里出来觅食；退大潮时在滩上最好找。冬季钻进沙里，很难找到。
+  tips: 只留够尺寸的，量不准就放回——峨螺成熟要好几年。不要把螺壳敲碎取肉再带上岸，很多州规定必须整只带壳上岸。
+eating:
+  taste: 足部肌肉白色、厚实，口感爽脆有嚼劲，味道清甜、带一点海水味，介于鲍鱼和响螺之间；煮过头会变得像橡皮。
+  prep: |
+    整只在开水里煮 5–10 分钟（或先冷冻再解冻）后用叉子把肉旋出来；也可以敲开壳顶取肉。去掉口盖、黑色的内脏和外套膜、那一团唾液腺，刷掉足部表面的黏液和黑膜（可以用盐搓），只留白色的足部肌肉。
+    切薄片快速白灼或爆炒就好；要软的可以先用压力锅煮软再凉拌。
+  recipes: [ 白灼螺片, 凉拌螺片, XO 酱爆螺片, 响螺炖汤, 意式 scungilli 沙拉（罗得岛 snail salad）, 炸海螺丸（conch fritters） ]
+safety:
+  level: caution
+  notes:
+    - 峨螺是吃贝类的肉食螺，会从蛤、贻贝身上累积麻痹性贝毒（PSP），毒素主要在内脏里；赤潮关闭期间有的州也禁采峨螺。处理时把内脏、唾液腺全部去掉、只吃足部肌肉更稳妥。
+    - 本条的三种峨螺和北方冷水的 Neptunea 属不同，一般不认为有四胺毒素问题；但市面上进口的"响螺"、"海螺"有的属于 Neptunea，吃后头痛、头晕、视力模糊、手脚发麻，多半是四胺中毒，及时就医。
+    - 生吃有寄生虫和细菌风险，一定煮熟再吃。
+    - 有的州允许在污染水域捕峨螺（因为只吃足部），这样的螺更要彻底去内脏、煮熟。
+regulations:
+  ma:
+    status: restricted
+    status_note: 州规定沟纹海螺（channeled whelk）和瘤海螺（knobbed whelk）休闲每人每日合计 15 个，用滑槽量规量；量规宽度分阶段加大，2027-04-15 起改为 3¼ 英寸。部分镇把海螺算作贝类，可能还要镇许可（未能逐镇核实）。
+    license: 州没有单独的休闲海螺执照；镇许可要求看各镇（例如 Wellfleet 的贝类定义包括海螺）。
+    min_size: 不能从滑槽量规（chute gauge）中穿过：量规内宽 3⅛ 英寸（到 2027-04-14），2027-04-15 至 2030-04-14 为 3¼ 英寸，之后 3⅜ 英寸。量时口盖（operculum）朝下、尽量平放。
+    bag_limit: 每人每日沟纹海螺和瘤海螺合计 15 个。
+    other:
+      - 只能带壳整个带走、上岸。
+    sources:
+      - title: 322 CMR 6.21 Whelk Conservation and Management（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-21
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+    verified: 2026-12-19
+  ri:
+    status: restricted
+    status_note: 只限罗得岛居民（非居民禁止采、禁止持有）。全年开放，壳高至少 2¼ 英寸，居民每人每日 ½ bushel、每船最多 1 bushel，每人最多放 5 个峨螺笼。
+    license: 罗得岛居民不需要执照；非居民即使持非居民贝类执照也不能采。
+    min_size: 壳高（shell height）至少 2¼ 英寸（约 5.7 cm）：螺缩进壳里、口盖朝下平放，量口盖一侧到壳顶最远点的垂直距离。
+    bag_limit: 居民每人每日 ½ bushel，每船每日最多 1 bushel。
+    methods: 徒手（潜水或涉水）或峨螺笼（whelk pot，每人同时最多 5 个）。日落后 1 小时到日出前 1 小时不能起笼或扰动峨螺笼。笼和浮标要按州规定标记所有者姓名。
+    other:
+      - 上岸前必须整只带壳，不能敲壳取肉，也不能持有被敲开的生螺肉。
+      - 法规允许在 DEM 宣布的污染水域采峨螺（硬壳蛤、牡蛎等不行）。
+      - 峨螺长得慢、多年才成熟，只留够吃的，小的放回。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.8 Whelk）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: RI DEM 2026 手册：Equipment Regulations（笼具标记）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/equipment-regulations
+    verified: 2026-12-19
+  ct:
+    status: open
+    license: 每人每日 ½ bushel 以内（徒手或用峨螺笼）不需要执照；超过 ½ bushel 要 Commercial Whelk Fishing License。用龙虾笼、拖网等其他渔具抓峨螺要相应的执照。
+    min_size: 2026-01-01 起壳长至少 5¼ 英寸（约 13.3 cm，螺尖到水管沟末端）或壳高至少 2⅛ 英寸（约 5.4 cm）；2028-01-01 起提高到 5½ 英寸或 2¼ 英寸。持有的峨螺里不够尺寸的按个数不能超过 3%。
+    bag_limit: 每人每日 ½ bushel（约 4 加仑）。
+    methods: 徒手（退潮在沙泥滩捡、潜水捡）最简单；也可以用峨螺笼（whelk pot）。峨螺笼只能抓峨螺，体积不超过 22,950 立方英寸，顶部开口至少 140 平方英寸（每边至少 10 英寸），饵必须装在网袋里，所有浮标同一颜色，日落后半小时到日出前半小时不能放、收笼。法规要求笼和浮标标上商业执照牌号，没有商业执照的人用笼怎么标记未能核实，用笼前先问 DEEP 海洋渔业处（860-434-6043）。
+    other:
+      - 适用于 channeled whelk（Busycotypus canaliculatus）和 knobbed whelk（Busycon carica）。
+      - 未经租赁人同意，不能在别人的贝类租赁床上放峨螺笼。
+      - 龙虾秋季禁捕期（9/8–11/28）留在水里抓峨螺的笼，必须改成峨螺笼（把顶门拆掉或固定打开）。
+    sources:
+      - title: CT DEEP Marine Fisheries Information Circular（Rev. 11/2024，峨螺尺寸、执照与峨螺笼）
+        url: https://portal.ct.gov/-/media/deep/fishing/commercial/marinecircpdf.pdf?rev=aaa8f80c23f24a5697b246c4909bfc21&hash=E001CD81B1DE0CC88E543A243D0FF580
+      - title: CT DoAg Milford 休闲贝类手册（峨螺每日 ½ bushel）
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: CT DEEP Marine Fisheries News N26-10（禁捕期峨螺笼规定）
+        url: https://portal.ct.gov/-/media/deep/fishing/noticesfishermen/marine-fisheries-news-9-2-2026.pdf?rev=06d41cd2248e4dffb28bea41efd71c04&hash=553516D8CF727389F79E1EFBBEF87E1D
+    verified: 2026-12-19
+  ny:
+    status: open
+    license: 不需要执照，也不需要海钓登记。
+    min_size: 长岛海峡以外：壳长 5½ 英寸（约 14 cm）或壳高 2¼ 英寸；长岛海峡：壳长 5¼ 英寸或壳高 2⅛ 英寸（2028-01-01 起改为 5½ / 2¼ 英寸）。
+    bag_limit: 每人每日 24 只。
+    methods: 手捡或潜水手抓。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/126787091/medium.jpg
+  credit: (c) Kelly L. O'Donnell, some rights reserved (CC BY-NC), uploaded by Kelly L. O'Donnell
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/126787091

@@ -1,0 +1,98 @@
+state: ny
+region: south-shore
+zone: ny-bight
+name_zh: Freeport Nautical Mile 派对船码头
+name_en: Freeport Nautical Mile (Woodcleft Avenue), Freeport
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 40.6389
+  lng: -73.5826
+summary: Nassau 县 Freeport 的 Woodcleft Avenue 运河沿岸叫 Nautical Mile，一排海鲜餐馆和出租船码头，船从 Jones Inlet 出海钓 fluke、黑鲈、porgy、黑鱼和条纹鲈，夏秋也有金枪鱼航次。从纽约市坐 LIRR 火车可以到 Freeport。
+species:
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 夏季主打；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: ≥16 英寸；5/16–8/31 每日 3 条，9/1–12/31 每日 6 条。
+  - id: scup
+    activities:
+      - boat
+    note: 船上 ≥11 英寸；出租船乘客 9/1–10/31 每日 40 条。
+  - id: tautog
+    activities:
+      - boat
+    note: NY Bight 区 10/15–12/22 每日 4 条、4 月每日 2 条，≥16 英寸。
+  - id: striped-bass
+    activities:
+      - boat
+    note: 春秋；28–31 英寸、每日 1 条，4/15–12/15，离岸 3 海里外禁钓。
+  - id: bluefish
+    activities:
+      - boat
+    note: 出租船上每日 7 条。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋远海航次；≥27 英寸、每人每日 3 条，船方持联邦 HMS 许可。
+best_time: 4–12 月；fluke 6–9 月，黑鲈和 porgy 夏秋，黑鱼 10–12 月，金枪鱼 7–10 月。
+access: 坐 LIRR Babylon 线到 Freeport 站，往南约 2 公里到 Woodcleft Ave（可坐出租车）。开车走 Meadowbrook State Pkwy 或 Sunrise Hwy 到 Freeport，Woodcleft Ave 沿路有停车场。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Freeport 运河和 Hempstead 湾西部是 DEC 不认证贝类区，不要采贝。
+hazards:
+  - Jones Inlet 口退潮遇东南风时浪很大，小船出入要看海况。
+tips:
+  - 坐纽约持牌派对船/包船的乘客不用做海钓登记。
+operators:
+  - name: Captain Lou Fleet
+    url: https://www.captloufleet.com/
+    booking_url: https://www.captloufleet.com/trip-calendars
+    phone: "(516) 623-5823"
+    landing: 31 Woodcleft Avenue, Freeport, NY 11520
+    boats:
+      - Captain Lou VII
+      - Starstream VIII
+      - Atlantic Pearl
+    trips:
+      - type: half-day
+        name: Half-day fishing
+        targets:
+          - summer-flounder
+          - black-sea-bass
+          - scup
+        note: 网站写有半日、全日和夜钓航次，季节不同主打鱼种不同；具体日期看网站航次日历。
+      - type: full-day
+        name: Black Sea Bass / Porgy、Blackfish
+        targets:
+          - black-sea-bass
+          - scup
+          - tautog
+        note: 黑鲈、porgy 夏秋，黑鱼秋冬（NY Bight 区 10/15–12/22）。
+      - type: twilight
+        name: Night / Striped Bass
+        targets:
+          - striped-bass
+          - bluefish
+        note: 条纹鲈只能留 28–31 英寸、每日 1 条。
+      - type: specialty
+        name: Tuna Trips
+        targets:
+          - yellowfin-tuna
+        note: 夏秋远海金枪鱼航次；另有 Super Offshore Wreck Fishing（远海沉船底钓）。
+    note: 1948 年起在 Freeport 营业的老船队，办公室每天 9:00–17:00。网站 2026 年仍在更新、可在线订票，但航次日历是外部订票系统，具体日期本站未逐一核实。不写价格。
+sources:
+  - title: Captain Lou Fleet 首页
+    url: https://www.captloufleet.com/
+  - title: Captain Lou Fleet Fishing Trips
+    url: https://www.captloufleet.com/fishing-trips
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+  - title: DEC 贝类关闭区 Part 41
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+verified: 2026-12-19
+tide_station: { id: "8516411", name: "Freeport, Baldwin Bay", distance_km: 0.7 }

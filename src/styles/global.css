@@ -2041,3 +2041,31 @@ p {
   font-size: 1rem;
   margin: 8px 0 4px;
 }
+
+/* 全美物种页：按州折叠的地点名单 */
+.where-states {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+}
+.where-state {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 6px 12px;
+  background: var(--card);
+}
+.where-state summary {
+  cursor: pointer;
+  padding: 2px 0;
+}
+.where-state[open] summary {
+  margin-bottom: 6px;
+}
+.loc-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  list-style: none;
+  margin: 0 0 6px;
+  padding: 0;
+}

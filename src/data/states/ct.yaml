@@ -1,0 +1,184 @@
+name_zh: 康涅狄格
+name_en: Connecticut
+coast: atlantic
+order: 5
+timezone: America/New_York
+agency:
+  name: 康涅狄格能源与环境保护局（CT DEEP）海洋渔业处；贝类区由州农业部水产局（DoAg Bureau of Aquaculture）管理
+  url: https://portal.ct.gov/deep/fishing/saltwater/saltwater-fishing
+license_summary: 16 岁及以上在海水区（长岛海峡和各河流分界线以下的感潮河段）从岸上或船上钓鱼、用鱼枪、抓饵鱼，都要 Marine Waters Fishing License（2026 年居民 18–64 岁 $10、16–17 岁 $5、65 岁以上免费但每年要重新领；非居民 $15，非居民 3 日 $8，居民 1 日 $5），或者买含淡水的 All Waters License；执照按自然年发，12/31 到期。16 岁以下、在 DEEP 登记的 party/charter 船上付费乘客不需要执照。持有效缅因、马萨诸塞、罗得岛、纽约海水执照的外州人可以直接在康州海水钓鱼（康州居民必须买康州执照）。抓蓝蟹、Jonah crab、用鱿鱼钩钓鱿鱼不要执照；抓龙虾（笼子或潜水徒手）要单独的 Personal Use Lobster License（$60，最多 10 个笼，年底交渔获报告）。贝类（蛤、牡蛎、贻贝、扇贝）DEEP 不发执照，由各沿海镇的 Shellfish Commission 发许可、定限额，Milford 的州管休闲区免许可。2026 年免费钓鱼日：5/9（不用执照），6/21 和 8/8 为免费执照日（要先在网上领免费一日执照）；2027 年日期待公布。
+zones:
+  - id: lis
+    name_zh: 长岛海峡（康州水域）
+    short_zh: 长岛海峡
+    name_en: Long Island Sound (Connecticut marine district)
+    range: Greenwich（纽约州界）至 Stonington 的 Pawcatuck 河口（罗得岛州界）的全部康州海水区，向南到长岛海峡中的州界，以及各河流内陆/海水分界线（demarcation line）以下的感潮河段。康州海水钓鱼规定全州一致，不分区；龙虾属 ASMFC 第 6 龙虾管理区（LMA 6：长岛海峡和 Block Island Sound 西部），每年 9/8–11/28 禁捕。
+regions:
+  - id: west
+    name_zh: 西部（Greenwich–Stratford）
+    description: Fairfield 县海岸：Greenwich、Stamford、Norwalk、Westport、Fairfield、Bridgeport、Stratford。离纽约最近，潮差最大（约 2 米）。Sherwood Island 州立公园岸钓；Greenwich、Darien、Norwalk、Westport、Fairfield 有镇属休闲贝类区（要买镇许可，季节多在秋冬到春）。
+    zones: [ lis ]
+    tide_station: { id: "8467150", name: "BRIDGEPORT", lat: 41.17582, lng: -73.18397 }
+  - id: central
+    name_zh: 中部（Milford–Westbrook）
+    description: New Haven 县和 Middlesex 县海岸：Milford、West Haven、New Haven、Branford、Guilford、Madison、Clinton、Westbrook。Silver Sands 州立公园外的 Milford 州管贝类区免许可挖蛤；Hammonasset 州立公园 Meigs Point jetty 钓 tautog、bluefish；Clinton 外港冬季（11–4 月）开放挖蛤。
+    zones: [ lis ]
+    tide_station: { id: "8465705", name: "New Haven Harbor, New Haven Reach", lat: 41.28330, lng: -72.90830 }
+  - id: east
+    name_zh: 东部（Old Saybrook–Stonington）
+    description: 康涅狄格河口以东的 New London 县：Old Lyme、East Lyme（Niantic）、Waterford、New London、Groton、Stonington。水较清、礁石多，tautog 和黑鲈最好；Niantic、Waterford 是主要 party boat 港口；Niantic 河挖蛤、秋冬抓海湾扇贝、夏秋抓蓝蟹；New London 的 Fort Trumbull 码头 24 小时可钓。潮差较小（约 0.8 米）。
+    zones: [ lis ]
+    tide_station: { id: "8461490", name: "NEW LONDON, State Pier", lat: 41.37167, lng: -72.09556 }
+waters:
+  - id: enhanced-shore
+    name_zh: 加强岸钓点（Enhanced Opportunity Shore Fishing Sites）
+    short_zh: 加强岸钓点
+    zone: lis
+    description: DEEP 指定的约 45 处岸钓点（多数是州立公园和市镇公园的海滩、码头、jetty，如 Sherwood Island、Silver Sands、Hammonasset、Fort Trumbull、Rocky Neck、Bluff Point、Harkness、Stonington 镇码头等，现场有标牌）。在这些点岸钓，夏季比目鱼（fluke）最小尺寸放宽到 17 英寸（约 43 cm），其他地方是 19 或 19.5 英寸。为方便执法，这些点都不在下水坡道或码头旁边，不要把船钓的鱼带到这里按 17 英寸算。
+alerts:
+  - title: CT DEEP 渔民公告（Notices to Fishermen）
+    url: https://portal.ct.gov/deep/fishing/notices-to-fishermen
+    note: 年内变更、龙虾秋季禁捕提醒、新法规都先在这里发。截至 2026-12-19：根据 Public Act 26-101，条纹鲈每年 12/1–3/31 只能钓后放生（本季到 2027-03-31，4/1 恢复可留）。海洋渔业处电话 860-434-6043。
+  - title: CT DEEP 2026 海水钓鱼物种规定（Species Regulations）
+    url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+    note: 2026 年黑鲈（15.5 英寸、每日 4 条、5/16–11/25 不再中途关闭）和 bluefish（每日 5 条）有变化，其他与 2025 年相同。尺寸、限额、季节以这页为准。
+  - title: CT DoAg 休闲贝类区热线、地图与各镇联系方式
+    url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+    note: 挖蛤前当天打该镇热线（如 Clinton 860-664-6444、Niantic 河 860-444-5812、Milford 由 DoAg 203-874-0696 第 4 项）确认开放；大雨后各区会关闭至少 7 天。各镇许可、限额都不一样。
+  - title: CT DoAg 贝类区行政关闭（Administrative Closures）
+    url: https://portal.ct.gov/doag/aquaculture/administrative-closures
+    note: 截至 2026-12-19：Greenwich 部分贝类区待重新分类关闭（2026-02-26 起）、Greenwich Point 东南一带和 Madison 部分 Approved 区因水质站不达标关闭（2026-01-01 起）。
+activities:
+  tidepool:
+    intro: 康州的"赶海"主要是在长岛海峡沿岸的镇属休闲贝类区挖硬壳蛤（quahog，小的叫 littleneck、cherrystone）、软壳蛤（steamer）和竹蛏，捡牡蛎和贻贝；Niantic 河等少数地方秋冬还能抓海湾扇贝。州环保局（DEEP）不发贝类执照，由各镇 Shellfish Commission 发许可、定限额和季节，只能在州农业部水产局（DoAg）划定的 Approved 或 Conditionally Approved（开放中）休闲区挖，大雨后会临时关闭。Milford 的州管休闲区免许可、免费。
+      没有加州、俄勒冈那种礁石潮池可采；退潮时在沙泥滩、碎石滩挖。西部潮差约 2 米、东部不到 1 米，西部退潮露出的滩更大。
+    rules:
+      - 许可：各镇自己发（Town Shellfish Permit），费用、年龄起点、居民/非居民价格都不同（如 Clinton 13 岁以上要许可，居民 $25、非居民 $75、一日 $25；Niantic 河一日居民 $10、非居民 $15）；部分镇只卖给本镇居民（如 Stamford）。许可要挂在外衣上、随时能出示。Milford 的州管休闲区（Silver Sands–Walnut Beach 和 Bayview–Morningside 海滩外）不要许可。Marine Waters 钓鱼执照不包括贝类。
+      - 只准在 DoAg 划为 Approved 或 Conditionally Approved 且当时开放的休闲区挖，不含私人租赁、特许养殖床；Restricted、Prohibited、Conditionally Approved-Closed 区一律禁采，作饵也不行。现场的红白标志：白面朝你的一侧是休闲区，红面是关闭区；状态牌白色=开放、红色=关闭。大雨（各区 1.5–3 英寸）后关闭至少 7 天，当天打该镇热线确认。
+      - 州法最低要求：硬壳蛤厚度不少于 1 英寸、而且不能穿过内径 1.5 英寸的量环（CGS 26-252）；蛤耙、蚝钳等工具齿距至少 1 英寸；海湾扇贝只能留有清晰生长纹的成年扇贝，每年 4/1–10/1 和日落到日出禁采（CGS 26-288）。多数镇另规定牡蛎至少 3 英寸、软壳蛤 1.5–2 英寸、竹蛏 1.5–5 英寸（镇与镇差别大）。
+      - 限额按镇，多为每人每日 ¼–½ bushel（¼ bushel = 1 peck = 2 加仑），牡蛎常另限个数（Niantic 河每日 30 个、Greenwich 12 个）；Milford 州管区每人每日各种贝类合计 ½ bushel（约一个 5 加仑桶）。未满龄的孩子跟着持证大人帮忙时，合计不能超过一个限额。
+      - 季节按镇：Clinton 外港 11/1–4/30 开放；Greenwich 秋末到初春；Waterford 1–3 月关闭；Niantic 河 B、F 区每年约 5/1–11/15 因停泊船只关闭，牡蛎 5–8 月禁采（只在带 "R" 的月份采）；扇贝只在少数镇开季（Niantic 河 11/15–1/31）。
+      - 只能在日出到日落之间挖（Clinton 放宽到日出前、日落后 30 分钟）；多数镇禁止潜水、浮潜采贝（如 Niantic 河）；盐沼草里、游泳海滩 5/1–9/30 期间不能挖（Greenwich 等）。
+      - 休闲采的贝类只能自己和家人吃，不能卖或交换。不能把长岛海峡以外来的贝类放进长岛海峡；不要把贝类挂在码头或船边暂养。
+      - 食品安全：DoAg 监测贝毒，Groton 一带偶有麻痹性贝毒（PSP）关闭（最近 2020、2023 年），康州至今没有 PSP 病例；夏季弧菌风险高，采后马上冰镇、放能排水的容器，硬壳蛤和牡蛎冷藏最多 7 天、软壳蛤和贻贝 3–4 天。免疫力低下、肝病、糖尿病患者、65 岁以上、孕妇和 6 岁以下儿童不要吃生的或半生的贝类；身上有伤口尽量别下海水。
+    gear:
+      - 镇贝类许可（挂在外衣上）和潮汐表
+      - 1.5 英寸内径量环（硬壳蛤）、量尺（牡蛎 3 英寸、软壳蛤、竹蛏）
+      - 齿距至少 1 英寸的蛤耙（quahog rake）或短柄手耙；挖软壳蛤用窄铲或叉
+      - 桶或网袋（按镇限额，¼ bushel = 2 加仑）
+      - 涉水靴或胶靴、厚手套（牡蛎壳很锋利）
+      - 冷藏箱和冰
+    sources:
+      - title: CT DoAg Recreational Shellfishing
+        url: https://portal.ct.gov/doag/aquaculture1/aquaculture/recreational-shellfishing
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+      - title: CT DoAg Shellfish Growing Area Classifications
+        url: https://portal.ct.gov/doag/aquaculture/shellfish-area-classifications
+      - title: CT DoAg 有害藻华与贝毒监测（Harmful Algal Blooms）
+        url: https://portal.ct.gov/doag/aquaculture/harmful-algal-blooms
+      - title: CT DoAg Milford 休闲贝类手册（Milford Recreational Shellfishing）
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇费用、限额参考，可能已变）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+      - title: 康州法典第 492 章 Shell Fisheries（CGS 26-252 硬壳蛤尺寸、26-288 扇贝）
+        url: https://www.cga.ct.gov/current/pub/chap_492.htm
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+  shore:
+    intro: 康州岸钓集中在长岛海峡沿岸的州立公园、市镇公园和钓鱼码头：春天（4–6 月）条纹鲈、冬季比目鱼，夏天 fluke、scup、bluefish 和蓝蟹，秋天（10–11 月）tautog 和 bluefish 最好。DEEP 指定的"加强岸钓点"fluke 只要 17 英寸，scup 岸钓全州 9.5 英寸，最适合想带鱼回家的新手。州立公园一般 8:00 到日落开放，Fort Trumbull 码头 24 小时可钓。
+    rules:
+      - 16 岁及以上要 Marine Waters Fishing License（或 All Waters License）。在康州海水上、或任何紧邻感潮水域的陆地、码头、路边，身上的鱼不管在哪里钓的，都必须符合康州的尺寸、限额和季节。不合规定的鱼要立即无伤放回。
+      - 2026 年主要规定：条纹鲈每日 1 条、只能留 28 英寸至不足 31 英寸（约 71–79 cm）的，每年 12/1–3/31 只能钓后放生；用天然饵钓条纹鲈必须用 inline circle hook，禁止用鱼枪或鱼钩（gaff）。Fluke 每日 3 条，5/4–8/1 至少 19 英寸、8/2–10/15 至少 19.5 英寸，加强岸钓点 17 英寸。Scup 每日 30 条、5/1–12/31，岸钓至少 9.5 英寸。黑鲈每日 4 条、至少 15.5 英寸（不含尾鳍丝）、5/16–11/25。Tautog 至少 16 英寸：4/1–4/30 和 7/1–8/31 每日 2 条，10/10–11/28 每日 3 条。Bluefish 每日 5 条（含小 snapper）不限尺寸。Weakfish 每日 1 条、至少 16 英寸。冬季比目鱼每日 2 条、至少 12 英寸、4/1–12/31。鲱鱼类（alewife、blueback herring）全州禁捕。
+      - 长度是全长：从吻端量到尾巴末端，可以把尾鳍捏拢量最长；黑鲈不算尾鳍上的丝。限额按人算，不能几个人凑在一起；放进桶、冷藏箱、串绳的鱼就算留了，不能再换更大的（禁止 culling/high-grading）。
+      - 蓝蟹不要执照：5/1–11/30 开放，硬壳至少 5 英寸、软壳 3½ 英寸（背甲两侧尖刺之间），不限数量；抱卵母蟹必须放回；只能带整只（不能只带蟹肉、每只身体最多配两只钳）。可以用抄网、手线、trot line、星形蟹笼、直径不超过 26 英寸的无顶圆形笼，禁用 Chesapeake 式蟹笼；所有蟹具必须有人看着。
+      - 饵鱼（银汉鱼、mummichog、沙鳗、bunker 等）用执照可以捕，限用撒网、20×15 英寸以内的小鱼笼、4×4 英尺以内的伞网、直径 36 英寸以内的抄网、30 英尺以内的拖网（seine）、最多 2 个鳗鱼笼。Bunker（menhaden）每日 50 条或 5 加仑（取较多者）。
+      - 州立公园：康州车牌免费停车，外州车牌旺季收费。夜钓时开车进公园要停车许可（parking permit），每天 6:30–8:00 车辆不能进日间区；走路进去的人要带着钓具和执照、在钓鱼。Hammonasset 旺季（5–10 月）白天只准在 Meigs Point 和 West Beach 两个 jetty 钓，夜里全海滩可钓；Sherwood Island 4/15–9/30 只准在 Sherwood Point 和东、西 jetty 钓，淡季全海滩 8:00 到日落可钓。
+    gear:
+      - 7–9 英尺中型纺车竿，2–4 oz 铅坠
+      - inline circle hook（用活饵、死饵、切块饵钓条纹鲈时必须用）
+      - bucktail jig 配软饵或鱿鱼条（钓 fluke）
+      - 小钩配蛤肉、鱿鱼（钓 scup），绿蟹（钓 tautog）
+      - 抄网、无顶圆形蟹笼、鸡腿或鱼头作蟹饵
+      - 量鱼尺、头灯、冷藏箱
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Marine Recreational Fishing：Regulatory Terms and Additional Restrictions
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/definitions
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+      - title: CT DEEP Enhanced Opportunity Shore Fishing Program
+        url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+      - title: CT DEEP Shore Fishing in Coastal State Parks
+        url: https://portal.ct.gov/deep/fishing/saltwater/shore-fishing-in-coastal-state-parks
+      - title: CT DEEP Fisheries Licenses, Permits（2026 年执照费用和免费钓鱼日）
+        url: https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits
+      - title: CT DEEP Marine Fisheries News N26-17（2026-11-23：条纹鲈 12/1–3/31 只能放生）
+        url: https://portal.ct.gov/-/media/deep/fishing/noticesfishermen/n26-17_2026-11-23_striped-bass-season.pdf?rev=21ba0b9d36844dab8ab87d44158a1883&hash=5E7528A6BD106DBC06F69D5E0566BF3C
+      - title: Connecticut Public Act 26-101（条纹鲈冬季只能放生）
+        url: https://cga.ct.gov/2026/ACT/PA/PDF/2026PA-00101-R00HB-05333-PA.PDF
+  boat:
+    intro: 康州出海都在长岛海峡里，不用过大洋沙洲，风浪相对小，适合新手：party boat（open boat，按人买票）集中在东部的 Niantic、Waterford，春夏钓 scup、黑鲈、fluke、条纹鲈和 bluefish，5–6 月傍晚有钓鱿鱼航次，10–11 月钓 tautog。往东可以跑到 Block Island Sound、Montauk 一带；出了康州水域按所在水域规定钓，回到康州水域时船上的鱼仍须符合康州规定。
+    rules:
+      - 16 岁及以上要 Marine Waters Fishing License；在 DEEP 登记的 party/charter 船上付费乘客免执照。只是带着在纽约、罗得岛水域钓的鱼路过康州水域、回外州上岸的，不需要康州执照，但鱼的尺寸、数量、季节必须同时符合康州规定。
+      - Party/charter 付费乘客另有放宽：scup 9/1–10/31 每日 40 条（其他时间 30 条）；黑鲈季节延长到 5/16–12/31、9/1 起每日 6 条（之前 4 条）；bluefish 每日 7 条。其他鱼和岸钓、私人船相同（见岸钓规定）。
+      - 龙虾：要 Personal Use Lobster License（$60），每人最多 10 个笼、每个笼要挂州发的笼牌，浮标和笼上要烙上执照牌号（至少 ¾ 英寸高），所有浮标同一颜色，船上要竖一个浮标示意；每年底交渔获报告（没出海也要报"did not fish"）。每年 9/8–11/28 禁捕，笼具要收上岸（9/8–9/21 收笼、11/15 起可下笼、11/22 起可放饵）。背甲长 3⅜–5¼ 英寸（约 8.6–13.3 cm，从眼窝后缘量到背甲末端）；抱卵、去卵、尾扇有 V 形缺口（v-notch）的母龙虾都不能留。日落后半小时到日出前半小时不能放、收笼；航道、5/1–10/15 期间的停泊区不能放浮标。龙虾笼不能留蓝蟹和条纹鲈；在联邦水域（EEZ）每人最多持有 6 只。
+      - 长岛海峡龙虾属南新英格兰种群，ASMFC 2025 年评估为严重枯竭、数量和补充量都是历史最低，主要原因是水温升高和病害；能抓到的很少，不要期望高。
+      - 峨螺（channeled、knobbed whelk，conch）：每人每日 ½ bushel 以内不要执照（徒手或峨螺笼）；2026-01-01 起壳长至少 5¼ 英寸或壳高 2⅛ 英寸（2028 年起 5½ 英寸 / 2¼ 英寸）。峨螺笼顶部开口至少 140 平方英寸、饵要装网袋、笼和浮标要标记，不能放在别人的贝类租赁床上。
+      - Jonah crab 每日 50 只、不要执照，抱卵母蟹放回；用鱿鱼钩钓鱿鱼不要执照、只限自用。
+      - 联邦管理的鱼：鳕鱼、黑线鳕、青鳕按 NOAA 联邦规定；钓金枪鱼、旗鱼、剑鱼和除角鲨（dogfish）以外的鲨鱼要 NOAA HMS 许可证。
+      - 水肺潜水员必须用潜水旗或浮标标出位置，船只要离潜水标志至少 100 英尺（CGS 15-135）。
+    gear:
+      - 救生衣（康州州立公园提示：10/1–5/31 划船必须穿，12 岁以下全年都要穿）、VHF 无线电
+      - 量鱼尺、蟹/龙虾量规（3⅜ 英寸）
+      - 中重型船钓竿，2–8 oz 铅坠，高低钩组（钓 scup、黑鲈）
+      - 鱿鱼钩和集鱼灯（5–6 月傍晚钓鱿鱼）
+      - 绿蟹或 Asian shore crab（钓 tautog），bucktail（钓 fluke）
+      - 冷藏箱和冰、晕船药
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Saltwater License FAQ（party/charter 乘客豁免、过境、互认）
+        url: https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions
+      - title: CT DEEP Guidelines for Personal Use Lobster Fishing（Rev. 4/2024）
+        url: https://portal.ct.gov/-/media/deep/fishing/fishing_forms/pu_lobster_guidelines.pdf?rev=72abf020c61a4e56b2916c6ed78823a1&hash=1C9F65A0D83E9AB48558836A23CDB8E6
+      - title: CT DEEP Marine Fisheries News N26-10（2026-09-02：龙虾秋季禁捕提醒）
+        url: https://portal.ct.gov/-/media/deep/fishing/noticesfishermen/marine-fisheries-news-9-2-2026.pdf?rev=06d41cd2248e4dffb28bea41efd71c04&hash=553516D8CF727389F79E1EFBBEF87E1D
+      - title: CT DEEP Marine Fisheries Information Circular（峨螺尺寸、峨螺笼规定，Rev. 11/2024）
+        url: https://portal.ct.gov/-/media/deep/fishing/commercial/marinecircpdf.pdf?rev=aaa8f80c23f24a5697b246c4909bfc21&hash=E001CD81B1DE0CC88E543A243D0FF580
+      - title: ASMFC American Lobster（2025 年种群评估）
+        url: https://asmfc.org/species/american-lobster/
+      - title: NOAA Fisheries 新英格兰/中大西洋休闲钓鱼规定
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: 康州法典第 268 章（CGS 15-135 潜水标志）
+        url: https://www.cga.ct.gov/current/pub/chap_268.htm
+  dive:
+    intro: 康州潜水以东部的礁石岸、岩堤和 jetty 为主（水通常偏浑，夏季能见度好的日子才值得下），可以徒手抓龙虾（每个潜水员都要 Personal Use Lobster License）、捡峨螺，用鱼枪打 tautog、黑鲈等（要 Marine Waters License）。长岛海峡潮流和船只往来多，要算好平潮、挂潜水旗。
+    rules:
+      - 用鱼枪打鱼要 Marine Waters Fishing License，尺寸、限额、季节和钓鱼相同（tautog 16 英寸、黑鲈 15.5 英寸等）。条纹鲈禁止用鱼枪、鱼钩捕捉，只能钓。
+      - 潜水抓龙虾：每个下水抓龙虾的人都要自己的 Personal Use Lobster License，不用船时执照和牌号要放在下水点备查；抓到立即量（3⅜–5¼ 英寸），禁止用鱼枪、钩子，壳被刺穿的龙虾不能留；9/8–11/28 禁捕；抱卵和 v-notch 母龙虾放回。
+      - 峨螺每人每日 ½ bushel 以内不要执照，壳长至少 5¼ 英寸或壳高 2⅛ 英寸。
+      - 贝类按各镇规定，很多镇禁止潜水、浮潜采贝（如 Niantic 河）；下水前问清楚该镇。
+      - 水肺潜水必须用潜水旗或浮标标出位置，除紧急情况外要在标志 50 英尺内浮出；船只必须离标志 100 英尺以外（CGS 15-135）。
+    gear:
+      - 7 mm 湿衣或干衣、头套、手套（长岛海峡冬春很冷）
+      - 潜水旗和浮标
+      - 龙虾量规（3⅜ 英寸）、网袋
+      - 鱼枪（打 tautog、黑鲈）
+      - Personal Use Lobster License、Marine Waters License
+      - 潜伴和潮汐表（平潮下水）
+    sources:
+      - title: CT DEEP Saltwater License FAQ（鱼枪需要执照）
+        url: https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions
+      - title: CT DEEP Marine Recreational Fishing：Regulatory Terms（条纹鲈禁止鱼枪）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/definitions
+      - title: CT DEEP Guidelines for Personal Use Lobster Fishing（Rev. 4/2024）
+        url: https://portal.ct.gov/-/media/deep/fishing/fishing_forms/pu_lobster_guidelines.pdf?rev=72abf020c61a4e56b2916c6ed78823a1&hash=1C9F65A0D83E9AB48558836A23CDB8E6
+      - title: CT DEEP Marine Fisheries Information Circular（峨螺）
+        url: https://portal.ct.gov/-/media/deep/fishing/commercial/marinecircpdf.pdf?rev=aaa8f80c23f24a5697b246c4909bfc21&hash=E001CD81B1DE0CC88E543A243D0FF580
+      - title: Niantic River/Niantic Bay Shellfish Regulations（WELSCO，禁止潜水采贝）
+        url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+      - title: 康州法典第 268 章（CGS 15-135 潜水标志）
+        url: https://www.cga.ct.gov/current/pub/chap_268.htm
+verified: 2026-12-19

@@ -1,0 +1,84 @@
+state: nj
+region: south
+zone: atlantic-coast
+waters:
+  - bays
+name_zh: Somers Point 与 Great Egg Harbor 湾（Duke O' Fluke）
+name_en: Somers Point & Great Egg Harbor Bay (Duke O' Fluke)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 39.3117
+  lng: -74.5926
+summary: Ocean City 对岸的 Somers Point 面向 Great Egg Harbor 湾，Higbee Ave 尽头的小派对船 Duke O' Fluke 夏季每天两班在后湾钓 fluke、蓝鱼、黑鲈和犬牙石首鱼，风浪小、适合家庭和新手；湾边夏秋可以捕蓝蟹。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 5/4–9/25，≥18 英寸、每日 3 条；后湾小 fluke 多，够尺寸的比例不高。
+  - id: bluefish
+    activities:
+      - boat
+    note: 夏季小蓝鱼；出租船上每日 7 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: ≥12.5 英寸；6/22–9/22 每日只 1 条。
+  - id: weakfish
+    activities:
+      - boat
+    note: ≥13 英寸、每日 1 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋湾边用蟹网或折叠蟹笼；硬壳 ≥4½ 英寸，每人每日 1 蒲式耳。
+best_time: 5 月初到劳动节（Duke O' Fluke 航季）；捕蟹 6–10 月。
+access: 开车走 Garden State Pkwy 到 Somers Point，Duke O' Fluke 码头在 Higbee Ave 尽头的湾边（Higbee Ave @ the Bay）。从 Ocean City 过 Route 52 大桥就到。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Great Egg Harbor 湾哪里能采贝查 NJDEP 分类图；码头一带不要采。
+hazards:
+  - 夏季湾内快艇和水上摩托多，岸上捕蟹注意小孩。
+tips:
+  - 坐登记过的出租船不用自己做 NJ 海钓登记；岸上钓鱼 16 岁以上要登记，捕蟹不用。
+  - Duke O' Fluke 建议出发前先打电话确认，包船会占用部分航次。
+operators:
+  - name: Duke O' Fluke
+    url: https://www.dukeofluke.com/
+    phone: 609-742-9660
+    landing: Higbee Ave @ the Bay, Somers Point, NJ 08244
+    boats:
+      - Duke O' Fluke
+    trips:
+      - type: half-day
+        name: Daily Fishing Trip（8:00 班）
+        depart: "08:00"
+        targets:
+          - summer-flounder
+          - bluefish
+          - black-sea-bass
+          - weakfish
+        season: 2026 年 5/4 至劳动节每天
+        note: 在后湾钓 flounder、蓝鱼、黑鲈和犬牙石首鱼；满员时会提前开船，早点到。
+      - type: half-day
+        name: Daily Fishing Trip（13:00 班）
+        depart: "13:00"
+        targets:
+          - summer-flounder
+          - bluefish
+          - black-sea-bass
+          - weakfish
+        season: 2026 年 5/4 至劳动节每天
+    note: 另有傍晚包船和私人包船。不写价格。
+sources:
+  - title: Duke O' Fluke（2026 年航季与班次）
+    url: https://www.dukeofluke.com/
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ 贝类和甲壳类规定（蓝蟹）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+verified: 2026-12-19
+tide_station: { id: "8534778", name: "Steelmanville, Patcong Ck., 2.5 nm above ent.", distance_km: 2.6 }

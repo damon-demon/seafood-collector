@@ -37,6 +37,9 @@ lookalikes:
       credit: (c) Brenna Green, some rights reserved (CC BY-NC-SA), uploaded by Brenna Green
       license: CC-BY-NC-SA
       source_url: https://www.inaturalist.org/photos/753540
+  - name: 大西洋可食海藻
+    species: atlantic-seaweed
+    note: 美国东海岸（缅因等）的可食海藻另列一条，种类和各州规定不同。
 habitat: 礁石海岸潮间带到潮下浅水。紫菜在潮间带中高位的岩石上；海莴苣在潮间带和潮池、港湾；翅藻和海带类在浪大的潮间带低位到浅水；公牛海带在潮下海藻林。
 distribution:
   ca: [ norcal, bayarea, central, socal ]

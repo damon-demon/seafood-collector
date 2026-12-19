@@ -1,0 +1,203 @@
+name_zh: 硬壳蛤
+name_en: Hard Clam / Northern Quahog
+scientific: Mercenaria mercenaria
+aliases: [ 北方圆蛤, 圆蛤, 美国帘蛤, 硬壳文蛤, quahog, quahaug, northern quahog, hard-shell clam, littleneck, topneck, cherrystone, chowder clam, chowder ]
+category: clam
+edibility: 5
+edibility_note: 美国东岸最有代表性的蛤：小的 littleneck 生吃、清蒸、炒都鲜甜，大的 chowder 肉韧，切碎做巧达浓汤和酿蛤（stuffies）正合适。littleneck、cherrystone、chowder 只是同一种蛤按大小分的叫法。
+activities: [ tidepool, dive ]
+summary: 美国东岸和墨西哥湾海湾里最常见的厚壳蛤，浅浅地埋在泥沙里，退潮时涉水用脚踩、用蛤耙耙就能挖到；从新英格兰到佛罗里达都能抓，是东岸赶海的头号目标。
+identification: |
+  壳又厚又硬，近圆形到圆三角形，灰白到浅褐色，表面有很密的同心生长纹，壳顶附近较光滑。壳内白色，后缘常有一块深紫色斑（印第安人用它做贝珠 wampum）。两壳合上很紧，没有虹管伸出。
+  按大小有不同叫法（各地标准略有不同，大致按壳长）：countneck / littleneck 约 1.5–2 英寸（约 4–5 cm），topneck 约 2.5 英寸，cherrystone 约 2.5–3 英寸，3 英寸（约 7.5 cm）以上叫 chowder 或 quahog，最大可超过 5 英寸。法规多按铰合部厚度（hinge width，两壳合起来的厚度）量，常见是至少 1 英寸。
+lookalikes:
+  - name: 南方硬壳蛤（Southern Quahog）
+    scientific: Mercenaria campechiensis
+    note: 佛罗里达和墨西哥湾为主的近缘种，个头更大、更圆，壳面生长纹更粗、中间不变光滑，壳内很少有紫色；和北方种会杂交，法规一般一起管。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/63028727/medium.jpg
+      credit: (c) pixie2sneakers, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/63028727
+  - name: 浪蛤（Atlantic Surfclam）
+    species: atlantic-surfclam
+    note: 壳近三角形、较薄较光滑，黄白色，个头大得多（常见 4–7 英寸）；住在开放海滩的浪区和外海沙底，不在海湾泥滩。
+  - name: 软壳蛤（Softshell Clam / Steamer）
+    species: softshell-clam
+    note: 壳又薄又脆、长椭圆形，有一根合不进壳里的长虹管，埋得深（20–45 cm）；硬壳蛤壳厚、合得严、只埋几厘米深。
+  - name: 假圆蛤（False Quahog / Morrhua Venus）
+    scientific: Pitar morrhuanus
+    note: 新英格兰常和硬壳蛤混在一起，个头小（多不到 2 英寸）、壳薄、更扁，壳面同心纹粗糙，壳内没有紫色斑。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11256054/medium.jpg
+      credit: (c) Femorale, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/11256054
+  - name: 北极蛤（Ocean Quahog）
+    scientific: Arctica islandica
+    note: 圆形，壳皮厚、黑褐色，住在外海较深的冷水沙底，海湾和潮间带基本见不到；商业上叫 black clam。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/384934266/medium.jpg
+      credit: (c) Vsevolod Rudyi, some rights reserved (CC BY), uploaded by Vsevolod Rudyi
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/384934266
+habitat: |
+  从加拿大圣劳伦斯湾到佛罗里达的大西洋沿岸都有，墨西哥湾和佛罗里达南部以近缘的南方硬壳蛤为主。住在海湾、河口和沿海盐池里盐度较高（约 15 ppt 以上）的沙、泥沙或碎贝壳底，从潮间带低处到十几米深都有，多在 1–2 米以内的浅水。
+  只埋在底质表面下几厘米，用很短的虹管滤食。寿命长，可活 20–40 年以上。
+distribution:
+  nh: [ great-bay ]
+  ma: [ north-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: |
+    东岸潮差不大的地方（新英格兰南部、长岛海峡）多是"涉水挖"：退潮前后穿涉水裤或光脚站在齐膝到齐腰深的水里，用长柄蛤耙（quahog rake / bullrake）往身前耙，感觉到"咔"地碰到硬壳就翻上来；或者光脚慢慢踩（treading / 踩蛤），脚底碰到圆圆的硬物就弯腰用手或脚趾抠出来。
+    潮差大、退潮露滩的地方（如缅因南部、东南各州的沙泥滩）可以在露出的滩上找两个挨着的小孔（"钥匙孔"），用短耙或手指挖几厘米。也可以潜水或浮潜在沙底上找。
+  gear: 长柄蛤耙或短手耙（很多州规定齿距至少 1 英寸）、能下水的鞋或光脚（踩蛤时脚底要能感觉到）、涉水裤、量规（1 英寸量环或尺子）、网袋或量好容量的桶；东北各州多按 peck / bushel 算限额，先查本州规定。
+  best_time: 低潮前后 1–2 小时最好走、最好找；全年都能挖，春秋最舒服，冬季在没结冰的海湾也能挖（东北很多贝类管理区冬季才开放）。夏季气温高时采后要立刻冰起来。
+  tips: 只在当天开放的水域挖——东岸最大的风险是雨后的污水和细菌，各州按水质分区，大雨后很多海湾会临时关闭。小的（littleneck）留着生吃或清蒸，大的（chowder）切碎做汤。不够尺寸的马上埋回原处。
+eating:
+  taste: 鲜甜带明显的海水咸味，小个的肉嫩、有弹性；大个的肉厚偏韧、味道浓，适合做汤和馅。
+  prep: |
+    硬壳蛤吐沙不多，刷干净外壳、放在冷海水或 3% 盐水里静置 1–2 小时即可。生吃时用钝的蛤刀从壳缝撬开、切断两端闭壳肌；不好撬时先冷冻 15 分钟或略蒸一下就容易开。张口且敲击不合的、壳碎的丢掉。
+    大个的 chowder 蒸开后取肉剁碎，蒸出的汤汁过滤后正好做汤底。
+  recipes: [ 蒜蓉粉丝蒸蛤, 姜葱炒蛤蜊, 蛤蜊蒸蛋, 生吃 littleneck（clams on the half shell）, 罗得岛清汤蛤肉巧达（Rhode Island clam chowder）, 酿蛤（stuffies）, 蛤肉意面（linguine with clams） ]
+safety:
+  level: caution
+  notes:
+    - 东岸挖蛤最主要的风险是水质：雨后的污水、径流会带来粪大肠菌、诺如病毒等，所以各州把贝类水域分成开放、禁止、季节关闭和雨后条件关闭，只能在当天开放的水域采，海滩上没贴告示不代表安全。采前查所在州（东北部分州是镇）的贝类关闭地图或热线。
+    - 双壳贝类在藻华期间会富集麻痹性贝毒（PSP）、软骨藻酸等，加热和冷冻都破坏不了；新英格兰的"red tide"、墨西哥湾和佛州的赤潮（短裸甲藻毒素）都会导致关闭。吃后嘴唇、舌头、指尖发麻、恶心、头晕，立即就医或打 911。
+    - 弧菌（Vibrio）：夏季生吃或半生吃贝类容易感染，创伤弧菌（V. vulnificus）对肝病、糖尿病、免疫力低下的人可能致命。这些人不要生吃，采后尽快冷藏到 45°F（7°C）以下，煮熟再吃。
+    - 养殖场（贝类租赁区）里的蛤属于养殖户，不能采。
+regulations:
+  nh:
+    status: closed
+    status_note: NH 没有硬壳蛤（quahog、littleneck、cherrystone，Mercenaria mercenaria）的开放季，全年禁采。
+    license: 不开放，任何执照都不能采。
+    other:
+      - NH 产、壳厚不足 1 英寸的硬壳蛤也不能卖。
+      - 不要和可以采的 mahogany quahog（Arctica islandica，壳黑褐色、多在外海）混淆。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24 页 Quahog）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: N.H. Admin. Code Fis 606.01 Restrictions on Certain Clam Species（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.01
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 硬壳蛤（quahog）由各镇管：要镇许可，只在镇开放区、按镇的开放日和限额耙。科德角和两个岛最多。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 铰合部厚度（hinge width）至少 1 英寸（2.5 cm），允许 5% 误差（322 CMR 6.20）；镇可以更严（Ipswich 2 英寸）。
+    bag_limit: 按镇规定，例如 Nantucket 每周 1 蒲式耳；Wellfleet 和其他贝合计每周 10 夸脱；Ipswich 每日 1 个 10 夸脱桶。
+    methods: 蛤耙（quahog rake）或徒手、用脚踩探。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+      - 日落后半小时到日出前半小时禁止采贝（M.G.L. c.130 §68，见 Wellfleet 镇规章）。
+      - 州法规定家庭自用每户每周最多 1 蒲式耳（所有贝类合计），各镇一般定得更低。
+    sources:
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: 322 CMR 6.20 Shellfish Harvest Limitations（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-20
+      - title: 322 CMR 6.38 Marine Biotoxin Emergency Closures（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-38
+      - title: Nantucket Recreational Shellfish Guide（PDF）
+        url: https://www.nantucket-ma.gov/DocumentCenter/View/37157/Recreational-Shellfish-Guide-PDF?bidId=
+      - title: Wellfleet 2026 休闲挖贝须知（PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5743/2026-Rec-Shellfishing-Handout
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 罗得岛的州贝（quahog）。一般水域全年开放，但只能在 DEM 划为开放的水域挖；很多海湾雨后会临时关闭，部分贝类管理区有自己的日程或全年关闭。出发前查 DEM 贝类地图并打热线 401-222-2900。
+    license: 罗得岛居民（连续住满 6 个月）不需要执照；12 岁以上非居民要非居民贝类执照（14 日 $11，每人每年限买一次；年度 $200，到次年 2 月底；在罗得岛有房产的非居民 $25）。Block Island 的 Great Salt Pond 另需 New Shoreham 镇执照（14 岁以上）。
+    min_size: 铰合部厚度（hinge width，壳的厚度）至少 1 英寸（约 2.5 cm）——能从 1 英寸量环里穿过去的就太小，要立即埋回原处。
+    bag_limit: 一般水域：居民每人每日 ½ bushel（约 4 加仑）、持证非居民 1 peck（2 加仑）。贝类管理区（Shellfish Management Area）：居民 1 peck、非居民 ½ peck。Block Island 按镇规定：5/15–10/12 每人每日 4 夸脱，10/13–次年 5/14 每日 8 夸脱。
+    methods: 徒手、踩蛤（treading）、蛤耙（bullrake）或蛤钳（tongs），齿距至少 1 英寸；禁止用机械动力拖耙。上岸挖（shoredigging）时不能用任何潜水呼吸装置；Green Hill、Quonochontaug、Ninigret、Potter Pond 禁止用水肺采。
+    other:
+      - 水质关闭：禁止区（Prohibited）全年不能采；marina 码头和停泊区 25 英尺内每年阵亡将士纪念日前的周六至哥伦布日后的周二关闭；上湾 Area A、Greenwich Bay、Mount Hope Bay/Kickemuit、Point Judith Pond 北部、Providence River 下游雨后条件关闭。
+      - 日落到日出之间禁止采任何贝类；在水上不能开壳（身上不能有 6 个以上取出的贝肉）；休闲采的不能卖。
+      - 贝类管理区日程：Greenwich Bay 1、2 分区上岸挖全年开放，从船上采只在指定日子 8–12 点（2026 年 12 月有 12 天，默认是 12 月第二个周三到 4 月底的周一、三、五）；Bristol Harbor、Bissel Cove 从船上采只在 12 月第二个周三到 4/30；Providence/Seekonk River 只准上岸挖。Potowomut 2 分区、Jenny Creek、Warren River、Town Pond、Green Hill Pond、Narrow River、Little Narragansett Bay/Pawcatuck River 全年关闭；Potter、Ninigret、Quonochontaug、Winnapaug Pond 的保育分区全年关闭。
+      - 商业规格叫法：littleneck（最小）、topneck、cherrystone、chowder（最大），都是同一种。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.4–4.7 执照、一般规定、工具、Bay Quahog）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: RI DEM 2026 污染贝类区公告（Notice of Polluted Shellfishing Grounds May 2026）
+        url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+      - title: Town of New Shoreham：Shellfishing（Block Island 镇执照与 2026 贝类指南）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 由各沿海镇的 Shellfish Commission 管理：季节、限额、许可费都由镇定。只能在州农业部水产局（DoAg）划为 Approved 或 Conditionally Approved 且当时开放的休闲区挖（不含私人租赁、特许养殖床），大雨后会临时关闭。挖之前当天打该镇热线。
+    license: 各镇的贝类许可（Town Shellfish Permit，向该镇 Town Clerk 或 Shellfish Commission 买，费用和居民/非居民价格各镇不同，部分镇只卖给本镇居民）；Milford 州管休闲区免许可、免费。DEEP 的 Marine Waters 钓鱼执照不包括贝类。
+    min_size: 州法（CGS 26-252）：厚度至少 1 英寸，而且不能穿过内径 1.5 英寸的量环；不够的立即放回原处。
+    bag_limit: 按镇规定，多为每人每日 ¼–½ bushel（¼ bushel = 1 peck = 2 加仑）。例：Clinton ¼ bushel；Niantic 河硬壳蛤和软壳蛤合计 2 加仑；Milford 州管区各种贝类合计 ½ bushel；Greenwich 各种贝类合计 1 peck。
+    methods: 徒手或用齿距至少 1 英寸的蛤耙、蛤钳（州法）；多数镇禁止 dredge 和拖网，有的镇禁止用铲。只能在日出到日落之间挖（各镇可能略有放宽）。
+    other:
+      - 季节各镇不同：Clinton 外港 11/1–4/30；Greenwich 秋末到初春；Waterford 1–3 月关闭；Niantic 河 A 区全年（遇雨关闭），B、F 区约 5/1–11/15 关闭。
+      - 雨后关闭：各区按 1.5–3 英寸雨量触发，至少关闭 7 天，靠热线或现场红白状态牌确认（白=开放，红=关闭）。
+      - 休闲采的贝类只能自己和家人吃，不能卖或交换。
+      - 商业规格叫法：littleneck（壳宽 1–2 英寸）、topneck（2–3 英寸）、cherrystone（3–3.5 英寸）、chowder（3.5 英寸以上），都是同一种 Mercenaria mercenaria。
+    sources:
+      - title: CT DoAg Recreational Shellfishing
+        url: https://portal.ct.gov/doag/aquaculture1/aquaculture/recreational-shellfishing
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+      - title: CT DoAg Milford 休闲贝类手册
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: Clinton Shellfish Commission 2026 休闲贝类规定与地图
+        url: https://clintonshellfish.org/wp-content/uploads/Shellfish-Brochure-2026-08-for-webpage.pdf
+      - title: Niantic River/Niantic Bay Shellfish Regulations（WELSCO）
+        url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+      - title: Greenwich Recreational Shellfishing 2026–2027 Rules and Regulations
+        url: https://www.greenwichct.gov/DocumentCenter/View/59188/Shellfish-Regulations-2026-27
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇费用、限额参考，可能已变）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+      - title: 康州法典第 492 章 Shell Fisheries（CGS 26-252 硬壳蛤尺寸）
+        url: https://www.cga.ct.gov/current/pub/chap_492.htm
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 只能在 DEC 认证（certified，开放）的水域挖；纽约市五个区的海域全年不认证（大西洋 Rockaway Point 线以东除外），不能挖。大部分好挖的海湾属各镇管理，很多镇只发给居民。
+    license: 州有地（state lands）不需要 DEC 许可；镇管水域按各镇规定，常要镇许可，有的只限居民（例如 Southampton），Southold 有非居民许可（2026 年 $150，到 9/15 到期）。
+    min_size: 铰合部厚度 1 英寸（约 2.5 cm）以上。
+    bag_limit: 每人每日 100 只；且蛤、牡蛎、贻贝合计每日不超过 1 蒲式耳。各镇可能更严。
+    methods: 不能用机械，只能用耙子和夹钳（耙齿间距 1 英寸、篮子间距 15/16 英寸）或脚踩手摸。
+    other:
+      - 下水前查 DEC 贝类地图（Public Shellfish Mapper）和临时关闭热线 (631) 444-0480；大雨后常临时关闭。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 要州贝类执照；非居民执照只在 6–9 月有效。只能在 Approved 或当季 Conditionally Approved 水域、日出到日落之间采，星期日一般禁止。
+    license: 要州贝类执照：居民 $10；非居民 $20，只在 6–9 月有效；14 岁以下 $2。62 岁以上居民和伤残退伍军人有免费执照（本站未核实申请细节）。
+    min_size: 壳长 1½ 英寸（约 3.8 cm）。
+    bag_limit: 每人每日所有贝类合计 150 个。
+    methods: 脚踩（treading）、蛤耙、园艺手耙、长柄耙或夹钳等手工工具；禁止在公共水底拖网。
+    other:
+      - 只能在 NJDEP 分类为 Approved 或当季 Conditionally/Seasonally Approved 的水域采；采前查 NJDEP 海洋水质监测局的贝类水域分类图（(609) 748-2000）。Condemned 水域连当饵都不准采。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 除外）。
+      - 公共水底只能用手工工具，禁止拖网；不准进入养殖租用区（罚款最高 $3,000）。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NJ Fish & Wildlife Digest：Clamming in New Jersey
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/clamming-in-new-jersey
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/11249996/medium.jpg
+  credit: (c) 2011 Marlo F. Krisberg, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/11249996

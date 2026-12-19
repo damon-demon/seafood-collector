@@ -1,0 +1,44 @@
+state: me
+region: penobscot-acadia
+zone: zone-2
+name_zh: Ship Harbor 与 Wonderland（阿卡迪亚国家公园）
+name_en: Ship Harbor & Wonderland, Acadia National Park
+kind: rocky-intertidal
+activities: [ tidepool ]
+coords: { lat: 44.23341, lng: -68.31946 }
+summary: Mount Desert 岛西南角"安静的一侧"，两条短步道通到粉色花岗岩礁岸和潮池，是阿卡迪亚国家公园推荐的看潮池地点。能看到海星、海胆、寄居蟹、石蟹和大片海藻，但公园内禁止采集，这里只适合看。
+species:
+  - id: green-sea-urchin
+    activities: [ tidepool ]
+    no_take: true
+    note: 潮池里常见的绿海胆；缅因休闲本来就不能采海胆。
+  - id: atlantic-rock-crab
+    activities: [ tidepool ]
+    no_take: true
+  - id: periwinkle
+    activities: [ tidepool ]
+    no_take: true
+  - id: blue-mussel
+    activities: [ tidepool ]
+    no_take: true
+  - id: atlantic-seaweed
+    activities: [ tidepool ]
+    no_take: true
+best_time: 低潮前 1.5 小时到低潮后 1.5 小时；NPS 建议在低潮前开始、涨潮时离开，查 Southwest Harbor 一带的潮汐。
+access: 从 Southwest Harbor 沿 Route 102A 往 Bass Harbor 方向，路边有 Wonderland 和 Ship Harbor 两个步道停车场（相距不远），步道平缓，单程十几分钟到海边。需要阿卡迪亚国家公园门票。
+mpa:
+  status: inside
+  note: 整个地点在阿卡迪亚国家公园内。公园潮池"禁止采集"，动物看完放回原处，不要用力撬东西；先洗掉防晒霜、驱蚊液再下手。
+  url: https://www.nps.gov/acad/planyourvisit/tidepooling.htm
+hazards:
+  - 黑色岩石和海藻特别滑，贝壳很割，穿包头的防滑鞋。
+  - 一直留意海浪，涨潮时及时回到干燥的地方。夏季海水只有 13–16°C，带一双备用袜子和保暖衣。
+tips:
+  - 蹲低、慢慢看，很多小动物躲在海藻下和石缝里。
+sources:
+  - title: 阿卡迪亚国家公园：Tidepooling
+    url: https://www.nps.gov/acad/planyourvisit/tidepooling.htm
+  - title: 阿卡迪亚国家公园：Fishing（16 USC §342 与州法）
+    url: https://www.nps.gov/acad/planyourvisit/fishing.htm
+verified: 2026-12-19
+tide_station: { id: "8413651", name: Bass Harbor, distance_km: 2.8 }

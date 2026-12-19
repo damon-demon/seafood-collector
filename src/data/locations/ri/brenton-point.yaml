@@ -1,0 +1,52 @@
+state: ri
+region: lower-bay
+zone: coastal
+name_zh: Brenton Point 州立公园（Newport）
+name_en: Brenton Point State Park, Newport
+kind: rocky-intertidal
+activities:
+  - shore
+coords:
+  lat: 41.4508
+  lng: -71.3560
+summary: Newport 著名的 Ocean Drive 上、Aquidneck 岛最南端的州立公园，礁石岸直接面对大西洋和湾口。岸钓条纹鲈、蓝鱼、tautog 的热门地点，也很适合看海、放风筝、野餐。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋清晨、傍晚和夜里在礁石岸抛假饵；28 至不足 31 英寸。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初追饵鱼时；每日 5 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 礁石区用绿蟹；16 英寸，6–7 月关闭。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 16 英寸，5/16–12/31。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸，5/1–12/31。
+best_time: 条纹鲈 5–6 月和 9–11 月；风浪不大的日子。
+access: 公园在 Newport 的 Ocean Drive 上，有停车场；从草地走下礁石岸。厕所只在 5/1–10/31 开放；可带宠物。
+mpa:
+  status: none
+  note: 不在海洋保护区。Brenton Point 是纳拉甘西特湾 COLREGS 线的东端，公园朝南的海岸属南岸/外海区。
+hazards:
+  - 面对外海，涌浪大，礁石湿滑：不要站在被浪打湿的低处礁石，穿防滑鞋，大浪天不要下礁石。
+tips:
+  - 16 岁及以上要海水钓鱼执照。
+  - 州立公园实行"带进来、带出去"，垃圾要自己带走。
+sources:
+  - title: RI State Parks：Brenton Point State Park
+    url: https://riparks.ri.gov/parks/brenton-point-state-park
+  - title: RI DEM 2026 手册：Size, Season & Possession Limits
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+  - title: 33 CFR 80.145（纳拉甘西特湾 COLREGS 分界线）
+    url: https://www.ecfr.gov/current/title-33/chapter-I/subchapter-A/part-80/section-80.145
+verified: 2026-12-19
+tide_station: { id: "8453201", name: Castle Hill, distance_km: 1.5 }

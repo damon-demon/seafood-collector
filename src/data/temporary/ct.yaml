@@ -1,0 +1,9 @@
+# 康涅狄格临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+# 截至 2026-12-19 没有影响休闲捕捞、且需要单独列出的临时规定：
+# - 条纹鲈 12/1–3/31 只能放生是 PA 26-101 定下的每年固定规定，已写进 striped-bass 的季节（DEEP 通知 N26-17）。
+# - DoAg 的贝类区行政关闭（Greenwich 两处、Madison 一处、Stratford North、East Lyme/Waterford 一块不用于采捕的 Approved 区）
+#   只涉及个别镇的部分水域，本站地点都不在里面；按规则写成全州"有临时限制"会误标 Clinton、Niantic、Milford 等开放区，
+#   所以放在州页 alerts（DoAg Administrative Closures）里提醒，不在这里建规则。
+# - 降雨造成的贝类区临时关闭每天变化，由各镇热线和状态牌公布，不收录。
+state: ct
+rules: []

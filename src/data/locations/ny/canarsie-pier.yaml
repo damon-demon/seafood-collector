@@ -1,0 +1,61 @@
+state: ny
+region: nyc
+zone: ny-bight
+name_zh: Canarsie 码头（Jamaica 湾）
+name_en: Canarsie Pier, Gateway National Recreation Area (Brooklyn)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 40.6292
+  lng: -73.8838
+summary: 联邦 Gateway 国家休闲区在 Jamaica 湾北岸的大码头，公交和开车都方便，开放时间内在这里停车钓鱼不需要国家公园的钓鱼停车证。春季冬比目鱼、条纹鲈，夏季 fluke、porgy、蓝蟹，秋季蓝鱼和条纹鲈。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋最好，夜间涨潮常有；只能留 28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 8–10 月小蓝鱼多，每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6–9 月；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 只在 4/1–5/30，≥12 英寸、每日 2 条；Jamaica 湾是纽约市少数还能钓到冬比目鱼的地方。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 ≥9½ 英寸、每日 30 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末偶有，≥16 英寸、每日 1 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 7–10 月；用蟹网、折叠蟹笼或手线。硬壳 ≥4½ 英寸，每人每日最多 50 只。
+best_time: 4–11 月；春季冬比目鱼和条纹鲈，夏季 fluke、蓝蟹，秋季蓝鱼、条纹鲈。
+access: 地铁 L 线到终点 Canarsie–Rockaway Pkwy，转 B42 公交到 Rockaway Pkwy/Shore Pkwy 终点就是码头。开车走 Belt Parkway 13 号出口（Rockaway Pkwy），码头有停车场；按国家公园规定，开放时间内停车不需要 Fishing Access Pass，闭园后（after hours）停车要通行证。
+mpa:
+  status: none
+  note: 不是海洋保护区，但属于 Gateway 国家休闲区，园区所有水域禁止采贝；Jamaica 湾全部是 DEC 不认证贝类区。
+hazards:
+  - 码头边没有栏杆的地方注意小孩；夜间照明有限。
+  - Jamaica 湾靠近 JFK 机场和污水处理厂，大雨后水质差，鱼蟹看 DOH 食用建议。
+tips:
+  - 国家公园管理处电话：Jamaica Bay Unit 718-758-3675。
+  - 2026 年 Fishing Access Pass 已售完；2027 年的在 2027 年 3 月 Recreation.gov 网上卖（以 NPS 公告为准）。
+sources:
+  - title: NPS Gateway 钓鱼规定与 Fishing Access Pass（2026-03-31 更新）
+    url: https://www.nps.gov/gate/planyourvisit/fishing.htm
+  - title: DEC I FISH NY 纽约市钓鱼地图（Canarsie Pier、B42 公交）
+    url: https://dec.ny.gov/media/12866
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8517381", name: Canarsie, distance_km: 0.1 }

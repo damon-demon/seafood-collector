@@ -1,0 +1,49 @@
+state: nj
+region: south
+zone: atlantic-coast
+name_zh: Cape May 的 Cove Beach
+name_en: The Cove Beach, Cape May
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 38.9300
+  lng: -74.9347
+summary: Cape May 市区最西端、靠近 Cape May Point 的海滩，有石头防波堤，春秋冲浪钓条纹鲈、蓝鱼，夏季 fluke，秋冬防波堤边钓黑鱼。Cape May 是候鸟迁徙的热点，秋季饵鱼群和条纹鲈经过这里绕进特拉华湾。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 10–12 月最好；属大西洋 0–3 海里全年开放，只留 28–31 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋，每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25，≥18 英寸、每日 3 条（这里在 COLREGS 线以东，不适用特拉华湾的 17 英寸）。
+  - id: tautog
+    activities:
+      - shore
+    note: 防波堤边；≥15 英寸，11/16–12/31 每日 5 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: ≥13 英寸、每日 1 条。
+best_time: 秋季 9–12 月最好；春季 4–6 月；夏季白天游泳区不能钓。
+access: Garden State Pkwy 一直往南到底（0 号出口）进 Cape May 市，沿 Beach Ave 往西到尽头就是 Cove Beach。夏季 Cape May 市海滩要海滩证（beach tag），停车多为收费路边车位；具体规定本站未能核实，以现场标示为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内；海滩有海鸟筑巢区时会围起来。
+hazards:
+  - 离岸流强，不要下水；防波堤湿滑。
+tips:
+  - 16 岁以上要 NJ 免费登记。
+sources:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额（特拉华湾 COLREGS 线定义）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
+verified: 2026-12-19
+tide_station: { id: "8535962", name: "Cape May, Atlantic Ocean", distance_km: 0 }

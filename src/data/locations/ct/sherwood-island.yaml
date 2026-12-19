@@ -1,0 +1,63 @@
+state: ct
+region: west
+zone: lis
+waters:
+  - enhanced-shore
+name_zh: Sherwood Island 州立公园（Westport）
+name_en: Sherwood Island State Park, Westport
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 41.11055
+  lng: -73.33033
+summary: Westport 长岛海峡边的海滩州立公园。Sherwood Point 岬角和东、西两条 jetty 可以钓 tautog、bluefish、scup、fluke、冬季比目鱼和条纹鲈；是 DEEP 加强岸钓点，fluke 17 英寸就能留。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 每日 1 条、28 至不足 31 英寸；12/1–3/31 只能放生。用天然饵必须用 inline circle hook。
+  - id: bluefish
+    activities:
+      - shore
+    note: 每日 5 条，不限尺寸（含小 snapper）。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 加强岸钓点，岸钓 17 英寸即可留（5/4–10/15，每日 3 条）。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸，每日 30 条，5/1–12/31。
+  - id: tautog
+    activities:
+      - shore
+    note: 礁石岬角和 jetty 边；16 英寸，4 月、7–8 月每日 2 条，10/10–11/28 每日 3 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 早春；12 英寸，每日 2 条，4/1–12/31。
+best_time: 4–6 月条纹鲈和冬季比目鱼；夏季 fluke、scup；9–11 月 bluefish、条纹鲈和 tautog（10/10 起 tautog 每日 3 条）。
+access: 公园每天 8:00 到日落开放。康州车牌免费停车，外州车牌旺季收费。4/15–9/30 只准在 Sherwood Point 和东、西 jetty 钓，淡季整段海滩 8:00 到日落都能钓。开车夜钓要停车许可，每天 6:30–8:00 车辆不能进日间区。
+mpa:
+  status: none
+  note: 康州长岛海峡沿岸没有限制钓鱼的海洋保护区；公园里的湿地和观鸟区按现场标示。
+hazards:
+  - jetty 石头湿滑，长海藻的地方尤其滑，穿防滑鞋。
+  - 夏季游泳区禁止钓鱼。
+tips:
+  - 附近 Westport 镇的 Compo Beach 和 Cockenoe Flats 有镇属休闲贝类区（要 Westport 镇许可、按季节开放），状态热线 203-838-9807。
+  - 用活鱼饵或切块饵钓条纹鲈必须用 inline circle hook。
+sources:
+  - title: CT State Parks：Sherwood Island State Park（钓鱼区域与时间、停车费）
+    url: https://ctparks.com/parks/sherwood-island-state-park
+  - title: CT DEEP Shore Fishing in Coastal State Parks
+    url: https://portal.ct.gov/deep/fishing/saltwater/shore-fishing-in-coastal-state-parks
+  - title: CT DEEP Enhanced Opportunity Shore Fishing Program（加强岸钓点名单）
+    url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+  - title: CT DEEP Species Regulations（2026）
+    url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+  - title: CT DoAg 休闲贝类区联系方式、热线与地图（Westport）
+    url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+verified: 2026-12-19
+tide_station: { id: "8468191", name: "SAUGATUCK, SAUGATUCK RIVER", distance_km: 3.4 }

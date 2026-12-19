@@ -1,0 +1,113 @@
+state: ma
+region: north-shore
+zone: gulf-of-maine
+name_zh: Plum Island（Merrimack 河口与 Parker River 野生动物保护区）
+name_en: Plum Island (Merrimack River mouth & Parker River National Wildlife Refuge)
+kind: beach
+activities:
+  - shore
+  - boat
+  - tidepool
+coords:
+  lat: 42.81712
+  lng: -70.81903
+summary: 北岸最有名的冲浪钓地点。岛北端 Plum Island Point 和 Merrimack 河口防波堤春秋钓条纹鲈、夏末钓蓝鱼；岛南面大半属 Parker River 国家野生动物保护区，海滩可以冲浪钓，背面盐沼泥滩产软壳蛤（要 Newbury、Rowley 或 Ipswich 的镇许可）。岛北端的 Captain's Fishing Parties 有底钓、鲭鱼和条纹鲈航次。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 河口防波堤、Plum Island Point 和保护区海滩冲浪钓，春季 5–6 月和秋季 9–10 月最好。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 船家说 8 月底到 9 月蓝鱼跟着饵鱼从科德角北上进河口。每日 5 条（出租船 7 条）。
+  - id: atlantic-mackerel
+    activities:
+      - boat
+    note: 半天鲭鱼航次。每人 25 条（出租船 50 条）。
+  - id: haddock
+    activities:
+      - boat
+    note: 全天底钓主力。州规定缅因湾区至少 17 英寸、每日 15 条，3 月关闭。
+  - id: pollock
+    activities:
+      - boat
+    note: 州水域不限；联邦水域至少 19 英寸、不限量。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 保护区背面盐沼泥滩分属 Newbury、Rowley、Ipswich 三个镇，要所挖那片泥滩所属镇的许可（Newbury 卖外州人一日许可；Ipswich 的外州人要有 Ipswich 持证人陪同）。至少 2 英寸。泥滩常因污染或雨后关闭，先打 Clam Line 978-356-6671。
+  - id: atlantic-razor-clam
+    activities:
+      - tidepool
+    note: 保护区说泥滩也有竹蛏；Ipswich 规定至少 5 英寸、每日 1 个 10 夸脱桶。挖竹蛏时禁止携带或使用漂白剂。
+best_time: 条纹鲈 5–10 月（清晨、黄昏、落潮河口急流）；蓝鱼 8 月底–9 月；保护区海滩大部分 4/1 到 8 月中关闭，8/15 以后才能在大部分海滩钓，8/15–10/31 可以夜钓（要保护区许可）。挖软壳蛤看镇开放日和潮汐，落潮前后最好。
+access: 从 Newburyport 走 Plum Island Turnpike 上岛。岛北端（Plum Island Point、河口防波堤）在 Newbury/Newburyport 一侧，停车位少。保护区入口在岛中部（6 Plum Island Turnpike 是总部），收入园费或用年票，日出到日落开放；只能步行或划无动力船进入泥滩，不准在盐沼上走或钓鱼。
+mpa:
+  status: partial
+  note: 岛南面大半属 Parker River 国家野生动物保护区（USFWS）。保护区内可以钓鱼、挖贝，但只在日出到日落；大部分海滩每年 4/1 到 8 月中因笛鸻繁殖完全关闭，Nelson Island 9/1–2/16 周一至周六只限狩猎。
+hazards:
+  - Merrimack 河口落潮流极急、浪大，防波堤石头湿滑，不要下水涉渡。
+  - 泥滩涨潮很快，盐沼里有深沟，注意潮时，别被困。
+  - 夏季有绿头蝇（greenhead）和蜱虫，穿长袖、带驱虫剂。
+tips:
+  - 保护区钓鱼不需要另外的许可（夜钓除外），但要 MA 海水钓鱼许可，并交入园费。
+  - 坐 Captain's Fishing Parties 的船乘客不用自己买海水钓鱼许可（船家有全船许可）。
+  - 船家网站上的尺寸和限额可能是旧的，以 DMF 当年规定为准。
+operators:
+  - name: Captain's Fishing Parties
+    url: https://www.captainsfishing.com/
+    phone: "(978) 462-3141"
+    landing: 10 82nd Street, Newburyport（Plum Island 北端）
+    trips:
+      - type: full-day
+        name: All Day Fishing
+        depart: "07:30"
+        duration: 约 8 小时（7:30–15:30/16:00）
+        targets:
+          - haddock
+          - pollock
+        note: 外海底钓黑线鳕、青鳕和其他底栖鱼。
+      - type: half-day
+        name: Half Day Mackerel Fishing
+        depart: "08:30"
+        duration: 约 3.5 小时（8:30–12:00）
+        targets:
+          - atlantic-mackerel
+      - type: half-day
+        name: Striped Bass Fishing（下午）
+        depart: "13:00"
+        duration: 约 2.5 小时（13:00–15:30）
+        targets:
+          - striped-bass
+        season: 出航季每天
+      - type: twilight
+        name: Striped Bass Fishing（傍晚）
+        depart: "16:00"
+        duration: 约 2.5 小时（16:00–18:30）
+        targets:
+          - striped-bass
+        season: 出航季周二至周日
+        note: 8 月底到 9 月蓝鱼来时，部分半天和条纹鲈航次改钓蓝鱼。
+    note: 不写价格。家族经营 50 多年；每趟用哪条船当天决定。船上有全船海水钓鱼许可，乘客不用自己买。出航季节和当天是否出航看官网和电话。
+sources:
+  - title: USFWS Parker River NWR：Fishing & Shellfishing
+    url: https://www.fws.gov/refuge/parker-river/visit-us/activities/fishing
+  - title: USFWS Parker River NWR 首页
+    url: https://www.fws.gov/refuge/parker-river
+  - title: Town of Newbury：Shellfishing/Clamming Information
+    url: https://www.newburyma.gov/834/ShellfishingClamming-Information
+  - title: Ipswich Shellfish Rules and Regulations（PDF）
+    url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+  - title: eRegulations：MA Where to Fish in North Shore（DMF 公共钓点表）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-north-shore
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+  - title: Captain's Fishing Parties：Rates & Schedules
+    url: https://www.captainsfishing.com/rates-schedules.html
+  - title: Captain's Fishing Parties：Fishing FAQ（全船许可）
+    url: https://www.captainsfishing.com/fishing-faq.html
+verified: 2026-12-19
+tide_station: { id: "8440452", name: "Plum Island, Merrimack River Entrance", distance_km: 0.1 }

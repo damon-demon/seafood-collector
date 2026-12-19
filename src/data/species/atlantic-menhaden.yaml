@@ -1,0 +1,142 @@
+name_zh: 油鲱
+name_en: Atlantic Menhaden (Bunker)
+scientific: Brevoortia tyrannus
+aliases: [ 大西洋油鲱, 大头鲱, bunker, mossbunker, pogy, fatback, peanut bunker（幼鱼） ]
+category: fish
+fish_group: baitfish
+edibility: 1
+edibility_note: 油大、刺多、腥味重，基本没人吃；它是美东钓条纹鲈、蓝鱼、鲨鱼和捕蓝蟹最重要的饵。
+activities: [ shore, boat ]
+summary: 美东沿海成群结队的滤食性小鱼，水面"翻花"的鱼群常引来条纹鲈和蓝鱼追食；钓鱼人用抛网或挂钩把它们抓来当活饵、切块饵和打窝。
+identification: |
+  体高、侧扁，头很大（约占体长三分之一），没有牙齿，嘴大、下颌稍突出。背部蓝绿到墨绿色，体侧银白带黄铜色光泽，鳃盖后方有一个明显的大黑斑，后面常跟着几排较小的黑点。
+  腹部边缘有一排锯齿状棱鳞（scute），摸起来扎手；尾鳍深叉、略带黄色。成鱼一般 10–15 英寸（约 25–38 cm），一岁以下的幼鱼叫 peanut bunker，只有几英寸长。
+lookalikes:
+  - name: 河鲱（Alewife / Blueback Herring，统称 River Herring）
+    scientific: Alosa pseudoharengus
+    note: 体形更细长、头小，肩部只有一个小黑点；纽约乔治华盛顿大桥以南、新泽西全州都禁止捕捞和持有，抛网时要仔细分辨，误捕立即放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/263780887/medium.jpg
+      credit: (c) joethenaturalist, some rights reserved (CC BY-NC), uploaded by joethenaturalist
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/263780887
+  - name: 美洲西鲱、山核桃西鲱（American / Hickory Shad）
+    scientific: Alosa sapidissima
+    note: 体形更长、个头更大，肩斑后也有一排小黑点；美洲西鲱在纽约、新泽西海水里禁止持有，山核桃西鲱各州有限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/129937744/medium.jpg
+      credit: (c) sercfisheries, some rights reserved (CC BY-NC), uploaded by sercfisheries
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/129937744
+  - name: 墨西哥湾油鲱（Gulf Menhaden）
+    scientific: Brevoortia patronus
+    note: 墨西哥湾的近亲，外形几乎一样，用途和抓法相同；以各州规定为准。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/400897849/medium.jpeg
+      credit: (c) Mitchel Buckner, some rights reserved (CC BY-NC), uploaded by Mitchel Buckner
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/400897849
+habitat: 从加拿大新斯科舍到佛罗里达的近岸海域、海湾和河口，春夏北上、秋冬南下，常在湾口、海滩外和港口里聚成几千上万条的大群（bunker pod），在水面形成"翻花"或深色斑块。以浮游生物为食，不吃饵，所以钓钩钓不上。
+distribution:
+  nh: [ hampton-seabrook, rye, portsmouth, great-bay ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: |
+    抛网（cast net）：看到水面翻花或黑色鱼群就在上风处撒网，这是岸边和小船上最常用的方法；各州对抛网大小有限制。
+    挂钩（snagging）：用带铅的大三本钩（snag hook）抛过鱼群后快速抽拉挂住，挂上后可以直接放下去让下面的条纹鲈吃（snag and drop），或换到活饵钩上放流。
+    船家和钓具店也卖冷冻油鲱和油鲱碎（bunker chum）。
+  gear: 6–8 英尺抛网（按州规定的尺寸）、桶和打气泵（养活饵）、加重三本钩、钓条纹鲈用的圆钩（circle hook）。
+  best_time: 美东北部大约 5 月到 11 月，春秋迁徙季鱼群最大；清晨、傍晚鱼群最容易在水面出现。
+  tips: 用活油鲱钓条纹鲈时，多数州要求用饵就必须用不偏的圆钩（inline circle hook）。切块饵带血带油味最重，钓蓝鱼、条纹鲈、鲨鱼和放蟹笼都好用。
+eating:
+  taste: 非常油腻、细刺多、腥味重，一般不作食用鱼。
+  prep: 作饵时：活饵放在有打气的水桶里；切块饵现切现用；吃不完的可以按条分装冷冻，下次当蟹饵或打窝。
+  recipes: [ 钓鱼饵（活饵、切块）, 蟹笼饵, 打窝（bunker chum） ]
+safety:
+  level: low
+  notes:
+    - 腹部的棱鳞边缘锋利，抓鱼时小心划手。
+    - 有的州对油鲱有每日限额（如纽约每人 100 条），抓来当饵也要算数。
+regulations:
+  nh:
+    status: open
+    license: 16 岁及以上用钓竿钓要 NH Recreational Saltwater Fishing License；用网（含抛网）、陷阱捕任何海鱼都要先到 Fish and Game Region 3 办公室（Durham）免费申请 Harvest Permit，持证人每月要报告捕获。
+    min_size: 没有最小尺寸。
+    bag_limit: 休闲不限量。
+    other:
+      - 夏季成群进 Piscataqua 河和 Great Bay（俗称 pogy、bunker），多用来作条纹鲈活饵。
+      - 港湾、河口内（Portsmouth Memorial Bridge 以内、Little Harbor、Rye Harbor 防波堤以内、Hampton Harbor 大桥以内）用刺网有时间和距离限制；具体允许哪些网具先问 Fish and Game 海洋渔业处 (603) 868-1095。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 12 页 Atlantic Menhaden、第 5 页禁止事项）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: eRegulations：NH Coastal Harvest（Harvest Permit 与网具限制）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-harvest
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 休闲捕捞全年开放：4 英寸及以下的不限量，超过 4 英寸的每人每日 200 条。多数人用抛网（cast net）或钩组（snag）抓来当条纹鲈、蓝鱼的活饵。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）。
+    min_size: 不限。
+    bag_limit: 4 英寸（约 10 cm）及以下不限量；超过 4 英寸每人每日 200 条。
+    methods: 抛网、钩组、钓竿。用海滩拖网或饵网时，网深不超过 4 英尺、长不超过 20 英尺。
+    other:
+      - 用 menhaden 活饵钓条纹鲈必须用圆形钩。
+    sources:
+      - title: 250-RICR-90-00-3 Finfish（§3.21.1 Menhaden 休闲规定）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: RI DEM 2026 手册：Equipment Regulations
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/equipment-regulations
+    verified: 2026-12-19
+  ct:
+    status: open
+    license: 16 岁及以上要 Marine Waters Fishing License（menhaden 属饵鱼，捕饵也要执照）；用刺网捕要另外的 Personal Use Gillnet License（$100，年底交渔获报告）。
+    min_size: 无最小尺寸。
+    bag_limit: 每人每日 50 条或 5 加仑，取较多者。
+    methods: 用执照可以钓、撒网（cast net）、用直径 36 英寸以内的抄网或 30 英尺以内的小拖网（seine）。Personal Use Gillnet License 只准用一张不超过 60 英尺、网目至少 3 英寸的刺网，只能捕 menhaden。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+      - title: CT DEEP Fisheries Licenses, Permits（Personal Use Gillnet License）
+        url: https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits
+    verified: 2026-12-19
+  ny:
+    status: open
+    license: 16 岁及以上要 DEC 免费登记（出租船乘客免）；抓来当饵也算钓鱼。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 100 条。
+    methods: 抛网或挂钩（snag）抓饵是常见做法；抛网尺寸等饵鱼网具规定本站未在 DEC 页面核实，用网前打 DEC 海洋资源处 (631) 444-0430 确认。
+    other:
+      - 乔治华盛顿大桥以南的河鲱（alewife、blueback herring）和全州海水的美洲西鲱禁止持有，抛网时混进来的要立即放回；山核桃西鲱（hickory shad）每日 5 条。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+    verified: 2026-12-19
+  nj:
+    status: open
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。抓来自己当饵用不需要饵网执照。
+    min_size: 州法规表没有列油鲱的尺寸和限额。
+    bag_limit: 州法规表没有列休闲限额（本站理解为不限）；但故意弄死的鱼都算进自己的渔获，不准扔回水里。
+    methods: 自用饵鱼可以不办执照，用直径 ≤20 英尺的手抛网、长度 ≤50 英尺的拖网（seine）或 ≤4 英尺见方的提网；也可以挂钩（snag）钓。
+    other:
+      - 用这些网抓的鱼不准出售或交换（除非有商业饵网执照）。
+      - 河鲱（alewife、blueback herring）全州禁止持有，混进网里的要立即放回。
+    sources:
+      - title: NJ 鱼类规定（钓法、切片、禁捕物种，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/14670459/medium.jpg
+  credit: (c) Brian Gratwicke, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/14670459

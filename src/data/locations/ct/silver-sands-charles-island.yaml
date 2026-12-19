@@ -1,0 +1,82 @@
+state: ct
+region: central
+zone: lis
+waters:
+  - enhanced-shore
+name_zh: Silver Sands 州立公园与 Charles Island 沙洲（Milford）
+name_en: Silver Sands State Park & Charles Island Tombolo, Milford
+kind: beach
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 41.19750
+  lng: -73.06550
+summary: Milford 的海滩州立公园，退潮时一条约 1 英里长的沙砾沙洲（tombolo）露出来连到 Charles Island。可以岸钓 bluefish、条纹鲈、fluke、weakfish（加强岸钓点）；从公园的贝类界牌往西南（Myrtle、Walnut、Wildemere、Laurel 到 Cedar Beach 外）以及沙洲西侧，是州农业部管的 West Shore 州水域休闲贝类区，不用许可、不收费，可以挖硬壳蛤、软壳蛤、竹蛏，捡牡蛎和贻贝。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: West Shore 休闲区（Conditionally Approved）；不能穿过 1.5 英寸环、厚至少 1 英寸。每人每日各种贝类合计 ½ bushel。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 至少 1.5 英寸。
+  - id: atlantic-razor-clam
+    activities:
+      - tidepool
+    note: DoAg 手册写最小 1.5 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 至少 3 英寸。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 不限尺寸。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 沙洲两侧涨落潮时；每日 1 条、28 至不足 31 英寸，12/1–3/31 只能放生。
+  - id: bluefish
+    activities:
+      - shore
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 加强岸钓点，岸钓 17 英寸即可留。
+  - id: weakfish
+    activities:
+      - shore
+    note: 每日 1 条、16 英寸。
+best_time: 挖蛤选大退潮（新月、满月前后）低潮前后 1–2 小时；钓鱼春、秋最好，涨潮时沙洲两边的水流会带来饵鱼。
+access: 公园每天 8:00 到日落开放；康州车牌免费，外州车牌收停车费。夜钓停车：Surf Avenue 尽头右转 East Broadway，到街尾的 after-hours fishing 停车场。3/4 英里木栈道连到 Milford 市的 Walnut Beach。贝类区不要许可，但每次挖之前打 DoAg 203-874-0696（选第 4 项）确认开放。
+mpa:
+  status: none
+  note: 不在海洋保护区。Charles Island 是鸟类保护区，州立公园官网写每年 5/1–9/9 禁止上岛（DEEP 岸钓页写阵亡将士纪念日前的周五起），以现场告示为准。贝类区边界看现场红白界牌：白面一侧是休闲区，红面一侧关闭；沙洲东侧（The Gulf 一侧）不是休闲区，Milford 港内和港口附近是禁采区。
+hazards:
+  - 涨潮时沙洲上的水流非常急、淹得很快，DEEP 称走沙洲极其危险；被困在 Charles Island 上要等下一次退潮。去之前看好潮汐表，留足回程时间。
+  - West Shore 贝类区在 3 英寸以上降雨后关闭 7 天，污水泄漏时也会关闭。
+tips:
+  - 州水域休闲规定：每人每日各种贝类合计 ½ bushel（约一个 5 加仑桶），只能日出到日落采，工具齿距至少 1 英寸；只能自家吃，不能卖。
+  - 2026-01-01 DoAg 把 Milford 一小块 Approved 区改为 West Shore Conditionally Approved 区的一部分，以最新地图为准。
+  - 东边 Bayview Beach、Point Beach、Pond Point 到 Morningside Beach 外也是 Milford 州管休闲区（Calf Pen Creek 口约 700 英尺内关闭）。
+sources:
+  - title: CT State Parks：Silver Sands State Park
+    url: https://ctparks.com/parks/silver-sands-state-park
+  - title: CT DEEP Shore Fishing in Coastal State Parks（沙洲危险、Charles Island 封岛期）
+    url: https://portal.ct.gov/deep/fishing/saltwater/shore-fishing-in-coastal-state-parks
+  - title: CT DEEP Enhanced Opportunity Shore Fishing Program
+    url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+  - title: CT DoAg Milford 休闲贝类手册
+    url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+  - title: CT DoAg Milford Recreational Shellfishing Beds（West）地图
+    url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford_recreational_west.pdf?rev=7ab4b1e3a1bd44cea2e71f952a47f861&hash=02CADC5EEF3A0A49334ED9EB6D62105E
+  - title: CT DoAg Milford Recreational Shellfishing Beds（East）地图
+    url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford_recreational_east.pdf?rev=a34254a1f73b4b6bb26f4464d2fe03d6&hash=3AF55A96EA4FBF92B1BF3907DB9C745F
+  - title: Connecticut Sea Grant 休闲贝类指南（2020，Milford 州水域免许可）
+    url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+  - title: CT DoAg 2026 Milford 贝类区重新分类通知
+    url: https://portal.ct.gov/doag/-/media/doag/aquaculture/classification-changes/2026-milford-shellfish-reclassification.pdf?rev=923791a615f64e7ab3971cf10bfde80a&hash=8F77C6828FDACEFE9B99AC73CC81A523
+verified: 2026-12-19
+tide_station: { id: "8466375", name: Gulf Beach, distance_km: 2.2 }

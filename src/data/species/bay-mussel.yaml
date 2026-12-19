@@ -22,6 +22,9 @@ lookalikes:
       credit: (c) James St. John, some rights reserved (CC BY)
       license: CC-BY
       source_url: https://www.inaturalist.org/photos/4029244
+  - name: 紫贻贝（大西洋 Blue Mussel）
+    species: blue-mussel
+    note: 美国东海岸的近缘种（Mytilus edulis），外形几乎一样；大西洋沿岸采到的按那一条的规定。
 habitat: 海湾、港湾、河口里水流平缓的地方：潮间带中高位的岩石、防波堤石头、码头桩、浮码头、绳索和船坞上，常成片成串；能耐一定的低盐。外海浪大的礁石上多是加州贻贝。
 distribution:
   or: [ north-coast, central-coast, south-coast ]

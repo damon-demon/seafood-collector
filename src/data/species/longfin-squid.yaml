@@ -1,0 +1,124 @@
+name_zh: 长鳍鱿鱼
+name_en: Longfin Squid
+scientific: Doryteuthis pealeii
+aliases: [ 鱿鱼, 长鳍枪乌贼, 小管, loligo, Loligo pealeii（旧学名）, longfin inshore squid, Boston squid, winter squid ]
+category: cephalopod
+edibility: 4
+edibility_note: 肉嫩、微甜、口感有弹性，做椒盐鱿鱼、炸鱿鱼圈一流；也是钓条纹鲈、蓝鱼、夏牙鲆、黑鲈的顶级鱼饵。
+activities: [ shore, boat ]
+summary: 美国东北部近岸最常见的鱿鱼，春季到秋季在近岸活动，夜里会被码头和船上的灯光吸引上浮，用鱿鱼钩就能钓到，是新英格兰南部春夏夜钓的热门项目。
+identification: |
+  胴体（mantle）细长、尾端尖，体内有一片透明的软骨"pen"。体色粉红到橙色，带褐色或紫色斑点，能用色素细胞快速变色。
+  一对菱形的鳍很长，至少有胴体长度的一半——名字就是这么来的；眼睛大、外面有透明角膜覆盖。8 条腕和 2 条较长的触腕。
+  胴体一般不到 1 英尺（约 30 cm），最长约 1.6 英尺。寿命不到一年，6–8 个月大产卵后就死去。
+lookalikes:
+  - name: 短鳍鱿鱼（Northern Shortfin Squid）
+    scientific: Illex illecebrosus
+    note: 鳍短，只占胴体长的三分之一左右，胴体更粗壮、颜色偏红褐，眼睛前面没有角膜覆盖；多在外海大陆架和陡坡，夏秋偶尔进入缅因湾近岸。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/80651224/medium.jpeg
+      credit: (c) Julie-Lynn Zahavich, some rights reserved (CC BY-NC), uploaded by Julie-Lynn Zahavich
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/80651224
+  - name: 市场鱿鱼（Market Squid）
+    species: market-squid
+    note: 太平洋的同属近亲，长相、习性、钓法都很像，只分布在美国西岸。
+habitat: |
+  西大西洋从加拿大纽芬兰到委内瑞拉湾，西北大西洋以乔治浅滩到北卡 Cape Hatteras 之间最多。成体生活在大陆架和上陆坡的泥底、泥沙底，最深约 1,300 英尺（约 400 m）；白天贴近海底，夜里上浮到表层捕食。
+  Hatteras 以北的群体季节性洄游：晚秋游到大陆架边缘较暖的水里越冬，春季回到近岸，一直留到晚秋。卵囊成簇粘在海底的石头、海藻或沙底上。
+distribution:
+  ma: [ cape-cod, islands, south-coast ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ north, central ]
+how_to:
+  methods: 夜钓：在有灯的码头、渡轮码头、防波堤或船上（船上可以挂集鱼灯），把荧光或发光的鱿鱼钩（squid jig，伞状无倒刺钩）放到灯光边缘的水层，慢慢上下抖动、慢收线；鱿鱼会用触腕抱住钩子，提竿要匀速、别停。白天在船上也可以贴底用鱿鱼钩钓，或在漂流钓其他鱼时顺便钓到。
+  gear: 轻型旋压竿、6–10 磅线；1–2 个荧光鱿鱼钩串（squid jig），可加小铅坠或用一大一小两个钩串；桶、冰；穿旧衣服（会被喷墨）。
+  best_time: 新英格兰南部（马萨诸塞南侧、罗得岛）一般说法是春季（大约 4–6 月）近岸鱿鱼最多，夏秋也有；无月光的暗夜、灯光下最好。具体每年差别大，看码头上有没有人在钓、当地钓具店的渔获报告。
+  tips: 提上来时让鱿鱼朝下、朝外，避免墨汁喷到自己和别人；刚钓的鱿鱼冰鲜做钓条纹鲈、蓝鱼的饵，效果比冻饵好得多。不限量的地方也别钓到吃不完，不浪费渔获。
+eating:
+  taste: 新鲜时肉嫩、微甜、有弹性（NOAA：味道温和微甜、肉质紧实）；加热要么很短（1–2 分钟），要么长时间慢炖，中间状态会变硬。
+  prep: 拔出头和内脏，抽出胴体里透明的软骨（pen），撕去外皮；切掉眼睛，挤掉腕中间的嘴（beak）。胴体切圈、打花刀，腕足整束保留。
+  recipes: [ 椒盐鱿鱼, 炸鱿鱼圈（calamari）, 芹菜炒鲜鱿, 白灼鱿鱼, 鱿鱼刺身（极新鲜时） ]
+safety:
+  level: low
+  notes:
+    - 会喷墨，口器（beak）偶尔会咬人。
+    - 夜间码头湿滑、光线差，注意脚下和水边；带小孩要看紧。
+    - 鱿鱼属 FDA/EPA 指南里汞含量最低的一类海鲜，孕妇和儿童也可以正常吃。
+regulations:
+  ma:
+    status: open
+    status_note: 州和联邦都没有休闲尺寸、数量限制。春季（州水域商业小网目鱿鱼拖网季是 4/23–6/9）鱿鱼大批进入近岸。
+    license: MA 海水钓鱼许可是给捕海鱼（finfish）的；只钓鱿鱼要不要许可未能核实，建议照样持证（16 岁以上 ）。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 鱿鱼钩（squid jig），夜里码头灯下效果好。
+    sources:
+      - title: 322 CMR 6.39 Longfin Squid Management（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-39
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 罗得岛没有休闲钓鱿鱼的尺寸、季节和数量限制，但钓鱿鱼也要海水钓鱼执照。春季（约 4–6 月）夜里在码头和港口灯下钓最多。
+    license: 16 岁及以上要 RI 海水钓鱼执照（州法规定钓鱼类"和鱿鱼"都要执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 不限。
+    bag_limit: 州水域不限量；联邦水域休闲钓也没有限额。
+    methods: 鱿鱼钩（squid jig）、手线或钓竿；夜里用灯集鱼。
+    other:
+      - 休闲钓的鱿鱼不能卖。注意码头本身的规定（有的码头夜里不开放、禁止钓鱼）。
+    sources:
+      - title: 250-RICR-90-00-3 Finfish（§3.4 执照适用于鱼类和鱿鱼）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: RI DEM 2026 手册：Recreational Saltwater Fishing License
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/recreational-saltwater-fishing-license
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ct:
+    status: open
+    license: 用鱿鱼钩（squid jig）钓鱿鱼不要执照（鱿鱼钩钓不到鱼和饵鱼，所以 Marine Waters License 不适用）。
+    bag_limit: 康州没有列出每日限额；只限自用，不能卖。
+    methods: 鱿鱼钩。
+    other:
+      - 春末（大约 5 月至 6 月初）傍晚到夜里最好钓；东部 Niantic 的 party boat 有专门的鱿鱼航次。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Saltwater License FAQ（鱿鱼钩不需要执照）
+        url: https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions
+      - title: Black Hawk Sport Fishing Trips（Calamari Safari 鱿鱼航次，5 月至 6 月初部分傍晚）
+        url: https://blackhawksportfishing.com/trips-rates/
+    verified: 2026-12-19
+  ny:
+    status: open
+    license: DEC 的登记针对鱼类；钓鱿鱼是否要登记 DEC 页面没写明，本站未能核实，建议顺手做免费登记。
+    min_size: 不限尺寸。
+    bag_limit: 纽约州没有鱿鱼休闲限额；联邦水域也不限量。
+    methods: 用鱿鱼钩（squid jig）夜钓，灯下效果好。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    license: NJ 法规表没有专门写鱿鱼是否要登记；本站建议做免费登记（16 岁以上）。坐出租船的乘客免。
+    min_size: 不限尺寸。
+    bag_limit: 新泽西州法规表没有列鱿鱼的休闲限额；联邦水域不限量。
+    methods: 夜间在灯下用鱿鱼钩（squid jig）钓。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/177425182/medium.jpg
+  credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/177425182

@@ -1,0 +1,50 @@
+state: ma
+region: cape-cod
+zone: gulf-of-maine
+name_zh: Wellfleet 港 Indian Neck 休闲挖贝区
+name_en: Indian Neck Recreational Shellfishing Area, Wellfleet Harbor
+kind: mudflat
+activities:
+  - tidepool
+coords:
+  lat: 41.91038
+  lng: -70.02447
+summary: 以野生牡蛎出名的 Wellfleet 港，镇里在 Indian Neck 外划了一片只给休闲许可的挖贝区，还会往这里补放牡蛎和硬壳蛤（quahog）。落潮时在泥沙滩上拾牡蛎、耙硬壳蛤，也有软壳蛤。要先买 Wellfleet 镇的休闲许可，外州游客也能买。
+species:
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 至少 3 英寸。和其他贝合计每个许可每周 1 个 10 夸脱平篮（每周从周日算起）。DMF 的 Vibrio 控制期（夏季）里，镇规定牡蛎采上来 2 小时内要用冰包住，全程遮阳。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 铰合部厚度至少 1 英寸，用蛤耙在泥沙里耙。计入每周 10 夸脱合计限额。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 至少 2 英寸。计入每周 10 夸脱合计限额。
+best_time: 6/1–9/30 只能在 Indian Neck 休闲区挖，且只在周日和周三；10/1–5/31 Indian Neck 和整个 South Wellfleet 每天开放（10 月最后一个周日到 4/30 Chipman's Cove 也开放）。落潮前后 2 小时最好；气温低于 28°F 时全镇停止挖贝。日落后半小时到日出前半小时禁止。
+access: Indian Neck 是 Wellfleet 港内的一个半岛，镇发的须知附有休闲区地图和停车位置。许可在镇贝类部门办，或按镇网站说明网上申请（有全年和 6/1–9/30 季节许可，居民和非居民价格不同）；许可只限本人使用，不卖家庭许可，14–17 岁有青少年许可，14 岁以下的孩子可以在大人看着下帮忙装篮。
+mpa:
+  status: none
+  note: 不在保护区。Mayo Beach 到 Herring River（含 Powers Landing）、Indian Neck 防波堤后面到红白条纹杆一带、Great Island、Jeremy's Point、Billingsgate 永远只限商业，休闲许可不能挖。港内大片养殖场（aquaculture grant）属私人租用，不要进入采集。
+hazards:
+  - 涨潮快，泥滩上的水道涨潮后很深，留意潮时，别被困在外侧沙洲。
+  - 牡蛎壳很锋利，戴防割手套、穿靴子。
+tips:
+  - 镇贝类部门电话 508-349-0325；订阅 Shellfish Crier 邮件可收到开放、关闭通知，也贴在镇网站和贝类办公室门口。
+  - 篮子装进去就算你的渔获，先量再放。
+  - 镇里提醒：关闭区和养殖区的贝一律不能碰，违规会被罚款、没收渔获。
+sources:
+  - title: Wellfleet 2026 休闲挖贝须知（PDF）
+    url: https://www.wellfleet-ma.gov/DocumentCenter/View/5743/2026-Rec-Shellfishing-Handout
+  - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+    url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+  - title: Wellfleet Recreational Shellfishing
+    url: https://www.wellfleet-ma.gov/395/Recreational-Shellfishing
+  - title: Wellfleet Shellfish Department
+    url: https://www.wellfleet-ma.gov/177/Shellfish-Department
+  - title: 322 CMR 6.20 Shellfish Harvest Limitations（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-20
+verified: 2026-12-19
+tide_station: { id: "8446613", name: Wellfleet, distance_km: 2.6 }

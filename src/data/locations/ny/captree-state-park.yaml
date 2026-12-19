@@ -1,0 +1,109 @@
+state: ny
+region: south-shore
+zone: ny-bight
+name_zh: Captree 州立公园（Captree Fleet）
+name_en: Captree State Park & Captree Fleet, Babylon
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 40.6403
+  lng: -73.2562
+summary: Jones Island 东端、Fire Island Inlet 北边的州立公园，有长岛最大的公共派对船队（Captree Fleet），还有两个大钓鱼码头可以岸上钓鱼、捕蟹。全年可以钓鱼。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 夏季派对船主打，在 Great South Bay 和 Fire Island Inlet 一带；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 公园码头夏秋捕蟹；硬壳 ≥4½ 英寸。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏秋；出租船上每日 7 条，岸上 5 条。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 春秋 Fire Island Inlet 一带；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 外海礁区；≥16 英寸，9/1–12/31 每日 6 条。
+  - id: scup
+    activities:
+      - shore
+      - boat
+    note: 船上 ≥11 英寸、岸上 ≥9½ 英寸。
+  - id: tautog
+    activities:
+      - boat
+    note: NY Bight 区 10/15–12/22 每日 4 条、4 月每日 2 条，≥16 英寸。
+  - id: weakfish
+    activities:
+      - shore
+      - boat
+    note: 春末 Great South Bay 偶有；≥16 英寸、每日 1 条。
+  - id: winter-flounder
+    activities:
+      - shore
+      - boat
+    note: 只在 4/1–5/30，≥12 英寸、每日 2 条。
+best_time: 4–12 月出海；fluke 6–9 月，秋季条纹鲈、蓝鱼和黑鱼。码头岸钓、捕蟹夏秋最好。
+access: 开车走 Robert Moses Causeway 往南，过 Great South Bay 后右转上 Ocean Pkwy 往西就是公园入口（3500 E. Ocean Pkwy, Babylon）。没有公共交通直达。公园全年开放钓鱼；4/1–12/31 夜间停车要州立公园 Night Sport Fishing Permit。
+mpa:
+  status: none
+  note: 不在海洋保护区内。公园游艇码头和入口水道是 DEC 全年不认证贝类区。
+hazards:
+  - Fire Island Inlet 水流急、浪大，晕船的人选湾内半日航次。
+tips:
+  - 公园 Night Sport Fishing Permit（2026）纽约驾照 $35、外州 $60；7 日许可 $25（只在地区内销售）。
+  - Captree Fleet 网站有各船的出航时间表和 2026 年纽约限额表。
+operators:
+  - name: Captree Fleet
+    url: https://www.captreefleet.com/
+    booking_url: https://www.captreefleet.com/fleet/sailing-times
+    phone: "(631) 669-6464"
+    landing: Captree State Park，3500 E. Ocean Parkway, Babylon, NY 11702
+    boats:
+      - Laura Lee Express
+      - Captree Pride
+      - Capt. Whittaker
+      - Jib VI
+      - Capt. Gillen
+      - Fishfinder II
+      - Laura Lee
+      - Captree Princess
+      - Island Princess
+    trips:
+      - type: specialty
+        name: Open boat 散客航次（各船不同）
+        targets:
+          - summer-flounder
+          - black-sea-bass
+          - scup
+          - tautog
+          - striped-bass
+          - bluefish
+        note: 9 条散客船各有自己的航次类型和出发时间（网站可按清晨 5:00、7:00 等出发时间筛选），夏季以 fluke 为主，秋季黑鱼、条纹鲈；具体看网站 Sailing Times（2026 / 2027）或各船页面。
+    note: 联系最快是发邮件（网站写办公室只接受预约来访）。除钓鱼船外还有包船和观光船。不写价格。
+sources:
+  - title: NY State Parks Captree（全年钓鱼、夜钓许可、两个钓鱼码头）
+    url: https://parks.ny.gov/visit/state-parks/captree-state-park
+  - title: Captree Fleet 首页（船队名单）
+    url: https://www.captreefleet.com/
+  - title: Captree Fleet Sailing Times
+    url: https://www.captreefleet.com/fleet/sailing-times
+  - title: Captree Fleet 鱼种与 2026 年限额
+    url: https://www.captreefleet.com/species
+  - title: DEC 贝类关闭区 Part 41（Captree 游艇码头）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8515186", name: Fire Island Coast Guard Station, distance_km: 1.5 }

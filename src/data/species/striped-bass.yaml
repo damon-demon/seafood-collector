@@ -1,45 +1,77 @@
 name_zh: 条纹鲈
 name_en: Striped Bass
 scientific: Morone saxatilis
-aliases: [ Striper, 条纹鲈鱼, 斑纹鲈 ]
+aliases: [ Striper, 条纹鲈鱼, 斑纹鲈, linesider, rockfish（切萨皮克湾一带的叫法）, schoolie（小鱼）, cow（大母鱼） ]
 category: fish
 fish_group: anadromous
 edibility: 4
-edibility_note: 肉白、蒜瓣肉、少刺，清蒸红烧都很好；但旧金山湾的条纹鲈汞和 PCBs 偏高，孕妇儿童不要吃。
+edibility_note: 肉白、蒜瓣肉、少刺，清蒸红烧都很好；但大鱼汞和 PCBs 偏高，多个州对孕妇儿童有限食建议（加州旧金山湾建议 18–49 岁女性和儿童不要吃；马萨诸塞 DMF 把条纹鲈列为本地高汞鱼种）。
 activities: [ shore, boat ]
-summary: 湾区最有代表性的游钓鱼，旧金山湾、Delta 和湾区外海沙滩都能钓到，力气大、会打拉，个头可达几十磅。
+summary: 北美东岸最有代表性的游钓鱼，19 世纪末又被引进加州：东岸从缅因到北卡的海滩、礁石、河口都能钓，加州主要在旧金山湾、Delta 和湾区外海沙滩。力气大、会打拉，大的超过 50 磅；东岸资源仍在恢复，各州多只准每天留 1 条、限定尺寸范围。
 identification: |
-  体形修长，银白色，体侧有 7–8 条清晰的黑色纵向（横躺）条纹，从鳃盖后一直延伸到尾柄。
-  两个背鳍分开（前硬棘、后软条），尾鳍微凹。常见 45–75 cm，大的可超过 1 m、30 磅以上。
+  体形修长、粗壮，背部浅绿、橄榄、钢蓝、黑或褐色，体侧和腹部银白带虹彩光泽；体侧有 7–8 条连续的黑色纵向（横躺）条纹，从鳃盖后一直延伸到尾柄。
+  两个背鳍分开（前硬棘、后软条），尾鳍微凹；鳃盖后缘有硬棘。常见 45–75 cm，大的可超过 1 m、30 磅以上；NOAA：最长约 5 英尺（1.5 m）、77 磅，寿命可达 30 年。
 lookalikes:
+  - name: 白鲈（White Perch）
+    scientific: Morone americana
+    note: 东岸的同属近亲，河口、半咸水和淡水里很常见；个头小（一般不到 1 磅）、体高，身上没有清楚的黑色纵条纹，两个背鳍之间有鳍膜相连。马萨诸塞等州另有尺寸和限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/771798625/medium.jpg
+      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/771798625
+  - name: 蓝鱼（Bluefish）
+    species: bluefish
+    note: 东岸夏秋常和条纹鲈在同一片水域追鱼群、吃同样的假饵；蓝鱼背部蓝绿、没有条纹，牙齿像剪刀，规定完全不同。
   - name: 白海鲈（White Seabass）幼鱼
     species: white-seabass
-    note: 幼鱼体侧是竖条纹（不是纵条纹），而且最小尺寸是 28 英寸，规定完全不同。
+    note: 只在太平洋（加州）：幼鱼体侧是竖条纹（不是纵条纹）；加州规定最小尺寸 28 英寸，和条纹鲈完全不同。
   - name: 杂交条纹鲈（Striped Bass × White Bass）
     scientific: Morone chrysops × saxatilis
-    note: 多见于内陆水库，条纹常断断续续；加州法规把杂交种按条纹鲈管理。
+    note: 多见于内陆水库（东西两岸都有放流），条纹常断断续续；加州法规把杂交种按条纹鲈管理。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/387811309/medium.jpg
       credit: (c) Joshua Rains, some rights reserved (CC BY-NC), uploaded by Joshua Rains
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/387811309
-habitat: 洄游性鱼类，在 Sacramento/San Joaquin 河产卵，平时活动于旧金山湾、San Pablo 湾、Suisun 湾和 Delta，夏秋也沿湾区外海沙滩（Ocean Beach、Pacifica 一带）和礁石区觅食。俄勒冈南部个别河口（如 Umpqua、Coos 一带）也有引进后形成的小种群。
+habitat: |
+  洄游性（溯河产卵）鱼类：平时生活在海里或河口，春季成鱼回到淡水或半咸水的河流产卵，幼鱼在河口长 2–4 年后才入海；有的一辈子留在河口，有的在海里沿岸南北洄游。
+  原产北美大西洋岸，从加拿大圣劳伦斯河到佛罗里达 St. Johns 河，以及墨西哥湾北部（佛罗里达到路易斯安那）。东岸主要产卵地是切萨皮克湾各支流、Delaware 河和 Hudson 河；沿海洄游群体春季北上、秋季南下（NOAA：切萨皮克湾标记的条纹鲈在加拿大水域被钓到过），夏季在新英格兰的海滩、礁石、潮流区和河口觅食。
+  1879、1882 年从新泽西运到旧金山湾放流，后来又引进到各地湖泊水库，现在西岸从墨西哥到不列颠哥伦比亚都有。
+  加州：在 Sacramento/San Joaquin 河产卵，平时活动于旧金山湾、San Pablo 湾、Suisun 湾和 Delta，夏秋也沿湾区外海沙滩（Ocean Beach、Pacifica 一带）和礁石区觅食。俄勒冈南部个别河口（如 Umpqua、Coos 一带）也有引进后形成的小种群。
 distribution:
   ca: [ bayarea, central ]
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia ]
+  nh: [ hampton-seabrook, rye, portsmouth, great-bay ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
 how_to:
-  methods: 岸钓用金属勺、软胶鱼（swimbait）、水面系（popper）沿沙滩或礁石抛投；湾内可用沙丁鱼/鳀鱼、活鱼、蛤肉等底钓；船钓可拖钓或漂流活饵（鳀鱼、shiner perch）。
-  gear: 沙滩：10–12 英尺竿、20–30 磅线、1–3 盎司金属勺或 swimbait；湾内船钓：7 英尺中重竿、20–40 磅线。
-  best_time: CDFW 中加沙滩指南列 4–9 月为旺季；湾内春季（产卵洄游）和秋季较好；清晨、黄昏，涨退潮流动最强时。
-  tips: 看到海鸟扎堆、鳀鱼群被追到岸边时立刻往那里打；旧金山湾内一根线最多 3 个钩，串钩、多钩钓组不能用。
+  methods: |
+    东岸：海滩、礁石、防波堤上抛投水面系（popper、pencil）、软胶鱼、bucktail、金属勺，夜里用活鳗鱼（eel）或仿鳗软饵；船上放流活 bunker（menhaden）、鲭鱼、鲱鱼，拖钓 tube and worm、umbrella rig，或在礁石区、潮流线上抛投；河口、港湾用沙蚕（seaworm）、蛤肉、鱿鱼底钓。
+    加州：岸钓用金属勺、软胶鱼（swimbait）、水面系沿沙滩或礁石抛投；湾内用沙丁鱼/鳀鱼、活鱼、蛤肉等底钓；船钓拖钓或漂流活饵（鳀鱼、shiner perch）。
+  gear: 沙滩：10–12 英尺竿、20–30 磅线（编织线 30–50 磅）、1–3 盎司金属勺或 swimbait；船钓：7 英尺中重竿、20–40 磅线。东岸用天然饵时配 inline circle hook（见技巧）。
+  best_time: |
+    东岸：马萨诸塞 DMF 指南列 4 月中到 10 月为季节，春季北上和秋季南下（fall run）时最集中；中大西洋春秋两季为主。
+    加州：CDFW 中加沙滩指南列 4–9 月为旺季；湾内春季（产卵洄游）和秋季较好。
+    两岸都是清晨、黄昏、夜里，以及涨退潮水流最急的时候最好。
+  tips: |
+    看到海鸟扎堆、饵鱼被追到岸边时立刻往那里打。
+    东岸：条纹鲈由 ASMFC（大西洋各州海洋渔业委员会）统一管理。2020 年起（Addendum VI）各州都要求用天然饵钓条纹鲈时必须用 circle hook，有的州（如马萨诸塞）明确要求 inline circle hook，饵挂在假饵上的（如 tube and worm）除外。量全长时要把尾鳍上下叶捏拢、直线量（ASMFC Addendum III）。2024 年起海洋休闲钓的框架是每日 1 条、28–31 英寸 slot（切萨皮克湾 19–24 英寸），各州的季节、具体尺寸写法、能否在海上切片以本州法规为准。资源仍处于过度捕捞后的恢复期，放生时尽量少让鱼离水，别用 gaff。
+    加州：旧金山湾内一根线最多 3 个钩，串钩、多钩钓组不能用。
 eating:
   taste: 肉白、紧实、蒜瓣状，味道清甜。
-  prep: 钓上后放血冰镇；剥皮、去掉皮下红肉和脂肪，可以降低 PCBs（对汞无效）。
-  recipes: [ 清蒸条纹鲈, 红烧条纹鲈, 酸菜鱼片 ]
+  prep: 钓上后放血冰镇；剥皮、去掉皮下红肉和腹部脂肪，可以降低 PCBs（对汞无效）。
+  recipes: [ 清蒸条纹鲈, 红烧条纹鲈, 酸菜鱼片, 香煎条纹鲈配柠檬黄油 ]
 safety:
   level: caution
   notes:
-    - OEHHA（旧金山湾 2023、洄游鱼类建议 2022）：18–49 岁女性及 1–17 岁儿童不要吃条纹鲈（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼片，当周不再吃别的鱼）。
-    - 主要污染物是汞和 PCBs；去皮去脂能降低 PCBs，但去不掉汞。
+    - 条纹鲈是长寿的大型掠食鱼，汞和 PCBs 会随年龄、个头积累，越大的鱼越要少吃；去皮去脂能降低 PCBs，但去不掉汞。
+    - 加州：OEHHA（旧金山湾 2023、洄游鱼类建议 2022）：18–49 岁女性及 1–17 岁儿童不要吃条纹鲈（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼片，当周不再吃别的鱼）。
+    - 马萨诸塞：DMF 休闲海钓指南把条纹鲈和剑鱼、大型金枪鱼、鲨鱼一起列为本地高汞鱼种，孕妇和哺乳期妇女应选低汞的海鲜。
+    - 东岸其他州也有本州水域的海鱼食用建议（如新泽西 DEP 的 Fish Smart, Eat Smart NJ 网站），吃之前按钓鱼地点查所在州卫生或环保部门的建议。
     - 背鳍和鳃盖有硬棘，抓鱼时小心扎手。
 regulations:
   ca:
@@ -69,6 +101,199 @@ regulations:
       - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
         url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
     verified: 2026-12-11
+  me:
+    status: open
+    status_note: 州水域全年可钓（Kennebec 流域除外），每人每日 1 条，只能留 28–31 英寸；离岸 3 英里外的联邦水域禁钓。ASMFC 2026 年维持现行休闲规定；DMR 2026 年单页本站未能下载，以下按 2025 年单页。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
+    min_size: 只能留全长 28–31 英寸（约 71–79 cm，两端都算），全长是把尾鳍捏拢后从下颌尖量到尾鳍末端的直线长度。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 全州一般沿海水域（到各河流的感潮上限）全年开放。
+      - waters:
+          - kennebec-watershed
+        open:
+          - from: 07-01
+            to: 11-30
+        note: Kennebec 流域（Cape Small–Salter Island–Cape Newagen 一线以内，含 Popham Beach、Reid 州立公园海滩和 Kennebec、Sheepscot、Androscoggin 河）7/1–11/30 按全州规定；5/1–6/30 只准用单钩假饵（可以是一个三本钩）钓了马上放，禁止使用或持有任何海饵；12/1–4/30 禁止钓条纹鲈。
+    methods: 只能钩钓，禁止用鱼钩（gaff）钩条纹鲈。用天然饵（含沙蚕、蚯蚓等任何活的或死的饵）必须用 non-offset circle hook（8 英寸以上、末端只有一个钩的胶管假饵例外）；三本钩不能挂饵；每个假饵或飞蝇最多 2 个三本钩。用不合规钩子意外钓到的条纹鲈要马上无伤放回。
+    other:
+      - 只能自用，不能卖；鱼要保持完整（不能在岸上或船上切片）。
+      - Saco 河：Route 9/Main Street 大桥（Saco 的 Factory Island 到 Biddeford 的 Mechanics Park）以上到 Cataract Dam 禁止钓鱼。
+      - 有鱼道的水坝周围 150 英尺内、鱼道 150 英尺内禁止钓任何鱼。
+      - 离岸 3 英里外的联邦水域禁止钓、持有条纹鲈。
+    sources:
+      - title: DMR 2025 Maine Striped Bass Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+      - title: DMR 2026 Maine Striped Bass Regulations（PDF，DMR 页面列出，本站未能下载）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2026_striped_bass_regs%20-%20ADA%20compliant.pdf
+      - title: ASMFC Atlantic Striped Bass（2026 年维持现行休闲规定）
+        url: https://asmfc.org/species/atlantic-striped-bass/
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 州水域全年可钓可留（每日 1 条，只能留 28 至不足 31 英寸）；离岸 3 英里外的联邦水域禁止休闲钓条纹鲈。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 只能留全长 28 英寸至不足 31 英寸（约 71–79 cm）的鱼，量法是鱼侧躺、把尾鳍捏拢拉到最长。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - zones:
+          - state-waters
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - federal-waters
+        open: []
+        note: 联邦水域（离岸 3 英里外）禁止休闲钓条纹鲈，也不能带着条纹鲈在联邦水域钓别的鱼。
+    methods: 禁止用网捕（上岸时用手抄网除外）。用天然饵钓必须用 non-offset、会生锈（corrodible）的 circle hook；假饵不受限。禁止用鱼钩（gaff）钩鱼，也禁止"换鱼"（culling，先留一条再换更大的）。
+    other:
+      - 在 NH 水域或岸上，条纹鲈必须保留头尾；要切片的话最多可以带 2 片带皮的鱼片，同时带着切出鱼片的完整鱼架（头尾齐全、长度合规）。
+      - 不论产地，条纹鲈在 NH 一律不能卖。
+      - NHDES 食用建议：孕妇、哺乳期妇女、可能怀孕的妇女和幼儿不要吃条纹鲈；其他人每月最多 1 餐。
+      - Fish and Game 邀请钓友参加 Striped Bass Volunteer Angler Survey（记录钓获，帮助评估资源）。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 16 页条纹鲈、第 5 页禁止事项、第 31 页食用建议）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 全年开放，但每日只能留 1 条 28 至不足 31 英寸的"槽口"鱼，用天然饵必须用圆形钩。离岸 3 英里外的联邦水域禁止钓和持有。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 28 至不足 31 英寸（71–79 cm）。量法：嘴闭合、尾鳍捏拢，从吻端到尾鳍最远端量直线长度。
+    bag_limit: 每人每日 1 条。
+    methods: 用整条或切块天然饵钓必须用 inline 圆形钩（饵挂在假饵上，如 tube and worm，除外）；不合规钓到的鱼要立即放回。不准用鱼钩（gaff）或其他会造成穿刺伤的方法把鱼弄出水。
+    other:
+      - 留下鱼以后不能换鱼（high-grade）。
+      - 不能在海上剖片（马上吃的除外）；要上岸、停止钓鱼、收好渔具后才能剖片。出租船船长可以在海上为客人剖片，但要保留鱼骨架。每人持有的鱼片每条鱼最多 2 片，每片留至少 2 平方英寸带鳞皮。
+      - 联邦水域（离岸 3–200 英里）禁止钓和持有条纹鲈。
+      - DMF 把条纹鲈列为本地汞含量较高的鱼，孕妇、儿童要少吃。
+      - 沿海各州按 ASMFC 统一的海洋区规定（28–31 英寸槽口、每日 1 条）；大西洋条纹鲈资源评估预计 2027 年更新，之后规定可能再变。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: eRegulations：MA Striped Bass（量法）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/striped-bass
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: ASMFC：Atlantic Striped Bass
+        url: https://asmfc.org/species/atlantic-striped-bass/
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 全年开放，每人每日 1 条，只能留 28 英寸至不足 31 英寸之间的鱼（slot limit）；用天然饵必须用圆形钩。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 28 英寸至不足 31 英寸（约 71–79 cm），全长，量的时候嘴闭合、尾鳍捏拢。
+    bag_limit: 每人每日 1 条。
+    methods: 钓竿、手线或鱼枪；用天然饵（活饵、死饵、切块）必须用不偏的圆形钩（circle hook），用别的钩钓到的要立即放回；假饵不受限。禁止用鱼钩（gaff）钩条纹鲈，用鱼枪打不算违规的 gaff。
+    other:
+      - 钓线还在水里时不能切鱼片，也不能持有鱼片或鱼骨架。每条合法的鱼最多切 2 片（等于一人一条）；鱼骨架（含头、尾）要完整保留，不能把鱼弄得无法量长度。
+      - 私人船：鱼骨架要留到船靠上码头或出水、鱼片全部卸下为止；party/charter 船要留到付费乘客全部下船、鱼片全部卸下为止。
+      - 超出 slot 范围的鱼（特别是 31 英寸以上的大母鱼）要尽快放回，不要长时间离水。
+    sources:
+      - title: RI DEM 2026 手册：Striped Bass – What You Need to Know（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/striped-bass-what-you-need-to-know
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（§3.8 Striped Bass）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 2026 年起根据 Public Act 26-101，每年 12/1 至次年 3/31 全州（海水和淡水）的条纹鲈只能钓后放生，4/1–11/30 可以留。本季放生期为 2026-12-01 至 2027-03-31。
+    license: 16 岁及以上要 Marine Waters Fishing License（在淡水区钓要 Inland 或 All Waters License）；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 只能留 28 英寸至不足 31 英寸（约 71–79 cm）全长的鱼；小于 28 英寸或 31 英寸及以上的必须立即无伤放回。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - open:
+          - from: 04-01
+            to: 11-30
+        note: 12/1–次年 3/31 只能钓后放生（catch and release），可以钓但必须立即无伤放回。2027-04-01 恢复可留。
+    methods: 只能钓（angling），禁止用鱼枪和鱼钩（gaff）。用天然饵（活饵、死饵、切块饵）钓条纹鲈必须用 inline circle hook；假饵不受限。龙虾笼里的条纹鲈不能留。
+    other:
+      - 带在身上或上岸的条纹鲈不能去头去尾，或弄到无法辨认、无法量长。
+      - 违反条纹鲈规定按 PA 26-101 罚款：初犯 $150、再犯 $350、第三次起 $500。
+      - DEEP 放生建议：假饵上的三本钩换成单钩；鱼留在水里取钩；吞钩太深就贴近钩眼剪线，不要硬拔。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Marine Fisheries News N26-17（2026-11-23：条纹鲈 12/1–3/31 只能放生）
+        url: https://portal.ct.gov/-/media/deep/fishing/noticesfishermen/n26-17_2026-11-23_striped-bass-season.pdf?rev=21ba0b9d36844dab8ab87d44158a1883&hash=5E7528A6BD106DBC06F69D5E0566BF3C
+      - title: Connecticut Public Act 26-101
+        url: https://cga.ct.gov/2026/ACT/PA/PDF/2026PA-00101-R00HB-05333-PA.PDF
+      - title: CT DEEP Marine Recreational Fishing：Regulatory Terms and Additional Restrictions
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/definitions
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 海洋水域（乔治华盛顿大桥以南，含纽约港、长岛海峡、长岛南岸和东端）2026 年季节 4/15–12/15，截至 2026-12-19 已关闭，2027-04-15 重开（除非 DEC 调整）。乔治华盛顿大桥以北的哈德逊河另有规定（23–28 英寸、4/1–11/30），本站只收海水部分。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 只能留 28–31 英寸（约 71–79 cm）全长的条纹鲈（slot，小于 28 或大于 31 英寸都要放回）。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - open:
+          - from: 04-15
+            to: 12-15
+        note: 海洋水域全区相同。联邦水域（离岸 3 海里以外）全年禁止钓捕和持有。
+    methods: 只能钩钓。用饵（任何活的或死的水生生物或陆生无脊椎动物，整只或切块）钓条纹鲈时必须用不偏的直圆钩（non-offset inline circle hook）；用假饵（即使挂了饵）不受限。
+    other:
+      - 联邦水域（3–200 海里）条纹鲈全年禁止钓捕和持有（NOAA）。
+      - 尺寸按全长量：嘴闭合，从吻端量到尾鳍最长一叶末端（两叶并拢）。
+      - 纽约港等城市水域的条纹鲈有纽约州卫生局（DOH）的食用建议，本站未能核实具体份数，吃之前查 DOH。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: NOAA Fisheries 大西洋东北部休闲法规（联邦水域条纹鲈禁捕，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 截至 2026-12-19 大西洋 0–3 海里和各海湾河口都开放；海湾、河口和特拉华湾 1/1–2/28 关闭，3/1 重开。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 只能留 28–31 英寸（约 71–79 cm）全长（slot）；参加 Striped Bass Bonus Program 的每张许可可另留 1 条 24 至不足 28 英寸的（5/15–12/31）。
+    bag_limit: 每人每日 1 条（另加 Bonus Program 许可的 1 条）。
+    seasons:
+      - zones:
+          - atlantic-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 大西洋离岸 0–3 海里全年开放；3 海里外联邦水域禁止。
+      - zones:
+          - atlantic-coast
+        waters:
+          - bays
+        open:
+          - from: 03-01
+            to: 12-31
+        note: 海湾、河口和潮汐河（"all other marine waters"）3/1–12/31。
+      - zones:
+          - delaware-bay
+        open:
+          - from: 03-01
+            to: 12-31
+        note: 特拉华湾 3/1–12/31；特拉华河 Calhoun St 大桥到 Salem River（含支流）一段只在 3/1–3/31 和 6/1–12/31 开放，Calhoun St 大桥上游 3/1–12/31。
+    methods: 只能钩钓或鱼枪，禁止用任何网；用饵钓必须用不偏的圆钩（non-offset circle hook）；任何时候都不准用 gaff 挑条纹鲈。
+    other:
+      - 禁止出售休闲钓的条纹鲈。
+      - Bonus Program 的渔获记录要在 2027-01-15 前交回或网上报告（电话 (609) 748-2074）。
+      - 北部城市水域的条纹鲈有食用建议，查 Fish Smart–Eat Smart NJ。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ Striped Bass Bonus Program
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/striped-bass-bonus-program
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/175377771/medium.jpg
   credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure

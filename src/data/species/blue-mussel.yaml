@@ -1,0 +1,217 @@
+name_zh: 紫贻贝（大西洋）
+name_en: Blue Mussel (Atlantic)
+scientific: Mytilus edulis
+aliases: [ 大西洋紫贻贝, 紫贻贝, 青口, 海虹, 蓝贻贝, 淡菜, blue mussel, common mussel, edible mussel ]
+category: clam
+edibility: 4
+edibility_note: 就是餐馆里最常见的青口，肉嫩鲜甜；新英格兰野生的个头不大但味浓。贝毒风险高，每次采之前都要查贝毒关闭。
+activities: [ tidepool ]
+summary: 大西洋沿岸从加拿大到北卡最常见的贻贝，礁岸、防波堤、码头桩和泥滩上成片成串生长，退潮时伸手就能采；缅因是全美养殖和野生贻贝的主产地。它也是积累贝毒最快的贝类之一。
+identification: |
+  壳光滑、没有放射肋，蓝黑到深紫褐色，表面有细的生长线；前端（壳顶）尖、后端宽圆，整体呈长三角形或楔形。壳内面珍珠白，边缘有一圈深紫蓝色。用足丝成串粘在岩石、桩柱、绳子和同伴的壳上。
+  一般长 2–3 英寸（约 5–7.5 cm），潮下带的可到 4 英寸以上。
+  缅因东部和加拿大海洋省份还混生着外形几乎一样的太平洋紫贻贝（M. trossulus），两者野外很难分，法规上也不区分。
+lookalikes:
+  - name: 紫贻贝（太平洋 Bay Mussel）
+    species: bay-mussel
+    note: 美国西海岸的近缘种群（M. trossulus、M. galloprovincialis），外形几乎一样；大西洋沿岸采到的按本种处理。
+  - name: 马贻贝（Northern Horse Mussel）
+    scientific: Modiolus modiolus
+    note: 个头大（可超过 6 英寸）、壳厚，外面一层带毛的褐色壳皮，壳顶不在最尖端；多单个半埋在潮下带碎石里。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/4029244/medium.jpg
+      credit: (c) James St. John, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/4029244
+  - name: 带肋贻贝（Atlantic Ribbed Mussel）
+    scientific: Geukensia demissa
+    note: 壳上有明显的粗放射肋，黄褐到黑褐色，半埋在盐沼的泥和草根里；肉韧、常受污染，一般不吃。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/60622139/medium.jpeg
+      credit: (c) Aimee Lusty, some rights reserved (CC BY-NC), uploaded by Aimee Lusty
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/60622139
+habitat: 北大西洋两岸寒温带，北美从拉布拉多到北卡。潮间带中低位到浅潮下带的岩石、卵石、防波堤、码头桩、浮码头和绳索上成片生长，也能在河口泥滩上形成贻贝床；耐低盐，水流好的地方长得快。夏季过热的南部海岸在退缩。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth, great-bay ]
+  ma: [ north-shore, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: 退潮时在礁岸、防波堤或泥滩上的贻贝床里挑个头大、壳完整的，戴手套握住来回拧动扯断足丝取下。挑着采、分散着采，别把一块石头刮光。尽量选低潮线附近或潮下带常年泡在水里的，肉更饱满、藤壶少。
+  gear: 厚手套、网袋或桶、防滑潮靴；限额按体积算的地方带个量具（如 1 蒲式耳、1 peck 的桶）。
+  best_time: 退潮就能采，不需要大负潮。一般认为秋冬到早春肉最饱满，春末夏初产卵后偏瘦。
+  tips: 码头、船坞、港口和排污口附近的贻贝不要采来吃。采回家放冰箱，用湿布盖着，不要泡在淡水或密封袋里。
+eating:
+  taste: 鲜甜、肉嫩多汁，雌的肉橙黄、雄的乳白。
+  prep: 刷洗外壳、拔掉足丝（"胡子"），在冷海水里放一小时吐沙；生的时候张口且敲击不合的、壳碎的丢掉。大火蒸煮到全部张开后再多煮 2–3 分钟，煮后不开的丢掉。
+  recipes: [ 白葡萄酒蒸青口, 青口配薯条（moules-frites）, 蒜蓉焗青口, 青口海鲜饭, 冬阴功青口 ]
+safety:
+  level: danger
+  notes:
+    - 贻贝积累贝毒比其他贝类更快、更多，常被当作贝毒监测的"哨兵"。新英格兰主要是麻痹性贝毒（PSP，春夏赤潮），也出现过软骨藻酸（ASP）关闭；PSP 严重时 30 分钟内可致命，没有解药。加热、冷冻都不能破坏贝毒，外观也看不出来。
+    - 采前一定查所在州的贝类关闭地图或热线（如缅因 DMR 1-800-232-4733），按具体海域确认开放；海滩上没贴警示牌不代表安全。
+    - 吃后嘴唇、舌头、指尖发麻、恶心、头晕、呼吸困难，立即就医或打 911，把剩下的贻贝冷藏留样。
+    - 污染：州卫生部门按水质把海域分级，污染关闭区（Prohibited/Restricted）的贝类可能带有诺如病毒和细菌，即使没有贝毒也不能采。
+    - 弧菌（Vibrio）：夏季生吃或半生吃贝类容易感染副溶血性弧菌，采后尽快冷藏、彻底煮熟。
+regulations:
+  me:
+    status: open
+    status_note: 全年可采，但 DMR 的贝毒、污染和降雨紧急关闭随时生效。2026-12-19 查 DMR 地图服务：贻贝没有贝毒关闭，污染分级关闭照常有效。
+    license: 每人每日 2 蒲式耳（带壳）以内自用不需要州执照；超过或要卖的需要居民限定的手耙贻贝执照。个别城镇的贝类条例也管贻贝，在镇滩涂采前先查镇规定。
+    min_size: 无尺寸限制。
+    bag_limit: 自用每人每日 2 蒲式耳带壳（约 70 升）。
+    methods: 徒手或手动工具。
+    other:
+      - 在 DMR 关闭区（贝毒关闭、Prohibited/Restricted 污染区、降雨紧急关闭的 Area 500 等）采贻贝一律违法。查 DMR 关闭地图（选"Mussels"图层）或打热线 1-800-232-4733 / 207-624-7727。
+      - 贻贝是 PSP 的"哨兵"物种，春夏赤潮时最先被关闭。
+    sources:
+      - title: 12 MRSA §6745 手耙贻贝执照与自用例外（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6745.html
+      - title: DMR 贝类关闭（Shellfish Closures）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+      - title: DMR 贝类关闭地图服务（Current Shellfish Closures，2026-12-19 查询）
+        url: https://gis.maine.gov/mapservices/rest/services/dmr/DMR_Public_Health_Current_Shellfish_Closures/MapServer
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: 只限 NH 居民、自用，不用执照、不限量。Hampton–Seabrook 河口只在劳动节次日至 5/31 的周六开放；Little Bay 等开放区只在周六 9:00 至日落。赤潮（PSP）或降雨后会临时关闭，出发前打 Clam Flat Hotline 1-800-43-CLAMS。
+    license: 不用执照，但只限 NH 居民。非居民不能采。
+    min_size: 没有最小尺寸。
+    bag_limit: 不限量（只能自用）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 一般开放区全年可采（以热线公布的开放状态为准）。
+      - waters:
+          - hampton-seabrook-estuary
+        open:
+          - from: 09-07
+            to: 05-31
+        note: Hampton–Seabrook 河口只在劳动节次日（2027 年为 9/7）至 5/31 的周六、日出前半小时到日落。
+      - waters:
+          - little-bay
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Lower/Upper Little Bay、Oyster River、Bellamy River 开放区只在周六 9:00 至日落。
+    methods: 徒手或手持工具。
+    other:
+      - 只能在开放的贝类区采（Mollusks may only be taken from approved areas）；关闭区和关闭原因见 NHDES Coastal Atlas 地图。
+      - 4–10 月每周检测贻贝的麻痹性贝毒（PSP），超标就关闭并公告。
+      - 同样规定也适用于 horse mussel、ribbed mussel 等其他贻贝。
+      - 不能卖。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24–27 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+      - title: eRegulations：NH Shellfish Areas
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+      - title: N.H. Admin. Code Fis 606.01 Restrictions on Certain Clam Species（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.01
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 由各镇管：要镇许可，只在镇开放、DMF 没关闭的区域采。贻贝对赤潮（麻痹性贝毒）特别敏感，关闭时一律不要采。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 州没有规定。
+    bag_limit: 按镇规定，例如 Ipswich 每个许可每日 1 个 10 夸脱桶；Wellfleet 每周 10 夸脱。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+      - 日落后半小时到日出前半小时禁止采贝（M.G.L. c.130 §68，见 Wellfleet 镇规章）。
+    sources:
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: 322 CMR 6.38 Marine Biotoxin Emergency Closures（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-38
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 不限尺寸，季节和开放区域同硬壳蛤：只能在 DEM 划为开放的水域采，雨后条件关闭区要先打热线 401-222-2900。
+    license: 罗得岛居民不需要执照；12 岁以上非居民要非居民贝类执照（14 日 $11；年度 $200；非居民业主 $25）。Block Island 另需 New Shoreham 镇执照。
+    min_size: 州法规不限尺寸；Block Island 镇规定至少 2 英寸。
+    bag_limit: 一般水域：居民每人每日 ½ bushel、持证非居民 1 peck。贝类管理区：居民 1 peck、非居民 ½ peck。Block Island：5/15–10/12 每人每日 4 夸脱，10/13–次年 5/14 每日 8 夸脱。
+    methods: 徒手从礁石、防波堤、码头桩上采；禁止用机械动力设备。
+    other:
+      - 防波堤、码头附近常是禁止区或 marina 季节关闭区（码头 25 英尺内），先查 DEM 贝类地图。
+      - 日落到日出禁采；休闲采的不能卖。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.12 Blue Mussel）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 污染贝类区公告（Notice of Polluted Shellfishing Grounds May 2026）
+        url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+      - title: Town of New Shoreham：Shellfishing（2026 Shellfish Guide）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 由各沿海镇的 Shellfish Commission 管理，只能在 DoAg 划定且当时开放的休闲区采；码头、船坞的贻贝不在休闲区内的不能采。
+    license: 各镇的贝类许可（Town Shellfish Permit，向该镇 Town Clerk 或 Shellfish Commission 买，费用和居民/非居民价格各镇不同，部分镇只卖给本镇居民）；Milford 州管休闲区免许可、免费。DEEP 的 Marine Waters 钓鱼执照不包括贝类。
+    min_size: 多数镇不限尺寸；Greenwich 至少 1.5 英寸。
+    bag_limit: 按镇。例：Clinton ¼ bushel；Niantic 河不限数量；Milford 州管区与其他贝类合计 ½ bushel；Greenwich 各种贝类合计 1 peck。
+    methods: 徒手。只能在日出到日落之间采。
+    other:
+      - 沼泽边常见的 ribbed mussel（Geukensia demissa，壳上有放射状隆起的纹）不能吃（DoAg）。
+      - 贻贝壳合不拢，冷藏保存不要超过 3–4 天。
+    sources:
+      - title: CT DoAg Recreational Shellfishing
+        url: https://portal.ct.gov/doag/aquaculture1/aquaculture/recreational-shellfishing
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+      - title: CT DoAg Milford 休闲贝类手册
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: Clinton Shellfish Commission 2026 休闲贝类规定与地图
+        url: https://clintonshellfish.org/wp-content/uploads/Shellfish-Brochure-2026-08-for-webpage.pdf
+      - title: Niantic River/Niantic Bay Shellfish Regulations（WELSCO）
+        url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+      - title: Greenwich Recreational Shellfishing 2026–2027 Rules and Regulations
+        url: https://www.greenwichct.gov/DocumentCenter/View/59188/Shellfish-Regulations-2026-27
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇费用、限额参考，可能已变）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 只能在 DEC 认证水域采；纽约市海域不认证。春季常因麻痹性贝类毒素（PSP）临时关闭部分海湾。
+    license: 州有地不需要 DEC 许可；镇管水域常要镇许可。
+    min_size: 不限尺寸。
+    bag_limit: 每人每日 ½ 蒲式耳；且蛤、牡蛎、贻贝合计每日不超过 1 蒲式耳。
+    methods: 不能用机械，用手采。
+    other:
+      - DEC 用挂贻贝袋监测有害藻华毒素，关闭后要连续两周三次检测合格才重开；采之前查 DEC 临时关闭页。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+      - title: DEC 有害藻华与海洋生物毒素
+        url: https://dec.ny.gov/things-to-do/shellfishing/harmful-algal-blooms-marine-biotoxins
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 要州贝类执照（非居民只限 6–9 月）；只能在 Approved 或当季 Conditionally Approved 水域、日出到日落之间采。防波堤、桥墩上的贻贝常在禁采水域旁边，采前一定查分类图。
+    license: 要州贝类执照：居民 $10；非居民 $20，只在 6–9 月有效；14 岁以下 $2。
+    min_size: 州法规没有列贻贝尺寸。
+    bag_limit: 每人每日所有贝类合计 150 个。
+    methods: 手采。
+    other:
+      - 只能在 NJDEP 分类为 Approved 或当季 Conditionally/Seasonally Approved 的水域采；采前查 NJDEP 海洋水质监测局的贝类水域分类图（(609) 748-2000）。Condemned 水域连当饵都不准采。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 除外）。
+      - 公共水底只能用手工工具，禁止拖网；不准进入养殖租用区（罚款最高 $3,000）。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/73540771/medium.jpg
+  credit: (c) Christine Morrow, some rights reserved (CC BY-NC), uploaded by Christine Morrow
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/73540771

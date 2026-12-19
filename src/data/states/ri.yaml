@@ -1,0 +1,201 @@
+name_zh: 罗得岛
+name_en: Rhode Island
+coast: atlantic
+order: 4
+timezone: America/New_York
+agency:
+  name: 罗得岛环境管理局（RI DEM）海洋渔业处（Division of Marine Fisheries）；贝类水质分区由 DEM 水资源办公室（Office of Water Resources）管理
+  url: https://dem.ri.gov/natural-resources-bureau/marine-fisheries
+license_summary: 16 岁及以上在罗得岛海水或联邦水域钓鱼、用鱼枪打鱼、钓鱿鱼，都要 RI Recreational Saltwater Fishing License（居民 $7/年、非居民 $10/年、7 日 $5，在 RIO 网上或渔具店买）；65 岁以上居民和驻罗得岛现役军人免费，16 岁以下、坐持证 party/charter 船的乘客、休假现役军人、盲人或永久残疾者、持联邦 HMS 钓鱼许可者、DEM 指定的免费钓鱼日都不用执照。持纽约、康涅狄格、马萨诸塞、缅因海水执照的人可以直接在罗得岛钓鱼（国家海水钓鱼登记 NSAR 也算）。贝类：罗得岛居民（连续住满 6 个月）不需要执照；12 岁以上非居民要买非居民贝类执照（14 日 $11，每人每年限买一次；年度 $200，到次年 2 月底；在罗得岛有房产的非居民 $25），而且非居民不能采海湾扇贝、峨螺，不能抓龙虾、蓝蟹。龙虾只发给居民：非商业笼执照或潜水执照各 $40/年。Block Island（New Shoreham 镇）的 Great Salt Pond 挖贝另需镇执照。
+zones:
+  - id: narragansett-bay
+    name_zh: 纳拉甘西特湾（COLREGS 线以北）
+    short_zh: 湾内
+    name_en: Narragansett Bay (north of the COLREGS demarcation line)
+    range: 州法规定义的"纳拉甘西特湾"：East Passage、West Passage、Sakonnet River、Mount Hope Bay、Providence River 和 Seekonk River 在 COLREGS 分界线以北的水域。分界线是过 Beavertail 灯塔、连接 Newport 的 Brenton Point 和 Narragansett 的 Boston Neck 海岸的东西向直线，以及 Sakonnet 防波堤 2 号灯到 Sachuest Point 的连线。冬季比目鱼（winter flounder）在这里全年禁捕。
+  - id: coastal
+    name_zh: 南岸、外海与 Block Island
+    short_zh: 南岸/外海
+    name_en: South Coast, Rhode Island & Block Island Sounds
+    range: COLREGS 线以南的罗得岛水域：Narragansett 至 Watch Hill 的南岸海滩和沿海盐池（Point Judith、Potter、Ninigret、Quonochontaug、Winnapaug 等 Pond），Rhode Island Sound、Block Island Sound 和 Block Island 周围，西到 Little Narragansett Bay 的康涅狄格州界。
+regions:
+  - id: upper-bay
+    name_zh: 上湾（Providence–Warwick–Bristol）
+    description: 纳拉甘西特湾北半部：Providence、East Providence、Warwick（Conimicut Point、Greenwich Bay）、Barrington、Warren、Bristol。浅滩多，是全州挖硬壳蛤（quahog）最多的地方，但靠近城市，很多水域是雨后条件关闭或永久禁采区。春季条纹鲈从这里的河口洄游上来。
+    zones: [ narragansett-bay ]
+    tide_station: { id: "8452944", name: "Conimicut Light", lat: 41.7167, lng: -71.3433 }
+  - id: lower-bay
+    name_zh: 下湾与纽波特（Jamestown–Newport–Sakonnet）
+    description: 纳拉甘西特湾南半部和湾口：North Kingstown（Wickford）、Jamestown（Beavertail、Fort Wetherill）、Newport（Fort Adams、Brenton Point）、Middletown、Portsmouth、Tiverton、Little Compton。礁石岸多，是岸钓条纹鲈、tautog 和岸潜（shore dive）的主要区域；DEM 海洋渔业处总部就在 Jamestown 的 Fort Wetherill。
+    zones: [ narragansett-bay, coastal ]
+    tide_station: { id: "8452660", name: "NEWPORT", lat: 41.5043, lng: -71.3261 }
+  - id: south-shore
+    name_zh: 南岸（Narragansett–Point Judith–Watch Hill）
+    description: 湾口以西的南岸：Narragansett、Point Judith、South Kingstown、Charlestown、Westerly（Watch Hill）。Galilee（Point Judith）是全州最大的出海港，party boat 夏季钓 fluke、黑鲈，秋冬钓 scup、tautog；沿岸的咸水盐池（Point Judith、Potter、Ninigret、Quonochontaug Pond）挖蛤、采牡蛎、秋冬抓海湾扇贝；breachway 和 Watch Hill 是岸钓条纹鲈、蓝鱼的热门点。
+    zones: [ coastal ]
+    tide_station: { id: "8455083", name: "Point Judith, Harbor of Refuge", lat: 41.3633, lng: -71.49 }
+  - id: block-island
+    name_zh: Block Island
+    description: 南岸外海的 Block Island（New Shoreham 镇），从 Point Judith 坐渡轮约 1 小时（快船更短）。岸钓条纹鲈、蓝鱼很有名；Great Salt Pond 由镇里管理挖蛤（要镇执照），11–12 月扇贝季只限罗得岛居民。
+    zones: [ coastal ]
+    tide_station: { id: "8459338", name: "Block Island (Old Harbor)", lat: 41.1733, lng: -71.5567 }
+waters:
+  - id: pj-ponds
+    name_zh: Point Judith 避风港与盐池（Harbor of Refuge、Point Judith Pond、Potter Pond）
+    short_zh: Point Judith 港湾
+    zone: coastal
+    description: Point Judith 防波堤围起来的 Harbor of Refuge，以及 Galilee 背后的 Point Judith Pond 和 Potter Pond。和纳拉甘西特湾一样，冬季比目鱼在这里全年禁捕禁持有。两个 Pond 都是贝类管理区（Shellfish Management Area），居民每人每日 1 peck、非居民 ½ peck；Galilee、Jerusalem 渔港沿岸 500 英尺内等处永久禁采贝类，Pond 北部雨后条件关闭。
+alerts:
+  - title: RI DEM 贝类采集限制地图（Shellfish Harvest Restrictions）与雨后关闭热线 401-222-2900
+    url: https://ridemgis.maps.arcgis.com/apps/webappviewer/index.html?id=110a7a4aec914a3492117e9848fe67da
+    note: 挖蛤前先在地图上确认是开放水域（Approved）：禁止区（Prohibited）全年不能采；码头、停泊区（marina 码头 25 英尺内、Block Island 部分区域）每年阵亡将士纪念日前的周六至哥伦布日后的周二季节关闭；上湾 Area A、Greenwich Bay、Mount Hope Bay/Kickemuit、Point Judith Pond 北部、Providence River 下游是雨后条件关闭区，下雨后会关几天——当天打 DEM 贝类热线 401-222-2900 查状态。地图只作参考，以 DEM 每年公布的文字说明为准。
+  - title: RI DEM 2026 污染贝类区公告（Notice of Polluted Shellfishing Grounds，2026-05-23 起生效）
+    url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+    note: 每年 5 月更新的法定关闭区说明（禁止区、季节关闭、条件关闭的边界和地标），水资源办公室电话 (401) 222-3961；贝类季节、时间等渔业管理规定问海洋渔业处 (401) 423-1923（周一至周五）。
+  - title: RI DEM 海洋渔业法规（Marine Fisheries Regulations）
+    url: https://dem.ri.gov/natural-resources-bureau/marine-fisheries/marine-fisheries-regulations
+    note: 配额鱼种（黑鲈、scup、fluke 等）季中调整会通过 DEM 邮件通知、专线 (401) 423-1920 和网页公布；条文在州务卿法规库 250-RICR-90-00（第 3 部分鱼类、第 4 部分贝类、第 5 部分龙虾螃蟹）。2026 年变化：黑鲈改 16 英寸、5/16 起每日 3 条，蓝鱼每日 5 条（出租船 7 条）。
+  - title: RI DEM 2026 休闲海水钓鱼法规（尺寸、季节与限额）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+    note: DEM 官方手册的网页版（2026-10-05 更新），有 2026 年与 2025 年对照和 fluke 岸钓特区名单。
+activities:
+  tidepool:
+    intro: |
+      罗得岛的"赶海"主要是挖蛤：硬壳蛤（quahog，小的叫 littleneck、中号 cherrystone、大的 chowder）是州贝，纳拉甘西特湾的浅滩和南岸的咸水盐池（Point Judith、Potter、Ninigret、Quonochontaug Pond）都有；另有软壳蛤（steamer）、贻贝，9/15–5/15 可采野生牡蛎，11 月第一个周六到年底是海湾扇贝季（只限罗得岛居民）。罗得岛居民挖贝不要执照，非居民要买非居民贝类执照。最要紧的是水质分区：只能在 DEM 划为开放的水域采，很多海湾下雨后会临时关闭，出发前查 DEM 贝类地图并打热线 401-222-2900。
+      罗得岛潮差只有 1 米左右，很少有大片露出的泥滩，多数人是退潮前后穿涉水裤站在齐膝到齐腰深的水里用蛤耙（quahog rake）耙，或光脚"踩蛤"（treading），脚底碰到硬壳就弯腰捡。没有加州那样可采的礁石潮池。
+    rules:
+      - 执照：罗得岛居民（连续居住 6 个月以上）不需要执照。12 岁以上非居民要非居民贝类执照（14 日 $11、年度 $200、非居民业主 $25，在 RIO 网上买），可以采硬壳蛤、软壳蛤、贻贝、浪蛤和当季的牡蛎，但不能采海湾扇贝、峨螺。Block Island 的 Great Salt Pond 另需 New Shoreham 镇执照（14 岁以上）。休闲采的贝类不能卖。
+      - 时间：全州日落到日出之间禁止采任何贝类。在水上不能开壳：采贝时身上不能有 6 个以上已经取出的贝肉，也不能把扇贝壳扔回扇贝床。
+      - 最小尺寸：硬壳蛤铰合部厚度（hinge width）1 英寸（约 2.5 cm，过不了 1 英寸量环才算合法）；软壳蛤 2 英寸；牡蛎 3 英寸；浪蛤 5 英寸；峨螺壳高 2¼ 英寸；海湾扇贝不能留当年生的小扇贝（seed，没有生长纹的）；贻贝不限。带一个量规（gauge），量好再放进桶里。
+      - 每人每日限额（各种分开算）：一般水域居民 ½ bushel（约 4 加仑）、持证非居民 1 peck（2 加仑）；在贝类管理区（Shellfish Management Area，如 Point Judith、Potter、Ninigret、Quonochontaug、Winnapaug Pond、Greenwich Bay、Bristol Harbor、Conimicut Point、Sakonnet River、Kickemuit River 等）居民 1 peck、非居民 ½ peck。海湾扇贝每人每日 1 bushel（只限居民）。峨螺居民每人 ½ bushel、每船最多 1 bushel。
+      - 季节：硬壳蛤、软壳蛤、贻贝、浪蛤一般全年开放；牡蛎只在 9/15–5/15；海湾扇贝 11 月第一个周六到 12/31（2026 年 11/7–12/31），从船上用抄网捞从开季起、拖网（dredge）从 12/1 起。部分管理区有自己的日程：Greenwich Bay 1、2 分区上岸挖全年开放，从船上采只在指定日子 8–12 点（2026 年 12 月有 12 天，默认是 12 月第二个周三到 4 月底的周一、三、五）；Bristol Harbor、Bissel Cove 从船上采只在 12 月第二个周三到 4/30；Potowomut 2 分区、Jenny Creek、Green Hill Pond、Narrow River、Little Narragansett Bay、Warren River 等全年关闭；Providence/Seekonk River 只准上岸挖硬壳蛤，禁采软壳蛤和牡蛎。
+      - 水质关闭（最常见）：DEM 每年 5 月公布法定关闭区——禁止区全年不能采；码头和停泊区（marina 码头、浮桩 25 英尺内）每年阵亡将士纪念日前的周六至哥伦布日后的周二季节关闭；雨后条件关闭区（上湾 Area A、Greenwich Bay、Mount Hope Bay/Kickemuit、Point Judith Pond 北部、Providence River 下游）下雨后关闭几天。当天打热线 401-222-2900。法规允许在污染区采峨螺和海湾扇贝（扇贝建议只吃闭壳肌），其他贝类一律不行。
+      - 保育区：Winnapaug、Quonochontaug、Ninigret、Potter Pond 和 Potowomut 部分水域是永久关闭的种贝保育区（spawner sanctuary），Quonochontaug Pond 到 2029-12-31 禁采牡蛎，Ninigret Pond 的 Foster Cove 到 2028-04-15 关闭。牡蛎养殖场（CRMC 租赁区）里的贝类属于养殖户。
+      - 工具：蛤耙（bullrake）、蛤钳（tongs）齿距至少 1 英寸；禁止用机械动力拖耙。在 Green Hill、Quonochontaug、Ninigret、Potter Pond 禁止用水肺采贝；上岸挖（shoredigging）时不能用任何潜水呼吸装置（可以用面镜呼吸管）。
+      - 食品安全：贝类要尽快冰起来（35–45°F），不要泡在融化的冰水里；肝病、糖尿病、免疫力低下的人不要生吃，特别是夏天。
+    gear:
+      - 涉水裤或高筒胶靴、能下水的鞋（踩蛤时脚底要能感觉到蛤）
+      - 蛤耙（quahog rake，齿距至少 1 英寸）、软壳蛤用的蛤叉（clam fork）
+      - 1 英寸硬壳蛤量环、牡蛎量尺（3 英寸）
+      - 量好容量的桶或网袋（1 peck = 2 加仑，½ bushel = 4 加仑）
+      - 抄网和看水镜（view bucket，捞扇贝用）
+      - 厚手套（牡蛎壳很锋利）、带冰的冷藏箱
+      - 非居民：非居民贝类执照；Block Island：镇执照
+    sources:
+      - title: RI DEM 2026 休闲海水钓鱼手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: 250-RICR-90-00-4 Shellfish（贝类法规，2026-11-29 起生效版本）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: 250-RICR-90-00-1 定义与贝类管理区边界（§1.13）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-1
+      - title: RI DEM 2026 污染贝类区公告（Notice of Polluted Shellfishing Grounds May 2026）
+        url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+      - title: RI DEM 贝类采集限制地图（Shellfish Harvest Restrictions）
+        url: https://ridemgis.maps.arcgis.com/apps/webappviewer/index.html?id=110a7a4aec914a3492117e9848fe67da
+      - title: RI DEM 2026 手册：Safe Shellfish Handling
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/safe-shellfish-handling
+      - title: RI DEM 2026 手册：Equipment Regulations
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/equipment-regulations
+      - title: Town of New Shoreham：Shellfishing（Block Island 镇执照）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+  shore:
+    intro: |
+      罗得岛岸钓的主角是条纹鲈（striped bass）：春秋两季沿 Newport 的 Brenton Point、Jamestown 的 Beavertail、Narragansett 的防波堤、南岸各 breachway（盐池出海口）和 Watch Hill 抛假饵或夜钓活饵；同一批地方还有蓝鱼、秋季的 tautog（黑鱼）、夏季的 fluke（夏季比目鱼）和 scup。全州 7 个指定岸钓特区可以留 2 条 17 英寸的 fluke。16 岁及以上要买海水钓鱼执照。
+      纳拉甘西特湾内（COLREGS 线以北）和 Point Judith 港湾全年禁捕冬季比目鱼；鳕鱼在州水域不能留。
+    rules:
+      - 16 岁及以上钓鱼、用鱼枪都要海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照，或国家海水钓鱼登记 NSAR）；执照要带在身上或放在走路能到的车里，执法人员要求时出示。
+      - 条纹鲈：全年开放，每人每日 1 条，必须在 28 英寸至不足 31 英寸之间（全长，捏拢尾鳍量）。用天然饵（活饵、死饵、切块都算）钓条纹鲈必须用不偏的圆形钩（circle hook），假饵不受限；用别的钩钓到的要立即放回。禁止用鱼钩（gaff）钩条纹鲈。钓线还在水里时不能切鱼片；切片的话每条鱼最多 2 片，鱼骨架（含头尾）要留着。
+      - 夏季比目鱼（fluke）：4/1–12/31，每人每日 6 条，至少 19 英寸。在 7 个岸钓特区（Providence 的 India Point Park、Warwick 的 Conimicut Park 和 Rocky Point、Tiverton 的 Stone Bridge、Narragansett 的 Harbor of Refuge 东西防波堤、Jamestown 的 Fort Wetherill、Newport 的 Fort Adams）从岸上钓，6 条里可以有 2 条是 17 英寸以上。
+      - scup：5/1–12/31，每人每日 30 条；岸钓最小 9.5 英寸，船钓 11 英寸。黑鲈（black sea bass）：5/16–12/31，每人每日 3 条，至少 16 英寸（不含尾鳍丝）。蓝鱼：全年，每人每日 5 条，不限尺寸。
+      - tautog：4/1–5/31 每日 3 条，6/1–7/31 关闭，8/1–10/14 每日 3 条，10/15–12/31 每日 5 条；1/1–3/31 关闭。最小 16 英寸，只能有 1 条超过 21 英寸。weakfish：全年，每日 1 条，16 英寸。
+      - 冬季比目鱼（winter flounder）：3/1–12/31，每日 2 条，12 英寸；但纳拉甘西特湾 COLREGS 线以北、Harbor of Refuge、Point Judith Pond、Potter Pond 全年禁止捕捞和持有。在其他盐池、盐池水道、Narrow River、Little Narragansett Bay，日落后 1 小时到日出前 1 小时禁钓冬季比目鱼。
+      - 鳕鱼（cod）在罗得岛州水域禁止保留；river herring（alewife、blueback herring）和美洲西鲱（American shad）禁止捕捞。鱼的长度都量全长（吻端到尾端）。
+      - 蓝蟹只限罗得岛居民（不用执照）：甲壳两侧尖刺之间至少 5 英寸，每人每日 25 只，不能留抱卵母蟹。
+      - 用海滩拖网、饵网抓饵：网深不超过 4 英尺、长不超过 20 英尺，有规定的鱼按各自尺寸限额，无规定的海洋物种每人每日合计 2 夸脱。
+    gear:
+      - 9–11 英尺岸钓竿配 4000–6000 型纺车轮（条纹鲈、蓝鱼）
+      - 假饵：铅笔型、拉条（swimmer）、bucktail、软胶；夜钓用活鳗鱼或鲱鱼时要用圆形钩
+      - fluke：铅头钩加鱿鱼条或 spearing（小银鱼）
+      - tautog：重铅坠、短子线、绿蟹或亚洲岸蟹作饵，防挂底的备用钩组
+      - 礁石和防波堤：防滑钉鞋（corkers）、头灯、救生衣
+      - 量鱼尺、抄网或长柄抄网（不能用鱼钩钩条纹鲈）
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: RI DEM 2026 手册：Recreational Saltwater Fishing License
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/recreational-saltwater-fishing-license
+      - title: RI DEM 2026 手册：Striped Bass – What You Need to Know
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/striped-bass-what-you-need-to-know
+      - title: 250-RICR-90-00-3 Finfish（鱼类法规，2026-05-17 起生效版本；2027-01-01 起的修订只涉及商业捕捞）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+      - title: RI DEM 2026 Rhode Island Saltwater Regulation Guide（PDF，执照第 5 页、条纹鲈第 8 页、尺寸限额第 12 页）
+        url: https://www.eregulations.com/assets/docs/guides/26RISW_LR.pdf
+  boat:
+    intro: |
+      罗得岛出海以 Galilee（Point Judith）为中心：party boat 和出租船夏季跑 fluke、黑鲈，春季夜里钓鱿鱼，秋冬转 scup、tautog 和黑鲈，船程短、适合新手；Newport、Snug Harbor、Block Island 也有出租船。离岸更远有金枪鱼、鲨鱼等，要另守联邦 HMS 规定。坐持证 party/charter 船的乘客不用买执照，自己开船的 16 岁以上每人都要。
+      罗得岛州水域和南新英格兰联邦水域的鳕鱼目前都不准留，船家冬季底钓只能留黑鲈、scup、tautog 等。
+    rules:
+      - 执照：自己的船或租的船上 16 岁及以上钓鱼的每个人都要执照；持证 party/charter 船的乘客免执照，持证船长按出租模式作业时也免。
+      - 黑鲈：私人船和岸钓 5/16–12/31 每日 3 条；party/charter 船 5/16–8/31 每日 4 条、9/1–12/31 每日 6 条；都要 16 英寸。scup：私人船 11 英寸、5/1–12/31 每日 30 条；party/charter 船 9/1–10/31 每日 40 条，其余开放期 30 条。蓝鱼：私人船每日 5 条，party/charter 船 7 条。
+      - tautog：每人限额同岸钓，但私人船每船每日最多 10 条（持证 party/charter 船不受这条限制）。
+      - fluke 每日 6 条、19 英寸（船上不适用岸钓特区的 17 英寸）；条纹鲈 28 至不足 31 英寸、每日 1 条，私人船上的鱼骨架要留到船靠码头或出水、鱼片全部卸下为止。
+      - 鳕鱼：罗得岛州水域禁止保留；联邦水域的南新英格兰鳕鱼区（Southern New England stock area）也不准留（NOAA）。黑线鳕（haddock）18 英寸、绿青鳕（pollock）19 英寸，都不限条数。联邦水域大西洋鲭鱼每人 20 条，长鳍鱿鱼不限量。
+      - 船限计算：船上每种鱼的总数除以持证（或免证）钓鱼人数，不能超过个人限额；一天出两趟，同一批人的渔获累计。海上不能把鱼从一条船转到另一条船。
+      - 金枪鱼、剑鱼、鲨鱼等大型洄游鱼类归联邦 HMS 管理，要 HMS Angling Permit（出租船要 Charter/Headboat 许可），蓝鳍金枪鱼的尺寸级别和每日限额由 NOAA 年内调整，出发前查 NOAA。鲨鱼只能用钓竿或手线，上岸时头、尾、鳍要连在鱼身上。
+      - 龙虾只限罗得岛居民：非商业笼执照最多 5 个笼（每笼要 DEM 发的笼牌，浮标颜色与执照登记一致，船上也要显示同样颜色）；日落后 1 小时到日出前 1 小时不能起笼。船上每人最多 1 磅龙虾肉，生龙虾不能把尾巴和身体分开。
+      - 潜水旗：附近有潜水旗时船要保持 50 英尺以上距离。
+    gear:
+      - 救生衣（13 岁以下儿童、划艇和 SUP 上所有人必须穿着）
+      - fluke：3–12 盎司铅坠或 bucktail 铅头钩、鱿鱼条
+      - 黑鲈、scup、tautog：底钓钩组、蛤肉或绿蟹饵、8–12 盎司铅坠
+      - 夜钓鱿鱼：鱿鱼钩（squid jig）、集鱼灯
+      - 晕船药、冷藏箱
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（含 party/charter 限额、鲨鱼、鳕鱼）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: 250-RICR-90-00-1 定义与一般规定（§1.5 船限计算）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-1
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans（§5.5.1 非商业龙虾）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: RI DEM 2026 手册：Party/Charter Boat Directory
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/party-charter-boat-directory
+      - title: RI DEM 2026 手册：Lobster/Crab Regulations（含救生衣规定）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/lobster-crab-regulations
+  dive:
+    intro: |
+      罗得岛是新英格兰岸潜（shore dive）最方便的地方之一：Jamestown 的 Fort Wetherill、Beavertail 和 Newport 一带礁石岸可以直接下水，水下多是礁石、海藻和沙底，常见 tautog、黑鲈、scup、螃蟹和龙虾。用鱼枪打鱼要海水钓鱼执照；潜水抓龙虾要罗得岛居民的非商业潜水龙虾执照（每日 8 只）。夏末秋初水温最高、能见度也较好；冬春水温只有几度，要穿干衣。
+      下水一定要挂潜水旗；湾口潮流强，选平潮（slack）下水。
+    rules:
+      - 鱼枪打鱼（spearfishing）也要海水钓鱼执照，尺寸、季节、限额和钓鱼相同（如 tautog 16 英寸、6/1–7/31 关闭；条纹鲈 28 至不足 31 英寸、每日 1 条——用鱼枪打条纹鲈不算违法的 gaff）。
+      - 龙虾：只有罗得岛居民能申请非商业潜水执照（$40/年），每人每日最多 8 只；甲壳长 3⅜ 至 5¼ 英寸（约 8.6–13.3 cm，眼窝后缘量到背甲后缘），不在范围内的立即放回。抱卵母虾、有 V 形缺口（v-notch）的母虾一律不能留；禁止用鱼枪、鱼叉、钩子等穿刺工具抓龙虾，潜水打理龙虾笼时也不行。
+      - 贝类：Green Hill、Quonochontaug、Ninigret、Potter Pond 禁止用水肺采贝；其他水域可以潜水采，但同样要守水质关闭区、尺寸、限额和日落禁采。从船上潜水采硬壳蛤可用蛤篮，篮条间距至少 1×2½ 英寸。非居民不能采扇贝、峨螺，不能抓龙虾、蓝蟹。
+      - Jonah crab 每人每日 50 只，只能整只带走，不能留抱卵母蟹。
+      - 潜水旗：浮标上挂至少 12×12 英寸的红底白斜条潜水旗（挂在船上的至少 18×18 英寸），只在潜水时挂；船要离潜水旗 50 英尺以上，潜水员上升时要留在旗子 50 英尺范围内。不能在阻碍航道的地方挂旗。
+    gear:
+      - 7 mm 湿衣（夏秋）或干衣（冬春）、头套、手套、潜水靴
+      - 潜水旗和浮标（12×12 英寸以上）
+      - 龙虾量规、网袋、潜水刀
+      - 鱼枪（打 tautog、黑鲈）
+      - 潜伴——湾口潮流强、能见度变化大，不要单独下水
+    sources:
+      - title: RI DEM 2026 手册：Dive Flag Awareness
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/dive-flag-awareness
+      - title: RI DEM 2026 手册：Lobster/Crab Regulations
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/lobster-crab-regulations
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans（§5.5.1 龙虾、§5.8 Jonah crab）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+      - title: 250-RICR-90-00-3 Finfish（执照含鱼枪；条纹鲈鱼枪不算 gaff）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: 250-RICR-90-00-4 Shellfish（§4.6 水肺限制、§4.7.4 潜水蛤篮）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+mpa:
+  file: mpa-ri.geojson
+  source: RIDEM
+  url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+verified: 2026-12-19

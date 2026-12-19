@@ -22,6 +22,13 @@ habitat: 河口、海湾上游等半咸水的泥滩和泥沙滩，潮间带中�
 distribution:
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, great-bay ]
+  ma: [ north-shore, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ north, central, south ]
 how_to:
   methods: 退潮时在河口泥滩找虹管孔（踩一下会喷水），在孔旁快速下铲或用 clam gun 往下挖 20–45 cm。壳很薄，快挖到时改用手小心把蛤摸出来，免得铲碎。
   gear: 铲或 clam gun、手套（碎壳锋利）、每人一个桶、高筒胶靴或连体防水裤。
@@ -121,6 +128,184 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/shellfish-safety-information
       - title: WDFW 挖蛤与牡蛎中文说明（2025）
         url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
+    verified: 2026-12-19
+  me:
+    status: open
+    status_note: 州层面全年可挖，但要先过城镇执照和 DMR 关闭两关：沿海大多数城镇要求买镇的休闲贝类执照，滩涂的开放和限额以镇规定为准。2026-12-19 查 DMR 地图服务：软壳蛤没有贝毒关闭，污染分级关闭和各镇保育关闭照常有效。
+    license: 州法允许不持州执照、为自家食用挖蛤；但有 DMR 批准的贝类保育条例的城镇（Kittery、York、Ogunquit、Wells、Kennebunkport、Scarborough、Freeport、Brunswick、Harpswell、Phippsburg、Bar Harbor、Lubec 等五十多个）要求买镇执照，很多镇对非居民也卖、名额有限。查法：DMR"General Town Shellfish Information"页上看该镇条例和年度配额，再问镇办公室（Town Clerk）或贝类管理员。例如 Scarborough 2026 年休闲执照居民 $50、非居民 $100，年度执照卖完后可在镇办公室当面办一日执照（居民 $10、非居民 $20，非居民 3 日 $45）。
+    min_size: 2 英寸（约 5.1 cm，量壳最长处）；每批允许不超过 10% 的小个。
+    bag_limit: 州法自用上限每人每日 1 peck（约 8.8 升）带壳，城镇可以规定得更严（Scarborough 是每个持照人连同家人每日 1 peck）。
+    methods: 只能用手或手持工具（clam hoe、叉）挖；不能用呼吸器材潜水挖。
+    other:
+      - DMR 关闭区（贝毒关闭、Prohibited/Restricted/Conditionally Approved 污染区、24 小时降雨超 2 英寸时的紧急关闭）内一律不能挖，不论有没有镇执照。查 DMR 关闭地图（"Soft Shell and Hard Shell Clams"图层）或打热线 1-800-232-4733 / 207-624-7727。
+      - 各镇还有自己的保育关闭（播苗区、休养区），在 DMR 地图"Municipal Conservation Closures"图层上能看到。
+      - 镇的执照只在本镇滩涂有效；很多镇只在白天开放，具体看镇条例。
+    sources:
+      - title: 12 MRSA §6601 贝类执照与个人自用例外（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6601.html
+      - title: 12 MRSA §6671 城镇贝类保育条例与执照
+        url: https://legislature.maine.gov/statutes/12/title12sec6671.html
+      - title: 12 MRSA §6681 软壳蛤最小尺寸
+        url: https://legislature.maine.gov/statutes/12/title12sec6681.html
+      - title: DMR General Town Shellfish Information（各镇条例、配额、保育关闭）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+      - title: DMR 2026 Scarborough 贝类执照配额批复（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Scarborough%20Allocation%20Approval.pdf
+      - title: DMR 贝类关闭（Shellfish Closures）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: 只限 NH 居民、持挖蛤执照，只能在开放的贝类区挖，而且只在周六。Hampton–Seabrook 河口 11/1 才开；Little Bay、Oyster River、Bellamy River 开放区周六 9:00 才开始。降雨、赤潮后常有临时关闭，出发前打 Clam Flat Hotline 1-800-43-CLAMS。
+    license: NH 居民 6 岁及以上要 Clam License（2027 年 $30；68 岁及以上居民可领免费永久执照）；挖蛤时执照要放在显眼处。非居民不能挖。
+    min_size: 没有最小尺寸。
+    bag_limit: 每人每日 10 液夸脱（liquid quarts）带壳。
+    seasons:
+      - open:
+          - from: 09-11
+            to: 05-31
+        note: 劳动节后第一个周六起至 5/31，只在周六、日出前半小时到日落（2027 年从 9/11 开始）。
+      - waters:
+          - hampton-seabrook-estuary
+        open:
+          - from: 11-01
+            to: 05-31
+        note: Hampton–Seabrook 河口 9、10 月即使天晴水质也不稳定，所以延到 11/1 才开；只在周六、日出前半小时到日落。
+      - waters:
+          - little-bay
+        open:
+          - from: 09-11
+            to: 05-31
+        note: Lower/Upper Little Bay、Oyster River、Bellamy River 开放区只在周六 9:00 至日落。
+    methods: 徒手或柄长不超过 18 英寸的手持工具（蛤耙、蛤叉）。蛤滩上禁止开机动车。
+    other:
+      - 只能自用，不能卖；NH 产的软壳蛤一律不能卖。
+      - 在 NH 水域或离开时不能带已去壳的蛤；装蛤的容器外面要永久写上挖蛤执照号码。
+      - 永久关闭区：Parsons Creek、Eel Pond 出口、Bass Beach 附近无名小溪、Chapel Brook、Little River 一带、Hampton 的 Great Boars Head 以北 1,500 英尺，以及 Wallis Sands 州立公园、Seabrook 镇、Star Island 污水排放口周边；Cocheco、Salmon Falls 河到感潮上限也关闭。
+      - 热线每周五下午更新，也可能临时更新；去 Little Bay 开放区的周六 9 点后再听一次。NHDES Coastal Atlas 网上地图也能查各区当天状态。
+      - Great Bay 的 Nannie Island、Woodman Point 两处牡蛎恢复区（橙色浮标）到 2031-10-31 禁采所有双壳贝。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24–27 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+      - title: eRegulations：NH Shellfish Areas
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+      - title: N.H. Admin. Code Fis 606.02 Taking of Mollusks（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.02
+      - title: eRegulations：NH Recreational Licenses（挖蛤、牡蛎执照）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-licenses
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 由各镇管：要镇许可，只能在镇开放的泥滩、按镇的开放日和限额挖。北岸 Ipswich、Newbury、Rowley 的盐沼泥滩最有名，雨后常临时关闭。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 最长处至少 2 英寸（5.1 cm），允许 5% 误差（322 CMR 6.20）。
+    bag_limit: 按镇规定，例如 Ipswich 每个许可每日 1 个 10 夸脱桶（每周加倍）；Nantucket 每周 ¼ 蒲式耳；Wellfleet 和其他贝合计每周 10 夸脱。
+    seasons:
+      - waters:
+          - nantucket
+        open:
+          - from: 09-16
+            to: 06-14
+        note: 楠塔基特镇：只在周日开放，6/15–9/15 关闭。
+    methods: 蛤叉（clam fork/hoe）挖。挖软壳蛤时禁止携带或使用漂白剂（322 CMR 6.20）。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+      - 日落后半小时到日出前半小时禁止采贝（M.G.L. c.130 §68，见 Wellfleet 镇规章）。
+      - 州法规定家庭自用每户每周最多 1 蒲式耳（所有贝类合计），各镇一般定得更低。
+      - Ipswich：5/1–9/30 每周日全镇关闭（Richard's Ground 休闲区除外）；Plum Island 一带泥滩关闭消息打 Clam Line 978-356-6671。
+    sources:
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: 322 CMR 6.20 Shellfish Harvest Limitations（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-20
+      - title: 322 CMR 6.38 Marine Biotoxin Emergency Closures（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-38
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+      - title: Nantucket Recreational Shellfish Guide（PDF）
+        url: https://www.nantucket-ma.gov/DocumentCenter/View/37157/Recreational-Shellfish-Guide-PDF?bidId=
+      - title: Wellfleet 2026 休闲挖贝须知（PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5743/2026-Rec-Shellfishing-Handout
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 季节和开放区域与硬壳蛤相同：一般水域全年开放，受水质关闭和贝类管理区日程限制。Providence/Seekonk River 全年禁采；Block Island 的 Great Salt Pond 软壳蛤目前"关闭直到另行通知"。
+    license: 罗得岛居民不需要执照；12 岁以上非居民要非居民贝类执照（14 日 $11；年度 $200；非居民业主 $25）。Block Island 另需 New Shoreham 镇执照。
+    min_size: 壳长至少 2 英寸（约 5 cm），沿壳的长轴量。
+    bag_limit: 一般水域：居民每人每日 ½ bushel、持证非居民 1 peck。贝类管理区：居民 1 peck、非居民 ½ peck。
+    methods: 徒手或蛤叉（clam fork）挖；禁止用机械动力的耙或挖掘设备。
+    other:
+      - 退潮后在沙泥滩找出水孔（"喷水"的小孔）往下挖，软壳蛤壳薄易碎，挖的时候从旁边下叉。
+      - 水质关闭、日落禁采、不能卖等规定同硬壳蛤；出发前查 DEM 贝类地图并打热线 401-222-2900。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.9 Soft-shell Clam）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: RI DEM 2026 污染贝类区公告（Notice of Polluted Shellfishing Grounds May 2026）
+        url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+      - title: Town of New Shoreham：Shellfishing（2026 Shellfish Guide：Soft shell closed until further notice）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 由各沿海镇的 Shellfish Commission 管理，只能在 DoAg 划定且当时开放的休闲区挖；季节、限额、许可都看镇。
+    license: 各镇的贝类许可（Town Shellfish Permit，向该镇 Town Clerk 或 Shellfish Commission 买，费用和居民/非居民价格各镇不同，部分镇只卖给本镇居民）；Milford 州管休闲区免许可、免费。DEEP 的 Marine Waters 钓鱼执照不包括贝类。
+    min_size: 按镇，多为壳长至少 1.5 英寸（约 3.8 cm；Clinton、Niantic 河、Greenwich、Milford），少数镇 2 英寸。
+    bag_limit: 按镇，多为每人每日 ¼–½ bushel。例：Clinton ¼ bushel；Niantic 河与硬壳蛤合计 2 加仑；Milford 州管区各种贝类合计 ½ bushel；Greenwich 各种贝类合计 1 peck。
+    methods: 徒手或手动工具；耙、钳齿距至少 1 英寸。只能在日出到日落之间挖。
+    other:
+      - 季节和雨后关闭同硬壳蛤，挖之前当天打该镇热线。
+      - 软壳蛤壳合不拢，冷藏保存不要超过 3–4 天（DoAg/Sea Grant 建议）。
+    sources:
+      - title: CT DoAg Recreational Shellfishing
+        url: https://portal.ct.gov/doag/aquaculture1/aquaculture/recreational-shellfishing
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+      - title: CT DoAg Milford 休闲贝类手册
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: Clinton Shellfish Commission 2026 休闲贝类规定与地图
+        url: https://clintonshellfish.org/wp-content/uploads/Shellfish-Brochure-2026-08-for-webpage.pdf
+      - title: Niantic River/Niantic Bay Shellfish Regulations（WELSCO）
+        url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+      - title: Greenwich Recreational Shellfishing 2026–2027 Rules and Regulations
+        url: https://www.greenwichct.gov/DocumentCenter/View/59188/Shellfish-Regulations-2026-27
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇费用、限额参考，可能已变）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 只能在 DEC 认证水域挖；纽约市海域不认证。镇管水域按各镇规定。
+    license: 州有地不需要 DEC 许可；镇管水域常要镇许可，部分只限居民。
+    min_size: 壳长 1½ 英寸（约 3.8 cm）。
+    bag_limit: 每人每日 ½ 蒲式耳；且蛤、牡蛎、贻贝合计每日不超过 1 蒲式耳。
+    methods: 不能用机械（低潮线以下可以用螺旋桨搅动）；岸上用铲子、蛤叉挖。
+    other:
+      - 下水前查 DEC 贝类地图和临时关闭热线 (631) 444-0480。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 要州贝类执照（非居民只限 6–9 月）；只能在 Approved 或当季 Conditionally Approved 水域、日出到日落之间采。
+    license: 要州贝类执照：居民 $10；非居民 $20，只在 6–9 月有效；14 岁以下 $2。
+    min_size: 州法规没有列软壳蛤尺寸。
+    bag_limit: 每人每日所有贝类合计 150 个。
+    methods: 手工工具（蛤叉、铲子）。
+    other:
+      - 只能在 NJDEP 分类为 Approved 或当季 Conditionally/Seasonally Approved 的水域采；采前查 NJDEP 海洋水质监测局的贝类水域分类图（(609) 748-2000）。Condemned 水域连当饵都不准采。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 除外）。
+      - 公共水底只能用手工工具，禁止拖网；不准进入养殖租用区（罚款最高 $3,000）。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/5893102/medium.jpg

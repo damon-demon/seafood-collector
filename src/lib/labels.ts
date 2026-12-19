@@ -35,7 +35,7 @@ export const CATEGORY_LABEL: Record<Category, string> = {
 };
 
 export const FISH_GROUP_LABEL: Record<FishGroup, string> = {
-  groundfish: '石斑/底栖鱼',
+  groundfish: '石斑/鳕鱼/底栖鱼',
   nearshore: '鲈/近岸鱼',
   drum: '石首鱼（红鼓、海鳟等）',
   reef: '暖水礁鱼（笛鲷、石斑鱼等）',

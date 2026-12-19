@@ -1,0 +1,49 @@
+state: ma
+region: boston-harbor
+zone: gulf-of-maine
+name_zh: Castle Island（南波士顿钓鱼码头）
+name_en: Castle Island, South Boston
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 42.33728
+  lng: -71.01127
+summary: 波士顿市区最方便的岸钓点，岛上有 Fort Independence 古堡，DMF 公共钓点表列出这里有防波堤和钓鱼码头。春夏钓条纹鲈、蓝鱼、鲭鱼，春秋有美首鲽；在码头上就能看到进出港的大船和飞机。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 5–10 月，涨落潮水流急时最好，傍晚和夜里常有人钓。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初成群追饵鱼进港。每日 5 条，不限尺寸。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+    note: 夏季用 sabiki 串钩。每人 25 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 春季和秋季沙泥底用沙蚕钓。缅因湾区至少 12 英寸、每日 8 条。
+best_time: 条纹鲈、蓝鱼 5–10 月；鲭鱼 6–9 月；美首鲽春季（4–5 月）和秋季。
+access: 在南波士顿 Day Boulevard 东端，开车或坐公交到 Pleasure Bay 一带，沿路和岛上有免费停车位，夏季周末很满。
+mpa:
+  status: none
+  note: 不在保护区。波士顿港内贝类基本都在禁采区，不要在这里挖贝。
+hazards:
+  - 码头和防波堤边缘没有完整栏杆，带孩子注意；夜钓带头灯。
+  - 港内大船、渡轮航道就在旁边，不要往航道里抛远竿。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）。
+  - 波士顿港的鱼能不能多吃，以州卫生部（DPH）的鱼类食用建议为准；本站未能核实波士顿港当前的具体建议。
+sources:
+  - title: eRegulations：MA Where to Fish in North Shore（DMF 公共钓点表，含 Boston 段 Castle Island、Deer Island Pier）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-north-shore
+  - title: eRegulations：MA Commonly Caught Species（季节与地点）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/commonly-caught-species
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8444312", name: Moon Head, distance_km: 3.6 }

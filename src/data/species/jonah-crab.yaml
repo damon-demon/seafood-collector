@@ -1,0 +1,131 @@
+name_zh: 约拿蟹
+name_en: Jonah Crab
+scientific: Cancer borealis
+aliases: [ 乔纳蟹, 北方黄道蟹, 红石蟹, Jonah crab, Atlantic Dungeness（俗称） ]
+category: crab
+edibility: 4
+edibility_note: 螯又粗又多肉、味道甜，市场上卖的"Jonah crab claws"冰镇蟹钳很受欢迎；身体肉也不少，比石蟹厚实。
+activities: [ boat, dive ]
+summary: 新英格兰外海岩礁里个头最大的蟹，常和龙虾住在一起，过去是龙虾笼的副产品，现在已有专门的商业渔业。大西洋沿岸各州统一规定最小 4.75 英寸、休闲每人每日 50 只、带卵母蟹不能留。
+identification: |
+  背甲宽可达 6–7 英寸（约 16–18 cm），雄蟹明显大于雌蟹。背甲厚实、隆起，表面粗糙有颗粒；眼后两侧前侧缘各有 9 个齿，齿的边缘不规则、带细锯齿，摸起来粗糙。
+  背面砖红到红褐色，边缘偏黄，腹面黄白；螯粗壮，尖端黑色。
+lookalikes:
+  - name: 大西洋石蟹（Atlantic Rock Crab）
+    species: atlantic-rock-crab
+    note: 背甲较平滑、较薄，前侧缘的齿宽平、边缘光滑；体色黄褐带密集红紫斑点，螯较小。近岸浅水更常见。
+  - name: 珍宝蟹（Dungeness Crab）
+    species: dungeness-crab
+    note: 同属的太平洋近亲，螯尖白色、个头更大；只在美国西海岸。
+habitat: 西北大西洋从加拿大新斯科舍到佛罗里达，缅因湾到中大西洋最多。偏好岩礁、大石、碎石底，多在 20 米以下到 800 米深的大陆架和陡坡上；缅因湾近岸的岩礁区也有，常与龙虾同栖。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+how_to:
+  methods: 休闲主要靠两种方式：在允许休闲放笼的州用龙虾/蟹笼从船上捕（需要相应执照）；或潜水在岩礁缝、大石下徒手抓。抓到马上量背甲宽（量到背甲两侧最后、最长的侧刺尖端），不够 4.75 英寸的、抱卵的放回。
+  gear: 合规笼具和浮标（视州规定）；潜水用干衣、厚手套、捕捞袋和蟹量规。
+  best_time: 夏末到秋季（约 8–11 月）最多；冬春多在深水。
+  tips: 约拿蟹螯力很大，抓背甲后缘。不确定是约拿蟹还是石蟹时，看前侧缘齿的边缘是否有细锯齿。
+eating:
+  taste: 肉白、紧实、鲜甜，螯肉尤其饱满，有点像珍宝蟹。
+  prep: 活蟹刷洗后蒸或煮 15–20 分钟；螯用刀背或钳子敲开，冰镇后蘸鸡尾酒酱或黄油；身体拆肉做蟹饼。
+  recipes: [ 冰镇蟹钳配鸡尾酒酱, 蟹肉饼, 姜葱炒蟹, 蟹肉沙拉, 蟹肉浓汤 ]
+safety:
+  level: caution
+  notes:
+    - 赤潮期间内脏可能积累贝毒或软骨藻酸，只吃肉，不吃内脏和煮蟹的汤。
+    - 甲壳类过敏者禁食。
+regulations:
+  me:
+    status: open
+    status_note: 全年开放；背甲宽至少 4.75 英寸、每人每日 50 只，抱卵母蟹不能留。徒手或钓线抓不需要执照。
+    license: 徒手（含潜水徒手）或钓线抓不需要执照；用笼要有龙虾/蟹执照（休闲的非商业执照只发给缅因居民）。
+    min_size: 背甲宽 4.75 英寸（约 12.1 cm），量背甲两侧最后、最长的侧刺尖端之间的距离。
+    bag_limit: 休闲每人每 24 小时最多 50 只。
+    methods: 徒手、钓线、潜水徒手；笼捕需执照。
+    other:
+      - 抱卵母蟹一律不能留。船上不能持有残缺到无法量尺寸的约拿蟹。
+      - Sheepscot、Damariscotta、Medomak 河上游每年 12/1–4/30 禁捕螃蟹；Penobscot 河 Perkins Point–Squaw Point 一线以北全年禁止捕龙虾和螃蟹。
+    sources:
+      - title: DMR Chapter 25 Lobster and Crab Regulations（25.45 Crab Fishing Limitations，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter25_11052023_1.pdf
+      - title: 12 MRSA §6421 龙虾和螃蟹执照（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6421.html
+    verified: 2026-12-19
+  nh:
+    status: open
+    license: 每人每日 12 只以内徒手、潜水或钓不用执照（居民、非居民都可以）。超过 12 只或用笼抓，要 NH 居民的 Recreational Lobster and Crab License（最多 5 个笼）。
+    min_size: 休闲没有最小尺寸（头胸甲宽 4¾ 英寸的规定只针对商业执照持有人）。
+    bag_limit: 不用执照每人每日 12 只；持休闲执照自用每人每日最多 50 只（Jonah 蟹和岩蟹合计）。
+    methods: 不用执照时只能徒手、潜水或钓；用笼要执照和笼牌，笼的规定同龙虾笼。
+    other:
+      - 抱卵母蟹不能留，也不能刮掉蟹卵。
+      - 只能留整只蟹，上岸前不能掰蟹钳。
+      - Jonah 蟹多在较深的礁石底，岸边潜水更常见的是岩蟹；法规手册有两者的辨认图。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，龙虾与螃蟹第 28–29 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Lobster & Crab
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/lobster-crab
+      - title: N.H. Admin. Code Fis 607.06 Jonah Crab and Rock Crab（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.06
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 多在较深的岩礁和外海，岸边少见，笼捕或潜水较常见。
+    license: 徒手、手线、抄网，或用有人看守的星形笼、敞口折叠笼、敞口笼抓食用蟹不用执照；用六面蟹笼等无人看守的笼具要 Recreational Lobster & Crabbing Permit（居民 $55、非居民 $75）。
+    min_size: 州休闲不限尺寸。
+    bag_limit: 岩蟹和 Jonah 蟹（Cancer 属）合计每人每日 50 只。
+    seasons:
+      - activities:
+          - dive
+        open:
+          - from: 05-01
+            to: 12-31
+        note: DMF 手册潜水部分写明 1/1–4/30 禁止抓蓝蟹和其他食用蟹。
+    other:
+      - 抱卵母蟹一律放回。
+      - 日落后半小时到日出前半小时不能看守或收蟹笼。
+    sources:
+      - title: eRegulations：MA Recreational Lobster & Crabbing（DMF，2026-02-20 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，龙虾与螃蟹部分）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 休闲捕捞全年开放，每人每日 50 只，只能整只带走。
+    license: 州法规没有为休闲 Jonah crab 单设执照（海水钓鱼执照只管鱼类和鱿鱼）；用笼抓要有龙虾笼执照，只发给罗得岛居民。徒手抓是否另需许可未在法规中写明，出发前可问 DEM 海洋渔业处 (401) 423-1923。
+    min_size: 休闲捕捞州法规没有规定最小尺寸。
+    bag_limit: 每人每日 50 只（整只）。
+    methods: 潜水徒手抓，或用持证的龙虾笼（龙虾笼常顺带抓到）。
+    other:
+      - 只能整只带走，不能只留蟹钳；抱卵母蟹和卵块被去掉的母蟹不能留。
+    sources:
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans（§5.8 Jonah Crab）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+    verified: 2026-12-19
+  ct:
+    status: open
+    license: 不需要执照（徒手或潜水抓）；用龙虾笼抓要 Personal Use Lobster License（笼要符合龙虾笼规定）。
+    min_size: 背甲宽至少 4¾ 英寸（约 12 cm）。
+    bag_limit: 每人每日（或每趟，取较长者）50 只，包括龙虾笼里抓到的。
+    methods: 徒手、潜水，或在 Personal Use Lobster License 下用龙虾笼。
+    other:
+      - 抱卵母蟹必须放回。
+      - 必须整只带上岸；不能单独带钳，每只去钳的蟹身最多配两只钳。
+      - 只限自用，不能卖。
+    sources:
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+      - title: CT DEEP Marine Fisheries Information Circular（Jonah crab 尺寸与休闲限额）
+        url: https://portal.ct.gov/-/media/deep/fishing/commercial/marinecircpdf.pdf?rev=aaa8f80c23f24a5697b246c4909bfc21&hash=E001CD81B1DE0CC88E543A243D0FF580
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/214245947/medium.jpg
+  credit: (c) Ian Manning, some rights reserved (CC BY), uploaded by Ian Manning
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/214245947

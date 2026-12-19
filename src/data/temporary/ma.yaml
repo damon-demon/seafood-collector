@@ -1,0 +1,17 @@
+# 马萨诸塞临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+# DMF 的年内变更、贝毒（赤潮）紧急关闭和各镇雨后临时关闭发布在 mass.gov 和各镇网站；mass.gov 拒绝本站工具访问（403），
+# 截至 2026-12-19 未能读取当前的贝类紧急关闭清单，这里不收录。
+state: ma
+rules:
+  - id: bluefin-trophy-closed-2026
+    title: 73 英寸以上蓝鳍金枪鱼（trophy）2026 年余下时间禁留
+    species: [atlantic-bluefin-tuna]
+    effect: restricted
+    from: 2026-08-04
+    to: 2026-12-31
+    area: 全州及外海（NOAA 的 Gulf of Maine、Southern New England 两个 trophy 区）
+    note: NOAA 休闲 trophy 配额用完：Southern New England trophy 区 7/3 关闭，Gulf of Maine trophy 区 8/4 关闭，所有 trophy 区 2026 年余下时间都关闭。73 英寸（弯叉长）以下的蓝鳍照常开放，私人船每船每日最多 2 条（其中 47–73 英寸最多 1 条），以 NOAA 当前公告为准。2027 年 trophy 何时开放以 NOAA 公告为准。
+    sources:
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits（trophy 状态表、2026-12-07 图表）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+    verified: 2026-12-19

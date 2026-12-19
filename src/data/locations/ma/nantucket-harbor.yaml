@@ -1,0 +1,69 @@
+state: ma
+region: islands
+zone: southern-new-england
+waters:
+  - nantucket
+name_zh: 楠塔基特港（Jetties Beach 防波堤与港湾浅滩）
+name_en: Nantucket Harbor & Jetties Beach
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 41.29595
+  lng: -70.10324
+summary: 楠塔基特港是全美有名的海湾扇贝（bay scallop）产地，秋冬休闲许可持有人在港湾浅水用看水桶和小网捞扇贝，也可以耙硬壳蛤、拾牡蛎。港口入口的 Jetties Beach 防波堤夏季钓鲷，春秋钓条纹鲈、蓝鱼。挖贝要楠塔基特镇许可（14 岁以上每人一个），外州游客可以买一周或全年非居民许可。
+species:
+  - id: bay-scallop
+    activities:
+      - tidepool
+    note: 镇规定 10/1–3/31 的周三至周日开放，每个许可每周 1 蒲式耳。要有清楚的年生长线：生长线离铰合部超过 10 mm 才能留，不到 10 mm 的壳高要至少 2½ 英寸；任何时候都不能留没有生长线的小扇贝（seed）。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 铰合部厚度至少 1 英寸，每个许可每周 1 蒲式耳，全年开放。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 至少 3 英寸，每周 ½ 蒲式耳，全年开放。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 至少 2 英寸，每周 ¼ 蒲式耳（或 1 夸脱桶），只在周日，6/15–9/15 关闭。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 防波堤和港口入口，春秋最好。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初。每日 5 条。
+  - id: scup
+    activities:
+      - shore
+    note: 夏季防波堤。岸钓至少 9.5 英寸，5/1–12/31 每日 30 条。
+best_time: 海湾扇贝 10–3 月（周三至周日）；硬壳蛤、牡蛎全年，夏季最舒服；条纹鲈、蓝鱼春秋；鲷夏季。挖贝在落潮前后。
+access: 坐渡轮从 Hyannis 到楠塔基特镇，Jetties Beach 在镇中心西北、港口入口西侧，可步行或骑车。镇贝类许可网上申请，或周一至周五 8:00–16:00 到 Public Safety Facility（4 Fairgrounds Road）办；每个人要把自己的许可徽章挂在身上。
+mpa:
+  status: none
+  note: 不在保护区。要遵守 DMF 划定的关闭区，有疑问直接问 DMF；采到的贝要全部带离水中。镇自然资源部（2 Bathing Beach Road）电话 508-228-7230。
+hazards:
+  - 冬季捞扇贝水温很低，要穿保暖的涉水裤；风大时港湾浅滩也会起浪。
+  - 港口入口水道有渡轮和船只进出，防波堤上注意。
+tips:
+  - 镇规定之外的物种按州和镇的规定，镇指南没列的先问自然资源部。
+  - 扇贝季开头几周最热闹，量规（生长线）不会看的先请教当地人或镇工作人员。
+  - 钓鱼要 MA 海水钓鱼许可（16 岁以上）。
+sources:
+  - title: Nantucket Recreational Shellfish Guide（PDF）
+    url: https://www.nantucket-ma.gov/DocumentCenter/View/37157/Recreational-Shellfish-Guide-PDF?bidId=
+  - title: Town of Nantucket：Shellfish Permit
+    url: https://www.nantucket-ma.gov/2304/Shellfish-Permit
+  - title: 322 CMR 6.11 Bay Scallops（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-11
+  - title: eRegulations：MA Where to Fish in The Islands（DMF 公共钓点表）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-the-islands
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8449130", name: NANTUCKET, distance_km: 1.3 }

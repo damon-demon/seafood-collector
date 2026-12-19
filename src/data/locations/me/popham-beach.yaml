@@ -1,0 +1,37 @@
+state: me
+region: midcoast
+zone: zone-1
+waters: [ kennebec-watershed ]
+name_zh: Popham Beach 州立公园与 Fort Popham（Phippsburg）
+name_en: Popham Beach State Park & Fort Popham, Phippsburg
+kind: beach
+activities: [ shore ]
+coords: { lat: 43.74237, lng: -69.79517 }
+summary: Kennebec 河口西侧的长沙滩，DMR 称之为缅因最好的冲浪钓条纹鲈地点之一；往东几英里的 Fort Popham 古堡对面有码头，可以在岸边和码头上钓。这里属于 Kennebec 流域，条纹鲈有特别季节。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: Kennebec 流域特别规定：12/1–4/30 禁钓条纹鲈；5/1–6/30 只准用单钩假饵钓了马上放、不能带任何海饵；7/1–11/30 每人 1 条、28–31 英寸。
+  - id: bluefish
+    activities: [ shore ]
+    note: 盛夏偶有。
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 夏季在 Fort Popham 码头用串钩钓。
+best_time: 条纹鲈 7–10 月可留（5–6 月只能钓了放），落潮和清晨傍晚最好；鲭鱼 7–9 月。
+access: Route 209 走到底。州立公园门口收门票，有洗手间、更衣室、野餐桌和停车场。Fort Popham 在公园入口以东几英里，停车位很少，有简易厕所，古堡对面有码头。
+mpa:
+  status: none
+  note: 不在海洋保护区内；海滩是州立公园，按公园规定（开放时间、游泳区）。
+hazards:
+  - Kennebec 河口潮流极急，沙滩上有离岸流，不要下水追鱼。
+  - 退潮时可以走到海滩外的 Fox Island，涨潮会把沙洲淹没，注意时间。
+tips:
+  - 这里属于 Kennebec 流域（Cape Small–Salter Island–Cape Newagen 一线以内），规定和缅因其他海岸不同，出发前确认日期。
+sources:
+  - title: DMR Angler's Guide：South Portland to Blue Hill（Popham Beach State Park、Fort Popham）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/south-portland-to-blue-hill
+  - title: DMR 2025 Maine Striped Bass Regulations（PDF，Kennebec 流域特别规定）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+verified: 2026-12-19
+tide_station: { id: "8417177", name: "Fort Popham, Hunniwell Point", distance_km: 1.6 }

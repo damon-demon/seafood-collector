@@ -1,0 +1,37 @@
+state: me
+region: south-coast
+zone: zone-1
+name_zh: Camp Ellis 防波堤（Saco 河口）
+name_en: Camp Ellis Jetty, Saco
+kind: jetty
+activities: [ shore ]
+coords: { lat: 43.46404, lng: -70.38026 }
+summary: Saco 河入海口北岸的长石砌防波堤，旁边有码头和船坡，往北连着 Ferry Beach 沙滩。河口是条纹鲈洄游的通道，夏季防波堤上也钓鲭鱼。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 防波堤尖端和河口两侧最好，落潮时出鱼多；只能留 28–31 英寸 1 条。Saco 河上游 Route 9 大桥以上禁止钓鱼。
+  - id: bluefish
+    activities: [ shore ]
+    note: 盛夏偶有。
+  - id: atlantic-mackerel
+    activities: [ shore ]
+  - id: winter-flounder
+    activities: [ shore ]
+best_time: 条纹鲈 5 月下旬–10 月，涨落潮转换前后和清晨傍晚最好；鲭鱼 7–9 月。
+access: 从 Saco 沿 Route 9 往东到 Camp Ellis。镇停车场收费（用船坡另收费），有简易厕所；可以在码头、沙滩或防波堤上钓。旁边 Ferry Beach 州立公园沙滩也适合冲浪钓（停车按州立公园规定）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 防波堤巨石缝隙大、湿滑，风浪大时浪会打上堤面，不要走到尖端。
+  - 河口流急，不要下水。
+tips:
+  - 夜钓条纹鲈带头灯，注意脚下。
+sources:
+  - title: DMR Angler's Guide：Kittery to Cape Elizabeth（Camp Ellis Pier、Ferry Beach）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
+  - title: DMR 2025 Maine Striped Bass Regulations（PDF，Saco 河特别规定）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+verified: 2026-12-19
+tide_station: { id: "8418606", name: "Camp Ellis, Saco River Entrance", distance_km: 0.3 }

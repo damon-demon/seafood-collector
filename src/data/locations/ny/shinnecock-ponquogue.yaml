@@ -1,0 +1,59 @@
+state: ny
+region: south-shore
+zone: ny-bight
+name_zh: Shinnecock 湾 Ponquogue 老桥钓鱼码头
+name_en: Ed Warner Sr. Old Ponquogue Bridge Marine Park, Shinnecock Bay (Hampton Bays)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 40.8440
+  lng: -72.5010
+summary: Hampton Bays 的 Ponquogue 大桥旁，旧桥留下的一段改成了镇立海洋公园和钓鱼码头，离 Shinnecock Inlet 不远，潮水带进来的鱼多：夏季 fluke、蓝蟹，春秋条纹鲈、蓝鱼，秋季黑鱼。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6–9 月；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋夜间涨落潮；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初；≥16 英寸、每日 1 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 码头桩基和桥墩乱石；NY Bight 区 10/15–12/22 每日 4 条、4 月每日 2 条，≥16 英寸。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋；硬壳 ≥4½ 英寸，抱卵母蟹放回。
+best_time: 5–11 月；fluke 夏季，条纹鲈和蓝鱼 9–11 月。涨潮中段到平潮前后最好。
+access: 开车走 Sunrise Hwy（NY-27）到 Hampton Bays，沿 Ponquogue Ave 往南到 Ponquogue Bridge 北端。纽约市过来可坐 LIRR Montauk 线到 Hampton Bays 站，再打车约 10 分钟。旺季 Ponquogue 海滩一带停车要用 Southampton 镇的 Passport 手机 App 买日停车证；镇海滩停车证 2027 年 5/15 前不需要。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Shinnecock 湾大陆一侧的小河、运河、船坞和 Shinnecock 商业渔码头一带是 DEC 不认证贝类区。
+hazards:
+  - 桥下和 Shinnecock Inlet 水流很急，铅坠要重；不要下到乱石上。
+  - 夜钓带头灯，码头边缘没有完整护栏的地方注意。
+tips:
+  - Shinnecock 湾是 Southampton 镇水域，挖蛤要镇许可证，而镇只发给居民和临时居民，外地游客不能在这里挖蛤。
+  - 在老桥公园下水（小船、皮划艇）要 Marine Park Permit，只发给 Suffolk 县居民（2026 年网上 $125），全年 24 小时都要。
+sources:
+  - title: Southampton 镇海滩停车证与 Old Ponquogue Bridge Marine Park 许可
+    url: https://www.southamptontownny.gov/355/Beach-Parking-Permit
+  - title: Southampton 镇 Trustees 贝类许可（居民与临时居民）
+    url: https://www.southamptontownny.gov/490/Shellfish
+  - title: DEC 贝类关闭区 Part 41（Shinnecock 湾）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8512451", name: Ponquoque Point, distance_km: 0.7 }

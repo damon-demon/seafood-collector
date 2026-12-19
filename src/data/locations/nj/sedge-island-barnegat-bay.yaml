@@ -1,0 +1,47 @@
+state: nj
+region: central
+zone: atlantic-coast
+waters:
+  - bays
+name_zh: Sedge Island 海洋保护区（Barnegat 湾挖蛤）
+name_en: Sedge Island Marine Conservation Zone, Barnegat Bay
+kind: mudflat
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 39.7798
+  lng: -74.1089
+summary: Island Beach 州立公园南端湾内一片盐沼小岛和浅滩，NJDEP 设为海洋保护区，禁止商业采捕，州里还在这里补放硬壳蛤。NJ Fish & Wildlife 推荐这里给挖蛤新手：低潮时在齐膝深的沙泥底用脚踩或小耙子就能找到。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 要州贝类执照（非居民只限 6–9 月）；壳长 ≥1½ 英寸，每人每日所有贝类合计 150 个；日出到日落，星期日禁止。避开海草床。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋用手线、抄网或折叠蟹笼；这一带（Sedge Islands WMA 附近）禁止放 Chesapeake 式蟹笼和 trot line。硬壳 ≥4½ 英寸，每日 1 蒲式耳。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 湾内浅滩边缘；5/4–9/25，≥18 英寸、每日 3 条。
+best_time: 6–9 月水暖、低潮前后（非居民执照只在 6–9 月有效）；捕蟹 6–10 月。
+access: 岛群只能坐船或划皮划艇到，从 Island Beach 州立公园南部湾边出发最近；具体下水点、停车和公园收费本站未能核实，去之前问 Island Beach 州立公园。Sedge Island 自然资源教育中心夏季有挖蛤、钓鱼、皮划艇课程（2026 年有）。
+mpa:
+  status: inside
+  note: Sedge Island Marine Conservation Zone 禁止商业采捕，但允许休闲挖蛤和钓鱼（按州规定）。Sedge Islands 野生动物管理区禁止放蟹笼；鸟类筑巢的小岛不要上岸。
+hazards:
+  - 湾内有船道，船多；划艇注意风向，午后常起南风。
+  - 泥滩有碎壳和软泥，穿潜水靴。
+tips:
+  - 挖之前查当年 NJDEP 贝类水域分类图，确认在 Approved 范围内。
+sources:
+  - title: NJ Fish & Wildlife Digest：Clamming in New Jersey（推荐 Sedge Island 海洋保护区）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/clamming-in-new-jersey
+  - title: NJ 贝类和甲壳类规定（贝类执照、Sedge Islands 蟹笼禁区）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+  - title: NJ 鱼蟹食用健康建议页（2026 Sedge Island 夏季课程）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/health-advisory
+verified: 2026-12-19
+tide_station: { id: "8533535", name: "Island Beach, Sedge Islands", distance_km: 1.3 }

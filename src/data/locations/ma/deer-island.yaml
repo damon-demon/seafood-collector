@@ -1,0 +1,47 @@
+state: ma
+region: boston-harbor
+zone: gulf-of-maine
+name_zh: Deer Island（Winthrop 钓鱼码头与环岛步道）
+name_en: Deer Island Pier, Winthrop
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 42.35036
+  lng: -70.9619
+summary: 波士顿港口外侧的半岛，岛上是污水处理厂，四周有开放给公众的环岛步道，DMF 公共钓点表列出这里有钓鱼码头。正对港口入口，条纹鲈、蓝鱼随潮水进出港，夏季也能钓鲭鱼。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 5–10 月，港口入口一侧涨落潮急流时最好。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初。每日 5 条。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+    note: 夏季用串钩。每人 25 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 春秋沙泥底。缅因湾区至少 12 英寸、每日 8 条。
+best_time: 条纹鲈、蓝鱼 5–10 月；鲭鱼 6–9 月。
+access: 从 Winthrop 走 Tafts Ave 到岛上的公众停车场，步行上环岛步道和码头。开放时间以现场告示为准（本站未能核实）。
+mpa:
+  status: none
+  note: 不在保护区。港内贝类基本在禁采区，不要挖贝。
+hazards:
+  - 外侧礁石和护岸湿滑，风大浪大时远离水边。
+  - 港口入口水流急，鱼钩挂底多，备好替换钓组。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）。
+  - 步道很长，带上推车或轻装，码头上没有商店。
+sources:
+  - title: eRegulations：MA Where to Fish in North Shore（DMF 公共钓点表，Boston 段 Deer Island Pier）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-north-shore
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8444012", name: Deer Island (south end), distance_km: 0.3 }

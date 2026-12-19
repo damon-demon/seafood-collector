@@ -1,0 +1,40 @@
+state: me
+region: casco-bay
+zone: zone-1
+name_zh: Fort Williams 公园（Portland Head Light）
+name_en: Fort Williams Park / Portland Head Light, Cape Elizabeth
+kind: rocky-intertidal
+activities: [ shore, tidepool ]
+coords: { lat: 43.62372, lng: -70.21275 }
+summary: 缅因最上镜的灯塔 Portland Head Light 所在的镇立公园，守着 Portland 港口入口。灯塔两侧的礁岸可以岸钓条纹鲈、鲭鱼和青鳕，退潮时礁石下有潮池。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 夏季港口入口常有鲭鱼群经过。
+  - id: pollock
+    activities: [ shore ]
+  - id: atlantic-rock-crab
+    activities: [ tidepool ]
+  - id: periwinkle
+    activities: [ tidepool ]
+  - id: blue-mussel
+    activities: [ tidepool ]
+  - id: atlantic-seaweed
+    activities: [ tidepool ]
+best_time: 条纹鲈 6–10 月；鲭鱼 7–9 月；潮池在大退潮前后。
+access: 从 Portland 过桥到 South Portland，沿 Shore Road 到 Cape Elizabeth 的 Fort Williams Park。公园由 Cape Elizabeth 镇管理，开放时间和停车（季节性收费）按镇规定。附近的 Two Lights 州立公园、Crescent Beach 州立公园也可以岸钓（按州立公园季节规定）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 礁岸陡、浪大时有涌浪打上来，不要靠近湿的岩石边缘。
+  - 港口入口船多，别往航道里远投。
+tips:
+  - 游客多，钓鱼选清晨，避开灯塔前的人群。
+sources:
+  - title: DMR Angler's Guide：Kittery to Cape Elizabeth（Crescent Beach、Two Lights、Portland Head Light/Fort Williams）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
+verified: 2026-12-19
+tide_station: { id: "8418031", name: Portland Head Light, distance_km: 0.5 }

@@ -1,0 +1,61 @@
+state: ny
+region: south-shore
+zone: ny-bight
+name_zh: Jones Beach 州立公园 Field 10 钓鱼码头与 West End
+name_en: Jones Beach State Park – Field 10 Fishing Piers & West End
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 40.6021
+  lng: -73.5148
+summary: 长岛最有名的州立海滩公园。北侧海湾边的 Field 10 有钓鱼码头和饵料店，白天可以钓鱼、捕蟹；西端 West End 2 靠近 Jones Inlet，春秋冲浪钓条纹鲈和蓝鱼。钓鱼区 4/1–12/31 开放。
+species:
+  - id: blue-crab
+    activities:
+      - shore
+    note: Field 10 码头夏秋捕蟹；硬壳 ≥4½ 英寸，抱卵母蟹放回。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 6–9 月在码头和湾边；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 只在 4/1–5/30，≥12 英寸、每日 2 条。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 ≥9½ 英寸、每日 30 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋小蓝鱼；秋季 West End 海滩有大蓝鱼。每日 5 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: West End 2 和 Jones Inlet 一侧春秋冲浪钓；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初湾里偶有；≥16 英寸、每日 1 条。
+best_time: 4–11 月；春季冬比目鱼，夏季 fluke 和蓝蟹，秋季条纹鲈和蓝鱼。Field 10 码头钓鱼、捕蟹到日落。
+access: 基本要开车：走 Wantagh State Pkwy 或 Meadowbrook State Pkwy 到 Ocean Pkwy，Field 10 在公园北侧海湾边（Bay Pkwy）。夏季收停车费。天黑后钓鱼要买州立公园 Night Sport Fishing Permit；Green Island 和 Work Docks 钓鱼也要许可；1 月只有 Green Island 能钓。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Jones Inlet 及 Meadowbrook Pkwy 以西的 Hempstead 湾、Sloop Channel 一带是 DEC 全年不认证贝类区，不要采贝。
+hazards:
+  - 只在救生员值守时间可以游泳；夏季白天不要在游泳区钓鱼。
+  - Jones Inlet 水流急，不要爬到防波堤末端。
+tips:
+  - 公园许可（2026）：Night Sport Fishing Permit 纽约驾照 $35、外州驾照 $60，7 日许可 $25；Jones Beach 没有可开车上沙滩的区域。
+  - 公园全年禁止带宠物。
+sources:
+  - title: NY State Parks Jones Beach（钓鱼区时间、夜钓许可、Field 10 码头）
+    url: https://parks.ny.gov/visit/state-parks/jones-beach-state-park
+  - title: DEC 贝类关闭区 Part 41（Jones Inlet、Hempstead 湾）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8516225", name: Deep Creek Meadow, distance_km: 0.9 }

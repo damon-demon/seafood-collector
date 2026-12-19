@@ -1,0 +1,158 @@
+state: ma
+region: cape-cod
+zone: southern-new-england
+name_zh: Hyannis 港（Helen H 船队）
+name_en: Hyannis Harbor (Helen H Offshore)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 41.6478
+  lng: -70.27975
+summary: 科德角南岸中部的港口，面向 Nantucket Sound。Helen H 船队从这里出发：夏季半天航次钓鲷（scup/porgy）和黑鲈，全天去 Nantucket Shoals 钓大夏牙鲆，春秋钓黑鲷，还有去 Georges Bank 的黑线鳕、青鳕航次和 7–10 月去外海峡谷的多日金枪鱼航次。
+species:
+  - id: scup
+    activities:
+      - boat
+    note: 半天航次主力。船钓至少 11 英寸，5/1–12/31；出租船 5/1–6/30 每人 40 条，7/1 起 30 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 至少 16 英寸，5/16–8/31 每日 4 条，9/1–10/14 每日 2 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: Nantucket Shoals 一带出大鱼。船钓至少 17.5 英寸，5/24–9/23 每日 5 条。
+  - id: tautog
+    activities:
+      - boat
+    note: Nantucket Sound 的礁石和沉船。至少 16 英寸，每天只能留 1 条超过 21 英寸；春季 4–5 月每日 3 条，10/15–12/31 每日 5 条。
+  - id: haddock
+    activities:
+      - boat
+    note: Georges Bank 航次（联邦水域，缅因湾以外至少 18 英寸、不限量）。
+  - id: pollock
+    activities:
+      - boat
+    note: Georges Bank 航次。联邦水域至少 19 英寸、不限量。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 外海峡谷多日航次。至少 27 英寸（弯叉长），每人每日 3 条。
+  - id: albacore
+    activities:
+      - boat
+    note: 外海峡谷航次常见（长鳍金枪鱼 longfin tuna）。联邦不限尺寸和数量。
+  - id: striped-bass
+    activities:
+      - boat
+    note: Helen H 的条纹鲈航次从北边 10 分钟车程的 Barnstable Harbor（科德角湾）出发，2026 年 7–8 月。每日 1 条，28 至不足 31 英寸。
+best_time: 鲷和黑鲈 5–9 月（春季 5–6 月有专门航次）；夏牙鲆 5 月底到 9 月；黑鲷 4 月到 5 月初、10–12 月；峡谷金枪鱼 7–10 月；条纹鲈 7–8 月。
+access: 所有 Helen H 航次从 Hyannis 港出发（条纹鲈航次除外，在 Barnstable Harbor），具体码头和集合时间以订票确认为准。Hyannis 港内有收费停车场，夏季去楠塔基特、玛莎葡萄园的渡轮也在这一带，交通很堵，提前到。
+mpa:
+  status: none
+  note: 不在保护区。Nantucket Sound 属南新英格兰区：鳕鱼禁留，美首鲽每日 2 条。
+hazards:
+  - 夏季午后西南风常让 Nantucket Sound 起浪；外海峡谷航次单程很远，要带晕船药。
+  - 多日航次在海上过夜，带保暖衣物。
+tips:
+  - 坐持证出租船，乘客不用自己买 MA 海水钓鱼许可；金枪鱼由船家的 HMS Charter/Headboat 许可覆盖。
+  - 多日金枪鱼航次上岸时，每人黄鳍金枪鱼最多 3 条（按 NOAA 规定，不管航次多长）。
+operators:
+  - name: Helen H Offshore
+    url: https://helen-h.com/
+    phone: 508-790-0660
+    landing: Hyannis Harbor（条纹鲈航次在 Barnstable Harbor）
+    boats:
+      - F/V Helen H
+      - F/V Nantucket Sound
+      - F/V Angler
+      - F/V Capt. John and Son II
+      - F/V Starfish
+    trips:
+      - type: half-day
+        name: Morning / Afternoon ½ Day Porgy & Sea Bass
+        duration: 约 4 小时（8:00–12:00 或 13:00–17:00）
+        targets:
+          - scup
+          - black-sea-bass
+        season: 6 月–9 月
+      - type: half-day
+        name: 3 Hour Family Fishing Special
+        depart: "13:00"
+        duration: 约 3 小时（13:00–16:00）
+        targets:
+          - scup
+          - black-sea-bass
+        season: 7 月–8 月
+      - type: three-quarter
+        name: Spring Porgies and Black Sea Bass（6 Hour）
+        duration: 约 6 小时（5:30–11:30 或 14:00–20:00）
+        targets:
+          - scup
+          - black-sea-bass
+        season: 5 月–6 月
+      - type: full-day
+        name: Nantucket Fluke（Limited / Ultra Low Capacity）
+        depart: "06:00"
+        duration: 约 10 小时（6:00–16:00）；近岸 8 小时版 7:00–15:00
+        targets:
+          - summer-flounder
+          - black-sea-bass
+        note: 在 Nantucket 和 Nantucket Shoals 一带钓大夏牙鲆，限 15–38 人（看船）。另有 2 天航次。
+      - type: three-quarter
+        name: Tautog Fishing（7 Hour）
+        depart: "06:00"
+        duration: 约 7 小时（6:00–13:00）
+        targets:
+          - tautog
+        season: 4 月–5 月初、10 月–12 月
+        note: 90 英尺的 F/V Capt. John and Son II，限 25 人；钓 Nantucket Sound 的礁石和沉船。
+      - type: full-day
+        name: One Day Limited Georges Bank Haddock / Pollock
+        depart: "05:00"
+        duration: 约 12 小时（5:00–17:00）
+        targets:
+          - haddock
+          - pollock
+        note: F/V Helen H，限 32 人。
+      - type: multi-day
+        name: Canyons Tuna Trips（22 小时 / 2–3 天）
+        duration: 22 小时（22:00 出发，次日 20:00 回）或 2–3 天
+        targets:
+          - yellowfin-tuna
+          - albacore
+        season: 7 月–10 月（22 小时航次 7–8 月逢周一）
+        note: 去外海峡谷，白天拖钓、夜里用饵和 jig；船家说主要渔获有黄鳍、大眼、长鳍金枪鱼、鲯鳅（mahi-mahi）和剑鱼。限 14–28 人。
+      - type: three-quarter
+        name: Cape Cod Bay Striped Bass Ultra Limited
+        depart: "06:00"
+        duration: 约 6 小时（早班 6:00–12:00，另有傍晚班 19:00 回港）
+        targets:
+          - striped-bass
+        season: 2026 年 7 月–8 月
+        note: 从 Barnstable Harbor 出发，42 英尺的 F/V Starfish，限 8 人。
+    note: 不写价格。官网有 2027 年航次表页面；另有日落游船。所有航次视天气而定。
+sources:
+  - title: Helen H Offshore 首页
+    url: https://helen-h.com/
+  - title: Helen H：Inshore / Half Day Trips
+    url: https://helen-h.com/inshore/
+  - title: Helen H：Spring Porgies and Black Sea Bass
+    url: https://helen-h.com/porgies-bass/
+  - title: Helen H：Fluke Fishing
+    url: https://helen-h.com/fluke/
+  - title: Helen H：Tautog Fishing
+    url: https://helen-h.com/tautog/
+  - title: Helen H：Groundfish Fishing
+    url: https://helen-h.com/cod/
+  - title: Helen H：Tuna Fishing
+    url: https://helen-h.com/tuna/
+  - title: Helen H：Striped Bass Fishing（Barnstable Harbor）
+    url: https://helen-h.com/striped-bass/
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+  - title: NOAA Fisheries：2026 Atlantic HMS Recreational Compliance Guide（PDF，金枪鱼尺寸与限额）
+    url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+verified: 2026-12-19
+tide_station: { id: "8447605", name: Hyannis Port, distance_km: 2.5 }

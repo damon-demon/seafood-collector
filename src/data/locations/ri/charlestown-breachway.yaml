@@ -1,0 +1,77 @@
+state: ri
+region: south-shore
+zone: coastal
+name_zh: Charlestown Breachway 与 Ninigret Pond（Charlestown）
+name_en: Charlestown Breachway & Ninigret Pond, Charlestown
+kind: bay-shore
+activities:
+  - shore
+  - tidepool
+  - boat
+coords:
+  lat: 41.3566
+  lng: -71.6382
+summary: Ninigret Pond（又叫 Charlestown Pond）通往 Block Island Sound 的出海口。州立海滩和 breachway 两侧的石堤是南岸有名的岸钓点，条纹鲈、蓝鱼、fluke 随潮水进出；水道里面的 Ninigret Pond 是贝类管理区，可以挖硬壳蛤、软壳蛤，9/15–5/15 采牡蛎，11–12 月（只限居民）捞扇贝。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: breachway 石堤和海滩，春秋夜里、退潮时最好；28 至不足 31 英寸，用饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋追饵鱼时；每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 水道和池内沙底，19 英寸、每日 6 条（这里不是岸钓特区）。
+  - id: tautog
+    activities:
+      - shore
+    note: 石堤脚下；16 英寸，6–7 月关闭。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: Ninigret Pond 是贝类管理区：居民每人每日 1 peck、非居民 ½ peck。避开 1 号保育分区、Foster Cove（到 2028-04-15 关闭）和 Heather Island 以东的禁止区；池里禁止用水肺采贝。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 限额、禁区同硬壳蛤；2 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 野生牡蛎 9/15–5/15，3 英寸；池里有不少 CRMC 批准的养殖场（有浮标、标志），里面的牡蛎属于养殖户，不能动。
+  - id: bay-scallop
+    activities:
+      - tidepool
+    note: 只限罗得岛居民，11 月第一个周六–12/31，每日 1 bushel；涉水用抄网和看水镜在海草床边找。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 只限罗得岛居民，夏末秋初在池边用蟹网；5 英寸，每日 25 只，不留抱卵母蟹。
+best_time: 条纹鲈 5–6 月和 9–11 月；挖蛤选退潮；牡蛎季 9/15 起，扇贝 11 月第一个周六开季。
+access: Charlestown Breachway State Beach 在 Charlestown Beach Road 西端（州立海滩，夏季收停车费，停车场小、热天很快满）。breachway 旁有州立下水坡道（DEM 出入点 #3）通 Ninigret Pond 和 Block Island Sound，另有只供自带设备房车的州立营地。
+mpa:
+  status: none
+  note: 不在海洋保护区。Ninigret Pond 东部（Heather Island 以东一线）和 Green Hill Pond 全部是贝类禁止区；池边几处 marina、协会码头夏季属季节关闭区。
+hazards:
+  - breachway 水道涨落潮流非常急，不要在水道里游泳或涉水。
+  - 海滩夏季有离岸流（rip current）。
+tips:
+  - 州立海滩开放季节里，只能在救生员值班时间以外（早晚）钓鱼；海滩禁止带狗、酒精和玻璃瓶，日落时关闸。
+  - 在盐池和盐池水道里，日落后 1 小时到日出前 1 小时禁钓冬季比目鱼。
+  - 挖贝前查 DEM 贝类地图、打热线 401-222-2900；非居民要非居民贝类执照，而且不能采扇贝、抓蓝蟹。
+sources:
+  - title: RI State Parks：Charlestown Breachway
+    url: https://riparks.ri.gov/beaches/charlestown-breachway
+  - title: 250-RICR-90-00-4 Shellfish（§4.6 水肺禁令、§4.7.2 Q Ninigret Pond 管理区）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+  - title: RI DEM 2026 污染贝类区公告（GA11NG-1 Ninigret/Green Hill Pond 禁止区、季节关闭码头）
+    url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+  - title: RI DEM 2026 手册：Access Sites（Charlestown Breachway 下水坡道）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/access-sites
+  - title: 250-RICR-90-00-3 Finfish（§3.29.3 盐池夜间禁钓冬季比目鱼）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+verified: 2026-12-19
+tide_station: { id: "8458022", name: "Weekapaug Point, Block Island Sound", distance_km: 10.8 }

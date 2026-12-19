@@ -1,0 +1,200 @@
+name_zh: 新罕布什尔
+name_en: New Hampshire
+coast: atlantic
+order: 2
+timezone: America/New_York
+agency:
+  name: 新罕布什尔鱼类与狩猎局（NH Fish and Game，Marine Fisheries Division，Durham）
+  url: https://www.wildlife.nh.gov/saltwater-fisheries-new-hampshire
+license_summary: |
+  新罕布什尔海岸很短，规定有两个大特点：钓鱼对所有人开放，挖蛤拾牡蛎和休闲抓龙虾只限本州居民。
+  · 钓鱼：16 岁及以上在海岸、河口钓、叉或用其他方式捕海鱼（finfish）要买 NH Recreational Saltwater Fishing License，居民和非居民同价 $11（另收手续费，网上 $2.75），每年 1/1–12/31 有效。68 岁以上也不免。坐持有 NH 执照的出租船（party/charter boat）钓鱼的乘客不用买。NH 与缅因、马萨诸塞互认：持有效 ME 或 MA 海水执照的非居民在 NH 可以直接钓；NH 居民的 NH 执照在 ME、MA 感潮水域也有效。
+  · 免费钓鱼日：2027 年 1 月 16 日、6 月 5 日（周六），只限钓竿钓，其他规定照旧，参加比赛的仍要执照。
+  · 软壳蛤（steamer）、牡蛎：执照只卖给 NH 居民（2027 年各 $30；68 岁以上居民可领免费永久执照）。贻贝、竹蛏（razor clam）、浪蛤、海螺不用执照，但同样只限居民、自用。非居民在 NH 不能采任何双壳贝。
+  · 龙虾和螃蟹：休闲 Lobster and Crab License 只限居民（$40，最多 5 个笼，另有废弃渔具附加费）；非居民没有休闲龙虾执照。任何人都不能潜水、钓、叉或抄网抓龙虾。岩蟹、Jonah 蟹不用执照每人每日可徒手、潜水或钓 12 只；欧洲青蟹（入侵种）不限量。
+  · 金枪鱼、鲨鱼等高度洄游鱼类另要联邦 HMS 许可（船只办）。NH 执照持有人豁免联邦海钓登记（National Saltwater Angler Registry）。
+zones:
+  - id: state-waters
+    name_zh: 州水域（离岸 3 英里内）
+    short_zh: 州水域
+    name_en: New Hampshire state waters (0–3 miles)
+    range: 马萨诸塞州界（Seabrook）到缅因州界（Piscataqua 河）离岸 3 英里以内的海面、港湾和 Great Bay 河口及各感潮河段，含 Isles of Shoals 的 NH 一侧。按 NH Fish and Game 规定。
+  - id: federal-waters
+    name_zh: 联邦水域（离岸 3 英里外）
+    short_zh: 联邦水域
+    name_en: Federal waters (EEZ, 3–200 miles)
+    range: 离岸 3–200 英里，NH 出发的出租船多去 Jeffreys Ledge 等外海渔场。按 NOAA Fisheries（GARFO）规定：鳕鱼属 Western Gulf of Maine 区，条纹鲈禁钓，青鳕最小 19 英寸，鲭鱼每人 20 条；联邦规定比州规定严时以联邦为准。
+regions:
+  - id: hampton-seabrook
+    name_zh: Hampton 与 Seabrook
+    description: 马萨诸塞州界到 North Hampton。Seabrook、Hampton 长沙滩冲浪钓；Hampton Harbor 大桥、防波堤钓条纹鲈和鲭鱼；河口泥滩是全州最大的软壳蛤产区（居民 11/1–5/31 周六挖）；港里两家大型出租船队去 Jeffreys Ledge 钓黑线鳕、青鳕。
+    zones: [state-waters, federal-waters]
+    tide_station: { id: "8429489", name: "Hampton Harbor", lat: 42.895, lng: -70.8167 }
+  - id: rye
+    name_zh: Rye 海岸
+    description: North Hampton 到 Odiorne Point。Jenness、Wallis Sands 沙滩，Rye Harbor 州立码头和防波堤，Odiorne Point 礁岸潮池（Seacoast Science Center 在园内），Seal Rocks、Sunken Forest 是新手岸潜点。
+    zones: [state-waters, federal-waters]
+    tide_station: { id: "8424601", name: "Jaffrey Point", lat: 43.0567, lng: -70.7133 }
+  - id: portsmouth
+    name_zh: Portsmouth 港与 New Castle
+    description: Little Harbor、New Castle 岛（Fort Stark、Great Island Common、Fort Constitution）、Portsmouth 市区码头（Prescott Park、Peirce Island、Four Tree Island）和 Piscataqua 河下游，外海有 Isles of Shoals。Piscataqua 河水流极急，岸钓、潜水都要算好平潮。
+    zones: [state-waters, federal-waters]
+    tide_station: { id: "8423898", name: "Fort Point", lat: 43.0717, lng: -70.7117 }
+  - id: great-bay
+    name_zh: Great Bay 河口
+    description: Dover Point 以上的 Little Bay、Great Bay 和 Oyster、Bellamy、Lamprey、Squamscott、Winnicut 等感潮河。居民拾牡蛎、挖蛤，春季条纹鲈追鲱鱼进湾，冬季在支流冰钓胡瓜鱼（smelt）。全区属 Great Bay 国家河口研究保护区，保护区土地开放钓鱼。
+    zones: [state-waters]
+    tide_station: { id: "8421897", name: "Dover Point", lat: 43.1217, lng: -70.8333 }
+waters:
+  - id: hampton-seabrook-estuary
+    name_zh: Hampton–Seabrook 河口
+    short_zh: Hampton 河口
+    zone: state-waters
+    description: Hampton Harbor 入海口以内的河口（Hampton、Seabrook 两侧的泥滩和 Hampton、Blackwater 等感潮支流）。软壳蛤只在 11/1–5/31 的周六开放（9–10 月即使天晴水质也不稳定，所以比其他地方晚开）；贻贝只在劳动节次日至 5/31 的周六开放。降雨后常有临时关闭。
+  - id: little-bay
+    name_zh: Little Bay、Oyster River、Bellamy River 开放区
+    short_zh: Little Bay
+    zone: state-waters
+    description: Lower Little Bay（Dover Point 至 Fox Point/Durham Point）、Upper Little Bay（Fox Point 至 Adams Point）、Oyster River 和 Bellamy River 的开放区。所有贝类（软壳蛤、牡蛎、贻贝等）只在周六 9:00 至日落开放，周六 9 点后先听热线有无更新。Cocheco、Salmon Falls 河到感潮上限全部关闭。区内黄色角浮标围起来的是牡蛎养殖场，禁止进入采集。
+alerts:
+  - title: NH 贝类开放/关闭状态（Clam Flat Hotline 1-800-43-CLAMS，NHDES Coastal Atlas 地图）
+    url: https://www4.des.state.nh.us/CoastalAtlas/Atlas.html
+    note: 软壳蛤、牡蛎、贻贝因细菌（降雨后）、红潮（麻痹性贝毒）或污染随时临时关闭。热线每周五下午更新，也可能临时更新；去 Little Bay、Bellamy River 的周六 9 点后再听一次。Coastal Atlas 地图可订阅短信/邮件提醒。
+  - title: NH Fish and Game 海水渔业（规定变更、公告）
+    url: https://www.wildlife.nh.gov/saltwater-fisheries-new-hampshire
+    note: 2027 年法规手册提示黑鲈等可能有新规则；年内变更、红潮关闭公告在这里发布。海洋渔业处电话 (603) 868-1095（工作日 8:00–16:00）。
+  - title: NOAA Fisheries 新英格兰休闲渔业规定（联邦水域，按物种）
+    url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    note: 离岸 3 英里外（Jeffreys Ledge 等）鳕鱼、黑线鳕、青鳕、比目鱼按联邦规定；联邦渔业年 5/1 开始，季节和限额常在春季调整。
+  - title: NOAA 休闲蓝鳍金枪鱼开放状态与限额
+    url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+    note: 截至 2026-12-19：27–73 英寸（弯叉长）开放，HMS Angling 私人船每船每日最多 2 条（其中 47–73 英寸最多 1 条）；73 英寸以上 trophy 2026 年全部关闭。2027 年限额以 NOAA 公告为准。
+activities:
+  tidepool:
+    intro: 新罕布什尔的赶海以挖软壳蛤（steamer）和在 Great Bay 拾牡蛎为主，但贝类（包括贻贝、竹蛏、浪蛤）只准本州居民采，游客只能抓螃蟹、看潮池。挖蛤每周只开周六一天，Hampton–Seabrook 河口 11/1–5/31、其他开放区劳动节次日到 5/31；牡蛎 9/1–6/30。Odiorne Point 礁岸潮池适合带孩子看海星、寄居蟹，园里的 Seacoast Science Center 有讲解。出发前一定打贝类热线 1-800-43-CLAMS 查当天开放状态。
+    rules:
+      - 软壳蛤：只限 NH 居民（6 岁以上），要 Resident Softshell Clam License（2027 年 $30），挖蛤时执照要放在显眼处；容器外面要永久写上执照号。每人每日 10 液夸脱（带壳），不能剥壳带离。只准周六日出前半小时到日落挖（Little Bay、Oyster River、Bellamy River 开放区周六 9:00 至日落）；Hampton–Seabrook 河口 11/1–5/31，其他开放区劳动节次日至 5/31。只能用手持工具，柄长不超过 18 英寸。
+      - 牡蛎：只限居民，要 Resident Oyster License（2027 年 $30，68 岁以上居民免费永久），采时执照随身，容器写执照号。9/1–6/30 日出到日落（7、8 月禁采；Little Bay 等开放区周六 9:00 至日落），每人每日半蒲式耳带壳，只能徒手、手耙或手钳（tongs），不能破冰采，不能带剥好的牡蛎离开水域。
+      - 贻贝、竹蛏（Ensis）、浪蛤（surf clam）、红蛤（mahogany quahog）：只限居民、自用，不用执照、不限量，徒手或手持工具。Hampton–Seabrook 河口的贻贝只在劳动节次日至 5/31 的周六开放；浪蛤和红蛤只能在低潮线向海 500 英尺以内采。硬壳蛤（quahog、littleneck、cherrystone）没有开放季，禁采。
+      - 海螺（waved whelk、Stimpson's whelk）：只限居民，每日 5 个，壳高至少 2½ 英寸，日出前 1 小时到日落。
+      - 只能在开放区采：DES 划为禁止、限制、未分类或插红桩、贴关闭告示的地方都不能采。长期关闭的有：Rye 的 Parsons Creek、Eel Pond 出口和 Bass Beach 附近小溪、Chapel Brook 出口 750 英尺内，North Hampton Little River 1,500 英尺内，Hampton Great Boars Head 以北 1,500 英尺，Wallis Sands 州立公园、Seabrook 镇和 Isles of Shoals Star 岛的污水排放口周边。Great Bay 的 Nannie Island 附近 15 英亩、Woodman Point 附近 5 英亩牡蛎恢复区（橙色浮标）关闭到 2031-10-31。
+      - 任何机动车都不能开上泥滩。养殖场（四角黄色浮标）里的贝类和器材不能碰。
+      - 螃蟹、海胆：岩蟹、Jonah 蟹任何人不用执照每日 12 只（徒手、潜水或钓），抱卵母蟹禁留，只能整只带走（不能先掰蟹钳）；欧洲青蟹不限量。绿海胆 10/1–3/15 徒手采，壳径至少 2 英寸，不限量。
+      - 海藻：只限居民或夏季居民（summer resident），白天在高潮线以下割，每日 3 蒲式耳，不能伤到固着器；在盐沼和泥滩上采要土地所有人同意；不能卖到州外。
+      - 红潮（麻痹性贝毒）：州里 4–10 月每周检测贻贝，超标就关闭并通过新闻和 Fish and Game 网站公告；加热不能去毒。
+    gear:
+      - 潮汐表（大退潮前 1–2 小时到）和贝类热线 1-800-43-CLAMS
+      - 挖蛤叉（clam fork/hoe，柄长 ≤ 18 英寸）
+      - 写好执照号的桶或篮子、量具（液夸脱/半蒲式耳）
+      - 防水靴、厚手套（牡蛎壳、藤壶很锋利）
+      - 牡蛎手钳（tongs）或手耙（Great Bay 多要划船/皮划艇去蚝床）
+      - NH 居民挖蛤或牡蛎执照（挖蛤时放在显眼处）
+    sources:
+      - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，执照第 3–5 页；贝类第 24–27 页；无脊椎动物第 30 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish（贝类季节、限额）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+      - title: eRegulations：NH Shellfish Areas（热线、开放/关闭区、牡蛎恢复区）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+      - title: eRegulations：NH Northern Shrimp, Other Invertebrates & Marine Plants
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/northern-shrimp-other-invertebrates-marine-plants
+      - title: N.H. Admin. Code Fis 606.02 Taking of Mollusks（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.02
+      - title: N.H. Admin. Code Fis 605.01 Taking of Oysters（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-605.01
+      - title: N.H. RSA 211（海洋物种法，含牡蛎执照、泥滩禁车、贝类关闭授权）
+        url: https://gc.nh.gov/rsa/html/XVIII/211/211-mrg.htm
+  shore:
+    intro: 新罕布什尔岸钓的主角是条纹鲈：5–10 月从 Hampton Harbor 大桥和防波堤、Rye Harbor、Odiorne Point 防波堤、New Castle 的 Fort Stark 和 Great Island Common、Portsmouth 的 Prescott Park 码头和 Peirce Island 都能钓，春季还会追鲱鱼进 Great Bay。夏天码头和防波堤上用 sabiki 串钩钓大西洋鲭鱼最容易上手，夏末有蓝鱼。16 岁以上要 $11 的海水钓鱼执照，非居民同价。
+    rules:
+      - 16 岁及以上钓、叉海鱼要 NH Recreational Saltwater Fishing License（$11，居民非居民同价，1/1–12/31 有效）；持有效缅因或马萨诸塞海水执照的人可以直接在 NH 钓。每人最多同时用 2 根线，可以用竿架。
+      - 条纹鲈：全年开放，每日 1 条，全长 28 英寸以上、不足 31 英寸（量法：鱼侧躺，从吻端量到尾鳍末端，尾鳍捏拢拉到最长）。用天然饵钓条纹鲈、蓝鱼、鲨鱼必须用不偏口、会锈蚀的圆形钩（non-offset circle hook）。禁止用鱼钩挂（gaff）和换鱼（culling）；在水上和岸上要保持头尾完整，或者最多 2 片带皮鱼片并保留对应的完整鱼架。条纹鲈任何来源都不能卖。
+      - 蓝鱼每日 5 条（坐出租船 7 条），无尺寸限制；大西洋鲭鱼每日 25 条（出租船 50 条），无尺寸限制。
+      - 美首鲽（winter flounder）每日 8 条，至少 12 英寸；夏牙鲆（fluke）至少 15 英寸、不限条数（少见）；黑鲈每日 4 条，至少 16.5 英寸（不含尾鳍丝）。底栖鱼类剖片去皮的要留至少 2 平方英寸连续的皮供辨认。
+      - 全年禁捕、钓到立即放回：大西洋狼鱼（wolffish）、美洲西鲱（shad）、海洋大西洋鲑、鲟鱼、ocean pout、windowpane 比目鱼、尖吻鲭鲨（shortfin mako）。
+      - 不能把死鱼、受伤的鱼或鱼的残骸丢进海湾、河流、港口或岸上（作诱饵和放回钓到的不足尺寸鱼除外）。鱼道（fishway）周围水域禁钓；Cocheco、Oyster、Taylor 等河有河鲱禁捕和禁钓河段。
+      - 州立公园沙滩的游泳区可能限制钓鱼，以现场告示为准。
+    gear:
+      - 条纹鲈：9–11 英尺海钓竿、20–30 磅线、圆形钩（用天然饵时必须）、活鳗鱼或切块鲭鱼/鲱鱼、金属勺和软饵
+      - 鲭鱼：sabiki 或"鲭鱼串钩"加 1 盎司钻石亚
+      - 2–3 盎司金字塔铅（沙滩底钓，三通转环钓组）
+      - 量鱼尺（条纹鲈是窄区间 28–<31 英寸）
+      - 防滑鞋、救生衣（防波堤石头湿滑）
+      - 头灯——条纹鲈清晨、黄昏和夜里最好
+    sources:
+      - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，执照第 3–5 页；鱼类规定第 10–18 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: eRegulations：NH Recreational Licenses（谁要执照、互认、出租船豁免）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-licenses
+      - title: eRegulations：NH Restrictions
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/restrictions
+      - title: eRegulations：NH Coastal Access Sites（岸钓、下水点、收费停车）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+      - title: eRegulations：NH Saltwater Fishing 首页（2026 新规则、免费钓鱼日）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater
+  boat:
+    intro: 新罕布什尔出海主要从 Hampton Harbor（Hampton 一侧的 Al Gauron、Seabrook 一侧的 Eastman's Docks）出发，大型 party boat 4–10 月多去外海的 Jeffreys Ledge 底钓黑线鳕、青鳕、红鱼（redfish），9–10 月可留 1 条鳕鱼；夏季有半天的鲭鱼航次和傍晚的条纹鲈航次。小船也能去 Isles of Shoals 和外海追蓝鳍金枪鱼，但要联邦 HMS 许可。坐持证出租船不用自己买钓鱼执照。
+    rules:
+      - 坐持有 NH party/charter 执照的船钓鱼，乘客不需要 NH 海水执照；自己开船钓鱼的 16 岁以上要执照。离岸 3 英里以外是联邦水域，按 NOAA 规定，联邦和州规定不一样时按更严的那个。
+      - 黑线鳕：每日 15 条，至少 17 英寸，3/1–3/31 关闭（4/1–2/28 开放）；剖片至少 10 英寸，否则要保留头尾。
+      - 鳕鱼：只在 9/1–10/31 开放，每日 1 条，至少 23 英寸；剖片至少 14 英寸，否则要保留头尾。Isles of Shoals 以南的鳕鱼产卵保护区（CSPA，横跨州和联邦水域）每年 4–6 月禁止钓鱼和持有底栖鱼，例外是州水域部分可以手钓：钓到的鳕鱼一律放回，只准用不超过 1 盎司的配重或单个 ≤1 盎司的假饵（联邦水域部分不准用任何配重）。
+      - 青鳕：州水域不限尺寸和数量；联邦水域至少 19 英寸、不限数量。红鱼至少 9 英寸、不限量。大西洋大比目鱼每船每趟 1 条、至少 41 英寸。底栖鱼剖片去皮要留至少 2 平方英寸的皮。
+      - 鲭鱼：州规定每日 25 条（出租船 50 条）；联邦水域每人 20 条。蓝鱼 5 条（出租船 7 条）。
+      - 条纹鲈在联邦水域（3 英里外）禁止钓和持有；州水域每日 1 条、28–<31 英寸，用天然饵必须用圆形钩。
+      - 蓝鳍金枪鱼：船只要有 NOAA HMS Angling 许可（出租船要 HMS Charter/Headboat），最小 27 英寸弯叉长；截至 2026-12-19 私人船 27–73 英寸每船每日最多 2 条（其中 47–73 英寸 1 条），73 英寸以上 2026 年已关闭。留下的蓝鳍要按 NOAA 要求通过 HMS Permit Shop 网站或 App 的 Catch Reporting 报告。
+      - 龙虾笼：只有持休闲 Lobster and Crab License 的 NH 居民能放（最多 5 个笼，笼上挂当年 trap tag，6/1–5/31 有效），日出前 1 小时到日落之间收放，至少每 30 天收一次。龙虾背甲 3¼–5 英寸，抱卵和有 V 形缺口的母龙虾一律放回，持照人要报告渔获。笼要有逃生口和可降解逃生板；竖绳要按防鲸鱼缠绕规定加弱绳/弱插件并做黄色标记，港外的底绳要用沉绳。
+      - 鲨鱼：用天然饵必须用圆形钩，头、鳍、尾要连着带上岸；尖吻鲭鲨（shortfin mako）全年禁捕；联邦水域另有 HMS 鲨鱼规定。
+    gear:
+      - 救生衣、VHF 无线电（外海浪大、雾多）
+      - 底钓：7 英尺中重竿、50 磅线、8–16 盎司铅或 jig（出租船一般提供竿和饵）
+      - 量鱼尺、鱼类识别图（黑线鳕、鳕鱼、青鳕要分清）
+      - 冷藏箱和冰、防晒和保暖外套（海上比岸上冷很多）
+      - 晕船药
+    sources:
+      - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，鱼类第 10–18 页；鳕鱼产卵保护区第 7 页；龙虾与螃蟹第 28–29 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Cod Spawning Protection Area
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/cod-spawning-protection-area
+      - title: eRegulations：NH Lobster & Crab
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/lobster-crab
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（按物种，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NOAA Fisheries：休闲蓝鳍金枪鱼开放状态与限额（2026-12-07 更新）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NH Division of Ports and Harbors：Recreation（Hampton、Rye Harbor 出租船与潜水船）
+        url: https://portofnh.org/recreation/
+  dive:
+    intro: 新罕布什尔水冷、能见度多变，但岸潜点多：New Castle 的 Fort Stark 水浅、少流，是最常用的入门点；Rye 的 Seal Rocks、Odiorne Point 旁的 Sunken Forest（古树桩）、Rye Harbor 州立公园也适合新手；Portsmouth 的 Peirce Island 有墙和冬季大量海蛞蝓，但 Piscataqua 河水流极急，只能在平潮下水。外海 Isles of Shoals 有潜水包船看海豹。注意：在 NH 州水域任何人都不能潜水抓龙虾。
+    rules:
+      - 龙虾在 NH 州水域禁止潜水、钓、叉或抄网捕捉，只能由持证居民用笼捕。
+      - 岩蟹、Jonah 蟹：不用执照，每人每日 12 只（徒手、潜水或钓），抱卵母蟹禁留，整只带走；欧洲青蟹不限量。
+      - 绿海胆：10/1–3/15 徒手采，壳径（不含刺）至少 2 英寸，自用不限量；3/16–9/30 禁采。
+      - 海扇贝（sea scallop）：州水域徒手（潜水）11/1–4/14 开放，壳高至少 3½ 英寸、不留余地，必须带壳上岸；每人每日最多 75 磅贝肉或 625 磅带壳。联邦水域（3 英里外）禁止休闲采海扇贝。
+      - 用鱼枪打海鱼也算海钓，16 岁以上要 NH 海水执照，限额和尺寸同钓鱼。贝类（含贻贝）只限居民，潜水也一样。
+      - 潜水时挂红底白斜条潜水旗；NH 法律要求船只离潜水旗至少 150 英尺。Peirce Island 在海岸警卫队贴出禁潜告示时不能下水，大船经过航道，必须挂旗。
+    gear:
+      - 7 mm 湿衣或干衣（冬季建议干衣）、头套、手套、潜水靴
+      - 潜水旗和浮标
+      - 潜水刀、网袋、量蟹尺、海胆/扇贝量规
+      - 潮汐和水流表（Piscataqua 一带必须算平潮）
+      - 潜伴，不要单独下水
+    sources:
+      - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，限制第 5 页；龙虾与螃蟹第 28–29 页；无脊椎动物第 30 页；划船第 32 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: N.H. Admin. Code Fis 607.02 Sea Scallops（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.02
+      - title: N.H. Admin. Code Fis 603.17 Sea Urchins（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-603.17
+      - title: N.H. Admin. Code Fis 607.06 Jonah Crab and Rock Crab（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.06
+      - title: Portsmouth Scuba：本地岸潜点介绍（Fort Stark、Peirce Island、Seal Rocks、Sunken Forest 等）
+        url: https://portsmouthscuba.com/guide-dives-and-local-diving-sites
+      - title: NH Division of Ports and Harbors：Recreation（Isles of Shoals 与扇贝床潜水包船）
+        url: https://portofnh.org/recreation/
+mpa:
+  file: mpa-nh.geojson
+  source: NOAA Fisheries
+  url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/commercial-fishing/northeast-multispecies-closed-area-regulations-gulf
+verified: 2026-12-19

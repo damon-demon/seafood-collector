@@ -1,0 +1,57 @@
+state: ma
+region: islands
+zone: southern-new-england
+name_zh: Menemsha（玛莎葡萄园西端渔村码头与防波堤）
+name_en: Menemsha Harbor, Chilmark (Martha's Vineyard)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 41.3543
+  lng: -70.76631
+summary: 玛莎葡萄园西端的小渔村，DMF 公共钓点表列出这里有防波堤和码头；对岸 Aquinnah 一侧的 Menemsha Creek 防波堤和 Lobsterville Beach 也是岸钓点。夏季钓鲷、黑鲈、夏牙鲆，春秋条纹鲈、蓝鱼，8–10 月岸上就能追到鲣鱼和假长鳍。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 防波堤、Lobsterville Beach 冲浪钓，春秋和夜里最好。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初。每日 5 条，不限尺寸。
+  - id: scup
+    activities:
+      - shore
+    note: 码头、防波堤用小钩和蛤肉、鱿鱼条。岸钓至少 9.5 英寸，5/1–12/31 每日 30 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 防波堤石块周围。至少 16 英寸，5/16–8/31 每日 4 条，9/1–10/14 每日 2 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 港口水道沙底。岸钓至少 16.5 英寸，5/24–9/23 每日 5 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 防波堤石缝，春秋用绿蟹。至少 16 英寸，季节性限额，1–3 月关闭。
+best_time: 鲷、黑鲈、夏牙鲆 5–9 月；条纹鲈 5–6 月、9–10 月；鲣鱼和假长鳍 8 月底到 10 月；Menemsha 的日落很有名，傍晚钓鱼看日落两不误。
+access: 从 Vineyard Haven 或 Oak Bluffs 渡轮码头开车约 40 分钟到 Chilmark 的 Menemsha，夏季停车位很少。Aquinnah 一侧的 Menemsha Creek 防波堤和 Lobsterville Beach 要从 Aquinnah 那边开车过去。
+mpa:
+  status: none
+  note: 不在保护区。属南新英格兰区：美首鲽每日 2 条（3/1–12/31），鳕鱼禁留。挖贝要 Chilmark 或 Aquinnah 镇的许可，规定未能核实。
+hazards:
+  - 港口水道潮流急，渔船进出频繁，防波堤上抛竿注意船只。
+  - 防波堤石块湿滑。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）。
+  - 鲣鱼（Atlantic bonito）和假长鳍（false albacore）合计每日 5 条、至少 16 英寸（弯叉长）。
+sources:
+  - title: eRegulations：MA Where to Fish in The Islands（DMF 公共钓点表）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-the-islands
+  - title: eRegulations：MA Commonly Caught Species（季节与地点）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/commonly-caught-species
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8448725", name: "Menemsha Harbor, MA", distance_km: 0.1 }

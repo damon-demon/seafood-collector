@@ -1,0 +1,57 @@
+state: nh
+region: hampton-seabrook
+zone: state-waters
+name_zh: Hampton Beach 与港口北防波堤
+name_en: Hampton Beach State Park & Hampton Harbor North Jetty
+kind: beach
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 42.8972
+  lng: -70.8122
+summary: Hampton Beach 南端的州立公园紧挨 Hampton Harbor 入海口，北防波堤和旁边的沙滩是冲浪钓条纹鲈、蓝鱼的经典位置；往北到 North Beach、North Hampton 一路都能下竿。夏天白天游客多、游泳区可能限钓，清晨和夜里最好。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 防波堤末端和入海口落潮时最好；沙滩上用切块鲭鱼/鲱鱼或活鳗鱼底钓（必须用圆形钩），或抛金属勺、软饵。每日 1 条，28–<31 英寸。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末成群追饵鱼时用金属勺、水面系。每日 5 条，有锋利牙齿，摘钩用钳子。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+    note: 夏季防波堤上 sabiki 串钩，也是钓条纹鲈的活饵。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 港口一侧沙底，春季较多。每日 8 条、至少 12 英寸。
+  - id: atlantic-surfclam
+    activities:
+      - tidepool
+    note: 大退潮时在低潮线附近的沙里偶尔能找到。只限 NH 居民、自用，不用执照、不限量，只能在低潮线向海 500 英尺以内采。
+best_time: 5–10 月；清晨、黄昏和夜间，涨落潮急流时。夏季白天游客多。
+access: Hampton Beach State Park（160 Ocean Blvd 一带，南端靠入海口）有计时收费停车（每年 10/31 前收费）；North Beach、North Hampton State Park 沿 1A 公路有计时停车和路边停车。
+mpa:
+  status: none
+  note: 不在保护区。Hampton Great Boars Head 以北 1,500 英尺、North Hampton Little River 出口 1,500 英尺内长期禁采贝类。
+hazards:
+  - 防波堤石头湿滑、有缝，夜里带头灯，穿防滑鞋。
+  - 入海口落潮流很急，不要下水捡鱼或钓组。
+  - 州立公园沙滩的游泳区在有救生员的时段可能禁止钓鱼，按现场告示。
+tips:
+  - 用天然饵钓条纹鲈、蓝鱼必须用不偏口、会锈蚀的圆形钩（non-offset circle hook）。
+  - 条纹鲈不能用鱼钩挂（gaff），也不能留了小的再换大的（culling）。
+sources:
+  - title: eRegulations：NH Coastal Access Sites（Hampton Harbor State Park 防波堤和沙滩、North Hampton State Park 等）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: NH State Parks：Hampton Beach State Park
+    url: https://www.nhstateparks.org/find-parks-trails/hampton-beach-state-park/
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，鱼类第 10–18 页；贝类关闭区第 25 页）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: eRegulations：NH Recreational & Commercial Regulations
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+verified: 2026-12-19
+tide_station: { id: "8429489", name: Hampton Harbor, distance_km: 0.4 }

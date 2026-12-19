@@ -36,6 +36,7 @@ distribution:
   ca: [ socal, central, bayarea, norcal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast ]
+  ma: [ cape-cod, islands ]
 how_to:
   methods: |
     只能出船：外海慢速拖钓（trolling）羽毛钩、小型 cedar plug、软胶拖饵，有鱼上钩后船停下用活 anchovy/sardine 打窝、飘钓（bait stop），或抛铁板。
@@ -122,6 +123,18 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/marine-area-2
       - title: eRegulations：Marine Area 3
         url: https://www.eregulations.com/washington/fishing/marine-area-3
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 联邦管理（NOAA HMS）。MA 的船在 7–10 月去南面外海峡谷钓，常和黄鳍、大眼金枪鱼一起上钩。
+    license: 船只要有 NOAA HMS 许可：私人船 HMS Angling Permit，出租船 HMS Charter/Headboat Permit（在 MA 州水域钓也要）；船上 16 岁以上的人还要 MA 海水钓鱼许可（出租船乘客除外）。
+    min_size: 不限尺寸。
+    bag_limit: 不限数量。
+    other:
+      - 上岸时尾鳍和至少一片胸鳍要连在鱼身上。
+    sources:
+      - title: NOAA Fisheries：2026 Atlantic HMS Recreational Compliance Guide（PDF）
+        url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/636947875/medium.jpg

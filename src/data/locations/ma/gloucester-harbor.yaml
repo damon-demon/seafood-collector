@@ -1,0 +1,116 @@
+state: ma
+region: north-shore
+zone: gulf-of-maine
+name_zh: Gloucester 港（Yankee Fleet 出租船码头）
+name_en: Gloucester Harbor (Yankee Fleet, 1 Parker Street)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 42.61513
+  lng: -70.65028
+summary: 历史悠久的渔港，北岸最大的休闲出海港。Yankee Fleet 的 party boat 从 Parker Street 出发去 Cape Ann 外的渔场底钓黑线鳕、青鳕、红鱼、cusk，秋季有过夜航次去 Platts、Fippennies、Cashes Ledge；夏秋有 6 人蓝鳍金枪鱼航次。
+species:
+  - id: haddock
+    activities:
+      - boat
+    note: 底钓主力。州规定缅因湾区至少 17 英寸、每日 15 条，3 月关闭。
+  - id: pollock
+    activities:
+      - boat
+    note: 州水域不限；联邦水域至少 19 英寸、不限量。5 月和 10 月最好。
+  - id: atlantic-cod
+    activities:
+      - boat
+    note: 只在 9/1–10/31 可留，每日 1 条、至少 23 英寸；其他时间钓到要放回。州水域另有冬季（11/15–1/31 禁止钩钓）和春季（4/16–7/21 禁留鳕鱼）鳕鱼保护关闭区，范围见 322 CMR 8.07 地图。
+  - id: atlantic-bluefin-tuna
+    activities:
+      - boat
+    note: Yankee Fleet 的 6 人船 Yankee Pearl 专钓蓝鳍；船要 HMS 许可，限额看 NOAA 当前公告。
+best_time: 底钓 4–12 月（2026 年 Yankee Fleet 的深水 jig 航次一直排到 12 月）；鳕鱼只在 9–10 月可留；半天航次 6 月中到 9 月初；蓝鳍金枪鱼一般 6 月底到 10 月（看 NOAA 开放状态）。
+access: Yankee Fleet 在 1 Parker Street, Gloucester。开船准时、不等人，按确认邮件上的时间提前到；过夜航次开船前 2 小时开始登船。
+mpa:
+  status: none
+  note: 不在保护区。外海的 Stellwagen Bank 国家海洋保护区允许休闲钓鱼。州水域有季节性鳕鱼保护关闭区（见 322 CMR 8.07）。
+hazards:
+  - 外海雾多、浪大，出航都以天气为准；过夜航次单程 6–8 小时，容易晕船的先吃药。
+tips:
+  - 坐 Yankee Fleet 等持证出租船，乘客不用自己买海水钓鱼许可。
+  - 船家页面上写的黑线鳕 18 英寸是旧规定，2026 年 DMF 已改为 17 英寸；以 DMF 和 NOAA 当年规定为准。
+  - 过夜航次只限 16 人、有铺位，要提前很久订。
+operators:
+  - name: Yankee Fleet
+    url: https://www.yankeefleet.com/
+    booking_url: https://fareharbor.com/embeds/book/yankeefleet/?full-items=yes
+    phone: "(978) 283-0313"
+    landing: 1 Parker Street, Gloucester
+    boats:
+      - Yankee Star
+      - Yankee Pearl
+    trips:
+      - type: half-day
+        name: Half Day Fishing
+        duration: 约 4.5 小时
+        targets:
+          - haddock
+          - pollock
+        season: 6 月中到 9 月第一周
+        note: 适合家庭和新手，也会钓到 cusk、白无须鳕（hake）、红鱼。
+      - type: full-day
+        name: Full Day Fishing
+        duration: 约 9 小时
+        targets:
+          - haddock
+          - pollock
+          - atlantic-cod
+        note: 鳕鱼只在 9/1–10/31 可留 1 条。
+      - type: specialty
+        name: Marathon（12 Hours）
+        duration: 约 12 小时
+        targets:
+          - haddock
+          - pollock
+        season: 出航季每周四
+      - type: specialty
+        name: Deep Water Jigging（10 / 12 Hour）
+        duration: 10 小时（限 36 人）或 12 小时（6:00–18:00，只准 jig）
+        targets:
+          - pollock
+          - haddock
+        season: 2026 年 11 月逢周四、周日，jig 航次排到 12 月
+      - type: overnight
+        name: Overnight Fishing
+        depart: "20:00"
+        duration: 约 24 小时（次日 19:00–20:00 回港）
+        targets:
+          - haddock
+          - pollock
+        season: 2026 年为 9–10 月的指定日期（2027 年日期见官网）
+        note: 船 Yankee Star，限 16 人、每人有铺位；按天气去 Platts、Fippennies 或 Cashes Ledge，单程 6–8 小时。
+      - type: specialty
+        name: Tuna Trips（12 Hour）
+        depart: "05:00"
+        duration: 约 12 小时（5:00–17:00）
+        targets:
+          - atlantic-bluefin-tuna
+        note: 6 人船 Yankee Pearl，专钓蓝鳍金枪鱼（不是黄鳍）；船家 2026 年说每船最多可留 3 条（1 条 47–73 英寸、2 条 27–47 英寸），以 NOAA 当前限额为准。
+    note: 不写价格。所有航次准时开船、不等迟到的人；坐船的乘客不用自己买钓鱼许可。
+sources:
+  - title: Yankee Fleet 首页
+    url: https://www.yankeefleet.com/
+  - title: Yankee Fleet Deep Sea Fishing（航次列表）
+    url: https://www.yankeefleet.com/deep-sea-fishing/
+  - title: Yankee Fleet Half Day Fishing Trips
+    url: https://www.yankeefleet.com/deep-sea-fishing/half-day-fishing-trips/
+  - title: Yankee Fleet Full Day Fishing Trips
+    url: https://www.yankeefleet.com/deep-sea-fishing/full-day-fishing-trips/
+  - title: Yankee Fleet Overnight Fishing
+    url: https://www.yankeefleet.com/deep-sea-fishing/overnight-fishing/
+  - title: Yankee Fleet Tuna Trips
+    url: https://www.yankeefleet.com/tuna-trips/
+  - title: Yankee Fleet Vessels
+    url: https://www.yankeefleet.com/about-yankee-fleet/vessels/
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8441841", name: Gloucester Harbor, distance_km: 1 }

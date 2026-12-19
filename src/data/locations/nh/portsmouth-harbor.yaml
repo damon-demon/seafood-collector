@@ -1,0 +1,61 @@
+state: nh
+region: portsmouth
+zone: state-waters
+name_zh: Portsmouth 市区码头（Prescott Park、Peirce Island）
+name_en: Portsmouth Waterfront (Prescott Park Piers, Four Tree Island, Peirce Island)
+kind: pier
+activities:
+  - shore
+  - dive
+coords:
+  lat: 43.0775
+  lng: -70.7505
+summary: Portsmouth 老城旁的 Piscataqua 河岸，Prescott Park 有可以钓鱼的码头，旁边的 Four Tree Island 有防波堤，Peirce Island 岸边也能钓。夏天码头上钓鲭鱼、条纹鲈很方便；Peirce Island 还是有名的岸潜点（深墙、冬季成群的海蛞蝓），但 Piscataqua 河水流极急，只有平潮能下水。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 码头和 Peirce Island 岸边，涨落潮转换前后。每日 1 条，28–<31 英寸，天然饵用圆形钩。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+    note: 夏季码头 sabiki 串钩。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 春季港内沙泥底。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 夏季成群进河（俗称 pogy），常被拿来作条纹鲈活饵；休闲钓不限量。用抛网等网具捕要先向 Fish and Game 免费申请 Harvest Permit。
+  - id: atlantic-rock-crab
+    activities:
+      - dive
+    note: Peirce Island 斜坡上螃蟹多；不用执照每日 12 只，龙虾不能潜水抓。
+  - id: green-sea-urchin
+    activities:
+      - dive
+    note: 10/1–3/15 徒手采，壳径 ≥2 英寸。
+best_time: 岸钓 5–10 月；潜水 Peirce Island 要在高潮后约 1 小时 15 分下水，大约只有 45 分钟流小的时间。
+access: Prescott Park 在 Marcy St 一带，停车有限（市区收费停车），有临时船位可预约；Four Tree Island 和 Peirce Island 停车充足，Peirce Island 部分设施季节性收费。Peirce Island 潜水入口在狗公园对面的小沙滩（正对朴次茅斯海军船厂）。
+mpa:
+  status: none
+  note: 不在保护区。对岸是朴次茅斯海军船厂（缅因州一侧），海岸警卫队有时会划禁区，贴出告示时不能潜水。
+hazards:
+  - Piscataqua 河水流极急，不要下水捡钓组；潜水只在平潮，计划好返回点。
+  - 航道有大船经过，潜水必须挂潜水旗并在入水点附近上来。
+  - 码头边缘湿滑，带孩子要看紧。
+tips:
+  - 河对岸的 Kittery 属缅因州，过了州界按缅因规定（NH 居民的 NH 海水执照在缅因感潮水域也有效）。
+  - 往上游 Memorial Bridge 以内是 Great Bay 河口系统，刺网等网具另有限制。
+sources:
+  - title: eRegulations：NH Coastal Access Sites（Prescott Park、Four Tree Island、Peirce Island）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: Portsmouth Scuba：本地岸潜点（Peirce Island）
+    url: https://portsmouthscuba.com/guide-dives-and-local-diving-sites
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，鱼类第 10–18 页；互认第 5 页；特别河段第 20 页）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: eRegulations：NH Recreational Licenses（与缅因、马萨诸塞互认）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-licenses
+verified: 2026-12-19
+tide_station: { id: "8423745", name: Portsmouth, distance_km: 0.1 }

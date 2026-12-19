@@ -1,0 +1,61 @@
+state: ri
+region: upper-bay
+zone: narragansett-bay
+name_zh: Conimicut Point（Warwick）
+name_en: Conimicut Point Park, Warwick
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 41.7175
+  lng: -71.3577
+summary: Warwick 市 Conimicut Point Park 伸进纳拉甘西特湾的沙嘴，Providence River 在这里汇入上湾。沙嘴东南侧的浅滩是州立贝类管理区（Conimicut Point Shellfish Management Area），上岸挖硬壳蛤全年开放，也是州里 7 个 fluke 岸钓特区之一，春季条纹鲈从这里进河。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 只能在沙嘴东侧和南侧挖（属上湾 Conditional Area A，雨后关闭）；沙嘴尖上 DEM 标杆以北、以西是永久禁止区。管理区限额：居民每人每日 1 peck，非居民 ½ peck。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 同一片开放浅滩，壳长 2 英寸；限额同硬壳蛤，分开计算。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: Conimicut Park 是 fluke 岸钓特区：从岸上钓每日 6 条里可以有 2 条 17 英寸以上，其余 19 英寸；4/1–12/31。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春季（约 4–6 月）和秋季在沙嘴两侧水流处抛假饵；每日 1 条，28 至不足 31 英寸，用饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋常有小蓝鱼追饵鱼进湾；每日 5 条。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸，5/1–12/31，每日 30 条。
+best_time: 挖蛤选退潮前后两小时，夏季最舒服；先打 DEM 热线 401-222-2900 确认 Area A 当天开放（下雨后常关几天）。岸钓条纹鲈春季最好，fluke 6–9 月。
+access: Warwick 市的 Conimicut Point Park，开车到 Point Avenue 尽头进公园，走到沙滩后沿沙嘴往外。
+mpa:
+  status: none
+  note: 不在海洋保护区。注意沙嘴以北、以西（Providence River 一侧和 Old Mill Creek）是永久禁止采贝区。
+hazards:
+  - 沙嘴尖端是 Providence River 和海湾的交汇处，水流很急，不要涉水走得太远，也不要下水游泳；涨潮时沙洲会很快被淹。
+  - 雨后条件关闭：Area A 下雨后会关闭数天，关闭期间采的贝类是违法的，也可能有病菌。
+tips:
+  - 非居民要先买非居民贝类执照（14 日 $11）；居民不用执照。带 1 英寸量环，小于 1 英寸厚的硬壳蛤要埋回去。
+  - 日落后禁止挖贝。
+  - 纳拉甘西特湾内全年禁捕冬季比目鱼（winter flounder）。
+sources:
+  - title: RI DEM 2026 污染贝类区公告（GA1-1 上湾 Conditional Area A、GA1-3 禁止区）
+    url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+  - title: 250-RICR-90-00-4 Shellfish（§4.7.2 D Conimicut Point 管理区全年开放）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+  - title: 250-RICR-90-00-1（§1.13 贝类管理区边界）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-1
+  - title: RI DEM 2026 手册：Size, Season & Possession Limits（fluke 岸钓特区）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+verified: 2026-12-19
+tide_station: { id: "8452944", name: Conimicut Light, distance_km: 1.2 }

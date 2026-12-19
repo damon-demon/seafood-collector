@@ -1,0 +1,60 @@
+state: ny
+region: nyc
+zone: ny-bight
+name_zh: Rockaway 海滩与 Breezy Point
+name_en: Rockaway Beach, Fort Tilden & Breezy Point Tip (Queens)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 40.5596
+  lng: -73.8883
+summary: 皇后区 Rockaway 半岛面向大西洋的长沙滩，西端 Fort Tilden、Breezy Point Tip 属 Gateway 国家休闲区，是纽约市最好的冲浪钓（surf fishing）海岸：春秋条纹鲈、蓝鱼，夏季 fluke 和犬牙石首鱼。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 4–6 月和 10–12 月最好，Breezy Point 防波堤和 Rockaway Inlet 口夜间涨潮；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 秋季成群追饵鱼时用金属假饵；每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季在海滩沟槽里用 bucktail 或鱿鱼条；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初偶有；≥16 英寸、每日 1 条。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 秋季油鲱群靠岸时是条纹鲈、蓝鱼最活跃的信号；每日 100 条。
+  - id: atlantic-surfclam
+    activities:
+      - shore
+    no_take: true
+    note: 风暴后海滩上常冲上来大浪蛤，但 Gateway 园区（Fort Tilden、Breezy Point、Jacob Riis）禁止采贝；Fort Tilden 西界以西的 Rockaway Inlet 一侧是 DEC 不认证区。
+best_time: 春季 4–6 月、秋季 9–12 月；夏季白天海滩有救生员值守的区域不能钓鱼。
+access: 坐地铁 A 线转 S（Rockaway Park Shuttle）到 Beach 116 St，就是 Rockaway Beach 的西段；去 Fort Tilden 和 Breezy Point 坐 Q35 公交到 Rockaway Point Blvd，再往西走。开车：Fort Tilden 的 193 街钓鱼停车场、Breezy Point 222 街钓鱼停车场全天都要 Gateway Fishing Access Pass；Breezy Point Tip 的沙地停车场要越野车通行证（Off-Road Vehicle Pass），每年 3/15–9/15 车辆不能开到 Tip。
+mpa:
+  status: partial
+  note: Breezy Point Tip 是笛鸻（piping plover）等海鸟筑巢区，挂牌的筑巢区 150 英尺内禁止钓鱼，3/15–9/15 车辆禁入 Tip；Gateway 园区所有水域禁止采贝。
+hazards:
+  - 有救生员值守时，救生员区域（含红旗外 50 码）禁止钓鱼。
+  - Rockaway Inlet、Breezy Point 防波堤水流急，不要在涨潮时走到防波堤末端；离岸流强，不要下水。
+tips:
+  - 2026 年 Fishing Access Pass 和越野车通行证都已售完，2027 年的每年 3 月在 Recreation.gov 网上卖；越野车检查时要带至少 7 英尺钓竿、铲子、拖绳、千斤顶、垫板、胎压计、备胎、垃圾桶和便携厕所。
+  - Gateway Jamaica Bay Unit 电话 718-758-3675。
+sources:
+  - title: NPS Gateway 钓鱼规定、Fishing Access Pass 与越野车通行证（2026-03-31 更新）
+    url: https://www.nps.gov/gate/planyourvisit/fishing.htm
+  - title: DEC I FISH NY 纽约市钓鱼地图（Breezy Point、Fort Tilden、Rockaway、公交）
+    url: https://dec.ny.gov/media/12866
+  - title: DEC 贝类关闭区 Part 41（纽约市与 Rockaway 外海例外）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8517394", name: "Barren Island, Rockaway Inlet", distance_km: 2.1 }

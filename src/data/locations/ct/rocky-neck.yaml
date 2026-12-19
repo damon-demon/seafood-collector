@@ -1,0 +1,62 @@
+state: ct
+region: east
+zone: lis
+waters:
+  - enhanced-shore
+name_zh: Rocky Neck 州立公园 jetty（East Lyme）
+name_en: Rocky Neck State Park Jetty, East Lyme
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 41.29743
+  lng: -72.24443
+summary: East Lyme 的海滩州立公园，西边是 Four Mile River、东边是 Bride Brook 盐沼。面朝海滩右手边（西端）的石堤全年可钓 tautog、冬季比目鱼、bluefish、条纹鲈；公园指定区域可以抓蓝蟹，是康州少有的可以在州立公园里抓螃蟹的地方。也是 DEEP 加强岸钓点。
+species:
+  - id: tautog
+    activities:
+      - shore
+    note: 石堤；16 英寸，4 月、7–8 月每日 2 条，10/10–11/28 每日 3 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 早春；12 英寸、每日 2 条。
+  - id: bluefish
+    activities:
+      - shore
+  - id: striped-bass
+    activities:
+      - shore
+    note: 每日 1 条、28 至不足 31 英寸；12/1–3/31 只能放生。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 加强岸钓点，岸钓 17 英寸即可留。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 只在公园指定区域抓；5/1–11/30，硬壳蟹壳宽至少 5 英寸，抱卵母蟹必须放回；不用执照。具体位置问园方。
+best_time: 春季冬季比目鱼和条纹鲈；夏季 bluefish、fluke 和蓝蟹；秋季 tautog。
+access: 公园在 Route 156 边。公园每天 8:00 到日落开放，康州车牌停车免费，外州车牌旺季收费。jetty 全年可钓；淡季（9/15 到阵亡将士纪念日）整段海滩和 jetty 都能钓。夜钓要在当天向公园申请许可，电话 (860) 739-5471（办公时间）。
+mpa:
+  status: none
+  note: 不在海洋保护区；公园海滩不是休闲贝类区。
+hazards:
+  - 石堤湿滑；夏季游泳区禁止钓鱼。
+  - 公园有些地方没有救生员，下水注意安全。
+tips:
+  - 抓蓝蟹只能用抄网、手线、星形蟹笼这类人工收放的蟹具（不能用 Chesapeake 式蟹笼），蟹具要一直有人看着。
+  - 开车夜钓要停车许可，每天 6:30–8:00 车辆不能进日间区。
+sources:
+  - title: CT State Parks：Rocky Neck State Park（钓鱼、抓蟹、夜钓许可）
+    url: https://ctparks.com/parks/rocky-neck-state-park
+  - title: CT DEEP Shore Fishing in Coastal State Parks
+    url: https://portal.ct.gov/deep/fishing/saltwater/shore-fishing-in-coastal-state-parks
+  - title: CT DEEP Enhanced Opportunity Shore Fishing Program
+    url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+  - title: CT DEEP Coastal Access Guide：Rocky Neck State Park
+    url: https://portal.ct.gov/-/media/deep/gis/coastalaccessmaps/coastalaccesssite444.pdf?rev=7087ca584699461fa0b4827b89b41e05&hash=AFCB450BA2D43ECA78E3EF4A23858081
+  - title: CT DEEP 蓝蟹规定
+    url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+verified: 2026-12-19
+tide_station: { id: "8461925", name: "Niantic, Niantic River", distance_km: 5.7 }

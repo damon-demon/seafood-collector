@@ -1,0 +1,63 @@
+state: ct
+region: east
+zone: lis
+waters:
+  - enhanced-shore
+name_zh: Fort Trumbull 州立公园钓鱼栈桥（New London）
+name_en: Fort Trumbull State Park Fishing Pier, New London
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 41.34410
+  lng: -72.09080
+summary: 泰晤士河（Thames River）入海口西岸的专用钓鱼栈桥（Pier 4），加上 500 多英尺的岸线。行人 24 小时可进，夜里有灯和插竿架，是康州东部最方便的夜钓点之一：bluefish、条纹鲈、fluke、scup、tautog、冬季比目鱼、weakfish 都有；是 DEEP 加强岸钓点。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 夜钓涨落潮时；每日 1 条、28 至不足 31 英寸，12/1–3/31 只能放生。
+  - id: bluefish
+    activities:
+      - shore
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 加强岸钓点，岸钓 17 英寸即可留（5/4–10/15，每日 3 条）。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸，每日 30 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 桥墩和岸边乱石；16 英寸。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 早春；12 英寸、每日 2 条。
+  - id: weakfish
+    activities:
+      - shore
+best_time: 4–5 月冬季比目鱼和条纹鲈；夏季 scup、fluke、夜里 bluefish；秋季条纹鲈、bluefish 和 tautog。
+access: 公园 8:00 到日落开放，园区免费进，康州车牌停车免费；行人可以 24 小时从 Riverfront Walk 走到 Pier 4 钓鱼，但必须带着钓具和执照、正在钓鱼。栈桥上贴有规定。栈桥、炮台和游客中心不准带宠物。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 河口水流急，又是渡轮和船只主航道，抛竿注意来往船只。
+  - 夜钓带头灯，栈桥湿了会滑。
+tips:
+  - 用天然饵钓条纹鲈必须用 inline circle hook，不能用鱼叉、鱼钩挠（gaff）取鱼。
+  - 公园里有季节性厕所；炮台和游客中心只在阵亡将士纪念日到劳动节开放。
+sources:
+  - title: CT State Parks：Fort Trumbull State Park
+    url: https://ctparks.com/parks/fort-trumbull-state-park
+  - title: CT DEEP Shore Fishing in Coastal State Parks
+    url: https://portal.ct.gov/deep/fishing/saltwater/shore-fishing-in-coastal-state-parks
+  - title: CT DEEP Enhanced Opportunity Shore Fishing Program
+    url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+  - title: CT DEEP Coastal Access Guide：Fort Trumbull State Park
+    url: https://portal.ct.gov/-/media/deep/gis/coastalaccessmaps/coastalaccesssite700.pdf?rev=2bffa7cc98e541d681682dbdbd6c8c71&hash=800C026B6B529D2B15EF3840A2F6490A
+verified: 2026-12-19
+tide_station: { id: "8461490", name: "NEW LONDON, State Pier", distance_km: 3.1 }

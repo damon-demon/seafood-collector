@@ -1,0 +1,35 @@
+# 缅因临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+# 贝毒、污染和降雨引起的贝类区临时关闭以 DMR 法律公告发布、变化很快：
+# 2026-12-19 查询 DMR 贝类关闭地图服务（gis.maine.gov DMR_Public_Health_Current_Shellfish_Closures），
+# 紧急关闭（图层 0）和各物种贝毒关闭（图层 9–12）都是 0 处，所以这里不收录具体海域关闭。
+# maine.gov 对本站工具返回 403，DMR 网页内容来自 Internet Archive 存档。
+state: me
+rules:
+  - id: area-1000-scallop-adductor-only
+    title: 全州野生扇贝只能保留闭壳肌（贝毒公告 Area 1000）
+    species: [sea-scallop]
+    effect: restricted
+    from: 2025-10-24
+    area: 缅因全州沿海和外海（New Hampshire 州界到加拿大边界，含 200 海里专属经济区），几处养殖租区除外
+    note: 因天然贝毒（PSP/ASP），不能采、持有整只扇贝或扇贝内脏（含带卵扇贝），只能保留和带上岸闭壳肌和壳。公告写明"直到废止或替换"；2026-06 的 DMR 关闭页仍列出该公告，本站无法确认 12 月以后的版本，出发前查 DMR 关闭页。
+    sources:
+      - title: DMR 公告 Area 1000 Scallops（2025-10-24）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/closures/1000.pdf
+      - title: DMR 贝类关闭（Shellfish Closures）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+    verified: 2026-12-19
+  - id: bluefin-gom-trophy-closed-2026
+    title: 缅因湾蓝鳍金枪鱼 trophy 大鱼（73 英寸以上）2026 年关闭
+    species: [atlantic-bluefin-tuna]
+    effect: restricted
+    from: 2026-08-04
+    to: 2026-12-31
+    activities: [boat]
+    area: 缅因湾区（Gulf of Maine area）所有持 HMS Angling 和 HMS Charter/Headboat 许可、休闲钓鱼的船
+    note: NOAA 关闭了 2026 年缅因湾区曲叉长 73 英寸（185 cm）以上的 trophy 蓝鳍金枪鱼休闲留鱼；27 至不足 73 英寸的鱼仍按日限额开放。2027 年的限额以 NOAA 新公告为准。
+    sources:
+      - title: Federal Register 2026-15878：Closure of the Angling Category Gulf of Maine Area Trophy Fishery for 2026
+        url: https://www.federalregister.gov/documents/2026/08/05/2026-15878/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-angling-category
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+    verified: 2026-12-19

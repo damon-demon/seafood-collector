@@ -1,0 +1,179 @@
+name_zh: 黑鲷
+name_en: Tautog (Blackfish)
+scientific: Tautoga onitis
+aliases: [ tautog, tog, blackfish, white chin（大公鱼） ]
+category: fish
+fish_group: nearshore
+edibility: 5
+edibility_note: 肉白、紧实、清甜，整条清蒸、做鱼汤（chowder）、炸鱼块都是一流。中文常叫它"黑鲷"，但它其实是隆头鱼科（wrasse），和亚洲的黑鲷（黑鯛 Acanthopagrus）不是同一类鱼。
+activities: [ shore, boat, dive ]
+summary: 美国东北部礁石、防波堤、沉船上的"石头鱼"，嘴厚牙硬、专吃螃蟹贻贝，咬口刁、拉力猛、一钻洞就挂底，钓到不易但非常好吃；生长极慢，各州限额都很紧。
+identification: |
+  身体粗壮、略长，头部轮廓圆钝拱起，嘴唇厚，嘴里前面是粗大的锥形门牙，喉部还有一组臼齿般的咽齿，用来咬碎贻贝、螃蟹和藤壶。
+  体色深灰、深褐到近黑，带不规则的斑驳块斑和隐约的竖纹；大公鱼颜色更深，下巴和嘴唇周围发白（所以叫 white chin）。背鳍长、连续，前部硬棘、后部软条；尾鳍后缘平截或略圆。体表滑腻、鳞片小而紧。
+  常见 2–6 磅、14–20 英寸，大的超过 10 磅；寿命可超过 30 年，长得很慢。
+lookalikes:
+  - name: 小隆头鱼（Cunner / Bergall）
+    scientific: Tautogolabrus adspersus
+    note: 同科的小型隆头鱼，和黑鲷长在同样的礁石、码头桩边，常把饵偷光；个头一般不到 1 英尺，嘴尖、嘴唇不厚，颜色偏棕红到橄榄绿，头部不像黑鲷那样圆钝。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/3584/medium.jpg
+      credit: (c) derekkeats, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/3584
+  - name: 黑鲈（Black Sea Bass）
+    species: black-sea-bass
+    note: 同样黑色、同样在礁石沉船上，但嘴大、鳃盖后有尖棘、尾鳍上叶常有长丝；黑鲷嘴小唇厚、门牙粗大。
+habitat: |
+  大西洋西北部沿岸，从加拿大新斯科舍到佐治亚，以马萨诸塞科德角到切萨皮克湾之间最多。终生贴着有结构的硬底生活：礁石、乱石防波堤、码头桩、桥墩、沉船、贻贝床和人工鱼礁，水深从潮下带浅水到几十米；白天活动、夜里躲进石缝休息。
+  移动范围小，季节性在近岸和稍深处之间进出：春季水温回升时游进浅水海湾、港口产卵，晚秋水冷后退到稍深的礁区越冬。
+distribution:
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: |
+    底钓：在礁石、乱石、沉船上方下锚，正对着结构垂直放饵；饵用整只或半只绿蟹（green crab）、亚洲岸蟹（Asian shore crab）、招潮蟹、贻贝或蛤肉。近年常用"tog jig"（带一只蟹的短柄铅头钩）贴着石头轻点。
+    岸钓：从乱石防波堤、码头、桥墩往石缝下放饵。
+    潜水：鱼枪打礁石、沉船洞口的大鱼（各州是否允许、尺寸以本州为准）。
+  gear: 中重型、竿尖灵敏的短竿（6.5–7 英尺），30–50 磅编织线加粗前导，短而结实的钩（#2–4/0）；单钩单铅的简单钓组，铅坠用便宜的（挂底会丢很多）。
+  best_time: 春季（水温约 50°F/10°C 上下、产卵前后，新英格兰大约 4–5 月）和秋季（9–11 月，水温下降时进食最凶）最好；盛夏大鱼多在稍深处。平潮前后最好钓。各州为保护资源常分季节、分限额，先查本州规定。
+  tips: 咬口是两下：先"嗒嗒"轻啄（在咬碎蟹壳），第二下沉重拉下时才用力扬竿，并立刻把鱼拔离石头，不然它马上钻洞挂底。备足钩子和铅坠。
+eating:
+  taste: 肉白、紧实、清甜，有点像石斑，做汤不散。
+  prep: 皮厚、黏液多，一般去皮切片；整条清蒸要仔细刮鳞去黏液。鱼头和鱼骨熬汤很鲜。
+  recipes: [ 清蒸黑鲷, 黑鲷鱼头豆腐汤, 新英格兰鱼汤（fish chowder）, 椒盐炸鱼块 ]
+safety:
+  level: low
+  notes:
+    - 牙齿和咽齿非常有力，不要把手指伸进嘴里；背鳍硬棘会扎手。
+    - 乱石防波堤上钓鱼要穿防滑鞋，留意涌浪和退路。
+regulations:
+  ma:
+    status: restricted
+    status_note: 4/1–12/31 开放，限额分四段；1–3 月不能持有。每天只能留 1 条超过 21 英寸的"奖杯鱼"。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 至少 16 英寸（41 cm）；21 英寸（53 cm）以上每人每天最多 1 条。
+    bag_limit: 4/1–5/31 每人每日 3 条；6/1–7/31 1 条；8/1–10/14 3 条；10/15–12/31 5 条。私人船每船最多 10 条（按人数和每船上限中更严的算）。
+    seasons:
+      - open:
+          - from: 04-01
+            to: 12-31
+        note: 4/1–5/31 每日 3 条，6/1–7/31 1 条，8/1–10/14 3 条，10/15–12/31 5 条。
+      - waters:
+          - new-bedford-harbor
+        open: []
+        note: New Bedford 港 PCB 禁采区禁取黑鲷（105 CMR 260.005 点名）。
+    other:
+      - 联邦水域没有黑鲷休闲限额（NOAA GARFO）。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 一年分三段开放：4/1–5/31 和 8/1–10/14 每人每日 3 条，10/15–12/31 每日 5 条；6/1–7/31（产卵期）和 1/1–3/31 关闭。私人船每船每日最多 10 条。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照，用鱼枪打也要）；持证 party/charter 船的付费乘客免执照。
+    min_size: 16 英寸（约 41 cm）全长；每人的渔获里最多只能有 1 条超过 21 英寸（约 53 cm）。
+    bag_limit: 4/1–5/31 每人每日 3 条；8/1–10/14 每日 3 条；10/15–12/31 每日 5 条。私人船、租船每船每日最多 10 条（持证 party/charter 船不受船限）。
+    seasons:
+      - open:
+          - from: 04-01
+            to: 05-31
+          - from: 08-01
+            to: 12-31
+        note: 6/1–7/31 和 1/1–3/31 关闭。8/1–10/14 每日 3 条，10/15 起每日 5 条。
+    methods: 钓竿、手线或鱼枪（spearfishing）。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（§3.10 Tautog）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 一年分三段开放，秋季（10/10–11/28）每日 3 条，春夏两段每日 2 条。
+    license: 16 岁及以上要 Marine Waters Fishing License（用鱼枪打也要）；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 16 英寸（约 41 cm）全长。
+    bag_limit: 4/1–4/30 和 7/1–8/31 每人每日 2 条；10/10–11/28 每日 3 条。
+    seasons:
+      - open:
+          - from: 04-01
+            to: 04-30
+          - from: 07-01
+            to: 08-31
+          - from: 10-10
+            to: 11-28
+        note: 5–6 月（产卵期）、9/1–10/9 和 11/29–3/31 关闭。
+    methods: 钓或鱼枪（spearfishing）。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Saltwater License FAQ（鱼枪需要执照）
+        url: https://portal.ct.gov/deep/fishing/saltwater/saltwater-license-frequently-asked-questions
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 截至 2026-12-19：长岛海峡区秋季已于 12/9 结束；NY Bight 区开到 12/22（每日 4 条）。两区都在 2027-04-01 重开。
+    license: 16 岁及以上要 DEC 免费登记（出租船乘客免）。
+    min_size: 16 英寸（约 41 cm）全长。
+    bag_limit: 长岛海峡区：4 月每日 2 条，10/11–12/9 每日 3 条。NY Bight 区：4 月每日 2 条，10/15–12/22 每日 4 条。
+    seasons:
+      - zones:
+          - long-island-sound
+        open:
+          - from: 04-01
+            to: 04-30
+          - from: 10-11
+            to: 12-09
+        note: 4 月每日 2 条，秋季每日 3 条。
+      - zones:
+          - ny-bight
+        open:
+          - from: 04-01
+            to: 04-30
+          - from: 10-15
+            to: 12-22
+        note: 4 月每日 2 条，秋季每日 4 条。NY Bight 区指长岛海峡区以外的所有海水（纽约港、Jamaica 湾、长岛南岸、Peconic 湾、Montauk 等）。
+    methods: 钩钓，常用绿蟹、白蟹（Asian shore crab 只能在抓到的地方弄死后当饵）。
+    other:
+      - 长岛海峡区：Throgs Neck 大桥以东、Orient Point–Watch Hill（罗得岛）连线以西的海水。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 截至 2026-12-19 开放（11/16–12/31 每日 5 条），2027 年 1/1–2/28 每日 4 条，3 月关闭。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 15 英寸（约 38 cm）全长。
+    bag_limit: 1/1–2/28 每日 4 条；4/1–4/30 每日 4 条；8/1–11/15 每日 1 条；11/16–12/31 每日 5 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 02-28
+          - from: 04-01
+            to: 04-30
+          - from: 08-01
+            to: 12-31
+        note: 3 月和 5–7 月关闭；8/1–11/15 只能留 1 条。
+    methods: 钩钓或鱼枪，常用绿蟹、白蟹当饵。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/180768523/medium.jpg
+  credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/180768523

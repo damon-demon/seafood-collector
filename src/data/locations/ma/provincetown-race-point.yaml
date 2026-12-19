@@ -1,0 +1,42 @@
+state: ma
+region: cape-cod
+zone: gulf-of-maine
+name_zh: Race Point Beach（Provincetown，科德角国家海滨）
+name_en: Race Point Beach, Provincetown (Cape Cod National Seashore)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 42.06631
+  lng: -70.24471
+summary: 科德角最北端、面向大西洋的长沙滩，属科德角国家海滨（NPS）。岬角外潮流交汇，饵鱼多，春秋冲浪钓条纹鲈和蓝鱼，岸上常能看到鲸鱼和海豹。钓鱼按 MA 州规定，另有国家海滨的几条规定。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 5–10 月，春季和秋季迁徙时最好，清晨、黄昏、夜里和涨落潮时。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初成群追饵鱼。每日 5 条，不限尺寸。
+best_time: 条纹鲈 5–6 月、9–10 月；蓝鱼 8–10 月。6/15 到劳动节，有救生员的游泳海滩 8:00–18:00 不准钓鱼，只能早晚钓。
+access: 从 Provincetown 走 Race Point Road 到海滨停车场（旺季可能要交国家海滨入园费，以 NPS 为准）。停车场午夜关闭，午夜到 6:00 想停车夜钓要到游客中心申请夜钓停车许可。
+mpa:
+  status: none
+  note: 不在海洋保护区。属科德角国家海滨（NPS），钓鱼按州规定，NPS 另规定：6/15–劳动节 8:00–18:00 不准在指定游泳海滩钓鱼；不准把鱼内脏丢在沙滩上；挖贝要镇许可。
+hazards:
+  - 岬角外潮流和离岸流很强，不要涉水到深处抛竿。
+  - 海滩上常有灰海豹，附近有大白鲨出没的报告，不要在海豹多的地方下水。
+  - 沙滩很长、没有遮蔽，带足水和防晒。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）。
+  - 钓到不合尺寸或不想留的鱼要立即小心放回（NPS 也有同样规定）。
+sources:
+  - title: NPS Cape Cod National Seashore：Fishing（国家海滨钓鱼规定）
+    url: https://www.nps.gov/caco/planyourvisit/fishing.htm
+  - title: eRegulations：MA Commonly Caught Species（条纹鲈、蓝鱼地点与季节）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/commonly-caught-species
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8446121", name: Provincetown, distance_km: 5.5 }

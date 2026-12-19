@@ -21,6 +21,8 @@ habitat: 礁石底、碎石底和海藻（kelp）床，从潮间带低位一直�
 distribution:
   wa: [ strait-islands, north-sound, south-sound ]
   ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ rye, portsmouth ]
 how_to:
   methods: 潜水（自由潜或水肺）在礁石和海藻床里用手或海胆耙捡起、放进网袋；极低负潮时在潮间带最低处的石头底下偶尔能捡到。
   gear: 厚手套（防刺）、网袋、潜水刀或海胆耙；潜水需厚湿衣或干衣、配重、潜水旗。处理用厨房剪刀、小勺、冰盐水。
@@ -104,6 +106,41 @@ regulations:
         url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
       - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
         url: https://www.akleg.gov/basis/aac.asp#5.64.022
+    verified: 2026-12-19
+  me:
+    status: closed
+    status_note: 缅因休闲不能采海胆：徒手采海胆要有商业的徒手采海胆执照（Handfishing Sea Urchin License），只发给居民、限额入场，本站没有找到个人自用的例外。潮池里看到可以看，不要带走。
+    license: 只有商业执照（徒手采、拖网、潜水看护 tender 等），只发给缅因居民；没有休闲执照。
+    seasons:
+      - open: []
+        note: 休闲全年不开放。商业采捕每年 5/1–8/31 全州关闭，其余时间按 1 区、2 区的开放日（与扇贝相同的分区线）。
+    other:
+      - 商业有最小壳径（按区由规则规定），本站不展开。
+    sources:
+      - title: 12 MRSA §6748 徒手采海胆执照（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6748.html
+      - title: 12 MRSA §6749-N 海胆管理分区
+        url: https://legislature.maine.gov/statutes/12/title12sec6749-N.html
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 只在 10/1–3/15 开放（徒手或笼），3/16–9/30 禁采也禁止持有。
+    license: 自用不用执照。
+    min_size: 壳的最大直径（不含刺）2 英寸（约 5 cm）；不够大的要立即放回海里。
+    bag_limit: 自用没有限额。
+    seasons:
+      - open:
+          - from: 10-01
+            to: 03-15
+        note: 徒手（潜水）或用笼 10/1–3/15；3/16–9/30 禁采、禁止持有。
+    methods: 徒手（潜水）或笼；拖橇（sled）只限商业执照，而且 Portsmouth Memorial Bridge 以内、Little Harbor、Rye Harbor 和 Hampton Harbor 大桥以内都不能用。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，无脊椎动物第 30 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Northern Shrimp, Other Invertebrates & Marine Plants
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/northern-shrimp-other-invertebrates-marine-plants
+      - title: N.H. Admin. Code Fis 603.17 Sea Urchins（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-603.17
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/60003/medium.jpg

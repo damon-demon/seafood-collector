@@ -1,0 +1,48 @@
+state: nj
+region: north
+zone: atlantic-coast
+name_zh: Shark River Inlet 防波堤（Belmar–Avon）
+name_en: Shark River Inlet Jetties (Belmar / Avon-by-the-Sea)
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 40.1871
+  lng: -74.0082
+summary: Shark River 入海口两侧的石头防波堤，北边 Avon-by-the-Sea、南边 Belmar。秋冬岸钓条纹鲈、黑鱼，夏季 fluke、蓝鱼，是北部海岸最方便的防波堤钓点之一。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 10–12 月最好，夜间涨潮；大西洋 0–3 海里全年开放，只留 28–31 英寸、每日 1 条，用饵要用圆钩。
+  - id: tautog
+    activities:
+      - shore
+    note: 石缝用绿蟹；≥15 英寸，11/16–12/31 每日 5 条，1/1–2/28 每日 4 条，3 月关闭。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 防波堤边偶有；≥12.5 英寸。
+best_time: 10–12 月条纹鲈和黑鱼最好；夏季 fluke。
+access: 开车到 Belmar 或 Avon-by-the-Sea 沿海的 Ocean Ave，入海口在两镇交界；NJ Transit North Jersey Coast Line 的 Belmar 站步行约 15 分钟。夏季这一带海滩一般要镇海滩证（beach badge），防波堤和停车的具体规定本站未能核实，以现场标示为准。
+mpa:
+  status: none
+  note: 不在海洋保护区内。防波堤上的贻贝要有州贝类执照、并在分类图上确认是 Approved 水域才能采。
+hazards:
+  - 防波堤石头长满海藻，非常滑，穿带钉防滑鞋；浪大时不要上防波堤。
+  - 入海口船多、水流急，抛竿注意来往船只。
+sources:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ 鱼类规定（钓法与登记）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+verified: 2026-12-19
+tide_station: { id: "8532337", name: "Belmar, Atlantic Ocean", distance_km: 0.2 }

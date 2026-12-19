@@ -1,0 +1,22 @@
+# 罗得岛临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+# 截至 2026-12-19：
+# - 雨后条件关闭（上湾 Area A、Greenwich Bay、Mount Hope Bay/Kickemuit、Point Judith Pond 北部、Providence River 下游）每天变化，
+#   由 DEM 热线 401-222-2900 公布，不收录；州页 alerts 已提醒。
+# - 配额鱼种的季中调整目前没有生效中的；2026 年的新规（黑鲈 16 英寸、蓝鱼 5 条）已写进物种法规。
+# - 下面只收录 Block Island 镇对软壳蛤的"关闭直到另行通知"。
+state: ri
+rules:
+  - id: block-island-softshell-closed
+    title: Block Island Great Salt Pond 软壳蛤关闭
+    species: [ softshell-clam ]
+    effect: closed
+    from: 2026-01-01
+    locations: [ ri/block-island-great-salt-pond ]
+    area: Block Island（New Shoreham 镇）Great Salt Pond
+    note: New Shoreham 镇 2026 年贝类指南写明软壳蛤"关闭直到另行通知，采集违法"（SOFT SHELL CLOSED UNTIL FURTHER NOTICE, UNLAWFUL TO TAKE）。镇里没有公布起始日期，这里的开始日期只是按 2026 年指南填的；重新开放以镇港务办公室（401-466-3204）公告为准。罗得岛其他水域的软壳蛤不受影响。
+    sources:
+      - title: Town of New Shoreham：2026 Shellfish Guide
+        url: https://www.newshorehamri.gov/DocumentCenter/View/2431
+      - title: Town of New Shoreham：Shellfishing
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19

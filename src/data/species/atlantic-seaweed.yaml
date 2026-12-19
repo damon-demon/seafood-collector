@@ -1,0 +1,89 @@
+name_zh: 大西洋可食海藻
+name_en: Atlantic Edible Seaweeds
+scientific: Palmaria palmata, Saccharina latissima, Alaria esculenta, Ulva spp., Chondrus crispus, Porphyra / Pyropia spp., Ascophyllum nodosum
+aliases: [ 掌状红皮藻, dulse, 糖海带, sugar kelp, 翅藻, winged kelp, Atlantic wakame, 石莼, 海白菜, sea lettuce, 角叉菜, 爱尔兰苔, Irish moss, 紫菜, laver, nori, 泡叶藻, rockweed, sea vegetables ]
+category: seaweed
+edibility: 4
+edibility_note: 红皮藻（dulse）咸鲜带烟熏味，可直接嚼；糖海带鲜甜；翅藻口感像裙带菜；爱尔兰苔煮出胶质做甜品。新鲜采的比买的干货香得多。
+activities: [ tidepool ]
+summary: 新英格兰北部和加拿大海洋省份的岩岸是北美最好的海藻产地，缅因是全美海藻采收中心。退潮时在潮间带到低潮线就能采到红皮藻、海带、翅藻、石莼、爱尔兰苔和紫菜；只剪叶片、留住根，各州对数量和地点有规定。
+identification: |
+  这里把几种常见可食海藻放在一起：
+  · 掌状红皮藻（dulse，Palmaria palmata）：深紫红色、皮革质的扁平叶片，从基部像手掌一样分叉，长 20–50 cm；长在低潮带岩石和海带柄上。
+  · 糖海带（sugar kelp，Saccharina latissima）：金褐色的长带状单片叶，中间有一条起伏的皱褶带、边缘波浪，长可达 3 米；用分枝的固着器抓在低潮线以下的石头上。
+  · 翅藻（winged kelp，Alaria esculenta）：褐色长叶片正中有一条明显的中肋，柄上方有几片小的孢子叶；多在浪大的暴露岩岸低潮带。
+  · 石莼（sea lettuce，Ulva）：鲜绿色、像玻璃纸一样薄的片状（或管状、肠状），潮间带到处都有，营养污染的地方会大量繁殖。
+  · 角叉菜/爱尔兰苔（Irish moss，Chondrus crispus）：暗紫红到墨绿，扇形、多次二叉分枝的小丛（5–15 cm），水下有蓝紫色光泽；低潮带岩石上成片，卡拉胶的原料。
+  · 紫菜（laver/nori，Porphyra、Pyropia）：紫褐到橄榄色、薄而有光泽、像湿塑料膜，春季在高潮带岩石上最多。
+  · 泡叶藻（rockweed，Ascophyllum nodosum）和墨角藻（Fucus）：覆盖潮间带岩石的大片橄榄褐色海藻，有气囊；可食但硬，主要用作肥料、饲料。
+lookalikes:
+  - name: 太平洋可食海藻
+    species: edible-seaweed
+    note: 美国西海岸的同类海藻（红皮藻、紫菜、昆布等），同属不同种居多；在大西洋沿岸采到的按本条处理。
+  - name: 酸藻（Acid Kelp）
+    scientific: Desmarestia aculeata
+    note: 褐色、羽状多次分枝的细枝（D. viridis 更细软），细胞里含硫酸，不能吃，会刺激口腔和肠胃；采回来和别的海藻放一起还会让整桶变质发白。看到细枝羽状的褐藻不要采。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/8671728/medium.jpeg
+      credit: (c) Matt Goff, some rights reserved (CC BY-NC-SA), uploaded by Matt Goff
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/8671728
+habitat: 北大西洋岩岸潮间带到浅潮下带。缅因、新罕布什尔、马萨诸塞北岸和加拿大海洋省份种类和数量最多，长岛海峡以南较少。红皮藻、翅藻、糖海带在低潮带和潮下带冷水里；石莼、紫菜在中高潮带；泡叶藻、墨角藻覆盖大部分潮间带岩石。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ rye, portsmouth ]
+how_to:
+  methods: 大退潮时到低潮线附近，用剪刀或小刀在叶片上方剪取，留下固着器（根）和柄的下半部分让它再长；只采附着生长、颜色鲜亮的健康藻体，不拾岸上发白腐烂的。分散采，别把一块石头剪光。
+  gear: 剪刀或小刀、网袋或篮子、防滑潮靴、手套、潮汐表；回家晾晒用的晾网。
+  best_time: 春季到初夏（大约 4–6 月）叶片最嫩、附生的小生物最少；夏末以后叶片老化、长满附生物。红皮藻和翅藻要大退潮才露出来。
+  tips: 远离排污口、港口、码头和农田排水口。私人岸段先征得地主同意；国家公园、保护区内一般禁止采集。采回后用海水冲洗，尽快摊开晾干，干透后密封保存。
+eating:
+  taste: 红皮藻咸鲜、有坚果和烟熏味；糖海带带天然甜味（甘露醇）和浓郁鲜味；翅藻爽脆；石莼清新微咸；爱尔兰苔本身无味、煮后成胶。
+  prep: 冲洗泥沙、挑掉小螺小虾。红皮藻晒干后直接当零食，或用油煎成"培根"；海带、翅藻焯水后凉拌，或晒干熬汤；石莼生拌或做汤；爱尔兰苔和牛奶一起煮、过滤后冷却凝固成奶冻（blancmange）。
+  recipes: [ 煎红皮藻（dulse 培根）, 海带豆腐味噌汤, 凉拌翅藻, 爱尔兰苔奶冻, 海苔饭团 ]
+safety:
+  level: caution
+  notes:
+    - 碘含量高，尤其是海带类（糖海带、翅藻），少量食用；甲状腺病人、孕妇、幼儿注意控制量。
+    - 海藻会吸收水里的重金属和污染物，只在水质干净的岩岸采，不在州卫生部门的污染关闭区、港口和排污口附近采。
+    - 不要吃酸藻（Desmarestia）。认不准的海藻不要吃。
+    - 石莼大量堆积腐烂时会释放硫化氢，不要在腐烂海藻堆里翻找。
+regulations:
+  me:
+    status: open
+    status_note: 全年可采。每人每日 50 磅以内自用、或拾取自然脱落的死海藻，不需要许可。
+    license: 自用每日 50 磅（约 23 kg）以内不需要许可；超过 50 磅或要卖的，要办海藻许可（Resident / Nonresident Seaweed Permit）。
+    bag_limit: 自用每人每日 50 磅（约 23 kg）。
+    methods: 用剪刀或刀剪取叶片，留下固着器和柄的下部。
+    other:
+      - Cobscook 湾有岩藻（rockweed）管理区，商业采收分区、部分区域关闭，按 DMR Chapter 29。
+      - 阿卡迪亚国家公园和其他保护区内禁止采集；缅因潮间带很多属于岸上地主，在私人岸段采前先取得同意。
+      - 海藻不受贝类关闭管辖，但污染关闭区、港口和排污口附近的不要采来吃。
+    sources:
+      - title: 12 MRSA §6803 海藻许可（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6803.html
+      - title: DMR Maine Rockweed（海藻法规与 Cobscook 湾管理区）
+        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/rockweed
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: 只限 NH 居民或夏季居民（summer residents），不用执照，每人每日 3 bushel。
+    license: 不用执照，但只限 NH 居民或夏季居民。
+    bag_limit: 每人每日 3 bushel。
+    methods: 只能在高潮线以下、白天采；割的时候不能把固着器（holdfast）拔下或弄伤。
+    other:
+      - 在盐沼或滩涂上采 flats-weed 或海藻要先取得土地所有人同意。
+      - 不能把海藻堆在高潮线以下等着运走。
+      - NH 产的海藻、岩藻（rockweed）、sea moss 不能卖到州外。
+      - 州立公园（如 Odiorne Point）内采集可能另有公园规定，采之前先问公园。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，无脊椎动物与海藻第 30 页、禁止出售第 5 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Northern Shrimp, Other Invertebrates & Marine Plants
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/northern-shrimp-other-invertebrates-marine-plants
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/29254115/medium.jpeg
+  credit: (c) ðejay (Orkney), some rights reserved (CC BY-NC), uploaded by ðejay (Orkney)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/29254115

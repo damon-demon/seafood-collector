@@ -1,0 +1,53 @@
+state: ma
+region: cape-cod
+zone: gulf-of-maine
+name_zh: Cape Cod Canal（科德角运河两岸与东口防波堤）
+name_en: Cape Cod Canal (Herring Run, East End jetties & Scusset Beach)
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 41.77175
+  lng: -70.56293
+summary: 全州最有名的岸钓条纹鲈地点。运河约 7 英里长，连着科德角湾和 Buzzards Bay，潮水每天几次来回急冲，饵鱼和条纹鲈随潮流进出；两岸都有铺好的维护道路，可以步行或骑车沿岸找鱼。东口（Sandwich 一侧）有两条防波堤，北岸 Scusset Beach 州立公园有钓鱼码头。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 5–10 月，春季 5–6 月和秋季最多；清晨、黄昏、潮流转向前后最好，常用重铅头 jig 和水面拖饵。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩，不准用 gaff 拉鱼。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初随饵鱼进运河。每日 5 条，不限尺寸。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+    note: 春季和夏季用串钩。每人 25 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 运河护岸石块间，用绿蟹作饵。至少 16 英寸，季节性限额（1–3 月关闭）。
+best_time: 条纹鲈 5 月中到 10 月；看运河潮流表（东流、西流转换前后鱼最活跃）。夏季白天人多，清晨最好。
+access: 两岸都有免费停车场和维护道路，例如北岸 Bournedale 的 Herring Run 停车场（Rt 6 旁）、东口 Sandwich 的 Canal Basin 和 Scusset Beach 州立公园（收停车费）。运河归美国陆军工程兵团（USACE）管理，沿岸有使用规定告示。
+mpa:
+  status: none
+  note: 不在保护区。运河由 USACE 管理，钓鱼按 MA 州规定；USACE 的运河休闲规定本站未能核实（官网拒绝本站访问），以现场告示为准。
+hazards:
+  - 运河潮流非常急，护岸石块湿滑、长满海藻，落水很难自救；不要下水捡钓组，穿防滑鞋，最好穿救生衣。
+  - 维护道路上有自行车，钓鱼和放渔具别占路。
+  - 运河是航道，大船经过时会掀起大浪。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）。
+  - DMF 的分区定义没有单独写运河，本站按缅因湾区标注（东口通科德角湾）；西口外的 Buzzards Bay 属南新英格兰区，美首鲽、鳕鱼规定不同，在西口一带按更严的南新英格兰区规定比较稳妥。龙虾法规明确运河属缅因湾龙虾区，运河内不准放带浮标的笼。
+  - 运河里挂底很多，多带铅头钩。
+sources:
+  - title: eRegulations：MA Where to Fish in Cape Cod（DMF 公共钓点表：Canal-East End 2 条防波堤、Scusset Beach 钓鱼码头）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-cape-cod
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+  - title: eRegulations：MA Recreational Lobster & Crabbing（运河属缅因湾龙虾区、禁放浮标笼）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+  - title: eRegulations：MA Commonly Caught Species（季节与地点）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/commonly-caught-species
+verified: 2026-12-19
+tide_station: { id: "8447191", name: "Cape Cod Canal, Bournedale", distance_km: 0.2 }

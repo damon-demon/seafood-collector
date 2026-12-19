@@ -142,5 +142,213 @@
     "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=7",
     "start": "Emergency Orders and Press Releases",
     "end": "Facebook"
+  },
+  {
+    "id": "me-dmr-emergency-closures",
+    "state": "me",
+    "name": "缅因 DMR 贝类紧急关闭（降雨/污染紧急关闭图层，地图服务 JSON）",
+    "url": "https://gis.maine.gov/mapservices/rest/services/dmr/DMR_Public_Health_Current_Shellfish_Closures/MapServer/0/query?where=1%3D1&outFields=*&returnGeometry=false&f=pjson",
+    "start": "\"features\": [",
+    "end": "]"
+  },
+  {
+    "id": "me-dmr-biotoxin-clams",
+    "state": "me",
+    "name": "缅因 DMR 贝毒关闭：软壳蛤与硬壳蛤（地图服务 JSON）",
+    "url": "https://gis.maine.gov/mapservices/rest/services/dmr/DMR_Public_Health_Current_Shellfish_Closures/MapServer/9/query?where=1%3D1&outFields=*&returnGeometry=false&f=pjson",
+    "start": "\"features\": [",
+    "end": "]"
+  },
+  {
+    "id": "me-dmr-biotoxin-mussels",
+    "state": "me",
+    "name": "缅因 DMR 贝毒关闭：贻贝、欧洲牡蛎、竹蛏、浪蛤、肉食螺（地图服务 JSON）",
+    "url": "https://gis.maine.gov/mapservices/rest/services/dmr/DMR_Public_Health_Current_Shellfish_Closures/MapServer/10/query?where=1%3D1&outFields=*&returnGeometry=false&f=pjson",
+    "start": "\"features\": [",
+    "end": "]"
+  },
+  {
+    "id": "me-dmr-biotoxin-all",
+    "state": "me",
+    "name": "缅因 DMR 贝毒关闭：全部贝类（地图服务 JSON）",
+    "url": "https://gis.maine.gov/mapservices/rest/services/dmr/DMR_Public_Health_Current_Shellfish_Closures/MapServer/11/query?where=1%3D1&outFields=*&returnGeometry=false&f=pjson",
+    "start": "\"features\": [",
+    "end": "]"
+  },
+  {
+    "id": "nh-ereg-saltwater",
+    "state": "nh",
+    "name": "NH 海水钓鱼法规首页（eRegulations：年度新规、免费钓鱼日）",
+    "url": "https://www.eregulations.com/newhampshire/fishing/saltwater",
+    "start": "eRegulations partners directly with the New Hampshire Fish and Game Department",
+    "end": "Stephanie L. Simek"
+  },
+  {
+    "id": "nh-ereg-finfish",
+    "state": "nh",
+    "name": "NH 休闲与商业鱼类规定（eRegulations：各鱼种季节、尺寸、限额与年度变化）",
+    "url": "https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "nh-ereg-shellfish",
+    "state": "nh",
+    "name": "NH 贝类规定（eRegulations：软壳蛤、牡蛎、贻贝等季节与限额）",
+    "url": "https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "nh-ereg-shellfish-areas",
+    "state": "nh",
+    "name": "NH 贝类开放/关闭区（eRegulations：热线、牡蛎恢复区）",
+    "url": "https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "ma-ereg-saltwater",
+    "state": "ma",
+    "name": "MA 海水钓鱼法规首页（eRegulations：DMF 新规预告、年度提示）",
+    "url": "https://www.eregulations.com/massachusetts/fishing/saltwater",
+    "start": "eRegulations partners directly with the Massachusetts Department of Fish and Game",
+    "end": "General Info"
+  },
+  {
+    "id": "ma-ereg-regs",
+    "state": "ma",
+    "name": "MA 休闲海钓规定总表（eRegulations：各鱼种尺寸、季节、限额与年度变化）",
+    "url": "https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "ma-ereg-lobster-crab",
+    "state": "ma",
+    "name": "MA 休闲龙虾与螃蟹规定（eRegulations：执照、笼捕季节、尺寸、潜水规定）",
+    "url": "https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing",
+    "start": "Last Updated",
+    "end": "General Info"
+  },
+  {
+    "id": "ma-noaa-bluefin",
+    "state": "ma",
+    "name": "NOAA 休闲蓝鳍金枪鱼开放状态与限额（trophy 关闭、每船限额）",
+    "url": "https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag",
+    "start": "This figure shows preliminary",
+    "end": "Measurement"
+  },
+  {
+    "id": "ri-ricr-shellfish",
+    "state": "ri",
+    "name": "RI 贝类法规 250-RICR-90-00-4（季节、限额、管理区日程；有新修订会显示生效日期）",
+    "url": "https://rules.sos.ri.gov/regulations/part/250-90-00-4",
+    "start": "250-RICR-90-00-4",
+    "end": "Rulemaking Documents are organized"
+  },
+  {
+    "id": "ri-ricr-finfish",
+    "state": "ri",
+    "name": "RI 鱼类法规 250-RICR-90-00-3（条纹鲈、黑鲈、scup、fluke、tautog 等）",
+    "url": "https://rules.sos.ri.gov/regulations/part/250-90-00-3",
+    "start": "250-RICR-90-00-3",
+    "end": "Rulemaking Documents are organized"
+  },
+  {
+    "id": "ri-eregs-limits",
+    "state": "ri",
+    "name": "RI DEM 休闲海水钓鱼尺寸、季节与限额表（eRegulations 官方手册网页版）",
+    "url": "https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits",
+    "start": "Topic",
+    "end": "General Info"
+  },
+  {
+    "id": "ri-new-shoreham-shellfish",
+    "state": "ri",
+    "name": "Block Island（New Shoreham 镇）挖贝执照、扇贝季与贝类指南",
+    "url": "https://www.newshorehamri.gov/331/Shellfishing",
+    "start": "Shellfishing",
+    "end": "Contact Us"
+  },
+  {
+    "id": "ct-deep-notices",
+    "state": "ct",
+    "name": "CT DEEP 渔民通知（Notices to Fishermen：条纹鲈只放生、龙虾关闭等当年通知）",
+    "url": "https://portal.ct.gov/deep/fishing/notices-to-fishermen",
+    "start": "Notices to Fishermen",
+    "end": "2025"
+  },
+  {
+    "id": "ct-deep-species-regs",
+    "state": "ct",
+    "name": "CT DEEP 海水休闲鱼类规定（各鱼种季节、尺寸、限额与年度变化）",
+    "url": "https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations",
+    "start": "Current marine recreational fisheries regulations",
+    "end": "Please contact the Fisheries Division"
+  },
+  {
+    "id": "ct-doag-admin-closures",
+    "state": "ct",
+    "name": "CT DoAg 贝类区行政关闭（Administrative Closures）",
+    "url": "https://portal.ct.gov/doag/aquaculture/administrative-closures",
+    "start": "Shellfish Growing Area Administrative Closures",
+    "end": "Department of Agriculture"
+  },
+  {
+    "id": "ct-doag-class-changes",
+    "state": "ct",
+    "name": "CT DoAg 贝类区重新分类（Recent Classification Changes）",
+    "url": "https://portal.ct.gov/doag/aquaculture/shellfish-growing-area-classification-changes",
+    "start": "Recent Shellfish Growing Area Classification Changes",
+    "end": "Department of Agriculture"
+  },
+  {
+    "id": "nysdec-saltwater-regs",
+    "state": "ny",
+    "name": "NYSDEC 休闲海钓法规（鱼、鲨鱼、蟹、龙虾、海螺限额与季节）",
+    "url": "https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations",
+    "start": "Enroll in the Recreational Marine Fishing Registry",
+    "end": "Contact for this Page"
+  },
+  {
+    "id": "nysdec-shellfish-temp-closures",
+    "state": "ny",
+    "name": "NYSDEC 临时贝类关闭（大雨、贝毒等紧急关闭）",
+    "url": "https://dec.ny.gov/things-to-do/shellfishing/temporary-closures",
+    "start": "For the most up to date temporary emergency shellfishing closure information",
+    "end": "Contact for this Page"
+  },
+  {
+    "id": "nysdec-shellfish-harvest-regs",
+    "state": "ny",
+    "name": "NYSDEC 贝类采集规定（季节、限额、尺寸、工具）",
+    "url": "https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations",
+    "start": "Clams, oysters, mussels and scallops may be taken only from areas",
+    "end": "Contact for this Page"
+  },
+  {
+    "id": "njdep-size-possession-limits",
+    "state": "nj",
+    "name": "NJ 休闲鱼类季节、尺寸和限额（NJDEP Digest 网页版）",
+    "url": "https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits",
+    "start": "Regulations in red are new this year.",
+    "end": "Quick References!"
+  },
+  {
+    "id": "njdep-mollusks-crustaceans",
+    "state": "nj",
+    "name": "NJ 贝类和甲壳类规定（蓝蟹、龙虾、贝类执照）",
+    "url": "https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans",
+    "start": "Regulations in red are new this year.",
+    "end": "Shellfish and Non-CommercialCrab Pot License Agents"
+  },
+  {
+    "id": "njdep-finfish-regulations",
+    "state": "nj",
+    "name": "NJ 鱼类规定（钓法、饵鱼、切片、禁捕物种）",
+    "url": "https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations",
+    "start": "Regulations in red are new this year.",
+    "end": "Interstate Wildlife Violator Compact"
   }
 ]

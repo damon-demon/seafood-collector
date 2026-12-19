@@ -1,0 +1,168 @@
+name_zh: 大西洋蓝鳍金枪鱼
+name_en: Atlantic Bluefin Tuna
+scientific: Thunnus thynnus
+aliases: [ 蓝鳍, 黑鲔, 本鲔, 北方蓝鳍金枪鱼, bluefin, BFT, giant（81 英寸以上大鱼）, school tuna（小鱼）, northern bluefin tuna ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 金枪鱼里脂肪最多、肉色最深的一种，刺身、寿司的顶级食材（赤身、中腹、大腹）；加热后味道和气味会变重，NOAA 也建议以生食为主。休闲钓获不得出售。
+activities: [ boat ]
+summary: 世界上最大的金枪鱼，夏秋从新英格兰到中大西洋外海都有，小的几十磅、大的上千磅。只能出船钓，必须有联邦 HMS 许可，每船每天限额很少，钓到后 24 小时内要向 NOAA 报告。
+identification: |
+  身体粗壮呈鱼雷形，横截面近圆形；背部深蓝黑色，腹部和体侧下方银白，下侧有无色的横线与成排的无色斑点交替排列。
+  第二背鳍红褐色；第二背鳍和臀鳍后各有一排黄色、边缘黑色的小鳍（finlet）。胸鳍很短，末端到不了第二背鳍起点——这是和黄鳍、长鳍、大眼金枪鱼区分的关键。
+  NOAA：最大可达 13 英尺（约 4 m）、2,000 磅；寿命 20 年以上，约 8 岁才开始产卵。
+lookalikes:
+  - name: 黄鳍金枪鱼（Yellowfin Tuna）
+    species: yellowfin-tuna
+    note: 体侧有一条金黄色纵带，大鱼第二背鳍和臀鳍特别长、呈黄色，胸鳍较长、可到第二背鳍起点；大西洋外海峡谷一带夏季也常见。
+  - name: 长鳍金枪鱼（Albacore）
+    species: albacore
+    note: 胸鳍特别长，一直延伸到第二背鳍之后；尾鳍后缘有白边，个头小。
+  - name: 大眼金枪鱼（Bigeye Tuna）
+    scientific: Thunnus obesus
+    note: 眼睛大、体形更胖，胸鳍中等长（到第二背鳍下方）；多在外海峡谷深水，按联邦"BAYS"金枪鱼类（大眼、长鳍、黄鳍、鲣鱼）管理，规定和蓝鳍不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
+      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/313027551
+  - name: 小鲔（False Albacore / Little Tunny）
+    scientific: Euthynnus alletteratus
+    note: 夏末秋初在近岸成群出现，和 school 级小蓝鳍大小相近；背部后半有蠕虫状的深色斜纹，胸鳍下方有几个黑点，没有黄色小鳍。肉色深、口味差；部分州（如马萨诸塞）另有尺寸和限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/29909093/medium.jpg
+      credit: (c) Athila Bertoncini Andrade, some rights reserved (CC BY-NC-SA), uploaded by Athila Bertoncini Andrade
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/29909093
+  - name: 太平洋蓝鳍金枪鱼（Pacific Bluefin Tuna）
+    species: pacific-bluefin-tuna
+    note: 太平洋的近亲，长相几乎一样，靠产地区分；规定完全不同（加州按州和联邦太平洋规定管理）。
+habitat: |
+  大西洋西部从加拿大纽芬兰到墨西哥湾都有。表层到中层的高度洄游鱼，常在温带水域表层活动，也经常下潜到 500–1,000 m，能横渡整个大西洋。西大西洋种群 4 月中到 6 月主要在墨西哥湾产卵（联邦禁止在墨西哥湾专门钓蓝鳍）。
+  夏秋追着鲱鱼、鲭鱼、menhaden（bunker）、沙鳗、鱿鱼等饵鱼北上，常见于缅因湾、马萨诸塞湾（Stellwagen Bank 一带）、科德角东侧和南侧、罗得岛到新泽西、马里兰外海；冬季部分大鱼在北卡外海。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, south-shore, cape-cod, islands ]
+  ny: [ south-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: |
+    只能出船：拖钓（spreader bar、daisy chain、假鱿鱼串、拖饵鱼）；下锚或漂流打窝切块饵（chunking，用鲱鱼、鲭鱼、bunker）；活饵（鲭鱼、鲱鱼）放流或用风筝（kite）、气球挂饵；铁板垂直钓；看到水面追饵的鱼群时抛投水面系、软胶鱼（多见于 school 级小鱼）。
+    giant 级大鱼要用 80–130 磅线、大型双速渔轮、战斗椅或站立腰托，新手建议坐有经验的包船。
+  gear: 小鱼（27–47 英寸）可用 30–50 磅线的重型旋压或鼓轮；中大鱼 50–130 磅线；氟碳前导、强力单钩或圆钩、大型 gaff 或叉鱼器（harpoon）、尾绳（tail rope）。大多数包船提供装备。
+  best_time: 新英格兰外海大约 6 月下旬到 10 月（马萨诸塞 DMF 指南列出北岸以东外海、科德角湾、科德角东侧、群岛以南和外海峡谷）；中大西洋夏秋有 school 级小鱼；北卡外海冬季有大鱼。鱼的位置跟着饵鱼和水温走，每年差别很大，看船家最新渔获报告。
+  tips: |
+    联邦规定（大西洋各州通用，各州还要求本州的海钓执照或登记）：
+    ① 许可：休闲钓蓝鳍的船必须有联邦许可——私人船办 Atlantic HMS Angling Category 许可，出租船和 party boat 用 HMS Charter/Headboat 许可（按船办、每个日历年一张，在 NOAA 的 HMS Permit Shop 网上申请）。联邦水域以及除康涅狄格、密西西比以外各州的州水域都适用。参加比赛的船也可以用 Atlantic Tunas General Category 许可（那是商业类别，规则另算）。
+    ② 量法和尺寸级别：量曲叉长（curved fork length，从上颌尖沿着鱼身弧度量到尾叉）。27 英寸以下不能留；school 27–<47 英寸；large school/small medium 47–<73 英寸；73 英寸以上为 trophy（large medium 73–<81、giant 81 英寸以上），trophy 每船每年 1 条，按 Gulf of Maine、Southern New England、South、Gulf of America 四个区各有小配额，配额满就关闭。
+    ③ 限额按船算、年内随时调整，以 NOAA HMS 当季公告为准。例如 2026 年 8 月起：私人船每船每天（每趟）最多 2 条 27–<73 英寸、其中 47–<73 英寸最多 1 条；charter 3 条、headboat 6 条；2026 年四个 trophy 区都已关闭。不论出海几天，上岸时最多只能带一天的限额。
+    ④ 报告：HMS Angling 和 Charter/Headboat 许可持有人钓到并留下的蓝鳍、以及死亡丢弃的蓝鳍，都要在回港后 24 小时内向 NOAA 报告（HMS Permit Shop 网站、Catch Reporting App、电话 888-872-8862，或符合要求的 SAFIS eTrips / VESL）。被 Large Pelagics Survey 等调查员问到时必须配合。
+    ⑤ 其他：休闲钓获不得出售；船上有（或已卸下）锤头鲨时不能留蓝鳍；墨西哥湾禁止专门钓蓝鳍，只能留钓其他 HMS 时误钓到的 trophy 级鱼。
+eating:
+  taste: 赤身瘦肉味浓、像牛肉；中腹、大腹（toro）油脂丰富入口即化。NOAA：蓝鳍是所有金枪鱼里肉色最深、脂肪最多的，脂肪越多品质越高。
+  prep: |
+    钓上立刻刺脑（ike-jime）、切鳃放血，去内脏后把冰塞进腹腔，整条泡在冰+海水（slush）里尽快降温，否则肉会"烧"（burnt tuna）变酸变色。大鱼上岸后再分割。
+    分切后用吸水纸包好冷藏，几天内吃完；要长期保存就真空包装后速冻到极低温。
+  recipes: [ 蓝鳍刺身（赤身/中腹/大腹）, 金枪鱼寿司, 腌渍鲔鱼丼（Zuke-don）, 炙烤大腹, 香煎金枪鱼排（外熟内生） ]
+safety:
+  level: caution
+  notes:
+    - 大型金枪鱼汞含量高。马萨诸塞 DMF 钓鱼指南把大型金枪鱼、条纹鲈、剑鱼、鲨鱼列为本地高汞鱼种，孕妇、哺乳期妇女和儿童要少吃，选低汞的鱼。
+    - 金枪鱼保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），加热破坏不了；钓上必须马上冰鲜，生吃更要保证冷链。
+    - 大鱼搏斗时力量极大：不要把线缠在手上或脚边，站在钓竿和卷线的侧面，戴手套抓前导；在船尾上鱼时防止被拖下水。
+regulations:
+  me:
+    status: restricted
+    status_note: 联邦管理（NOAA HMS），限额随配额随时调整。2026 年 73 英寸以上的大鱼（trophy）缅因湾区已于 8/4 晚关闭；27 至不足 73 英寸的"学校鱼"按 NOAA 调整后的限额。2027 年 1 月 1 日起限额以 NOAA 新公告为准，出海前查 NOAA 状态页。
+    license: 船只要有联邦 HMS Angling Permit（私人船）或 HMS Charter/Headboat Permit（出租船），在缅因州水域钓也一样（hmspermits.noaa.gov，1-888-872-8862）；自己开船钓的人还要有缅因海水休闲钓鱼登记。
+    min_size: 曲叉长（curved fork length）27 英寸（约 69 cm）；小于 27 英寸不能留。
+    bag_limit: NOAA 2026-06-01 至 2026-12-31 的调整限额：私人船每船每日最多 2 条 27 至不足 73 英寸，其中最多 1 条 47 至不足 73 英寸；出租船（Charter）每船每日 3 条、大型渔船（Headboat）6 条。73 英寸以上的 trophy 鱼开放时每船每年 1 条。
+    other:
+      - 留下的蓝鳍金枪鱼要在上岸后 24 小时内通过 HMS Permit Shop 网站或 App 报告。
+      - 不能卖（休闲许可）。
+    sources:
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: Federal Register 2026-10816：Angling Category Retention Limit Adjustment（2026-05-29）
+        url: https://www.federalregister.gov/documents/2026/05/29/2026-10816/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-angling-category-retention-limit
+      - title: Federal Register 2026-15878：Gulf of Maine Trophy Fishery 2026 关闭（2026-08-05）
+        url: https://www.federalregister.gov/documents/2026/08/05/2026-15878/atlantic-highly-migratory-species-atlantic-bluefin-tuna-fisheries-closure-of-the-angling-category
+      - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF，蓝鳍金枪鱼需联邦 HMS 许可）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: 联邦管理（NOAA HMS）。截至 2026-12-07，27 至不足 73 英寸的"学校鱼"开放；73 英寸以上的大鱼（trophy）Gulf of Maine 区 8/4 已关闭，所有 trophy 区 2026 年余下时间都关闭。限额随配额随时调整，出海前查 NOAA 状态页。
+    license: 船只要有联邦 HMS Angling Permit（私人船）或 HMS Charter/Headboat Permit（出租船），在 NH 州水域钓也一样；船上的人还要有 NH 海水钓鱼执照（出租船乘客除外）。
+    min_size: 曲叉长（curved fork length）27 英寸（约 69 cm）；小于 27 英寸不能留。
+    bag_limit: 私人船（Angling）每船每日最多 2 条 27 至不足 73 英寸，其中最多 1 条 47 至不足 73 英寸；出租船（Charter）每船每日 3 条、大型渔船（Headboat）6 条。73 英寸以上每船每年 1 条（开放时）。
+    other:
+      - 留下的蓝鳍金枪鱼要在上岸后 24 小时内通过 HMS Permit Shop 网站或 App 报告（Catch Reporting）。
+      - 船上有或已卸下双髻鲨（hammerhead）时，不能留蓝鳍金枪鱼。
+      - 限额按每船每日/每趟算，多日航次上岸时也只能有一天的限额。
+    sources:
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits（状态 2026-08-05、图表 2026-12-07 更新）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 13 页 Bluefin Tuna）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 联邦管理（NOAA HMS）。截至 2026-12-07，27 至不足 73 英寸开放；73 英寸以上的 trophy 鱼 2026 年余下时间全部关闭（缅因湾区 8/4、南新英格兰区 7/3 起）。限额随配额随时调整，出海前查 NOAA 状态页。
+    license: 船只要有 NOAA HMS 许可：私人船 HMS Angling Permit，出租船 HMS Charter/Headboat Permit（在 MA 州水域钓也要）；船上 16 岁以上的人还要 MA 海水钓鱼许可（出租船乘客除外）。
+    min_size: 弯叉长（curved fork length）至少 27 英寸（69 cm）。
+    bag_limit: 私人船（HMS Angling）每船每日最多 2 条 27 至不足 73 英寸，其中 47 至不足 73 英寸最多 1 条；出租船（HMS Charter）每船 3 条（其中 47–73 英寸最多 1 条）。73 英寸以上每船每年 1 条（开放时）。
+    other:
+      - 留下的蓝鳍金枪鱼和死亡放流要在 24 小时内报告（hmspermits.noaa.gov、HMS Catch Reporting App 或电话 888-872-8862）。
+      - 船上有或已卸下双髻鲨（hammerhead）时，不能留蓝鳍金枪鱼。
+      - 多日航次上岸时也只能有一天的限额。
+      - DMF 把大型金枪鱼列为本地汞含量较高的鱼。
+    sources:
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits（图表 2026-12-07 更新）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NOAA Fisheries：2026 Atlantic HMS Recreational Compliance Guide（PDF）
+        url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 由 NOAA 联邦 HMS 管理，纽约州跟随联邦规定。2026 年 Angling 类别：27 至不足 73 英寸（叉长）每船每日最多 2 条，其中最多 1 条可以是 47 至不足 73 英寸；73 英寸以上的 trophy 鱼 2026 年各区都已关闭。各尺寸档会随配额用完临时关闭，出海前查 NOAA HMS。
+    license: 除 DEC 免费登记外，私人船必须办 NOAA HMS Angling 许可（每条船一个）；出租船要 Charter/Headboat 许可，乘客不需要。
+    min_size: 27 英寸（约 69 cm）弯叉长（curved fork length）。
+    bag_limit: 每船每日最多 2 条（27 至不足 73 英寸，其中 47 至不足 73 英寸最多 1 条）；trophy（≥73 英寸）2026 年已关闭。
+    methods: 休闲钓具（拖钓、竿钓、风筝钓等）；具体允许的钓具见 NOAA HMS 规定。
+    other:
+      - 持 HMS Angling 或 Charter/Headboat 许可的船，留下的蓝鳍金枪鱼和死亡丢弃的都要在返航后 24 小时内向 NOAA 报告（HMS Catch Reporting 网站或 App 等）。
+      - 船上有（或已卸下）锤头鲨时，不能留蓝鳍金枪鱼。
+      - 规定由 NOAA 随配额调整，网页更新较频繁，以出海当天 NOAA HMS 公告为准。
+    sources:
+      - title: NOAA Fisheries 大西洋 HMS 报告要求（休闲钓鱼者）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-reporting
+      - title: NOAA Fisheries 休闲蓝鳍金枪鱼渔季状态和限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 由 NOAA 联邦 HMS 管理，新泽西跟随联邦规定。2026 年 Angling 类别：27 至不足 73 英寸（弯叉长）每船每日最多 2 条，其中最多 1 条可以是 47 至不足 73 英寸；73 英寸以上的 trophy 鱼 2026 年各区都已关闭。各尺寸档会随配额临时调整，出海前查 NOAA HMS。
+    license: 除 NJ 免费登记外，私人船必须办 NOAA HMS Angling 许可；出租船由船方持 Charter/Headboat 许可。
+    min_size: 27 英寸（约 69 cm）弯叉长。
+    bag_limit: 每船每日最多 2 条（27 至不足 73 英寸，其中 47 至不足 73 英寸最多 1 条）；trophy 2026 年已关闭。
+    other:
+      - 持 HMS 许可的船，留下的和死亡丢弃的蓝鳍金枪鱼都要在返航后 24 小时内向 NOAA 报告。
+      - 船上有（或已卸下）锤头鲨时不能留蓝鳍金枪鱼。
+    sources:
+      - title: NOAA Fisheries 休闲蓝鳍金枪鱼渔季状态和限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NOAA Fisheries 大西洋 HMS 报告要求
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/atlantic-highly-migratory-species-reporting
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/161933338/medium.jpeg
+  credit: (c) Sylvain Le Bris, some rights reserved (CC BY-NC), uploaded by Sylvain Le Bris
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/161933338

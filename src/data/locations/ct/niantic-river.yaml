@@ -1,0 +1,62 @@
+state: ct
+region: east
+zone: lis
+name_zh: Niantic River 贝类区（Waterford / East Lyme）
+name_en: Niantic River Shellfish Areas, Waterford & East Lyme
+kind: bay-shore
+activities:
+  - tidepool
+  - boat
+coords:
+  lat: 41.32656
+  lng: -72.17556
+summary: Niantic River 是康州东部最有名的休闲贝类河口，由 Waterford 和 East Lyme 两镇的联合贝类委员会（WELSCO）管理。买镇许可后可以挖硬壳蛤、软壳蛤、竹蛏，采牡蛎和贻贝；每年 11 月中到 1 月底还有海湾扇贝（bay scallop）季，只能从船上用观察镜找、用小捞网捞。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 不能穿过 1.5 英寸环、厚至少 1 英寸；硬壳蛤和软壳蛤合计每日 2 加仑。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 至少 1.5 英寸，和硬壳蛤合计每日 2 加仑。
+  - id: atlantic-razor-clam
+    activities:
+      - tidepool
+    note: 至少 4 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 每日 30 个、至少 3 英寸；河内 5–8 月禁采牡蛎（只在带 R 的月份采）。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 不限量。
+  - id: bay-scallop
+    activities:
+      - boat
+    note: 要另买 WELSCO 扇贝许可；只在 Boston Post Road 以南到 Route 156 桥以北的河段，8:00–16:00，每人每日 2 加仑，只要有清楚生长纹的成年扇贝。2025–26 季是 11/15–1/31；2026–27 季的公告未找到，出发前打热线确认。
+best_time: 挖蛤选大退潮的低潮前后；Area A 和 E 全年有条件开放，Area B、F 大约 5/1–11/15 关闭（河里停船多时）。扇贝季 11/15–1/31（以当季公告为准）。
+access: 许可在 Waterford、East Lyme 两镇的镇书记处和 J&B Tackle、Mackey's Bait & Tackle 等渔具店买：单日居民 $10、非居民 $15；季票居民 $50、非居民 $75；老人季票居民 $25、非居民 $35，不退款。状态圆牌（白开红关）在 Waterford Rope Ferry Road 的州立下水点（Area A、B）、Hole in the Wall Beach（E）和 Crescent Beach（F）；也可以打热线 860-444-5812。
+mpa:
+  status: none
+  note: 不在海洋保护区。河口附近（桥下一带）是禁采或限制区，Smith Cove 也不在开放区内；只在 A、B、E、F 等开放区内采，界线看 WELSCO 地图和现场界牌。
+hazards:
+  - 桥下航道水流很急，非常危险，不要靠近航道。
+  - 24 小时降雨 1.5 英寸以上，Area A、B 至少关闭 7 天；3 英寸以上 E、F 关闭。
+  - 康州私人地产到高潮线，不能穿过私人土地下滩。
+tips:
+  - 只能日出到日落采；耙子、钳子的齿距不能小于 1 英寸；禁止游泳、浮潜、水肺潜水采贝。
+  - 16 岁以下孩子在持证人陪同下可以帮忙，但总量不超过持证人的限额。
+  - 扇贝只能从不动的船上找：观察镜窗口至少 6 英寸、高至少 12 英寸，捞网直径不超过 8 英寸、杆长不超过 12 英尺；采时船不能用马达、桨或篙推进；小扇贝当场放回。
+sources:
+  - title: East Lyme：Shellfish Hotline and Information（WELSCO 许可费、开放区、扇贝季）
+    url: https://eltownhall.com/government/boards-commissions/harbor-mgt-shellfish-commission/shell-fish-hotline-and-information/
+  - title: WELSCO Niantic River / Niantic Bay 贝类规定
+    url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+  - title: WELSCO 2025–26 扇贝许可告示
+    url: https://eltownhall.com/wp-content/uploads/2025/09/WELSCO-Scallop-Permit-092225-Poster.pdf
+  - title: CT DoAg 休闲贝类区联系方式、热线与地图
+    url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+verified: 2026-12-19
+tide_station: { id: "8461925", name: "Niantic, Niantic River", distance_km: 0.9 }

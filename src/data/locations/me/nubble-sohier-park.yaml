@@ -1,0 +1,41 @@
+state: me
+region: south-coast
+zone: zone-1
+name_zh: Sohier Park 与 Nubble 灯塔（York）
+name_en: Sohier Park / Cape Neddick (Nubble) Light, York
+kind: rocky-intertidal
+activities: [ shore, tidepool ]
+coords: { lat: 43.16555, lng: -70.59319 }
+summary: York 的 Cape Neddick 尖角，对面小岛上就是著名的 Nubble 灯塔。公园四周的花岗岩礁岸是岸钓条纹鲈和鲭鱼的好地方，退潮时礁石间有潮池。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 礁岸边抛假饵，夜间和清晨更好；只能留 28–31 英寸 1 条。
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 夏季鱼群靠岸时用串钩加铁板远投。
+  - id: pollock
+    activities: [ shore ]
+  - id: atlantic-rock-crab
+    activities: [ tidepool ]
+  - id: periwinkle
+    activities: [ tidepool ]
+  - id: blue-mussel
+    activities: [ tidepool ]
+  - id: atlantic-seaweed
+    activities: [ tidepool ]
+best_time: 条纹鲈 6–10 月；鲭鱼 7–9 月；潮池在大退潮前后。日出日落时人少、景色也最好。
+access: 沿 Route 1A 到 Cape Neddick，转 Nubble Road 到底。停车很挤（DMR 钓鱼指南写有限时停车），有洗手间。灯塔在隔着窄水道的小岛上，不对公众开放，不要涉水过去。附近 Long Sands、Short Sands 沙滩可以冲浪钓；York 镇码头只准白天钓。
+mpa:
+  status: none
+  note: 不在海洋保护区内。公园是镇立公园，请按现场标牌。
+hazards:
+  - 大浪天礁岸会有冲上来的浪，别站在湿的黑色岩石上。
+  - 礁石湿滑，带孩子看潮池要看紧。
+tips:
+  - 夏季白天游客极多，钓鱼选清晨或傍晚。
+sources:
+  - title: DMR Angler's Guide：Kittery to Cape Elizabeth（York 镇码头、Long Beach、Sohier Park、Short Sands）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
+verified: 2026-12-19
+tide_station: { id: "8419399", name: Cape Neddick, distance_km: 0.1 }

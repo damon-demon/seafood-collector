@@ -1,0 +1,254 @@
+name_zh: 美洲龙虾
+name_en: American Lobster
+scientific: Homarus americanus
+aliases: [ 波士顿龙虾, 缅因龙虾, 加拿大龙虾, 美国螯龙虾, 龙虾, lobster, Maine lobster, homard ]
+category: shrimp-lobster
+edibility: 5
+edibility_note: 北美最有名的海鲜之一：尾肉紧实有嚼劲，螯肉最嫩最甜；刚蜕壳的软壳虾（shedder）肉少水多但更甜。
+activities: [ boat, dive ]
+summary: 新英格兰的招牌海鲜，有两只不对称的大螯。休闲捕龙虾在各州都要专门执照、规定很细（尺寸上下限、带卵和 V 形缺口母虾必须放回），有的州只对本州居民开放、只准用龙虾笼。
+identification: |
+  身体分头胸部和腹部（尾），头胸甲光滑圆筒形，前端有一根尖额角。第一对步足变成两只大螯，左右不对称：一只粗大、带圆钝齿的"碎壳螯"（crusher），一只细长、带尖齿的"切割螯"（cutter/pincher），左右哪只大因个体而异。
+  活体背面墨绿褐到橄榄褐，带橙色、黑色细斑，螯尖和关节带橙红；煮熟后全身变红。偶有蓝色、黄色、橙色、花斑等罕见色型。
+  休闲捕到的多为 1–2 磅；按头胸甲长计尺寸（从眼窝后缘量到头胸甲后缘）。雌雄看尾下第一对游泳足：雄的硬而尖、雌的软而呈羽毛状；抱卵母虾尾下挂满深绿到黑色的卵。
+lookalikes:
+  - name: 刺龙虾（Spiny Lobster）
+    species: spiny-lobster
+    note: 没有大螯，触角粗长带刺；在加州、佛州和加勒比的暖水里，不在新英格兰。
+  - name: 欧洲龙虾（European Lobster）
+    scientific: Homarus gammarus
+    note: 同属近亲，活体偏蓝黑，只产于欧洲东北大西洋，美国野外没有；市场上偶见进口。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/88240797/medium.jpeg
+      credit: (c) luismartinezartola, bazı hakları saklıdır (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/88240797
+habitat: |
+  西北大西洋从加拿大拉布拉多到美国北卡，最多的在缅因湾和加拿大海洋省份。从潮间带低位到 700 米深都有，近岸多躲在岩缝、卵石堆、大石下和海藻林里，夜间出来觅食。夏季水温升高时进入近岸浅水蜕壳、交配，秋冬退往较深的水里。
+  缅因湾资源量在 2010 年代达到历史高位，近年幼体补充量下降；南新英格兰（长岛海峡、罗德岛、马萨诸塞南部）因水温升高和病害，资源已大幅衰退。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: 休闲捕龙虾主要两种方式：一是用龙虾笼（trap/pot）从船上下笼、隔一两天收笼，笼里挂鱼头、鲱鱼等饵；二是潜水徒手抓（只在允许潜水捕龙虾的州，缅因和新罕布什尔都不允许）。各州都要求笼上有逃逸口（escape vent）和会腐烂断开的"幽灵板"（ghost panel），浮标绳要符合联邦保护露脊鲸的规定。捕到后马上用量规量头胸甲长，不合尺寸的、抱卵的、尾扇有 V 形缺口的母虾当场放回。
+  gear: 合规龙虾笼（带逃逸口、可降解板）、按州登记颜色涂装的浮标、合规浮标绳、头胸甲量规（double gauge）、橡皮筋（绑螯）、厚手套、装虾的箱子和湿海藻；潜水需干衣、手套、捕捞袋和量规。
+  best_time: 夏末到秋季（大约 7–11 月）近岸最多，7–9 月蜕壳后软壳虾多；冬季多退往深水，近岸笼里很少。
+  tips: 量的时候把量规一端卡在眼窝后缘、沿背中线量到头胸甲后缘，在船上就量，不确定就放回。抓龙虾从背后捏住头胸甲，避开大螯。活龙虾不要泡淡水，盖湿海藻或湿报纸冷藏可存活一两天。
+eating:
+  taste: 肉质紧实、鲜甜带一点奶油味；螯肉嫩，尾肉有嚼劲，腿里的肉吸出来也很甜。绿色的肝胰脏（tomalley）和母虾体内红色的卵（coral）有人专门吃。
+  prep: 最好活着下锅：大锅烧开像海水一样咸的盐水，整只放入煮或架上蒸，按重量计时，壳全红、轻拉触须容易脱落即熟，别煮过头。也可以先剖开后烤、炒。死了很久的龙虾肉会变糊变质，不要吃。
+  recipes: [ 清蒸龙虾配黄油, 缅因龙虾卷（lobster roll）, 姜葱炒龙虾, 芝士焗龙虾, 龙虾浓汤（bisque） ]
+safety:
+  level: caution
+  notes:
+    - 肝胰脏（tomalley）会积累麻痹性贝毒和环境污染物，美国 FDA 建议不要吃（赤潮期间尤其不要），龙虾肉本身不受影响。
+    - 大螯夹力很大，抓之前先绑好螯；夹到手指时不要硬拉，把龙虾放回水里它常会松开。
+    - 甲壳类过敏者禁食。
+    - 龙虾死后肉质会迅速变坏，买或抓到后尽快活煮，或者煮熟后冷藏。
+regulations:
+  me:
+    status: restricted
+    status_note: 休闲捕龙虾只对缅因居民开放：要有非商业龙虾/蟹执照，只能用龙虾笼从申报的船上捕，最多 5 个笼。非居民不能在缅因休闲捕龙虾；任何人都不能潜水、徒手、钩钓或叉龙虾。
+    license: 非商业龙虾/蟹执照（Noncommercial Lobster and Crab License）只发给缅因居民（在缅因有住所满 6 个月），8 岁以上；第一次申请要通过 DMR 笔试（曾持商业执照并上岸过龙虾的除外）。2026 年 $65（含附加费），符合条件的居民残疾退伍军人免费；笼标每个 $0.75。申领时要申报使用的船和龙虾管理区（A–G 区），浮标颜色图案登记在案并展示在船上。
+    min_size: 头胸甲长（从眼窝后缘沿背中线量到头胸甲后缘）至少 3¼ 英寸（约 8.3 cm）、最多 5 英寸（约 12.7 cm），用合格量规量；不在这个范围的必须马上放回。ASMFC 2025 年 Addendum XXXII 撤销了原定的加大尺寸计划，最小尺寸维持 3¼ 英寸。
+    bag_limit: 没有日限额，按笼数控制：每人同时最多下 5 个笼（蟹笼也算在内）；一条申报船最多发 10 个非商业笼标，不论船上有几个持证人。
+    methods: 只能用合规龙虾笼从船上放收（码头不算船）：笼要有逃逸口（一个 1 15/16 × 5¾ 英寸的矩形口或两个直径 2 7/16 英寸的圆口）和 3¾ × 3¾ 英寸的可降解"幽灵板"，6 月 1 日前装好笼标；浮标和笼标上要有执照号，浮标绳按联邦保护露脊鲸的规定（弱链、沉绳等）。禁止用内脏下水（offal）作饵。
+    other:
+      - 抱卵母虾必须马上放回，严禁刷掉或去掉虾卵。尾扇有 V 形缺口的母虾一律不能留（零容忍，不论大小）：把龙虾腹面朝下、尾朝自己放平，看中间那片尾扇右边紧挨的一片；为掩盖缺口剪坏尾扇的同样违法，罚款很重。
+      - 不能卖，不能把肉从壳里取出、不能持有龙虾部位或碎肉（只能整只）；无执照的人不能帮忙收放笼。
+      - 收笼禁止时间：6/1–8/31 日落后半小时到日出前半小时，以及周六下午 4 点到周一日出前半小时（发布飓风警报时可收笼）；9/1–10/31 日落后半小时到凌晨 4 点。放笼不受此限。
+      - York 河（Rock's Nose 到 Stage Neck 一线以内）禁止捕龙虾；Penobscot 河（Castine 的 Perkins Point 到 Cape Jellison 的 Squaw Point 一线以北）禁止用任何方式捕龙虾和螃蟹；Monhegan 岛龙虾保护区另有登记要求。
+    sources:
+      - title: DMR 2026 非商业龙虾/蟹执照申请表（PDF，含费用、笔试和申报要求）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2026%20Non-Commercial%20Lobster%2C%20Demonstration%2C%20S.pdf
+      - title: 12 MRSA §6421 龙虾和螃蟹执照（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6421.html
+      - title: 12 MRSA §6431 龙虾尺寸与量法
+        url: https://legislature.maine.gov/statutes/12/title12sec6431.html
+      - title: 12 MRSA §6436 V 形缺口母虾
+        url: https://legislature.maine.gov/statutes/12/title12sec6436.html
+      - title: 12 MRSA §6440 收笼禁止时间
+        url: https://legislature.maine.gov/statutes/12/title12sec6440.html
+      - title: DMR Chapter 25 Lobster and Crab Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter25_11052023_1.pdf
+      - title: DMR Guide to Lobstering in Maine（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/docs/GuideToLobstering2019.pdf
+      - title: ASMFC American Lobster（Addendum XXXII，2025）
+        url: https://asmfc.org/species/american-lobster/
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: NH 州水域只能用龙虾笼抓，而且休闲执照只卖给 NH 居民（最多 5 个笼）；任何人都不能潜水、钓、叉或抄网抓龙虾。非居民在 NH 没有休闲抓龙虾的途径。
+    license: NH 居民要 Recreational Lobster and Crab License（2027 年 $40，最多 5 个笼，另收废弃渔具附加费），并向 Fish and Game 订 5 个休闲笼牌（trap tag，每年 6/1–次年 5/31 有效，订购最多要 8 周）。持执照的人要报告捕获和出笼次数。
+    min_size: 头胸甲长（眼窝后缘到背甲后缘）3¼ 英寸（约 8.3 cm）至 5 英寸；小于 3¼ 或大于 5 英寸的都要放回。去壳的尾肉要完整且不短于 4¼ 英寸。
+    bag_limit: 州规定没有每日只数限制，以 5 个笼为限。联邦水域（离岸 3 英里外）休闲规定为每人 6 只。
+    methods: 只能用合规的龙虾笼（体积、逃生口、可降解逃逸板、浮标和绳的标记都有规定），每 30 天至少收一次笼；只能在日出前 1 小时到日落之间收笼。禁止潜水、钓、叉、抄网。
+    other:
+      - 抱卵母龙虾必须立即放回；尾扇有 V 形缺口（V-notch）或右侧尾扇残缺的母龙虾一律不能留（零容忍）。
+      - 龙虾笼、绳、浮标是私人财产，在海滩或礁石上也不能动，违者罚款最高 $2,000、监禁最高 1 年。
+      - 联邦规定允许在联邦水域潜水抓龙虾（每人 6 只），但带回 NH 上岸是否还要州执照未能核实，出发前先问 Fish and Game 海洋渔业处 (603) 868-1095。
+      - NHDES 食用建议：所有人都不要吃龙虾的绿色肝胰（tomalley），其他部位不限。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，执照第 3–5 页、龙虾与螃蟹第 28–29 页、食用建议第 31 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Lobster & Crab
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/lobster-crab
+      - title: eRegulations：NH Recreational Licenses
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-licenses
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 要龙虾与螃蟹执照。笼捕只在 5/16–10/31（DMF 可因鲸鱼出现把开放日推迟到 5/16 以后，或在 5/1 后提前开放），潜水抓全年开放。尺寸上下限按三个龙虾区不同。
+    license: Recreational Lobster & Crabbing Permit：MA 居民 ，非居民 （非居民必须暂住 MA 沿海城镇，并在州内拥有价值超过 ,000 的房地产）。申请时选笼捕（trap）和/或潜水（dive）签注，不另收费。笼捕签注覆盖持证人的直系家属，每户只能有一个笼捕签注；潜水签注只覆盖本人，每个潜水员各办一张。每年要交渔获报告才能续证。
+    min_size: 背甲长（眼窝后缘到背甲后缘）：缅因湾龙虾区 3¼–5 英寸（8.3–12.7 cm）；Outer Cape Cod 区至少 3⅜ 英寸（8.6 cm）、不设上限；南新英格兰区 3⅜–5¼ 英寸（8.6–13.3 cm）。Cape Cod Canal 属缅因湾龙虾区。
+    bag_limit: 每个执照每日 15 只。
+    seasons:
+      - activities:
+          - boat
+          - shore
+        open:
+          - from: 05-16
+            to: 10-31
+        note: 笼捕季节；DMF 可能因鲸鱼推迟开放。
+      - activities:
+          - dive
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 潜水抓龙虾全年开放。
+      - waters:
+          - new-bedford-harbor
+        open: []
+        note: New Bedford 港 Ricketson's Point–Wilbur Point 一线以北禁取龙虾，再往南到 Mishaum Point–Rocky Point 一线也禁取（105 CMR 260.005）。
+    methods: 笼捕（每户最多 10 个笼，逃生口尺寸按区规定，浮标绳直径不超过 5/16 英寸）或潜水徒手抓（可用 tickle stick）。禁止用鱼枪、鱼叉等穿壳工具、抄网、星形笼或敞口笼、拖网、套索。
+    other:
+      - 抱卵、卵被刮掉或接触过去卵药剂的母龙虾一律放回；有 V 形缺口（深 ≥1/8 英寸，有没有刚毛都算）的母龙虾一律放回。
+      - 日落后半小时到日出前半小时禁止收笼或取龙虾。
+      - 要立即量，不合尺寸的马上放回；肢体残缺到无法量的龙虾不能持有。
+      - Cape Cod Canal 内不准放带浮标的笼。
+      - 只能自用，不能卖、换或交易。
+      - 潜水：执照号码写在气瓶上（数字高 3 英寸、宽 ½ 英寸），并写在潜水旗上或另挂 12×12 英寸白色潜水标牌；出水前必须量好。
+      - 联邦水域（3 英里外）休闲只准潜水抓，每人 6 只；放笼要联邦商业许可。
+    sources:
+      - title: eRegulations：MA Recreational Lobster & Crabbing（DMF，2026-02-20 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，龙虾与螃蟹部分）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: restricted
+    status_note: 只有罗得岛居民能抓：要买非商业龙虾笼执照（最多 5 个笼）或非商业潜水龙虾执照（每日 8 只），各 $40/年；非居民不能抓。罗得岛州水域属 LCMA 2，全年开放。
+    license: 罗得岛居民专用的 Non-Commercial Pot License 或 Non-Commercial Diver License（各 $40/年，在 Providence 的 DEM 船只登记与执照办公室办理）；不能卖。海水钓鱼执照不包括龙虾。
+    min_size: 甲壳长（carapace length，从眼窝后缘量到背甲后缘）3⅜ 英寸至 5¼ 英寸（约 8.6–13.3 cm）；量完不在范围内的立即放回。
+    bag_limit: 潜水执照每人每日 8 只；笼执照最多同时放 5 个笼（数量按笼捕获，无单独日限）。
+    methods: 龙虾笼（每个笼要挂 DEM 发的当年笼牌，笼上要有逃生口和可降解的"幽灵板"）或潜水徒手抓。禁止用鱼枪、鱼叉、鱼钩等穿刺工具抓龙虾，潜水打理龙虾笼时也不行。
+    other:
+      - 抱卵母虾、卵被刷掉的母虾、有 V 形缺口（v-notch）的母虾一律不能留；LCMA 2（含罗得岛全部州水域）规定要给合法尺寸的抱卵母虾打 V 形缺口后放回。
+      - 日落后 1 小时到日出前 1 小时不能起笼或扰动龙虾笼。浮标颜色要和执照登记的颜色一致，并且在打理笼子用的船上显示同样的颜色。
+      - 船上每人最多 1 磅龙虾肉（生熟都算）；生龙虾不能把尾巴和身体分开。
+    sources:
+      - title: RI DEM 2026 手册：Lobster/Crab Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/lobster-crab-regulations
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans（§5.4、§5.5.1）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 康州水域属 ASMFC 第 6 龙虾管理区（LMA 6，长岛海峡和 Block Island Sound 西部），每年 9/8–11/28 禁捕。长岛海峡龙虾属南新英格兰种群，ASMFC 2025 年评估为严重枯竭，各生长阶段数量都是历史最低（主要因水温升高和病害），休闲能抓到的很少。
+    license: 要 Personal Use Lobster License（$60，笼牌另付）。用笼、徒手、浮潜、水肺抓龙虾都要；跟船帮忙放收笼的人不用执照，但持证人必须在场。执照只适用于康州水域的长岛海峡；每年底交渔获报告（没出海也要报），不交不能续证。Marine Waters 钓鱼执照不包括龙虾。
+    min_size: 背甲长 3⅜ 英寸（约 8.6 cm）以上、5¼ 英寸（约 13.3 cm）以下，从眼窝后缘量到背甲末端；量规贴紧才算合格。
+    bag_limit: 康州规定没有列出每日只数，以最多 10 个笼为限；在联邦水域（EEZ）休闲船或潜水船上每人最多持有 6 只。
+    seasons:
+      - open:
+          - from: 11-29
+            to: 09-07
+        note: 每年 9/8–11/28 禁捕（休闲、商业、所有渔具和潜水都包括），禁捕期间不能持有 LMA 6 的龙虾；笼具要收上岸（9/8–9/21 收笼，11/15 起可重新下笼，11/22 起才能放饵）。
+    methods: 最多 10 个龙虾笼（每个挂州发笼牌、笼上烙执照牌号），或徒手、浮潜、水肺潜水捕捉。禁止用鱼枪、钩子，壳被刺穿的龙虾不能留。笼要有规定尺寸的逃生口（2×5¾ 英寸长方形或两个 2⅝ 英寸圆孔）和会降解的逃生门，体积不超过 22,950 立方英寸。
+    other:
+      - 抱卵或卵被刷掉的母龙虾、尾扇右侧有 1/8 英寸以上 V 形缺口（v-notch）的母龙虾、尾扇被弄残看不出缺口的，都必须立即放回。
+      - 潜水抓到要立即量，笼里的龙虾拉出来要立即量。不能在水上持有或带上岸龙虾肉、钳或尾（直接吃的除外）。
+      - 日落后半小时到日出前半小时不能放、收笼；USCG 航道里不能放浮标，5/1–10/15 停泊区里也不能放。浮标和笼都要烙执照牌号（至少 ¾ 英寸高）、所有浮标同一颜色，船上竖一个浮标示意。
+      - 龙虾笼里的鱼可以按休闲规定留，但蓝蟹和条纹鲈不能留；Jonah crab 每日 50 只。
+    sources:
+      - title: CT DEEP Guidelines for Personal Use Lobster Fishing（Rev. 4/2024）
+        url: https://portal.ct.gov/-/media/deep/fishing/fishing_forms/pu_lobster_guidelines.pdf?rev=72abf020c61a4e56b2916c6ed78823a1&hash=1C9F65A0D83E9AB48558836A23CDB8E6
+      - title: CT DEEP Marine Fisheries News N26-10（2026-09-02：龙虾秋季禁捕提醒）
+        url: https://portal.ct.gov/-/media/deep/fishing/noticesfishermen/marine-fisheries-news-9-2-2026.pdf?rev=06d41cd2248e4dffb28bea41efd71c04&hash=553516D8CF727389F79E1EFBBEF87E1D
+      - title: CT DEEP Marine Fisheries Information Circular（Rev. 11/2024，龙虾一般规定）
+        url: https://portal.ct.gov/-/media/deep/fishing/commercial/marinecircpdf.pdf?rev=aaa8f80c23f24a5697b246c4909bfc21&hash=E001CD81B1DE0CC88E543A243D0FF580
+      - title: CT DEEP Fisheries Licenses, Permits（Personal Use Lobster License）
+        url: https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits
+      - title: ASMFC American Lobster（2025 年种群评估）
+        url: https://asmfc.org/species/american-lobster/
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 只有纽约州居民可以办休闲龙虾许可（Lobster Recreational Permit）；非居民不能在纽约捕龙虾。长岛海峡的龙虾资源已经很少。
+    license: 纽约州居民要办 DEC Lobster Recreational Permit（2026 年 $10）；不需要海钓登记。
+    min_size: 头胸甲长 3⅜ 英寸（约 8.6 cm）以上、5¼ 英寸（约 13.3 cm）以下。
+    bag_limit: 每人每日 6 只。
+    seasons:
+      - zones:
+          - long-island-sound
+        open:
+          - from: 11-29
+            to: 09-07
+        note: 长岛海峡属 LMA 6，9/8–11/28 关闭。
+      - zones:
+          - ny-bight
+        open:
+          - from: 06-01
+            to: 04-29
+        note: 长岛南岸和纽约港外海属 LMA 4，4/30–5/31 关闭；其他 LMA 全年开放。Montauk 以东、Peconic 和 Gardiners 湾属哪个 LMA 本站未能核实，以 DEC Part 44 和 LMA 地图为准，这里按较严的 LMA 4 季节写。
+    methods: 持许可的居民可以用龙虾笼或潜水手抓（具体笼数和标记要求见许可说明，本站未逐条核实）。
+    other:
+      - 抱卵的龙虾不能留。
+      - 联邦水域每人每日 6 只，可以潜水手抓；在联邦水域放笼要有联邦商业许可。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓登记页（龙虾休闲许可）
+        url: https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: LMA 4（新泽西北部近岸）每年 4/30–5/31、LMA 5（新泽西南部近岸）每年 2/1–3/31 禁止捕捞和持有。两个 LMA 的分界本站未能核实，下面季节按两个禁期都避开的保守写法。
+    license: 用笼子抓要休闲龙虾笼执照（问 (609) 748-2020）；潜水手抓不需要笼执照。钓鱼登记见上。
+    min_size: 头胸甲长 3⅜ 英寸（约 8.6 cm）以上、5¼ 英寸（约 13.3 cm）以下（从眼窝后缘沿中线量到头胸甲后缘）。
+    bag_limit: 每人 6 只。
+    seasons:
+      - open:
+          - from: 06-01
+            to: 01-31
+          - from: 04-01
+            to: 04-29
+        note: 保守写法：2/1–3/31（LMA 5）和 4/30–5/31（LMA 4）都标为关闭；实际只关闭各自 LMA，查 LMA 地图。
+    methods: 龙虾笼（要执照）或潜水手抓；禁止用鱼枪、鱼叉、鱼钩等穿刺工具。
+    other:
+      - 抱卵、卵被刮掉或尾部有 V 形缺刻的母龙虾不能留。
+      - 海上不准持有或上岸龙虾残肢（要整只）；不准出售。
+      - 州人工鱼礁上除指定的 full access zone 外不准放龙虾笼、鱼笼和海螺笼；full access zone 内只能日出到日落之间放和收。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/75691769/medium.jpg
+  credit: (c) Roger Rittmaster, some rights reserved (CC BY), uploaded by Roger Rittmaster
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/75691769

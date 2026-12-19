@@ -1,0 +1,178 @@
+name_zh: 新泽西
+name_en: New Jersey
+coast: atlantic
+order: 7
+timezone: America/New_York
+agency:
+  name: 新泽西州环境保护局鱼类与野生动物处（NJDEP Division of Fish & Wildlife，Marine Fisheries）
+  url: https://dep.nj.gov/njfw/fishing/marine/
+license_summary: |
+  新泽西海水钓鱼不需要钓鱼执照，但 16 岁及以上在新泽西海水（大西洋、各海湾河口、特拉华湾）钓鱼，要先在 NJ Saltwater Recreational Registry 免费登记（saltwaterregistry.nj.gov）；登记按自然年有效，每年 12/31 到期要重新登记，18 岁以上要提供证件。只坐登记过的出租船（party/charter boat）钓鱼的乘客不用登记。纽约的登记在新泽西不通用。
+  · 挖蛤、采贻贝、牡蛎、扇贝（所有底栖贝类，海螺除外）要州贝类执照（Shellfish License）：居民 $10、非居民 $20（非居民执照只在 6–9 月有效）、14 岁以下 $2；只能在 DEP 分类为 Approved 或季节性 Conditionally Approved 的水域、日出到日落之间，星期日不准采（Navesink、Shrewsbury 河的季节性开放区 11/1–4/30 除外）。
+  · 捕蓝蟹用手线、折叠蟹笼、抄网不要执照；用 1–2 个不可折叠的 Chesapeake 式蟹笼或 1–2 条 trot line 要买 $2 的非商业蟹笼执照；冬季蟹耙（crab dredge）$15。
+  · 用笼子抓龙虾要休闲龙虾笼执照（问 (609) 748-2020）；潜水手抓不要笼执照。
+  · 钓金枪鱼、鲨鱼、剑鱼等高度洄游鱼类，船上还要联邦 HMS Angling Permit（出租船由船方持证）。
+  · 执照和登记都在 NJDEP Fish & Wildlife 网上执照系统或持证代理点办理。
+zones:
+  - id: atlantic-coast
+    name_zh: 大西洋沿岸区
+    short_zh: 大西洋沿岸
+    name_en: Atlantic Coast (Sandy Hook to Cape May)
+    range: 从纽约港新泽西一侧、Raritan 湾和 Sandy Hook 湾，沿大西洋海岸一直到 Cape May 的所有海水：离岸 0–3 海里的大西洋，以及岛后面的海湾、河口和潮汐河（Navesink、Shrewsbury、Shark River、Manasquan、Barnegat 湾、Great Bay、Great Egg Harbor、Cape May 一带的后湾），止于 Cape May Point 至 Cape Henlopen 的 COLREGS 线。
+  - id: delaware-bay
+    name_zh: 特拉华湾区
+    short_zh: 特拉华湾
+    name_en: Delaware Bay & Tributaries
+    range: COLREGS 线（Cape May Point–Cape Henlopen）以西的特拉华湾及其支流，以及潮汐特拉华河；不含 Cape May 运河渡轮码头以东部分。fluke 在这里最小尺寸是 17 英寸（沿岸区是 18 英寸）；Salem River 到 Calhoun St 大桥之间的特拉华河另有条纹鲈季节。
+waters:
+  - id: bays
+    name_zh: 沿岸海湾与河口
+    short_zh: 海湾河口
+    zone: atlantic-coast
+    description: 大西洋沿岸区里除了离岸 0–3 海里大西洋以外的海水：Raritan 湾、Sandy Hook 湾、Navesink 和 Shrewsbury 河、Shark River、Manasquan 河、Barnegat 湾、Great Bay、Great Egg Harbor 湾和 Cape May 后湾等。条纹鲈在这些水域 1–2 月关闭（3/1–12/31 开放），大西洋 0–3 海里全年开放。
+regions:
+  - id: north
+    name_zh: 北部海岸（Monmouth 县）
+    description: Sandy Hook 到 Manasquan Inlet。Sandy Hook 属联邦 Gateway 国家休闲区，海滩冲浪钓条纹鲈、蓝鱼；Atlantic Highlands、Belmar、Point Pleasant Beach、Brielle 是派对船集中的港口，离纽约市近，Atlantic Highlands 有 Seastreak 渡轮通曼哈顿。Navesink、Shrewsbury 河夏秋捕蓝蟹，冬季可挖蛤。
+    zones: [ atlantic-coast ]
+    tide_station: { id: "8531680", name: "Sandy Hook, Fort Hancock", lat: 40.4669, lng: -74.0094 }
+  - id: central
+    name_zh: 中部海岸（Ocean 县）
+    description: Island Beach 州立公园、Barnegat 湾和 Long Beach Island。Island Beach 州立公园有大片未开发的沙滩，冲浪钓条纹鲈、fluke；Barnegat 湾是新泽西捕蓝蟹、挖硬壳蛤最好的地方之一，Sedge Island 海洋保护区对休闲挖蛤开放；Barnegat Light 有出海船。
+    zones: [ atlantic-coast ]
+    tide_station: { id: "8533615", name: "Barnegat Inlet, USCG Station", lat: 39.7617, lng: -74.1117 }
+  - id: south
+    name_zh: 南部海岸（Atlantic、Cape May 县）
+    description: Great Bay、Atlantic City、Ocean City、Somers Point 到 Cape May。防波堤和码头钓 fluke、黑鱼、条纹鲈，后湾捕蓝蟹、挖蛤；Cape May 是候鸟和秋季条纹鲈迁徙的重要地点。
+    zones: [ atlantic-coast ]
+    tide_station: { id: "8534720", name: "Atlantic City (Ocean)", lat: 39.3567, lng: -74.4181 }
+  - id: delaware-bay
+    name_zh: 特拉华湾
+    description: Cape May 县西侧和 Cumberland 县的特拉华湾岸。Fortescue 一带春季钓犬牙石首鱼（weakfish）、黑鼓、条纹鲈，夏季捕蓝蟹；5–6 月鲎（马蹄蟹）上岸产卵，禁止捕捉。
+    zones: [ delaware-bay ]
+    tide_station: { id: "8536931", name: "Fortescue Creek", lat: 39.2383, lng: -75.175 }
+alerts:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 官方网页版）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+    note: 2026-10-05 更新。截至 2026-12-19：条纹鲈海洋和海湾都开放（只留 28–31 英寸 1 条），黑鲈 11/1–12/31 每日 15 条，黑鱼 11/16–12/31 每日 5 条；fluke 已于 9/25 结束。NJDEP 官网（dep.nj.gov）有机器人防护，本站从官方合作的 eRegulations 电子手册取数据，有疑问打 Marine Fisheries (609) 748-2020。
+  - title: NJ 贝类和甲壳类规定（蓝蟹、龙虾、挖蛤执照）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+    note: 采贝前必须查 NJDEP 海洋水质监测局（Bureau of Marine Water Monitoring）的贝类水域分类图，只能在 Approved 或当季的 Conditionally/Seasonally Approved 水域采；大雨后会临时关闭。分类图和临时关闭问 (609) 748-2000。
+  - title: NJ 鱼蟹食用健康建议（Fish Smart, Eat Smart）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/health-advisory
+    note: Newark Bay Complex（Newark 湾、Hackensack 河和 Passaic 河下游、Arthur Kill、Kill Van Kull）禁止捕任何螃蟹；其他北部水域的条纹鲈、蓝鱼、蓝蟹也有二噁英、PCB 食用建议，吃之前查 Fish Smart–Eat Smart NJ 网站。
+activities:
+  tidepool:
+    intro: |
+      新泽西的"赶海"就是在 Barnegat 湾、Great Bay、Cape May 后湾等浅水湾里挖硬壳蛤（quahog），以及在 Navesink、Shrewsbury 河挖蛤。新泽西没有礁石潮池。和纽约不同，新泽西所有人挖蛤都要州贝类执照，非居民执照只在 6–9 月有效；而且只能在 DEP 分类为 Approved 或当季 Conditionally Approved 的水域、日出到日落之间挖。
+      新手最推荐的是 Barnegat 湾的 Sedge Island 海洋保护区（Sedge Island Marine Conservation Zone）：禁止商业采捕，州里还在这里放养硬壳蛤。低潮时在齐膝深的沙泥底用脚踩（treading）或小耙子就能找到。
+    rules:
+      - 必须有州贝类执照（居民 $10、非居民 $20 只限 6–9 月、14 岁以下 $2）；执照包括硬壳蛤、软壳蛤、浪蛤（surf clam）、牡蛎、海湾扇贝、贻贝等所有底栖贝类（海螺除外）。
+      - 每人每日所有贝类合计最多 150 个；硬壳蛤壳长 ≥1½ 英寸（约 3.8 cm），小的要立即埋回原处。Great Bay、特拉华湾、Mullica、Great Egg Harbor 和 Tuckahoe 河的牡蛎床另有季节和尺寸，问 Nacote Creek 或 Delaware Bay 贝类办公室。
+      - 只能在 NJDEP 分类为 Approved（全年）或 Conditionally/Seasonally Approved（当季）的水域采；Condemned（禁采）水域连当饵都不准采，紧邻 Condemned 水域的海滩上也不准捡浪蛤。采之前查当年的贝类水域分类图（代理点、贝类办公室有，或打 (609) 748-2000）。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 星期日可以）。
+      - 公共水底只能用手工工具（耙子、夹钳、脚踩），禁止拖网。不准进入养殖租用区（用 PVC 管或木桩标出），违者最高罚 $3,000 并没收工具。
+      - 采牡蛎时带出来的空壳要当场挑出来放回原处。
+      - 鲎（马蹄蟹）、钻纹龟（diamondback terrapin）禁止捕捉。
+    gear:
+      - 潮汐表（低潮前后 1–2 小时最好）
+      - 旧运动鞋或潜水靴（防碎壳割脚）
+      - 蛤耙（scratch rake）或园艺手耙；深一点的水用 Shinnecock 式长柄耙
+      - 1½ 英寸量规
+      - 漂浮篮子或网袋
+      - 州贝类执照（随身带）
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NJ Fish & Wildlife Digest：Clamming in New Jersey（Sedge Island 海洋保护区）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/clamming-in-new-jersey
+      - title: NJ Fish & Wildlife 2026 Marine Digest（PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26NJMD_LR.pdf
+  shore:
+    intro: |
+      新泽西岸上的玩法：春秋从 Sandy Hook 到 Cape May 的海滩冲浪钓条纹鲈和蓝鱼，夏季在海湾、码头和防波堤钓 fluke（夏季比目鱼），秋冬在各个 inlet 的防波堤钓黑鱼（tautog）；夏秋在海湾码头、桥边捕蓝蟹，这是新泽西最普及的家庭活动。16 岁以上钓鱼要先在 NJ Saltwater Recreational Registry 免费登记，捕蟹不用。
+      季节大致是：3–5 月冬比目鱼、条纹鲈进湾，5–6 月犬牙石首鱼、黑鼓（特拉华湾），5–9 月 fluke，6–10 月蓝蟹和 kingfish，10–12 月条纹鲈、蓝鱼秋季迁徙，11–12 月和 1–2 月黑鱼。
+    rules:
+      - 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记，每年 12/31 到期；只坐登记过的出租船的乘客免。
+      - 条纹鲈只能留 28–31 英寸（约 71–79 cm）、每人每日 1 条：大西洋 0–3 海里全年开放；海湾、河口等其他海水 3/1–12/31；特拉华河 Calhoun St 大桥到 Salem River 一段 3 月和 6/1–12/31；联邦水域（3 海里外）禁止。用饵钓必须用不偏的圆钩；禁止用鱼钩（gaff）挑条纹鲈；只能钩钓或鱼枪。参加 Striped Bass Bonus Program 的可以另留 1 条 24 至不足 28 英寸的（5/15–12/31，每张许可 1 条）。
+      - fluke（夏季比目鱼）5/4–9/25：一般水域 ≥18 英寸、每日 3 条；特拉华湾 ≥17 英寸、3 条；Island Beach 州立公园岸钓 ≥16 英寸、2 条。可以把一条合法尺寸的 fluke 切片当饵，但鱼架要完整保留以便量尺寸。
+      - 黑鲈 ≥12.5 英寸（不含尾丝）：5/15–6/21 每日 10 条，6/22–9/22 每日 1 条，9/23–10/31 每日 10 条，11/1–12/31 每日 15 条。porgy ≥10 英寸、每日 30 条，1/1–6/30 和 9/1–12/31（7–8 月关闭）。蓝鱼不限尺寸，每日 5 条（持联邦许可的出租船上 7 条）。
+      - 黑鱼 ≥15 英寸：1/1–2/28 每日 4 条，4 月 4 条，8/1–11/15 每日 1 条，11/16–12/31 每日 5 条（3 月、5–7 月关闭）。犬牙石首鱼 ≥13 英寸、每日 1 条。冬比目鱼 3/1–12/31、≥12 英寸、每日 2 条。黑鼓 ≥16 英寸、3 条。
+      - 有尺寸限制的鱼和所有比目鱼上岸前不准切片（fluke 当饵的那一条除外）；不准持有之前航次钓的鱼。故意杀死的鱼计入限额，不准扔回水里。
+      - 只能用手线或竿钓；自用饵鱼可以不要执照用直径 ≤20 英尺的手抛网、≤50 英尺的拖网、≤4 英尺见方的提网、≤5 个 killipot。禁止持有河鲱（alewife、blueback herring）、大西洋鲟、短吻鲟、钻纹龟，美洲西鲱只在特拉华河可留。
+      - 蓝蟹：硬壳 ≥4½ 英寸、软壳 ≥3½ 英寸、peeler ≥3 英寸（量蟹壳两侧尖刺之间），每人每日最多 1 蒲式耳；抱卵母蟹和小蟹立即放回；Newark Bay Complex 禁止捕蟹。手线、折叠蟹笼、抄网不要执照。
+      - Chesapeake 式蟹笼（最多 2 个，或 2 条 trot line，要 $2 执照）：特拉华湾 4/6–12/4、其他水域 3/15–11/30；要标 9 位 CID 号，至少每 72 小时收一次，浮标不能用浮绳；不能放在宽度不到 50 英尺的小河里或妨碍航行；必须有可降解逃生板（≥6½×5 英寸），在宽度不到 150 英尺的水域或人工 lagoon 里还要装防龟装置（开口不大于 2×6 英寸）。Cohansey 河、Fortescue 等特拉华湾小河、West 和 Bidwell 溪、Cape May 运河、Hammock Cove、Sedge Islands WMA 附近禁止放蟹笼。
+    gear:
+      - 10–12 英尺冲浪竿（海滩、防波堤）、7 英尺中型竿（码头、海湾）
+      - fluke 钓组和 bucktail、沙蚕、鱿鱼条、油鲱块；钓黑鱼用绿蟹、白蟹和 jighead
+      - 量鱼尺（fluke、黑鲈、条纹鲈的 slot 都要量准）
+      - 捕蟹：蟹网（ring net）、折叠方笼或金字塔笼、手线、长柄抄网、量蟹尺、蒲式耳篮；饵用鸡脖子、鸡腿或油鲱
+      - 防波堤上用带钉防滑鞋（korkers），夜钓带头灯
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鱼类规定（钓法、饵鱼、切片、禁捕物种，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ 贝类和甲壳类规定（蓝蟹、蟹笼）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NJ Fish & Wildlife Digest：Crabbing in New Jersey
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/crabbing-in-new-jersey
+      - title: NJ Striped Bass Bonus Program
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/striped-bass-bonus-program
+      - title: NJ Fish & Wildlife 2026 Marine Digest（PDF，含登记说明）
+        url: https://www.eregulations.com/assets/docs/guides/26NJMD_LR.pdf
+  boat:
+    intro: |
+      新泽西派对船（party boat / head boat）很多，北部 Atlantic Highlands、Belmar、Point Pleasant Beach、Brielle 离纽约市一小时车程，船大、全年出海：夏季 fluke，秋季黑鲈、porgy，冬季黑鱼和条纹鲈，还有远海沉船黑鲈、tilefish 和峡谷金枪鱼长航次。南部 Barnegat Light、Somers Point、Cape May 也有船。坐登记过的出租船不用自己登记。
+      新泽西外海冬季风浪大，航次经常因天气取消；晕船的人选湾内或半日航次。
+    rules:
+      - 只坐登记过的出租船钓鱼不用自己登记；自己开船的每个 16 岁以上钓鱼的人都要 NJ 免费登记。
+      - 新泽西规定适用于在州水域持有或在新泽西上岸的所有鱼，不论在哪里钓的。fluke、黑鲈在联邦水域的规定要查 NOAA（2026 年联邦不另设，按上岸州执行）。
+      - 条纹鲈在联邦水域（3 海里外）禁止钓捕和持有。
+      - 蓝鱼在持联邦许可的出租船上每人 7 条；cobia ≥43 英寸、每人 1 条、每船 2 条；大西洋鳕鱼 ≥23 英寸、每日 5 条（1/1–5/31、9/1–12/31）；haddock ≥18 英寸、pollock ≥19 英寸，不限量。
+      - 鲨鱼：大型沿岸鲨和锤头鲨在州水域 5/15–7/15 关闭；锤头鲨 ≥78 英寸叉长，其他可留鲨鱼 ≥54 英寸，每人每趟 1 条；shortfin mako 禁止持有；用饵钓鲨鱼必须用非不锈钢、不偏的圆钩（飞蝇和假饵除外）。
+      - 金枪鱼、鲨鱼、剑鱼：私人船要联邦 HMS Angling Permit。黄鳍金枪鱼 ≥27 英寸、每人每日 3 条；蓝鳍金枪鱼按 NOAA 当年公告（2026 年私人船 27–73 英寸每船每日 2 条，trophy 已关闭）。
+      - 龙虾 3⅜–5¼ 英寸、每人 6 只，LMA 4 每年 4/30–5/31 禁止、LMA 5 每年 2/1–3/31 禁止；抱卵或 V 形缺刻的母龙虾不能留；禁止用鱼枪、鱼叉、鱼钩抓龙虾。
+      - 派对船（15 人以上）有特别许可才能在海上切片；其他船有尺寸限制的鱼要整条带回。
+    gear:
+      - 晕船药
+      - 派对船一般提供竿和饵（可租竿），自带的话：7 英尺中型竿、高低钩钓组、6–12 盎司铅坠（远海沉船更重）
+      - 冷藏箱和冰、手套
+      - 现金（船员小费、洗鱼费）
+      - 冬季航次：防水外套、保暖层
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鲨鱼规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/sharks
+      - title: NJ 贝类和甲壳类规定（龙虾）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NOAA HMS 蓝鳍金枪鱼休闲季节与限额（2026）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+  dive:
+    intro: 新泽西外海有大量沉船和州人工鱼礁，是东海岸有名的沉船潜水区，礁上有黑鱼、黑鲈、fluke、龙虾、Jonah 蟹和珊瑚，夏季温跃层以上水温可到 70°F 左右；主要坐专门的潜水船出海。潜水员可以用鱼枪打黑鱼、黑鲈等，按钓鱼的尺寸和限额；龙虾只能手抓。
+    rules:
+      - 鱼枪：完全潜入水中时可以用鱼枪、鱼叉打新泽西管理的任何鱼种，龙虾除外；打之前要自己确认鱼够尺寸。条纹鲈可以用鱼枪（尺寸 28–31 英寸、每日 1 条），但不能用 gaff。
+      - 龙虾：3⅜–5¼ 英寸（头胸甲长）、每人 6 只；LMA 4 每年 4/30–5/31、LMA 5 每年 2/1–3/31 禁止；禁止用鱼枪、鱼叉等穿刺工具抓龙虾；抱卵或 V 形缺刻的母龙虾不能留；不准卖。
+      - 潜水采贝同样要贝类执照，只能在 Approved 水域、日出到日落。
+      - 人工鱼礁上除指定的 full access zone 外不准放龙虾笼、鱼笼。
+      - 16 岁以上用鱼枪打鱼同样要 NJ 免费登记（本站理解，鱼枪属于海水钓鱼）。
+    gear:
+      - 7 mm 湿衣或干衣（温跃层以下明显变冷）
+      - 潜水旗和浮标、潜水灯
+      - 量龙虾尺、网袋、手套
+      - 鱼枪（打鱼用）
+    sources:
+      - title: NJ 鱼类规定（鱼枪条款）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ 贝类和甲壳类规定（龙虾）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NJ Fish & Wildlife Digest：Beneath the Waves（新泽西沉船潜水）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/beneath-the-waves-dive-into-new-jersey-wrecks
+mpa:
+  file: mpa-nj.geojson
+  source: NOAA / NJDEP
+  url: https://www.ecfr.gov/current/title-50/part-648/section-648.148
+verified: 2026-12-19

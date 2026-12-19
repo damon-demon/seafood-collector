@@ -1,0 +1,155 @@
+name_zh: 大西洋浪蛤
+name_en: Atlantic Surfclam
+scientific: Spisula solidissima
+aliases: [ 浪蛤, 海蛤, 大蛤蜊, surf clam, surfclam, sea clam, hen clam, bar clam, skimmer clam ]
+category: clam
+edibility: 3
+edibility_note: 肉多但偏韧，煮熟后白肉温和带甜；最适合切碎做蛤肉巧达浓汤（chowder）、炸蛤条（clam strips）、酿蛤，美国市售的罐头碎蛤肉、炸蛤条、巧达汤常用它（NOAA）。整只白灼会嚼不动。
+activities: [ tidepool ]
+summary: 西北大西洋最大的双壳贝，住在海滩浪区和外海沙底；退大潮时在海滩最低处的浪区沙里能踩到，暴风浪过后也常被冲上海滩，几只就能煮一大锅巧达汤。
+identification: |
+  壳又厚又重，近三角形、边缘圆钝，黄白到奶白色，表面有一圈圈同心生长纹，外面有一层很薄的黄褐色壳皮（常磨掉）；两壳合上时后端略留缝。
+  一般 4–7 英寸（约 10–18 cm），最大约 8.9 英寸（约 23 cm），7.9 英寸以上很少见（NOAA）。浅埋在沙面下，虹管很短。寿命可达 35 年。
+lookalikes:
+  - name: 硬壳蛤（Hard Clam / Quahog）
+    species: hard-clam
+    note: 壳圆厚、灰白，表面同心纹更粗，壳内后缘常有紫色；多在海湾、河口的泥沙滩，不在开放海滩的浪区。法规按 quahog 另算。
+  - name: 北极蛤（Ocean Quahog）
+    scientific: Arctica islandica
+    note: 圆形，壳皮厚而发黑褐色；住在外海较深的冷水沙底，海滩上很少见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/384934266/medium.jpg
+      credit: (c) Vsevolod Rudyi, some rights reserved (CC BY), uploaded by Vsevolod Rudyi
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/384934266
+  - name: 软壳蛤（Softshell Clam / Steamer）
+    species: softshell-clam
+    note: 壳又薄又脆、长椭圆形，虹管很长、末端深色，深埋在河口泥滩里；浪蛤壳厚、三角形、浅埋在海滩沙里。
+  - name: 皮斯莫蛤（Pismo Clam）
+    species: pismo-clam
+    note: 加州海滩浪区的"同生态位"大蛤，壳光滑带褐色光泽、更圆；只分布在太平洋。
+habitat: |
+  西北大西洋从加拿大圣劳伦斯湾南部到北卡 Cape Hatteras；以乔治浅滩（Georges Bank）、长岛南岸、新泽西和德玛瓦（Delmarva）半岛外海最多。
+  喜欢水流和波浪强的地方：从海滩浪区（低潮线附近）到 160 英尺以上深的中粗沙、砾石底，浅浅地埋在沙面下滤食浮游植物。幼贝多在 30–80 英尺深的细沙里。冬季风暴常把大量浪蛤冲上海滩。
+distribution:
+  nh: [ hampton-seabrook, rye ]
+  ma: [ north-shore, cape-cod, islands ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ny: [ nyc, south-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: |
+    休闲采集只能用手（NOAA）：大退潮时在开放海滩最低处、浪刚退下去的湿沙里，用脚慢慢踩或拖着脚走（"脚踩法"），碰到硬硬的一块就弯腰用手或小铲挖出来；也可以站在齐膝深的浪区里用脚找。
+    暴风浪过后去海滩捡被冲上来的浪蛤，但要先确认那片海滩对应的水域是开放可采的，有的州规定这一点。
+  gear: 潮汐表、防水靴或连体防水裤、网袋或桶、手套，冷天要防寒；可带一把小铲或 clam rake。很多州要求贝类执照，马萨诸塞等州由各镇发贝类许可，先查本州规定。
+  best_time: 春秋大潮（新月、满月前后）的负潮最好；冬季风暴过后海滩上捡到的多。夏季赤潮期间留意贝毒公告。
+  tips: 冲上岸的蛤要挑活的（壳紧闭或一碰就合、闻起来没有异味），张口不合的、晒了很久的不要。浪区踩蛤时别背对海浪。
+eating:
+  taste: 煮熟后肉白、温和微甜，口感有嚼劲（NOAA）；足部（俗称"舌头"）最好吃、最适合切条油炸。
+  prep: |
+    沙多：先用海水泡几小时吐沙，或直接用小刀从两壳缝里切断闭壳肌开壳，取出肉后剪掉深色的消化腺（肚子）和外套膜边缘的沙，用清水把沙冲干净。
+    足部和闭壳肌切条或切碎；外套膜可以剁碎做汤馅。中国市场上常见的"北极贝"多是加拿大产的同科近亲 Stimpson's surfclam（Mactromeris polynyma）的足部，和大西洋浪蛤不是同一种。
+  recipes: [ 新英格兰蛤肉巧达浓汤（clam chowder）, 炸蛤条（fried clam strips）, 酿蛤（stuffed clams）, 蛤肉炒韭菜, 蛤肉蒸蛋 ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类会富集麻痹性贝毒（PSP，新英格兰俗称"red tide"，由 Alexandrium 藻引起）等藻毒素，外观看不出来，加热和冷冻都破坏不了；PSP 严重时可致命。东北各州都有贝毒监测，一检出就关闭采集——采前查所在州（或镇）的贝类关闭公告。
+    - 污染分类：各州按水质给贝类水域分级，被判为禁止（prohibited / condemned）的水域不能采，冲上那片海滩的浪蛤也不行。新泽西：法规明确禁止在毗邻 condemned 水域的海滩上采浪蛤。
+    - 吃后嘴唇、舌头、指尖发麻、恶心、头晕，立即就医或打 911。
+    - 弧菌（Vibrio）：夏季生吃或半生吃贝类容易感染，采后尽快冷藏，煮熟再吃。
+    - 冬季浪区冷水和涌浪危险，不要独自下水踩蛤。
+regulations:
+  nh:
+    status: restricted
+    status_note: 只限 NH 居民、自用，不用执照、不限量；只能在开放水域、低潮线以外 500 英尺以内挖。
+    license: 不用执照，但只限 NH 居民。非居民不能挖。联邦水域每人 2 bushel，但 NH 州水域只能在岸边 500 英尺内采。
+    min_size: 没有最小尺寸。
+    bag_limit: 不限量（只能自用）。
+    methods: 徒手或手持工具；用 dredge 采的不能把空壳丢回州水域。
+    other:
+      - NH 大部分沿海水域开放采贝，但浪蛤（surf clam）和 mahogany quahog 只能在海岸到低潮线外 500 英尺之间采来吃。
+      - 不能卖。暴风后常有浪蛤被冲上沙滩，捡之前也要确认当地没有关闭（热线 1-800-43-CLAMS）。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24–27 页 Other Bivalve Mollusks）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+      - title: N.H. Admin. Code Fis 606.01 Restrictions on Certain Clam Species（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.01
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 浪蛤（sea clam）在潮下带沙底，休闲采也要镇许可（各镇把它算作贝类），只在开放区。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 最长处至少 5 英寸（12.7 cm），允许 5% 误差（322 CMR 6.08）。
+    bag_limit: 按镇规定，例如 Ipswich 每个许可每日 30 个；Wellfleet 每周 1 蒲式耳。联邦水域休闲每人每日 2 蒲式耳。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+    sources:
+      - title: 322 CMR 6.08 Surf Clam and Ocean Quahog Fisheries（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-08
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域浪蛤）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 季节和开放区域同硬壳蛤；南岸沙滩低潮线以下、Sakonnet River 和 Block Island 有分布，大风暴后常有冲上海滩的。
+    license: 罗得岛居民不需要执照；12 岁以上非居民要非居民贝类执照（14 日 $11；年度 $200；非居民业主 $25）。Block Island 另需 New Shoreham 镇执照。
+    min_size: 沿长轴至少 5 英寸（约 12.7 cm）。
+    bag_limit: 一般水域：居民每人每日 ½ bushel、持证非居民 1 peck。贝类管理区：居民 1 peck、非居民 ½ peck。Block Island（镇规定 sea clams）：5/15–10/12 每人每日 4 夸脱，10/13–次年 5/14 每日 8 夸脱。
+    methods: 徒手或蛤耙（齿距至少 1 英寸）；休闲不能用拖网。
+    other:
+      - 冲上海滩的浪蛤如果已经张口或不会闭壳，说明已死，不要捡来吃。
+      - 水质关闭、日落禁采、不能卖等规定同硬壳蛤。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.13 Surf Clams）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: Town of New Shoreham：Shellfishing（2026 Shellfish Guide）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 只能在 DEC 认证水域采。大西洋沿岸 Rockaway Point 线以东是认证水域（纽约市唯一例外）；但 Gateway 国家游憩区（Breezy Point、Jacob Riis 等）全区禁止采贝。
+    license: 不需要 DEC 许可。
+    min_size: 壳长 3 英寸（约 7.6 cm）；在大西洋采来食用的要 4 英寸（约 10 cm）。
+    bag_limit: 每人每日 1 蒲式耳。
+    methods: 手采（风暴后海滩上常被冲上来）；机械采要特别许可。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+      - title: DEC 不认证贝类区官方描述（Part 41）
+        url: https://dec.ny.gov/things-to-do/shellfishing/closures
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 海滩上捡浪蛤也要州贝类执照（非居民只限 6–9 月）；紧邻 Condemned 水域的海滩上禁止捡。
+    license: 要州贝类执照：居民 $10；非居民 $20，只在 6–9 月有效；14 岁以下 $2。
+    min_size: 州休闲法规没有列浪蛤尺寸。
+    bag_limit: 每人每日所有贝类合计 150 个。
+    methods: 手采（风暴后海滩上常被冲上来）。
+    other:
+      - 只能在 NJDEP 分类为 Approved 或当季 Conditionally/Seasonally Approved 的水域采；采前查 NJDEP 海洋水质监测局的贝类水域分类图（(609) 748-2000）。Condemned 水域连当饵都不准采。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 除外）。
+      - 公共水底只能用手工工具，禁止拖网；不准进入养殖租用区（罚款最高 $3,000）。
+      - 联邦水域休闲浪蛤每人 2 蒲式耳（NOAA），上岸新泽西仍要遵守州规定。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/30325678/medium.jpg
+  credit: (c) Smithsonian Environmental Research Center, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/30325678

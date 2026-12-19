@@ -1,0 +1,50 @@
+state: me
+region: south-coast
+zone: zone-1
+name_zh: Fort Foster 公园（Kittery）
+name_en: Fort Foster Park, Kittery Point
+kind: pier
+activities: [ shore, tidepool ]
+coords: { lat: 43.06802, lng: -70.68854 }
+summary: 缅因最南端、Gerrish Island 上的 Kittery 镇立公园，守着 Piscataqua 河口和 Portsmouth 港口。有钓鱼码头、礁岸和小沙滩，春末到秋季钓条纹鲈、鲭鱼和小青鳕，退潮时礁石上能看潮池、拾玉黍螺。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 5 月下旬到 10 月，在码头和礁岸抛铅笔米诺、软胶鱼，或用沙蚕/鲭鱼块配 circle hook。只能留 28–31 英寸 1 条。
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 7–9 月鱼群进河口时在码头用串钩钓。
+  - id: pollock
+    activities: [ shore ]
+    note: 夏秋码头边常有成群的小青鳕（harbor pollock）。
+  - id: winter-flounder
+    activities: [ shore ]
+    note: 春季在码头附近泥沙底用沙蚕贴底钓，最小 12 英寸。
+  - id: atlantic-rock-crab
+    activities: [ tidepool, shore ]
+    note: 退潮翻石头或在码头用钓线绑鱼头钓；徒手或钓线不需要执照。
+  - id: periwinkle
+    activities: [ tidepool ]
+  - id: blue-mussel
+    activities: [ tidepool ]
+    note: 河口靠近港口和船道，水质不稳定；采来吃前务必查 DMR 关闭地图。
+  - id: atlantic-seaweed
+    activities: [ tidepool ]
+best_time: 条纹鲈 5 月下旬–10 月，涨潮前后和清晨傍晚最好；鲭鱼 7–9 月；潮池在大退潮前后 1.5 小时。
+access: 从 Kittery 沿 Route 103 到 Kittery Point，再上 Gerrish Island 的 Pocahontas Road。公园收费（门票/停车），开放季节和时间按 Kittery 镇公告；有大停车场、游乐场和钓鱼码头。附近 Fort McClary 礁岸也能钓，但停车位很少。
+mpa:
+  status: none
+  note: 不在海洋保护区内。河口对岸是新罕布什尔（New Castle），越过州界钓要守 NH 的规定。
+hazards:
+  - Piscataqua 河口潮流很急，礁岸边不要下水；涨潮时注意退路。
+  - 礁石上的海藻、藤壶很滑很割，穿防滑鞋。
+tips:
+  - 夏季周末人多，早到。
+  - Kittery 有镇贝类条例，在镇滩涂挖蛤要先买镇执照。
+sources:
+  - title: DMR Angler's Guide：Kittery to Cape Elizabeth（Fort Foster、Fort McClary、Seapoint Beach）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
+  - title: DMR General Town Shellfish Information（Kittery 镇条例）
+    url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+verified: 2026-12-19
+tide_station: { id: "8419688", name: Gerrish Island, distance_km: 0.7 }

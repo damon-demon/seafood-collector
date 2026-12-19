@@ -1,0 +1,208 @@
+name_zh: 夏牙鲆
+name_en: Summer Flounder (Fluke)
+scientific: Paralichthys dentatus
+aliases: [ 夏季比目鱼, 左口鱼, 牙鲆, fluke, summer flounder, doormat（大鱼）, 比目鱼 ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 肉白、细嫩、几乎无小刺，和日料里的 hirame（牙鲆，同属）一样可以做刺身；清蒸、香煎、炸鱼排都好吃，是东岸最受欢迎的比目鱼。
+activities: [ shore, boat, dive ]
+summary: 美国东岸夏天最受欢迎的比目鱼，从马萨诸塞到北卡的沙底海湾、港口和近岸都有，嘴大牙利、会主动追饵，船上漂流钓、岸边抛投都能抓，大的叫"doormat（门垫）"。
+identification: |
+  典型比目鱼：身体扁平，两眼都在左侧（有眼面朝上、背鳍朝上时眼在左边，所以叫"左口"）。有眼一面褐色、灰色到暗绿，会随底质变色；无眼一面白色。
+  有眼一面散布许多眼状斑（ocellated spots），其中至少 5 个较明显的深色斑排成"X"形（像骰子的五点），是最好认的特征。嘴大、上颌伸到眼睛后方，有尖利的牙齿。
+  公鱼一般 2 英尺以内，母鱼可达 3 英尺（约 90 cm）；常见 15–22 英寸、1–5 磅。
+lookalikes:
+  - name: 美首鲽（Winter Flounder）
+    species: winter-flounder
+    note: 眼睛在右侧、嘴很小、身上没有眼状斑，侧线平直；冬春在港湾浅水，夏季较少上钩。
+  - name: 窗鲆（Windowpane Flounder）
+    scientific: Scophthalmus aquosus
+    note: 也是左眼型，但身体极薄、对着光几乎透光，背鳍前几根鳍条游离呈流苏状；个头小，没有食用价值。马萨诸塞等州禁止持有。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/467812847/medium.jpg
+      credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/467812847
+  - name: 南方牙鲆（Southern Flounder）
+    scientific: Paralichthys lethostigma
+    note: 同属，主要在北卡以南和墨西哥湾，身上没有清楚的眼状斑（只有模糊的斑块）；南方各州按"flounder"另定规定。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70711277/medium.jpg
+      credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/70711277
+  - name: 加州比目鱼（California Halibut）
+    species: california-halibut
+    note: 西岸的同属近亲，长相、习性、吃法都很像，只分布在太平洋。
+habitat: |
+  大西洋西岸从加拿大新斯科舍到佛罗里达东岸，美国水域以马萨诸塞科德角到北卡 Cape Fear 之间最多。
+  成鱼春末夏初游进近岸浅水和河口、海湾（沙底、泥沙底、海草床、潮沟），半埋在沙里伏击小鱼、鱿鱼和虾蟹；秋季退到外海大陆架边缘产卵越冬。喜欢潮流冲刷、有落差的沙底：航道边、沙洲斜坡、桥墩和人工鱼礁旁。
+distribution:
+  nh: [ hampton-seabrook, rye ]
+  ma: [ cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: |
+    船钓：顺着潮流或风漂流，用 bucktail（鹿毛钩）加 Gulp 软饵或鱿鱼条贴底跳动，或用带亮片的钓组挂鱿鱼条、silverside、活 killifish（mummichog）拖底。
+    岸钓：海滩、码头、防波堤、河口用软胶鱼、bucktail 沿底慢拖。
+    潜水：在沙底找伏着的鱼用鱼枪打（各州是否允许、尺寸要求以本州为准）。
+  gear: 船钓 6.5–7 英尺中型竿、15–30 磅编织线加氟碳前导，1–4 盎司 bucktail 或铅坠；岸钓 8–10 英尺竿、1/2–1 盎司 jig 头配 3–5 英寸软饵；一定带大抄网。
+  best_time: 新英格兰大约 5–9 月（马萨诸塞以科德角南侧、群岛和 Buzzards Bay 为主），纽约、新泽西夏季最旺，秋季大鱼往外海走之前常在近岸沉船、鱼礁上集中。潮流稳定、水清的时候好。
+  tips: 咬口常是"顿一下"，先放一点线让它把饵吞进去再扬竿。各州尺寸限制都很高（常见 16–18 英寸以上），量好再留；放生的鱼尽量别离水太久。
+eating:
+  taste: 肉白、细嫩、清甜，几乎无小刺；新鲜的做刺身口感弹牙，鳍边肉（縁側）最香。
+  prep: 放血冰镇；四片切法（上下各两片）去皮取肉，或整条去内脏清蒸。皮可以吃（NOAA 资料）。
+  recipes: [ 清蒸左口鱼, 比目鱼刺身（hirame）, 椒盐比目鱼, 香煎比目鱼排 ]
+safety:
+  level: low
+  notes:
+    - 牙齿锋利，摘钩时用钳子。
+    - 生食有寄生虫风险，做刺身要极新鲜，稳妥起见先深度冷冻（如 -4°F/-20°C 冻 7 天）再吃。
+regulations:
+  nh:
+    status: open
+    status_note: NH 在夏鲆分布的北缘，偶尔才钓到。联邦对夏鲆的休闲规定 2026、2027 年暂停，按上岸州（NH）的规定。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 全长 15 英寸（约 38 cm）。
+    bag_limit: 不限量。
+    other:
+      - 休闲钓的夏鲆不能卖。
+      - 切片去皮后每片要保留至少 2 平方英寸连在一起的皮以便辨认。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 17 页 Summer Flounder）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 2026 年季节 5/24–9/23，季节外不能持有。岸钓和船钓最小尺寸不同。季节和尺寸每年春季按 ASMFC 方案重新定，2027 年规定未公布。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 岸钓至少 16.5 英寸（42 cm）；私人船和出租船至少 17.5 英寸（44 cm）。
+    bag_limit: 每人每日 5 条。
+    seasons:
+      - open:
+          - from: 05-24
+            to: 09-23
+        note: 2026 年季节；2027 年季节一般在春季公布。
+      - waters:
+          - new-bedford-harbor
+        open: []
+        note: New Bedford 港 PCB 禁采区禁取比目鱼等底栖鱼（105 CMR 260.005）。
+    other:
+      - 联邦水域的夏牙鲆措施 2026–2027 年暂停，船只按上岸州（MA）的规定。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 4/1–12/31 开放，每人每日 6 条、19 英寸；在 7 个指定岸钓特区从岸上钓，6 条里可以有 2 条 17 英寸以上的。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 19 英寸（约 48 cm）全长；岸钓特区从岸上钓时，其中 2 条可以是 17 英寸（约 43 cm）以上。
+    bag_limit: 每人每日 6 条。
+    seasons:
+      - open:
+          - from: 04-01
+            to: 12-31
+        note: 1/1–3/31 关闭。
+    methods: 钓竿、手线或鱼枪。
+    other:
+      - 岸钓特区（Summer Flounder Special Shore Areas）：Providence 的 India Point Park；Warwick 的 Conimicut Park 和 Rocky Point；Tiverton 的 Stone Bridge；Narragansett 的 Harbor of Refuge 东、西防波堤；Jamestown 的 Fort Wetherill；Newport 的 Fort Adams。只适用于站在岸上钓，船上不适用。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（§3.9 Summer Flounder）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 2026 年规定与 2025 年相同。在 DEEP 指定的加强岸钓点（Enhanced Opportunity Shore Fishing Sites）岸钓，最小尺寸放宽到 17 英寸。
+    license: 16 岁及以上要 Marine Waters Fishing License；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 5/4–8/1 至少 19 英寸（约 48 cm），8/2–10/15 至少 19.5 英寸（约 50 cm）全长；加强岸钓点岸钓 17 英寸（约 43 cm）。
+    bag_limit: 每人每日 3 条。
+    seasons:
+      - open:
+          - from: 05-04
+            to: 10-15
+        note: 5/4–8/1 最小 19 英寸，8/2–10/15 最小 19.5 英寸。
+      - waters:
+          - enhanced-shore
+        activities:
+          - shore
+        area: DEEP 指定的约 45 处加强岸钓点（现场有标牌）
+        open:
+          - from: 05-04
+            to: 10-15
+        note: 季节相同，岸钓最小尺寸 17 英寸。船钓的鱼不能拿到这里按 17 英寸算。
+    other:
+      - 在船上切片的话，每片都要达到最小长度，或者保留整副鱼骨架（rack）且骨架达到最小长度；在岸上或码头切片不受此限。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Enhanced Opportunity Shore Fishing Program（加强岸钓点名单）
+        url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+      - title: CT DEEP Marine Recreational Fishing：Regulatory Terms and Additional Restrictions
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/definitions
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 2026 年季节 5/4–10/15，截至 2026-12-19 已关闭；2027 年季节通常在春季公布。
+    license: 16 岁及以上要 DEC 免费登记（出租船乘客免）。
+    min_size: 5/4–8/1 为 19 英寸（约 48 cm）全长；8/2–10/15 为 19½ 英寸（约 50 cm）全长。
+    bag_limit: 每人每日 3 条。
+    seasons:
+      - open:
+          - from: 05-04
+            to: 10-15
+        note: 2026 年：5/4–8/1 最小 19 英寸，8/2–10/15 最小 19½ 英寸，每日都是 3 条。季节和尺寸每年由 DEC 按 ASMFC/MAFMC 配额调整。
+    methods: 钩钓。
+    other:
+      - 上岸前不能去头、去尾、切片、剥皮或以其他方式处理；唯一例外是可以把合法尺寸 fluke 白色一面的肉或皮切下当饵，暗色一面完整的鱼身要保留以便检查尺寸，并计入限额。
+      - 联邦对 fluke 的休闲规定 2026–2027 年免除，在联邦水域钓的按上岸州（纽约）规定执行。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 2026 年季节 5/4–9/25，截至 2026-12-19 已关闭；2027 年季节通常在春季公布。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 一般水域 18 英寸（约 46 cm）；特拉华湾及支流 17 英寸（约 43 cm）；Island Beach 州立公园岸钓 16 英寸（约 41 cm）。全长。
+    bag_limit: 每人每日 3 条；Island Beach 州立公园岸钓每日 2 条。
+    seasons:
+      - open:
+          - from: 05-04
+            to: 09-25
+        note: 2026 年两区相同；季节和尺寸每年按 ASMFC/MAFMC 配额调整。
+    methods: 钩钓或鱼枪。
+    other:
+      - 可以把每日限额中一条合法尺寸的 fluke 切片当饵，但鱼架（rack）要完整保留以便量尺寸；不准持有之前航次钓的任何 fluke 部位。
+      - 特拉华湾 17 英寸的 fluke 可以经 Cape May 运河（渡轮码头以东）运到 Wildwood 的 George Redding 大桥，途中钓具要收好、拆掉钓组。
+      - Island Beach 州立公园的特别规定只适用于岸钓（码头、防波堤、海滩、岸边、沼泽）。
+      - 联邦水域的 fluke 规定查 NOAA（2026 年联邦不另设，按上岸州规定）。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/188156909/medium.jpg
+  credit: (c) Jacob Jones, some rights reserved (CC BY-NC), uploaded by Jacob Jones
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/188156909

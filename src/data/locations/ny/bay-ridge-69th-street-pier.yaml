@@ -1,0 +1,56 @@
+state: ny
+region: nyc
+zone: ny-bight
+name_zh: Bay Ridge 69 街码头（AmVets Memorial Pier）
+name_en: American Veterans Memorial Pier (69th Street Pier), Bay Ridge, Brooklyn
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 40.6394
+  lng: -74.0378
+summary: 布鲁克林 Bay Ridge 伸进纽约港（Narrows 北口）的长码头，看得到 Verrazzano 大桥，水流急、水深。春秋条纹鲈和蓝鱼，夏季 porgy、fluke、黑鲈，秋季黑鱼，夏秋也有人捕蓝蟹。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋迁徙季，夜间退潮常有大鱼；28–31 英寸、每日 1 条，4/15–12/15，用饵必须直圆钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 ≥9½ 英寸、每日 30 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: ≥16 英寸；9/1–12/31 每日 6 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 码头桩柱和乱石边；NY Bight 区 10/15–12/22 每日 4 条，≥16 英寸，用绿蟹。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋；硬壳 ≥4½ 英寸。
+best_time: 4–12 月；春秋条纹鲈最好，涨落潮转换前后一两个小时最好钓（Narrows 水流急）。
+access: 坐地铁 R 线到 Bay Ridge Av 站，沿 Bay Ridge Ave 往西走到 Shore Rd 尽头的海边就是码头；也可坐 B9 或 B64 公交到 Bay Ridge Ave/Shore Rd。开车停 Shore Rd 路边，周末难停。
+mpa:
+  status: none
+  note: 不在海洋保护区内。纽约市所有海湾全年禁止采贝。
+hazards:
+  - Narrows 水流非常急，铅坠要重（4–8 盎司）；不要下到码头下面的乱石上。
+  - 纽约港的鱼有 DOH 食用建议，条纹鲈、蓝鱼尤其要少吃。
+sources:
+  - title: DEC I FISH NY 纽约市钓鱼地图（AmVets Memorial Pier、B9/B64 公交）
+    url: https://dec.ny.gov/media/12866
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8519112", name: "St. George, Staten Island", distance_km: 3 }

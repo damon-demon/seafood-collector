@@ -1,0 +1,159 @@
+name_zh: 海扇贝
+name_en: Atlantic Sea Scallop
+scientific: Placopecten magellanicus
+aliases: [ 大西洋海扇贝, 大扇贝, 扇贝, 带子, 干贝（干制闭壳肌）, sea scallop, Atlantic sea scallop, deep-sea scallop ]
+category: clam
+edibility: 5
+edibility_note: 餐馆里的"带子"就是它的闭壳肌：洁白、肥厚、鲜甜，煎到表面焦黄最好吃，极新鲜的还可以生吃。
+activities: [ dive, boat ]
+summary: 北美最大的扇贝，美国价值最高的渔业之一。联邦水域禁止休闲捕捞；各州近岸只有少数州开放休闲采，缅因是持非商业执照的居民在冬季开放日潜水或用小拖网采。
+identification: |
+  大型扇贝，壳直径常见 4–6 英寸（10–15 cm），最大 8 英寸以上。两壳扁平、几乎圆形，壳顶两侧的"耳"（ears）大小相等。
+  上壳（左壳）微凸，红褐、粉褐到紫褐色，有很多细密的放射纹（没有粗肋）；下壳（右壳）较平，白到奶油色。张壳时外套膜边缘有一圈触手和几十个蓝色小"眼睛"。
+lookalikes:
+  - name: 海湾扇贝（Bay Scallop）
+    scientific: Argopecten irradians
+    note: 个头小（一般不到 3.5 英寸），壳上有 17–18 条明显的粗放射肋，生活在长岛、马萨诸塞南部等地的浅海草床；北缅因没有。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/12456581/medium.jpg
+      credit: (c) Susan J. Hewitt, some rights reserved (CC BY-NC), uploaded by Susan J. Hewitt
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/12456581
+  - name: 冰岛扇贝（Iceland Scallop）
+    scientific: Chlamys islandica
+    note: 壳上有粗糙的放射肋和小鳞片，两耳一大一小，多在缅因湾东部以北的冷水里，个头较小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/236927268/medium.jpg
+      credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/236927268
+  - name: 紫岩扇贝（Rock Scallop）
+    species: rock-scallop
+    note: 美国西海岸的种类，成体固着在岩石上、壳厚且粗糙，不在大西洋。
+habitat: 西北大西洋从加拿大拉布拉多到北卡哈特拉斯角。主要在大陆架 20–100 米深、潮流强的沙砾和碎石底，成片聚集成扇贝床；Georges Bank 和中大西洋外海是商业主产区。缅因近岸较浅（10–50 米）的海湾、海峡里也有，Cobscook 湾这样潮流急的地方最多。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ rye, portsmouth ]
+how_to:
+  methods: 休闲方式只有两种：潜水徒手采（最常见），或在允许的地方用小型扇贝拖网（drag）从船上拖。潜水时在沙砾底上找半张开的扇贝，用手或小铲从侧面抄起，当场用量规量壳径，不够尺寸的放回。都要遵守州的执照、尺寸、日限额和开放日。
+  gear: 干衣（缅因冬季水温 2–5°C）、潜水全套装备、潜水旗、捕捞袋、壳径量规、开壳刀；拖网需要船、小型 drag 和绞盘。
+  best_time: 看所在州的开放季。缅因州水域在冬季（大约 12 月到次年 3–4 月），按区、按 DMR 日历的开放日。
+  tips: 扇贝床多在潮流急的海峡，平潮前后下水，做好放流浮标和水面支援。扇贝会"游"（拍壳跳走），出手要快。
+eating:
+  taste: 闭壳肌洁白、弹嫩、鲜甜带一点奶香；卵（橙红或乳白的"coral"）有人吃，但贝毒风险高。
+  prep: 刀从两壳缝里插入，贴着上壳切断闭壳肌，掀开后去掉外套膜、鳃和内脏，只留白色的闭壳肌，再从下壳上切下，冲洗擦干。下锅前用厨房纸吸干水分，热锅大火每面煎 1–2 分钟即可，别煎老。
+  recipes: [ 黄油香煎带子, 带子刺身或柠檬腌带子（ceviche）, XO 酱炒带子, 培根卷带子, 带子海鲜浓汤 ]
+safety:
+  level: caution
+  notes:
+    - 闭壳肌一般不积累贝毒，但内脏、卵和外套膜可能含高浓度麻痹性贝毒（PSP）。只吃闭壳肌；缅因州全州公告（Area 1000）规定野生扇贝只能保留闭壳肌和壳，不能带整只或带卵上岸。
+    - 冬季潜水水温接近冰点，失温、调节器冻结的风险很高，需要干衣和冷水潜水训练。
+    - 甲壳/贝类过敏者禁食。
+regulations:
+  me:
+    status: restricted
+    status_note: 只有持非商业扇贝执照的缅因居民能采，冬季按区、按 DMR 日历的开放日，潜水徒手或用小拖网。2026–27 季的开放日历本站未能核实（下面的季节是 2025–26 季的实际日期，新季通常相近），出发前看 DMR 扇贝页和紧急封区公告。联邦水域禁止休闲捕扇贝。
+    license: 非商业扇贝执照（Noncommercial Scallop License）只发给缅因居民，$58（含附加费）。用水肺潜水采的要有潜水证书。
+    min_size: 壳最长直径 4 英寸（约 10.2 cm）。
+    bag_limit: 每人每日最多 1½ 蒲式耳带壳扇贝，或 1 加仑去壳扇贝肉。
+    seasons:
+      - zones:
+          - zone-1
+        activities:
+          - dive
+        open:
+          - from: 12-03
+            to: 04-29
+        note: 2025–26 季 1 区潜水：2025-12-03 至 2026-04-29，期间只有日历上的开放日可以采（12 月周五至周日等不开放）；Casco 湾诸岛等处另有紧急封区。
+      - zones:
+          - zone-1
+        activities:
+          - boat
+        open:
+          - from: 12-08
+            to: 03-31
+        note: 2025–26 季 1 区拖网：2025-12-08 至 2026-03-31，只在日历开放日。
+      - zones:
+          - zone-2
+        activities:
+          - dive
+        open:
+          - from: 11-18
+            to: 04-18
+        note: 2025–26 季 2 区潜水：2025-11-18 至 2026-04-18，只在日历开放日、只在指定的潜水轮作区（Rotation A）；Lower Blue Hill Bay、Upper Narraguagus、Chandler Bay、Pickering Island 等处有紧急封区。
+      - zones:
+          - zone-2
+        activities:
+          - boat
+        open:
+          - from: 12-01
+            to: 03-26
+        note: 2025–26 季 2 区拖网：2025-12-01 至 2026-03-26，只在日历开放日、只在指定的拖网轮作区（Rotation B）。
+      - zones:
+          - zone-3
+        activities:
+          - dive
+        open:
+          - from: 12-04
+            to: 03-28
+        note: 2025–26 季 3 区潜水：2025-12-04 至 2026-03-28，只在日历开放日；Cobscook、Whiting、Dennys 湾有紧急封区。
+      - zones:
+          - zone-3
+        activities:
+          - boat
+        open:
+          - from: 12-01
+            to: 03-25
+        note: 2025–26 季 3 区拖网：2025-12-01 至 2026-03-25，只在日历开放日。
+    methods: 潜水徒手采，或从船上用小型扇贝拖网（drag）；用水肺潜水采的不能同时用拖网。日落到日出之间不能采。法定上限：每年 4/16–11/30 禁止拖网、4/30–11/14 禁止潜水采。
+    other:
+      - 只能自用，不能卖；一趟出海要么是商业采捕、要么是自用，不能混在一起。非商业采捕跟随商业日历和各渔具的开放区域。
+      - 全州贝毒公告（Area 1000，2025-10-24 起）：野生扇贝只能保留和带上岸闭壳肌和壳，不能带整只或带卵（roe-on）的扇贝。
+    sources:
+      - title: DMR 2025–26 Maine Scallop Season Overview（含非商业执照规定）
+        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/scallops/2025-26-maine-scallop-season-overview
+      - title: DMR 扇贝页（每季日历和封区公告）
+        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/scallops
+      - title: DMR Chapter 11 Scallop Regulations（2026-02-01 紧急修订，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter11_%20ER_02012026.pdf
+      - title: 12 MRSA §6703 扇贝执照（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6703.html
+      - title: 12 MRSA §6722 扇贝季节（4/16–11/30 禁止拖网）
+        url: https://legislature.maine.gov/statutes/12/title12sec6722.html
+      - title: DMR 公告 Area 1000（野生扇贝只能保留闭壳肌）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/closures/1000.pdf
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: 州水域只在冬季开放：潜水徒手 11/1–4/14，拖耙（dredge）12/1–4/14；不用执照，自用。联邦水域（离岸 3 英里外）禁止休闲采扇贝。
+    license: 自用不用执照（居民、非居民规定未区分）。
+    min_size: 壳高 3½ 英寸（约 9 cm），没有容差。
+    bag_limit: 每人每日最多 75 磅去壳扇贝肉或 625 磅带壳扇贝。
+    seasons:
+      - zones:
+          - state-waters
+        open:
+          - from: 11-01
+            to: 04-14
+        note: 潜水徒手 11/1–4/14；用拖耙 12/1–4/14（4/15–10/31 徒手、4/15–11/30 拖耙都禁采）。
+      - zones:
+          - federal-waters
+        open: []
+        note: 联邦规定禁止休闲采扇贝。
+    methods: 只能徒手（潜水）或单个拖耙；拖耙宽不超过 4 英尺，环内径 4 英寸，有网目和防磨装置的具体限制。徒手采的扇贝必须带壳上岸。
+    other:
+      - 用拖耙采扇贝时船上不能有龙虾、鱼或其他贝类（浪蛤、mahogany quahog 除外）。
+      - 按联邦规定在州外水域合法采的扇贝可以在 NH 上岸。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24 页 Sea Scallops）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: N.H. Admin. Code Fis 607.02 Sea Scallops（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.02
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/21033815/medium.jpg
+  credit: (c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/21033815

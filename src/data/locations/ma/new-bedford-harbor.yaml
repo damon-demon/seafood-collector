@@ -1,0 +1,75 @@
+state: ma
+region: south-coast
+zone: southern-new-england
+waters:
+  - new-bedford-harbor
+name_zh: New Bedford 港 East Rodney French Blvd 防波堤（Fort Taber 一带）
+name_en: New Bedford Harbor, East Rodney French Boulevard jetties & pier
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 41.60336
+  lng: -70.90264
+summary: New Bedford 港西岸、防潮堤（Hurricane Barrier）以南的海滨大道，DMF 公共钓点表列出这里有 2 条防波堤和 1 座码头，南端是 Fort Taber 公园。可以钓条纹鲈、蓝鱼，但这一带在州卫生法规的 PCB 污染禁采区里：龙虾和鲷、比目鱼、黑鲷等底栖鱼一律不能留。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋最好。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。条纹鲈不是底栖鱼，这一区（II 区）可以留；防潮堤以北（I 区）任何鱼都不能取。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初。每日 5 条。
+  - id: scup
+    activities:
+      - shore
+    no_take: true
+    note: 105 CMR 260.005 明确列出鲷是禁取的底栖鱼。想钓鲷去 Ricketson's Point–Wilbur Point 一线以南，或 Westport。
+  - id: tautog
+    activities:
+      - shore
+    no_take: true
+    note: 黑鲷在禁取的底栖鱼名单上，钓到要放回。
+  - id: winter-flounder
+    activities:
+      - shore
+    no_take: true
+    note: 比目鱼（flounder）在禁取名单上。
+  - id: summer-flounder
+    activities:
+      - shore
+    no_take: true
+    note: 比目鱼（flounder）在禁取名单上。
+  - id: black-sea-bass
+    activities:
+      - shore
+    no_take: true
+    note: 法规写的是"底栖鱼（包括鳗、鲷、比目鱼和黑鲷）"，没有单独点名黑鲈；黑鲈也贴底觅食，保守起见不要留。
+  - id: american-lobster
+    activities:
+      - shore
+    no_take: true
+    note: Ricketson's Point–Wilbur Point 一线以北禁取龙虾，再往南到 Mishaum Point–Rocky Point 一线也禁取。
+best_time: 条纹鲈 5–6 月、9–10 月；蓝鱼 8–10 月。
+access: 沿 East Rodney French Boulevard 有路边停车；Fort Taber 公园在大道南端（Clark's Point）。DMF 的 New Bedford 办公室也在这条大道上（836 S Rodney French Blvd）。
+mpa:
+  status: none
+  note: 不是海洋保护区，但属州卫生法规 105 CMR 260.005 的 New Bedford 港 PCB 污染禁采区（II 区）：禁取龙虾和底栖鱼（鳗、鲷、比目鱼、黑鲷等）；防潮堤以北（I 区）除饵鱼外任何鱼、龙虾、贝都禁取。贝类也不要采。
+hazards:
+  - 防波堤石块湿滑，大风天浪会打上堤。
+  - 港内渔船进出很多，不要往航道抛竿。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）；可以就近到 DMF New Bedford 办公室办（工作日 9:00–15:00，只收支票/汇票）。
+  - 钓鲷、黑鲷、比目鱼改去 Westport（Gooseberry Island）或 Dartmouth 南面。
+sources:
+  - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+  - title: eRegulations：MA Where to Fish in South Shore（DMF 公共钓点表，New Bedford East Rodney French Blvd）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-south-shore
+  - title: eRegulations：MA Recreational Lobster & Crabbing（New Bedford 港禁取龙虾线）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+  - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，办公室地址与时间）
+    url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+verified: 2026-12-19
+tide_station: { id: "8447712", name: Clarks Point, distance_km: 1.1 }

@@ -1,0 +1,102 @@
+state: ma
+region: south-shore
+zone: gulf-of-maine
+name_zh: Plymouth 港（Town Wharf 码头与出租船）
+name_en: Plymouth Harbor (Town Wharf)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 41.96246
+  lng: -70.66623
+summary: 南岸的主要出海港。Town Wharf 是 DMF 列出的公共钓点，可以岸钓条纹鲈、鲭鱼和美首鲽；Captain John Boats 从这里开 4、8、11 小时的 party boat 底钓，春季和 10–12 月与 Hyannis 的 Helen H 合作开去 Jeffreys Ledge、Stellwagen Bank 的全天航次。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 港内和 Plymouth Beach 一带 5–10 月。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏末秋初。每日 5 条（出租船 7 条）。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+      - boat
+    note: 夏季码头用串钩。每人 25 条（出租船 50 条）。
+  - id: winter-flounder
+    activities:
+      - shore
+      - boat
+    note: 春季港内沙泥底。缅因湾区至少 12 英寸、每日 8 条。
+  - id: haddock
+    activities:
+      - boat
+    note: 至少 17 英寸、每日 15 条，3 月关闭。
+  - id: pollock
+    activities:
+      - boat
+    note: 州水域不限；联邦水域至少 19 英寸。
+  - id: atlantic-cod
+    activities:
+      - boat
+    note: 只在 9/1–10/31 可留 1 条、至少 23 英寸。
+best_time: Captain John 的 party boat 一般春季到秋季（2026 季已结束，2027 年春季重开）；与 Helen H 合作的全天底钓在 4 月和 10–12 月。岸钓条纹鲈 5–10 月，鲭鱼 6–9 月。
+access: Town Wharf 在 Plymouth 市中心海滨（Water Street 旁），附近有收费停车场；Captain John Boats 售票处在 10 Town Wharf。
+mpa:
+  status: none
+  note: 不在保护区。外海 Stellwagen Bank 国家海洋保护区允许休闲钓鱼。
+hazards:
+  - 码头上船只进出频繁，抛竿注意船和缆绳。
+  - Cape Cod Bay 午后常起风浪，出海以天气为准。
+tips:
+  - 坐持证出租船，乘客不用自己买海水钓鱼许可。
+  - Plymouth 港的贝类采集要 Plymouth 镇的许可，规定未能核实，先问镇贝类管理员。
+operators:
+  - name: Captain John Boats
+    url: https://www.captjohn.com/
+    phone: "(508) 746-2643"
+    landing: 10 Town Wharf, Plymouth
+    trips:
+      - type: half-day
+        name: 4 Hour Deep Sea Fishing
+        duration: 约 4 小时
+        targets:
+          - atlantic-mackerel
+          - winter-flounder
+        note: 船家说可能钓到鲭鱼、白无须鳕（hake）、比目鱼和 whiting，每天不同。
+      - type: full-day
+        name: 8 Hour Deep Sea Fishing
+        duration: 约 8 小时
+        targets:
+          - haddock
+        note: 船家说可能钓到黑线鳕、红鱼、cusk、hake 和 whiting；鳕鱼钓到要按当时规定放回。
+      - type: full-day
+        name: Jeffreys Ledge / Stellwagen Bank Cod, Pollock & Haddock（与 Helen H 合作）
+        depart: "06:00"
+        duration: 约 11 小时（6:00–17:00）
+        targets:
+          - pollock
+          - haddock
+          - atlantic-cod
+        season: 4 月、10–12 月（2026 年 10/16–10/31 含鳕鱼，11/1–12/27 为青鳕和黑线鳕）
+        note: 通过 Helen H 订票，从 Plymouth 港直接出发；顺带钓到红鱼。
+    note: 不写价格。官网显示 2026 季已结束、春季重开；另有 11 小时航次和春季 10 小时航次（官网未写目标鱼），以及观鲸、去 Provincetown 的快船和港湾游船。
+sources:
+  - title: Captain John Boats 首页（2026 季结束）
+    url: https://www.captjohn.com/
+  - title: Captain John Boats：Deep Sea Fishing（与 Helen H 合作航次）
+    url: https://www.captjohn.com/deep-sea-fishing/
+  - title: Captain John Boats：Spring 10 Hour Fishing
+    url: https://www.captjohn.com/buy-tickets/spring-10hour-fishing/
+  - title: Helen H：Groundfish Fishing（Hyannis 与 Plymouth 出发）
+    url: https://helen-h.com/cod/
+  - title: eRegulations：MA Where to Fish in South Shore（DMF 公共钓点表，Plymouth Town Wharf）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-south-shore
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8446493", name: Plymouth, distance_km: 0.5 }

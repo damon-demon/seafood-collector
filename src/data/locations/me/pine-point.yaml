@@ -1,0 +1,46 @@
+state: me
+region: south-coast
+zone: zone-1
+name_zh: Pine Point 与 Scarborough 河口（Scarborough）
+name_en: Pine Point & Scarborough River Jetty, Scarborough
+kind: jetty
+activities: [ shore, tidepool ]
+coords: { lat: 43.54243, lng: -70.33366 }
+summary: Scarborough 河从缅因最大的盐沼 Scarborough Marsh 流出的河口，西岸 Pine Point 有合作社码头、船坡和通往防波堤的沙滩，是有名的条纹鲈钓点；河口和盐沼边的泥滩可以挖软壳蛤，但要先买 Scarborough 镇执照。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: Scarborough River 防波堤是经典条纹鲈钓点；对岸 Ferry Beach 附近（有航标的礁石旁）也出鱼。只能留 28–31 英寸 1 条。
+  - id: bluefish
+    activities: [ shore ]
+  - id: atlantic-mackerel
+    activities: [ shore ]
+  - id: winter-flounder
+    activities: [ shore ]
+  - id: softshell-clam
+    activities: [ tidepool ]
+    note: 要有 Scarborough 镇休闲贝类执照。2026 年：居民 $50（200 张）、非居民 $100（20 张），4/1 起在镇办公室（Town Clerk）办；年度执照卖完后可当面办一日执照（居民 $10、非居民 $20，非居民 3 日 $45，最早提前 5 天、每天 10 张）。每个持照人连同家人每日 1 peck，16 岁以下孩子可跟着一起挖但共用这 1 peck。最小 2 英寸。挖前查 DMR 关闭地图和镇保育关闭。
+  - id: blue-mussel
+    activities: [ tidepool ]
+    note: 防波堤石头上有，采来吃前查 DMR 关闭地图。
+best_time: 条纹鲈 5 月下旬–10 月，落潮最好；挖蛤在大退潮前后约 2 小时。
+access: 从 Route 9 到 Pine Point 的 King Street，Pine Point 合作社船坡有铺装船坡、码头、停车场和公共厕所，可以在码头和沙滩上钓，走几分钟就是防波堤。对岸（东岸）的 Ferry Beach 收费，有停车场和船坡。
+mpa:
+  status: nearby
+  note: 盐沼大部分是州的 Scarborough Marsh 野生动物管理区，按现场标牌；钓鱼和挖蛤按州规定和镇条例。
+hazards:
+  - 河口落潮流急；泥滩软，大退潮时别走太远，涨潮很快。
+tips:
+  - Scarborough 镇的执照只在本镇滩涂有效。
+  - 盐沼里蚊子、蠓虫多，夏季带防虫用品。
+sources:
+  - title: DMR Angler's Guide：Kittery to Cape Elizabeth（Pine Point Co-op、Scarborough River Jetty、Ferry Beach）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
+  - title: DMR 2026 Scarborough 贝类执照配额批复（PDF）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Scarborough%20Allocation%20Approval.pdf
+  - title: Scarborough 贝类保育条例（DMR 存档，PDF）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/ordinances/UTDOrdinancerecvd6-15-15.pdf
+  - title: DMR 贝类关闭（Shellfish Closures）
+    url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+verified: 2026-12-19
+tide_station: { id: "8418445", name: "Pine Point, Scarborough River", distance_km: 0.3 }

@@ -1,0 +1,46 @@
+state: me
+region: midcoast
+zone: zone-1
+name_zh: Boothbay Harbor
+name_en: Boothbay Harbor
+kind: harbor
+activities: [ boat ]
+coords: { lat: 43.84985, lng: -69.62824 }
+summary: 中部海岸最热闹的游船港口。夏季有小船载游客到港外礁石钓鲭鱼，钓具全包，适合带孩子第一次海钓。
+species:
+  - id: atlantic-mackerel
+    activities: [ boat ]
+    note: 鲭鱼钓船按缅因州规定每人每日 20 条；钓多了的可以放回。
+best_time: 鲭鱼 7–9 月最多；游船季节大约 5 月底到秋季，以船家日程为准。
+access: Boothbay Harbor 市区 Commercial Street 的 Pier 8。夏季市区停车紧张，有收费停车场。
+mpa:
+  status: none
+  note: 不在海洋保护区内。港口西侧的 Sheepscot 河属于 Kennebec 流域条纹鲈特别规定区，Boothbay Harbor 本身不在其内。
+hazards:
+  - 小船在港外有涌浪，容易晕船的提前吃药。
+tips:
+  - 坐持证出租船钓鱼的乘客不需要缅因海钓登记。
+operators:
+  - name: Balmy Days Cruises
+    url: https://balmydayscruises.com/
+    phone: "(207) 633-2284"
+    landing: Pier 8, 42 Commercial Street, Boothbay Harbor
+    boats:
+      - Miss Boothbay
+    trips:
+      - type: specialty
+        name: Mackerel Fishing
+        duration: 约 2 小时
+        targets:
+          - atlantic-mackerel
+        season: 夏季，以官网日程为准
+        note: Miss Boothbay 是 33 英尺的龙虾船船型，钓鱼时最多载 16 人，提供钓具。
+sources:
+  - title: Balmy Days Cruises：Mackerel Fishing
+    url: https://balmydayscruises.com/
+  - title: Balmy Days Cruises：Miss Boothbay
+    url: https://balmydayscruises.com/miss-boothbay/
+  - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF，鲭鱼每人每日 20 条）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
+verified: 2026-12-19
+tide_station: { id: "8416828", name: Boothbay Harbor, distance_km: 0 }

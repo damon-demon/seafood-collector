@@ -1,0 +1,42 @@
+state: me
+region: downeast
+zone: zone-3
+name_zh: Cobscook 湾州立公园
+name_en: Cobscook Bay State Park, Edmunds Township
+kind: bay-shore
+activities: [ tidepool ]
+coords: { lat: 44.84714, lng: -67.16176 }
+summary: Cobscook 湾深处 Whiting Bay 边的州立公园，潮差在缅因数一数二，大退潮时露出大片泥滩和礁石，能看到贻贝床、玉黍螺和海藻。这里属于华盛顿县的非建制地区，采贝要先确认执照和公园规定。
+species:
+  - id: softshell-clam
+    activities: [ tidepool ]
+    note: 公园所在的 Edmunds Township 属 Washington County 非建制地区，DMR 批准的 2026 年配额里，Washington County Unorganized Territory 发休闲贝类执照（居民 $20、非居民 $40，5/1 起发放）。这份执照是否覆盖公园岸段、州立公园内是否允许挖蛤，本站未能核实——先问公园管理处或县非建制地区主管（Washington County Territories Supervisor）。
+  - id: blue-mussel
+    activities: [ tidepool ]
+    note: 自用每日 2 蒲式耳以内不需要州执照；采前查 DMR 关闭地图（3 区 Cobscook 湾）。公园内能否采集先问管理处。
+  - id: periwinkle
+    activities: [ tidepool ]
+  - id: atlantic-seaweed
+    activities: [ tidepool ]
+    note: Cobscook 湾是岩藻（rockweed）管理区；自用每日 50 磅以内不需要许可。
+best_time: 大退潮（朔望大潮）前后，NOAA Eastport 站平均潮差约 5.6 米，涨潮非常快。
+access: Route 1 转 South Edmunds Road。州立公园收门票，有营地、船坡（除极低潮外都能用）、浮码头和停车场。
+mpa:
+  status: none
+  note: 不在海洋保护区内，但是州立公园，按公园规定；Cobscook 湾岩藻管理区有商业采收分区和关闭区。
+hazards:
+  - 潮差极大，涨潮速度快，泥滩很软；看好退路和时间，不要走到远处的沙洲上。
+  - 海水常年很冷。
+tips:
+  - 公园距离 Eastport、Lubec 都不远，可以和 Eastport 防波堤安排在同一天。
+sources:
+  - title: DMR Angler's Guide：Ellsworth to Calais（Cobscook Bay State Park、Lubec）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/ellsworth-to-calais
+  - title: DMR 2026 Washington County Unorganized Territory 贝类执照配额批复（PDF）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Wash%20Cty%20UT%20Allocation%20Approval%20%284%29.pdf
+  - title: DMR Maine Rockweed（Cobscook 湾岩藻管理区）
+    url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/rockweed
+  - title: DMR 贝类关闭（Shellfish Closures）
+    url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+verified: 2026-12-19
+tide_station: { id: "8410864", name: "Gravelly Point, Whiting Bay", distance_km: 2.8 }

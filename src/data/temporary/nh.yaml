@@ -1,0 +1,31 @@
+# 新罕布什尔临时法规变更。字段说明见 docs/data-guide.md「临时法规变更」。
+# 贝类区因降雨、赤潮的临时关闭每周变化，由 NHDES 热线 1-800-43-CLAMS 和 Coastal Atlas 公布（该网站对本站工具返回 403，未能读取），这里不收录。
+state: nh
+rules:
+  - id: great-bay-oyster-restoration-2026-2031
+    title: Great Bay 两处牡蛎恢复区禁采所有双壳贝（至 2031-10-31）
+    species: [eastern-oyster, softshell-clam, blue-mussel]
+    effect: restricted
+    from: 2026-11-01
+    to: 2031-10-31
+    locations: [nh/great-bay-adams-point]
+    area: Great Bay 内 Nannie Island 附近约 15 英亩、Woodman Point 附近约 5 英亩的两块牡蛎礁恢复区，四角有标"Oyster Restoration Site"的橙色浮标
+    note: NH Fish and Game 规定这两块恢复区五年内禁采蛤、牡蛎和其他双壳贝，到 2031-10-31 为止；旁边原有的 Woodman Point、Nannie Island 天然蚝床照常开放（牡蛎 9/1–6/30，只限持执照的居民）。上一期关闭到 2026-10-31，起始日 2026-11-01 是按"五年、到 2031-10-31"推算的，Fish and Game 原始公告未能读取。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 26 页 Oyster Reef Restoration Area）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish Areas（2026 版，上一期关闭到 2026-10-31）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+    verified: 2026-12-19
+  - id: bluefin-trophy-closed-2026
+    title: 73 英寸以上蓝鳍金枪鱼（trophy）2026 年余下时间禁留
+    species: [atlantic-bluefin-tuna]
+    effect: restricted
+    from: 2026-08-04
+    to: 2026-12-31
+    area: 外海（NOAA 的 Gulf of Maine trophy 区）
+    note: NOAA 休闲 trophy 配额用完：Gulf of Maine trophy 区 8/4 关闭，所有 trophy 区 2026 年余下时间都关闭。73 英寸（弯叉长）以下的蓝鳍照常开放，以 NOAA 当前公告为准。2027 年 trophy 何时开放以 NOAA 公告为准。
+    sources:
+      - title: NOAA Fisheries：Recreational Atlantic Bluefin Tuna Fishery Statuses and Bag Limits
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+    verified: 2026-12-19

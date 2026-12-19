@@ -1,0 +1,50 @@
+state: me
+region: downeast
+zone: zone-3
+name_zh: Eastport 防波堤
+name_en: Eastport Breakwater
+kind: pier
+activities: [ shore, boat ]
+coords: { lat: 44.90594, lng: -66.98302 }
+summary: 美国最东端城市 Eastport 市区的防波堤码头，面对 Passamaquoddy 湾和芬迪湾的巨大潮差（平均约 5.6 米）。岸钓很普遍，夏季有家庭钓鱼船从这里出发钓鲭鱼和比目鱼。
+species:
+  - id: atlantic-mackerel
+    activities: [ shore, boat ]
+    note: 夏季防波堤和船上用串钩钓。
+  - id: pollock
+    activities: [ shore, boat ]
+  - id: winter-flounder
+    activities: [ shore, boat ]
+    note: 最小 12 英寸、每人 8 条。
+best_time: 鲭鱼 7–9 月；涨潮和平潮前后码头边水流较缓、更好钓。
+access: Eastport 市区 Water Street。防波堤有船坡、浮码头和简易厕所，拖车停车位有限。
+mpa:
+  status: none
+  note: 不在海洋保护区内。对岸是加拿大新不伦瑞克省，越界钓要守加拿大规定。
+hazards:
+  - 潮差极大、潮流很急，码头边高低潮时水面相差五六米，浮码头坡道陡；不要下水。
+  - 海水夏季也很冷，落水有失温危险。
+tips:
+  - 坐持证出租船钓鱼的乘客不需要缅因海钓登记。
+operators:
+  - name: Eastport Windjammers
+    url: https://www.eastportwindjammers.com/fishing-trip/
+    phone: "207-853-2500"
+    landing: 104 Water Street, Eastport（Eastport 防波堤）
+    trips:
+      - type: specialty
+        name: Fishing Trip
+        duration: 约 3 小时
+        targets:
+          - atlantic-mackerel
+          - winter-flounder
+          - pollock
+        season: 夏季，以官网日程为准
+        note: 家庭钓鱼航次，船员提供需要的钓具；官网写主钓鲭鱼和比目鱼，也会钓到青鳕和鲱鱼。出发前 24 小时以上取消可全额退款。
+sources:
+  - title: DMR Angler's Guide：Ellsworth to Calais（Eastport Breakwater）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/ellsworth-to-calais
+  - title: Eastport Windjammers：Fishing Trip
+    url: https://www.eastportwindjammers.com/fishing-trip/
+verified: 2026-12-19
+tide_station: { id: "8410140", name: EASTPORT, distance_km: 0.1 }

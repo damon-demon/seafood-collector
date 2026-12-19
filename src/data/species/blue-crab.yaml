@@ -1,0 +1,168 @@
+name_zh: 蓝蟹
+name_en: Atlantic Blue Crab
+scientific: Callinectes sapidus
+aliases: [ 蓝爪蟹, 美国蓝蟹, 切萨皮克蓝蟹, blue claw, blueclaw, jimmy（公蟹）, sook（成熟母蟹）, 软壳蟹（soft-shell crab）, peeler（将蜕壳蟹） ]
+category: crab
+edibility: 5
+edibility_note: 美东到墨西哥湾最有名的螃蟹，肉白、鲜甜、细嫩；蜕壳后的软壳蟹整只油炸是名菜。个头比珍宝蟹小，一打（12 只）才够一家人吃。
+activities: [ shore, boat ]
+summary: 大西洋沿岸和墨西哥湾河口、海湾里最常见的螃蟹，夏秋在码头、桥边用鸡脖子和抄网就能抓，是美东华人最常去的"钓螃蟹"。
+identification: |
+  背甲横宽、两侧各有一根又长又尖的侧刺，成年背甲宽（侧刺尖到侧刺尖）一般 5–7 英寸（约 13–18 cm）。背甲橄榄绿到蓝灰色，腹面白色。最后一对脚扁平成桨状，是会游泳的"梭子蟹"。
+  公蟹（jimmy）钳子是鲜艳的天蓝色，腹部的脐窄长像倒 T 字；母蟹钳尖带红色（俗称"涂了指甲油"），未成熟母蟹的脐是三角形，成熟母蟹（sook）是宽圆的半圆形。抱卵的母蟹腹下有一大团橙色到褐黑色的卵（sponge crab），各州一律要放回。
+  各州量法都是背甲最宽处、从一根侧刺尖量到另一根侧刺尖（point to point）。硬壳、软壳、将蜕壳（peeler，第五对脚桨边缘出现白线或红线）的最小尺寸往往不同。
+lookalikes:
+  - name: 斑点梭子蟹（Lady Crab / Calico Crab）
+    scientific: Ovalipes ocellatus
+    note: 也有桨状后脚，但背甲布满紫红色小斑点、侧刺很短，多在外海沙滩的浪区；脾气更凶。纽约等州按"其他螃蟹"管理，没有尺寸限制。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/119688474/medium.jpg
+      credit: (c) smithsonian_marinegeo, some rights reserved (CC BY-NC-SA), uploaded by smithsonian_marinegeo
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/119688474
+  - name: 欧洲青蟹（European Green Crab）
+    scientific: Carcinus maenas
+    note: 入侵种，个头小（一般不到 3 英寸），背甲前侧缘各有 5 个小齿、没有长侧刺，后脚不是桨状；多在礁石和码头下。常被当作钓黑鱼（tautog）的饵。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
+      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/6015089
+  - name: 大西洋石蟹（Atlantic Rock Crab）
+    species: atlantic-rock-crab
+    note: 背甲椭圆、边缘一排圆钝的小齿，没有长侧刺，后脚是尖的不是桨状，多在较冷的礁石和沙底。
+  - name: 小蓝蟹（Lesser Blue Crab）
+    scientific: Callinectes similis
+    note: 墨西哥湾和东南沿海常见的近亲，个头小、多在较咸的外湾，常和蓝蟹一起被抓到；有的州按蓝蟹一起管理，以各州规定为准。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/136280617/medium.jpeg
+      credit: (c) Caleb Wardlaw, some rights reserved (CC BY-NC), uploaded by Caleb Wardlaw
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/136280617
+habitat: 从美国东北到墨西哥湾的河口、海湾、潮汐小河、盐沼水道和港口里最多，喜欢半咸水、泥底或沙泥底和海草床。夏秋在浅水活动、蜕壳生长；母蟹交配后会往更咸的湾口和外海去产卵；冬天水冷时钻进较深的泥里过冬，几乎抓不到。
+distribution:
+  ma: [ cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: |
+    码头、桥边、堤岸：手线（handline）绑一块鸡脖子或鸡腿沉底，感觉线被拖动时慢慢收线，蟹快出水时用长柄抄网（dip net）从下往上捞，这是最简单也最常抓到大蟹的方法。也可以放可折叠蟹笼（box trap、star trap、pyramid trap）或蟹圈（ring net），隔 10–20 分钟拉一次。
+    船上：除上面的方法外，有的州允许在许可范围内放少量不可折叠的切萨皮克式蟹笼（Chesapeake-style crab pot），或在湾里放长绳挂饵的 trotline；这类工具多数州要另外的执照、标记和防龟装置，见各州法规。
+  gear: 手线和鸡脖子/鸡腿或油鲱（bunker）、长柄抄网、可折叠蟹笼或蟹圈、量蟹尺（量侧刺尖到侧刺尖）、厚手套或长夹子、带盖的冷藏箱或篮子（蟹要保持湿冷、不要泡在水里）。
+  best_time: 水温约 60°F（15°C）以上才活跃，美东北部大致 5 月到 10 月，越往南季节越长；秋天（劳动节以后）的蟹最大最满。涨潮、退潮有水流的时候比平潮好；清晨、傍晚和阴天也好。
+  tips: 鸡脖子用绳子绑牢、不用钩子，蟹会抱着饵不放；收线要慢而稳，蟹一受惊就松手。抓到后马上量，小于尺寸的和抱卵母蟹当场放回。蟹放冷藏箱里盖湿布或湿报纸、放冰袋但别让它泡在融化的冰水里，否则会死；死蟹不要吃。
+eating:
+  taste: 肉白、清甜、纤维细，蟹钳肉最结实；软壳蟹整只连壳可吃、口感酥脆多汁。
+  prep: 活蟹刷洗后直接蒸或煮（约 15–20 分钟，壳变成橙红色），去掉背壳下的鳃（"蟹眉毛"）和胃。各地卫生部门普遍建议不吃蟹黄/肝胰脏（美国人叫 mustard 或 tomalley，绿黄色的部分），也不要用煮蟹的汤汁，因为污染物（PCBs、二噁英等）主要积在这里。只吃活着下锅的蟹。
+  recipes: [ 清蒸蓝蟹, 姜葱炒蓝蟹, 避风塘炒蟹, 咖喱炒蟹, 香辣蟹, Old Bay 香料蒸蟹（马里兰做法）, 椒盐软壳蟹, 蟹饼（crab cake） ]
+safety:
+  level: caution
+  notes:
+    - 夹人很疼，从背甲后方抓或用夹子；蓝蟹比珍宝蟹凶得多。
+    - 弧菌（Vibrio vulnificus 等）：夏季温暖的半咸水里天然存在。手上有伤口时不要碰海水和生蟹；被夹破或划伤后马上用肥皂和清水冲洗，伤口红肿发热、发烧要立即就医（有糖尿病、肝病、免疫力低下的人风险最高）。蟹要彻底煮熟，生蟹的汁水不要沾到熟食。
+    - 大城市港口和工业河口（如纽约港、新泽西 Newark 湾一带）的蓝蟹 PCBs、二噁英、重金属偏高：新泽西禁止在 Newark Bay Complex 抓任何螃蟹；纽约州卫生局对纽约市水域的蓝蟹有限量食用建议。各地都建议不吃蟹黄、倒掉煮蟹水，孕妇和儿童更要少吃。
+    - 采蟹和吃蟹前查所在州卫生部门的鱼蟹食用建议（fish & crab consumption advisory）。
+regulations:
+  ma:
+    status: restricted
+    status_note: 只准用手线、抄网、徒手或有人看守的敞口笼抓，不准用蟹笼（trap）抓或留用笼抓到的蓝蟹。
+    license: 徒手、手线、抄网或有人看守的敞口笼抓蓝蟹不用执照。
+    min_size: 壳宽（两侧尖刺之间）至少 5 英寸（12.7 cm）。
+    bag_limit: 每人每日 25 只。
+    seasons:
+      - activities:
+          - dive
+        open:
+          - from: 05-01
+            to: 12-31
+        note: DMF 手册潜水部分写明 1/1–4/30 禁止抓蓝蟹和其他食用蟹。
+    methods: 手线（鸡脖子作饵）、长柄抄网；禁止用蟹笼。
+    other:
+      - 抱卵母蟹一律放回。
+    sources:
+      - title: eRegulations：MA Recreational Lobster & Crabbing（DMF，2026-02-20 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，龙虾与螃蟹部分）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+    verified: 2026-12-19
+  ri:
+    status: restricted
+    status_note: 只有罗得岛居民能抓（不用执照），非居民禁止；全年开放，每人每日 25 只、甲壳宽 5 英寸。
+    license: 罗得岛居民不需要执照；非居民禁止捕捞蓝蟹。
+    min_size: 甲壳两侧尖刺之间（spike to spike）至少 5 英寸（约 12.7 cm）。
+    bag_limit: 每人每日 25 只。
+    methods: 蟹网（dip net）、手线绑饵、蟹笼；用蟹笼时笼和浮标要按州规定标记所有者。
+    other:
+      - 抱卵母蟹（腹部可见卵块）和卵块被去掉的母蟹一律不能留。
+      - 南岸盐池（Ninigret、Point Judith、Potter Pond 等）和上湾河口夏末秋初最多。
+    sources:
+      - title: RI DEM 2026 手册：Lobster/Crab Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/lobster-crab-regulations
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans（§5.6 Blue Crab）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+    verified: 2026-12-19
+  ct:
+    status: open
+    license: 不需要执照（海水区和淡水区都一样）。
+    min_size: 硬壳蟹背甲宽至少 5 英寸（约 12.7 cm），软壳蟹 3½ 英寸（约 8.9 cm），从一侧尖刺量到另一侧尖刺。
+    bag_limit: 无数量限制。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 11-30
+        note: 12/1–4/30 关闭。
+    methods: 抄网（scoop/dip net）、手线、trot line、星形蟹笼（star crab trap）或类似工具、直径不超过 26 英寸的无顶圆形笼、直径 12 英寸以内的半圆柱形笼。禁用 Chesapeake 式蟹笼。所有蟹具必须一直有人看着。
+    other:
+      - 抱卵母蟹必须放回。
+      - 不能持有没连着蟹壳的生蟹肉，每只蟹身最多配两只钳。
+      - 龙虾笼不能用来抓蓝蟹。
+    sources:
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+      - title: CT DEEP Species Regulations（2026）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Blue Crab Fact Sheet
+        url: https://portal.ct.gov/-/media/deep/fishing/saltwater/bluecrabfactsheetpdf.pdf?rev=247a308195e3455c9995ea9e33d61431&hash=0B30F601B7540D879434FDAB83608C5E
+    verified: 2026-12-19
+  ny:
+    status: open
+    license: 不需要执照，也不需要海钓登记。
+    min_size: 硬壳蟹 4½ 英寸（约 11.4 cm）、软壳蟹 3½ 英寸（约 8.9 cm）、将蜕壳的 peeler 3 英寸（约 7.6 cm），量蟹壳宽（两侧尖刺之间）。
+    bag_limit: 每人每日最多 50 只（所有蟹类合计）。
+    methods: 手线、折叠蟹网、抄网和蟹笼都可以。蟹笼要用沉线，浮标要用荧光或反光材料并写上联系方式，不能放在航道 25 英尺以内；不可折叠的蟹笼放在小河、河湾、河口和近岸港湾时，每个入口都要装 TED（龟类阻隔器），把开口缩到不大于 4¾ × 1¾ 英寸。
+    other:
+      - 抱卵的雌蟹（蟹脐下有一团橙色或棕色的卵）不能留，立即放回。
+      - 纽约港、Jamaica 湾等城市水域的蓝蟹有纽约州卫生局（DOH）的食用建议，具体份数本站未能核实（DOH 网站拒绝访问）；吃之前查 DOH 最新建议，不要吃蟹黄（肝胰腺），煮蟹的水倒掉。
+    sources:
+      - title: DEC 休闲海钓法规（蟹、龙虾和峨螺限额，2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 纽约捕蟹入门（Crabbing in New York）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/crabbing
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 用手线、折叠蟹笼、抄网全年可捕；Chesapeake 式蟹笼和 trot line 有季节（特拉华湾 4/6–12/4、其他水域 3/15–11/30），冬季蟹耙另有季节。Newark Bay Complex 禁止捕蟹。
+    license: 手线、折叠蟹笼、抄网不要执照；最多 2 个 Chesapeake 式不可折叠蟹笼或 2 条 trot line 要 $2 非商业蟹笼执照；非商业蟹耙执照 $15（每日 1 蒲式耳）。
+    min_size: 量蟹壳两侧尖刺之间：硬壳 4½ 英寸（约 11.4 cm）、软壳 3½ 英寸、peeler/shedder 3 英寸。
+    bag_limit: 每人每日最多 1 蒲式耳。
+    methods: 手线、折叠蟹笼、抄网（不要执照）；Chesapeake 式蟹笼最多 2 个（特拉华湾 4/6–12/4、其他水域 3/15–11/30），要标 9 位 CID 号、至少每 72 小时收一次、浮标不能用浮绳、不能放在宽度不到 50 英尺的小河里，必须有 ≥6½×5 英寸的可降解逃生板，在宽度不到 150 英尺的水域或人工 lagoon 里每个入口都要装 2×6 英寸的防龟装置；trot line 最长 150 英尺、最多 25 个饵。蟹耙季节：特拉华湾 1/1–4/15、11/15–12/31，其他水域 1/1–3/31、12/1–12/31。
+    other:
+      - 抱卵母蟹和小蟹要立即放回。
+      - Newark Bay Complex（Newark 湾、Hackensack 河和 Passaic 河下游、Arthur Kill、Kill Van Kull）禁止捕任何螃蟹（健康原因）。
+      - 禁止放蟹笼的水域：Cumberland 县 Cohansey 河及 Back、Cedar、Nantuxent、Fortescue、Oranoken、Dividing 溪；Cape May 县 West、Bidwell 溪和 Cape May 运河；Atlantic 县 Hammock Cove（Dry Bay）；Ocean 县 Barnegat 湾东岸 Sedge Islands WMA 一带。
+      - 只有笼主或执法人员可以拉起别人的蟹笼。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NJ Fish & Wildlife Digest：Crabbing in New Jersey
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/crabbing-in-new-jersey
+      - title: NJ 鱼蟹食用健康建议（Newark Bay Complex）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/health-advisory
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/712582855/medium.jpg
+  credit: (c) Le Gallais, some rights reserved (CC BY-NC), uploaded by Le Gallais
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/712582855

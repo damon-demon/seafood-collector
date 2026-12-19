@@ -1,0 +1,56 @@
+state: ri
+region: lower-bay
+zone: narragansett-bay
+name_zh: Fort Adams 州立公园（Newport）
+name_en: Fort Adams State Park, Newport
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 41.4708
+  lng: -71.3350
+summary: Newport 港口门口的州立公园，面对 Newport 港和纳拉甘西特湾 East Passage。公园有钓鱼栈桥、州立下水坡道和厕所，是州里 7 个 fluke 岸钓特区之一；岸边可钓 scup、黑鲈、tautog，春秋有条纹鲈、蓝鱼。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+    note: Fort Adams 是 fluke 岸钓特区：从岸上钓每日 6 条里可以有 2 条 17 英寸以上；4/1–12/31。
+  - id: scup
+    activities:
+      - shore
+    note: 夏季很多，适合带小孩；岸钓 9.5 英寸，每日 30 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 16 英寸，5/16–12/31 每日 3 条；小的很多，要量好。
+  - id: tautog
+    activities:
+      - shore
+    note: 礁石和桩边用绿蟹作饵；16 英寸，6–7 月关闭。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋清晨、傍晚；28 至不足 31 英寸，用饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋追饵鱼进港时；每日 5 条。
+best_time: 6–9 月 fluke、scup、黑鲈；秋季（9–11 月）tautog 和条纹鲈。夏季周末和帆船赛、音乐节期间人很多。
+access: 公园入口在 Newport 的 Harrison Avenue；坐标为公园东南侧 Brenton Cove 一带（下水坡道附近）的岸边，钓鱼栈桥的具体位置以公园现场指示为准。州立下水坡道（DEM 出入点 #9，低潮水深约 3 英尺）。
+mpa:
+  status: none
+  note: 不在海洋保护区。Newport 港内码头、停泊区附近多为贝类禁止区或 marina 季节关闭区，这里不推荐挖贝。
+hazards:
+  - 港口出入口船只多，抛竿注意身后行人和航行的船。
+tips:
+  - 公园可带宠物，有厕所。
+  - 纳拉甘西特湾内全年禁捕冬季比目鱼。
+sources:
+  - title: RI State Parks：Fort Adams State Park
+    url: https://riparks.ri.gov/parks/fort-adams-state-park
+  - title: RI DEM 2026 手册：Size, Season & Possession Limits（fluke 岸钓特区）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+  - title: RI DEM 2026 手册：Access Sites（州立下水坡道列表）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/access-sites
+verified: 2026-12-19
+tide_station: { id: "8453201", name: Castle Hill, distance_km: 2.4 }

@@ -1,0 +1,60 @@
+state: nj
+region: north
+zone: atlantic-coast
+name_zh: Sandy Hook（Gateway 国家休闲区）
+name_en: Sandy Hook, Gateway National Recreation Area
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 40.4386
+  lng: -73.9829
+summary: 新泽西最北端伸向纽约港的沙嘴，属联邦 Gateway 国家休闲区，海滩上有专门的 Fishing Beach。春秋冲浪钓条纹鲈、蓝鱼，夏季 fluke 和犬牙石首鱼；从曼哈顿夏季有渡轮直达。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 4–6 月和 10–12 月最好，沙嘴北端 False Hook、Fishing Beach 一带；大西洋一侧全年开放，Sandy Hook 湾一侧（海湾水域）3/1–12/31。只留 28–31 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋大蓝鱼追饵鱼群；每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末；≥13 英寸、每日 1 条。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 春秋油鲱群靠岸时条纹鲈最活跃，可用抛网抓活饵（直径 ≤20 英尺）。
+  - id: atlantic-surfclam
+    activities:
+      - shore
+    no_take: true
+    note: 海滩上常有冲上来的浪蛤，但 Gateway 国家休闲区所有水域禁止采贝。
+best_time: 春季 4–6 月、秋季 9–12 月；夏季白天有救生员的海滩不能钓，去 Fishing Beach 等允许钓鱼的地方。
+access: 开车走 NJ-36 过 Highlands 大桥进入 Sandy Hook，国家公园没有门票，但阵亡将士纪念日到劳动节海滩停车收费（只收电子支付）。晚上 9 点到早上 6 点钓鱼要 Gateway Fishing Access Pass（每年 3 月在 Recreation.gov 网上卖，2026 年已售完）。夏季可从曼哈顿坐 Seastreak 的 Sandy Hook 季节渡轮。
+mpa:
+  status: partial
+  note: 不是海洋保护区，但有笛鸻等海鸟筑巢区，挂牌的筑巢区 150 英尺内禁止钓鱼；园区所有水域禁止采贝。
+hazards:
+  - 有救生员值守时，救生员区域（含红旗外 50 码）禁止钓鱼；游泳区附近 100 英尺内禁止用网。
+  - 沙嘴北端水流急，不要涉水过深。
+tips:
+  - Gateway 公园钓鱼按新泽西州规定，16 岁以上要 NJ 免费登记。
+  - 北部水域的条纹鲈、蓝鱼有食用建议，查 Fish Smart–Eat Smart NJ。
+sources:
+  - title: NPS Gateway 钓鱼规定（Sandy Hook 夜间许可、禁止采贝，2026-03-31 更新）
+    url: https://www.nps.gov/gate/planyourvisit/fishing.htm
+  - title: NPS Gateway 收费（Sandy Hook 海滩停车）
+    url: https://www.nps.gov/gate/planyourvisit/fees.htm
+  - title: Seastreak（纽约市—Sandy Hook 季节航线）
+    url: https://www.seastreak.com/
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+verified: 2026-12-19
+tide_station: { id: "8531680", name: "Sandy Hook, Fort Hancock", distance_km: 3.9 }

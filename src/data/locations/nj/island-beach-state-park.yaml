@@ -1,0 +1,57 @@
+state: nj
+region: central
+zone: atlantic-coast
+name_zh: Island Beach 州立公园（冲浪钓）
+name_en: Island Beach State Park (Surf Fishing)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 39.8335
+  lng: -74.0829
+summary: Barnegat Inlet 北边一条长长的未开发沙洲，海滩冲浪钓条纹鲈、蓝鱼、fluke 和 kingfish 在新泽西最有名。这里岸钓 fluke 有全州唯一的特别规定：≥16 英寸、每日 2 条。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25；Island Beach 州立公园岸钓（海滩、防波堤）特别规定 ≥16 英寸、每日 2 条，从船上钓按一般规定（≥18 英寸、3 条）。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春季 4–6 月、秋季 10–12 月最好；大西洋 0–3 海里全年开放，只留 28–31 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 春秋大蓝鱼成群；每日 5 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末夏初；≥13 英寸、每日 1 条。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 秋季油鲱群靠岸是条纹鲈、蓝鱼最活跃的时候；可用 ≤20 英尺抛网抓活饵。
+  - id: atlantic-surfclam
+    activities:
+      - shore
+    note: 风暴后海滩上常有冲上来的浪蛤；要州贝类执照（非居民只限 6–9 月），日出到日落，紧邻禁采水域的海滩不准捡，先查分类图。
+best_time: 秋季 9–12 月最好，春季 4–6 月次之；夏季白天游泳区不能钓。
+access: 开车走 NJ-37 到 Seaside Heights，沿 Central Ave（NJ-35）往南就是公园入口。公园收停车费，四驱车上沙滩钓鱼要公园的 Mobile Sport Fishing Vehicle Permit；费用和开放时间本站未能核实（NJ 州立公园网站有机器人防护），去之前查公园公告。没有公共交通直达。
+mpa:
+  status: nearby
+  note: 公园南端湾内是 Sedge Island 海洋保护区；海滩有笛鸻等海鸟筑巢区，夏季会封闭部分沙滩。
+hazards:
+  - 有救生员值守时不要在游泳区钓鱼；离岸流强，不要下水。
+  - 四驱车上沙滩要放气、带铲子和拖绳，涨潮时沙滩变窄。
+tips:
+  - 16 岁以上要 NJ 免费登记。
+  - 州长杯冲浪钓比赛（Governor's Surf Fishing Tournament）的奖杯常年陈列在公园里，比赛时间看 NJ Fish & Wildlife 公告。
+sources:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额（Island Beach 州立公园岸钓 fluke 特别规定）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ Fish & Wildlife 2026 Marine Digest（PDF）
+    url: https://www.eregulations.com/assets/docs/guides/26NJMD_LR.pdf
+  - title: NJ 贝类和甲壳类规定（浪蛤）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+verified: 2026-12-19
+tide_station: { id: "8533345", name: Island Beach, distance_km: 2.1 }

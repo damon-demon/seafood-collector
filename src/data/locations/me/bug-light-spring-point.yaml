@@ -1,0 +1,35 @@
+state: me
+region: casco-bay
+zone: zone-1
+name_zh: Bug Light 公园与 Spring Point 防波堤（South Portland）
+name_en: Bug Light Park & Spring Point Ledge Breakwater, South Portland
+kind: jetty
+activities: [ shore ]
+coords: { lat: 43.65324, lng: -70.23418 }
+summary: Portland 港南岸的两个相邻岸钓点：Bug Light 小灯塔所在的公园和 Spring Point Ledge 灯塔——后者立在一条伸进港口航道的花岗岩防波堤尽头。港口里夏季有鲭鱼、青鳕，条纹鲈追着小鱼进港。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 7–9 月港内常有鲭鱼群，防波堤上用串钩。
+  - id: pollock
+    activities: [ shore ]
+  - id: bluefish
+    activities: [ shore ]
+    note: 盛夏偶有。
+best_time: 鲭鱼 7–9 月；条纹鲈 6–10 月，涨潮和清晨傍晚最好。
+access: 都在 South Portland 的 Route 77 边。Bug Light 旁是 South Portland 市立船坡（有大停车场、简易厕所，下水收费）。Spring Point Ledge 防波堤在 Southern Maine Community College 校园旁，停车位有限。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 防波堤巨石之间缝隙大、湿滑，风浪大时不要走到尽头。
+  - 紧贴港口主航道，大船和渡轮经过时浪大，别往航道里远投。
+tips:
+  - 港口附近的贻贝不要采来吃。
+sources:
+  - title: DMR Angler's Guide：South Portland to Blue Hill（South Portland 市立船坡、Bug Light、Spring Point Ledge）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/south-portland-to-blue-hill
+verified: 2026-12-19
+tide_station: { id: "8418150", name: PORTLAND, distance_km: 1 }

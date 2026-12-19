@@ -1,0 +1,47 @@
+state: ny
+region: east-end
+zone: ny-bight
+name_zh: Montauk Point 州立公园（灯塔下的礁石冲浪钓）
+name_en: Montauk Point State Park (Montauk Lighthouse)
+kind: rocky-intertidal
+activities:
+  - shore
+coords:
+  lat: 41.0710
+  lng: -71.8563
+summary: 长岛最东端灯塔下的礁石海岸，秋季条纹鲈和蓝鱼追着饵鱼群经过，是美国东岸最有名的冲浪钓地点之一。礁石上还能钓黑鱼。公园全年开放钓鱼，但要买州立公园的钓鱼许可。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 9 月底到 11 月是高峰（"fall run"），夜间和黎明最好，用 bucktail、塑料软饵、活鳗鱼（用饵必须直圆钩）；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 秋季成群追饵鱼，用金属假饵；每日 5 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 礁石区用绿蟹；NY Bight 区 10/15–12/22 每日 4 条、4 月每日 2 条，≥16 英寸。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 秋季饵鱼群靠岸时条纹鲈最活跃；每日 100 条。
+best_time: 秋季 9–11 月最好；春季 5–6 月也有条纹鲈。退潮露出礁石时容易站位，但涨潮更有鱼。
+access: 开车走 NY-27（Montauk Hwy）一直到底就是公园（灯塔旁），有停车场；旺季白天收停车费（2026 年 $8）。没有公共交通直达，可从 LIRR Montauk 站打车约 15 分钟。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 礁石长满海藻、非常滑，资深钓友常穿带钉的涉水鞋（korkers）；浪大时不要站在低处的礁石上，涌浪会突然打上来。
+  - 公园冬季工作日开放打猎（小型猎物 12/1–2/28、水禽 12/1 起；猎鹿 11/1–12/31 弓箭、1/2–1/31 火器，周末和节假日不开放），这期间去穿亮色衣服。
+tips:
+  - 公园写明全年钓鱼要有年度 sport fishing permit（1/1–3/31 和 9/8–12/31 销售）或 7 日许可（每季一次，5/23–9/7 销售）；公园价目表（2026）上 Night Sport Fishing Permit 纽约驾照 $35、外州驾照 $60，7 日 $25，4WD Beach Vehicle Permit $80 / $125。具体用哪种问长岛地区许可办公室 (631) 669-1000。
+  - 冲浪钓季节时周末停车场很早就满。
+sources:
+  - title: NY State Parks Montauk Point（钓鱼许可、停车费、打猎季节）
+    url: https://parks.ny.gov/visit/state-parks/montauk-point-state-park
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8510448", name: Lake Montauk, distance_km: 6.6 }

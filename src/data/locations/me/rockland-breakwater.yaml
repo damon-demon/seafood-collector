@@ -1,0 +1,33 @@
+state: me
+region: midcoast
+zone: zone-1
+name_zh: Rockland 防波堤
+name_en: Rockland Breakwater
+kind: jetty
+activities: [ shore ]
+coords: { lat: 44.10412, lng: -69.07756 }
+summary: 用大块花岗岩砌成、近 1 英里长的防波堤，尽头是 Rockland Breakwater 灯塔。DMR 说这里岸钓主要钓到鲭鱼和青鳕，偶尔有条纹鲈、隆头鱼（cunner）和黑鲈。坐标为防波堤尽头的灯塔。
+species:
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 夏季主角，防波堤中段到尽头用串钩。
+  - id: pollock
+    activities: [ shore ]
+  - id: striped-bass
+    activities: [ shore ]
+    note: 偶尔有。只能留 28–31 英寸 1 条。
+best_time: 鲭鱼、青鳕 7–9 月；涨潮时防波堤两侧都能钓。
+access: Route 1 北头转 Waldo Avenue，跟着"shore access"标牌走到 Samoset Road 尽头的防波堤入口。停车位很少。从岸边走到灯塔单程约 20–30 分钟，全程是不平的大石块。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 堤面石块之间有缝隙、没有护栏；起雾、大风或雷雨时不要上堤。
+  - 来回要走近 2 英里，带水和保暖衣。
+tips:
+  - 鲭鱼要马上冰，夏天堤上很晒。
+sources:
+  - title: DMR Angler's Guide：South Portland to Blue Hill（Rockland Breakwater Light）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/south-portland-to-blue-hill
+verified: 2026-12-19
+tide_station: { id: "8415490", name: Rockland, distance_km: 1.9 }

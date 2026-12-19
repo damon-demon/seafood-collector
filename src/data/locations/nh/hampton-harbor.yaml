@@ -1,0 +1,209 @@
+state: nh
+region: hampton-seabrook
+zone: state-waters
+waters:
+  - hampton-seabrook-estuary
+name_zh: Hampton Harbor（出租船码头与港口大桥）
+name_en: Hampton Harbor (Hampton State Pier & Seabrook River St docks)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 42.8993
+  lng: -70.8162
+summary: 新罕布什尔最大的休闲出海港。北岸 Hampton 一侧的州立码头（1 Ocean Blvd）是 Al Gauron 船队，河对岸 Seabrook 的 River St 是 Eastman's Docks，两家都有全天外海底钓（黑线鳕、青鳕、红鱼）、半天鲭鱼和条纹鲈航次。Hampton–Seabrook 大桥（1A 公路）和入海口一带是岸钓条纹鲈的热点。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 大桥、州立公园防波堤和入海口落潮急流处最好；出租船的 3–4 小时条纹鲈航次就在入海口拖饵。每日 1 条、28 英寸以上不足 31 英寸，用天然饵必须用圆形钩。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+      - boat
+    note: 夏季码头、防波堤用 sabiki 串钩；两家船队都有半天鲭鱼航次。每日 25 条（坐出租船 50 条）。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 夏末秋初成群进港追饵鱼。每日 5 条（出租船 7 条），用天然饵要用圆形钩。
+  - id: winter-flounder
+    activities:
+      - shore
+      - boat
+    note: 港内沙泥底；Al Gauron 夏季的半天航次有时专钓比目鱼。每日 8 条、至少 12 英寸。
+  - id: haddock
+    activities:
+      - boat
+    note: 全天和马拉松航次的主力，每日 15 条、至少 17 英寸，3 月关闭。
+  - id: pollock
+    activities:
+      - boat
+    note: 州水域不限；船家多在联邦水域钓，联邦规定至少 19 英寸、不限数量。
+  - id: atlantic-cod
+    activities:
+      - boat
+    note: 只在 9/1–10/31 可留，每日 1 条、至少 23 英寸；其他时间钓到要放回。
+  - id: atlantic-bluefin-tuna
+    activities:
+      - boat
+    note: 私人船或 6 人包船去外海；船要有 NOAA HMS 许可，限额看 NOAA 当前公告。
+best_time: 出租船 4–10 月最旺（Eastman's 2026 年一直跑到 11 月底，2027 年 3 月起出航）；鳕鱼只在 9–10 月可留；条纹鲈 5–10 月，清晨、黄昏和涨落潮急流时；鲭鱼 6–9 月。
+access: Hampton 一侧：Al Gauron 在 1 Ocean Blvd（Hampton River Bridge 北端），Hampton Harbor State Marina 和州立公园季节性收费停车。Seabrook 一侧：Eastman's Docks 在 5 River St（1A 公路过桥前左转 River St），停车免费。大桥附近路边停车很少。
+mpa:
+  status: none
+  note: 不在保护区。港内属 Hampton–Seabrook 河口，泥滩挖蛤只限 NH 居民并按开放日（见 Hampton–Seabrook 挖蛤泥滩）。Seabrook 镇污水排放口周边长期禁采贝类。
+hazards:
+  - 入海口落潮流非常急，浪大时入海口有碎浪，小船进出要看海况。
+  - 在桥上钓鱼注意车辆，抛竿别挡航道。
+  - 外海常有雾、风浪大，出租船出航都以天气为准，前一天电话确认。
+tips:
+  - 坐持 NH 执照的出租船，乘客不用自己买钓鱼执照（船家已覆盖）。
+  - 2026 年底鱼：黑线鳕 15 条/17 英寸、3 月关闭；鳕鱼 9/1–10/31 每日 1 条/23 英寸；红鱼 9 英寸、不限；青鳕联邦水域 19 英寸、不限。
+  - 船上会钓到很多角鲨（spiny dogfish），不限量可留，但多数人放回。
+operators:
+  - name: Al Gauron Deep Sea Fishing & Whale Watching
+    url: https://algauron.com/
+    booking_url: https://fareharbor.com/embeds/book/algauron/?full-items=yes
+    phone: "(603) 926-2469"
+    landing: 1 Ocean Blvd, Hampton（Hampton Harbor 北岸，Hampton River Bridge 旁）
+    trips:
+      - type: full-day
+        name: Full Day Deep Sea Fishing
+        duration: 约 9 小时
+        targets:
+          - haddock
+          - pollock
+          - atlantic-cod
+        season: 4 月–10 月
+        note: 外海底钓，船家报告常见黑线鳕、青鳕、红鱼、cusk、白无须鳕（whiting）和角鲨；鳕鱼只在 9–10 月可留。
+      - type: half-day
+        name: Extended 1/2 Day Bottom Fishing OR Capt Choice（No Mackerel）
+        duration: 约 5 小时
+        targets:
+          - haddock
+          - pollock
+          - winter-flounder
+        season: 5 月–9 月
+        note: 近处礁石底钓黑线鳕、青鳕；海况差或底钓不好时改近岸钓条纹鲈或美首鲽，不钓鲭鱼。
+      - type: half-day
+        name: Morning / Afternoon Mackerel Fishing
+        duration: 约 4 小时
+        targets:
+          - atlantic-mackerel
+        season: 5 月–9 月
+        note: 适合小孩和新手。
+      - type: twilight
+        name: 3 Hour Striped Bass Fishing
+        duration: 约 3 小时
+        targets:
+          - striped-bass
+          - bluefish
+        season: 5 月–9 月
+        note: 去附近入海口在急流里拖饵，中型纺车竿、25 磅线。条纹鲈每日 1 条（28–<31 英寸）。
+      - type: half-day
+        name: 4 Hour Striped Bass Fishing
+        duration: 约 4 小时
+        targets:
+          - striped-bass
+          - bluefish
+        season: 5 月–9 月
+      - type: specialty
+        name: Marathon Monday Fishing Trip
+        depart: "05:00"
+        duration: 约 12 小时（5:00–17:00）
+        targets:
+          - haddock
+          - pollock
+        season: 6 月–10 月，每周一
+        note: 走得更远的外海底钓。
+    note: 不写价格。另有 2 小时夜钓（6–9 月）和观鲸航次。所有航次视天气而定，坏天气前一天打电话确认。
+  - name: Eastman's Docks（Eastman's Fishing Fleet）
+    url: https://eastmansdocks.com/
+    booking_url: https://fareharbor.com/embeds/book/eastmansdocks/?full-items=yes
+    phone: "(603) 474-3461"
+    landing: 5 River St, Seabrook（Hampton Harbor 南岸，Hampton 大桥南端）
+    boats:
+      - Lady Merrilee Ann III
+      - Lady Audrey Mae
+      - Seacoast Lady
+      - Lady Virginia II
+      - Annie B
+      - Melanie Jeanne II
+    trips:
+      - type: full-day
+        name: All Day Fishing
+        depart: "07:00"
+        duration: 约 8.5 小时（7:00–15:30）
+        targets:
+          - haddock
+          - pollock
+        season: 出航季每天（时间可能随潮汐调整）
+        note: 一般去 Jeffreys Ledge，水深 100–300 英尺，钓黑线鳕、青鳕和其他底栖鱼（红鱼、cusk 等）。
+      - type: half-day
+        name: Half Day Mackerel（AM / PM）
+        duration: 约 4 小时（8:00–12:00 或 13:00–17:00）
+        targets:
+          - atlantic-mackerel
+        season: 5 月底起
+        note: 离岸几英里钓鲭鱼，或去 Isles of Shoals 一带。
+      - type: half-day
+        name: Half Day Haddock（AM）
+        depart: "07:00"
+        duration: 约 5 小时（7:00–12:00）
+        targets:
+          - haddock
+        season: 6 月中起，周一、二、四上午
+      - type: half-day
+        name: Half Day Bass（PM）
+        depart: "13:00"
+        duration: 约 4 小时（13:00–17:00）
+        targets:
+          - striped-bass
+        season: 6 月中起，周一、二、四下午
+      - type: twilight
+        name: Evening Bass Fishing
+        depart: "17:30"
+        duration: 约 3 小时（17:30–20:30）
+        targets:
+          - striped-bass
+        season: 6 月起，周二至周六
+      - type: specialty
+        name: Marathon Fishing
+        depart: "05:00"
+        duration: 约 12 小时（5:00–17:00）
+        targets:
+          - haddock
+          - pollock
+        season: 2026 年为 4 月中至 10 月中的指定日期，2027 年日期见官网
+        note: 最多 50 人，要电话预订并交订金定钓位。
+    note: 不写价格。2026 年出航季已结束，2027 年 3 月起重新出航（具体首航日见官网）。另有整船包租和 6 人包船（Annie B、Melanie Jeanne II）。码头有渔具店和 Capt. Don's 龙虾店。
+sources:
+  - title: eRegulations：NH Coastal Access Sites（Hampton Harbor State Park、Hampton Harbor State Marina、Hampton Seabrook Bridge）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: NOAA Fisheries：新英格兰休闲钓鱼规定（按物种）
+    url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+  - title: Al Gauron 航次列表
+    url: https://algauron.com/fishing-trips/
+  - title: Al Gauron Extended 1/2 Day Bottom Fishing
+    url: https://algauron.com/fishing-trips/extended-morning-bottom-fishing/
+  - title: Al Gauron 每日渔获报告（Rocky's Daily Updates）
+    url: https://algauron.com/rockys-daily-updates/
+  - title: Al Gauron 联系方式与地址
+    url: https://algauron.com/contact-us/
+  - title: Eastman's Docks 首页（2026 季结束、2027 年 3 月重开）
+    url: https://eastmansdocks.com/
+  - title: Eastman's Docks Deep Sea Fishing
+    url: https://eastmansdocks.com/deep-sea-fishing/
+  - title: Eastman's Docks 2026 航次时刻表（PDF）
+    url: https://eastmansdocks.com/wp-content/uploads/2026/03/2026-Public-Trip-Prices.pdf
+  - title: Eastman's Docks 船队
+    url: https://eastmansdocks.com/our-boats/
+  - title: NH Division of Ports and Harbors：Hampton Harbor 联系方式
+    url: https://portofnh.org/directories/
+verified: 2026-12-19
+tide_station: { id: "8429489", name: Hampton Harbor, distance_km: 0.5 }

@@ -1,0 +1,73 @@
+state: nh
+region: portsmouth
+zone: state-waters
+name_zh: New Castle：Fort Stark 与 Great Island Common
+name_en: Fort Stark State Historic Site & Great Island Common, New Castle
+kind: dive-site
+activities:
+  - dive
+  - shore
+  - tidepool
+coords:
+  lat: 43.0572
+  lng: -70.7120
+summary: New Castle 岛东南角的 Fort Stark 是新罕布什尔最常用的入门岸潜点：水浅（15–25 英尺）、流小，岩石上长满海藻，能看到螃蟹、比目鱼、寄居蟹，春季有圆鳍鱼（lumpfish）。旁边的 Great Island Common 和 Fort Stark 都有防波堤和岸边可以钓条纹鲈、鲭鱼。
+species:
+  - id: atlantic-rock-crab
+    activities:
+      - dive
+      - tidepool
+    note: 不用执照每人每日 12 只（潜水、徒手或钓），只能整只带走，抱卵母蟹放回。
+  - id: jonah-crab
+    activities:
+      - dive
+    note: 与岩蟹合计每日 12 只（不用执照）。Jonah 蟹背甲前缘锯齿粗乱，岩蟹的齿规整。
+  - id: green-sea-urchin
+    activities:
+      - dive
+    note: 10/1–3/15 徒手采，壳径 ≥2 英寸。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 只限 NH 居民。
+  - id: striped-bass
+    activities:
+      - shore
+    note: Fort Stark、Great Island Common 的防波堤和岸边，面向 Little Harbor 和 Piscataqua 河口。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+  - id: pollock
+    activities:
+      - shore
+    note: 夏季岸边小青鳕，州水域不限。
+  - id: winter-flounder
+    activities:
+      - shore
+      - dive
+    note: 沙底常见；钓：每日 8 条、≥12 英寸。
+best_time: 潜水全年可以（冬季有海蛞蝓），高潮前后最好，低潮时太浅；钓条纹鲈 5–10 月清晨黄昏。
+access: Fort Stark 在 211 Wild Rose Ln, New Castle，场地黎明到黄昏全年开放，约 30 个车位，没有厕所；淡季大门关闭时现场不能停车。从堡垒旁的小沙滩下水（缓坡、有些大石，高潮时最好下，低潮时石头多、太浅）。Great Island Common 收费、车位多，可在防波堤和岸边钓鱼。
+mpa:
+  status: none
+  note: 不在保护区。注意 NH 州水域任何人都不能潜水抓龙虾，看到龙虾只能看。
+hazards:
+  - 低潮时入水点岩石上海藻很滑；有浪时不要下水。
+  - Fort Stark 是旧军事设施，有无护栏的台阶和高墙，带孩子要看紧。
+  - 潜水必须挂潜水旗；附近有船只出入 Little Harbor。
+tips:
+  - 再往北的 Harts Cove（Fort Constitution 旁）和 Portsmouth 的 Peirce Island 水深、流急，只适合有经验的潜水员并要算好平潮。
+  - 用鱼枪打鱼也要 NH 海水执照，限额同钓鱼。
+sources:
+  - title: NH State Parks：Fort Stark State Historic Site
+    url: https://www.nhstateparks.org/find-parks-trails/fort-stark-state-historic-site/
+  - title: eRegulations：NH Coastal Access Sites（Fort Stark、Great Island Common 防波堤）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: Portsmouth Scuba：本地岸潜点（Fort Stark、Harts Cove、Peirce Island）
+    url: https://portsmouthscuba.com/guide-dives-and-local-diving-sites
+  - title: N.H. Admin. Code Fis 607.06 Jonah Crab and Rock Crab（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.06
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF，限制第 5 页；龙虾与螃蟹第 28–30 页）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+verified: 2026-12-19
+tide_station: { id: "8424601", name: Jaffrey Point, distance_km: 0.1 }

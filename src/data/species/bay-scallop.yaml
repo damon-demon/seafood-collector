@@ -1,0 +1,156 @@
+name_zh: 海湾扇贝
+name_en: Bay Scallop
+scientific: Argopecten irradians
+aliases: [ 小扇贝, 带子, 干贝（晒干的闭壳肌）, bay scallop, Atlantic bay scallop, Argopecten irradians irradians, Argopecten irradians concentricus ]
+category: clam
+edibility: 5
+edibility_note: 闭壳肌（带子）只有指甲盖大，但甜度极高，被认为是最好吃的扇贝之一；新英格兰的季节很短（多在 11–12 月），市场价很贵。
+activities: [ tidepool, dive, boat ]
+summary: 住在浅水海草床里、只活一两年的小扇贝，从新英格兰南部到墨西哥湾都有；新英格兰秋冬用抄网从船上或涉水捞，佛罗里达夏天浮潜捡，都是一年一度的"扇贝季"。
+identification: |
+  壳近圆形，直径一般 2–3.5 英寸（约 5–9 cm），两扇壳都鼓、都有 17–20 条左右放射状粗肋，铰合部两侧有一对"耳朵"（一大一小）。颜色多变：灰褐、深褐、带斑纹，偶有橘黄或紫色；下面那扇壳颜色较浅。张开时外套膜边缘有一圈亮蓝色的小眼睛。
+  寿命通常不到 2 年，最多 2 年多。很多州规定只能留"成年扇贝"：壳面上有一道明显隆起的生长纹（年轮），代表已经过了一个冬天、产过卵；没有年轮的是当年生的"seed"小扇贝，要放回。
+  分布在不同海域的有几个亚种：新英格兰南部到新泽西是 A. i. irradians，北卡往南和墨西哥湾东部（含佛罗里达）是 A. i. concentricus，得州一带是 A. i. amplicostatus。
+lookalikes:
+  - name: 大西洋海扇贝（Atlantic Sea Scallop）
+    species: sea-scallop
+    note: 个头大得多（壳 5–8 英寸）、壳较扁、放射肋很细，住在近岸较深到外海几十米深的沙砾底；联邦水域不准休闲捕，州水域多是潜水手采，按各州规定。海湾扇贝小、壳鼓、肋粗，住在浅水海草床。
+  - name: 卡利科扇贝（Atlantic Calico Scallop）
+    scientific: Argopecten gibbus
+    note: 和海湾扇贝很像，个头相近、肋也粗，但壳面多有红紫色斑块花纹；住在北卡以南的外海较深处，浅水海草床里基本见不到。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/540285040/medium.jpg
+      credit: (c) JeffreyGammon, some rights reserved (CC BY-NC), uploaded by JeffreyGammon
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/540285040
+habitat: |
+  从马萨诸塞的科德角到墨西哥湾都有（新英格兰以北基本没有），住在海湾、沿海盐池和潟湖里水流平缓、盐度较高的浅水海草床（主要是大叶藻 eelgrass，佛罗里达是龟草 turtle grass），水深多在 1–3 米，也会躺在附近的沙底上。
+  不像其他双壳贝那样埋在沙里或固着，而是平躺在海底，受惊时能一张一合喷水"游"开。海草床消失后扇贝数量会大跌，很多州的种群靠放流恢复，年景好坏差别很大。
+distribution:
+  ma: [ cape-cod, islands ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ct: [ west, east ]
+  ny: [ south-shore, north-shore, east-end ]
+how_to:
+  methods: |
+    新英格兰南部（马萨诸塞、罗得岛、康州、纽约长岛）：秋冬开季，穿涉水裤在齐腰深的海草床里，用看水镜（view bucket，底部是玻璃的桶）看海底，看到扇贝就用长柄抄网捞起；或从小船上一边慢慢漂一边用抄网捞。有的州允许季后段用小型拖网（dredge）。
+    佛罗里达等暖水州：夏季开季，在清澈的浅水海草床浮潜，看到扇贝直接用手捡或用小网兜，是很受欢迎的家庭活动。
+  gear: 看水镜、长柄抄网（dip net）、网袋或能浮的篮子（拖在身后）、涉水裤或湿衣（新英格兰秋冬水冷）；浮潜要面镜、呼吸管、蛙鞋和潜水旗；量容量用的桶（新英格兰多按 bushel 算限额，佛州按加仑算）。
+  best_time: 看当地州的扇贝季：新英格兰南部多在 11 月到次年 1–3 月（各州、各镇不同），佛罗里达湾岸多在 7–9 月。风小、水清的晴天最好找，低潮前后水浅更好捞。
+  tips: 只留壳面有明显年轮的成年扇贝，没有年轮的小扇贝马上放回海草床。不要在海草床里乱踩、拖拽，海草就是扇贝的家。很多州规定不能在水上开壳，带整只上岸再处理。
+eating:
+  taste: 闭壳肌（带子）雪白、细嫩，生吃有明显甜味，熟了像奶油一样软嫩；比海扇贝的带子小得多但更甜。
+  prep: |
+    用小刀从壳缝插进去，贴着上壳切断闭壳肌，掀掉上壳，把裙边和内脏刮掉，再贴着下壳把带子切下来。美国习惯只吃闭壳肌，带子用冷水快速冲一下沙即可。
+    带子很小、熟得快，煎、炒、焗都只要几十秒到一两分钟，过火就变韧。新鲜的可以直接生吃或做刺身、ceviche。
+  recipes: [ 黄油香煎带子, 蒜蓉粉丝蒸扇贝（带壳）, XO 酱炒带子, 带子 ceviche, 扇贝意面, 带子蒸蛋 ]
+safety:
+  level: caution
+  notes:
+    - 扇贝和其他双壳贝一样会富集贝毒（PSP、软骨藻酸，以及墨西哥湾和佛州赤潮的短裸甲藻毒素 NSP），毒素主要在内脏、裙边和卵（扇贝籽）里，闭壳肌通常很少。美国卫生部门一般只把单吃闭壳肌当作低风险；吃整只扇贝或扇贝籽的话，一定要先确认那片水域没有贝毒关闭。
+    - 有的州（如罗得岛）允许在水质污染区捞扇贝，就是因为只吃闭壳肌；这种扇贝千万不要整只吃或生吃内脏。
+    - 弧菌：夏季（佛州扇贝季）生吃有风险，肝病、糖尿病、免疫力低下的人不要生吃。采后尽快冰起来。
+    - 佛州夏季浮潜捡扇贝时要挂潜水旗，小心过往船只。
+regulations:
+  ma:
+    status: restricted
+    status_note: 由各镇管：要镇许可，季节和开放日由各镇定（多在秋冬）。楠塔基特 10/1–3/31 的周三至周日开放。其他镇的季节未能逐一核实，出发前问镇贝类管理员。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 要有清楚凸起的年生长线，而且生长线离铰合部至少 10 mm；生长线离铰合部不到 10 mm 的，壳高（铰合部中点到壳缘）至少 2½ 英寸（63.5 mm）。没有生长线的当年小扇贝（seed）一律禁留（322 CMR 6.11）。
+    bag_limit: 按镇规定，例如 Nantucket 每个许可每周 1 蒲式耳，Wellfleet 每周 1 蒲式耳。
+    seasons:
+      - waters:
+          - nantucket
+        open:
+          - from: 10-01
+            to: 03-31
+        note: 楠塔基特镇：只在周三至周日。
+    methods: 常见的是涉水用看水桶找、抄网捞；用船拖耙各镇另有规定。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+      - 州法规定家庭自用每户每周最多 1 蒲式耳（所有贝类合计），各镇一般定得更低。
+    sources:
+      - title: 322 CMR 6.11 Bay Scallops（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-11
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: Nantucket Recreational Shellfish Guide（PDF）
+        url: https://www.nantucket-ma.gov/DocumentCenter/View/37157/Recreational-Shellfish-Guide-PDF?bidId=
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+    verified: 2026-12-19
+  ri:
+    status: restricted
+    status_note: 只限罗得岛居民（非居民禁止采、禁止持有）。每年 11 月第一个周六到 12/31 开放（2026 年 11/7–12/31），每人每日 1 bushel，不能留当年生的小扇贝。
+    license: 罗得岛居民不需要执照；非居民即使持非居民贝类执照也不能采。Block Island 另需 New Shoreham 镇执照，且同样只限罗得岛居民。
+    min_size: 不能留当年生的小扇贝（seed）——壳中部要有一条明显的生长纹（第二年的扇贝）才算合法，小的立即放回原来的扇贝床。
+    bag_limit: 每人每日 1 bushel（带壳）。
+    seasons:
+      - open:
+          - from: 11-07
+            to: 12-31
+        note: 法规是"11 月第一个周六至 12/31"，这里填 2026 年的日期；2027 年预计 11/6 开。从船上用抄网捞从开季起，拖网（dredge）只在 12/1–12/31。贝类管理区的关闭分区同硬壳蛤。
+    methods: 抄网（dip net）配看水镜从岸边涉水或从船上捞；12 月可用扇贝拖网（每船最多 6 个，刀口宽不超过 28 英寸）；不能在硬壳蛤关闭区拖。禁止用水肺的盐池同样适用。
+    other:
+      - 法规允许在 DEM 宣布的污染水域采海湾扇贝（硬壳蛤、牡蛎等不行），但扇贝建议只吃闭壳肌（白色的"柱"）。
+      - 在水上开壳时，不能把开过的扇贝壳扔回扇贝床；身上不能有 6 个以上已经取出的贝肉。
+      - 日落到日出禁采；休闲采的不能卖。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.11 Bay Scallop）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: Town of New Shoreham：Shellfishing（2026 扇贝季 11/7–12/31，只限罗得岛居民）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19
+  ct:
+    status: restricted
+    status_note: 州法只准秋冬采成年扇贝，但实际只有少数镇开季：目前查到的是 Niantic 河（Waterford–East Lyme 贝类委员会，每年 11/15–1/31）；Groton、Stonington、Norwalk 等镇的扇贝季节要问镇上（2020 年资料列为季节性开放）。多数地方没有可采的扇贝资源。
+    license: 要开季的镇发的扇贝许可：Niantic 河要 WELSCO 的季节扇贝许可（Scallop Permit，与挖蛤许可分开，在 J&B Tackle、Hillyer's Tackle 和两镇 Town Clerk 买）。
+    min_size: 只能留有清晰生长纹（growth line）的成年扇贝，没有生长纹的不论多大都算幼贝（CGS 26-288）；Niantic 河另规定不能穿过 2½ 英寸的环（CGS 26-287）。
+    bag_limit: Niantic 河每人每日不超过 2 加仑（州法上限 3 bushel，委员会可调）。
+    seasons:
+      - open:
+          - from: 10-02
+            to: 03-31
+        note: 州法（CGS 26-288）4/1–10/1 和日落到日出禁采（Little Narragansett Bay 为 4/1–9/15）；实际只在镇上宣布开季时能采。Niantic 河每年 11/15–1/31、8:00–16:00（East Lyme 官网写明每年同期；2026–27 季的许可海报未查到，按此推算本季为 2026-11-15 至 2027-01-31）。
+    methods: 州法只准用装在长杆上、开口不超过 16 英寸的手抄网，禁止任何在海底拖拉的耙、拖网。Niantic 河只准从船上用观察镜（窗口至少 6 英寸、高至少 12 英寸）看准后用直径不超过 8 英寸的圈网、杆长不超过 12 英尺捞，捞的时候船不能用马达、桨或篙推进。
+    other:
+      - 挑出的幼贝要马上活着放回至少 3 英尺深（平均低潮时）的水里；不能在码头上挑。
+      - 取了贝柱后不能把壳和内脏丢回水里；捞到的海星也不能放回水里（CGS 26-288）。
+      - Niantic 河扇贝区只限 Boston Post Road 南侧到 156 号公路桥和沙洲北侧之间，Niantic 湾不开放扇贝。
+    sources:
+      - title: 康州法典第 492 章 Shell Fisheries（CGS 26-287 Niantic 河、26-288 扇贝）
+        url: https://www.cga.ct.gov/current/pub/chap_492.htm
+      - title: East Lyme：Shellfish Regulations（WELSCO 扇贝季 11/15–1/31）
+        url: https://eltownhall.com/government/boards-commissions/harbor-mgt-shellfish-commission/shell-fish-hotline-and-information/
+      - title: WELSCO Scallop Permit 2025–26 海报（方法、地点、限额）
+        url: https://eltownhall.com/wp-content/uploads/2025/09/WELSCO-Scallop-Permit-092225-Poster.pdf
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇扇贝规定参考）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 季节从每年 11 月的第一个星期一到次年 3/31。2026–27 季从 2026-11-02 开到 2027-03-31，截至 2026-12-19 开放。只能在 DEC 认证水域采；近年 Peconic 湾扇贝大量死亡，数量很少。
+    license: 州有地不需要 DEC 许可；镇管水域常要镇许可，部分只限居民。
+    min_size: 从铰合部中点到壳缘中点 2¼ 英寸（约 5.7 cm），而且必须有一道年轮（growth ring）。
+    bag_limit: 每人每日 1 蒲式耳（单独计算，不并入蛤类的 1 蒲式耳）。
+    seasons:
+      - open:
+          - from: 11-02
+            to: 03-31
+        note: 规则是每年 11 月第一个星期一开；2027–28 季应从 2027-11-01 开始。
+    methods: 手抓、抄网；可用宽度不超过 36 英寸的拖网（不能机械收网，星期日禁止用拖网）。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/12456581/medium.jpg
+  credit: (c) Susan J. Hewitt, some rights reserved (CC BY-NC), uploaded by Susan J. Hewitt
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/12456581

@@ -1,0 +1,108 @@
+name_zh: 大西洋石蟹
+name_en: Atlantic Rock Crab
+scientific: Cancer irroratus
+aliases: [ 大西洋岩蟹, 石蟹, 岩蟹, 黄蟹, rock crab, peekytoe crab, peeky toe, bay crab ]
+category: crab
+edibility: 4
+edibility_note: 肉白而细、带甜味，餐馆里叫"peekytoe crab"；壳薄、螯小，肉主要在身体里，适合拆肉做蟹饼、蟹肉卷。
+activities: [ tidepool, shore, boat, dive ]
+summary: 新英格兰近岸最常见的大型蟹，退潮的礁石下、码头边、浅水沙底都有，龙虾笼里也常有。徒手、钓线或蟹网都能抓，但各州对工具和执照规定不同。
+identification: |
+  背甲宽椭圆形，宽可达 5–6 英寸（约 13–15 cm），雄大于雌；背甲表面较光滑、略带细颗粒。眼后两侧的前侧缘各有 9 个宽而平的浅齿，齿的边缘光滑、没有细锯齿。
+  背面黄褐、橙褐到暗红，密布细小的红紫色斑点（irroratus 就是"洒满斑点"）；腹面淡黄白。螯较短，尖端黑色。
+lookalikes:
+  - name: 约拿蟹（Jonah Crab）
+    species: jonah-crab
+    note: 背甲更厚更凸、表面粗糙，前侧缘的齿边缘有细锯齿、摸起来粗；体色砖红，螯更粗壮。多在更深的岩礁区。
+  - name: 欧洲青蟹（European Green Crab）
+    scientific: Carcinus maenas
+    note: 个头小（宽约 3 英寸以下），背甲前侧缘每边只有 5 个尖齿，体色多为墨绿（也有橙红色型）；入侵种，破坏软壳蛤和海草床，多数州鼓励不限量捕捉。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
+      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/6015089
+  - name: 太平洋石蟹（Pacific Rock Crab）
+    species: rock-crab
+    note: 美国西海岸的几种 Cancer 属石蟹，螯尖同样是黑色；只在太平洋。
+habitat: 西北大西洋从加拿大拉布拉多到南卡，新英格兰最多。潮间带低位到 500 多米深都有，近岸多在沙底、碎石、岩礁边缘和海藻里，常把身子埋在沙里只露眼睛；夏季在浅水交配，冬季退到较深的水里。吃蛤、贻贝、沙蚕、海胆和腐肉。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+how_to:
+  methods: 退潮时翻礁石、在海藻下面找，用手从背甲后方按住抓起；码头、防波堤边用钓线绑鱼头或鸡腿放到底，慢慢拉上来，用网兜住；潜水时在沙底和岩礁边徒手抓。在允许用蟹笼、蟹圈网的州，龙虾笼和蟹笼里也常有。
+  gear: 厚手套、桶、钓线和饵（鱼头、鸡肉）、长柄抄网；量尺（有尺寸规定的州）。
+  best_time: 夏季到秋季（约 6–10 月）近岸最多；冬季多在深水。
+  tips: 抓背甲后缘、避开螯；抱卵母蟹（腹下挂满橙色卵块）要放回。放在阴凉潮湿的桶里，别泡在不流动的淡水或温水里。
+eating:
+  taste: 肉洁白、细嫩、偏甜，蟹黄不多。
+  prep: 活蟹刷洗后蒸或煮 12–15 分钟；放凉后拆开背甲，去掉鳃和内脏，用蟹针挑出身体格子里的肉。量大时一次煮好拆肉冷冻。
+  recipes: [ 蟹肉饼（crab cake）, 蟹肉卷（crab roll）, 清蒸石蟹蘸姜醋, 蟹肉蒸蛋, 蟹肉意面 ]
+safety:
+  level: caution
+  notes:
+    - 赤潮期间蟹的内脏（肝胰脏，俗称"蟹黄"）可能积累麻痹性贝毒或软骨藻酸，只吃肉、不吃内脏和煮蟹的汤。
+    - 甲壳类过敏者禁食；螯夹人很疼，抓的时候戴手套。
+regulations:
+  me:
+    status: open
+    status_note: 徒手或用钓线抓不需要执照，没有州尺寸和数量限制；用蟹笼、龙虾笼或网要有龙虾/蟹执照（休闲执照只发给居民）。
+    license: 徒手（含潜水徒手）或钓线（hook and line）抓螃蟹不需要执照。用笼或其他渔具要有龙虾/蟹执照：休闲的非商业龙虾/蟹执照只发给缅因居民，蟹笼计入 5 个笼的上限。
+    min_size: 本站没有找到大西洋石蟹的州最小尺寸。
+    bag_limit: 本站没有找到州限额；只带够吃的。
+    methods: 徒手、钓线；笼捕需执照。
+    other:
+      - Sheepscot 河（Phipps Point–Hubbard's Point、Kehail Point–Barter's Island 及两座桥以内）、Damariscotta 河（Back Narrows–Fort Island 一线以上）、Medomak 河（Jones Neck–Hardy Island–Keene Neck 一线以内）每年 12/1–4/30 禁捕螃蟹（青蟹除外）。
+      - Penobscot 河（Castine 的 Perkins Point 到 Cape Jellison 的 Squaw Point 一线以北）全年禁止用任何方式捕龙虾和螃蟹。
+      - 抱卵母蟹请放回。
+    sources:
+      - title: 12 MRSA §6421 龙虾和螃蟹执照（第 4 款：徒手或钓线抓螃蟹免执照）
+        url: https://legislature.maine.gov/statutes/12/title12sec6421.html
+      - title: DMR Chapter 25 Lobster and Crab Regulations（25.45 河段禁捕期、25.65 Penobscot 河，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter25_11052023_1.pdf
+    verified: 2026-12-19
+  nh:
+    status: open
+    license: 每人每日 12 只以内徒手、潜水或钓不用执照（居民、非居民都可以）。超过 12 只或用笼抓，要 NH 居民的 Recreational Lobster and Crab License（最多 5 个笼）。
+    min_size: 休闲没有最小尺寸。
+    bag_limit: 不用执照每人每日 12 只；持休闲执照自用每人每日最多 50 只（岩蟹和 Jonah 蟹合计）。
+    methods: 不用执照时只能徒手、潜水或钓（如用绑饵的线）；用笼要执照和笼牌，笼的规定同龙虾笼。
+    other:
+      - 抱卵母蟹不能留，也不能刮掉蟹卵。
+      - 只能留整只蟹，上岸前不能掰蟹钳。
+      - 欧洲青蟹（green crab，入侵种）任何合法方法都不限量。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，龙虾与螃蟹第 28–29 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Lobster & Crab
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/lobster-crab
+      - title: N.H. Admin. Code Fis 607.06 Jonah Crab and Rock Crab（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.06
+    verified: 2026-12-19
+  ma:
+    status: open
+    license: 徒手、手线、抄网，或用有人看守的星形笼、敞口折叠笼、敞口笼抓食用蟹不用执照；用六面蟹笼等无人看守的笼具要 Recreational Lobster & Crabbing Permit（居民 $55、非居民 $75）。
+    min_size: 不限尺寸。
+    bag_limit: 岩蟹和 Jonah 蟹（Cancer 属）合计每人每日 50 只。
+    seasons:
+      - activities:
+          - dive
+        open:
+          - from: 05-01
+            to: 12-31
+        note: DMF 手册潜水部分写明 1/1–4/30 禁止抓蓝蟹和其他食用蟹。
+    other:
+      - 抱卵母蟹一律放回。
+      - 日落后半小时到日出前半小时不能看守或收蟹笼；非笼具（手线、抄网）晚上可以用。
+    sources:
+      - title: eRegulations：MA Recreational Lobster & Crabbing（DMF，2026-02-20 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，龙虾与螃蟹部分）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/107163428/medium.jpg
+  credit: (c) Hunter Stevens, some rights reserved (CC BY-NC), uploaded by Hunter Stevens
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/107163428

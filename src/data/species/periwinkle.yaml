@@ -1,0 +1,79 @@
+name_zh: 玉黍螺
+name_en: Common Periwinkle
+scientific: Littorina littorea
+aliases: [ 普通玉黍螺, 滨螺, 海螺蛳, 香螺, common periwinkle, winkle, periwinkle ]
+category: snail
+edibility: 3
+edibility_note: 个头小、挑肉费工夫，但肉有嚼劲、味道鲜，像小号的海螺；在英国、爱尔兰、法国是传统小吃，像吃田螺一样用牙签挑。
+activities: [ tidepool ]
+summary: 新英格兰岩岸和泥滩上最多的螺，退潮后石头上、海藻间满地都是，随手就能拾一碗。原产欧洲，19 世纪传到北美后成了东北海岸的优势种。注意别把它和肉食性的荔枝螺、峨螺混在一起采。
+identification: |
+  圆锥形小螺，壳高常见 2–3 cm（最大约 4 cm），壳厚、坚实；螺塔尖而短，体螺层大。表面较光滑或有细螺纹，深灰褐到黑褐色，常有深色细螺带；壳口内侧白到褐色，口缘完整、没有缺口或前沟，也没有脐孔。
+  有一片角质的褐色口盖（operculum），受惊时把壳口紧紧封住。
+lookalikes:
+  - name: 光滑玉黍螺（Smooth Periwinkle）
+    scientific: Littorina obtusata
+    note: 壳圆钝、螺塔几乎是平的，黄色、橄榄绿到褐色，个头小（约 1 cm），多在泡叶藻、墨角藻上。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/242583753/medium.jpeg
+      credit: (c) Chloe Kim, some rights reserved (CC BY-NC), uploaded by Chloe Kim
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/242583753
+  - name: 粗糙玉黍螺（Rough Periwinkle）
+    scientific: Littorina saxatilis
+    note: 个头很小（通常不到 1.5 cm），壳上有明显螺肋，多在高潮带岩缝里。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/169484909/medium.jpeg
+      credit: (c) Ramóna Molnár, some rights reserved (CC BY-NC), uploaded by Ramóna Molnár
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/169484909
+  - name: 大西洋荔枝螺（Atlantic Dogwinkle）
+    scientific: Nucella lapillus
+    note: 肉食性，壳口前端有一个短的缺口（前沟），壳更厚、有粗螺肋，白、黄、橙到褐色带条纹。缅因州因肉食性螺天然含四胺（tetramine）毒素，全州禁止采集（DMR Area 1001，波纹峨螺、Stimpson 峨螺和北方玉螺除外），不要和玉黍螺混采。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/42804358/medium.jpeg
+      credit: (c) Leonid Rasran, some rights reserved (CC BY-NC), uploaded by Leonid Rasran
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/42804358
+habitat: 北大西洋两岸。北美从拉布拉多到新泽西/特拉华最多，潮间带中低位的岩石、卵石、防波堤、码头、盐沼边和泥滩上的石块、海藻间成片分布；耐干燥、耐低盐，离水几天都能活。吃岩石表面的藻类膜和嫩海藻。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+how_to:
+  methods: 退潮后在岩石、卵石和海藻下面徒手拾，只拾个头大的（2 cm 以上），小的留下。选水质好、远离排污口和港口的岩岸。
+  gear: 桶或网袋、手套、防滑潮靴。
+  best_time: 一年四季退潮都能拾；秋冬到春季水冷时肉更饱满，夏季高温时可能偏瘦。
+  tips: 拾回家先放海水或淡盐水里静置几小时，挑掉死螺（口盖不缩、闻起来发臭的）。拾的时候逐个看壳口，有缺口（前沟）的是肉食螺，放回去。
+eating:
+  taste: 肉小而有嚼劲，鲜中带一点海藻香，口感像小海螺或田螺。
+  prep: 刷洗干净，用淡盐水吐沙一两个小时；沸盐水煮 3–5 分钟（别煮久，会变硬），用牙签或针挑起口盖、旋转着把肉挑出，去掉末端的内脏部分也可以。
+  recipes: [ 白灼玉黍螺蘸醋, 蒜蓉黄油玉黍螺, 香辣炒螺蛳, 海螺意面, 玉黍螺凉拌 ]
+safety:
+  level: caution
+  notes:
+    - 玉黍螺是吃藻类的草食螺，不像肉食性的峨螺、荔枝螺那样在唾液腺里积累四胺（tetramine）神经毒素；但一定要认清，不要混进肉食螺。
+    - 和其他贝类一样，污染水域的螺可能带细菌和病毒；不要在州卫生部门的污染关闭区、排污口和港口附近采，一定要彻底煮熟。
+    - 贝毒对草食螺的影响研究较少，赤潮严重期间谨慎食用。
+regulations:
+  me:
+    status: open
+    status_note: 缅因没有针对个人采玉黍螺的季节、尺寸或数量规定。玉黍螺是草食螺，不在肉食性螺全州关闭（Area 1001）之列。
+    license: 自用采集本站没有找到需要专门执照的规定；按州法定义玉黍螺不属于"shellfish"，而属于"marine organism/fish"一类，是否需要海水休闲钓鱼登记 DMR 没有明说（登记免费，办了最稳妥）。要卖的需要商业捕捞执照。
+    bag_limit: 未见州限额；请只拾够吃的量。
+    methods: 徒手拾。
+    other:
+      - 不在 DMR 污染关闭区（Prohibited/Restricted）和排污口、港口附近拾来吃。
+      - 不要混进荔枝螺、峨螺等肉食性螺：缅因全州禁止采集（Area 1001，因天然四胺毒素；波纹峨螺、Stimpson 峨螺和北方玉螺除外）。
+      - 阿卡迪亚国家公园潮池禁止采集；私人岸段先取得地主同意。
+    sources:
+      - title: 12 MRSA §6001 定义（"fish""shellfish""marine organism"）
+        url: https://legislature.maine.gov/statutes/12/title12sec6001.html
+      - title: DMR 公告 Area 1001（肉食性螺全州关闭，2017-12-06）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/closures/1001.pdf
+      - title: DMR 贝类关闭（Shellfish Closures）
+        url: https://www.maine.gov/dmr/fisheries/shellfish/closures
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/3505851/medium.jpg
+  credit: (c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/3505851

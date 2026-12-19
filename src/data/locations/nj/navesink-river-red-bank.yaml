@@ -1,0 +1,59 @@
+state: nj
+region: north
+zone: atlantic-coast
+waters:
+  - bays
+name_zh: Navesink 河（Red Bank 一带）
+name_en: Navesink River at Red Bank
+kind: bay-shore
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 40.3537
+  lng: -74.0679
+summary: Monmouth 县的潮汐河，NJ Fish & Wildlife 列为捕蓝蟹最好的水域之一；春秋河里有条纹鲈、冬比目鱼，夏季 fluke 和小蓝鱼。Navesink 和 Shrewsbury 河有季节性开放的挖蛤区，是全州唯一冬季星期日也能挖蛤的地方。
+species:
+  - id: blue-crab
+    activities:
+      - shore
+    note: 6–10 月，秋季蟹最大；手线、折叠蟹笼、抄网不要执照。硬壳 ≥4½ 英寸，每人每日 1 蒲式耳，抱卵母蟹放回。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春季 3–5 月、秋季 10–12 月；属海湾水域，1–2 月关闭（3/1–12/31 开放），只留 28–31 英寸、每日 1 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 3–5 月；≥12 英寸、每日 2 条，3/1–12/31 开放。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋小蓝鱼，每日 5 条。
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 只能在分类图标为 Approved 或当季 Seasonally Approved 的河段挖；Navesink、Shrewsbury 河的季节性开放区 11/1–4/30 星期日也可以挖。非居民执照只在 6–9 月有效，所以冬季季节区实际上只有本州居民能挖。壳长 ≥1½ 英寸，贝类合计每日 150 个。
+best_time: 捕蟹 6–10 月；条纹鲈春秋；冬季挖蛤（居民）。涨落潮时比平潮好。
+access: Red Bank 镇在 Garden State Pkwy 109 出口附近，河边有公园和码头可以岸上捕蟹、钓鱼（具体哪些码头允许钓鱼、停车怎么收费本站未能核实，以现场标示为准）。NJ Transit North Jersey Coast Line 有 Red Bank 站，离河边步行约 10 分钟。
+mpa:
+  status: none
+  note: 不在海洋保护区内。河里不同河段的贝类分类不同（有 Approved、Seasonally Approved，也有禁采区），挖之前一定查当年 NJDEP 贝类水域分类图。
+hazards:
+  - 河边码头和护岸湿滑，带小孩注意。
+  - 大雨后河水水质差，贝类区会临时关闭。
+tips:
+  - 鱼蟹食用建议查 Fish Smart–Eat Smart NJ。
+sources:
+  - title: NJ Fish & Wildlife Digest：Crabbing in New Jersey（Navesink、Shrewsbury 河）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/crabbing-in-new-jersey
+  - title: NJ 贝类和甲壳类规定（Navesink、Shrewsbury 河星期日例外）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+verified: 2026-12-19
+tide_station: { id: "8531833", name: "Red Bank, Navesink River", distance_km: 0.3 }

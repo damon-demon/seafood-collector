@@ -1,0 +1,106 @@
+name_zh: 大西洋鲭
+name_en: Atlantic Mackerel
+scientific: Scomber scombrus
+aliases: [ 鲭鱼, 青花鱼, 大西洋鲐鱼, 挪威青花鱼, 鲐巴鱼, mackerel, Boston mackerel, tinker（小鲭鱼） ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 油脂多、味道浓，新鲜的盐烤、熏制非常香；但不马上冰会很快变腥，也容易产生组胺。很多人主要拿它当钓条纹鲈、金枪鱼和龙虾笼的饵。
+activities: [ shore, boat ]
+summary: 新英格兰夏天码头上最热闹的鱼：6 月底到 9 月成群进港，用一串彩色亮片钩（mackerel tree）一次能上好几条，大人小孩都能钓到。资源正在重建，联邦和各州都有每人限额。
+identification: |
+  纺锤形、流线型，尾柄细，尾鳍深叉。背面亮蓝绿色，有 20–30 条黑色波浪状斜纹从背部延伸到侧线附近；侧线以下到腹部银白，没有斑点。
+  两个背鳍分得很开，第二背鳍和臀鳍后面各有 5 个小鳍（finlets）。没有鳔（所以死后会沉）。
+  岸钓常见 10–16 英寸（约 25–40 cm）；"tinker"指 6–9 英寸的小鲭鱼。
+lookalikes:
+  - name: 大西洋花腹鲭（Atlantic Chub Mackerel）
+    scientific: Scomber colias
+    note: 体侧下半部和腹部有灰色小斑点，眼睛较大，背纹较细较乱；有鳔。主要在中大西洋以南较暖的水里，新英格兰偶见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/449387139/medium.jpeg
+      credit: (c) Ben Jobson, some rights reserved (CC BY), uploaded by Ben Jobson
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/449387139
+  - name: 太平洋鲭（Pacific Mackerel）
+    species: pacific-mackerel
+    note: 太平洋的近亲（花腹鲭），腹部有斑点；只在美国西海岸。
+  - name: 大西洋马鲛（Spanish Mackerel）
+    scientific: Scomberomorus maculatus
+    note: 体型更长、牙齿锋利，体侧有金黄色圆斑、没有黑色波纹；主要在中大西洋以南，夏季偶尔北上到南新英格兰。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/414572804/medium.jpg
+      credit: (c) Frank Krasovec, some rights reserved (CC BY-NC), uploaded by Frank Krasovec
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/414572804
+habitat: 北大西洋两岸的中上层群游鱼，北美从拉布拉多到哈特拉斯角。分南北两个产卵群：南群春季在中大西洋到南新英格兰外海产卵，北群初夏在加拿大圣劳伦斯湾产卵。春季北上、夏季进入新英格兰沿岸港湾和河口追食浮游动物和小鱼，秋末离岸南下到大陆架边缘深水越冬。西北大西洋种群在 2010–2020 年代被评为过度捕捞，正处于重建计划中。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod ]
+how_to:
+  methods: 码头、防波堤、礁岸或船上，用鲭鱼串钩（3–6 个带彩色亮片、羽毛或小软胶的钩）下面挂一个 1–2 盎司的小铁板或铅坠，抛出去后快速收线或上下抖动；看到水面有小鱼被追、海鸟扎水时就是鱼群到了。上一条后慢一点收线，常会再挂上几条。
+  gear: 7–9 英尺轻中型海钓竿、8–15 磅线、鲭鱼串钩、1–2 盎司铁板或钻石型铅坠、桶和冰。
+  best_time: 新英格兰大约 6 月底到 9 月（缅因 7–8 月最多），清晨、傍晚和涨潮时最好；早春、晚秋偶尔有零星鱼群。
+  tips: 鱼群来去很快，没鱼时多换几个码头。不要一次钓太多：留够吃和作饵的量，多的趁活放回。
+eating:
+  taste: 红色血合肉多、油脂丰富，味道浓郁；新鲜的鲭鱼肉质结实、带甜味，放久了腥味很重。
+  prep: 钓上来马上放血、直接埋进冰里（不要放在太阳下的桶里），当天处理。去头去内脏，盐烤、炭烤、熏制、味噌煮都好；做醋腌鲭鱼（shime saba）或生吃前要先冷冻。
+  recipes: [ 盐烤鲭鱼, 味噌煮鲭鱼, 熏鲭鱼, 醋腌鲭鱼（先冷冻）, 番茄炖鲭鱼 ]
+safety:
+  level: caution
+  notes:
+    - 组胺中毒（鲭亚目鱼中毒，scombroid）：鲭鱼离水后不马上冰，细菌会把肉里的组氨酸转成组胺，加热、冷冻都去不掉；吃后几分钟到一小时出现脸红、头痛、心悸、荨麻疹、腹泻。钓上来马上冰、尽快吃。
+    - 可能有异尖线虫（Anisakis），生吃或醋腌前先按 FDA 标准冷冻（-20°C 7 天）。
+    - 大西洋鲭汞含量低。
+regulations:
+  me:
+    status: open
+    status_note: 全年开放，不限尺寸；按每人限额。缅因州规定（2025 年单页）每人每日 20 条，联邦 2026 年起放宽到私人钓友每航次 25 条。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
+    min_size: 无尺寸限制。
+    bag_limit: 缅因：每人每日 20 条（DMR 2025 年单页）。联邦水域 2026-04-27 起：私人钓友每人每航次 25 条，载客出租船每人 50 条（含船长船员）。缅因 2026 年州规定是否跟着调整，本站未能核实，按每人 20 条最稳妥。
+    methods: 钩钓（串钩、铁板）；也可以用于钓饵。
+    other:
+      - 不要多钓浪费：西北大西洋鲭鱼种群仍在联邦重建计划中。
+    sources:
+      - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
+      - title: Federal Register 2026-08134：Framework Adjustment 17（鲭鱼休闲限额，2026-04-27 生效）
+        url: https://www.federalregister.gov/documents/2026/04/27/2026-08134/fisheries-of-the-northeastern-united-states-framework-adjustment-17-to-the-mackerel-squid-and
+      - title: DMR 休闲钓鱼法规与提示（2026 年各单页）
+        url: https://www.maine.gov/dmr/fisheries/recreational/fishing-regulations-tips
+    verified: 2026-12-19
+  nh:
+    status: open
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 没有最小尺寸。
+    bag_limit: 州水域：自己钓每人每日 25 条，坐有执照的出租船每人每日 50 条（钓获和持有合计）。联邦水域（离岸 3 英里外）：每人 20 条。
+    other:
+      - 州规定和联邦规定不同：出船到 3 英里外钓或带回联邦水域钓的鲭鱼，按联邦每人 20 条算。
+      - 鲭鱼常被拿来作条纹鲈、金枪鱼的活饵，作饵的也计入限额。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 11 页 Atlantic Mackerel）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: open
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 不限尺寸。
+    bag_limit: 私人钓手每人每日 25 条；坐出租船每人 50 条（2026 年新规）。联邦水域每人 20 条。
+    other:
+      - 限额是每人每日收获量和钓鱼时的持有量，不包括放在冰箱或岸上饵料井里的鲭鱼。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/434690152/medium.jpeg
+  credit: (c) Ludovic Trochadero, some rights reserved (CC BY), uploaded by Ludovic Trochadero
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/434690152

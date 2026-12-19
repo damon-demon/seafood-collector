@@ -1,0 +1,71 @@
+state: ny
+region: east-end
+zone: ny-bight
+name_zh: Orient Beach 州立公园与 Hallocks Bay（North Fork 东端）
+name_en: Orient Beach State Park & Hallocks Bay, Orient
+kind: bay-shore
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 41.1329
+  lng: -72.2598
+summary: North Fork 最东端伸进 Gardiners Bay 的沙嘴公园，外侧面向 Gardiners Bay 可以岸钓条纹鲈、蓝鱼、fluke、porgy；内侧 Hallocks Bay、Little Bay 属 DEC 列出的州有水下土地，外地人不用镇许可证也能按州规定挖蛤。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: Hallocks Bay 浅沙泥底，脚踩或蛤耙；厚度 ≥1 英寸、每人每日 100 个（蛤、牡蛎、贻贝合计不超过 1 蒲式耳）。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 低潮露出的泥滩找气孔；壳长 ≥1½ 英寸、每日 ½ 蒲式耳。
+  - id: bay-scallop
+    activities:
+      - tidepool
+    note: 季节为 11 月第一个星期一到 3/31（2026–27 季 11/2 起）；≥2¼ 英寸且有年轮，每日 1 蒲式耳。近年数量很少。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 每日 ½ 蒲式耳；春季注意贝毒（PSP）临时关闭。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋在 Gardiners Bay 一侧和沙嘴末端；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 ≥9½ 英寸、每日 30 条。
+best_time: 挖蛤 5–10 月水暖时最舒服（Little Bay 东北部 5/1–10/31 季节性关闭，要避开）；扇贝 11 月起；钓鱼 5–11 月。
+access: 开车走 NY-25（Main Rd）往东过 Orient 村，在 Orient Point 渡轮码头前右转进公园。没有公共交通直达（LIRR 到 Greenport 后打车约 15 分钟）。旺季白天收停车费（2026 年 $8，旺季 $10）。公园电话 (631) 323-2440。
+mpa:
+  status: nearby
+  note: 不是海洋保护区；夏季沙滩上的海鸟筑巢区会围起来，要绕开。Little Bay 东北部 5/1–10/31 是 DEC 季节性不认证贝类区；Orient Harbor 的 Spring Pond、Orient Yacht Club 一带也有季节性关闭。
+hazards:
+  - 沙嘴很长，夏季没有遮阴，带足饮水；冬季风大。
+  - 夏季游泳区有救生员时不要在附近钓鱼。
+tips:
+  - DEC 写明州有水下土地采贝不需要 DEC 许可，Hallocks Bay 和 Little Bay 在列；但州立公园自己是否另有采集规定（时间、区域、停车）本站未能核实，去之前打公园电话确认。
+  - 下水前查 DEC 临时贝类关闭热线 (631) 444-0480。
+  - 公园潜水要 Regional Diving Permit（$80 / $125），不在公园现场卖。
+sources:
+  - title: DEC 州有水下土地（Hallocks Bay 和 Little Bay in Orient Beach State Park）
+    url: https://dec.ny.gov/things-to-do/shellfishing/state-underwater-lands
+  - title: DEC 贝类关闭区 Part 41（Little Bay、Orient Harbor）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 贝类采集规定（限额、季节）
+    url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+  - title: NY State Parks Orient Beach（岸钓、停车费、潜水许可）
+    url: https://parks.ny.gov/visit/state-parks/orient-beach-state-park
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8511671", name: Orient, distance_km: 4 }

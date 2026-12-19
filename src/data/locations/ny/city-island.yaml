@@ -1,0 +1,58 @@
+state: ny
+region: nyc
+zone: long-island-sound
+name_zh: City Island 与 Pelham Bay
+name_en: City Island Bridge & Pelham Bay Park (Bronx)
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 40.8563
+  lng: -73.7934
+summary: 布朗克斯东北角的 City Island 像新英格兰小渔村，City Island 大桥大陆一侧（Pelham Bay Park）的护岸可以钓鱼。属长岛海峡区：春季冬比目鱼，夏季 porgy、fluke、蓝蟹，秋季黑鱼、条纹鲈和蓝鱼。
+species:
+  - id: scup
+    activities:
+      - shore
+    note: 5–10 月；岸钓 ≥9½ 英寸、每日 30 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 属长岛海峡区：4 月每日 2 条，10/11–12/9 每日 3 条，≥16 英寸；截至 2026-12-19 已关闭，2027-04-01 重开。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 只在 4/1–5/30，≥12 英寸、每日 2 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋；硬壳 ≥4½ 英寸，抱卵母蟹放回。
+best_time: 4–11 月；4–5 月冬比目鱼，6–9 月 porgy、fluke、蓝蟹，10–11 月黑鱼和条纹鲈。
+access: 坐地铁 6 线到终点 Pelham Bay Park，转 Bx29 公交到 City Island Rd 或 Orchard Beach，City Island 大桥大陆一侧下车。开车走 I-95 或 Hutchinson River Pkwy 到 Orchard Beach/City Island 出口；夏季 Orchard Beach 停车场收费。
+mpa:
+  status: none
+  note: 不在海洋保护区内。纽约市所有海湾全年禁止采贝。
+hazards:
+  - 大桥下和护岸边水流急、石头湿滑。
+  - 夏季 Orchard Beach 有救生员值守时，游泳区附近不要钓鱼。
+tips:
+  - City Island 上有渔具饵料店和海鲜餐馆；岛上以前有派对船，2026 年是否运营本站未能核实，坐船前自己打电话确认。
+sources:
+  - title: DEC I FISH NY 纽约市钓鱼地图（City Island Bridge、Pelham Bay Park、6 线、Bx29）
+    url: https://dec.ny.gov/media/12866
+  - title: DEC 休闲海钓法规（2026-05-12 更新，长岛海峡区黑鱼季节）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8518490", name: New Rochelle, distance_km: 4.2 }

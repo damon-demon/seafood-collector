@@ -1,0 +1,117 @@
+state: nj
+region: north
+zone: atlantic-coast
+waters:
+  - bays
+name_zh: Belmar 码头（Shark River）
+name_en: Belmar Marina, Shark River (Belmar)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 40.1823
+  lng: -74.0275
+summary: Shark River 河口内侧的 Belmar 市立码头，NJ-35 旁停着几条大派对船，从 Shark River Inlet 出海：夏季 fluke、黑鲈，秋冬条纹鲈和蓝鱼，冬季远海大黑鲈，夏季还有夜钓蓝鱼、鱿鱼和观鲸船。Shark River 里夏秋可以捕蓝蟹。
+species:
+  - id: striped-bass
+    activities:
+      - boat
+    waters: []
+    note: 秋冬（11–12 月）是高峰，派对船在大西洋 0–3 海里钓，全年开放；只留 28–31 英寸、每日 1 条。Shark River 河里（海湾水域）1–2 月关闭。
+  - id: bluefish
+    activities:
+      - boat
+    note: 夏季夜钓蓝鱼航次；出租船上每日 7 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 冬季远海沉船"大黑鲈"航次；≥12.5 英寸，11/1–12/31 每日 15 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: longfin-squid
+    activities:
+      - boat
+    note: Golden Eagle 有季节性夜钓鱿鱼航次；州和联邦都不限量。
+  - id: yellowfin-tuna
+    activities:
+      - boat
+    note: 夏秋远海金枪鱼航次；≥27 英寸、每人每日 3 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: Shark River 河里夏秋用蟹网或折叠蟹笼；硬壳 ≥4½ 英寸，每人每日 1 蒲式耳。
+best_time: 派对船全年（冬季看天气）；fluke 和黑鲈夏季，条纹鲈 11–12 月，金枪鱼夏秋。捕蟹 6–10 月。
+access: 开车走 Garden State Pkwy 或 NJ-18 到 Belmar，码头在 NJ-35（River Rd）旁 Shark River 南岸，有停车场。NJ Transit North Jersey Coast Line 火车有 Belmar 站。
+mpa:
+  status: none
+  note: 不在海洋保护区内。码头一带不要采贝；Shark River 哪里能采查 NJDEP 贝类水域分类图。
+hazards:
+  - 冬季航次常因风浪取消（2026-12-19 当天 Golden Eagle 的远海航次就因天气取消），出发前看船家网站或打电话。
+tips:
+  - 坐登记过的出租船不用自己做 NJ 海钓登记。
+operators:
+  - name: Miss Belmar Princess
+    url: https://www.missbelmar.com/
+    phone: 732-681-6866
+    landing: Belmar Marina（Shark River），Belmar, NJ 07719
+    boats:
+      - Miss Belmar Princess
+    trips:
+      - type: three-quarter
+        name: Fishing 3/4 Day Trip – Striped Bass and Blues
+        targets:
+          - striped-bass
+          - bluefish
+        season: 秋冬（2026 年 12 月仍在出航）
+        note: 只留 28–31 英寸、每日 1 条。
+    note: 在 Belmar 经营 85 年以上，夏季另有观鲸和日落游船（2026 年有观鲸保证）。电话也可打 732-681-0030。不写价格。
+  - name: Golden Eagle
+    url: https://www.goldeneaglefishing.com/
+    phone: 732-681-6144
+    landing: 905 NJ-35, Belmar, NJ 07719（Belmar Marina）
+    boats:
+      - Golden Eagle
+    trips:
+      - type: three-quarter
+        name: Morning Trip / Early Departure
+        depart: "06:30"
+        duration: 约 7.5 小时（6:30–14:00，看天气）
+        targets:
+          - striped-bass
+          - black-sea-bass
+          - summer-flounder
+        note: 冬季每天出航钓条纹鲈；夏季钓 fluke、黑鲈。
+      - type: overnight
+        name: Offshore Giant Sea Bass Trips
+        depart: "20:00"
+        targets:
+          - black-sea-bass
+        season: 12 月
+        note: 远海沉船大黑鲈夜航次，需预约。
+      - type: twilight
+        name: Night Bluefishing / Night Striper / Squid Fishing
+        targets:
+          - bluefish
+          - striped-bass
+          - longfin-squid
+        season: 季节性（夏秋）
+      - type: specialty
+        name: Tuna Fishing
+        targets:
+          - yellowfin-tuna
+        season: 夏秋
+    note: 另有下午钓鱼和日落游船、7 月 4 日烟花游船。不写价格。
+sources:
+  - title: Miss Belmar Princess 首页（航次、2026 年 12 月渔获报告）
+    url: https://www.missbelmar.com/
+  - title: Golden Eagle 首页（航次、2026-12-19 天气取消公告）
+    url: https://www.goldeneaglefishing.com/
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ 贝类和甲壳类规定（蓝蟹）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+verified: 2026-12-19
+tide_station: { id: "8532339", name: "Shark River Island, fixed RR. bridge", distance_km: 0.5 }

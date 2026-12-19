@@ -1,0 +1,188 @@
+name_zh: 纽约
+name_en: New York
+coast: atlantic
+order: 6
+timezone: America/New_York
+agency:
+  name: 纽约州环境保护局海洋资源处（NYSDEC Division of Marine Resources）
+  url: https://dec.ny.gov/things-to-do/saltwater-fishing
+license_summary: |
+  纽约海水钓鱼不需要钓鱼执照，但 16 岁及以上在海水区（Marine & Coastal District：长岛周围、纽约市海岸、长岛海峡和 Tappan Zee 大桥以南的哈德逊河）钓鱼，要先在州环保局（DEC）的 Recreational Marine Fishing Registry 免费登记：网上（DECALS）或电话 1-866-933-2257，有效期 365 天（要寄送或在代理点打印时可能收 $1–2 手续费，选电子邮件就免了）。
+  · 不用登记：坐纽约持牌派对船/包船（party/charter boat）钓鱼的乘客；持有效本州海钓执照的康涅狄格、罗得岛居民；只抓螃蟹、龙虾、挖蛤、采贻贝/牡蛎/扇贝的人。新泽西的登记在纽约不通用，在新泽西水域（Raritan 湾、Sandy Hook 湾等）钓鱼也要另外登记新泽西的。
+  · 捕螃蟹、挖蛤、采贝、抓海螺（whelk）州里不要执照，但只能在 DEC 认证区，按州限额；长岛大部分海湾水底归各镇（town）所有，镇里多数要贝类许可证，而且常常只发给本镇居民。纽约市五个区的海湾、港口、河道全年禁止采贝（只有 Rockaway 半岛 Fort Tilden 西界以东的大西洋外海是认证区）。
+  · 抓龙虾要纽约州 Recreational Lobster Permit（$10），只发给纽约州居民。
+  · 钓金枪鱼、鲨鱼、剑鱼等高度洄游鱼类，船上还要联邦 HMS Angling Permit（出租船由船方持证）。
+  · 因为登记本来就免费，纽约海水没有"免费钓鱼日"一说。州立公园夜钓、Gateway 国家休闲区停车另有公园许可证（见岸钓）。
+zones:
+  - id: long-island-sound
+    name_zh: 长岛海峡区
+    short_zh: 长岛海峡
+    name_en: Long Island Sound Region
+    range: Throgs Neck 大桥以东、Orient Point（纽约）至 Watch Hill（罗得岛）连线以西的海水：长岛海峡和北岸各港湾（含布朗克斯 City Island 一带、Port Jefferson、Northport、Mattituck）。黑鱼（tautog）季节和海螺尺寸按这一区单独规定，龙虾属 LMA 6。
+  - id: ny-bight
+    name_zh: 纽约湾区（NY Bight）
+    short_zh: NY Bight
+    name_en: New York Bight Region
+    range: 长岛海峡区以外的所有海水：纽约港、Jamaica 湾、斯塔滕岛、布鲁克林和皇后区的大西洋岸、长岛南岸各海湾与外海，以及 Peconic 湾、Gardiners 湾、Block Island Sound 和 Montauk 一带（DEC 原文只写"长岛海峡区以外的水域"，Peconic、Gardiners 湾按本站理解归入这一区，Montauk 船家按这一区的黑鱼季节执行）。
+regions:
+  - id: nyc
+    name_zh: 纽约市
+    description: 布鲁克林、皇后区（Rockaway 半岛、Jamaica 湾）、斯塔滕岛和布朗克斯的海岸。地铁能到的码头很多：Coney Island 的 Steeplechase Pier、Bay Ridge 69 街码头、Canarsie 码头钓 porgy、fluke、蓝鱼、条纹鲈，夏秋捕蓝蟹；Sheepshead Bay 有出海的派对船。纽约市的海湾、港口和河道全年禁止采贝（只有 Fort Tilden 西界以东的大西洋外海除外，但 Gateway 国家休闲区海滩一律禁止采贝）。
+    zones: [ ny-bight, long-island-sound ]
+    tide_station: { id: "8518750", name: "NEW YORK (The Battery)", lat: 40.7006, lng: -74.0142 }
+  - id: south-shore
+    name_zh: 长岛南岸
+    description: Long Beach 到 Shinnecock 的大西洋海滩和背后的海湾（Hempstead 湾、Great South Bay、Moriches 湾、Shinnecock 湾）。Jones Beach、Robert Moses 冲浪钓条纹鲈和蓝鱼，Freeport、Captree 是大型派对船队基地；海湾里夏秋捕蓝蟹，持镇许可证可以挖硬壳蛤。
+    zones: [ ny-bight ]
+    tide_station: { id: "8515186", name: "Fire Island Coast Guard Station", lat: 40.6267, lng: -73.26 }
+  - id: north-shore
+    name_zh: 长岛北岸
+    description: 长岛海峡南岸的 Nassau、Suffolk 北岸各港湾，Port Jefferson、Northport、Mattituck 等。春夏钓 porgy、黑鲈、fluke，秋季钓黑鱼和条纹鲈；海峡礁石多，适合船钓底鱼。港湾里挖蛤多数要镇许可证。
+    zones: [ long-island-sound ]
+    tide_station: { id: "8514560", name: "Port Jefferson", lat: 40.95, lng: -73.0767 }
+  - id: east-end
+    name_zh: 东端与 Peconic 湾
+    description: 长岛东端的 North Fork、South Fork 和中间的 Peconic 湾、Gardiners 湾、Shelter Island，以及 Montauk。Montauk 是全州最大的出海港，秋季 Montauk Point 冲浪钓条纹鲈闻名全美；Peconic 湾、Gardiners 湾大片是州有水下土地，外地人也能挖蛤，11 月第一个周一起有海湾扇贝季。
+    zones: [ ny-bight, long-island-sound ]
+    tide_station: { id: "8511907", name: "Greenport", lat: 41.101, lng: -72.3612 }
+alerts:
+  - title: DEC 休闲海钓法规（Recreational Saltwater Fishing Regulations）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+    note: 鱼、螃蟹、龙虾、海螺的尺寸、限额和季节都在这一页，DEC 说"随时可能调整"（最近一次 2026-05-12），有疑问打 (631) 444-0430。截至 2026-12-19：条纹鲈海洋季已于 12/15 结束（4/15 重开），黑鱼长岛海峡区 12/9 已关、NY Bight 区开到 12/22，黑鲈开到 12/31。
+  - title: DEC 临时贝类关闭（热线 (631) 444-0480）
+    url: https://dec.ny.gov/things-to-do/shellfishing/temporary-closures
+    note: 大雨、贝毒（PSP）或节假日船多时，DEC 会临时关闭本来开放的采贝区。截至 2026-12-19 没有生效中的临时关闭（11/6 暴雨后的紧急关闭已于 11/18 全部解除）。
+  - title: DEC 贝类采集区与关闭区（Public Shellfish Mapper、Part 41）
+    url: https://dec.ny.gov/things-to-do/shellfishing
+    note: 只能在 DEC 认证（certified）区挖蛤采贝；很多港湾每年 5/1–10/31 季节性关闭。纽约市除 Rockaway 外海一段大西洋以外全年禁采。镇水域还要镇许可证。
+activities:
+  tidepool:
+    intro: |
+      纽约的"赶海"主要是在长岛的海湾里挖硬壳蛤（hard clam，也叫 quahog）、软壳蛤（steamer），采贻贝、牡蛎，冬天捞海湾扇贝。规矩分三层：州（DEC）管认证区和每日限额、不要执照；长岛各镇拥有大部分海湾水底，多数要镇贝类许可证且常只发给本镇居民；纽约市五个区除 Rockaway 外海一段大西洋外全年禁采。外地人（包括纽约市居民）最现实的是去 DEC 列出的州有水下土地（Peconic 湾、Gardiners 湾、长岛海峡开阔水域、Orient Beach 州立公园里的 Hallocks Bay 等），或买接受非居民的镇许可证（如 Southold）。
+      长岛潮差小（多数海湾 2–3 英尺），硬壳蛤常在齐膝到齐腰深的沙泥底，用脚踩（treading）或蛤耙挖，不必等大负潮；夏季水暖时最舒服。纽约礁石潮池不多，Montauk、Orient 一带的礁石上可以看螃蟹、海星，这些不是采集重点。
+    rules:
+      - 只能在 DEC 认证（certified / open）区采贝；季节性关闭区（多为港湾内、船坞附近，常见 5/1–10/31）和临时关闭（大雨后、节假日、贝毒）也不能采。出发前用 DEC Public Shellfish Mapper 查，临时关闭热线 (631) 444-0480。纽约市（布朗克斯、布鲁克林、曼哈顿、皇后区、斯塔滕岛）、Westchester 和 Rockland 的所有贝类区全年不认证、禁采（唯一例外是 Rockaway Point 的 Silver Gull Beach Club 东侧〔Fort Tilden 西界〕到 Ambrose 航道浮标连线以东的大西洋州水域），Jamaica 湾全部禁采；Gateway 国家休闲区（Jamaica 湾、Breezy Point、Fort Tilden 等）所有水域禁止采贝。
+      - 州每日限额（每人）：蛤、牡蛎、贻贝合计不超过 1 蒲式耳（bushel）。硬壳蛤 100 个、最小厚度 1 英寸（约 2.5 cm，量铰合部两壳的厚度）；软壳蛤 1/2 蒲式耳、壳长 ≥1½ 英寸；牡蛎 1/2 蒲式耳、≥3 英寸；贻贝 1/2 蒲式耳；海湾扇贝另计 1 蒲式耳、壳长 ≥2¼ 英寸且必须有年轮，只在 11 月第一个周一到 3/31；大西洋浪蛤（surfclam）1 蒲式耳、≥3 英寸（大西洋海滩上作食用 ≥4 英寸）。
+      - 工具：只能手工，禁止机械方式。硬壳蛤可用耙（rake）和夹钳（tongs），耙齿间距不小于 1 英寸、篮子间距不小于 15/16 英寸。
+      - 从州有水下土地（state lands）采集不需要 DEC 或镇许可证（DEC 列出的范围包括 Flanders 湾、Great Peconic 湾、Little Peconic 湾、Gardiners 湾的开阔水域，Orient Beach 州立公园内的 Hallocks Bay 和 Little Bay，Matinecock Point 以东的长岛海峡开阔水域，Great South Bay 的 Robert Moses 堤道两侧 500 英尺内和 Heckscher 州立公园 1000 英尺内等，都不含支流港湾），其中部分区域仍是 uncertified，要先查地图。
+      - 其他水域多属各镇，镇可以另定限额、尺寸、季节和工具，并要求许可证：例如 Southold 镇有非居民非商业贝类许可证（$150，当年 9/15 到期，10 岁以上都要，可邮寄申请）；Southampton 只发居民和临时居民许可。去之前打电话问镇政府（Town Clerk、Trustees 或 Bay Constable）。
+      - 海螺（whelk / conch）每人每日 24 个，全年；长岛海峡以外壳长 ≥5½ 英寸或壳高 ≥2¼ 英寸，长岛海峡 ≥5¼ 英寸或 ≥2⅛ 英寸（2028-01-01 起同为 5½ / 2¼）。不用登记。
+      - 贝毒：DEC 每年春到秋在长岛各处挂贻贝袋监测麻痹性贝毒（PSP，Alexandrium 藻产生），检出后周边立即关闭，两周内连续三次阴性才重开；加热、冷冻都去不掉毒素。
+    gear:
+      - 潮汐表（长岛潮差小，低潮前后约 2 小时最好）
+      - 蛤耙（clam rake / scratch rake）、Shinnecock 式长柄耙或蛤夹（tongs）
+      - 1 英寸厚度的量蛤规
+      - 漂在水上的篮子或带浮圈的网袋
+      - 旧运动鞋或潜水靴（防碎壳和藤壶划脚）、手套
+      - 镇许可证（在镇水域时随身带）
+    sources:
+      - title: DEC Shellfish Harvesting Regulations（认证区、季节、许可、限额与工具）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC Shellfishing（Public Shellfish Mapper 与关闭类型）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+      - title: DEC State Underwater Lands（州有水下土地清单）
+        url: https://dec.ny.gov/things-to-do/shellfishing/state-underwater-lands
+      - title: DEC Shellfish Closures（6 NYCRR Part 41，含纽约市禁采范围）
+        url: https://dec.ny.gov/things-to-do/shellfishing/closures
+      - title: DEC Temporary Shellfishing Closures（截至 2026-12-19 无生效关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing/temporary-closures
+      - title: DEC Harmful Algal Blooms and Marine Biotoxins
+        url: https://dec.ny.gov/things-to-do/shellfishing/harmful-algal-blooms-marine-biotoxins
+      - title: DEC 休闲海钓法规（含海螺限额）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: Southold 镇非居民非商业贝类许可证申请表
+        url: https://www.southoldtownny.gov/DocumentCenter/View/9193/Application---Non-resident
+      - title: Southampton 镇 Trustees 贝类许可（居民与临时居民）
+        url: https://www.southamptontownny.gov/490/Shellfish
+      - title: NPS Gateway 国家休闲区钓鱼规定（园区水域禁止采贝）
+        url: https://www.nps.gov/gate/planyourvisit/fishing.htm
+  shore:
+    intro: |
+      纽约岸上的玩法：城市码头和防波堤钓 porgy（鲷鱼）、fluke（夏季比目鱼）、蓝鱼、黑鲈，秋冬钓黑鱼（tautog），春秋在长岛南岸海滩和 Montauk Point 冲浪钓条纹鲈；夏秋在码头、桥边捕蓝蟹。地铁能到的 Coney Island、Bay Ridge、Canarsie 码头对没车的人最方便。16 岁以上钓鱼要先在 DEC 免费登记，捕蟹不用。
+      季节大致是：4 月冬比目鱼和第一波条纹鲈，5–6 月 porgy、犬牙石首鱼进湾，6–9 月 fluke、蓝蟹、小蓝鱼（snapper），9–11 月条纹鲈和蓝鱼秋季洄游最旺，10–12 月黑鱼。
+    rules:
+      - 16 岁及以上在海水钓鱼要 DEC Recreational Marine Fishing Registry 免费登记（网上 DECALS 或 1-866-933-2257），有效 365 天；捕蟹、挖蛤不用登记。
+      - 条纹鲈：海洋水域（乔治华盛顿大桥以南）每人每日 1 条，只能留 28–31 英寸（约 71–79 cm）全长的，季节 4/15–12/15。用饵钓（活饵、死饵、切块、沙蚕、蛤肉等任何水生或陆生无脊椎动物）必须用不偏的直圆钩（inline circle hook）；用假饵（即使挂了饵）不受限。
+      - fluke 每日 3 条：5/4–8/1 ≥19 英寸、8/2–10/15 ≥19½ 英寸；上岸前不能去头尾、切片或剥皮，只能切下合法尺寸 fluke 白色一面的肉或皮当饵，暗色一面完整的鱼身要留着计数。porgy 岸钓 ≥9½ 英寸、每日 30 条，5/1–12/31。黑鲈 ≥16 英寸（量到尾鳍末端、不含尾丝），5/16–8/31 每日 3 条、9/1–12/31 每日 6 条。蓝鱼（含 snapper）不限尺寸，每日 5 条，全年。
+      - 黑鱼（tautog）≥16 英寸：长岛海峡区 4/1–4/30 每日 2 条、10/11–12/9 每日 3 条；NY Bight 区（纽约港、Jamaica 湾、长岛南岸、Peconic 湾、Montauk 等）4/1–4/30 每日 2 条、10/15–12/22 每日 4 条。冬比目鱼 ≥12 英寸，4/1–5/30 每日 2 条。犬牙石首鱼 ≥16 英寸，每日 1 条。油鲱不限尺寸，每日 100 条。
+      - 全长（total length）是嘴闭合时从吻端量到尾鳍最长一叶的末端（两叶并拢、鱼平放）的直线距离。
+      - 蓝蟹：硬壳 ≥4½ 英寸、软壳 ≥3½ 英寸、将蜕壳（peeler）≥3 英寸（侧刺尖量到侧刺尖）；所有种类螃蟹合计每人每日最多 50 只；抱卵的螃蟹一律不能留。不用执照。
+      - 蟹笼：带浮标的必须用沉绳，浮标贴荧光或反光材料并写电话等联系方式，不能放在指定航道 25 英尺以内。不可折叠的蟹笼要有至少 6×4 英寸的逃生口；放在南岸的河道、小溪、运河和北岸港湾里的，每个入口都要装防龟装置（TED，开口不大于 4¾×1¾ 英寸）。可折叠蟹笼、手线、抄网没有这些要求。
+      - 禁止持有：美洲西鲱（American shad）、乔治华盛顿大桥以南的河鲱（alewife、blueback herring）、大西洋鲟鱼；sand tiger、sandbar、dusky、white、shortfin mako 等禁捕鲨鱼不能刻意去钓，钓到要留在水里马上放走。
+      - 州立公园（Jones Beach、Captree、Robert Moses、Montauk Point 等）夜钓或天黑后停车，要买 Night Sport Fishing Permit（纽约驾照 $35、外州驾照 $60，另有 7 日 $25）；Jones Beach 的 Field 6、Field 10、West End 2 钓鱼区 4/1–12/31 开放。Gateway 国家休闲区（Breezy Point、Fort Tilden、Riis Landing、Floyd Bennett 等）的钓鱼停车场要 Fishing Access Pass，每年 3 月只在 Recreation.gov 网上卖（2026 年已售完）；Canarsie 码头白天开放时间内不用。
+    gear:
+      - 7–9 英尺中型竿（码头）、10–11 英尺冲浪竿（海滩）
+      - 高低钩钓组（hi-lo rig）、fluke 钓组和 bucktail、1–6 盎司铅坠
+      - 饵：蛤肉、鱿鱼条、沙蚕、spearing（银汉鱼）；钓黑鱼用绿蟹或白蟹；钓条纹鲈用油鲱、沙蚕（配直圆钩）
+      - 量鱼尺（fluke、黑鲈差半英寸也会被罚）
+      - 捕蟹：手线和鸡脖子、长柄抄网、折叠蟹笼、量蟹尺
+      - 冷藏箱和冰、头灯
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额（中文版 PDF）
+        url: https://dec.ny.gov/sites/default/files/2026-07/recswfishinglimits_simplifiedchinese.pdf
+      - title: DEC Recreational Marine Fishing Registry
+        url: https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry
+      - title: DEC Crabbing in NY（捕蟹规定与蟹笼规则）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/crabbing
+      - title: DEC I FISH NY 纽约市钓鱼地图（PDF，含地铁公交）
+        url: https://dec.ny.gov/media/12866
+      - title: NY State Parks Jones Beach（钓鱼区与夜钓许可费用）
+        url: https://parks.ny.gov/visit/state-parks/jones-beach-state-park
+      - title: NPS Gateway 国家休闲区钓鱼（Fishing Access Pass）
+        url: https://www.nps.gov/gate/planyourvisit/fishing.htm
+  boat:
+    intro: |
+      纽约的出租船分两种：派对船（party / open boat，散客买票，提供竿和饵，一船几十人）和包船（charter）。纽约市的 Sheepshead Bay，长岛南岸的 Freeport、Captree，北岸的 Port Jefferson，东端的 Montauk 都有每天出海的派对船：夏天钓 fluke，春秋钓 porgy 和黑鲈，10–12 月钓黑鱼，夏秋 Montauk 还有金枪鱼、鲨鱼和深水 tilefish 长航次。坐纽约持牌出租船的乘客不用登记。
+      长岛外海浪大，晕船的人选湾内或长岛海峡的半日航次；冬季只有少数大船出海。
+    rules:
+      - 坐纽约持牌派对船/包船的乘客不用登记；自己开船出海的每个 16 岁以上钓鱼的人都要 DEC 免费登记。纽约登记在联邦水域（3 海里外）、康涅狄格和罗得岛水域也有效；在新泽西水域要登记新泽西的。
+      - 派对船/包船乘客：porgy ≥11 英寸，5/1–8/31 每日 30 条、9/1–10/31 每日 40 条（超过 30 条要向船方要有日期的原始船票）、11/1–12/31 每日 30 条；蓝鱼每日 7 条。自己开船的 porgy ≥11 英寸、每日 30 条。
+      - 联邦对 fluke、黑鲈 2026–2027 年不另设休闲规定，船主按上岸州的规定执行；porgy 联邦规定 ≥10 英寸、每人 40 条，持联邦许可的船按州和联邦较严的执行。
+      - 条纹鲈在联邦水域（离岸 3 海里以外）全年禁止钓捕和持有。
+      - 大西洋鳕鱼：纽约州水域 ≥23 英寸、每日 5 条、9/1–5/31；但纽约、罗得岛外的联邦水域属南新英格兰鳕鱼资源区，禁止保留任何鳕鱼（如 Cox Ledge、Block Island 以南一带）。
+      - 金枪鱼、鲨鱼、剑鱼等高度洄游鱼类：船要有联邦 HMS Angling Permit（出租船由船方持 Charter/Headboat 许可）。黄鳍金枪鱼 ≥27 英寸（曲线叉长）每人每日 3 条；蓝鳍金枪鱼按联邦年内公告，2026 年私人船 27–73 英寸每船每日 2 条（其中 47–73 英寸最多 1 条），73 英寸以上 trophy 全部区域已关闭到年底。
+      - 纽约允许留的鲨鱼（blue、common thresher、porbeagle 等 ≥54 英寸叉长；锤头鲨 ≥78 英寸）每船每趟 1 条，用饵钓鲨鱼必须用非不锈钢、不偏的圆钩；shortfin mako、sand tiger、sandbar、dusky、white 等禁捕。鲨鱼上岸时头、尾、鳍都要连在身上，不准卖。
+      - fluke 上岸前不能去头尾或切片；有尺寸限制的鱼整条带回最稳妥。
+    gear:
+      - 晕船药（出发前一晚和当天早上吃）
+      - 派对船一般提供竿和饵（租竿约 $5–10），自带的话：7 英尺中型竿、高低钩钓组、4–8 盎司铅坠；钓黑鱼带绿蟹
+      - 量鱼尺、手套、冷藏箱和冰
+      - 现金（船员小费、洗鱼费）
+      - 自己开船：救生衣、VHF、联邦 HMS 许可（钓金枪鱼、鲨鱼时）、圆钩和放流工具
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新，含鲨鱼）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC Recreational Marine Fishing Registry（出租船乘客免登记、跨州互认）
+        url: https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NOAA HMS 蓝鳍金枪鱼休闲季节与限额（2026）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NOAA HMS 黄鳍、长鳍、大眼、鲣鱼休闲限额
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bigeye-albacore-yellowfin-and-skipjack-tuna
+  dive:
+    intro: 纽约水凉、能见度一般（长岛海峡和纽约港常常只有几英尺），潜水多在 7–10 月：长岛北岸、Orient Point 和 Montauk 一带的礁石区抓龙虾（只限纽约州居民持证）和螃蟹，用鱼枪打黑鱼、黑鲈；外海沉船潜水要坐专门的潜水船。航道多、船多，一定要拉潜水旗。
+    rules:
+      - DEC 法规表没有单独的潜水和鱼枪条款；鱼的尺寸、限额和季节按钓鱼执行（黑鱼、黑鲈、fluke、条纹鲈等），16 岁以上同样要免费登记。哪些鱼禁止用鱼枪本站未能核实，下水前问 DEC 海洋资源处 (631) 444-0430。
+      - 龙虾：要纽约州 Recreational Lobster Permit（$10，只发给纽约州居民）；背甲长 3⅜–5¼ 英寸，每日 6 只；LMA 4 每年 4/30–5/31 关闭，LMA 6（长岛海峡）9/8–11/28 关闭，其他 LMA 全年开放；抱卵的龙虾和螃蟹都不能留。在联邦水域潜水抓龙虾也是每人 6 只。
+      - 螃蟹合计每人每日 50 只；Jonah crab ≥4¾ 英寸，其他螃蟹（蓝蟹除外）不限尺寸。
+      - 州立公园潜水要公园的 Regional Diving Permit（纽约驾照 $80、外州驾照 $125，不在公园现场卖），如 Orient Beach 州立公园。
+      - 潜水采贝同样只能在 DEC 认证区，按州和镇的规定。
+    gear:
+      - 7 mm 湿衣或干衣（夏季水温约 65–72°F，春秋更冷）
+      - 潜水旗和浮标
+      - 量龙虾尺、网袋、手套
+      - 鱼枪（打鱼用）
+      - 潜伴——纽约水浑、流急，不要单独下水
+    sources:
+      - title: DEC 休闲海钓法规（龙虾、螃蟹限额与 LMA）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC Recreational Marine Fishing Registry（龙虾许可只发居民）
+        url: https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry
+      - title: NY State Parks Orient Beach（Regional Diving Permit）
+        url: https://parks.ny.gov/visit/state-parks/orient-beach-state-park
+      - title: NOAA Fisheries 大西洋东北部休闲法规（联邦水域龙虾）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+verified: 2026-12-19

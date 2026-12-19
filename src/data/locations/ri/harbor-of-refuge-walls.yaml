@@ -1,0 +1,59 @@
+state: ri
+region: south-shore
+zone: coastal
+waters:
+  - pj-ponds
+name_zh: Point Judith 避风港防波堤（Harbor of Refuge East/West Wall）
+name_en: Harbor of Refuge East & West Walls, Point Judith
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 41.3621
+  lng: -71.4860
+summary: Point Judith 灯塔西侧围成避风港（Harbor of Refuge）的花岗岩长防波堤。东防波堤（East Wall）在 Ocean Road 旁的 Point Judith 渔民纪念公园（Compass Rose）附近连岸，西防波堤（West Wall）在水道西侧 Jerusalem 一边连岸。两道堤都是州里的 fluke 岸钓特区，也是条纹鲈、tautog 的热门岸钓点。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 东、西防波堤都是 fluke 岸钓特区：从堤上钓每日 6 条里可以有 2 条 17 英寸以上；4/1–12/31。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋清晨、傍晚、夜里沿堤抛假饵或活饵（用饵必须用圆形钩）；28 至不足 31 英寸。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋追饵鱼时；每日 5 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 堤脚石缝用绿蟹，挂底多；16 英寸，6–7 月关闭，10/15 起每日 5 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 16 英寸，5/16–12/31 每日 3 条。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸，5/1–12/31。
+best_time: fluke 6–9 月；条纹鲈 5–6 月和 9–11 月；tautog 10–11 月。风平浪静、浪不上堤的日子才上去。
+access: 东防波堤：沿 Narragansett 的 Ocean Road 往 Point Judith 灯塔方向，在灯塔西北的渔民纪念公园一带上堤。西防波堤：从 Galilee 水道西侧的 Jerusalem（South Kingstown）一边上堤。路边停车有限，按现场标志停。
+mpa:
+  status: none
+  note: 不在海洋保护区。防波堤里面的 Harbor of Refuge 全年禁捕冬季比目鱼，这里不要留冬季比目鱼。
+hazards:
+  - 防波堤是大块花岗岩，石块之间有很宽的缝，长青苔非常滑；大浪时浪会打上堤面，涨潮、起风时尽早撤回。穿防滑钉鞋，带头灯，不要一个人夜里上堤。
+  - 堤的外侧直接对着外海涌浪，掉下去很难自己爬上来，建议穿救生衣。
+tips:
+  - 16 岁及以上要海水钓鱼执照。
+  - 带长柄抄网；不能用鱼钩（gaff）钩条纹鲈。
+sources:
+  - title: RI DEM 2026 手册：Size, Season & Possession Limits（fluke 岸钓特区：Harbor of Refuge East and West Walls）
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+  - title: 250-RICR-90-00-3 Finfish（§3.29.3 Harbor of Refuge 禁捕冬季比目鱼）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+  - title: RI DEM 2026 手册：Striped Bass – What You Need to Know
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/striped-bass-what-you-need-to-know
+verified: 2026-12-19
+tide_station: { id: "8455083", name: "Point Judith, Harbor of Refuge", distance_km: 0.4 }

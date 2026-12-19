@@ -1,0 +1,64 @@
+state: nh
+region: rye
+zone: state-waters
+name_zh: Odiorne Point 州立公园（礁岸潮池）
+name_en: Odiorne Point State Park & Seacoast Science Center
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - shore
+  - dive
+coords:
+  lat: 43.0450
+  lng: -70.7128
+summary: Rye 北端的海岸州立公园，退潮时礁石上满是海藻、玉黍螺、藤壶、寄居蟹和海星，是新罕布什尔看潮池的热门地点；园内的 Seacoast Science Center 有展厅和讲解。北端 Frost Point 防波堤可以钓条纹鲈，园旁的 Sunken Forest 小湾退潮时能看到约 3,500 年前被海淹没的古树桩。
+species:
+  - id: atlantic-rock-crab
+    activities:
+      - tidepool
+      - dive
+    note: 翻石头常见；不用执照每日 12 只，抱卵母蟹放回。看完把石头翻回原位。
+  - id: green-sea-urchin
+    activities:
+      - tidepool
+      - dive
+    note: 低潮线附近和浅水礁石。只在 10/1–3/15 可以徒手采，壳径 ≥2 英寸。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 只限 NH 居民、不用执照；采前查贝类热线是否有红潮关闭。
+  - id: atlantic-seaweed
+    activities:
+      - tidepool
+    note: 只限居民或夏季居民，白天在高潮线以下割，每日 3 蒲式耳，别伤到固着器。
+  - id: striped-bass
+    activities:
+      - shore
+    note: Frost Point 防波堤和北端船坡一带，面向 Little Harbor 口。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+best_time: 大退潮（负潮）前后 1–2 小时看潮池；春夏白天退潮好。钓条纹鲈 5–10 月清晨黄昏。
+access: 570 Ocean Blvd, Rye。旺季收门票（成人 $4，NH 65 岁以上居民免费），淡季无人值守时把钱投进自助收费箱。停车位有限，周末可提前网上预约；园内不准带宠物。Seacoast Science Center 另收门票，夏季每天 10:00–16:00 开放。北端船坡低潮时不能用。Sunken Forest 在公园南边 1A 公路路边停车处，翻过沙丘就到。
+mpa:
+  status: none
+  note: 不是海洋保护区，但这里是州立公园和自然教育场所，提倡只看不带走；本站未查到园内禁止采集的明文规定，以现场告示为准。贝类只限 NH 居民采。
+hazards:
+  - 礁石上的海藻非常滑，穿防滑鞋，注意涨潮。
+  - 大浪天不要靠近外侧礁石边缘。
+tips:
+  - 带孩子先去 Seacoast Science Center 的潮池展区认物种，再下礁石。
+  - Sunken Forest 是很浅的新手岸潜点（高潮时约 10–15 英尺），向岸风大时浪大。
+sources:
+  - title: NH State Parks：Odiorne Point State Park
+    url: https://www.nhstateparks.org/find-parks-trails/odiorne-point-state-park/
+  - title: eRegulations：NH Coastal Access Sites（Odiorne State Park 船坡与防波堤）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: eRegulations：NH Northern Shrimp, Other Invertebrates & Marine Plants（海胆、海藻）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/northern-shrimp-other-invertebrates-marine-plants
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: Portsmouth Scuba：本地岸潜点（Sunken Forest）
+    url: https://portsmouthscuba.com/guide-dives-and-local-diving-sites
+verified: 2026-12-19
+tide_station: { id: "8424601", name: Jaffrey Point, distance_km: 1.3 }

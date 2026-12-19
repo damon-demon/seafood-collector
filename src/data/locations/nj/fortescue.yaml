@@ -1,0 +1,50 @@
+state: nj
+region: delaware-bay
+zone: delaware-bay
+name_zh: Fortescue（特拉华湾）
+name_en: Fortescue, Delaware Bay (Cumberland County)
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 39.2368
+  lng: -75.1732
+summary: Cumberland 县特拉华湾岸边的小渔村，当地人称"犬牙石首鱼之都"（weakfish capital），春季钓犬牙石首鱼、条纹鲈和黑鼓，夏季在湾边和小河口用蟹网捕蓝蟹，fluke 最小尺寸是特拉华湾的 17 英寸。
+species:
+  - id: weakfish
+    activities:
+      - shore
+    note: 5–6 月最好；≥13 英寸、每日 1 条。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 特拉华湾 3/1–12/31，只留 28–31 英寸、每日 1 条；1–2 月关闭。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 5/4–9/25；特拉华湾区 ≥17 英寸、每日 3 条。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋，每日 5 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 6–10 月；用手线、折叠蟹笼、抄网。Fortescue 溪及周边的 Back、Cedar、Nantuxent 等溪禁止放 Chesapeake 式蟹笼和 trot line。硬壳 ≥4½ 英寸，每人每日 1 蒲式耳。
+best_time: 5–6 月犬牙石首鱼和黑鼓；6–10 月捕蟹。
+access: 从 NJ-49 或 NJ-47 转 Fortescue Rd（CR-637）一直往南到海边，村里有海滩和码头。离费城约 1.5 小时车程，没有公共交通。
+mpa:
+  status: none
+  note: 不在海洋保护区内。5–6 月鲎（马蹄蟹）上岸产卵，禁止捕捉；海滩上有鸟类保护区时会围起来。
+hazards:
+  - 特拉华湾夏季蚊子和绿头蝇（greenhead）多，带驱虫剂。
+  - 湾边泥滩软，涨潮快。
+tips:
+  - 村里以前有出租船，2026 年是否运营本站未能核实，坐船前自己打电话确认。
+sources:
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额（特拉华湾）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+  - title: NJ 贝类和甲壳类规定（Fortescue 一带蟹笼禁区）
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+verified: 2026-12-19
+tide_station: { id: "8536931", name: Fortescue Creek, distance_km: 0.2 }

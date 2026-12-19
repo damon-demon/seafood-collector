@@ -1,0 +1,82 @@
+state: nj
+region: north
+zone: atlantic-coast
+waters:
+  - bays
+name_zh: Atlantic Highlands 港（Ebbtide 派对船）
+name_en: Atlantic Highlands Municipal Harbor
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 40.4180
+  lng: -74.0352
+summary: Sandy Hook 湾南岸的市立港口，离纽约市最近的新泽西出海港之一，有 Seastreak 渡轮通曼哈顿。派对船春季在 Raritan 湾、Sandy Hook 湾钓条纹鲈，夏秋出海钓 fluke、黑鲈、porgy。
+species:
+  - id: striped-bass
+    activities:
+      - boat
+    note: 春季（4–6 月）Raritan 湾条纹鲈是这里的主打；海湾水域 3/1–12/31，只留 28–31 英寸、每日 1 条。
+  - id: bluefish
+    activities:
+      - boat
+    note: 出租船上每日 7 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 5/4–9/25，≥18 英寸、每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: ≥12.5 英寸；限额按时段 1–15 条。
+  - id: scup
+    activities:
+      - boat
+    note: ≥10 英寸、每日 30 条；7–8 月关闭。
+best_time: 4–6 月春季条纹鲈，夏季 fluke 和傍晚半日航次，秋季黑鲈和条纹鲈。
+access: 开车走 Garden State Pkwy 117 出口转 NJ-36 到 Atlantic Highlands，港口在 First Ave 北端海边，有停车场。从曼哈顿可坐 Seastreak 渡轮到新泽西（Highlands / Atlantic Highlands），航程约 40 分钟。
+mpa:
+  status: none
+  note: 不在海洋保护区内。港口和码头一带不要采贝；Raritan 湾、Sandy Hook 湾哪里能采要查 NJDEP 贝类水域分类图。
+hazards:
+  - Raritan 湾春季风大浪急，晕船的人带药。
+tips:
+  - 坐登记过的出租船不用自己做 NJ 海钓登记。
+  - Raritan 湾、纽约港一带的条纹鲈、蓝鱼有食用建议，查 Fish Smart–Eat Smart NJ。
+operators:
+  - name: Ebbtide Fishing Charters
+    url: https://ebbtidefishingcharters.com/
+    phone: 732-742-0956
+    landing: 2 Simon Lake Drive, Atlantic Highlands, NJ 07716（市立港口）
+    boats:
+      - Ebbtide
+    trips:
+      - type: three-quarter
+        name: Spring Striped Bass Trips（¾ day）
+        depart: "08:00"
+        duration: 约 7 小时（8:00–15:00）
+        targets:
+          - striped-bass
+          - bluefish
+        season: 春季
+        note: 只留 28–31 英寸、每日 1 条；可租竿（含钓具）。
+      - type: twilight
+        name: Half day trip
+        duration: 约 4.5 小时（16:00–20:30）
+        targets:
+          - summer-flounder
+          - bluefish
+          - scup
+        note: 网站写每天 16:00–20:30 的半日航次（也可包船 20–40 人）。
+    note: 网站已列出 2027 年包船价格（从 2027-05-04 起），可网上订票。不写价格。
+sources:
+  - title: Ebbtide Fishing Charters 首页（航次、码头、2027 年包船）
+    url: https://ebbtidefishingcharters.com/
+  - title: Atlantic Highlands 港口 Open Party Boats
+    url: https://www.ahnj.com/ahnj/Harbor/Fishing%20%26%20Cruising%20Info/Open%20Party%20Boats/
+  - title: Seastreak（新泽西—纽约市渡轮）
+    url: https://www.seastreak.com/
+  - title: NJ 2026 休闲鱼类季节、尺寸和限额
+    url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+verified: 2026-12-19
+tide_station: { id: "8531662", name: Atlantic Highlands, distance_km: 0 }

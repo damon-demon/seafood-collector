@@ -24,6 +24,9 @@ lookalikes:
       credit: (c) Kristi Monahan, some rights reserved (CC BY-NC), uploaded by Kristi Monahan
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/109877730
+  - name: 大西洋石蟹（Atlantic Rock Crab）
+    species: atlantic-rock-crab
+    note: 美国东海岸的近缘种（Cancer irroratus），规定按大西洋各州。
 habitat: 从潮间带礁石缝、海湾码头桩脚到 100 多米深的礁石和沙底都有；红石蟹偏好海湾和河口，黄石蟹偏好沙底，棕石蟹偏好礁石。
 distribution:
   ca: [ norcal, bayarea, central, socal ]

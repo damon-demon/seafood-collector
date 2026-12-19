@@ -1,0 +1,59 @@
+state: ri
+region: block-island
+zone: coastal
+name_zh: Block Island Great Salt Pond（New Shoreham）
+name_en: Great Salt Pond, Block Island
+kind: bay-shore
+activities:
+  - tidepool
+coords:
+  lat: 41.2000
+  lng: -71.5740
+summary: Block Island 中部的大咸水湖，由 New Shoreham 镇管理挖贝（要镇执照，镇里每年放养种贝）。北部（Block Island Club 以北、Andy's Way 一带）全年开放，可以挖硬壳蛤（quahog）、浪蛤、贻贝；9/15–5/15 有牡蛎；11–12 月的扇贝季只限罗得岛居民。软壳蛤目前关闭。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: 镇规定：5/15–10/12 每人每日 4 夸脱，10/13–次年 5/14 每日 8 夸脱；铰合部厚度 1 英寸，过不了量规中间的孔。
+  - id: atlantic-surfclam
+    activities:
+      - tidepool
+    note: 镇里叫 sea clam / skimmer：壳长 5 英寸，限额同硬壳蛤（夏季 4 夸脱、淡季 8 夸脱）。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 镇规定至少 2 英寸（用量规中间的孔量）；限额同硬壳蛤。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 2026–27 季 9/15/26–5/15/27，3 英寸；Cormorant Cove 的牡蛎保育区全年禁采。
+  - id: bay-scallop
+    activities:
+      - tidepool
+    note: 2026 年 11/7–12/31，只限罗得岛居民；要第二年的扇贝（壳中部有明显生长纹）。可以用抄网。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 镇里宣布"关闭直到另行通知，采集违法"。
+best_time: 退潮前后；全池（保育区除外）从每年哥伦布日后（2026 年 10/12 日落）开放到次年 5 月下旬，夏季池南部分区关闭，北部全年开放。
+access: 从 Point Judith（Galilee）坐 Block Island 渡轮上岛，沿 Corn Neck Road 往北，转 Andy's Way 小路到池边。镇执照在港务办公室买（淡季在镇政府 Old Town Road，旺季在 New Harbor 办公室），电话 401-466-3204，买执照时要同时买量规。
+mpa:
+  status: none
+  note: 不在海洋保护区。Great Salt Pond 南部按镇里三个时段季节关闭：A 区 5/22–6/26（Cormorant Point 到 Harris Point 一线以南）、B 区 6/26–9/20（Cormorant Point 到 Block Island Club 码头一线以南）、C 区 9/20–10/12（同 A 区），都含 Trims Pond 和 Harbor Pond（以上为 2026 年日期，日落起止）；Old Harbor 全部是永久禁止区。
+hazards:
+  - 关闭区里不能挖，也不能把贝类泡在水里的容器中存放；穿过关闭区时工具要收起来。
+tips:
+  - 14 岁以上都要 New Shoreham 镇执照（14 岁以下要有持证成人陪同）：岛上居民 $25、周票 $25、月票 $37、季票（5/15–10/15）$65、65 岁以上 $10、美国退伍军人 $10、淡季非居民（10 月–5 月）$80。外州人还要另买州里的非居民贝类执照。
+  - 镇规定：只能日出到日落之间挖；禁止用水肺或任何呼吸装置（可以用面镜呼吸管）；禁止机械动力工具；蛤耙、蛤钳齿距至少 1 英寸，带篮的耙篮孔至少 1×2.5 英寸；不能在海滩草丛里挖；量好再放进容器，小的立即埋回。
+  - 天热时带冰的冷藏箱，不要把贝类放在太阳下或车厢里；肝病、糖尿病、免疫力低下的人不要生吃。
+sources:
+  - title: Town of New Shoreham：Shellfishing
+    url: https://www.newshorehamri.gov/331/Shellfishing
+  - title: Town of New Shoreham：2026 Shellfish Guide
+    url: https://www.newshorehamri.gov/DocumentCenter/View/2431
+  - title: RI DEM 2026 污染贝类区公告（Growing Area 13 Block Island 季节关闭、GA14W-3 Old Harbor）
+    url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+  - title: 250-RICR-90-00-4 Shellfish（§4.11.2 扇贝只限居民）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+verified: 2026-12-19
+tide_station: { id: "8459338", name: Block Island (Old Harbor), distance_km: 3.3 }

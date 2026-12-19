@@ -1,0 +1,212 @@
+name_zh: 马萨诸塞
+name_en: Massachusetts
+coast: atlantic
+order: 3
+timezone: America/New_York
+agency:
+  name: 马萨诸塞海洋渔业局（Division of Marine Fisheries，DMF）
+  url: https://www.mass.gov/orgs/division-of-marine-fisheries
+license_summary: |
+  马萨诸塞的规定分三层：州海洋渔业局（DMF）管鱼、龙虾、螃蟹，以及全州统一的贝类最小尺寸和污染/贝毒关闭；各镇（town）管自己海滩的挖贝许可、开放区、开放日和限额；离岸 3 英里外的联邦水域和金枪鱼、剑鱼、鲨鱼归 NOAA。
+  · 钓鱼：16 岁及以上钓海鱼（finfish）要 MA Recreational Saltwater Fishing Permit，居民和非居民同价 $10（网上买另收少量手续费）；60 岁及以上免费，但也要办。每年 12/31 到期，钓鱼时要随身带（纸质或手机上的都行）。在 massfishhunt.mass.gov 网上买，或去 Gloucester、New Bedford 的 DMF 办公室（只收支票/汇票）。
+  · 不用买的人：坐持证出租船（charter/head boat）的乘客；符合 M.G.L. c.19C 残障定义的人。
+  · 互认：MA 与新罕布什尔、罗得岛、康涅狄格双向互认；MA 执照在缅因也能用（缅因执照在 MA 不行）。各州规定不同，按所在州的规定钓。
+  · 免费钓鱼日：2026 年是 5/10 和 6/21，当天不用执照；2027 年日期还没公布。
+  · 挖贝（蛤、牡蛎、扇贝、贻贝等）：不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法规定各镇要给全州居民发家庭自用许可，每户每周最多 1 蒲式耳；外州游客能不能办、怎么办，各镇不同（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在持证人陪同下办一日许可）。
+  · 龙虾和螃蟹：用笼子或潜水抓龙虾要 Recreational Lobster & Crabbing Permit（居民 $55、非居民 $75；非居民必须暂住 MA 沿海城镇、并在州内拥有价值超过 $5,000 的房地产）。徒手、手线、抄网或有人看守的敞口蟹笼抓食用蟹不用执照（蓝蟹不准用笼）。
+  · 金枪鱼、剑鱼、鲨鱼：船只要有 NOAA HMS 许可（私人船 HMS Angling，出租船 HMS Charter/Headboat）。
+zones:
+  - id: gulf-of-maine
+    name_zh: 缅因湾区（科德角以北，含科德角湾）
+    short_zh: 缅因湾区
+    name_en: Gulf of Maine
+    range: 按 DMF 定义：科德角以北的所有水域，包括科德角湾（Cape Cod Bay），以及科德角以东、北纬 42°00′ 以北的水域。北岸、波士顿港、南岸、Cape Cod Canal 东口和科德角湾一侧都在这一区。鳕鱼（Western Gulf of Maine）、黑线鳕、美首鲽在这一区的规定比南新英格兰区宽。
+  - id: southern-new-england
+    name_zh: 南新英格兰区（科德角以南、以西）
+    short_zh: 南新英格兰
+    name_en: Southern New England
+    range: 按 DMF 定义：科德角以南、以西的所有水域，包括 Nantucket Sound、Vineyard Sound、Buzzards Bay、Mount Hope Bay，以及科德角以东、北纬 42°00′ 以南的水域（含 Nauset Harbor、Pleasant Bay）。这一区禁留鳕鱼，美首鲽每日只有 2 条。离岸 3 英里外的联邦水域按 NOAA 规定，条纹鲈在联邦水域禁钓。
+regions:
+  - id: north-shore
+    name_zh: 北岸（Salisbury 到 Cape Ann）
+    description: 新罕布什尔州界到 Nahant。Plum Island 和 Merrimack 河口防波堤是冲浪钓条纹鲈的名地；Newbury、Rowley、Ipswich、Essex 的盐沼泥滩产软壳蛤（Ipswich clam）；Cape Ann 的 Gloucester 是最大的出海港（底钓、蓝鳍金枪鱼），Rockport 的花岗岩礁岸适合看潮池和岸潜。
+    zones: [gulf-of-maine]
+    tide_station: { id: "8441841", name: "Gloucester Harbor", lat: 42.61, lng: -70.66 }
+  - id: boston-harbor
+    name_zh: 波士顿港
+    description: Lynn、Winthrop 到 Hull。市区有 Castle Island、Deer Island 等免费钓鱼码头和环岛步道，春夏钓条纹鲈、蓝鱼、鲭鱼和美首鲽。港内贝类大多禁采。
+    zones: [gulf-of-maine]
+    tide_station: { id: "8443970", name: "BOSTON", lat: 42.35389, lng: -71.05028 }
+  - id: south-shore
+    name_zh: 南岸（Cohasset 到 Plymouth）
+    description: Cohasset、Scituate、Marshfield、Duxbury 到 Plymouth。Plymouth 港有出租船去 Stellwagen Bank 和 Cape Cod Bay 底钓，Town Wharf 码头可岸钓；Duxbury Bay 一带春季钓美首鲽和条纹鲈。
+    zones: [gulf-of-maine]
+    tide_station: { id: "8446493", name: "Plymouth", lat: 41.96, lng: -70.6617 }
+  - id: cape-cod
+    name_zh: 科德角（Cape Cod）
+    description: 从 Cape Cod Canal 到 Provincetown。北侧（科德角湾、Wellfleet、Provincetown）属缅因湾区；南侧（Falmouth、Hyannis、Chatham 南面的 Nantucket Sound 和 Buzzards Bay 东岸）属南新英格兰区，夏季钓黑鲈、鲷（scup）、夏牙鲆。运河是全州最有名的岸钓条纹鲈地点；Wellfleet 等镇的泥滩挖牡蛎、硬壳蛤要镇许可。
+    zones: [gulf-of-maine, southern-new-england]
+    tide_station: { id: "8447241", name: "Sesuit Harbor, East Dennis", lat: 41.7517, lng: -70.155 }
+  - id: islands
+    name_zh: 玛莎葡萄园与楠塔基特
+    description: Martha's Vineyard（Menemsha、Oak Bluffs、Edgartown）和 Nantucket 两个岛，全属南新英格兰区，坐渡轮去。夏季码头和防波堤钓鲷（scup）、黑鲈、夏牙鲆，8–10 月追条纹鲈、蓝鱼和鲣鱼（bonito）、假长鳍（false albacore）；楠塔基特港秋冬捞海湾扇贝很有名，挖贝要镇许可。
+    zones: [southern-new-england]
+    tide_station: { id: "8449130", name: "NANTUCKET", lat: 41.285, lng: -70.0967 }
+  - id: south-coast
+    name_zh: 南海岸（Buzzards Bay 西岸到罗得岛州界）
+    description: Wareham、Marion、Mattapoisett、Fairhaven、New Bedford、Dartmouth、Westport 和 Fall River。礁石多，春秋钓黑鲷（tautog），夏季钓鲷、黑鲈、夏牙鲆；Westport 的 Gooseberry Island、Horseneck Beach 是岸钓条纹鲈的好地方。New Bedford 港因多氯联苯（PCB）污染，港内禁采龙虾、底栖鱼和贝。
+    zones: [southern-new-england]
+    tide_station: { id: "8447636", name: "New Bedford Harbor, Marine Terminal", lat: 41.6212, lng: -70.9137 }
+waters:
+  - id: nantucket
+    name_zh: 楠塔基特镇水域
+    short_zh: 楠塔基特
+    zone: southern-new-england
+    description: 楠塔基特岛及周边由楠塔基特镇管理的海湾和泥滩。镇规定：14 岁以上挖贝都要镇许可；海湾扇贝只在 10/1–3/31 的周三至周日、每周 1 蒲式耳；软壳蛤只在周日、6/15–9/15 关闭、每周 ¼ 蒲式耳；硬壳蛤每周 1 蒲式耳、牡蛎每周 ½ 蒲式耳，全年开放。DMF 的关闭区照样适用。
+  - id: new-bedford-harbor
+    name_zh: New Bedford 港 PCB 禁采区
+    short_zh: New Bedford 港
+    zone: southern-new-england
+    description: 州卫生法规 105 CMR 260.005（港底多氯联苯污染）。Hurricane Barrier（防潮堤）以北（I 区）禁止取任何鱼（饵鱼除外）、龙虾和贝；防潮堤以南到 Ricketson's Point（Dartmouth）–Wilbur Point（Fairhaven）一线（II 区，含 Clark's Point 的 Fort Taber、Fort Phoenix 一带）禁止取龙虾和底栖鱼（法规列举鳗、鲷、比目鱼、黑鲷）；再往南到 Mishaum Point–Hursett Rock–West Island 的 Rocky Point 一线（III 区）禁取龙虾。II 区可以按州规定钓条纹鲈、蓝鱼等非底栖鱼。
+alerts:
+  - title: DMF 休闲海钓规定（年内变更以这里为准）
+    url: https://www.mass.gov/saltwater-regulations
+    note: DMF 手册写明规定可能在年内变化：联邦渔业年 5/1 开始时鳕鱼、黑线鳕可能调整，黑鲈、夏牙鲆、鲷、黑鲷每年春季定新季节，2027 年新规一般在春季公布。这个网页拒绝本站的自动检查，本站监测的是 DMF 授权的 eRegulations 转载版。
+  - title: 挖贝前先查开放状态（镇贝类管理员 + DMF 贝类分类图与贝毒关闭）
+    url: https://www.mass.gov/orgs/division-of-marine-fisheries
+    note: 在 DMF 网站的贝类（Shellfish）栏目可以查各镇的贝类分类图（禁止、限制、有条件开放区）和赤潮（贝毒）紧急关闭公告；雨后的临时关闭由各镇公布，例如 Plum Island 一带打 Clam Line 978-356-6671，Wellfleet 贝类部门 508-349-0325（订阅 Shellfish Crier 邮件），楠塔基特自然资源部 508-228-7230。
+  - title: NOAA 休闲蓝鳍金枪鱼开放状态与限额
+    url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+    note: 截至 2026-12-19：27 至不足 73 英寸（弯叉长）开放，私人船（HMS Angling）每船每日最多 2 条（其中 47–73 英寸最多 1 条）；73 英寸以上的 trophy 鱼 2026 年余下时间全部关闭（缅因湾区 8/4 起、南新英格兰区 7/3 起）。2027 年限额以 NOAA 公告为准。
+  - title: NOAA Fisheries 新英格兰休闲渔业规定（联邦水域，按物种）
+    url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    note: 离岸 3 英里外（Stellwagen Bank、Jeffreys Ledge、Georges Bank 等）按联邦规定：条纹鲈禁钓，鳕鱼、黑线鳕、青鳕、比目鱼另有联邦限额；黑鲈、夏牙鲆 2026–2027 年联邦措施暂停，按上岸州的规定。
+activities:
+  tidepool:
+    intro: 马萨诸塞的赶海以挖贝为主：科德角和两个岛挖硬壳蛤（quahog）、拾牡蛎，秋冬捞海湾扇贝；北岸 Ipswich、Newbury、Rowley 的盐沼泥滩挖软壳蛤。挖贝不用州执照，但一定要先买所在镇的休闲贝类许可，并按镇规定的开放区、开放日和每周限额挖——每个镇规定不同，外州游客能不能办也不同。出发前查清三件事：镇贝类管理员（shellfish constable）公布的开放状态、DMF 的贝类分类图（污染关闭区）、有没有因雨或赤潮（贝毒）的临时关闭。礁岸潮池（如 Rockport 的 Halibut Point）适合看螃蟹、海星和贻贝。
+    rules:
+      - 镇许可：州法（M.G.L. c.130 §52）授权各镇管贝类——发许可，规定开放时间、地点、数量和尺寸（不能比州标准小）。各镇必须划出家庭自用区，给全州居民发家庭自用许可，每户每周最多 1 蒲式耳（镇可以经 DMF 批准降低）。许可要随身带，有的镇要挂在外衣上。
+      - 全州最小尺寸（322 CMR 6.20）：硬壳蛤铰合部厚度（hinge width）至少 1 英寸（2.5 cm）；软壳蛤最长处至少 2 英寸（5.1 cm）；牡蛎最长处至少 3 英寸（7.6 cm）；每种允许 5% 误差。镇规定可以更严（如 Ipswich 硬壳蛤 2 英寸）。
+      - 海湾扇贝（322 CMR 6.11）：要有清楚凸起的年生长线、而且离铰合部至少 10 mm；生长线离铰合部不到 10 mm 的，壳高至少 2½ 英寸（6.4 cm）；没有生长线的当年小扇贝（seed）一律放回。
+      - 浪蛤（surf clam）最长处至少 5 英寸（12.7 cm）（322 CMR 6.08）。海螺（channeled/knobbed whelk）休闲每人每日合计 15 个，要过 3⅛ 英寸滑槽量规（2027-04-15 起改为 3¼ 英寸），只能带壳整个带走（322 CMR 6.21）。
+      - 污染和贝毒：DMF 按水质把各镇水域分为开放、有条件开放、限制和禁止几类，降雨后常有临时关闭；出现赤潮（麻痹性贝毒）时 DMF 发紧急关闭令，在 Mass Register、邮件列表和网站公布（322 CMR 6.38）。关闭区内谁都不能采，现场不一定有告示。
+      - 挖软壳蛤、竹蛏时禁止携带或使用漂白剂（322 CMR 6.20）。日落后半小时到日出前半小时禁止采贝（M.G.L. c.130 §68，Wellfleet 镇规章引用；Ipswich 镇规章也只准日出前半小时到日落后半小时挖）。
+      - 螃蟹：徒手、手线、抄网或有人看守的敞口蟹笼抓蟹不用执照。蓝蟹壳宽至少 5 英寸、每日 25 只；岩蟹、Jonah 蟹不限尺寸，合计每日 50 只，抱卵母蟹一律放回。欧洲青蟹（入侵种）不用龙虾执照，但州法要求先向 DMF 申请免费授权（LOA）才能采。
+    gear:
+      - 镇许可（有的镇要挂在外衣上）
+      - 蛤耙或牡蛎耙、蛤叉
+      - 镇规定的容器（如 Wellfleet、Ipswich 用 10 夸脱篮或桶）
+      - 贝类量规（硬壳蛤 1 英寸铰合部、软壳蛤 2 英寸、牡蛎 3 英寸）
+      - 防割手套、长筒靴或涉水裤
+      - 潮汐表（落潮前后 2 小时最好挖）
+    sources:
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: 322 CMR 6.20 Shellfish Harvest Limitations（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-20
+      - title: 322 CMR 6.11 Bay Scallops（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-11
+      - title: 322 CMR 6.08 Surf Clam and Ocean Quahog Fisheries（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-08
+      - title: 322 CMR 6.21 Whelk Conservation and Management（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-21
+      - title: 322 CMR 6.38 Marine Biotoxin Emergency Closures（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-38
+      - title: eRegulations：MA Recreational Lobster & Crabbing（螃蟹规定、青蟹授权）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: Wellfleet 2026 休闲挖贝须知（PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5743/2026-Rec-Shellfishing-Handout
+      - title: Nantucket Recreational Shellfish Guide（PDF）
+        url: https://www.nantucket-ma.gov/DocumentCenter/View/37157/Recreational-Shellfish-Guide-PDF?bidId=
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+  shore:
+    intro: 马萨诸塞岸钓的主角是条纹鲈（4 月中到 10 月）和蓝鱼（6 月到 10 月中）：Cape Cod Canal 两岸、Plum Island 冲浪钓和各港口防波堤最有名。科德角南侧、两个岛和 Buzzards Bay 的码头、礁石夏季钓鲷（scup）、黑鲈、夏牙鲆，春秋钓黑鲷（tautog）；北面的码头夏季钓鲭鱼。16 岁以上要州海水钓鱼许可（$10，60 岁以上免费但要办）。DMF 和各镇在沿海建了很多免费钓鱼码头和防波堤。
+    rules:
+      - 16 岁及以上要 MA 海水钓鱼许可，钓鱼时随身带；持 NH、RI、CT 有效执照的人可以在 MA 钓。
+      - 条纹鲈：每人每日 1 条，28 至不足 31 英寸（71–79 cm），全年。量法：嘴闭合、尾鳍捏拢，从吻端到尾鳍最远端量直线。用整条或切块天然饵必须用 inline 圆形钩（饵挂在假饵上，如 tube and worm，除外），不合规钓到的要立即放回；不准用鱼钩（gaff）拉上岸，不准换鱼（high-grade）；留下的鱼要上岸收竿后才能剖片，每条最多 2 片、每片留 2 平方英寸带鳞皮。
+      - 蓝鱼：每人每日 5 条（出租船 7 条），不限尺寸。鲭鱼每人 25 条（出租船 50 条）。
+      - 鲷（scup）：5/1–12/31，每日 30 条；岸钓至少 9.5 英寸，船钓至少 11 英寸。黑鲈：至少 16 英寸，5/16–8/31 每日 4 条，9/1–10/14 每日 2 条。夏牙鲆：5/24–9/23，每日 5 条；岸钓至少 16.5 英寸，船钓至少 17.5 英寸。黑鲈、鲷在海上可以切片但不能去皮。
+      - 黑鲷（tautog）：至少 16 英寸，每天只能留 1 条超过 21 英寸；4/1–5/31 每日 3 条，6/1–7/31 1 条，8/1–10/14 3 条，10/15–12/31 5 条，1/1–3/31 关闭；私人船每船最多 10 条。
+      - 美首鲽：至少 12 英寸；缅因湾区全年每日 8 条，南新英格兰区 3/1–12/31 每日 2 条。弱鱼（weakfish）16 英寸、每日 1 条。
+      - 规定季节以外不能持有。禁留：大西洋狼鱼（wolffish）、大洋鳕鳚（ocean pout）、窗鲽（windowpane）、河鲱（alewife、blueback herring）；美洲西鲱只在 Merrimack 河和 Connecticut 河可留 3 条。
+      - New Bedford 港（防潮堤以南到 Ricketson's Point–Wilbur Point 一线，含 Fort Taber、Fort Phoenix）禁留龙虾和底栖鱼（鳗、鲷、比目鱼、黑鲷等），防潮堤以北任何鱼（饵鱼除外）都不能取（105 CMR 260.005）。
+      - Plum Island 的 Parker River 国家野生动物保护区：日出到日落开放钓鱼；大部分海滩 4/1 到 8 月中关闭（保护笛鸻繁殖），8/15–10/31 夜钓要保护区许可。
+    gear:
+      - 9–11 英尺冲浪竿和 4000–6000 型纺车轮（运河、冲浪钓）；码头钓鲷、黑鲈用 7 英尺中轻竿
+      - Inline 圆形钩（用天然饵钓条纹鲈必须用）
+      - 量鱼尺（条纹鲈有上下限，要量准）
+      - 头灯（条纹鲈清晨、黄昏和夜里最好）
+      - 防滑鞋或钉鞋（运河护岸、防波堤石头很滑）
+      - 长柄抄网（码头、防波堤上起鱼）
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: eRegulations：MA Striped Bass（量法）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/striped-bass
+      - title: eRegulations：MA Saltwater Fishing Permit
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/saltwater-fishing-permit
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: eRegulations：MA Commonly Caught Species（季节与地点）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/commonly-caught-species
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+      - title: USFWS Parker River NWR：Fishing & Shellfishing
+        url: https://www.fws.gov/refuge/parker-river/visit-us/activities/fishing
+  boat:
+    intro: 马萨诸塞出海分南北两种：北面 Gloucester、Newburyport、Plymouth 的大型 party boat 去 Jeffreys Ledge、Stellwagen Bank 底钓黑线鳕、青鳕、红鱼（redfish），鳕鱼只在 9/1–10/31 可留 1 条；南面 Falmouth、Hyannis 的船夏季在 Vineyard Sound、Nantucket Sound 钓鲷（scup）、黑鲈、夏牙鲆，秋季钓黑鲷，也有去外海峡谷的金枪鱼航次。Cape Cod Bay 到 Stellwagen 夏秋有蓝鳍金枪鱼，船只要 NOAA HMS 许可。坐持证出租船的乘客不用自己买钓鱼许可。
+    rules:
+      - 坐持证出租船（charter/head boat）的乘客不用 MA 海水许可；自己开船钓鱼的 16 岁以上要许可。离岸 3 英里外是联邦水域，按 NOAA 规定，州和联邦规定不同时按更严的那个；条纹鲈在联邦水域禁钓、禁持有。
+      - 鳕鱼：缅因湾区（Western Gulf of Maine）9/1–10/31 开放，每日 1 条，至少 23 英寸；南新英格兰区禁留。冬季鳕鱼保护关闭区 11/15–1/31 禁止钩钓，春季鳕鱼保护关闭区 4/16–7/21 禁留鳕鱼（范围见 322 CMR 8.07 地图）。
+      - 黑线鳕：缅因湾区至少 17 英寸、每日 15 条，4/1–2/28 开放（3 月关闭）；南新英格兰区至少 18 英寸、不限量。青鳕、红鱼、monkfish 州水域不限（联邦水域青鳕至少 19 英寸、红鱼至少 9 英寸）。大西洋大比目鱼至少 41 英寸、1 条（联邦水域每船每趟 1 条）。鲭鱼每人 25 条（出租船 50 条，联邦水域每人 20 条）。
+      - 蓝鳍金枪鱼：船只要 NOAA HMS Angling（私人船）或 HMS Charter/Headboat（出租船）许可，在州水域钓也要；最小弯叉长 27 英寸。截至 2026-12-19，私人船 27 至不足 73 英寸每船每日最多 2 条（其中 47–73 英寸最多 1 条），出租船每船 3 条；73 英寸以上 2026 年已关闭。留鱼和死亡放流要在 24 小时内向 NOAA 报告。
+      - 黄鳍金枪鱼至少 27 英寸、每人每日 3 条（多日航次船上每人也最多 3 条）；长鳍金枪鱼（albacore）不限尺寸和数量。鲣鱼（Atlantic bonito）和假长鳍（false albacore）合计每日 5 条、至少 16 英寸。
+      - 龙虾笼：要持龙虾执照的笼捕签注，每户最多 10 个笼，5/16–10/31（DMF 可因鲸鱼出现延后开放），日落后半小时到日出前半小时不准收笼；每日 15 只。尺寸按区：缅因湾区背甲 3¼–5 英寸；Outer Cape Cod 区至少 3⅜ 英寸、不设上限；南新英格兰区 3⅜–5¼ 英寸。抱卵、被刮过卵或有 V 形缺口（深 ≥1/8 英寸）的母虾一律放回；浮标绳直径不超过 5/16 英寸；Cape Cod Canal 内不准放带浮标的笼。联邦水域休闲抓龙虾只准潜水（每人 6 只），放笼要商业许可。
+    gear:
+      - 救生衣、VHF 无线电（外海雾多、风浪大）
+      - 晕船药、防风保暖外套（海上比岸上冷很多）
+      - 底钓：中重竿、50 磅线、8–16 盎司铅或 jig（party boat 一般可租竿、提供饵）
+      - 量鱼尺和鱼类识别图（黑线鳕、鳕鱼、青鳕要分清）
+      - 冷藏箱和冰
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: eRegulations：MA Recreational Lobster & Crabbing
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NOAA Fisheries：休闲蓝鳍金枪鱼开放状态与限额（图表 2026-12-07 更新）
+        url: https://www.fisheries.noaa.gov/atlantic-highly-migratory-species/recreational-atlantic-bluefin-tuna-fishery-statuses-and-bag
+      - title: NOAA Fisheries：2026 Atlantic HMS Recreational Compliance Guide（PDF，许可、金枪鱼尺寸与限额）
+        url: https://www.fisheries.noaa.gov/s3/2026-02/HMS-Recreational-Compliance-Guide-2026-020325-Final.pdf
+  dive:
+    intro: 马萨诸塞水冷，最常用的岸潜区在北岸 Cape Ann（Gloucester、Rockport）的花岗岩礁岸，南面 Buzzards Bay、Vineyard Sound 夏季水暖些，能见到黑鲈、黑鲷和鲷。潜水抓龙虾要龙虾执照的潜水签注（每个潜水员各办一张），全年可潜，只能徒手或用 tickle stick，出水前要量好；抓岩蟹、Jonah 蟹不用执照。下水一定要挂潜水旗。
+    rules:
+      - 龙虾：每个潜水员都要自己的 Recreational Lobster & Crabbing Permit（潜水签注），执照要放在船上；执照号码要写在气瓶上（数字高 3 英寸、宽 ½ 英寸），并写在潜水旗上或另挂 12×12 英寸白色潜水标牌。潜水抓龙虾全年开放（5/16–10/31 的季节限制只针对笼捕），每日 15 只，尺寸同笼捕的分区规定，出水前必须量好；禁止用鱼枪、套索、抄网。
+      - 潜水旗：至少 12×15 英寸，红底白斜条，挂在船上或水面浮标上、高出水面至少 3 英尺；潜水员在水面附近时要在旗子 100 英尺以内。
+      - 螃蟹：潜水抓食用蟹不用执照，蓝蟹每日 25 只（壳宽至少 5 英寸），岩蟹、Jonah 蟹合计每日 50 只。DMF 手册潜水部分写明 1/1–4/30 禁止抓蓝蟹和其他食用蟹。
+      - 用鱼枪打海鱼也属于捕海鱼（finfishing），16 岁以上同样要海水钓鱼许可，尺寸、限额、季节同钓鱼。潜水挖贝同样要镇许可。
+      - 海扇贝（sea scallop）：州水域休闲每人每日最多 1 蒲式耳带壳或 4 夸脱贝肉（322 CMR 6.05）；联邦水域禁止休闲采。
+    gear:
+      - 7 mm 湿衣或干衣（春秋、冬季建议干衣）、头套、手套、潜水靴
+      - 潜水旗和浮标（写上执照号码）
+      - 龙虾量规、tickle stick、网袋
+      - 潜水刀、指北针
+      - 潜伴，不要单独下水
+    sources:
+      - title: eRegulations：MA Recreational Lobster & Crabbing（SCUBA 规定）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，龙虾与螃蟹部分）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: 322 CMR 6.05 Sea Scallop Fishery（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-05
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域龙虾、扇贝）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+mpa:
+  file: mpa-ma.geojson
+  source: NOAA Fisheries
+  url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/commercial-fishing/northeast-multispecies-closed-area-regulations-gulf
+verified: 2026-12-19

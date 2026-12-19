@@ -1,0 +1,37 @@
+state: me
+region: south-coast
+zone: zone-1
+name_zh: Wells 港与 Webhannet 河口防波堤
+name_en: Wells Harbor & Webhannet River Jetties
+kind: jetty
+activities: [ shore ]
+coords: { lat: 43.32147, lng: -70.5595 }
+summary: Webhannet 河从盐沼流进大海的出口，两岸各有一条石砌防波堤（Wells Beach 一侧和 Drakes Island 一侧），是缅因南部岸钓条纹鲈的经典地点；港里镇码头也可以钓。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 落潮时盐沼里的小鱼被冲出河口，防波堤尖端和两侧沙滩最好。只能留 28–31 英寸 1 条。
+  - id: bluefish
+    activities: [ shore ]
+    note: 盛夏偶有蓝鱼群，每人每日 3 条，用钢丝前导线。
+  - id: atlantic-mackerel
+    activities: [ shore ]
+  - id: winter-flounder
+    activities: [ shore ]
+    note: 春季在港内泥沙底贴底钓。
+best_time: 条纹鲈 5 月下旬–10 月，落潮前后、清晨傍晚和夜间最好；鲭鱼 7–9 月。
+access: Wells Beach 一侧：从 Route 1 走 Mile Road 到海滩，沿 Atlantic Avenue 走到底就是防波堤，镇停车场收费、有洗手间。Drakes Island 一侧：Route 1 往北转 Drakes Island Road 到底的小停车场。两条防波堤之间的 Wells Harbor 有镇码头和船坡（收费），从 Route 1 在消防站转 Harbor Road。
+mpa:
+  status: nearby
+  note: 河口内侧是 Rachel Carson 国家野生动物保护区和 Wells 国家河口研究保护区的盐沼，按现场标牌；防波堤钓鱼按州规定。
+hazards:
+  - 河口落潮流速很快，不要在防波堤边下水；巨石之间缝隙大、长海藻很滑。
+tips:
+  - Wells 镇有贝类条例，挖蛤要先买镇执照。
+sources:
+  - title: DMR Angler's Guide：Kittery to Cape Elizabeth（Wells Beach、Wells Jetty、Drakes Island、Wells Harbor）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
+  - title: DMR 2025 Maine Striped Bass Regulations（PDF）
+    url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+verified: 2026-12-19
+tide_station: { id: "8419317", name: "Wells, Webhannet River", distance_km: 0.3 }

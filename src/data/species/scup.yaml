@@ -1,0 +1,163 @@
+name_zh: 大西洋鲷
+name_en: Scup (Porgy)
+scientific: Stenotomus chrysops
+aliases: [ 鲷鱼, 小鲷鱼, porgy, scup, northern porgy, sea bream, fair maid, ironsides ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 肉白、细嫩、味道清淡带甜，像小号的真鲷；缺点是细刺多、不好切片，一般整条刮鳞去内脏后清蒸、煎或炸。
+activities: [ shore, boat ]
+summary: 新英格兰南部到中大西洋夏天最容易钓的鱼之一，成群在码头、防波堤、礁石和沙底附近抢饵，party boat 上一钩一条，适合带孩子钓，整条清蒸或干煎很香。
+identification: |
+  身体高而侧扁（背到腹的高度远大于厚度），轮廓像一块椭圆的盘子；头部背面轮廓陡、嘴小。体色暗银褐色，带明亮的银色反光，有时隐约有几道深色竖纹；鳍上有深褐色斑驳。
+  前面是窄而近似锥形的门牙，上颌有两排臼齿，用来夹碎贝壳和螃蟹。背鳍前部是一排尖硬棘。
+  常见 8–14 英寸，最大约 20 英寸（约 50 cm）、4 磅；寿命可达约 20 年。
+lookalikes:
+  - name: 长棘鲷（Longspine Porgy）
+    scientific: Stenotomus caprinus
+    note: 同属近亲，主要在墨西哥湾和南大西洋；背鳍前几根硬棘特别长，很好区分（NOAA）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/13583092/medium.jpeg
+      credit: (c) pmk00001, some rights reserved (CC BY-NC), uploaded by pmk00001
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/13583092
+  - name: 羊头鲷（Sheepshead）
+    scientific: Archosargus probatocephalus
+    note: 体形相似但大得多，体侧有 5–7 道粗黑竖条、门牙像人牙；主要在中大西洋以南，喜欢桥墩、码头桩上的藤壶和贝类。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/200273/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/200273
+  - name: 黑鲈（Black Sea Bass）
+    species: black-sea-bass
+    note: 常和大西洋鲷在同一片礁石、沉船上一起钓上来；黑鲈体色深黑、嘴大，鳃盖有尖棘，规定也不同。
+habitat: |
+  主要分布在马萨诸塞科德角到北卡 Cape Hatteras 之间（再往南有另一个种群，属南大西洋鲷类管理）。春季往北、往近岸洄游产卵（5–8 月，6 月最盛，产卵场在南新英格兰从马萨诸塞湾往南到纽约湾一带的藻床和沙底），秋季水冷后往南、往外海退，冬天在大陆架外缘越冬。
+  夏秋常见于大河口和海湾、开阔沙底，以及贻贝床、礁石、乱石、人工鱼礁、码头桩等结构周围；在底层啃食小型无脊椎动物。
+distribution:
+  ma: [ cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: 底钓：高低钩（hi-lo）挂小段鱿鱼条、蛤肉、沙蚕，放到底后稍微提起一点；从码头、防波堤、桥上，或船上在礁石、沙底边漂流、下锚都能钓。鱼群在时打一点碎蛤窝效果很好。
+  gear: 轻到中型竿、10–20 磅线，小钩（#2–1/0），1–4 盎司铅坠；鱼小嘴小，饵要切小。
+  best_time: 新英格兰南部大约 5–10 月（马萨诸塞以科德角南侧到罗得岛一带为主），夏季最多；白天、潮水缓的时候都好钓。
+  tips: 它很会偷饵，咬口密而轻，竿尖一抖就提。钓上后注意背鳍硬棘。各州对岸钓和船钓的尺寸常常不一样，先查本州规定。
+eating:
+  taste: 肉白、细嫩、清淡微甜；细刺多。
+  prep: 刮鳞（鳞片又硬又多）、去鳃去内脏，剪掉背鳍硬棘，整条清蒸、干煎或油炸；大一点的可以切片，但要挑刺。
+  recipes: [ 姜葱清蒸鲷鱼, 干煎大西洋鲷, 红烧鲷鱼, 椒盐炸小鲷鱼 ]
+safety:
+  level: low
+  notes:
+    - 背鳍和臀鳍的硬棘很尖，抓鱼时从头往后捋顺鳍再握住。
+    - 细刺多，给小孩吃要仔细挑刺。
+regulations:
+  ma:
+    status: restricted
+    status_note: 5/1–12/31 开放，1–4 月不能持有。岸钓、私人船、出租船的尺寸和限额不同。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 岸钓至少 9.5 英寸（24 cm）；私人船和出租船至少 11 英寸（28 cm）。
+    bag_limit: 岸钓和私人船每人每日 30 条（私人船每船最多 150 条）；出租船 5/1–6/30 每人 40 条，7/1–12/31 每人 30 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+      - waters:
+          - new-bedford-harbor
+        open: []
+        note: New Bedford 港 PCB 禁采区禁取鲷（105 CMR 260.005 点名）。
+    other:
+      - 海上可以切片但不能去皮，每条鱼最多持有 2 片。
+      - 联邦水域至少 10 英寸、每人 40 条。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 5/1–12/31 开放，每人每日 30 条；岸钓最小 9.5 英寸，船钓 11 英寸。party/charter 船 9/1–10/31 每日 40 条。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 从岸上钓 9.5 英寸（约 24 cm）；私人船、租船和 party/charter 船 11 英寸（约 28 cm），全长。
+    bag_limit: 每人每日 30 条；持证 party/charter 船 9/1–10/31 每人每日 40 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+        note: 1/1–4/30 关闭。
+    methods: 钓竿或手线。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（§3.7 Scup）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+    verified: 2026-12-19
+  ct:
+    status: open
+    license: 16 岁及以上要 Marine Waters Fishing License；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 岸钓 9.5 英寸（约 24 cm，含加强岸钓点），船钓 11 英寸（约 28 cm）全长。
+    bag_limit: 每人每日 30 条；party/charter 船付费乘客 9/1–10/31 每日 40 条（其他时间 30 条）。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+        note: 1/1–4/30 关闭。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 2026 年季节 5/1–12/31，截至 2026-12-19 开放。
+    license: 16 岁及以上要 DEC 免费登记（出租船乘客免）。
+    min_size: 岸钓 9½ 英寸（约 24 cm）全长；船钓（含自己的船和出租船）11 英寸（约 28 cm）全长。
+    bag_limit: 一般钓鱼者每人每日 30 条。纽约持牌派对船/包船乘客：5/1–8/31 每日 30 条，9/1–10/31 每日 40 条，11/1–12/31 每日 30 条。
+    seasons:
+      - open:
+          - from: 05-01
+            to: 12-31
+    methods: 钩钓。
+    other:
+      - 出租船乘客在 9/1–10/31 带上岸超过 30 条时，要向船方要一张有日期的原始船票作为证明。
+      - 联邦规定 ≥10 英寸、每人每趟 40 条；持联邦许可的船按州和联邦较严的执行。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 10 英寸（约 25 cm）全长。
+    bag_limit: 每人每日 30 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 06-30
+          - from: 09-01
+            to: 12-31
+        note: 7–8 月关闭。
+    methods: 钩钓。
+    other:
+      - 联邦规定 ≥10 英寸、每人 40 条；持联邦许可的船按州和联邦较严的执行。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/180655089/medium.jpg
+  credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/180655089

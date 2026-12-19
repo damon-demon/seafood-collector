@@ -1,0 +1,200 @@
+name_zh: 美东牡蛎
+name_en: Eastern Oyster
+scientific: Crassostrea virginica
+aliases: [ 东岸生蚝, 美国牡蛎, 弗吉尼亚牡蛎, 大西洋牡蛎, 墨西哥湾生蚝, 蚝, 海蛎子, eastern oyster, Atlantic oyster, American oyster, Virginia oyster, Gulf oyster, Blue Point, Wellfleet ]
+category: clam
+edibility: 5
+edibility_note: 美国东岸、墨西哥湾生蚝吧里卖的几乎都是它（Blue Point、Wellfleet、Chesapeake、Gulf oyster 都是产地名）；生吃鲜咸带甜，北方冷水的更脆、更咸，南方暖水的更肥软。
+activities: [ tidepool, dive ]
+summary: 从加拿大到墨西哥湾河口里堆成礁的本地牡蛎，北方多在浅水底、要涉水或潜水捡，东南各州退潮时整片蚝礁露出来；野生采集季节多在秋冬到春，一定要看水质分区。
+identification: |
+  壳厚、形状很不规则，随附着物长成长条、椭圆或弯曲的形状，一般 3–5 英寸（约 7.5–13 cm），最大可超过 8 英寸。上壳（右壳）较平，下壳（左壳）较深、常整个粘在礁石或别的牡蛎上；外面灰白到灰褐色、有层层叠叠的鳞片。
+  壳内瓷白色，闭壳肌留下的肌痕是深紫色（这一点和太平洋牡蛎的白色或淡色肌痕不同）。在东南各州的潮间带常密密麻麻成簇长在一起（cluster），壳边很薄很锋利。
+lookalikes:
+  - name: 太平洋牡蛎（Pacific Oyster）
+    species: oyster
+    note: 原产亚洲，美国西岸养殖为主；壳面有更明显的波浪状放射褶和尖鳞，肌痕颜色浅。东岸偶有养殖但基本没有野生种群。
+  - name: 冠牡蛎（Crested Oyster）
+    scientific: Ostreola equestris
+    note: 东南各州和墨西哥湾较咸水域的小型牡蛎，个头多不到 2 英寸，壳边有一圈细齿状的突起，肌痕不是深紫色；太小，基本不采来吃。
+  - name: 蓝贻贝（Blue Mussel）
+    species: blue-mussel
+    note: 常和牡蛎长在同一片礁石上，但贻贝是长楔形、壳光滑发蓝黑色、用足丝挂着，牡蛎壳粗糙、不规则、直接粘在礁上。
+habitat: |
+  从加拿大圣劳伦斯湾沿大西洋一直到墨西哥湾和加勒比海都有。住在河口、海湾和潮沟里，能耐的盐度范围很宽（约 5–30 ppt，最适合 14–28 ppt），一代代牡蛎粘在老壳上长成牡蛎礁。
+  北方（新英格兰、长岛海峡、切萨皮克湾）多在潮下带浅水，退潮也不露出；东南各州（南卡、佐治亚）潮差大，整片潮间带蚝礁退潮时露出水面；墨西哥湾以潮下带礁为主。很多海湾的野生牡蛎礁已经大量消失，各州正在修复。
+distribution:
+  nh: [ great-bay ]
+  ma: [ north-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ central, south, delaware-bay ]
+how_to:
+  methods: |
+    北方（新英格兰到中大西洋）：在开放季节涉水或浮潜，在浅水的石头、码头附近和老牡蛎礁上用手捡，或用蚝钳（oyster tongs）、蛤耙从底上夹起。
+    东南各州：退潮时在露出的潮间带蚝礁上，用小锤或撬棍把成簇的牡蛎敲开，只拿够尺寸的，把小牡蛎和碎壳留在礁上（很多州要求就地挑拣）。
+  gear: 厚手套（防割）、包住脚背的硬底鞋或靴子（蚝礁像刀片）、小锤或敲蚝工具（culling iron）、牡蛎量尺（多数州最小 3 英寸）、网袋或桶；北方要涉水裤，冷天要防寒。
+  best_time: 野生牡蛎大多只在秋冬到春季开放（俗话说只在带"R"的月份吃生蚝：9 月到 4 月），夏季产卵后瘦、弧菌风险也高。东南各州退大潮（新月、满月前后）时蚝礁露得最多。
+  tips: 先确认是公共采集区——很多海湾里的牡蛎床是养殖户租的（lease），里面的牡蛎属于私人财产。挑拣时把空壳和小牡蛎放回礁上，蚝礁需要老壳才能长新蚝。
+eating:
+  taste: 生吃先是海水的咸鲜，接着是甜和回甘；北方冷水的肉紧、脆、咸，南方暖水的肥、软、味淡。熟吃鲜甜、软嫩。
+  prep: |
+    刷净外壳。开蚝：用蚝刀从铰合部（尖的那头）插进去拧开，沿上壳切断闭壳肌，再把肉从下壳上割下，保留蚝汁。戴防割手套或用毛巾包住手。
+    东南各州传统的牡蛎烤（oyster roast）是把整簇牡蛎放在铁板上用湿麻袋盖着蒸到微开，直接撬开吃。张口不合、壳碎、闻起来有异味的丢掉。
+  recipes: [ 生吃牡蛎（oysters on the half shell）, 蒜蓉烤生蚝, 姜葱焗生蚝, 蚝仔煎, 生蚝豆腐汤, 炸牡蛎（fried oysters）, 牡蛎烤（oyster roast） ]
+safety:
+  level: danger
+  notes:
+    - 创伤弧菌（Vibrio vulnificus）：生吃或半生吃牡蛎、或伤口接触温暖海水都可能感染，对肝病（含酗酒）、糖尿病、免疫力低下的人致死率很高，墨西哥湾和东南各州夏季风险最大。这些人一定不要生吃牡蛎；健康的人夏季也最好煮熟（壳开后再煮 3–5 分钟，或中心 145°F / 63°C 以上）。
+    - 水质：各州按水质把牡蛎水域分成开放、禁止、雨后条件关闭等，只能在当天开放的水域采；诺如病毒和肝炎病毒多来自污水，大雨后几天不要采。采前查所在州的贝类关闭地图或热线。
+    - 贝毒：赤潮期间（新英格兰的麻痹性贝毒、墨西哥湾和佛州的短裸甲藻毒素）牡蛎会富集毒素，加热冷冻都破坏不了，关闭期间禁采。
+    - 蚝礁和蚝壳非常锋利，割伤后伤口接触海水容易感染弧菌：戴厚手套、穿硬底靴，有伤口别下水，割伤后马上用清水冲洗消毒，红肿发烧尽快就医。
+    - 采后尽快冰起来（不要泡在化冰水里），夏季 1–2 小时内要冷藏。
+regulations:
+  nh:
+    status: restricted
+    status_note: 只限 NH 居民、持牡蛎执照；7、8 月禁采。Little Bay、Oyster River、Bellamy River 开放区只在周六 9:00 至日落。Great Bay 两处牡蛎恢复区到 2031-10-31 禁采。出发前打 Clam Flat Hotline 1-800-43-CLAMS 查临时关闭。
+    license: NH 居民要 Oyster License（2027 年 $30；68 岁及以上居民可领免费永久执照），采时执照要带在身上。非居民不能采。
+    min_size: 没有最小尺寸。
+    bag_limit: 每人每日 ½ bushel（约 4 加仑）带壳。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 06-30
+        note: 7、8 月禁采；其他月份每天日出到日落。
+      - waters:
+          - little-bay
+        open:
+          - from: 09-01
+            to: 06-30
+        note: Lower/Upper Little Bay、Oyster River、Bellamy River 开放区只在周六 9:00 至日落；7、8 月禁采。
+    methods: 只能徒手、手耙（hand rake）或牡蛎钳（tongs）；不能破冰采。
+    other:
+      - 只能自用，不能卖；NH 产的牡蛎一律不能卖。
+      - 在 NH 水域或离开时不能带已开壳的牡蛎；装牡蛎的容器外面要永久写上执照号码。
+      - Nannie Island 附近 15 英亩、Woodman Point 附近 5 英亩的牡蛎恢复区（四角橙色浮标，标"Oyster Restoration Site"）到 2031-10-31 禁采所有双壳贝；旁边原有的 Woodman Point、Nannie Island 天然蚝床照常开放。
+      - 黄色角浮标围起来的是牡蛎养殖场（aquaculture），禁止进入采集或碰养殖设备。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24–27 页、牡蛎恢复区第 26 页）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+      - title: eRegulations：NH Shellfish Areas
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish-areas
+      - title: N.H. Admin. Code Fis 605.01 Taking of Oysters（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-605.01
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 由各镇管：要镇许可，只在镇开放区采。Wellfleet 港以野生牡蛎出名。夏季（DMF Vibrio 控制期）要尽快冰藏。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 最长处至少 3 英寸（7.6 cm），允许 5% 误差（322 CMR 6.20）。
+    bag_limit: 按镇规定，例如 Nantucket 每周 ½ 蒲式耳；Wellfleet 和其他贝合计每周 10 夸脱；Ipswich 每日 30 个（只在 10/1–4/30）。
+    methods: 徒手拾或牡蛎耙。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+      - 日落后半小时到日出前半小时禁止采贝（M.G.L. c.130 §68，见 Wellfleet 镇规章）。
+      - Vibrio：夏季 DMF 的 Vibrio 控制期里，Wellfleet 要求休闲采的牡蛎 2 小时内用冰包住、全程遮阳；其他镇也建议这样做，生吃风险在夏季最高。
+      - Ipswich 5/1–9/30 禁采牡蛎。
+    sources:
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: 322 CMR 6.20 Shellfish Harvest Limitations（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-20
+      - title: Nantucket Recreational Shellfish Guide（PDF）
+        url: https://www.nantucket-ma.gov/DocumentCenter/View/37157/Recreational-Shellfish-Guide-PDF?bidId=
+      - title: Wellfleet 2026 休闲挖贝须知（PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5743/2026-Rec-Shellfishing-Handout
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 野生牡蛎只在 9/15–5/15 可采（5/16–9/14 全州禁采），开放区域同硬壳蛤；Quonochontaug Pond 到 2029-12-31 禁采，Providence/Seekonk River 全年禁采。养殖场（CRMC 租赁区）里的牡蛎属于养殖户，不能动。
+    license: 罗得岛居民不需要执照；12 岁以上非居民要非居民贝类执照（14 日 $11；年度 $200；非居民业主 $25）。Block Island 另需 New Shoreham 镇执照。
+    min_size: 沿长轴至少 3 英寸（约 7.6 cm）。
+    bag_limit: 一般水域：居民每人每日 ½ bushel、持证非居民 1 peck。贝类管理区：居民 1 peck、非居民 ½ peck。
+    seasons:
+      - open:
+          - from: 09-15
+            to: 05-15
+        note: 5/16–9/14 全州禁采。Quonochontaug Pond 到 2029-12-31 禁采；Providence/Seekonk River 全年禁采。Block Island 2026–27 季同为 9/15/26–5/15/27。
+    methods: 徒手、蛤耙或蛤钳（齿距至少 1 英寸）；禁止用机械动力的耙、拖网。
+    other:
+      - 牡蛎壳边缘非常锋利，戴厚手套。夏季生吃有创伤弧菌风险；肝病、糖尿病、免疫力低下的人不要生吃。
+      - 水质关闭、日落禁采、不能卖等规定同硬壳蛤；出发前查 DEM 贝类地图并打热线 401-222-2900。
+    sources:
+      - title: 250-RICR-90-00-4 Shellfish（§4.10 Oyster）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 手册：Shellfish Regulations（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/shellfish-regulations
+      - title: RI DEM 2026 手册：Safe Shellfish Handling
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/safe-shellfish-handling
+      - title: Town of New Shoreham：Shellfishing（2026 Shellfish Guide）
+        url: https://www.newshorehamri.gov/331/Shellfishing
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 由各沿海镇的 Shellfish Commission 管理，只能在 DoAg 划定且当时开放的休闲区采；有的镇每年决定是否开放牡蛎（如 Greenwich 2026–27 季开放）。
+    license: 各镇的贝类许可（Town Shellfish Permit，向该镇 Town Clerk 或 Shellfish Commission 买，费用和居民/非居民价格各镇不同，部分镇只卖给本镇居民）；Milford 州管休闲区免许可、免费。DEEP 的 Marine Waters 钓鱼执照不包括贝类。
+    min_size: 壳长至少 3 英寸（约 7.6 cm；Milford、Clinton、Niantic 河、Greenwich 等），在蚝床上就地挑，不够的放回。
+    bag_limit: 按镇。例：Clinton ¼ bushel；Niantic 河每日 30 个；Greenwich 每日 12 个（计入 1 peck 总量）；Milford 州管区各种贝类合计 ½ bushel。
+    methods: 徒手或齿距至少 1 英寸的蚝钳、耙。只能在日出到日落之间采。
+    other:
+      - Niantic 河（感潮内河）5–8 月禁采牡蛎，只在带 "R" 的月份采。
+      - 私人租赁、特许养殖的蚝床（有浮标或标桩）不能碰。
+      - 生吃牡蛎有弧菌风险，夏季尤其要冰镇；免疫力低下、肝病、65 岁以上、孕妇、6 岁以下儿童不要生吃（DoAg）。
+    sources:
+      - title: CT DoAg Recreational Shellfishing
+        url: https://portal.ct.gov/doag/aquaculture1/aquaculture/recreational-shellfishing
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+      - title: CT DoAg Milford 休闲贝类手册
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: Clinton Shellfish Commission 2026 休闲贝类规定与地图
+        url: https://clintonshellfish.org/wp-content/uploads/Shellfish-Brochure-2026-08-for-webpage.pdf
+      - title: Niantic River/Niantic Bay Shellfish Regulations（WELSCO）
+        url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+      - title: Greenwich Recreational Shellfishing 2026–2027 Rules and Regulations
+        url: https://www.greenwichct.gov/DocumentCenter/View/59188/Shellfish-Regulations-2026-27
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇费用、限额参考，可能已变）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 只能在 DEC 认证水域采；纽约市海域不认证。不能采养殖租用区（lease）的牡蛎。镇管水域按各镇规定。
+    license: 州有地不需要 DEC 许可；镇管水域常要镇许可。
+    min_size: 最长径 3 英寸（约 7.6 cm）。
+    bag_limit: 每人每日 ½ 蒲式耳；且蛤、牡蛎、贻贝合计每日不超过 1 蒲式耳。
+    methods: 不能用机械，用手或夹钳。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 要州贝类执照（非居民只限 6–9 月）。Great Bay、特拉华湾、Mullica、Great Egg Harbor 和 Tuckahoe 河的牡蛎床另有季节、规定和尺寸，本站未能逐条核实，采前打 Nacote Creek 贝类办公室或 Delaware Bay 贝类办公室 (856) 785-0730。
+    license: 要州贝类执照：居民 $10；非居民 $20，只在 6–9 月有效；14 岁以下 $2。
+    min_size: 牡蛎床的尺寸规定问贝类办公室（本站未能核实）。
+    bag_limit: 每人每日所有贝类合计 150 个。
+    methods: 手工工具；采牡蛎时带出来的空壳要当场挑出放回原处。
+    other:
+      - 只能在 NJDEP 分类为 Approved 或当季 Conditionally/Seasonally Approved 的水域采；采前查 NJDEP 海洋水质监测局的贝类水域分类图（(609) 748-2000）。Condemned 水域连当饵都不准采。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 除外）。
+      - 公共水底只能用手工工具，禁止拖网；不准进入养殖租用区（罚款最高 $3,000）。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: NJ Fish & Wildlife 2026 Marine Digest（PDF，含贝类办公室电话）
+        url: https://www.eregulations.com/assets/docs/guides/26NJMD_LR.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/96140344/medium.jpeg
+  credit: (c) Jessica Utrup, some rights reserved (CC BY-NC), uploaded by Jessica Utrup
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/96140344

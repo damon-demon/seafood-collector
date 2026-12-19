@@ -1,0 +1,56 @@
+state: ct
+region: central
+zone: lis
+name_zh: Clinton 外港休闲贝类区（Clinton Town Beach）
+name_en: Clinton Outer Harbor Recreational Shellfish Area
+kind: mudflat
+activities:
+  - tidepool
+coords:
+  lat: 41.26400
+  lng: -72.52000
+summary: 从 Clinton Town Beach 下滩，Town Beach 到 Hammock Point 之间的浅滩是镇属休闲贝类区，退潮时挖圆蛤（硬壳蛤）、软壳蛤、竹蛏，捡牡蛎和贻贝。季节和许可都由 Clinton 镇管：每年 11/1–4/30 开放，13 岁以上要买镇许可。
+species:
+  - id: hard-clam
+    activities:
+      - tidepool
+    note: Clinton 镇规定：每日 ¼ bushel（约 2 加仑），不能穿过 1.5 英寸环。镇书记处卖量环。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 每日 ¼ bushel，长轴至少 1.5 英寸。
+  - id: atlantic-razor-clam
+    activities:
+      - tidepool
+    note: 每日 ⅛ bushel（约 1 加仑），长轴至少 5 英寸。
+  - id: eastern-oyster
+    activities:
+      - tidepool
+    note: 每日 ¼ bushel，长轴至少 3 英寸，在原地挑拣、小的放回。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 每日 ¼ bushel，不限尺寸。
+best_time: 开放季（11/1–4/30）里的大退潮，低潮前后 1–2 小时；只能在日出前 30 分钟到日落后 30 分钟之间挖。
+access: 从 Clinton Town Beach 下滩，停在 Town Beach 停车场（某些时段要另买停车证；贝类许可不包括停车）。许可在 Andrews Memorial Town Hall 镇书记处（54 E Main St，电话 860-669-9101）买，只收现金或支票，要带驾照或居住证明；居民 $25、居民老人/军人 $15、非居民 $75、非居民老人/军人 $65、单日 $25。许可要一直挂在身上看得见。
+mpa:
+  status: none
+  note: 不在海洋保护区。区域边界：北到 Town Beach 状态牌与 Cedar Island 北端连线，西到港口航道浮标，南到 4 号浮标与 Hammock Point 状态牌连线；区外和没有标示的地方禁止采。码头、游艇港周围是禁采区。
+hazards:
+  - 大雨后会关闭，出发前打 860-664-6444 或看 clintonshellfish.org 的开放/关闭状态，并看现场状态牌。
+  - 冬季下滩注意保暖，泥滩软的地方别往深处走，留意涨潮。
+tips:
+  - 一个持证人可以带一名同伴，两人共用一个限额、一个容器，容器必须在持证人身上。
+  - 只能用手或耙子挖，禁止用拖网（dredge）；采的贝类只能自家吃，不能卖或交换。
+  - 2026-01-01 起 DoAg 把外港以南的近岸水域新划为 Conditionally Approved 区（休闲和商业都可用），具体以 Clinton 贝类委员会公布的地图为准。
+sources:
+  - title: Clinton Shellfish Commission（开放状态、许可、地图与规定）
+    url: https://clintonshellfish.org/
+  - title: Clinton 2026 休闲贝类规定手册
+    url: https://clintonshellfish.org/wp-content/uploads/Shellfish-Brochure-2026-08-for-webpage.pdf
+  - title: CT DoAg 2026 Clinton 贝类区重新分类通知
+    url: https://portal.ct.gov/doag/-/media/doag/aquaculture/classification-changes/2026-clinton-shellfish-reclassification.pdf?rev=e8ae8d7f1bfb43fd80c0140b371ab780&hash=9E2562D5112722C24B66792B01E4F2AF
+  - title: CT DoAg 休闲贝类区联系方式、热线与地图
+    url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+verified: 2026-12-19
+tide_station: { id: "8463701", name: Clinton Harbor, distance_km: 1.1 }

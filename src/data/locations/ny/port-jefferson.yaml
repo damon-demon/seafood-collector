@@ -1,0 +1,86 @@
+state: ny
+region: north-shore
+zone: long-island-sound
+name_zh: Port Jefferson 港（Celtic Quest 派对船）
+name_en: Port Jefferson Harbor (Celtic Quest Fishing Fleet)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 40.9475
+  lng: -73.0715
+summary: 长岛北岸的港口小镇，渡轮通康涅狄格 Bridgeport。派对船从这里出港到长岛海峡钓 porgy、fluke、黑鲈、条纹鲈、蓝鱼和黑鱼，航程短（离码头 20 分钟到 1 小时）、海面比南岸平静，适合新手和家庭。
+species:
+  - id: scup
+    activities:
+      - boat
+    note: 长岛海峡 porgy 很多，夏秋主打；船上 ≥11 英寸，出租船乘客 9/1–10/31 每日 40 条。
+  - id: summer-flounder
+    activities:
+      - boat
+    note: 夏季；2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: ≥16 英寸；5/16–8/31 每日 3 条，9/1–12/31 每日 6 条。
+  - id: striped-bass
+    activities:
+      - boat
+    note: 春秋是亮点；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - boat
+    note: 出租船上每日 7 条。
+  - id: tautog
+    activities:
+      - boat
+    note: 属长岛海峡区：4 月每日 2 条，10/11–12/9 每日 3 条，≥16 英寸；截至 2026-12-19 已关闭。
+best_time: 5–11 月；春秋条纹鲈，夏季 fluke 和 porgy，秋季黑鱼（长岛海峡区 10/11–12/9）。
+access: 坐 LIRR Port Jefferson 线到终点 Port Jefferson 站，往北走约 1.5 公里到港口；开车走 NY-25A 或 NY-347 到 Port Jefferson 村。康涅狄格过来可坐 Bridgeport–Port Jefferson 渡轮，下船几步就到。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Port Jefferson 港内南部和东部、Setauket 港南部是 DEC 全年不认证贝类区，其余部分 5/1–10/31 季节性关闭，不要在港内采贝。
+hazards:
+  - 长岛海峡秋冬风大时航次会取消，出发前打电话确认。
+tips:
+  - 坐纽约持牌派对船不用做海钓登记；Celtic Quest 船票含竿、饵和钓具，船员会帮忙切鱼片。
+operators:
+  - name: Celtic Quest Fishing Fleet
+    url: https://celticquestfishing.com/
+    phone: "(631) 928-3926"
+    landing: Port Jefferson Marina，118 West Broadway, Port Jefferson, NY 11777（5 月也从 Jamesport 出发，秋季从 Mattituck 出发）
+    boats:
+      - Celtic Quest IV
+      - Celtic Grace
+    trips:
+      - type: half-day
+        name: Weekday trip
+        depart: "09:00"
+        duration: 约 5 小时（周一到周五 9:00–14:00）
+        targets:
+          - scup
+          - summer-flounder
+          - black-sea-bass
+          - striped-bass
+          - bluefish
+          - tautog
+        note: 季节不同主打鱼种不同；需预约。
+      - type: half-day
+        name: Weekend & Evening Half-Day
+        duration: 约 4 小时
+        targets:
+          - scup
+          - summer-flounder
+          - striped-bass
+          - bluefish
+        note: 周末和傍晚的 4 小时半日航次。
+    note: 2002 年起的家族船队，2026 年 11 月仍在发渔获报告。建议 5 岁以上儿童，船舱有暖气和洗手间。不写价格。
+sources:
+  - title: Celtic Quest Fishing Fleet 首页（航次、码头、2026 年渔获报告）
+    url: https://celticquestfishing.com/
+  - title: DEC 贝类关闭区 Part 41（Port Jefferson 港）
+    url: https://dec.ny.gov/things-to-do/shellfishing/closures
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8514560", name: Port Jefferson, distance_km: 0.5 }

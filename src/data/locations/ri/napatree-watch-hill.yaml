@@ -1,0 +1,51 @@
+state: ri
+region: south-shore
+zone: coastal
+name_zh: Napatree Point（Watch Hill，Westerly）
+name_en: Napatree Point Conservation Area, Watch Hill
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 41.3069
+  lng: -71.8855
+summary: 罗得岛最西南角、Watch Hill 村西边伸出去的约 1.5 英里长沙嘴，一侧是外海、一侧是 Little Narragansett Bay，尽头是礁石和旧要塞遗址。由 Watch Hill Conservancy 管理的自然保护区，免费、24 小时开放；沙嘴尖端和外侧海滩是岸钓条纹鲈、蓝鱼的经典地点。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 沙嘴尖端的礁石和水流交汇处，春秋清晨、傍晚、夜里；28 至不足 31 英寸，用饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初追饵鱼时；每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季在沙底抛铅头钩；19 英寸（不是岸钓特区）。
+  - id: tautog
+    activities:
+      - shore
+    note: 尖端礁石区；16 英寸，6–7 月关闭。
+best_time: 条纹鲈 5–6 月和 9–11 月；夏季白天游客多，钓鱼选清晨或傍晚。
+access: 从 Watch Hill 村的 Bay Street / Fort Road 走上沙嘴，到尖端步行约 30–40 分钟（沙地）。保护区没有自己的停车场，只能停 Watch Hill 村里的停车场（夏季很快停满），也没有厕所。
+mpa:
+  status: none
+  note: Napatree Point Conservation Area 是陆地自然保护区，可以钓鱼；但美国鱼类及野生动物管理局划出的鸟类筑巢区禁止人和狗进入。Little Narragansett Bay 一侧（含沙嘴北岸的 Kitchen 一带）是永久贝类禁止区。
+hazards:
+  - 尖端水流急，礁石湿滑；海滩没有救生员。
+  - 保护区禁止露营、生火、烧烤、无人机和任何车辆（包括自行车）。
+tips:
+  - 狗必须拴绳：劳动节后一天到 5/1 全天可带；5/2 到劳动节只能在 18:00–次日 8:00 带。
+  - Little Narragansett Bay 和 Pawcatuck River 一侧日落后 1 小时到日出前 1 小时禁钓冬季比目鱼，贝类全年禁采。
+sources:
+  - title: The Watch Hill Conservancy：Planning Your Visit to Napatree
+    url: https://thewatchhillconservancy.org/napatree/planning-your-visit/
+  - title: RI DEM 2026 污染贝类区公告（GA12-1 Little Narragansett Bay 与 Pawcatuck River）
+    url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+  - title: RI DEM 2026 手册：Size, Season & Possession Limits
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+  - title: 250-RICR-90-00-3 Finfish（§3.29.3 Little Narragansett Bay 夜间禁钓冬季比目鱼）
+    url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+verified: 2026-12-19
+tide_station: { id: "8458694", name: Watch Hill Point, distance_km: 2.1 }

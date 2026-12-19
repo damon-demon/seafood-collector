@@ -1,0 +1,164 @@
+name_zh: 大西洋鳕
+name_en: Atlantic Cod
+scientific: Gadus morhua
+aliases: [ 鳕鱼, 大西洋鳕鱼, 大头鳕, 鳘鱼, cod, codfish, scrod, market cod ]
+category: fish
+fish_group: groundfish
+edibility: 5
+edibility_note: 白肉大片、少刺、味道清淡细嫩，是炸鱼薯条和新英格兰鱼汤（fish chowder）的标准原料。
+activities: [ boat ]
+summary: 新英格兰历史上最重要的鱼，曾养活整个渔业；缅因湾种群长期过度捕捞后仍处在低位，休闲钓多数海域每年只在秋季开放两个月、每人每天留 1 条。
+identification: |
+  体型粗壮、头大嘴大，上颌比下颌长；下巴正中有一根明显的须。三个背鳍、两个臀鳍，彼此分开；尾鳍后缘近乎平直。
+  体色多变：背面橄榄绿褐、灰绿到红褐（岩礁海藻区的个体偏红），满布深色小斑点，腹部白；侧线是一条明显的浅色（白到浅灰）线，在胸鳍上方向上弯曲。
+  休闲船钓常见 5–15 磅（约 60–90 cm），过去可以长到 1.8 米以上。
+lookalikes:
+  - name: 黑线鳕（Haddock）
+    species: haddock
+    note: 侧线是黑色的，胸鳍上方有一块黑色"拇指印"斑，第一背鳍高而尖；体色深灰到紫灰，没有鳕鱼那种密集斑点。
+  - name: 绿青鳕（Pollock）
+    species: pollock
+    note: 下颌比上颌突出，须很小或几乎没有；体色橄榄绿、没有斑点，侧线浅色平直，尾鳍明显分叉。
+  - name: 太平洋鳕（Pacific Cod）
+    species: pacific-cod
+    note: 同属近亲，外形几乎一样，只分布在北太平洋（阿拉斯加、华盛顿）；大西洋沿岸钓到的只会是大西洋鳕。
+habitat: 北大西洋两岸：北美从格陵兰、拉布拉多到哈特拉斯角，美国主要在缅因湾和 Georges Bank。冷水底层鱼，喜欢 0–10°C 的水，常在 30–150 米深的岩礁、碎石、砾石和沉船周围活动；冬春在近岸和浅滩产卵，幼鱼在近岸海藻和碎石区长大。吃鲱鱼、玉筋鱼、虾、蟹和其他底栖动物。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, south-shore, cape-cod ]
+  ri: [ south-shore, block-island ]
+  ny: [ nyc, south-shore, east-end ]
+how_to:
+  methods: 出租船或自家船在外海礁区、浅滩边缘漂流或下锚钓：用 8–16 盎司的铁板（Norwegian jig、diamond jig）沉底后抽动，上方加一个挂软胶或羽毛的挑钩（teaser），或者用高低钓组挂蛤肉、鱿鱼、鲱鱼块贴底钓。新英格兰休闲船钓鳕鱼和黑线鳕、青鳕常一起上钩。
+  gear: 中重型船竿、30–50 磅编织线、8–16 盎司铁板或铅坠、挑钩、蛤肉/鱿鱼饵；不留的鱼最好用放流器（descending device）送回深水。
+  best_time: 看当地开放季。缅因湾近年休闲只在 9–10 月能留；其他时间钓到必须放回。
+  tips: 鳕鱼从深水拉上来时鳔会胀，不留的鱼尽快放回或用放流器，少拍照、少离水。铁板钓注意底挂，礁区多带几个铁板。
+eating:
+  taste: 肉白、片状分明、味道清淡带甜，水分多，口感细嫩。
+  prep: 上船放血冰藏。去皮切成鱼排；肉比较容易散，煎的时候少翻动。可炸、蒸、烤、煮汤，或用盐腌成咸鳕鱼（bacalhau）。
+  recipes: [ 炸鱼薯条, 新英格兰鳕鱼浓汤（fish chowder）, 清蒸鳕鱼, 香煎鳕鱼配柠檬黄油, 咸鳕鱼炖土豆 ]
+safety:
+  level: low
+  notes:
+    - 鳕鱼肉里常见鳕鱼线虫（cod worm，Pseudoterranova）等寄生虫，切片时挑掉；煮熟即可杀灭，要生吃或半生吃必须先按 FDA 标准冷冻（-20°C 7 天或 -35°C 15 小时）。
+    - 汞含量较低，可以常吃。
+regulations:
+  me:
+    status: restricted
+    status_note: 每年只有 9/1–10/31 可以留，每人每天 1 条；其余时间钓到必须马上放回。截至 2026-12-19 不能留。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
+    min_size: 全长 23 英寸（约 58.4 cm）。
+    bag_limit: 每人每日 1 条。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 10-31
+        note: 缅因 Chapter 34：出租船、休闲船上 11/1–8/31 不能持有鳕鱼。离岸 3 英里外的缅因湾东区、西区和 Georges Bank 联邦水域同样是 9/1–10/31、1 条、23 英寸；南新英格兰区全年不能留。
+    methods: 钩钓；也可以叉鱼（遵守同样的尺寸、限额和季节）。
+    other:
+      - 鱼片可以小于最小尺寸，但必须来自合法尺寸的鱼，且不能卖。
+      - 休闲船也受联邦 Whaleback 鳕鱼产卵保护区限制（缅因南部、新罕布什尔外海），出海前查 NOAA。
+      - 不留的鳕鱼尽快放回，深水上来鳔胀的鱼可以用放流器送回水底。
+    sources:
+      - title: DMR Chapter 34 Groundfish Regulations（休闲尺寸与限额，2026-04 紧急修订，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter34.pdf
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: DMR 紧急法规（Emergency Regulations）
+        url: https://www.maine.gov/dmr/rules-enforcement/regulations-rules/emergency-regulations
+    verified: 2026-12-19
+  nh:
+    status: restricted
+    status_note: 每年只开 9/1–10/31 两个月，每人每日 1 条；其余时间只能钓后放生。州水域、联邦水域（Gulf of Maine 区）相同。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 全长 23 英寸（约 58 cm）。
+    bag_limit: 每人每日 1 条（自己钓和坐出租船相同）。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 10-31
+        note: 11/1–8/31 禁留，钓到要立即放回。
+    other:
+      - 鳕鱼要保留头尾，除非切出的鱼片至少 14 英寸；所有底栖鱼（groundfish）切片去皮后，每片要保留至少 2 平方英寸连在一起的皮以便辨认。
+      - Isles of Shoals 以南的 Gulf of Maine 鳕鱼产卵保护区（CSPA，跨州水域和联邦水域）每年 4、5、6 月禁止钓鱼，也不能捕或持有底栖鱼（groundfish）。例外：州水域部分可以用手持钓线或钓竿，配重或单个假饵不超过 1 盎司，鳕鱼要立即放回；联邦水域部分不能用任何配重或带配重的假饵。在区外钓到底栖鱼的船经过时，钓竿上的饵和钩要拆掉，鱼要去内脏。
+      - 南新英格兰区（科德角以南）的鳕鱼全年不能留，从 NH 出发的船一般在 Gulf of Maine 区，不受这条影响。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 11 页 Atlantic Cod、第 7 页产卵保护区）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: eRegulations：NH Cod Spawning Protection Area
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/cod-spawning-protection-area
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 缅因湾区（Western Gulf of Maine）只在 9/1–10/31 开放，每日 1 条；南新英格兰区全年禁留。截至 2026-12-19 不能留，钓到要放回。2027 年的季节要等联邦渔业年（5/1）的规定公布。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 23 英寸（58 cm）。
+    bag_limit: 缅因湾区开放期每人每日 1 条；南新英格兰区禁留。
+    seasons:
+      - zones:
+          - gulf-of-maine
+        open:
+          - from: 09-01
+            to: 10-31
+        note: 2026 年的季节；DMF 注明 5/1 时规定可能调整。
+      - zones:
+          - southern-new-england
+        open: []
+        note: 南新英格兰区全年禁留鳕鱼（联邦 SNE 也禁留）。
+    other:
+      - 冬季鳕鱼保护关闭区（Winter Cod Conservation Closure）11/15–1/31 禁止钩钓；春季鳕鱼保护关闭区（Spring Cod Conservation Closure）4/16–7/21 禁留鳕鱼。范围见 322 CMR 8.07 地图。
+      - 联邦水域（缅因湾、Georges Bank）同样 9/1–10/31、每日 1 条、23 英寸。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ri:
+    status: closed
+    status_note: 罗得岛州水域休闲钓禁止保留、上岸和持有鳕鱼；联邦水域的南新英格兰鳕鱼区（Southern New England stock area，含罗得岛外海）休闲钓也不准留。钓到要立即放回。
+    license: 16 岁及以上要 RI 海水钓鱼执照；但鳕鱼不能留。
+    bag_limit: 0（禁止保留）。
+    seasons:
+      - open: []
+        note: 全年禁止保留。
+    other:
+      - 罗得岛船家冬季底钓的目标是黑鲈、scup、tautog，钓到鳕鱼一律放回。
+    sources:
+      - title: 250-RICR-90-00-3 Finfish（§3.19 Cod）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: 纽约州水域（离岸 3 海里内）9/1–5/31 可以留；但纽约外海的联邦水域属南新英格兰鳕鱼资源区，禁止保留任何鳕鱼。Montauk、Block Island 以南和 Cox Ledge 的鳕鱼航次大多在联邦水域，钓到要放回。
+    license: 16 岁及以上要 DEC 免费登记（出租船乘客免）。
+    min_size: 23 英寸（约 58 cm）全长（州水域）。
+    bag_limit: 州水域每人每日 5 条；联邦南新英格兰资源区 0 条。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 05-31
+        note: 只适用于纽约州水域；联邦水域（南新英格兰资源区）全年禁止保留。
+    methods: 钩钓。
+    other:
+      - NOAA：在南新英格兰资源区禁止保留鳕鱼；从缅因湾、乔治浅滩资源区合法钓到的鳕鱼过境时要收好钓具、鳕鱼去内脏存放。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: NOAA Fisheries 大西洋东北部休闲法规（南新英格兰鳕鱼禁留，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/85579321/medium.jpg
+  credit: (c) Joachim S. Müller, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/85579321

@@ -1,0 +1,53 @@
+state: ny
+region: south-shore
+zone: ny-bight
+name_zh: Robert Moses 州立公园（Fire Island Inlet）
+name_en: Robert Moses State Park – Field 2 & Democrat Point (Fire Island)
+kind: beach
+activities:
+  - shore
+coords:
+  lat: 40.6212
+  lng: -73.2800
+summary: Fire Island 最西端的州立海滩，Field 2 往西走到 Democrat Point 和 Fire Island Inlet，是长岛南岸最热门的冲浪钓条纹鲈、蓝鱼的地方；夏季在海滩沟槽钓 fluke。持公园四驱车许可可以开车上沙滩钓鱼。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春季 4–6 月、秋季 10–12 月最好，Democrat Point 涨落潮转换时；28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+    note: 秋季大蓝鱼追饵鱼群，用金属假饵或 popper；每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 夏季，2026 年 ≥19 / 19½ 英寸，每日 3 条。
+  - id: weakfish
+    activities:
+      - shore
+    note: 春末 Fire Island Inlet 一带有；≥16 英寸、每日 1 条。
+  - id: atlantic-menhaden
+    activities:
+      - shore
+    note: 秋季油鲱群靠岸；每日 100 条。
+best_time: 公园钓鱼 4/1–12/31；条纹鲈春秋最旺，秋季 10–11 月是长岛南岸冲浪钓高峰。
+access: 开车走 Robert Moses Causeway 到南端，Field 2 在最西边。旺季白天收停车费（2026 年 $8–10），11 月中到 4 月初不收费，冬季 Field 2 和 Field 5 开放。持钓鱼许可可以 4/1–12/31 在指定区域 24 小时停车。
+mpa:
+  status: nearby
+  note: 不是海洋保护区，但海滩上有笛鸻等海鸟筑巢区，夏季会围起来，不要进入。Robert Moses 堤道两侧 500 英尺内是州有水下土地，其他贝类区按 DEC 地图。
+hazards:
+  - Fire Island Inlet 水流极急、有离岸流，不要涉水过深。
+  - 四驱车上沙滩前要放气、带铲子和拖绳；涨潮时海滩变窄。
+tips:
+  - 公园许可（2026）：4 Wheel Drive Beach Vehicle Fishing Permit 纽约驾照 $80、外州 $125；Night Sport Fishing Permit $35 / $60；7 日许可 $25。夜钓和四驱车许可只在网上卖，钓鱼许可在 1/1–3/31 和劳动节后的星期二至 12/31 销售。
+  - 公园办公室 (631) 669-0449。
+sources:
+  - title: NY State Parks Robert Moses（钓鱼季节、四驱车与夜钓许可、停车费）
+    url: https://parks.ny.gov/visit/state-parks/robert-moses-state-park-long-island
+  - title: DEC 州有水下土地（Robert Moses 堤道）
+    url: https://dec.ny.gov/things-to-do/shellfishing/state-underwater-lands
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8515228", name: "Democrat Point, Fire Island Inlet", distance_km: 1.8 }

@@ -1,0 +1,43 @@
+state: ma
+region: north-shore
+zone: gulf-of-maine
+name_zh: Halibut Point（Rockport 花岗岩礁岸潮池）
+name_en: Halibut Point State Park & Reservation, Rockport
+kind: rocky-intertidal
+activities:
+  - tidepool
+coords:
+  lat: 42.69108
+  lng: -70.62974
+summary: Cape Ann 最北端的花岗岩礁岸，州立公园（DCR）和 Trustees 保护地连在一起。落潮时礁石上的潮池里有玉黍螺等螺类、寄居蟹、海星，礁石上有贻贝，石缝里有岩蟹，适合带孩子看。这里只能看、拍照，不准带走潮池动物、植物和石头。
+species:
+  - id: atlantic-rock-crab
+    activities:
+      - tidepool
+    no_take: true
+    note: 潮池和石缝里常见。保护地要求不带走任何动物；想抓岩蟹去公共码头用手线或抄网（不用执照，每日合计 50 只）。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    no_take: true
+    note: 礁石上成片生长，只看不采；在 MA 采贻贝要镇许可，并先查 DMF 关闭区。
+best_time: 大潮低潮前后 1–2 小时（看 Gloucester Harbor 潮汐表）；春末到秋季天气好时。日出到日落开放。
+access: 地址 Gott Ave, Rockport（从 Rockport 中心走 Rt 127 往北约 2.4 英里右转 Gott Ave），州立公园停车场约 70 个车位，5–10 月非会员收停车费，11–4 月免费；车位满时停车场会关 2 小时。从停车场步行经过旧采石场到海边礁岸。
+mpa:
+  status: none
+  note: 不在海洋保护区，但州立公园和 Trustees 保护地规定不准带走潮池动物、植物和石头。采石场水塘禁止游泳和进入。
+hazards:
+  - 花岗岩礁岸湿滑，长海藻的石头尤其滑；大浪天浪会冲上低处礁石，不要背对大海。
+  - 涨潮很快，留意退路，别被困在外侧礁石上。
+tips:
+  - 附近 Rockport 的 Granite Pier 是 DMF 列出的公共钓鱼码头，可以钓鲭鱼、条纹鲈。
+  - 园内有小型游客中心，介绍 Cape Ann 采石历史和自然知识，可以领免费地图。
+sources:
+  - title: The Trustees：Halibut Point Reservation（开放时间、规定）
+    url: https://thetrustees.org/place/halibut-point-reservation/
+  - title: eRegulations：MA Where to Fish in North Shore（DMF 公共钓点表，Rockport Granite Pier）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-north-shore
+  - title: eRegulations：MA Recreational Lobster & Crabbing（螃蟹规定）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+verified: 2026-12-19
+tide_station: { id: "8441551", name: Rockport, distance_km: 3.8 }

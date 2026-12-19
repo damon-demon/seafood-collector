@@ -69,6 +69,20 @@ const locByActivity = ACTIVITIES.map((a) => {
     }));
   return { activity: a, list };
 }).filter((g) => g.list.length > 0);
+// 全美：按州折叠的地点名单（州多了以后不再逐条列出说明）
+const whereByState = isUs
+  ? distByState.map((x) => {
+      const m = new Map<string, { loc: (typeof locations)[number]; acts: string[] }>();
+      for (const g of locByActivity)
+        for (const { loc } of g.list) {
+          if (loc.data.state !== x.state.id) continue;
+          const e = m.get(loc.id) ?? { loc, acts: [] };
+          e.acts.push(ACTIVITY_LABEL[g.activity]);
+          m.set(loc.id, e);
+        }
+      return { ...x, locs: [...m.values()] };
+    })
+  : [];
 const locCount = (st: string) =>
   new Set(locByActivity.flatMap((g) => g.list.filter((x) => x.loc.data.state === st).map((x) => x.loc.id))).size;
 
@@ -352,9 +366,38 @@ const viewName = state?.name_zh ?? '全美';
     <h2>在哪里</h2>
     <p class="prose">{d.habitat}</p>
     {!isUs && regionNames.length > 0 && <p><b>{viewName}分布：</b>{regionNames.join('、')}</p>}
-    {isUs && distByState.map((x) => <p><b>{x.state.name_zh}：</b>{x.regions.length > 0 ? x.regions.join('、') : '有法规，分布见州页'}</p>)}
     {
-      locByActivity.length > 0 ? (
+      isUs && (
+        <>
+          {locByActivity.length > 0 && <p><a href={href(`${view}/map/?sp=${species.id}`)}>地图上看哪里能抓 →</a></p>}
+          <div class="where-states">
+            {whereByState.map((x) => (
+              <details class="where-state" open={whereByState.length <= 2}>
+                <summary>
+                  <b>{x.state.name_zh}</b>
+                  <span class="muted"> · {x.regions.length > 0 ? x.regions.join('、') : '分布见州页'} · {x.locs.length} 个地点</span>
+                </summary>
+                {x.locs.length > 0 ? (
+                  <ul class="loc-inline">
+                    {x.locs.map((e) => (
+                      <li>
+                        <a href={href(locationPath(e.loc))}>{e.loc.data.name_zh}</a>
+                        <span class="muted">（{e.acts.join('、')}）</span>
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  <p class="muted">本州还没有收录能抓到它的具体地点。</p>
+                )}
+                <p><a href={href(`${x.state.id}/species/${species.id}/`)}>{x.state.name_zh}的地点说明和法规 →</a></p>
+              </details>
+            ))}
+          </div>
+        </>
+      )
+    }
+    {
+      isUs ? null : locByActivity.length > 0 ? (
         <>
         <p><a href={href(`${view}/map/?sp=${species.id}`)}>地图上看哪里能抓 →</a></p>
         <div class="where-groups">

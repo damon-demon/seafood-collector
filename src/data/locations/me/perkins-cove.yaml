@@ -1,0 +1,59 @@
+state: me
+region: south-coast
+zone: zone-1
+name_zh: Perkins Cove（Ogunquit）
+name_en: Perkins Cove, Ogunquit
+kind: harbor
+activities: [ boat ]
+coords: { lat: 43.23769, lng: -70.59198 }
+summary: Ogunquit 的小渔港，有人行吊桥和一排龙虾餐馆。老牌底鱼船 Bunny Clark 从这里出海，去外海礁区钓黑线鳕、青鳕、单鳍鳕和鲉鱼，秋季鳕鱼开放时还能留 1 条鳕鱼。
+species:
+  - id: haddock
+    activities: [ boat ]
+    note: 外海底钓主力，每人每日 15 条、最小 17 英寸，3 月不能留。
+  - id: pollock
+    activities: [ boat ]
+    note: 礁区上方用铁板钓，常一次上一串；州水域不限，联邦水域最小 19 英寸。
+  - id: atlantic-cod
+    activities: [ boat ]
+    note: 只有 9/1–10/31 能留，每人 1 条、最小 23 英寸；其他时间钓到要放回。
+  - id: atlantic-mackerel
+    activities: [ boat ]
+    note: 常在出港时钓作饵。
+best_time: Bunny Clark 2026 年 4 月中到 11 月初出海；黑线鳕、青鳕夏秋最稳，鳕鱼只能在 9–10 月留。
+access: 从 Route 1 转 Shore Road 到 Perkins Cove。港区停车位少、多为收费停车，夏季很挤，提前到。
+mpa:
+  status: none
+  note: 不在海洋保护区内。外海渔场属联邦水域，按 NOAA 规定；休闲船也受 Whaleback 鳕鱼产卵保护区限制。
+hazards:
+  - 外海浪大、水冷，带足保暖防水衣和晕船药。
+tips:
+  - 坐持证出租船的乘客不需要缅因海钓登记。
+  - 外海常钓到的单鳍鳕（cusk）州水域不限尺寸数量，鲉鱼（redfish）最小 9 英寸；狼鳚（wolffish）禁止留，要放回。
+operators:
+  - name: Bunny Clark Deep Sea Fishing
+    url: https://www.bunnyclark.com/
+    phone: "(207) 646-2214"
+    landing: Perkins Cove, Ogunquit（Barnacle Billy's 旁的码头）
+    boats:
+      - Bunny Clark
+    trips:
+      - type: full-day
+        name: Marathon Trip
+        depart: "05:00"
+        duration: 约 12 小时（5:00–17:00）
+        targets:
+          - haddock
+          - pollock
+          - atlantic-cod
+        season: 2026 年 4/14–11/3，每周二、周四（共 59 趟）
+        note: 2026 年只跑 marathon 航次，由 Tim Tower 一人当船长，每趟最多 18 人；出发前一天必须打电话确认出发时间，只接受电话订位。官网说 2027 年是否继续、怎么开要看 2026 年的结果，订位前先看官网公告。4、5、10、11 月要穿全套雨衣和防水靴。
+sources:
+  - title: Bunny Clark：2026 Season Schedule and Rates
+    url: https://www.bunnyclark.com/rates26.html
+  - title: Bunny Clark：2026 Rules
+    url: https://www.bunnyclark.com/rules26.html
+  - title: DMR Charter & Head Boats for Hire
+    url: https://www.maine.gov/dmr/fisheries/recreational/charter-head-boats-for-hire
+verified: 2026-12-19
+tide_station: { id: "8419399", name: Cape Neddick, distance_km: 7.9 }

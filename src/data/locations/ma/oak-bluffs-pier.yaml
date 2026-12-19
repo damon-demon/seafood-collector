@@ -1,0 +1,58 @@
+state: ma
+region: islands
+zone: southern-new-england
+name_zh: Oak Bluffs 钓鱼码头（玛莎葡萄园）
+name_en: Oak Bluffs Fishing Pier, Seaview Avenue (Martha's Vineyard)
+kind: pier
+activities:
+  - shore
+coords:
+  lat: 41.4588
+  lng: -70.55583
+summary: 下了渡轮步行就能到的钓鱼码头，在 Oak Bluffs 镇 Seaview Avenue 海边，面向 Nantucket Sound，DMF 公共钓点表列出。夏季钓鲷、黑鲈，春季有鱿鱼进近岸，秋季条纹鲈、蓝鱼和鲣鱼；附近 State Road 和 Beach Road 一带还有几条防波堤。
+species:
+  - id: scup
+    activities:
+      - shore
+    note: 码头最容易钓的鱼，适合孩子。岸钓至少 9.5 英寸，5/1–12/31 每日 30 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 码头桩柱和石块周围。至少 16 英寸，5/16–8/31 每日 4 条，9/1–10/14 每日 2 条。
+  - id: longfin-squid
+    activities:
+      - shore
+    note: 长鳍鱿鱼春季（大约 4 月下旬到 6 月）大批进入 Nantucket Sound、Vineyard Sound 近岸产卵，州里这时有商业鱿鱼拖网季；码头上可在夜里灯下用鱿鱼钩（squid jig）钓。不限尺寸和数量。具体哪几天有鱿鱼要看当地渔具店的消息。
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋清晨和夜里。每日 1 条，28 至不足 31 英寸；用天然饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏末秋初。每日 5 条。
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 沙底处。岸钓至少 16.5 英寸，5/24–9/23 每日 5 条。
+best_time: 鱿鱼春季（4 月下旬–6 月）夜里；鲷、黑鲈 5–9 月；条纹鲈、蓝鱼春秋；鲣鱼和假长鳍 8 月底–10 月。
+access: 在 Oak Bluffs 镇中心的 Seaview Avenue，离 Oak Bluffs 渡轮码头步行几分钟（到 Oak Bluffs 的渡轮多为夏季航线，冬季一般到 Vineyard Haven，出发前查渡轮时刻）。镇中心停车难，最好不开车上岛。
+mpa:
+  status: none
+  note: 不在保护区。属南新英格兰区。挖贝要 Oak Bluffs 镇许可，规定未能核实。
+hazards:
+  - 码头夏季人多，抛竿注意身后的人；夜钓带头灯。
+tips:
+  - 要 MA 海水钓鱼许可（16 岁以上）；州许可是给钓海鱼的，单钓鱿鱼要不要许可未能核实，建议照样带着。
+  - 鲣鱼（bonito）和假长鳍（false albacore）合计每日 5 条、至少 16 英寸。
+sources:
+  - title: eRegulations：MA Where to Fish in The Islands（DMF 公共钓点表，Oak Bluffs Seaview Ave 码头）
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/where-to-fish-in-the-islands
+  - title: 322 CMR 6.39 Longfin Squid Management（4/23–6/9 州水域小网目鱿鱼拖网季，Cornell LII）
+    url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-39
+  - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（鱿鱼不限量）
+    url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8448208", name: Oak Bluffs, distance_km: 0.1 }

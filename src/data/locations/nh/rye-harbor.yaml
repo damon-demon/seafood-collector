@@ -1,0 +1,84 @@
+state: nh
+region: rye
+zone: state-waters
+name_zh: Rye Harbor 州立码头与防波堤
+name_en: Rye Harbor State Marina & Rye Harbor State Park (Ragged Neck)
+kind: jetty
+activities:
+  - shore
+  - boat
+  - dive
+coords:
+  lat: 43.0005
+  lng: -70.7472
+summary: Rye 海岸中段的小港。州立公园所在的 Ragged Neck 半岛礁石和港口防波堤可以岸钓条纹鲈、鲭鱼和小青鳕；州立码头（Rye Harbor Marine Facility）有观鲸船、出租钓鱼船，也有去 Isles of Shoals 和扇贝床的潜水船。港口对面的小湾是新手岸潜点。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 防波堤和 Ragged Neck 礁石边，清晨黄昏抛软饵、活鳗鱼（天然饵用圆形钩）。每日 1 条，28–<31 英寸。
+  - id: atlantic-mackerel
+    activities:
+      - shore
+      - boat
+    note: 夏季防波堤上 sabiki 串钩。
+  - id: pollock
+    activities:
+      - shore
+      - boat
+    note: 岸边夏季多是小青鳕（harbor pollock），州水域不限尺寸和数量。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+  - id: haddock
+    activities:
+      - boat
+    note: 出外海底钓；每日 15 条、至少 17 英寸，3 月关闭。
+  - id: atlantic-cod
+    activities:
+      - boat
+    note: 只在 9/1–10/31 可留 1 条（≥23 英寸）。Isles of Shoals 以南的鳕鱼产卵保护区 4–6 月禁止钓鱼（州水域部分只准 1 盎司以下配重或假饵的手钓，鳕鱼放回）。
+  - id: atlantic-bluefin-tuna
+    activities:
+      - boat
+    note: 船要有 NOAA HMS 许可。
+  - id: atlantic-rock-crab
+    activities:
+      - dive
+      - shore
+    note: 不用执照每日 12 只（潜水、徒手或钓）。
+  - id: sea-scallop
+    activities:
+      - dive
+    note: 州水域潜水徒手采 11/1–4/14，壳高 ≥3½ 英寸、带壳上岸；离岸 3 英里外禁止休闲采。
+best_time: 条纹鲈 5–10 月清晨、黄昏；鲭鱼 6–9 月；岸潜选无浪的平静天，冬季也有人潜。
+access: 州立码头在 1870 Ocean Blvd（Rye Harbor Marine Facility，季节性收费）；Rye Harbor State Park 在 1730 Ocean Blvd，计时停车（10/31 前收费），淡季无人值守。岸潜从州立公园停车场一侧沙滩最右端下水，岩石不平要小心。
+mpa:
+  status: none
+  note: 不在保护区。Rye 的 Parsons Creek、Eel Pond 出口和 Bass Beach 附近小溪出口 750 英尺内长期禁采贝类。
+hazards:
+  - 防波堤和礁石湿滑，大浪时不要上防波堤末端。
+  - 向岸风大时岸潜入水出水困难、涌浪大。
+  - 冬季在州立公园常见雪鸮，别打扰。
+tips:
+  - NH 州水域任何人都不能潜水抓龙虾；岩蟹、Jonah 蟹可以（每日 12 只）。
+  - 出租船和潜水船信息可以问港口办公室（Rye Harbor 设施经理 (603) 319-8246）。
+sources:
+  - title: eRegulations：NH Coastal Access Sites（Rye Harbor State Marina、Rye Harbor State Park）
+    url: https://www.eregulations.com/newhampshire/fishing/saltwater/coastal-access-sites
+  - title: NH State Parks：Rye Harbor State Park
+    url: https://www.nhstateparks.org/find-parks-trails/rye-harbor-state-park/
+  - title: NH Division of Ports and Harbors：Recreation（Hampton、Rye Harbor 出租钓鱼船、潜水船、观鲸船）
+    url: https://portofnh.org/recreation/
+  - title: NH Division of Ports and Harbors：Directories（Rye Harbor 地址电话）
+    url: https://portofnh.org/directories/
+  - title: Portsmouth Scuba：本地岸潜点（Rye Harbor State Park）
+    url: https://portsmouthscuba.com/guide-dives-and-local-diving-sites
+  - title: NH Fish and Game 2027 海水钓鱼法规手册（PDF）
+    url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+  - title: N.H. Admin. Code Fis 607.02 Sea Scallops（Cornell LII）
+    url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-607.02
+verified: 2026-12-19
+tide_station: { id: "8424601", name: Jaffrey Point, distance_km: 6.8 }

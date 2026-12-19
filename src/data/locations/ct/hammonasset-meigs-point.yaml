@@ -1,0 +1,65 @@
+state: ct
+region: central
+zone: lis
+waters:
+  - enhanced-shore
+name_zh: Hammonasset 州立公园 Meigs Point jetty（Madison）
+name_en: Hammonasset Beach State Park – Meigs Point Jetty, Madison
+kind: jetty
+activities:
+  - shore
+coords:
+  lat: 41.25080
+  lng: -72.54520
+summary: 康州最大的海滨州立公园（2 英里多沙滩），东端 Meigs Point 的石堤和西端 West Beach jetty 是中部海岸最好的岸钓点之一：tautog、冬季比目鱼、bluefish、fluke、scup、weakfish、条纹鲈都有；是 DEEP 加强岸钓点。
+species:
+  - id: tautog
+    activities:
+      - shore
+    note: 石堤乱石间；16 英寸，4 月、7–8 月每日 2 条，10/10–11/28 每日 3 条。
+  - id: winter-flounder
+    activities:
+      - shore
+    note: 早春；12 英寸、每日 2 条。
+  - id: bluefish
+    activities:
+      - shore
+  - id: summer-flounder
+    activities:
+      - shore
+    note: 加强岸钓点，岸钓 17 英寸即可留。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸。
+  - id: weakfish
+    activities:
+      - shore
+  - id: striped-bass
+    activities:
+      - shore
+    note: 每日 1 条、28 至不足 31 英寸；12/1–3/31 只能放生。
+best_time: 春季条纹鲈、冬季比目鱼；夏季 fluke、scup；秋季 tautog 和 bluefish。
+access: 公园每天 8:00 到日落开放，阵亡将士纪念日到哥伦布日期间露营和钓鱼 24 小时开放；康州车牌免费，外州车牌收停车费。白天（8:00 到日落）只准在 Meigs Point jetty（南端）和 West Beach jetty 钓；夜钓只在旺季（5–10 月）开放，整段约 2 英里海滩都能钓，淡季没有夜钓。跟着 Meigs Point 和 fishermen's parking 的指示停车，Meigs Point jetty 东侧有 car-top 小船下水点。
+mpa:
+  status: none
+  note: 不在海洋保护区。公园海滩不是休闲贝类区。
+hazards:
+  - 石堤湿滑、石缝很深，夜钓带头灯、穿防滑鞋。
+  - 游泳季游泳区禁止钓鱼。
+tips:
+  - 公园不能挖蛤；Madison 镇有镇属休闲贝类区（要 Madison 许可，热线 203-245-5600），2026-01-01 起部分 Approved 区因水质站不达标行政关闭，出发前问清楚。
+  - 往东几公里就是 Clinton 外港休闲贝类区（11–4 月开放）。
+sources:
+  - title: CT State Parks：Hammonasset Beach State Park（钓鱼区域和时间、停车费）
+    url: https://ctparks.com/parks/hammonasset-beach-state-park
+  - title: CT DEEP Shore Fishing in Coastal State Parks
+    url: https://portal.ct.gov/deep/fishing/saltwater/shore-fishing-in-coastal-state-parks
+  - title: CT DEEP Enhanced Opportunity Shore Fishing Program
+    url: https://portal.ct.gov/deep/fishing/saltwater/enhanced-opportunity-shore-fishing-program
+  - title: CT DEEP Coastal Access Guide：Hammonasset Beach State Park
+    url: https://portal.ct.gov/-/media/deep/gis/coastalaccessmaps/coastalaccesssite509.pdf?rev=a2390ee60feb4833ab1587c6c789b2c3&hash=FED4DEA4802AB6D464D8FEF72271C9C8
+  - title: CT DoAg Shellfish Growing Area Administrative Closures（Madison）
+    url: https://portal.ct.gov/doag/aquaculture/administrative-closures
+verified: 2026-12-19
+tide_station: { id: "8463701", name: Clinton Harbor, distance_km: 2.2 }

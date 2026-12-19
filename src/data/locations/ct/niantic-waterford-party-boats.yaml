@@ -1,0 +1,162 @@
+state: ct
+region: east
+zone: lis
+waters:
+  - enhanced-shore
+name_zh: Niantic / Waterford 出海港（Cini Park 与 Mago Point）
+name_en: Niantic River Mouth Party Boats – Cini Park & Mago Point
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 41.32380
+  lng: -72.17820
+summary: Niantic River 出海口两岸是康州东部的 party boat（散客船）基地：East Lyme 一侧 Cini Memorial Park 停着 Black Hawk，Waterford 一侧 Mago Point 是 Sunbeam Fleet。船家持有州里的船载许可，乘客不用自己买钓鱼执照。Cini Park 本身也有钓鱼栈桥，是加强岸钓点。
+species:
+  - id: scup
+    activities:
+      - boat
+      - shore
+    note: 船钓 11 英寸、岸钓 9.5 英寸；party/charter 船 9–10 月每人 40 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 15.5 英寸（不含尾鳍丝），每日 4 条；party/charter 船季节到 12/31，9/1 起每日 6 条。
+  - id: summer-flounder
+    activities:
+      - boat
+      - shore
+    note: 船钓 19 英寸（8/2 起 19.5 英寸），每日 3 条，5/4–10/15；在 Cini Park 岸钓 17 英寸。
+  - id: striped-bass
+    activities:
+      - boat
+      - shore
+    note: 每日 1 条、28 至不足 31 英寸；12/1–3/31 只能放生。
+  - id: bluefish
+    activities:
+      - boat
+      - shore
+    note: 每日 5 条，party/charter 船每日 7 条。
+  - id: tautog
+    activities:
+      - boat
+    note: 16 英寸；秋季（10/10–11/28）每日 3 条。
+  - id: longfin-squid
+    activities:
+      - boat
+    note: 春季夜晚用鱿鱼钩钓，不用执照。
+best_time: 5–6 月 scup 和鱿鱼夜钓；夏季 fluke、海鲈；9–10 月 scup、海鲈和条纹鲈、bluefish；10–11 月 tautog。
+access: Black Hawk 停在 Cini Memorial Park（导航用 Cini Park, Niantic 或 11 East Main Street；Niantic River 桥东头前左转进停车场）。Sunbeam Fleet 在对岸 Waterford 的 Mago Point（15 1st Street）。两家都要先在网上订位，班次每年调整，以订票页为准。
+mpa:
+  status: none
+  note: 不在海洋保护区。
+hazards:
+  - 桥下航道水流湍急，非常危险，岸钓和划艇都不要进入航道。
+  - 秋冬出海风浪大、气温低，带防水防寒衣物。
+tips:
+  - 在登记的 party/charter 船上钓鱼不用买康州海水钓鱼执照。
+  - 船上鱼获也要符合尺寸和数量限制；船员一般可以帮忙收拾鱼（另收费）。
+  - Cini Park 的 Niantic River 木栈道连到 Railroad Beach；Mago Point Park 有钓鱼栈桥（免费停车）。两边都不是螃蟹、贝类区。
+operators:
+  - name: Black Hawk Sport Fishing
+    url: https://blackhawksportfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/blackhawksportfishing/items/calendar/?full-items=yes
+    phone: (860) 448-3662
+    landing: Cini Memorial Park, Niantic（East Lyme）
+    boats:
+      - Black Hawk
+    trips:
+      - type: specialty
+        name: Bottom Fishing
+        targets:
+          - scup
+          - black-sea-bass
+        season: 5 月起大多数日子
+      - type: twilight
+        name: Calamari Safari（鱿鱼夜钓）
+        targets:
+          - longfin-squid
+        season: 5 月到 6 月初部分晚上
+      - type: specialty
+        name: Bass & Blue / After Work Special
+        targets:
+          - striped-bass
+          - bluefish
+        season: 周日下午及部分平日下午
+      - type: specialty
+        name: Fluke Trips
+        targets:
+          - summer-flounder
+        season: 5 月下旬起大多数周四
+    note: 官网没写各航次时长；新航次每周一晚 8 点放出一周。另有不定期特别航次（如 tautog、Block Island 海鲈、近海鳕鱼/方头鱼、金枪鱼等），以订票页为准。
+  - name: Sunbeam Fleet（Captain John's Sport Fishing Center）
+    url: https://sunbeamfleet.com/
+    booking_url: https://fareharbor.com/embeds/book/sunbeamfleet/?full-items=yes&flow=370407
+    phone: (860) 443-7259
+    landing: 15 1st Street, Waterford（Mago Point）
+    boats:
+      - Sunbeam VII
+    trips:
+      - type: half-day
+        name: Blues & Bass
+        duration: 5–5.5 小时
+        targets:
+          - striped-bass
+          - bluefish
+        season: 5 月中–10 月上旬，周五至周日
+      - type: full-day
+        name: Fluke Fishing
+        depart: "07:00"
+        duration: 约 9 小时
+        targets:
+          - summer-flounder
+          - striped-bass
+          - black-sea-bass
+          - scup
+        season: 5 月中–9 月初，周三（6 月上旬前兼钓条纹鲈，之后兼钓底栖鱼）
+      - type: full-day
+        name: Porgy Fishing
+        depart: "07:00"
+        duration: 约 7 小时
+        targets:
+          - scup
+        season: 5 月部分日子、5 月底–6 月中周一、9 月–10 月中周日和周一
+      - type: half-day
+        name: Half Day Bottom Fishing
+        depart: "08:00"
+        duration: 5–5.5 小时
+        targets:
+          - scup
+          - black-sea-bass
+        season: 6 月中–9 月初，周一和周四
+      - type: full-day
+        name: All Day Local Sea Bass
+        depart: "07:00"
+        duration: 约 7 小时
+        targets:
+          - black-sea-bass
+        season: 9 月上旬–10 月上旬，周三
+      - type: full-day
+        name: Blackfish (Tautog)
+        depart: "07:00"
+        duration: 约 7 小时
+        targets:
+          - tautog
+        season: 10 月中–11 月下旬，每周三、五、六、日
+    note: 日期按官网目前列出的班表，每年略有变动；出发前以订票页为准。
+sources:
+  - title: Black Hawk Sport Fishing：Upcoming Fishing Trips
+    url: https://blackhawksportfishing.com/trips-rates/
+  - title: Black Hawk Sport Fishing：Contact / FAQ
+    url: https://blackhawksportfishing.com/contact/
+  - title: Sunbeam Fleet：Blues & Bass
+    url: https://sunbeamfleet.com/public-trips/fishing-trip/
+  - title: Sunbeam Fleet：Blackfish (Tautog) Fishing
+    url: https://sunbeamfleet.com/public-trips/blackfish/
+  - title: CT DEEP Coastal Access Guide：Cini Memorial Park
+    url: https://portal.ct.gov/-/media/deep/gis/coastalaccessmaps/coastalaccesssite55.pdf?rev=a2fc44047a5a4c75aa18c8732873d541&hash=44A41DA5A4B2DD22D378F4DA8DACEDC7
+  - title: CT DEEP Species Regulations（2026）
+    url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+verified: 2026-12-19
+tide_station: { id: "8461925", name: "Niantic, Niantic River", distance_km: 0.7 }

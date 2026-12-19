@@ -1,0 +1,176 @@
+name_zh: 黑鲈
+name_en: Black Sea Bass
+scientific: Centropristis striata
+aliases: [ 黑海鲈, 海鲈, black sea bass, sea bass, blackie, humpback（隆头大公鱼）, knothead ]
+category: fish
+fish_group: nearshore
+edibility: 5
+edibility_note: 肉白、细嫩、蒜瓣肉、味道清甜，整条清蒸是中餐馆的"黑鲈"招牌做法；刺少好处理，鱼皮也好吃。注意中文"黑鲈"有时也指淡水的大口黑鲈（加州鲈），不是同一种鱼。
+activities: [ shore, boat, dive ]
+summary: 美国东岸礁石、沉船和人工鱼礁上最常见的底层食用鱼之一，春天游进近岸和海湾，一船人用切鱿鱼就能频频上鱼，清蒸极鲜。
+identification: |
+  体形粗壮、略侧扁，头大嘴大，整体黑色到深灰褐色（小鱼偏棕），每片鳞中央颜色较浅，看上去像一层网格花纹；腹部稍浅。
+  背鳍连成一条，前部是硬棘、后部软条，背鳍上有一串白色斑点和条纹；尾鳍后缘圆或略呈三叶状，大鱼尾鳍上叶常拖出一根长丝。鳃盖后缘有一根尖锐的扁棘。
+  产卵期占优势的大公鱼会变成亮蓝色，额头隆起一个蓝色的肉峰（humpback）。一般 1–3 磅，最大约 2 英尺（约 60 cm）、9 磅。
+  它是"先雌后雄"的雌雄同体鱼：多数个体先当雌鱼，长大后转为雄鱼。
+lookalikes:
+  - name: 黑鲷（Tautog）
+    species: tautog
+    note: 也是黑色、也在礁石沉船上，但嘴小、嘴唇厚、前面是粗大的门牙状牙齿，没有黑鲈的大嘴和鳃盖尖棘；体色多为斑驳的灰黑带块斑。
+  - name: 浅滩海鲈（Bank Sea Bass）
+    scientific: Centropristis ocyurus
+    note: 同属近亲，主要分布在北卡以南，个头更小、体色偏棕灰并带深色横斑；在东北各州很少见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/195473/medium.jpg
+      credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/195473
+habitat: |
+  美国东岸从科德角（Cape Cod）到佛罗里达和墨西哥湾北部。喜欢有结构的硬底：天然礁石、沉船、人工鱼礁、牡蛎床、防波堤和桥墩的乱石。
+  北卡 Cape Hatteras 以北的种群随水温季节洄游：春季游进近岸和海湾（水深十几到上百英尺），秋季退回外海大陆架越冬；Hatteras 以南的种群移动范围小。新英格兰一带主要在科德角南侧、Buzzards Bay、罗得岛和长岛，Cape Cod Bay 也有少量（马萨诸塞 DMF 钓鱼指南）。
+distribution:
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ cape-cod, islands, south-coast ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: |
+    船钓：在礁石、沉船、乱石底上方漂流或下锚，用高低钩（hi-lo rig）挂切成条的鱿鱼、蛤肉、绿蟹，或用小铁板、bucktail 配软饵贴底跳动；鱼群密的时候一竿多条。
+    岸钓：从防波堤、乱石护岸、码头往结构旁抛投饵钓，个头一般比船上小。
+    潜水：鱼枪打沉船、礁石上的大公鱼（各州允许用鱼枪的规定不同）。
+  gear: 中型船钓竿、20–30 磅线（编织线感觉更灵敏），2–8 盎司铅坠视水深和潮流；高低钩用 2/0–4/0 钩。
+  best_time: 春季上岸后到初秋最好（新英格兰大约 5–9 月），中大西洋春秋两季外海沉船更稳；潮水缓的时候最好钓结构。具体开放日期每州不同，先查本州季节。
+  tips: 量长度时不算尾鳍上叶那根长丝（马萨诸塞等州的法规这样写，具体看本州）。从深水拉上来的鱼鳔会胀，要放生的尽快放，必要时用 descending device 送回水底。抓鱼时从头往后捋，避开背鳍硬棘和鳃盖尖棘。
+eating:
+  taste: 肉白、细嫩、清甜，几乎没有腥味。
+  prep: 刮鳞、去鳃和内脏后整条清蒸，或去鳞带皮切片；鳍棘很扎手，先剪掉背鳍。
+  recipes: [ 姜葱清蒸黑鲈, 豉汁蒸黑鲈, 香煎带皮黑鲈片, 黑鲈鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘和鳃盖后的尖棘很锋利，容易扎伤手，抓鱼时戴手套或用毛巾包住。
+    - 刺伤后用清水冲洗消毒，红肿发热要就医（海水伤口有细菌感染风险）。
+regulations:
+  nh:
+    status: open
+    status_note: NH 在黑鲈分布的北缘，数量不多。2027 年规定可能调整（法规手册注明"Possible new rules for 2027"），出海前查 Fish and Game 最新公告。联邦对黑鲈的休闲规定 2026、2027 年暂停，按上岸州（NH）的规定。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 全长 16.5 英寸（约 42 cm），尾鳍上的丝状延长不算。
+    bag_limit: 每人每日 4 条。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 13 页 Black Sea Bass）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 2026 年季节 5/16–10/14，前段每日 4 条、9/1 起每日 2 条；季节外不能持有。2027 年规定一般在春季公布。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 16 英寸（41 cm，2026 年从 16.5 英寸降低）。从吻端（嘴闭合）量到尾鳍最远端，不含尾鳍延长的细丝。
+    bag_limit: 5/16–8/31 每人每日 4 条；9/1–10/14 每人每日 2 条。
+    seasons:
+      - open:
+          - from: 05-16
+            to: 10-14
+        note: 2026 年季节：5/16–8/31 每日 4 条，9/1–10/14 每日 2 条。
+    other:
+      - 海上可以切片但不能去皮，每条鱼最多持有 2 片。
+      - 联邦水域的黑鲈措施 2026–2027 年暂停，船只按上岸州（MA）的规定。
+      - New Bedford 港 PCB 禁采区（105 CMR 260.005）禁取底栖鱼，法规没有点名黑鲈，保守起见不要在那里留。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: NOAA Fisheries：新英格兰/中大西洋休闲钓鱼规定（联邦水域，按物种）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 5/16–12/31 开放，2026 年起最小尺寸改为 16 英寸；岸钓和私人船每人每日 3 条，party/charter 船 5/16–8/31 每日 4 条、9/1–12/31 每日 6 条。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 16 英寸（约 41 cm）全长，不含尾鳍上的长丝。
+    bag_limit: 岸钓、私人船或租船每人每日 3 条；party/charter 船 5/16–8/31 每人每日 4 条，9/1–12/31 每日 6 条。
+    seasons:
+      - open:
+          - from: 05-16
+            to: 12-31
+        note: 1/1–5/15 关闭。配额鱼种，季中可能调整，以 DEM 公告为准。
+    methods: 钓竿、手线或鱼枪。
+    other:
+      - 船限按船上持证（或免证）钓鱼人数计算；一天跑两趟的同一批人，渔获累计计算。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（§3.6 Black Sea Bass）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 2026 年新规定：最小尺寸 15.5 英寸、每日 4 条，5/16–11/25 连续开放（不再在 6–7 月中途关闭）。Party/charter 船季节更长。
+    license: 16 岁及以上要 Marine Waters Fishing License；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 15.5 英寸（约 39 cm）全长，不含尾鳍上方的丝（tendril）。
+    bag_limit: 每人每日 4 条；party/charter 船付费乘客 5/16–8/31 每日 4 条、9/1–12/31 每日 6 条。
+    seasons:
+      - open:
+          - from: 05-16
+            to: 11-25
+        note: 岸钓和私人船。Party/charter 船付费乘客 5/16–12/31 开放（9/1 起每日 6 条），船长要每天填黑鲈渔获日志。
+    other:
+      - 每年季节和限额由 ASMFC/中大西洋渔业委员会按配额调整，出海前看 DEEP 当年规定。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 2026 年季节 5/16–12/31，截至 2026-12-19 开放（9/1 起每日 6 条）。
+    license: 16 岁及以上要 DEC 免费登记（出租船乘客免）。
+    min_size: 16 英寸（约 41 cm）：嘴闭合，从吻端（或下颌）量到尾鳍最远端，不含尾丝。
+    bag_limit: 5/16–8/31 每人每日 3 条；9/1–12/31 每人每日 6 条。
+    seasons:
+      - open:
+          - from: 05-16
+            to: 12-31
+        note: 2026 年 5/16–8/31 每日 3 条，9/1–12/31 每日 6 条；季节每年调整。
+    methods: 钩钓。
+    other:
+      - 联邦对黑鲈的休闲规定 2026–2027 年免除，在联邦水域钓的按上岸州（纽约）规定执行。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 2026 年季节 5/15–12/31，截至 2026-12-19 开放（11/1 起每日 15 条）。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 12.5 英寸（约 32 cm）：沿中线从吻端量到尾鳍中部末端，不含尾丝。
+    bag_limit: 5/15–6/21 每日 10 条；6/22–9/22 每日 1 条；9/23–10/31 每日 10 条；11/1–12/31 每日 15 条。
+    seasons:
+      - open:
+          - from: 05-15
+            to: 12-31
+        note: 2026 年限额按时段变化（见上）；2027 年规则待公布。
+    methods: 钩钓或鱼枪。
+    other:
+      - 联邦水域的黑鲈规定查 NOAA（2026 年联邦不另设，按上岸州规定）。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NOAA Fisheries 大西洋东北部休闲法规（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/11662926/medium.jpg
+  credit: (c) Kevin Bryant, some rights reserved (CC BY-NC-SA)
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/11662926

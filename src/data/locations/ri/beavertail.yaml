@@ -1,0 +1,58 @@
+state: ri
+region: lower-bay
+zone: narragansett-bay
+name_zh: Beavertail 州立公园（Jamestown）
+name_en: Beavertail State Park, Jamestown
+kind: rocky-intertidal
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 41.4488
+  lng: -71.3990
+summary: Jamestown（Conanicut 岛）最南端的州立公园，灯塔立在纳拉甘西特湾口，东西两条航道（East/West Passage）在这里汇合。整段都是礁石岸，是罗得岛最有名的岸钓条纹鲈、tautog 的地方之一；低潮有可以观察的潮池。
+species:
+  - id: striped-bass
+    activities:
+      - shore
+    note: 春秋从礁石上抛铅笔、拉条假饵或夜钓活饵；28 至不足 31 英寸，每日 1 条，用饵必须用圆形钩。
+  - id: bluefish
+    activities:
+      - shore
+    note: 夏秋追饵鱼时；每日 5 条。
+  - id: tautog
+    activities:
+      - shore
+    note: 礁石缝里用绿蟹作饵，挂底很多；16 英寸，6–7 月关闭，10/15 起每日 5 条。
+  - id: black-sea-bass
+    activities:
+      - shore
+    note: 16 英寸，5/16–12/31 每日 3 条。
+  - id: scup
+    activities:
+      - shore
+    note: 岸钓 9.5 英寸，5/1–12/31。
+  - id: blue-mussel
+    activities:
+      - tidepool
+    note: 礁石上可采，州法规不限尺寸；先查 DEM 贝类地图确认是开放水域。
+best_time: 条纹鲈春季（5–6 月）和秋季（9–11 月）最好，清晨、傍晚和夜里；tautog 秋季。看潮池选大退潮。
+access: 公园在 Jamestown 的 Beavertail Road 尽头，有四个观景点（可以停车观景），从观景点可以走下礁石岸。灯塔博物馆和 Beavertail 水族馆（自然教育）季节性开放。
+mpa:
+  status: none
+  note: 不在海洋保护区。灯塔以北属纳拉甘西特湾（冬季比目鱼全年禁捕），灯塔以南的外海属南岸/外海区。
+hazards:
+  - 湾口浪大，礁石湿滑、有长海藻，大浪可能突然打上礁石：不要站在被浪打湿的低处礁石，穿防滑钉鞋、救生衣，不要一个人夜钓。
+  - 风大、浪高时不要下到礁石上。
+tips:
+  - 16 岁及以上要海水钓鱼执照。
+  - 州立公园实行"带进来、带出去"，垃圾要自己带走。
+sources:
+  - title: RI State Parks：Beavertail State Park
+    url: https://riparks.ri.gov/parks/beavertail-state-park
+  - title: RI DEM 2026 手册：Size, Season & Possession Limits
+    url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+  - title: 33 CFR 80.145（纳拉甘西特湾 COLREGS 分界线：过 Beavertail 灯塔）
+    url: https://www.ecfr.gov/current/title-33/chapter-I/subchapter-A/part-80/section-80.145
+verified: 2026-12-19
+tide_station: { id: "8453999", name: Beavertail Point, distance_km: 0.4 }

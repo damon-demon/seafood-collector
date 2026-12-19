@@ -1,0 +1,183 @@
+name_zh: 大西洋竹蛏
+name_en: Atlantic Razor Clam / Atlantic Jackknife Clam
+scientific: Ensis leei
+aliases: [ 竹蛏, 美洲竹蛏, 刀蛏, 蛏子, razor clam, jackknife clam, Atlantic jackknife clam, American jackknife clam, Ensis directus ]
+category: clam
+edibility: 4
+edibility_note: 肉多、鲜甜，口感比硬壳蛤嫩，做法和中国的竹蛏一样：清蒸、蒜蓉、爆炒都好吃。在美国东岸多被当成"顺便挖"的蛤，懂行的华人很爱。
+activities: [ tidepool ]
+summary: 长得像一把老式剃刀的细长蛤，住在东岸海湾和海滩的沙滩、沙泥滩里，挖得极快，要么动作比它快，要么往洞里撒盐把它"逼"出来。
+identification: |
+  壳非常细长、两端开口，长度约是宽度的 6 倍，略弯，像一把折叠剃刀或刀鞘；一般 5–7 英寸（约 13–18 cm），最大约 10 英寸。外面有一层发亮的黄绿到橄榄褐色壳皮，壳很薄、边缘锋利。
+  一端伸出肉足（挖沙用），另一端是短的虹管。在沙面上留下钥匙孔形（两个孔连在一起像"8"字或钥匙孔）的洞口，脚踩时会喷水、洞口会往下缩。
+  旧资料和很多州的法规里叫 Ensis directus，现在北美的这种归为 Ensis leei，是同一种蛏子。
+lookalikes:
+  - name: 粗短竹蛏（Stout Razor Clam）
+    scientific: Tagelus plebeius
+    note: 东岸中南部和墨西哥湾河口泥滩常见，壳短而厚、两端圆钝，长只有宽的 3 倍左右，黄褐色；大西洋竹蛏细长得多、壳皮发亮。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/42258376/medium.jpeg
+      credit: (c) wsimmons, some rights reserved (CC BY-NC), uploaded by wsimmons
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/42258376
+  - name: 太平洋竹蛏（Pacific Razor Clam）
+    species: pacific-razor-clam
+    note: 西岸外海冲浪沙滩上的"竹蛏"，壳椭圆、宽得多（长约为宽的 2.5 倍），名字相同但完全不是一类，东岸没有。
+  - name: 加州蛏子（California Jackknife Clam）
+    species: jackknife-clam
+    note: 加州海湾的小型蛏子，壳细长但只有 3–4 英寸；大西洋竹蛏只在东岸。
+habitat: |
+  北美大西洋沿岸从加拿大拉布拉多到南卡（再往南较少），在新英格兰和中大西洋最常见；20 世纪 70 年代随船压舱水传到欧洲，在北海沿岸成了常见入侵种。
+  住在海湾、潮沟口、海滩低潮线附近和浅海的沙底或沙泥底，从潮间带低处到二三十米深都有，常在潮流强、沙子干净的地方成片分布。平时竖直埋在沙里、上端靠近沙面滤食；受惊时能在几秒内往下钻 30 cm 以上，在水里还能弹跳"游"走。
+distribution:
+  nh: [ hampton-seabrook ]
+  ma: [ north-shore, cape-cod, islands ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ south-shore, north-shore, east-end ]
+  nj: [ central, south ]
+how_to:
+  methods: |
+    退大潮时在低潮线附近的沙滩上找钥匙孔形的洞口：
+    撒盐法：往洞口撒一小撮粗盐（或用瓶子灌一点浓盐水），等十几秒到一两分钟，竹蛏以为海水回来了会往上顶，露出一截时用手指捏住，慢慢往外拔，等它松劲再拔，用力太猛会把壳拉断。
+    直接挖：看到洞口后迅速从旁边下铲，一铲铲到 20–30 cm 深，在沙里摸到就抓；动作慢了它会一路钻下去。
+  gear: 一袋粗盐（或装盐水的挤压瓶）、窄头铲或小铲、网袋或桶、手套（壳边很锋利）、防水靴；很多州按贝类规定管，先查执照和水质分区。
+  best_time: 春夏和秋季退大潮（新月、满月前后）时低潮线附近露出的沙滩最好；无风、退得很低的日子洞口最清楚。冬季风暴后有时大量被冲上海滩，但冲上来的不一定新鲜、也要看水域开放没有。
+  tips: 走路要轻，竹蛏感觉到震动就往下缩，洞口就看不出来了。拔的时候慢慢加力，拔断了下半截就挖不出来。挖完把坑填平。
+eating:
+  taste: 鲜甜、带一点海水咸味，肉嫩有弹性；煮过头会变韧。
+  prep: |
+    沙比较多：在 3% 盐水里放几小时吐沙，中间换水。清蒸或焯一下壳就开，剪掉深色的消化腺（肚子），再冲掉沙；也可以生的时候用剪刀剪开。整只带壳蒸最省事，壳很薄易碎，别用力搓。
+  recipes: [ 蒜蓉粉丝蒸竹蛏, 葱油竹蛏, 椒盐竹蛏, 竹蛏炒韭菜, 白灼竹蛏, 竹蛏蒸蛋 ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类在藻华期间会富集麻痹性贝毒（PSP）等藻毒素，加热、冷冻都破坏不了；采前查所在州的贝类关闭公告和水质分区地图。很多州没有为竹蛏单独定尺寸限额，但贝毒和污染关闭照样适用。
+    - 吃后嘴唇、舌头、指尖发麻、恶心、头晕，立即就医或打 911。
+    - 弧菌：夏季生吃或半生吃贝类容易感染，采后尽快冷藏，煮熟再吃。
+    - 壳边像刀片一样锋利，徒手抓、拔的时候小心割手。
+regulations:
+  nh:
+    status: restricted
+    status_note: 只限 NH 居民、自用，不用执照、不限量；只能在开放的贝类区挖。出发前打 Clam Flat Hotline 1-800-43-CLAMS 确认开放状态。
+    license: 不用执照，但只限 NH 居民。非居民不能挖。
+    min_size: 没有最小尺寸。
+    bag_limit: 不限量（只能自用）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 法规上没有关闭季，但要在当时开放的贝类区挖。
+      - waters:
+          - little-bay
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Little Bay、Oyster River、Bellamy River 开放区只在周六 9:00 至日落。
+    methods: 徒手或手持工具。
+    other:
+      - 不能卖。
+      - Hampton–Seabrook 河口的泥滩开放状态由 NHDES 公布，软壳蛤关闭期间先查热线和 Coastal Atlas 地图。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，贝类第 24–27 页 Other Bivalve Mollusks）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Shellfish
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/shellfish
+      - title: N.H. Admin. Code Fis 606.01 Restrictions on Certain Clam Species（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Fis-606.01
+    verified: 2026-12-19
+  ma:
+    status: restricted
+    status_note: 由各镇管：要镇许可，只在镇开放区挖。州没有最小尺寸。
+    license: 不用州执照，要所在镇的休闲贝类许可（shellfish permit）。州法要求各镇给全州居民发家庭自用许可；外州游客能不能办、费用多少看各镇（例如 Wellfleet、Nantucket 卖非居民许可，Ipswich 的外州人只能在本镇持证人陪同下办一日许可）。
+    min_size: 州没有规定；镇可以定（Ipswich 至少 5 英寸）。
+    bag_limit: 按镇规定，例如 Ipswich 每个许可每日 1 个 10 夸脱桶；Wellfleet 和其他贝合计每周 10 夸脱。
+    methods: 挖竹蛏时禁止携带或使用漂白剂（322 CMR 6.20）。
+    other:
+      - 只能在镇开放、且 DMF 没有因污染或贝毒（赤潮）关闭的区域采；关闭区现场不一定有告示，出发前问镇贝类管理员，并看 DMF 的贝类分类图和紧急关闭公告。
+      - 日落后半小时到日出前半小时禁止采贝（M.G.L. c.130 §68，见 Wellfleet 镇规章）。
+    sources:
+      - title: 322 CMR 6.20 Shellfish Harvest Limitations（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-20
+      - title: M.G.L. c.130 §52（各镇管理贝类、家庭自用许可）
+        url: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXIX/Chapter130/Section52
+      - title: Ipswich Shellfish Rules and Regulations（PDF）
+        url: https://www.ipswichma.gov/DocumentCenter/View/19442/Shellfish-Rules-and-Regulations
+      - title: Wellfleet Shellfishing Policy & Regulations（2026-07-07 修订，PDF）
+        url: https://www.wellfleet-ma.gov/DocumentCenter/View/5746/Shellfishing-Policy-and-Regulations-7-7-2026
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 罗得岛法规把所有海洋软体贝类都算作"shellfish"，但没有为竹蛏单列尺寸和限额；一般贝类规定照样适用（水质关闭区、日落禁采、非居民要执照、不能卖）。
+    license: 罗得岛居民不需要执照；12 岁以上非居民要非居民贝类执照（14 日 $11；年度 $200；非居民业主 $25）。Block Island 另需 New Shoreham 镇执照。
+    min_size: 州法规没有规定。
+    bag_limit: 州法规没有单列；保守起见按其他贝类的标准自限（居民每日 ½ bushel 以内，贝类管理区 1 peck），具体以 DEM 答复为准。
+    methods: 徒手、蛤叉或撒盐法（在出水孔撒盐逼竹蛏探出）；禁止用机械动力设备。
+    other:
+      - 竹蛏在纳拉甘西特湾和南岸盐池的低潮沙滩都有，但数量不稳定；同样只能在 DEM 划为开放的水域采，出发前查 DEM 贝类地图并打热线 401-222-2900。
+    sources:
+      - title: 250-RICR-90-00-1 定义（"Shellfish" 指罗得岛潮间水域的所有软体动物）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-1
+      - title: 250-RICR-90-00-4 Shellfish（§4.4–4.6 执照、一般规定、工具）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-4
+      - title: RI DEM 2026 污染贝类区公告（Notice of Polluted Shellfishing Grounds May 2026）
+        url: https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/shellfish.pdf
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 由各沿海镇的 Shellfish Commission 管理，只能在 DoAg 划定且当时开放的休闲区挖；尺寸和限额镇与镇差别很大。
+    license: 各镇的贝类许可（Town Shellfish Permit，向该镇 Town Clerk 或 Shellfish Commission 买，费用和居民/非居民价格各镇不同，部分镇只卖给本镇居民）；Milford 州管休闲区免许可、免费。DEEP 的 Marine Waters 钓鱼执照不包括贝类。
+    min_size: 按镇：Clinton 5 英寸，Niantic 河和 Greenwich 4 英寸，Milford 州管区 1.5 英寸（DoAg Milford 手册）。
+    bag_limit: 按镇。例：Clinton 每日 ⅛ bushel（1 加仑）；Milford 州管区与其他贝类合计 ½ bushel；Greenwich 各种贝类合计 1 peck。
+    methods: 徒手或手动工具；耙、钳齿距至少 1 英寸。只能在日出到日落之间挖。
+    other:
+      - 季节和雨后关闭同硬壳蛤，挖之前当天打该镇热线。
+    sources:
+      - title: CT DoAg Recreational Shellfishing
+        url: https://portal.ct.gov/doag/aquaculture1/aquaculture/recreational-shellfishing
+      - title: CT DoAg 休闲贝类区联系方式、热线与地图
+        url: https://portal.ct.gov/doag/aquaculture/recreational-hotlines-and-maps
+      - title: CT DoAg Milford 休闲贝类手册
+        url: https://portal.ct.gov/doag/-/media/doag/aquaculture/recreational-shellfishing-maps/milford-recreational-brochure.pdf?rev=66a8250fec944e24ac34237ae0e5dd6e&hash=372E1586424A8706454CED45F40A2182
+      - title: Clinton Shellfish Commission 2026 休闲贝类规定与地图
+        url: https://clintonshellfish.org/wp-content/uploads/Shellfish-Brochure-2026-08-for-webpage.pdf
+      - title: Niantic River/Niantic Bay Shellfish Regulations（WELSCO）
+        url: https://eltownhall.com/wp-content/uploads/2024/02/Shellfish-Regulations.pdf
+      - title: Greenwich Recreational Shellfishing 2026–2027 Rules and Regulations
+        url: https://www.greenwichct.gov/DocumentCenter/View/59188/Shellfish-Regulations-2026-27
+      - title: Connecticut Sea Grant / DoAg 2020 Guide to Recreational Shellfishing（各镇费用、限额参考，可能已变）
+        url: https://seagrant.uconn.edu/wp-content/uploads/sites/1985/2020/02/sfguide.pdf
+    verified: 2026-12-19
+  ny:
+    status: restricted
+    status_note: DEC 没有单独的竹蛏规定，按"蛤类"处理：只能在认证水域采，计入每日 1 蒲式耳的蛤、牡蛎、贻贝合计限额。镇管水域按各镇规定。
+    license: 州有地不需要 DEC 许可；镇管水域常要镇许可。
+    min_size: 州没有尺寸限制（各镇可能有）。
+    bag_limit: 计入每人每日 1 蒲式耳合计。
+    methods: 不能用机械；常见做法是在低潮沙滩找钥匙孔状的洞，撒盐逼竹蛏出来或用手快速挖。
+    sources:
+      - title: DEC 贝类采集限额与季节（Shellfish Harvest Limits）
+        url: https://dec.ny.gov/things-to-do/shellfishing/harvesting-regulations
+      - title: DEC 贝类采集总页（认证区、地图和临时关闭）
+        url: https://dec.ny.gov/things-to-do/shellfishing
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 竹蛏属于底栖贝类，要州贝类执照（非居民只限 6–9 月）；只能在 Approved 或当季 Conditionally Approved 水域、日出到日落之间采。
+    license: 要州贝类执照：居民 $10；非居民 $20，只在 6–9 月有效；14 岁以下 $2。
+    min_size: 州法规没有列竹蛏尺寸。
+    bag_limit: 每人每日所有贝类合计 150 个。
+    methods: 手工工具；在低潮沙滩找钥匙孔状的洞挖。
+    other:
+      - 只能在 NJDEP 分类为 Approved 或当季 Conditionally/Seasonally Approved 的水域采；采前查 NJDEP 海洋水质监测局的贝类水域分类图（(609) 748-2000）。Condemned 水域连当饵都不准采。
+      - 日出前、日落后禁止采；星期日禁止采（Navesink、Shrewsbury 河季节性开放区 11/1–4/30 除外）。
+      - 公共水底只能用手工工具，禁止拖网；不准进入养殖租用区（罚款最高 $3,000）。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/148782809/medium.jpeg
+  credit: (c) dallenstein, some rights reserved (CC BY-NC), uploaded by dallenstein
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/148782809

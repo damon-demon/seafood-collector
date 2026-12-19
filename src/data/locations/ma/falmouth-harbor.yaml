@@ -1,0 +1,95 @@
+state: ma
+region: cape-cod
+zone: southern-new-england
+name_zh: Falmouth 内港（Patriot Party Boats）
+name_en: Falmouth Inner Harbor (Patriot Party Boats)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 41.54914
+  lng: -70.60346
+summary: 科德角西南角的 Falmouth 内港，出港就是 Vineyard Sound。家族经营 40 年的 Patriot Party Boats 在这里开 4、6 小时的底钓 party boat（鲷、黑鲈、黑鲷），5 小时的条纹鲈、蓝鱼拖钓，以及秋季的黑鲷专钓航次，适合家庭和新手。
+species:
+  - id: scup
+    activities:
+      - boat
+    note: 底钓主力，5–11 月初。船钓至少 11 英寸，出租船 5/1–6/30 每人 40 条、7/1–12/31 30 条。
+  - id: black-sea-bass
+    activities:
+      - boat
+    note: 至少 16 英寸，5/16–8/31 每日 4 条，9/1–10/14 每日 2 条（船家网站写 10/1 结束，以 DMF 规定为准）。
+  - id: tautog
+    activities:
+      - boat
+    note: 9 月底到 11 月中用绿蟹作饵钓。至少 16 英寸，每天只能留 1 条超过 21 英寸；8/1–10/14 每日 3 条，10/15–12/31 每日 5 条。
+  - id: striped-bass
+    activities:
+      - boat
+    note: Nantucket Sound、Vineyard Sound 的急流和浅滩拖钓。每日 1 条，28 至不足 31 英寸。
+  - id: bluefish
+    activities:
+      - boat
+    note: 和条纹鲈同一航次。每日 5 条（出租船 7 条）。
+best_time: 夏季到深秋（船家说全夏季到晚秋都有包船）；黑鲈 5/16–10/14；黑鲷 9 月底到 11 月中；10 月以后底钓以鲷和黑鲷为主。
+access: 码头在 Falmouth 内港的 Marine Park，140 Scranton Avenue。夏季 Falmouth 镇中心和去玛莎葡萄园的渡轮码头一带很堵，提前到。
+mpa:
+  status: none
+  note: 不在保护区。Vineyard Sound 属南新英格兰区：鳕鱼禁留，美首鲽每日 2 条。
+hazards:
+  - Vineyard Sound 潮流急，夏季午后西南风大时浪会变大。
+tips:
+  - 坐持证出租船，乘客不用自己买 MA 海水钓鱼许可；船上提供竿、钓组和饵（黑鲷航次提供绿蟹）。
+  - 船上不准带玻璃容器，可以自带吃的喝的。
+operators:
+  - name: Patriot Party Boats
+    url: https://www.patriotpartyboats.com/
+    booking_url: https://fareharbor.com/embeds/book/patriotpartyboatsinc/items/calendar/?full-items=yes&flow=1628823
+    phone: "(508) 548-2626"
+    landing: Marine Park, 140 Scranton Avenue, Falmouth
+    trips:
+      - type: half-day
+        name: 4-Hour Bottom Fishing
+        duration: 约 4 小时
+        targets:
+          - scup
+          - black-sea-bass
+          - tautog
+        note: Vineyard Sound 底钓；10 月以后主要是鲷和黑鲷，到 11 月初。
+      - type: three-quarter
+        name: 6-Hour Bottom Fishing
+        duration: 约 6 小时
+        targets:
+          - scup
+          - black-sea-bass
+          - tautog
+      - type: half-day
+        name: Sport Fishing（Striped Bass & Bluefish）
+        duration: 约 5 小时
+        targets:
+          - striped-bass
+          - bluefish
+        note: 在 Nantucket Sound、Vineyard Sound 的急流和浅滩拖钓，两根竿轮流上。
+      - type: three-quarter
+        name: Tautog Fishing
+        duration: 约 6 小时
+        targets:
+          - tautog
+        season: 9 月底–11 月中
+        note: Vineyard Sound 和 Buzzards Bay，船家提供绿蟹饵和全部渔具。
+    note: 不写价格。家族经营，在 Falmouth 已 40 年；另有私人包船和游船。
+sources:
+  - title: Patriot Party Boats 首页
+    url: https://www.patriotpartyboats.com/
+  - title: Patriot Party Boats：4-Hour Bottom Fishing
+    url: https://www.patriotpartyboats.com/fishing-charters-in-falmouth-ma/4-hour-bottom-fishing-charters-in-falmouth-ma/
+  - title: Patriot Party Boats：6-Hour Bottom Fishing
+    url: https://www.patriotpartyboats.com/fishing-charters-in-falmouth-ma/6-hour-bottom-fishing-in-falmouth-ma/
+  - title: Patriot Party Boats：Sport Fishing
+    url: https://www.patriotpartyboats.com/fishing-charters-in-falmouth-ma/falmouth-sport-fishing-in-massachusetts/
+  - title: Patriot Party Boats：Tautog Fishing
+    url: https://www.patriotpartyboats.com/fishing-charters-in-falmouth-ma/tautog-fishing-charters-in-falmouth-massachusetts/
+  - title: eRegulations：MA Recreational Saltwater Fishing Regulations
+    url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8447865", name: Falmouth Heights, distance_km: 1 }

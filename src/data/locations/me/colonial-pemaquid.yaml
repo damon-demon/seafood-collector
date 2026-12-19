@@ -1,0 +1,34 @@
+state: me
+region: midcoast
+zone: zone-1
+name_zh: Colonial Pemaquid 与 Fort William Henry 码头（New Harbor）
+name_en: Colonial Pemaquid / Fort William Henry, Bristol
+kind: pier
+activities: [ shore ]
+coords: { lat: 43.87724, lng: -69.52334 }
+summary: Pemaquid 半岛 John's Bay 边的州立历史遗址，有复建的 Fort William Henry 圆堡、公共船坡和码头。鲭鱼季节码头上很热闹；往南约 5 公里就是 Pemaquid Point 灯塔的花岗岩礁岸。
+species:
+  - id: atlantic-mackerel
+    activities: [ shore ]
+    note: 鲭鱼来的时候在码头上用串钩钓，DMR 钓鱼指南特别提到这里。
+  - id: pollock
+    activities: [ shore ]
+    note: 夏秋码头边有小青鳕。
+  - id: striped-bass
+    activities: [ shore ]
+best_time: 鲭鱼 7–9 月；条纹鲈 6–10 月。
+access: 从 Route 130 转 Huddle Road 到 Colonial Pemaquid。有几个停车场和柏油/碎石船坡，停车和用船坡免费，洗手间在博物馆旁；进古堡展馆要另买票。
+mpa:
+  status: none
+  note: 不在海洋保护区内；遗址是州立历史遗址，请不要在考古遗址范围内挖掘。
+hazards:
+  - 码头边湿滑，带孩子注意。
+tips:
+  - Bristol 镇有贝类条例，在镇滩涂挖蛤要先买镇执照。
+sources:
+  - title: DMR Angler's Guide：South Portland to Blue Hill（Fort William Henry、Colonial Pemaquid）
+    url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/south-portland-to-blue-hill
+  - title: DMR General Town Shellfish Information（Bristol 镇条例）
+    url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+verified: 2026-12-19
+tide_station: { id: "8416581", name: "Pemaquid Harbor, Johns Bay", distance_km: 0.1 }

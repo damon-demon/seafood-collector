@@ -1,0 +1,103 @@
+state: ny
+region: nyc
+zone: ny-bight
+name_zh: Sheepshead Bay 派对船码头
+name_en: Sheepshead Bay Piers, Emmons Avenue (Brooklyn)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 40.5833
+  lng: -73.9445
+summary: 布鲁克林南部的老渔港，Emmons Avenue 沿岸一排编号木码头停着派对船，坐地铁就能来坐船出海钓 fluke、porgy、条纹鲈和黑鱼。对岸 Manhattan Beach 一侧的护岸也可以岸钓、捕蟹。
+species:
+  - id: summer-flounder
+    activities:
+      - shore
+      - boat
+    note: 夏季派对船主打；2026 年 5/4–8/1 ≥19 英寸、8/2–10/15 ≥19½ 英寸，每日 3 条。
+  - id: scup
+    activities:
+      - shore
+      - boat
+    note: 船上 ≥11 英寸、岸上 ≥9½ 英寸；出租船乘客 9/1–10/31 每日 40 条，其他时间 30 条。
+  - id: striped-bass
+    activities:
+      - shore
+      - boat
+    note: 春秋；只能留 28–31 英寸、每日 1 条，4/15–12/15。
+  - id: bluefish
+    activities:
+      - shore
+      - boat
+    note: 出租船上每日 7 条，岸上 5 条。
+  - id: tautog
+    activities:
+      - boat
+    note: 属 NY Bight 区：4 月每日 2 条，10/15–12/22 每日 4 条，≥16 英寸。
+  - id: weakfish
+    activities:
+      - boat
+    note: ≥16 英寸、每日 1 条。
+  - id: blue-crab
+    activities:
+      - shore
+    note: 夏秋在护岸用蟹网；硬壳 ≥4½ 英寸。
+best_time: 派对船 4–12 月；fluke 6–9 月，porgy 和黑鲈 5–11 月，黑鱼 10–12 月，条纹鲈春秋。
+access: 坐地铁 B、Q 线到 Sheepshead Bay 站，往南走约 10 分钟到 Emmons Avenue 码头。岸钓可以去对岸 Manhattan Beach 的 Shore Blvd（West End Ave 一带）。开车走 Belt Parkway 的 Knapp St 或 Coney Island Ave 出口，路边停车紧张，Sea Queen VII 有给乘客的免费停车场。
+mpa:
+  status: none
+  note: 不在海洋保护区内。纽约市所有海湾全年禁止采贝。
+hazards:
+  - 冬季派对船航次常因风浪取消，出发前打电话确认。
+  - 码头木板湿滑，带小孩注意。
+tips:
+  - 坐纽约持牌派对船的乘客不用做海钓登记；在岸上钓的 16 岁以上要登记。
+  - 派对船上洗鱼通常另收费，船员靠小费，带点现金。
+operators:
+  - name: Sea Queen VII
+    url: https://www.seaqueenvii.com/
+    booking_url: https://www.seaqueenvii.com/all-tours/
+    phone: "(917) 642-0265"
+    landing: Pier 5，2250 Emmons Avenue, Brooklyn（免费停车场在 Dooley St 与 Shore Pkwy 路口，过马路就是）
+    boats:
+      - Sea Queen VII（85 英尺，最多 80 人）
+    trips:
+      - type: half-day
+        name: 半日航次
+        targets:
+          - summer-flounder
+          - scup
+          - bluefish
+        note: 网站写有半日、全日、夜钓航次和包船；具体时间看网站订票页。
+      - type: full-day
+        name: 全日航次
+        targets:
+          - summer-flounder
+          - scup
+          - tautog
+          - striped-bass
+        note: 季节不同主打鱼种不同（夏 fluke、秋 porgy 和黑鱼）。
+      - type: specialty
+        name: Striped bass Jig trip
+        duration: 约 8 小时
+        targets:
+          - striped-bass
+          - bluefish
+        season: 条纹鲈洄游季（州季节 4/15–12/15）
+        note: 用 diamond jig 和金属匙在深水打条纹鲈；只能留 28–31 英寸、每日 1 条。
+    note: 2026 年新网站，网站写主打 fluke、porgy、croaker、条纹鲈、蓝鱼、黑鱼；船上有洗手间、可轮椅上船，提供竿和教学。不写价格。
+sources:
+  - title: Sea Queen VII 首页（Pier 5、2026 年网站）
+    url: https://www.seaqueenvii.com/
+  - title: Sea Queen VII 航次
+    url: https://www.seaqueenvii.com/all-tours/
+  - title: Sea Queen VII 停车与路线
+    url: https://www.seaqueenvii.com/directions-parking/
+  - title: DEC I FISH NY 纽约市钓鱼地图（Sheepshead Bay、B/Q 线）
+    url: https://dec.ny.gov/media/12866
+  - title: DEC 休闲海钓法规（2026-05-12 更新）
+    url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+verified: 2026-12-19
+tide_station: { id: "8517756", name: "Kingsborough, Sheepshead Bay", distance_km: 0.9 }
