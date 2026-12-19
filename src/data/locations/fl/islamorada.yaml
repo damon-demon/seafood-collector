@@ -10,7 +10,7 @@ activities:
 coords:
   lat: 24.89764
   lng: -80.6577
-summary: 自称"世界钓鱼之都"的中礁岛小镇。老牌的 Bud N' Mary's 码头在大西洋一侧，派对船 Miss Islamorada 每天出海到 3.5 英里外的礁线钓黄尾笛鲷、mutton、灰笛鲷、灰鳞鲀和石斑；码头还有很多私人包船和浅滩向导，钓北梭鱼（bonefish）、大海鲢、permit（都只许钓放），再往外的湾流里拖钓鬼头刀和 wahoo。
+summary: 自称"世界钓鱼之都"的中礁岛小镇。老牌的 Bud N' Mary's 码头在大西洋一侧，派对船 Miss Islamorada 每天出海到 3.5 英里外的礁线钓黄尾笛鲷、mutton、灰笛鲷、灰鳞鲀和石斑；码头还有很多私人包船和浅滩向导，钓北梭鱼（bonefish，只许钓放）、大海鲢（基本只能钓放）和 permit（季节内可留 1 条，多数向导也是钓了放），再往外的湾流里拖钓鬼头刀和 wahoo。
 species:
   - id: yellowtail-snapper
     activities:

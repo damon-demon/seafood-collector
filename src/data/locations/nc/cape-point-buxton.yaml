@@ -39,6 +39,9 @@ species:
   - id: blacktip-shark
     activities: [ shore ]
     note: 夏季冲浪钓常上钩；≥54 英寸叉长才能留（岸钓每人每日 1 条），大多要在水边放生。钓鲨远离游泳的人。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 夏季冲浪钓最常见的小鲨鱼，常在钓别的鱼时上钩；不限尺寸，岸钓每人每日 1 条（不占"其他可留鲨鱼"的名额），天然饵要用不偏、非不锈钢圆钩。
 best_time: 10–11 月大红鼓最有名；4–5 月蓝鱼和 sea mullet；夏季清晨。最好在涨落潮水流明显、浪不太大时；Cape Point 尖端随风暴经常变形，每次去都可能不一样。
 access: 从 NC 12 进 Buxton，跟着 Cape Hatteras 灯塔和 Cape Point 营地的路牌走，从附近的海滩坡道（ramp）开车上海滩。在国家海岸内开车上海滩必须有国家公园 ORV 许可，车上要带低压胎压计、铲子、千斤顶和千斤顶垫板；各坡道和海滩段是否开放随鸟类、海龟繁殖季经常变化，以 go.nps.gov/beachaccess 和现场标志为准。不开车也可以从停车场走到海滩，但离尖端较远。
 mpa:

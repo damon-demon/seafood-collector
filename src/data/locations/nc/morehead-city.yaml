@@ -7,7 +7,7 @@ name_en: Morehead City Waterfront & Atlantic Beach Causeway Head Boats
 kind: harbor
 activities: [ boat ]
 coords: { lat: 34.7198, lng: -76.7103 }
-summary: 北卡最大的派对船（head boat）港口。Morehead City 海滨的 Carolina Princess 和 Atlantic Beach 堤道上的 Capt. Stacy 都有半日、全日和 18/24 小时远海航次，到外海礁石和沉船钓黑鲈、炮弹鱼、鲷鱼、石斑和琥珀鱼，船上提供竿和饵，一个人也能直接上船。Beaufort Inlet 出海很近。
+summary: 北卡最大的派对船（head boat）港口。Morehead City 海滨的 Carolina Princess 和 Atlantic Beach 堤道上的 Capt. Stacy 都有半日和全日航次（Capt. Stacy 还有 24 小时远海航次，Carolina Princess 的 18/24 小时航次暂停），到外海礁石和沉船钓黑鲈、炮弹鱼、鲷鱼、石斑和琥珀鱼，船上提供竿和饵，一个人也能直接上船。Beaufort Inlet 出海很近。
 species:
   - id: black-sea-bass
     activities: [ boat ]
@@ -60,6 +60,14 @@ species:
     activities: [ boat ]
     waters: []
     note: 夏季近岸鲨鱼钓航次；≥54 英寸叉长才能留、每船每日 1 条，多数要放生。
+  - id: vermilion-snapper
+    activities: [ boat ]
+    waters: []
+    note: 当地叫 beeliner，Carolina Princess 写明底钓航次钓 vermilion snapper；≥12 英寸、每人每日 5 条，全年开放。
+  - id: atlantic-sharpnose-shark
+    activities: [ boat ]
+    waters: []
+    note: 夏季近岸鲨鱼钓航次最常见的小鲨鱼；不限尺寸、每人每日 1 条（不占每船 1 条其他鲨鱼的名额），天然饵要用圆钩。
 best_time: 派对船春到秋最稳定（约 4–11 月），冬季看天气和船家时刻表。礁区鱼季节要看当年公告：gag 5 月开、红石斑 6 月开、琥珀鱼 4 月关闭。
 access: Carolina Princess 在 Morehead City 海滨 604 Evans St；Capt. Stacy Fishing Center 在 416 Atlantic Beach Causeway（Morehead City 和 Atlantic Beach 之间的堤道上），两地开车约 5 分钟。从 Raleigh 约 2.5–3 小时车程。
 mpa:
@@ -83,12 +91,8 @@ operators:
         targets: [ black-sea-bass, gray-triggerfish ]
       - type: full-day
         name: Full Day Bottom Fishing
-        targets: [ black-sea-bass, gray-triggerfish, red-grouper, greater-amberjack ]
-      - type: overnight
-        name: 18-Hour / 24-Hour Bottom Fishing
-        targets: [ gag-grouper, red-grouper, greater-amberjack, gray-triggerfish, mangrove-snapper ]
-        note: 远海礁区，钓鲷鱼（红鲷季节外放生、vermilion snapper）、石斑、炮弹鱼、琥珀鱼，偶有鬼头刀。
-    note: 提供全部钓具和饵，可短信 252-269-7153 预订；接受现场上船，但建议先电话确认。不写价格。
+        targets: [ black-sea-bass, gray-triggerfish, red-grouper, greater-amberjack, vermilion-snapper ]
+    note: 提供全部钓具和饵，可短信 252-269-7153 预订；接受现场上船，但建议先电话确认。18/24 小时远海航次官网写"暂停"（2026-12 查看）。不写价格。
   - name: Capt. Stacy Fishing Center
     url: https://captstacy.com/
     phone: 1-800-533-9417
@@ -111,7 +115,7 @@ operators:
         note: 私人包船，每天都可以订；另有私人鲨鱼钓航次。
       - type: specialty
         name: Shark Fishing（私人包船，最多 6 人）
-        targets: [ blacktip-shark ]
+        targets: [ blacktip-shark, atlantic-sharpnose-shark ]
         season: 阵亡将士纪念日（Memorial Day）周末到劳工节（Labor Day）周末
         note: 上午或下午出发，只接私人包船，要打电话预订确认时间；船上提供竿、饵，没有餐食。可留的鲨鱼种类和尺寸见物种页，钓到的大多要放生。
     note: 派对船 Capt. Stacy IV 和出租船队；另有 24 小时过夜航次。不写价格。

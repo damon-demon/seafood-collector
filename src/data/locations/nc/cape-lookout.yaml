@@ -42,6 +42,9 @@ species:
   - id: bonnethead
     activities: [ shore ]
     note: 夏季浅水和沙洲边；不限尺寸，每人每日 1 条。
+  - id: atlantic-sharpnose-shark
+    activities: [ shore ]
+    note: 夏季冲浪钓最常见的小鲨鱼，常在钓别的鱼时上钩；不限尺寸，岸钓每人每日 1 条（不占"其他可留鲨鱼"的名额），天然饵要用不偏、非不锈钢圆钩。
 best_time: 公园官方说春秋两季是这里最好的钓鱼季；小鲔 10–11 月，红鼓 9–11 月和 4–5 月，夏季西班牙鲅和佛州鲳鲹。
 access: 岛上没有桥，只能坐船：从 Harkers Island、Beaufort 等地坐国家公园特许的渡船，或自己开船。岛上没有钓鱼码头，也没有公园船位；Beaufort、Morehead City、Atlantic Beach 有出租船。岛上没有商店，水、食物、饵都要自己带。
 mpa:

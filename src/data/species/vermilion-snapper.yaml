@@ -29,6 +29,8 @@ distribution:
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  nc: [ hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
+  fl: [ northeast-atlantic, southeast-atlantic, keys, southwest-gulf, big-bend, panhandle ]
 how_to:
   methods: |
     船钓：在礁石或平台上方定位，用高低钩（chicken rig，2–3 个小钩）挂切成小块的鱿鱼、沙丁鱼或 cigar minnow，沉到底再往上收几圈，鱼常在离底一段的水层。小钩比大钩好，大钩容易只钓到红鲷和其他大鱼。
@@ -159,6 +161,55 @@ regulations:
       - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
         url: https://coastalgadnr.org/Limits
       - title: SAFMC：Vermilion Snapper 联邦规定
+        url: https://safmc.net/species/snapper-vermilion/
+    verified: 2026-12-19
+  nc:
+    status: open
+    status_note: 全年开放（北卡州水域和联邦水域 SAFMC 规定相同；2026 年的 FF-45-2026 和 2027 年的 FF-6-2027 一样）。当地叫 beeliner，主要在离岸较远（多在 20 英里以外）的礁盘、岩脊和沉船上，派对船全日底钓常钓到。
+    license: 16 岁及以上要 CRFL（有 blanket 执照的码头和出租船除外）。
+    min_size: ≥12 英寸全长（约 30 cm）。
+    bag_limit: 每人每日 5 条（不算在每人 10 条的笛鲷合计里）。
+    methods: 钓礁区鱼用天然饵时必须用不偏、非不锈钢圆钩；船上必须备随时可用的下沉放流器（≥16 盎司重物、≥60 英尺绳），放鱼时要用摘钩器。
+    other:
+      - 鱼要保留头和鳍上岸。休闲渔获不准卖（船主有联邦商业 snapper-grouper 许可的除外）。
+      - 从深水拉上来的鱼常有气压伤（胃从嘴里翻出、鼓眼），不留的鱼用下沉放流器送回水底。
+    sources:
+      - title: NCDMF 公告 FF-45-2026（2026 礁区鱼休闲规定，第 VII 节 Vermilion Snapper，现行到 12/31）
+        url: https://files.nc.gov/deq/documents/2026-10/FF-45-2026%20Snapper-Grouper%20Recreational_GagBlackGrouperAggVesselLimit-RegAmend36_Final.pdf?VersionId=bkKeFSUYfyCWuPE90pin6lbtRHLdwvnL
+      - title: NCDMF 公告 FF-6-2027（2027 礁区鱼休闲规定，第 VII 节）
+        url: https://files.nc.gov/deq/documents/2026-12/FF-6-2026%20Snapper-Grouper%20Recreational_2027Seasons_Final.pdf?VersionId=e7O0WJdFWvXG4Gr1NjxfRFKzbbmg90_d
+      - title: SAFMC：Vermilion Snapper 联邦规定
+        url: https://safmc.net/species/snapper-vermilion/
+    verified: 2026-12-19
+  fl:
+    status: open
+    status_note: 全年开放。墨西哥湾和大西洋分开管理，尺寸和限额不一样：墨西哥湾 ≥10 英寸、每人 10 条；大西洋 ≥12 英寸、每人 5 条。礁岛群以 Dry Tortugas—Key West—US 1 号公路一线分界，海洋一侧按大西洋规定，佛罗里达湾/墨西哥湾一侧按墨西哥湾规定。狭长地带（Destin、Pensacola）当地叫 mingo 或 beeliner，是派对船最常见的渔获之一。
+    license: 16 岁及以上要佛州休闲海水钓鱼执照（居民年证 $17；非居民 3 日 $17、7 日 $30、年证 $47；65 岁以上居民、坐持证出租船的乘客等免）。从私人船上钓或留 vermilion snapper，16 岁及以上（包括免执照的 65 岁以上居民和持多年/终身执照的人）还要先免费登记 State Reef Fish Angler（SRFS），每年续；坐持证出租船、派对船不用。
+    min_size: 墨西哥湾（州和联邦水域）全长 10 英寸（约 25 cm）；大西洋（州和联邦水域）全长 12 英寸（约 30 cm）。
+    bag_limit: 墨西哥湾州水域（离岸 9 海里内）：每人每日 10 条，不计入 10 条笛鲷合计；墨西哥湾联邦水域：每人 10 条，计入每人 20 条礁鱼合计。大西洋（州和联邦水域）：每人每日 5 条，不计入 10 条笛鲷合计。
+    methods: 钓竿、手线；潜水可以用鱼枪（公共码头、可钓鱼的桥和公共游泳海滩 100 码内不能用，Monroe 县 Long Key 以北到 Dade 县界不准用鱼枪）。
+    other:
+      - 礁鱼装备规定：船上要有脱钩器；墨西哥湾和北纬 28° 以北大西洋用天然饵要用非不锈钢、无偏角圆钩（墨西哥湾联邦水域要求非不锈钢圆钩），北纬 28° 以南大西洋用非不锈钢钩。
+      - 下沉放流器：在佛州州水域（两边都算），船上必须有绑好、随时可用的 descending device 或放气针；大西洋联邦水域必须带 descending device（至少 16 盎司配重、60 英尺线）。墨西哥湾联邦水域原来的联邦要求（DESCEND Act）已于 2026-01-14 到期、暂不强制，NOAA 正在走程序恢复，出海照样带上最稳妥。
+      - 从深水拉上来的鱼常有气压伤（胃从嘴里翻出、鼓眼），不留的鱼用下沉放流器送回水底。
+    sources:
+      - title: FWC Snappers（墨西哥湾与大西洋规定）
+        url: https://myfwc.com/fishing/saltwater/recreational/snappers/
+      - title: FWC State Reef Fish Survey（SRFS 物种名单含 vermilion snapper）
+        url: https://myfwc.com/fishing/saltwater/recreational/state-reef-fish-survey/
+      - title: FWC Reef Fish Gear Rules
+        url: https://myfwc.com/fishing/saltwater/recreational/gear-rules/
+      - title: FWC Spearing
+        url: https://myfwc.com/fishing/saltwater/recreational/spearing/
+      - title: F.A.C. 68B-14 Reef Fish（68B-14.002 大西洋/墨西哥湾分界）
+        url: https://www.flrules.org/gateway/ChapterHome.asp?Chapter=68B-14
+      - title: eCFR 50 CFR 622.37（墨西哥湾礁鱼联邦尺寸）
+        url: https://www.ecfr.gov/current/title-50/section-622.37
+      - title: eCFR 50 CFR 622.38（墨西哥湾礁鱼联邦限额）
+        url: https://www.ecfr.gov/current/title-50/section-622.38
+      - title: eCFR 50 CFR 622.30（墨西哥湾礁鱼必备装备；(c) DESCEND Act 条款有效到 2026-01-14）
+        url: https://www.ecfr.gov/current/title-50/section-622.30
+      - title: SAFMC：Vermilion Snapper（南大西洋联邦规定）
         url: https://safmc.net/species/snapper-vermilion/
     verified: 2026-12-19
 image:

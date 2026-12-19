@@ -10,7 +10,7 @@ activities:
 coords:
   lat: 24.56009
   lng: -81.78433
-summary: 美国本土最南端的岛城。Garrison Bight 城市码头沿 N Roosevelt Blvd 的"历史包船码头"（Historic Charter Boat Row）一字排开都是出租船：派对船 Gulfstream 从 1947 年起每天出海，到 3–10 英里外的礁线钓黄尾笛鲷、mutton、灰笛鲷和石斑；私人包船跑湾流拖钓鬼头刀、wahoo，浅滩向导钓北梭鱼、permit、大海鲢（都只许钓放）。
+summary: 美国本土最南端的岛城。Garrison Bight 城市码头沿 N Roosevelt Blvd 的"历史包船码头"（Historic Charter Boat Row）一字排开都是出租船：派对船 Gulfstream 从 1947 年起每天出海，到 3–10 英里外的礁线钓黄尾笛鲷、mutton、灰笛鲷和石斑；私人包船跑湾流拖钓鬼头刀、wahoo，浅滩向导钓北梭鱼（只许钓放）、大海鲢（基本只能钓放）和 permit（季节内可留 1 条，多数向导也是钓了放）。
 species:
   - id: yellowtail-snapper
     activities:
