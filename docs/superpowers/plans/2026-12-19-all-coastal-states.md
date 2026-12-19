@@ -83,3 +83,12 @@
 - 没能核实的点。
 - 需要我决定的事。
 - `_requests.md` 里提的新物种。
+
+## 补充（第 3 批起，来自前两批的教训）
+
+- 可用的物种 id = `ls src/data/species` + `ls staging/species`（前一批还没合并的）+ 派你的消息里列出的本批别人负责的物种。
+- 只查自己的物种：`node scripts/merge-state-data.mjs --check species --ids=a,b,c`（别人的半成品不会干扰）。
+- `scientific` 第一个名字必须是真实的学名（抓图脚本取第一个 `/ , ; 、（` 之前的部分去 iNaturalist 查）。一类多种时写成 `Scarus rubroviolaceus, Chlorurus spilurus 等（鹦嘴鱼科 Scaridae）`，不要以科名或"某某科 —"开头。
+- `lookalikes` 引用物种 id 时，只能引用已存在的或派你的消息里列出的；其余写 `scientific`。
+- `watch-sources.mjs` 只能带 `--dry-run` 运行（连 `--help` 也要带），否则会写 `.github/watch/`。
+- 有的州政府网站（maine.gov、mass.gov、NJ DEP 等）对脚本返回 403：可以用 eRegulations 上的官方合作版手册、州法典（州议会网站、Cornell LII）、官方 PDF。被权限系统拦下的做法（如从网页存档抓取）不要换方式重试，写"未能核实"并说明去哪里查。
