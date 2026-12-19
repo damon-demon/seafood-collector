@@ -493,11 +493,30 @@ p {
   aspect-ratio: 4 / 3;
   background: var(--shoal);
   overflow: hidden;
+  position: relative;
 }
-.sp-img img {
+/* 原图完整显示（contain），空出的地方垫同一张图的放大模糊版（FillImage.astro） */
+.img-main {
+  position: relative;
+  display: block;
   width: 100%;
   height: 100%;
+  object-fit: contain;
+}
+/* 模糊会把图片边缘和外面的底色混在一起，所以四周多铺出 3 倍模糊半径，框底色也换成深色 */
+.img-bg {
+  position: absolute;
+  top: -48px;
+  left: -48px;
+  width: calc(100% + 96px);
+  height: calc(100% + 96px);
   object-fit: cover;
+  filter: blur(16px) brightness(0.55);
+  pointer-events: none;
+}
+.sp-img:has(.img-main),
+.cmp-img:has(.img-main) {
+  background: #13242c;
 }
 .sp-img-empty {
   height: 100%;
@@ -1484,12 +1503,7 @@ p {
   overflow: hidden;
   display: grid;
   place-items: center;
-}
-.cmp-img img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+  position: relative;
 }
 .cmp-empty {
   font-size: 0.8rem;

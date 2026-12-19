@@ -1,6 +1,7 @@
 ---
 import type { SpeciesEntry } from '../lib/data';
 import { CATEGORY_LABEL } from '../lib/labels';
+import FillImage from './FillImage.astro';
 interface Props {
   species: SpeciesEntry;
   eager?: boolean;
@@ -12,7 +13,7 @@ const img = species.data.image;
 <div class="sp-img">
   {
     img ? (
-      <img src={img.url} alt={`${species.data.name_zh}（${species.data.name_en}）`} loading={eager ? 'eager' : 'lazy'} decoding="async" />
+      <FillImage src={img.url} alt={`${species.data.name_zh}（${species.data.name_en}）`} eager={eager} />
     ) : (
       <div class="sp-img-empty">
         <span>{CATEGORY_LABEL[species.data.category]}</span>

@@ -4,6 +4,7 @@ import Edibility from '../../components/Edibility.astro';
 import SeasonStrip from '../../components/SeasonStrip.astro';
 import SpeciesImage from '../../components/SpeciesImage.astro';
 import TempRules from '../../components/TempRules.astro';
+import FillImage from '../../components/FillImage.astro';
 import {
   CURRENT_STATE,
   buildSeasonData,
@@ -219,7 +220,7 @@ const compares = (d.lookalikes ?? []).map((l) => {
               <li class="compare">
                 <figure class="cmp-side cmp-self">
                   <div class="cmp-img">
-                    {d.image ? <img src={d.image.url} alt={d.name_zh} loading="lazy" decoding="async" /> : <span class="cmp-empty">暂无图片</span>}
+                    {d.image ? <FillImage src={d.image.url} alt={d.name_zh} /> : <span class="cmp-empty">暂无图片</span>}
                   </div>
                   <figcaption>
                     <b>{d.name_zh}</b>
@@ -229,7 +230,7 @@ const compares = (d.lookalikes ?? []).map((l) => {
                 <span class="cmp-vs" aria-hidden="true">vs</span>
                 <figure class="cmp-side cmp-other">
                   <div class="cmp-img">
-                    {c.pic ? <img src={c.pic.url} alt={c.name} loading="lazy" decoding="async" /> : <span class="cmp-empty">暂无图片</span>}
+                    {c.pic ? <FillImage src={c.pic.url} alt={c.name} /> : <span class="cmp-empty">暂无图片</span>}
                   </div>
                   <figcaption>
                     <b>{c.target ? <a href={href(`species/${c.target.id}/`)}>{c.name}</a> : c.name}</b>

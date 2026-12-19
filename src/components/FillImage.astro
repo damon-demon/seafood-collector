@@ -1,0 +1,14 @@
+---
+// 完整显示原图（不裁剪），框里空出来的地方用同一张图放大模糊后垫底。
+// 两个 <img> 是同一个网址，浏览器只下载一次；都按 loading 懒加载。
+interface Props {
+  src: string;
+  alt: string;
+  eager?: boolean;
+}
+const { src, alt, eager = false } = Astro.props;
+const loading = eager ? 'eager' : 'lazy';
+---
+
+<img class="img-bg" src={src} alt="" aria-hidden="true" loading={loading} decoding="async" />
+<img class="img-main" src={src} alt={alt} loading={loading} decoding="async" />
