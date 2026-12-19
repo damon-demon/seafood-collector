@@ -23,6 +23,21 @@ species:
   - id: bigeye-scad
     activities: [ boat ]
     note: 常作活饵。
+  - id: blue-marlin
+    activities: [ boat ]
+    note: 蓝枪鱼（aʻu、kajiki），拖大拟饵；州法无限额，很多船家标记放流。按联邦规定枪鱼只能在夏威夷境内卖。
+  - id: skipjack-tuna
+    activities: [ boat ]
+    note: aku，拖钓常顺带钓到，也常当活饵钓枪鱼；州法无限额。
+  - id: greater-amberjack
+    activities: [ boat ]
+    note: kahala，Imua 列为目标鱼；州法无限额，但雪卡毒风险高，越大的鱼越要小心，不要吃头、内脏和卵（夏威夷卫生局）。
+  - id: green-jobfish
+    activities: [ boat ]
+    note: uku，Imua 列为目标鱼；用矛打的、要卖的须 ≥1 磅；自驾船在联邦水域钓要 NOAA 非商业底层鱼许可证。
+  - id: mackerel-scad
+    activities: [ boat ]
+    note: ʻōpelu，Imua 列为目标鱼，也常作活饵；州法无尺寸和限额。
 best_time: 全年；冬季东北贸易风和北涌浪大时出海较颠簸，夏季通常更平静。上午风最小。
 access: 小船港在 Niumalu Rd 尽头（DOBOR 地址 2494 Niumalu Rd，办公室 (808) 241-3110），从 Līhuʻe 经 Nāwiliwili Rd 前往。按船家通知的泊位集合（如 Imua 在 201 号泊位）。
 mpa:
@@ -45,15 +60,15 @@ operators:
       - type: half-day
         name: 4 Hour Shared / Private
         duration: 4 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: three-quarter
         name: 6 Hour Shared / Private
         duration: 6 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: full-day
         name: 8 Hour / 10–12 Hour Custom
         duration: 8 小时或 10–12 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
     note: 不写价格。38 英尺 Bertram。目标鱼还有蓝、条纹枪鱼和 aku。
   - name: Makai Sportfishing
     url: https://makaisportfishing.com/
@@ -66,15 +81,15 @@ operators:
         name: 4 Hour Charter
         depart: "06:15 / 11:15 / 13:15"
         duration: 4 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: three-quarter
         name: 6 Hour Charter
         duration: 6 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: full-day
         name: 8 / 10 Hour Charter
         duration: 8 或 10 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
     note: 不写价格。目标鱼还有枪鱼和 aku。
   - name: Imua Fishing Charters
     url: https://www.imuafishingcharters.com/
@@ -86,15 +101,15 @@ operators:
       - type: half-day
         name: 4 Hour Shared / Private
         duration: 4 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: three-quarter
         name: 6 Hour Shared / Private
         duration: 6 小时
-        targets: [ yellowfin-tuna, dorado, wahoo, giant-trevally ]
+        targets: [ yellowfin-tuna, dorado, wahoo, giant-trevally, blue-marlin, skipjack-tuna ]
       - type: full-day
         name: 8 / 10 Hour Private
         duration: 8 或 10 小时
-        targets: [ yellowfin-tuna, dorado, wahoo, opakapaka ]
+        targets: [ yellowfin-tuna, dorado, wahoo, opakapaka, blue-marlin, skipjack-tuna, greater-amberjack, green-jobfish ]
         note: 私人包船可以加底钓。
     note: 不写价格。35 英尺 Cabo。目标鱼还有 aku、kawakawa、kahala、kaku（梭鱼）、ʻōpelu、akule、uku 和枪鱼。
 sources:

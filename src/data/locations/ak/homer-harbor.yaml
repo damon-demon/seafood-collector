@@ -58,6 +58,10 @@ species:
     activities:
       - boat
     note: Cook Inlet/North Gulf Coast 运动 Tanner 蟹要另领许可（ADF&G 网店），法规季节 10/1–2/28，只留公蟹、背甲连刺至少 4.5 英寸，用笼放在 300–500 英尺深处。季长、每日/年限额和笼数每年按 Kachemak Bay 拖网调查决定（2025–26 季：每日 3 只、年 20 只、每船 1 笼）；2026–27 季细节未能核实，出发前看 ADF&G 紧急令和许可证说明。
+  - id: dusky-rockfish
+    activities:
+      - boat
+    note: 中层石斑，常和黑石斑一起在外海礁石区：Cook Inlet 石斑每日合计 3 条（持有 6 条），其中非中层最多 1 条；2026 年 4/1–9/15 紧急令中层石斑每日 2 条（已到期）。船上必须带深水放流器。
 best_time: 大比目鱼 5 月到 9 月初；各种鲑鱼 7 月中下旬最齐（ADF&G）；feeder king 全年，冬季（9/16–3/31）每日 2 条；Tanner 蟹看当年许可公告（法规季节 10/1–2/28）。
 access: Homer Spit Rd 开到 Spit 尾端就是 Homer Port & Harbor，有下水坡道（Load & Launch Ramp）、冰厂和鱼码头；包船办公室都在 Spit Rd 两旁。港务处 907-235-3160，值班港警用 VHF 16 频道。
 mpa:

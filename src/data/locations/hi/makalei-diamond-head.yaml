@@ -26,6 +26,9 @@ species:
     note: 5–8 月禁捕；只能徒手（禁用矛）；夜间不能带鱼枪下水。
   - id: aama-crab
     activities: [ tidepool ]
+  - id: slipper-lobster
+    activities: [ dive ]
+    note: 5–8 月禁捕；尾宽 ≥2¾ 英寸、带卵的不能留；只能徒手（禁用矛）；夜间不能带鱼枪下水。
 best_time: 只在偶数年（2026 年开放，2027 年关闭，2028 年再开放）；南岸夏季有南涌浪，冬季通常较平静。
 access: Mākālei 海滩公园在 Diamond Head Rd 旁（Kapiʻolani 公园东边），停车位很少；沿岸礁石要从公园或公共海滩通道下去。Diamond Head 灯塔以东（Kuilei Cliffs）不在这个管理区里。
 mpa:

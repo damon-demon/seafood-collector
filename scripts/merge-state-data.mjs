@@ -131,7 +131,8 @@ function checkState(st) {
   const regionsOf = (id) => dist.get(id) ?? new Set(speciesDoc(id)?.distribution?.[st] ?? []);
 
   // 地点
-  const locIds = new Set();
+  // 已上线的州：现有地点也算（补充时只交了部分地点）
+  const locIds = new Set(yamlIn(join(DATA, 'locations', st)).map((f) => `${st}/${idOf(f)}`));
   for (const f of yamlIn(join(dir, 'locations'))) {
     const file = `staging/${st}/locations/${f}`;
     if (!KEBAB.test(idOf(f))) err(file, '文件名要用小写短横线');

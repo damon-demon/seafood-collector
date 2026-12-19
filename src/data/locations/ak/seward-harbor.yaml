@@ -50,6 +50,21 @@ species:
     activities:
       - boat
     note: 夏季湾内外都有，常是顺带；属"其他鱼类"，不限量。
+  - id: sablefish
+    activities:
+      - boat
+    waters: []
+    note: ADF&G：North Gulf Coast 偶尔有人专门钓或顺带钓到银鳕。属"其他鱼类"，不限数量、不限大小；银鳕在外海几百米以下的深水，一般是钓大比目鱼时兼捕。
+  - id: dusky-rockfish
+    activities:
+      - boat
+    waters: []
+    note: 中层石斑，常和黑石斑混群：石斑每日合计 3 条（持有 6 条），其中非中层最多 1 条；2026 年 4/1–9/15 紧急令中层石斑每日 2 条（已到期）。船上必须带深水放流器。
+  - id: salmon-shark
+    activities:
+      - boat
+    waters: []
+    note: Saltwater Safari 做专门的鲑鲨航次（船家说平均 400–500 磅、搏斗 1–4 小时）；ADF&G 说 North Gulf Coast 有小规模的鲑鲨游钓。鲨鱼（白斑角鲨除外）每日 1 条、年限 2 条，要登记渔获记录。
 best_time: 银鲑 7 月下旬到 9 月（8 月银鲑大赛）；湾内 king 5–8 月；大比目鱼 5–9 月，秋天大鱼往外海走、多是 8–25 磅的小鱼；lingcod 7/1 起湾外。
 access: Seward Highway 进 Seward 镇北边就是小船港，有下水坡道和停车场；包船办公室在 4th Ave 和港口栈道一带。
 mpa:
@@ -142,6 +157,12 @@ operators:
           - lingcod
         season: 5–6 月大比目鱼+king，7–9 月大比目鱼+silver；lingcod 7/1 起
         note: 晚上住 Prince William Sound 的 Port Ashton Lodge（Evans Island），只接包船；要先向 Port Ashton Lodge 订房，再跟船家确认有船。过夜航次两个日历日各可留一份大比目鱼限额；进 Prince William Sound 后按 PWS 规定（包船船员不能留 king 和石斑，lingcod 每日 1 条、持有 1 条）。
+      - type: specialty
+        name: Alaska Shark Fishing（Salmon Shark）
+        targets:
+          - salmon-shark
+        season: 船家说鲑鲨春季来到 North Gulf Coast，整个夏季都在
+        note: 官网写搏斗常要 1–4 小时、平均 400–500 磅，价格要电话询问；页面没注明年份，订船时确认今年是否还做。鲨鱼（白斑角鲨除外）每日 1 条、年限 2 条，要登记渔获记录。
     note: 官网预订系统写"Currently Booking for May 2027"。
 sources:
   - title: ADF&G North Gulf Coast (Seward) Management Area（Resurrection Bay 银鲑和底鱼）
@@ -186,5 +207,9 @@ sources:
     url: https://saltwatersafari.com/over-night-fishing-charters.html
   - title: Saltwater Safari 预订系统
     url: https://saltwatersafari.fishingreservations.net/sales/
+  - title: Saltwater Safari Company – Alaska Shark Fishing（鲑鲨航次）
+    url: https://saltwatersafari.com/shark.html
+  - title: ADF&G North Gulf Coast 与威廉王子湾海水钓鱼概况（鲑鲨游钓、银鳕兼捕）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralNorthGulfCoast.fishingInfo
 verified: 2026-12-19
 tide_station: { id: "9455090", name: "Seward, Resurrection Bay", distance_km: 0.4 }

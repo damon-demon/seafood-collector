@@ -38,13 +38,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/216167536
   - name: Uku（Green Jobfish）
-    scientific: Aprion virescens
     note: 灰绿到青灰色，体型更长、头钝，较浅水；不算 Deep 7，规定不同（夏威夷：鱼枪捕和出售须 1 磅以上，不计入 Deep 7 限额）。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11971194/medium.jpg
-      credit: (c) Mark Rosenstein, some rights reserved (CC BY-NC), uploaded by Mark Rosenstein
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/11971194
+    species: green-jobfish
 habitat: 印度–太平洋热带岛屿外围礁坡和海山，水深约 100–250 m 的岩礁、陡坡和沙礁交界处，夜间会游到较浅处觅食；幼鱼在较浅的沙底平台。夏威夷各主要岛屿周围的深水礁坡都有，Penguin Bank 等浅滩是传统渔场。
 distribution:
   hi: [ oahu, maui-nui, hawaii-island, kauai ]

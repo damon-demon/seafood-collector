@@ -19,21 +19,11 @@ lookalikes:
     species: albacore
     note: 胸鳍特别长，一直延伸到第二背鳍之后；尾鳍后缘有白边。加州：南加每日 10 条，在 20 条总量之外另计。
   - name: 大眼金枪鱼（Bigeye Tuna）
-    scientific: Thunnus obesus
     note: 眼大、体型较胖，小鱼外观和黄鳍很难分；最可靠的是看肝脏——大眼的肝脏腹面有条纹，黄鳍没有。加州：限额与黄鳍同属 §28.38(d) 的 10 条。夏威夷：州法把黄鳍和大眼都算作 ahi，规定相同。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
-      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/313027551
+    species: bigeye-tuna
   - name: 鲣鱼（Skipjack Tuna）
-    scientific: Katsuwonus pelamis
     note: 体型小，腹部有 4–6 条深色纵纹；夏威夷叫 aku。加州不限数量。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
-      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/31259311
+    species: skipjack-tuna
 habitat: 热带、亚热带外海表层到中层，喜欢约 68°F（20°C）以上的暖水；常跟着海豚群、漂浮物（kelp paddy、马尾藻带、人工浮台 FAD）、饵鱼群和外海 bank 出现。夏威夷：岛屿周围离岸几英里就是深水，全年都有。加州：在加州外海的位置和数量每年差别很大，主要看暖水离岸多远。
 distribution:
   ca: [ socal ]

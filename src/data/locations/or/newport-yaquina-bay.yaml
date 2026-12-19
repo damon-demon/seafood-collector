@@ -68,6 +68,10 @@ species:
     activities:
       - boat
     note: 船家写一般 7–9 月。
+  - id: sablefish
+    activities:
+      - boat
+    note: black cod，Yaquina Bay Charters 有离岸 30–40 英里、水深 700 英尺以上的 12 小时专门航次（船家写 5–9 月）。每人每日 10 条，不占普通海洋鱼类限额；Stonewall Bank 保护区禁留。
 best_time: 码头捕蟹全年，珍宝蟹夏秋最好；出租船底钓全年看天气，大比目鱼、银鲑夏季，金枪鱼 7–9 月。
 access: Bayfront 在 Yaquina 湾北岸，Bay St Pier、Abbey St Pier 都在这里。South Beach Marina 在南岸（2128 SE Marine Science Dr，过 Yaquina Bay Bridge 往南），有下水坡道；Newport Marina Store 出租 14–15 英尺小铝船（含 3 个蟹圈）在湾内捕蟹，需 18 岁以上并有驾照。
 mpa:
@@ -158,6 +162,13 @@ operators:
           - dungeness-crab
         season: 海里捕蟹开放期间（每年 12/1–10/15）
         note: 去收白天放好的蟹笼，回码头可付费煮蟹。珍宝蟹每日 12 只、只限公蟹、≥5¾ 英寸。
+      - type: full-day
+        name: Offshore Black Cod Fishing Adventure
+        duration: 约 12 小时
+        targets:
+          - sablefish
+        season: 5–9 月（船家）
+        note: 离岸 30–40 英里、水深 700 英尺以上，最多 12 人，船家建议 12 岁以上、有经验的钓客。银鳕每人每日 10 条，不占普通海洋鱼类限额。
     note: 不写价格。另有 12 小时 black cod（sablefish，每日 10 条）航次。商店（541-867-4470）出租 14–15 英尺小铝船（含 3 个蟹圈）在湾内捕蟹——湾内全年可捕蟹，需 18 岁以上并有驾照。
 sources:
   - title: ODFW Where to crab & clam in Yaquina Bay
@@ -178,5 +189,7 @@ sources:
     url: https://yaquinabaycharters.com/contact-us/
   - title: Newport Marina Store & Yaquina Bay Charters（船队、租船）
     url: https://nmscharters.com/
+  - title: Yaquina Bay Charters – Offshore Black Cod Fishing Adventure
+    url: https://yaquinabaycharters.com/black-cod/
 verified: 2026-12-19
 tide_station: { id: "9435385", name: "YAQUINA USCG STA, NEWPORT", distance_km: 0.2 }

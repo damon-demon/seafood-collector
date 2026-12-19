@@ -55,6 +55,7 @@ distribution:
   ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
   la: [ delta, central, offshore ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
 how_to:
   methods: |
     活饵：在沉船、礁石或石油平台正上方放活的蓝鲹（blue runner）、pinfish、cigar minnow 等，用重铅把饵送到鱼群所在的水层。
@@ -303,6 +304,29 @@ regulations:
         url: https://flowergarden.noaa.gov/visiting/ciguatera.html
       - title: NOAA Fisheries：墨西哥湾联邦水域规定和季节性关闭
         url: https://www.fisheries.noaa.gov/southeast/rules-regulations/fishing-regulations-and-seasonal-closures-gulf-america
+    verified: 2026-12-19
+  hi:
+    status: open
+    status_note: 夏威夷叫 kahala。州法（HAR 13-95）和联邦都没有 kahala 的尺寸或每日限额，全年开放。最大的风险是雪卡毒：夏威夷卫生局说夏威夷各岛都有雪卡毒、风险"非常高"，它的雪卡毒说明页配的就是 papio 和 kahala 的图；卫生局资料点名 amberjack（kahala）是会累积毒素的大型掠食鱼之一。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。
+    min_size: 无最小尺寸
+    bag_limit: 无每日限额
+    methods: 钓竿底钓、拖钓、活饵、铁板、手线和鱼枪都可以（各管理区、保护区另有规定）。
+    other:
+      - 雪卡毒（ciguatera）：毒素来自藻类上的微生物，沿食物链在笛鲷、amberjack、石斑等较大的掠食鱼体内累积；毒素加热、冷冻、腌、晒都去不掉，也没有气味，不改变鱼的外观和味道，看不出来。越大的 kahala 风险越高。
+      - 卫生局建议：钓上或买回尽快处理干净；不要吃任何礁鱼的头、内脏、肝和鱼卵；避免吃已知有雪卡毒藻类问题的地点钓的鱼。
+      - 症状通常在吃鱼后几分钟到 6 小时内出现：口唇手脚发麻刺痛、关节肌肉痛、呕吐腹泻、冷热感觉颠倒（冷的觉得烫、烫的觉得冷）等，轻的约一周，有的人持续几个月以上，极少致命。出现症状要就医；卫生局建议患者几个月内避免吃鱼、贝类、酒和坚果。雪卡毒在夏威夷是必须报告的疾病。
+      - 夏威夷还有外形很像的 almaco jack（Seriola rivoliana），州法同样没有限额，雪卡毒风险一样要注意。
+      - 包船的渔获通常归船家，订船前问清楚。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（州法有规定的鱼种清单，没有 kahala）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: 夏威夷卫生局 Ciguatera Fish Poisoning（kahala、papio 图例）
+        url: https://health.hawaii.gov/docd/disease_listing/ciguatera/
+      - title: 夏威夷卫生局雪卡毒说明书（PDF，amberjack 等高风险鱼、预防方法）
+        url: https://health.hawaii.gov/docd/files/2013/05/dib_ciguatera.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/300897123/medium.jpg

@@ -16,21 +16,11 @@ lookalikes:
     species: pacific-bluefin-tuna
     note: 胸鳍很短、到不了第二背鳍；加州限额只有每日 2 条，认错可能超限。
   - name: 大眼金枪鱼（Bigeye Tuna）
-    scientific: Thunnus obesus
     note: 小个体胸鳍也较长，但尾鳍没有白边、眼睛更大、体更胖；加州按"其他金枪鱼"每日 10 条并计入 20 条总量。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
-      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/313027551
+    species: bigeye-tuna
   - name: 鲣鱼（Skipjack Tuna）
-    scientific: Katsuwonus pelamis
     note: 腹部有 3–5 条深色纵纹、个头小（常见 3–10 磅），胸鳍短；加州无限额。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
-      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/31259311
+    species: skipjack-tuna
 habitat: 外海表层洄游鱼，追随水温约 60–66°F（约 15–19°C）、清澈的"蓝水"和温度锋面（temperature break），通常离岸 20–100 英里以上；北太平洋洄游路线每年变化很大。
 distribution:
   ca: [ socal, central, bayarea, norcal ]

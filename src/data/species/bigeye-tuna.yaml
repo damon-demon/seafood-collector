@@ -1,0 +1,75 @@
+name_zh: 大眼金枪鱼
+name_en: Bigeye Tuna
+scientific: Thunnus obesus
+aliases: [ 大目鲔, 大眼鲔, ʻAhi po, ʻAhi（夏威夷泛称）, Bigeye, Mebachi（目鉢） ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 赤身深红、脂肪比黄鳍多，是刺身和 poke 的顶级原料；汞含量高（见安全），不宜常吃。
+activities: [ boat ]
+summary: 热带、亚热带外海的大型金枪鱼，可以长到 400 磅以上。白天常潜到几百米深的冷水层，夜里才上浮，所以游钓比黄鳍少见。夏威夷把大眼和黄鳍都叫 ahi，延绳钓船的渔获以大眼为主；游钓船偶尔在深放、夜钓或拖钓时钓到。
+identification: |
+  体型粗短、头大、眼睛特别大；胸鳍较长，中大型鱼的胸鳍末端可到第二背鳍起点附近。
+  第二背鳍和臀鳍是黄色，但不会像大黄鳍那样延长成镰刀状；后面的小离鳍（finlet）鲜黄色带黑边。
+  最可靠的是看肝脏：大眼的肝脏腹面有明显条纹，三叶大小差不多；黄鳍的肝脏光滑、右叶特别长。活体体侧一般没有黄鳍那样明显的金黄纵带。
+lookalikes:
+  - name: 黄鳍金枪鱼（Yellowfin Tuna）
+    species: yellowfin-tuna
+    note: 体侧有金黄纵带，大鱼的第二背鳍和臀鳍延长成镰刀状，肝脏没有条纹。夏威夷：州法把两种都算 ahi，规定相同。
+  - name: 长鳍金枪鱼（Albacore）
+    species: albacore
+    note: 胸鳍特别长，一直延伸到第二背鳍之后；尾鳍后缘有白边。
+  - name: 太平洋蓝鳍金枪鱼（Pacific Bluefin Tuna）
+    species: pacific-bluefin-tuna
+    note: 胸鳍很短，末端到不了第二背鳍；离鳍黄色但身体更粗壮。
+habitat: 热带、亚热带外海；白天多在两三百米以下的冷水层觅食，夜里上浮到表层；常聚在海山、人工浮台（FAD）和漂浮物附近。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: 休闲钓较少见：在 FAD、海山附近深放活饵或死饵、抽铁板；夜里用鱿鱼做饵手线深钓（夏威夷传统的 ika-shibi 夜钓也会钓到大眼）；白天拖钓偶尔会咬。
+  gear: 大鱼可达几百磅：50–130 磅线、重型竿和大渔轮；深放要有足够的线量。
+  best_time: 夏威夷：全年都有，游钓没有公认的旺季（未查到官方数据）；想碰运气可以选有深放或夜钓航次的船家。
+  tips: 上船后看肝脏确认是大眼还是黄鳍——夏威夷规定相同，但其他州或海域的限额、尺寸可能不同。
+eating:
+  taste: 赤身深红、油脂丰富、味道浓，腹肉有大量脂肪。
+  prep: |
+    钓上立刻敲晕、切鳃放血，泡冰浆（冰 + 海水）降温，否则肉会"烧"（burnt tuna）变酸变色。
+    冰透后分切成赤身、中腹、大腹，刺身最能吃出差别。
+  recipes: [ 大目鲔刺身, Ahi Poke, 鲔鱼腹肉寿司, 炙烤鲔鱼排 ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把大眼金枪鱼列为汞最高、应避免的一类（Choices to Avoid）：可能怀孕、孕期和哺乳期的女性及儿童不要吃。
+    - 金枪鱼保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），加热也破坏不了；钓上必须马上冰鲜。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放、没有休闲每日限额。夏威夷州法把大眼金枪鱼（Thunnus obesus）和黄鳍（T. albacares）都算作 ahi：不足 3 磅的不能卖、不能用矛打（HAR 13-95-17）。联邦 50 CFR 665 对远洋鱼没有休闲限额。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。从私人船到联邦水域钓鱼的 16 岁以上美国居民可能还要在 NOAA NSAR 登记（见州页执照说明）。
+    min_size: 钓竿钓无最小尺寸；用矛打的、要卖的 ahi 必须 3 磅以上。
+    bag_limit: 无每日限额。
+    methods: 钓竿拖钓、飘钓、深放、手线（ika-shibi、palu-ahi 等传统手线钓）、鱼枪都可以；禁止用枪械，只有已经用 gaff（鱼钩棒）钩住的金枪鱼和枪鱼例外。
+    other:
+      - 包船的渔获通常归船家，乘客按船家规定分一部分鱼肉，订船前问清楚。
+      - 大岛 Kaʻūpūlehu 海洋保护区 20 英寻以外可以钩钓 ahi，以内全面禁捕；Molokini Shoal MLCD 只准在外圈 B 区拖钓。
+      - 不能在 FAD（浮标集鱼器）上系船、登上或损坏 FAD。
+      - 夏威夷卫生局提醒：ahi、aku、mahimahi 保存不当会引起组胺（scombroid）中毒，钓上马上放血冰鲜。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（ʻAhi 3 磅）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-17 及 ʻahi 定义）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR Gear Restrictions（枪械例外）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: DAR 夏威夷大岛管理区（Kaʻūpūlehu 海洋保护区）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: 50 CFR 665.212（联邦非商业限额只针对 Deep 7，eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+      - title: 夏威夷卫生局 Scombroid Fish Poisoning
+        url: https://health.hawaii.gov/docd/disease_listing/scrombroid/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
+  credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/313027551

@@ -1,0 +1,64 @@
+name_zh: 颌圆鲹
+name_en: Mackerel Scad
+scientific: Decapterus macarellus, Decapterus macrosoma 等（圆鲹属 Decapterus）
+aliases: [ 圆鲹, ʻŌpelu, Opelu, ʻŌpelu mamaʻu（短鳍圆鲹 D. macrosoma）, Mackerel Scad ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 肉质细嫩、油脂适中、味道鲜；盐烤、炸都好吃，夏威夷人传统上盐腌后晒成鱼干。
+activities: [ boat ]
+summary: 热带海域成群的中层小鱼，身体细长像鲭鱼，一般 20–30 厘米。夏威夷叫 ʻōpelu，是传统的重要食用鱼，也是钓 ahi、ono、枪鱼的头号活饵；夏威夷传统上在固定的海底聚鱼点（koʻa）撒饵，再用提网（ʻōpelu net）捕。
+identification: |
+  身体细长、近似圆筒形；背部蓝绿到蓝灰色，腹部银白；鳃盖上缘有一个小黑点。
+  第二背鳍和臀鳍后面各有一个独立的小离鳍（finlet）——这是圆鲹属的特征。侧线后段有一排小棱鳞（scute），比大眼凹肩鲹（akule）的细小得多、不明显。
+lookalikes:
+  - name: 大眼凹肩鲹（Akule / Bigeye Scad）
+    species: bigeye-scad
+    note: 眼睛特别大、身体更高；背鳍和臀鳍后面没有独立小离鳍；侧线棱鳞大而明显。
+  - name: 太平洋鲭鱼（Pacific Chub Mackerel）
+    species: pacific-mackerel
+    note: 背部有黑色波浪纹，两个背鳍分得很开，背鳍和臀鳍后面各有一排 4–6 个小离鳍。
+habitat: 外海和岛屿周围的中层到表层，常在礁坡外约 40–200 米深处成大群，围着海底凸起和传统聚鱼点活动。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: 船上用小钩串钩（sabiki 类）配撒饵或诱鱼笼钓；传统做法是在聚鱼点长期撒饵"养"鱼群，再放下提网整群捞起。抓到的活鱼放进活饵舱，用来拖钓或放流钓大鱼。
+  gear: 轻型竿、小号串钩（6–10 号）、撒饵笼；做活饵要有带循环水的活饵舱。
+  best_time: 夏威夷：全年都有，各地鱼群时多时少；跟着当地钓友或船家去聚鱼点最省事。清晨、傍晚鱼群较活跃。
+  tips: 鳞容易掉、很娇气，做活饵要轻拿轻放，少用手摸。
+eating:
+  taste: 肉质细嫩、油脂适中、味鲜，类似竹荚鱼。
+  prep: |
+    刮鳞去内脏，整条盐烤或裹粉炸；冰鲜要及时。
+    夏威夷传统做法是剖开盐腌，晒成鱼干后再烤或炸。
+  recipes: [ 盐烤圆鲹, 炸圆鲹, 夏威夷 ʻŌpelu 鱼干, 南蛮渍 ]
+safety:
+  level: low
+  notes:
+    - 和鲭鱼、竹荚鱼等小型鱼一样，保存不当可能产生组胺（鲭鱼毒素中毒），钓上尽快冰镇。
+regulations:
+  hi:
+    status: open
+    status_note: 全州没有尺寸和每日限额，全年开放。州法的 ʻōpelu 指所有圆鲹属（Decapterus，"mackerel scad"）。大岛南 Kona 和 Miloliʻi 对 ʻōpelu 的捕法有专门规定（见下）。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。
+    min_size: 无最小尺寸
+    bag_limit: 无每日限额
+    methods: 钓竿、手线（串钩）和合法的网（提网 ʻōpelu net、手抛网等）都可以，捕 ʻōpelu 的网没有最小网目规定；各管理区、保护区另有网具限制。
+    other:
+      - 大岛南 Kona（Kīʻilae–Kēōkea 边界到 Kapuʻa–Kaulanamauna 边界之间的海域）：除了钩钓以外，不能用鱼肉或其他动物性饵料（chop-chop）来捕 ʻōpelu（HAR 13-95-18）；也就是用网捕时不能拿鱼肉、动物性饵料撒饵。
+      - Miloliʻi 社区维生渔区（CBSFA）的 ʻŌpelu 传统管理区（Nāpōhakuloloa 至 Kākiʻo Point）：每年 2–8 月只能用钩钓捕 ʻōpelu。
+      - Kona 海岸渔业管理区（Wawāloli、Papawai Bay、Kailua Bay、Red Hill 四区）禁止喂鱼，但为钓 ʻōpelu 撒饵除外。
+      - 大岛几个 MLCD 允许 ʻōpelu：Kealakekua 湾 B 区可用笼以外的合法方法捕 ʻōpelu；Lapakahi B 区可用提网（ʻōpelu net）；Old Kona Airport 可用提网加撒饵捕 ʻōpelu。其他 MLCD 内按各区规定，多数禁捕。
+    sources:
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，ʻōpelu 定义、§13-95-18）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR 夏威夷大岛管理区（South Kona、Miloliʻi CBSFA、Kona Coast FMA、各 MLCD）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: DAR Marine Fishes and Other Vertebrates
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/188915/medium.jpg
+  credit: (c) BJ Stacey, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/188915

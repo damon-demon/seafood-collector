@@ -13,13 +13,8 @@ identification: |
   分公母（夏威夷只能留公虾）：母虾最后一对步足末端是小钳子状，腹部下面的游泳足是双叉、较大（用来抱卵）；公虾最后一对步足和其他脚一样是尖的，游泳足只有一片叶状。
 lookalikes:
   - name: 扇虾（Slipper Lobster，ula pāpapa）
-    scientific: Scyllarides squammosus
     note: 夏威夷另一种常见"龙虾"：身体扁平，没有长触角，只有一对像铲子的扁平板。规定和刺龙虾不同：尾宽（第一、二腹节之间）至少 2¾ 英寸，5–8 月同样禁捕，可以留母虾但带卵的不能留，同样禁用矛。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/294603609/medium.jpg
-      credit: (c) max_forster, some rights reserved (CC BY-NC)
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/294603609
+    species: slipper-lobster
   - name: 加州龙虾（California Spiny Lobster）
     species: spiny-lobster
     note: 同属的近亲，只在加州南部和墨西哥；外形几乎一样，规定按加州。

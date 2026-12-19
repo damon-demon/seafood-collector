@@ -40,6 +40,10 @@ species:
     activities:
       - tidepool
     note: 礁石潮间带常见。东南阿拉斯加未列出的贝类不限量、不限尺寸，要有钓鱼执照；但阿拉斯加卫生部提醒：只有商业贝类定期检测，避免贝毒唯一的办法是不吃自己在阿拉斯加海滩采的贝类；以前采过没事不代表这次安全，有毒的贝类外观和味道都看不出来，也没有解药。剃刀蛤在整个 Sitka 湾（Special Use Area）禁止保留。
+  - id: pinto-abalone
+    activities:
+      - tidepool
+    note: 只有阿拉斯加居民可以按 personal use 采：每日 5 只、壳长 ≥3½ 英寸，只能徒手、用鲍鱼铁片或闭气潜水（禁止水肺）；非居民全年禁采。北方鲍多在最低潮线以下，只有大退潮时才可能在岩缝里见到，数量少，能不采就不采。
 best_time: Dolly Varden 春季；粉鲑 7 月到 8 月中；银鲑 8 月中到 9 月；赶海挑白天的大退潮。
 access: Halibut Point Road 从市区往北：Halibut Point Recreation Area 在市区以北约 4 英里，Starrigavan（营地和河口）在 Halibut Point Road 北端；Crescent Bay 在市中心东侧（Sheldon Jackson 一带），Indian River 出海口在市区东边。
 mpa:
@@ -73,5 +77,9 @@ sources:
     url: https://health.alaska.gov/en/education/shellfish-poisoning/
   - title: ADF&G Fishing in the Kodiak Area（熊出没时的钓鱼建议）
     url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+  - title: ADF&G 东南阿拉斯加 Personal Use 扇贝、蛤、鲍鱼渔业
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreasoutheastSCA.regs
+  - title: ADF&G Pinto Abalone 物种介绍
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=abalone.main
 verified: 2026-12-19
 tide_station: { id: "9451600", name: Sitka, distance_km: 6.2 }

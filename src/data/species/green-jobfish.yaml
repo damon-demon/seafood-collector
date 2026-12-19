@@ -1,0 +1,77 @@
+name_zh: 绿短鳍笛鲷
+name_en: Green Jobfish
+scientific: Aprion virescens
+aliases: [ 绿短鳍鲷, Uku, Green Jobfish, Gray Jobfish ]
+category: fish
+fish_group: reef
+edibility: 4
+edibility_note: 白肉、紧实、清甜，生吃（刺身、poke）熟吃都好；夏威夷的 uku 是很受欢迎的食用鱼。大鱼有雪卡毒风险（见安全）。
+activities: [ boat, dive ]
+summary: 印度洋–太平洋热带的大型笛鲷，身体修长、游得快，在珊瑚礁外缘、礁坡和较深的礁石底上方活动（从浅礁到约 180 米），常追逐中层小鱼。夏威夷叫 uku，底钓、慢拖活饵、拖钓和鱼枪都能抓到。
+identification: |
+  身体细长、略呈圆筒形，尾鳍深叉；全身灰绿到蓝灰色，腹部较淡，没有明显斑纹。
+  背鳍连续、中间没有缺刻；胸鳍短（约为头长的一半，"短鳍"由此得名）。
+  最好认的特征：眼睛前方到吻部有一道水平的浅沟，背鳍最后几根硬棘的基部有深色斑点。
+lookalikes:
+  - name: 夏威夷红笛鲷（ʻŌpakapaka）
+    species: opakapaka
+    note: 身体粉紫色，眼大，住在更深的水（约 100–250 米）。夏威夷：属于 Deep 7，有每人每日 5 条合计限额，uku 不算。
+  - name: 锈色细齿笛鲷（Lehi）
+    scientific: Aphareus rutilans
+    note: 红褐到紫红色，下颌突出、嘴大。夏威夷：属于 Deep 7，计入 5 条合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/109882869/medium.jpg
+      credit: (c) NOAA Photo Library, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/109882869
+habitat: 珊瑚礁外缘、礁坡、礁石和沙底交界处，从浅水到约 180 米深；常在礁石上方中层游动，吃小鱼、甲壳类和头足类。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: 船上底钓（死饵或活饵放到礁坡底部附近）、在礁坡上方慢拖活饵；也会咬拖钓拟饵和铁板。潜水时在礁坡外缘用鱼枪（注意当地对矛打的尺寸规定）。
+  gear: 中重型船竿、30–50 磅线；uku 牙齿锋利、会往礁石里钻，前导线用氟碳线并经常检查磨损。
+  best_time: 夏威夷：全年都有，不少钓友认为春夏在较浅的礁坡上更多（经验）。清晨和傍晚较活跃。
+  tips: 中鱼后先把鱼拉离礁石，否则容易磨断线；深处拉上来的鱼如要放回，用释放器送回深处。
+eating:
+  taste: 白肉清甜、紧实，脂肪少。
+  prep: 钓上放血冰镇；刮鳞去内脏后整条清蒸，或切片做刺身、poke；鱼排香煎、裹粉炸都好。
+  recipes: [ Uku 刺身, 清蒸笛鲷（葱姜豉油）, 香煎鱼排配柠檬黄油, 椒盐炸鱼块 ]
+safety:
+  level: caution
+  notes:
+    - 雪卡毒（ciguatera）：笛鲷、石斑、amberjack 等大型礁区掠食鱼可能累积雪卡毒，加热、冷冻、腌、晒都去不掉，外观、气味、味道也看不出。不要吃礁鱼的头、内脏、肝和鱼卵；越大的鱼风险越高。
+    - 雪卡毒症状包括口唇手脚发麻、冷热感觉颠倒、腹泻呕吐，可能持续数周以上；吃鱼后出现这些症状要就医。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放、没有每日限额。州法 HAR 13-95-15：用矛打的 uku 和要卖的 uku 必须至少 1 磅。uku 是联邦"夏威夷底层鱼管理物种"，有年度捕获上限（ACL 295,419 磅，商业和非商业渔获合计）：NOAA 统计 2026-01-01 至 10-27 已捕 33,899 磅（11.5%），状态开放。如果预计会达到上限，NOAA 会在联邦公报公告，从指定日期起到年底关闭联邦水域的 uku 捕捞。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。在联邦水域（离岸 3 海里外）坐非包船（自驾或朋友的船）钓 uku 等底层鱼管理物种，船主和每个参与者都要有 NOAA 的 MHI 非商业底层鱼许可证（或州商业执照），包船乘客不用。
+    min_size: 钓竿钓无最小尺寸；用矛打的、要卖的 uku 必须 1 磅以上。
+    bag_limit: 无每日限额（uku 不属于 Deep 7，不计入 Deep 7 每人每日 5 条）。
+    methods: 钓竿底钓、拖钓、手线、鱼枪都可以；用矛打不足 1 磅的 uku 违法。
+    other:
+      - uku 不属于 Deep 7，不需要 Deep 7 的 DAR 船只登记（BF 号）；但同一趟要钓 Deep 7 的话仍要按 Deep 7 规定登记和限额。
+      - 大岛 Kaʻūpūlehu 海洋保护区 20 英寻以外可以钩钓 uku，以内全面禁捕。
+      - 雪卡毒：夏威夷卫生局资料指出雪卡毒在笛鲷、amberjack、石斑等较大的掠食鱼体内累积；不要吃礁鱼的头、内脏、肝和鱼卵，加热冷冻都去不掉。
+      - 深水拉上来的鱼常有气压伤，要放回的尽量用释放器（descending device）送回深处。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（uku 1 磅）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，§13-95-15 uku）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: NOAA Fisheries Pacific Islands Annual Catch Limits（uku 2026 年 ACL 与已捕比例）
+        url: https://www.fisheries.noaa.gov/pacific-islands/commercial-fishing/pacific-islands-annual-catch-limits
+      - title: 50 CFR 665.203 MHI 非商业底层鱼许可证（eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.203
+      - title: 50 CFR 665.211 底层鱼 ACL 与关闭程序（eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.211
+      - title: DAR 夏威夷大岛管理区（Kaʻūpūlehu 海洋保护区）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: 夏威夷卫生局雪卡毒说明书（PDF）
+        url: https://health.hawaii.gov/docd/files/2013/05/dib_ciguatera.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/11971194/medium.jpg
+  credit: (c) Mark Rosenstein, some rights reserved (CC BY-NC), uploaded by Mark Rosenstein
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/11971194

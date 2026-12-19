@@ -23,6 +23,9 @@ species:
   - id: bonefish
     activities: [ shore ]
     note: 湾内沙底钓 ʻōʻio，≥14 英寸。
+  - id: striped-mullet
+    activities: [ shore ]
+    note: ʻamaʻama：12/1–3/31 禁捕，≥11 英寸（叉长）。Hilo 港、Wailoa 河、Wailuku 河鲻鱼、moi、ulua 合计每日 20 条（DAR 2016 年宣传单写 ʻamaʻama 每日 10 条，保守按 10 条）；Wailoa 河有串钩挂链状硅藻的传统钓法，河内禁带手抛网和矛，禁止钩挂。
 best_time: 全年；清晨黄昏和夜间较好。大雨后 Wailuku 河和 Wailoa 河的褐水会把整个湾染浑，期间不要下水、不要吃湾里抓的蟹。
 access: Mokuola 在 Banyan Dr 旁的 Liliʻuokalani 公园外，有步行桥相连，停车方便。Wailoa 河州立休闲区和 Waiākea 公共钓鱼区在市区东侧。
 mpa:

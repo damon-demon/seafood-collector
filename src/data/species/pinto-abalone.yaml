@@ -1,0 +1,119 @@
+name_zh: 北方鲍
+name_en: Pinto Abalone
+scientific: Haliotis kamtschatkana
+aliases: [ 堪察加鲍, 北方鲍鱼, Pinto Abalone, Northern Abalone ]
+category: snail
+edibility: 4
+edibility_note: 肉厚、脆嫩带甜，拍松后切片煎最好吃；个子小，出肉不多。
+activities: [ dive, tidepool ]
+summary: 北美太平洋沿岸分布最北的鲍鱼，从阿拉斯加东南一直往南到加州都有（有的资料说到墨西哥下加州），个子小（壳一般不超过 6 英寸）。很多地方的数量在上世纪八九十年代以后大幅下降，美国西岸大部分地方已经禁捕（见各州法规）。
+identification: |
+  椭圆形的壳，壳面高低不平、有波浪状隆起，壳外颜色有红、粉、黄褐色，常斑驳不均（pinto 就是"花斑"的意思）。
+  壳边有一排呼吸孔，开着的有 4–6 个；壳内面珍珠白、带淡绿或粉色光泽。壳长最长约 6 英寸。
+lookalikes:
+  - name: 红鲍鱼（Red Abalone）
+    species: red-abalone
+    note: 壳大得多（大的超过 10 英寸），壳缘常有砖红色，开着的孔 3–4 个、孔边明显突起；分布在俄勒冈和加州。
+  - name: 扁鲍（Flat Abalone）
+    scientific: Haliotis walallensis
+    note: 壳更扁平、更窄长，表面比较平滑；在俄勒冈到加州沿岸少见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/482287822/medium.jpeg
+      credit: (c) diverdad_92, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/482287822
+habitat: 有海流冲刷的岩礁海岸，多在最低潮线附近到水下三四十英尺，常见于海藻林和岩石底，躲在岩缝、石块底下，吃各种海藻（小藻到大型海带）。
+distribution:
+  ak: [ southern-southeast, northern-southeast ]
+  wa: [ strait-islands ]
+  ca: [ norcal, bayarea, central ]
+how_to:
+  methods: 只在允许采的地方：大退潮时在最低潮线附近翻找岩缝，或闭气潜水，用鲍鱼铁片（abalone iron）从岩石上一次撬下。很多地方禁止水肺、管供气潜水采鲍。
+  gear: 鲍鱼铁片（扁平、边缘钝的撬片）、量壳长的量规、手套；潜水要有冷水防寒衣。
+  best_time: 白天的大退潮（负潮）或海况平静、能见度好的日子。
+  tips: 鲍鱼受伤后血止不住，撬伤的会流血而死：撬之前先量（不够尺寸不要动），看准一次撬下，不要来回试。
+eating:
+  taste: 肉厚、脆嫩带甜。
+  prep: 去壳去内脏、刷掉黑色的边缘，用木槌把肉拍松，切薄片快煎；或切丁煮粥、焖。
+  recipes: [ 黄油煎鲍鱼片, 蚝油鲍鱼, 鲍鱼粥 ]
+safety:
+  level: low
+  notes:
+    - 很多地方全面禁捕（例如被列为州濒危物种的地方，非法采集可能是重罪），出发前一定先确认当地是否开放、谁可以采。
+    - 冷水潜水注意失温和浪涌，结伴下水；不要把手直接伸进看不见的岩缝。
+regulations:
+  ak:
+    status: restricted
+    status_note: 只有阿拉斯加居民可以按"自用捕捞（personal use）"规定采：全年开放、不用另办许可证，每人每日 5 只、壳长至少 3½ 英寸。非居民只能按运动捕捞（sport）规定，而运动捕捞的鲍鱼全年关闭——非居民不能采。北方鲍在阿拉斯加只分布在东南（Dixon Entrance 到 Icy Strait，渔民报告西到 Yakutat）。
+    license: 居民按 personal use 采贝类也要有效的运动钓鱼执照（60 岁以上持 ADF&G 永久身份卡的居民、18 岁以下居民免）。非居民禁采。
+    min_size: 壳长至少 3½ 英寸。
+    bag_limit: 居民每人每日 5 只，持有上限等于 1 份每日限额（5 只）。非居民 0（禁采）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 仅限阿拉斯加居民（personal use）全年开放，每日 5 只、≥3½ 英寸；非居民（sport）全年禁采。
+    methods: 只能用鲍鱼铁片（abalone iron）、潜水（禁止水肺 SCUBA 和管供气 hookah，只能闭气）或徒手。
+    other:
+      - 禁止买卖、交换（barter）按运动或自用规定采的贝类及其部分。
+      - ADF&G：阿拉斯加的北方鲍 1982–1995 年间大幅减少，海獭捕食让很多地方的鲍鱼继续消失；IUCN 列为濒危，美国 ESA 列为关注物种（Species of Concern）。数量少、分布零散，能不采就不采。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（personal use 与 sport，鲍鱼限额和渔具）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 东南阿拉斯加 Personal Use 扇贝、蛤、鲍鱼渔业
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreasoutheastSCA.regs
+      - title: ADF&G Pinto Abalone 物种介绍（分布、现状）
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=abalone.main
+    verified: 2026-12-19
+  wa:
+    status: closed
+    status_note: 华盛顿全州禁止采集北方鲍（pinto abalone）。它是州濒危物种，采集可能被判重罪（felony）；休闲渔业从 1994 年起关闭，华盛顿从未开放过商业捕捞。关闭后数量仍在下降：1992–2017 年监测到的种群减少了 97%。
+    license: 不适用（禁采）。
+    bag_limit: 0（禁采）。
+    seasons:
+      - open: []
+        note: 全年、所有海域关闭。
+    methods: 禁止以任何方式采集。看到了只能观赏，不要触摸或翻动。
+    other:
+      - 北方鲍是华盛顿唯一的鲍鱼，历史上 San Juan 群岛一带最多；WDFW 和华盛顿大学从 2002 年起人工繁育放流帮助恢复。
+      - 联邦 NOAA 从 2004 年起把北方鲍列为关注物种（Species of Concern）。
+    sources:
+      - title: WDFW 2026–27 华盛顿钓鱼规定手册（第 132 页 "Abalone Cannot Be Legally Harvested"）
+        url: https://www.eregulations.com/assets/docs/guides/26WAFW_LR2.pdf
+      - title: eRegulations：华盛顿贝类和海藻物种规定（Abalone：All Areas Closed）
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WDFW Pinto abalone（Haliotis kamtschatkana）
+        url: https://wdfw.wa.gov/species-habitats/species/haliotis-kamtschatkana
+    verified: 2026-12-19
+  ca:
+    status: closed
+    status_note: 全加州海域禁止采集和持有任何鲍鱼（14 CCR §29.15(a)），北方鲍（pinto）也包括在内；这条全面禁令至少到 2036-04-01（届时如无新规定才失效）。
+    license: 禁捕期间，任何执照或报告卡都不能合法采集或持有鲍鱼。
+    bag_limit: 0（禁采）。
+    seasons:
+      - open: []
+        note: 全年关闭，至少到 2036-04-01。
+    methods: 禁止以任何方式采集。
+    other:
+      - 北方鲍在加州分布在北部和中部沿岸，往南到 Point Conception 一带，数量远比红鲍少；在海里看到了只能观赏。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，§29.15 Abalone）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 鲍鱼（Abalone）
+        url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Abalone
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.15）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: ADF&G Pinto Abalone 物种介绍（分布到 Point Conception）
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=abalone.main
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/588347806/medium.jpg
+  credit: (c) Paul Norwood, some rights reserved (CC BY-NC), uploaded by Paul Norwood
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/588347806

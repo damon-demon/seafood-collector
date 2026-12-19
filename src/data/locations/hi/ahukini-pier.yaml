@@ -20,6 +20,9 @@ species:
   - id: samoan-crab
     activities: [ shore ]
     note: 码头准用蟹网；萨摩亚蟹背甲宽 ≥6 英寸、只留公蟹、禁用矛。
+  - id: striped-mullet
+    activities: [ shore ]
+    note: ʻamaʻama：12/1–3/31 禁捕，≥11 英寸（叉长）；Hanamāʻulu 湾每人每日 5 条；码头 50 码内禁用手抛网和矛，码头上禁止钩挂。
 best_time: 全年；白天开放时间内，清晨和傍晚较好。冬季东北风浪大时码头上浪花大。
 access: 从 Līhuʻe 机场旁的 Ahukini Rd 往东到尽头。州立公园设施，免费；开放时间夏季（4/1 起）7:00–19:45、冬季（劳动节次日起）7:00–18:45，夜里关闭。
 mpa:

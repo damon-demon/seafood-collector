@@ -19,13 +19,8 @@ lookalikes:
     species: yellowfin-tuna
     note: 体侧有金黄色纵带，第二背鳍和臀鳍（大鱼）很长、呈黄色，胸鳍较长；限额 10 条且计入 20 条总量。
   - name: 大眼金枪鱼（Bigeye Tuna）
-    scientific: Thunnus obesus
     note: 眼睛大、体型较胖，胸鳍中等长；限额与黄鳍相同（10 条，计入 20 条总量）。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
-      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/313027551
+    species: bigeye-tuna
 habitat: 外海表层洄游鱼，在南加主要出现在离岸数英里到 100 多英里的外海、海底隆起（bank）和群岛附近，追随 sardine、anchovy、鱿鱼和秋刀鱼群；水温和饵鱼决定位置，每年差别很大；暖水年份偶尔北到中加外海。
 distribution:
   ca: [ bayarea, central, socal ]

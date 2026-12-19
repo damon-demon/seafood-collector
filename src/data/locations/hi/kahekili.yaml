@@ -33,6 +33,9 @@ species:
   - id: hawaiian-spiny-lobster
     activities: [ dive ]
     note: 5–8 月禁捕；禁用矛，只能徒手。
+  - id: slipper-lobster
+    activities: [ dive ]
+    note: 5–8 月禁捕；禁用矛，只能徒手。草食鱼保护区不管甲壳类，按全州规定。
 best_time: 早上风小、水清，下午常起风；冬季西北涌浪偶尔影响。
 access: Kahekili Beach Park 在 Kāʻanapali 北段（Honokōwai 以南），有停车场；从沙滩下水，礁区就在岸边不远。
 mpa:

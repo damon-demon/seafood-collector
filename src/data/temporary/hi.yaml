@@ -3,7 +3,7 @@ state: hi
 rules:
   - id: waikiki-diamond-head-fma-closed-2027
     title: Waikīkī–Diamond Head 海岸渔业管理区 2027 年全年禁捕（奇数年关闭）
-    species: [ giant-trevally, parrotfish, goatfish, convict-tang, day-octopus, hawaiian-spiny-lobster, aama-crab, opihi, hawaiian-sea-urchin, hawaiian-limu, bonefish, bigeye-scad, pacific-threadfin ]
+    species: [ giant-trevally, parrotfish, goatfish, convict-tang, day-octopus, hawaiian-spiny-lobster, slipper-lobster, aama-crab, opihi, hawaiian-sea-urchin, hawaiian-limu, bonefish, bigeye-scad, pacific-threadfin ]
     effect: closed
     from: 2027-01-01
     to: 2027-12-31

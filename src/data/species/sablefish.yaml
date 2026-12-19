@@ -1,0 +1,203 @@
+name_zh: 银鳕（裸盖鱼）
+name_en: Sablefish (Black Cod)
+scientific: Anoplopoma fimbria
+aliases: [ 裸盖鱼, 黑鳕, 银鳕鱼, Black Cod, Sablefish, Butterfish（市场名）, Gindara（銀鱈） ]
+category: fish
+fish_group: groundfish
+edibility: 5
+edibility_note: 油脂极丰富、肉雪白细嫩、入口像奶油，味噌腌烤（西京烧）、烟熏、照烧都是一流。
+activities: [ boat ]
+summary: 北太平洋深海的底层鱼，成鱼多在约 150–1,500 米深的大陆坡上，油脂极丰富，是日本料理"银鳕西京烧"的原料。休闲钓要跑到外海深水，用电动渔轮把鱼从几百米深处拉上来；阿拉斯加、俄勒冈等地有专门的深水航次，也常是钓大比目鱼时的兼捕。
+identification: |
+  身体细长、略侧扁；背部和体侧灰黑到墨绿色，腹部浅灰；头尖、下颌没有须。
+  两个背鳍分得很开（中间有一大段空隙），尾鳍浅叉；鳞细小、皮肤光滑。
+  最大可达约 114 厘米、25 公斤。
+lookalikes:
+  - name: 太平洋鳕（Pacific Cod）
+    species: pacific-cod
+    note: 下颌有一根须，背上有三个背鳍、腹面两个臀鳍，体侧有斑点，体色偏棕。
+  - name: Skilfish（同科的大型深海鱼）
+    scientific: Erilepis zonifer
+    note: 两个背鳍靠得很近，身体更粗壮，能长得非常大；幼鱼有白色斑块。很少钓到。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/315750754/medium.jpg
+      credit: (c) assbee, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/315750754
+habitat: 大陆架外缘到大陆坡的泥底、软底，成鱼一般在约 150–1,500 米（82–820 英寻）深处；幼鱼头两年左右在近岸浅水和海湾里生活，偶尔在港湾里钓到小的。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+  wa: [ outer-coast, strait-islands ]
+  or: [ north-coast, central-coast, south-coast ]
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 船上深水垂钓：用很重的铅（常要 1–3 磅以上）配串钩，挂鱿鱼、鲱鱼条或带发光管的软饵，放到几百英尺甚至上千英尺深的海底，用电动渔轮收线。钓大比目鱼、深水石斑时也会顺带钓到。
+  gear: 电动渔轮或大容量渔轮配细的编织线（PE），重型竿、大铅坠；专门航次的船家一般提供装备。
+  best_time: |
+    夏季风平浪静的日子：深水钓场离岸远（几十英里），天气差就不出船。
+    俄勒冈：Newport 有船家做 black cod 专门航次，大约 5–9 月（船家介绍）。
+    阿拉斯加：东南 Sitka 有船家用电动渔轮做 black cod 航次（船家介绍）。
+  tips: 深水航次时间长（常 10–12 小时）、离岸远，晕船的人提前吃药。钓上马上放血冰镇，油多的鱼更容易变质。
+eating:
+  taste: 雪白、极油润、入口即化，带淡淡甜味。
+  prep: 皮下脂肪厚，适合味噌腌一两天再烤（西京烧）、冷烟熏或照烧；肉嫩易碎，煎烤时少翻动。
+  recipes: [ 银鳕西京烧（味噌腌烤）, 烟熏黑鳕, 照烧银鳕, 清蒸银鳕（豉油葱丝） ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把银鳕（sablefish）列为"Good Choices"（中等汞）：可能怀孕、孕期和哺乳期的女性每周最多吃 1 份（4 盎司），儿童按年龄减量。
+    - 市场上标"银鳕鱼"的不一定是本种，常见的是南极犬牙鱼（Patagonian toothfish，也叫智利海鲈），也有用油鱼（escolar、oilfish）冒充的；油鱼含大量人体不能消化的蜡酯，吃多了会出现油状腹泻。自己钓的不存在这个问题。
+regulations:
+  ak:
+    status: open
+    status_note: 全年开放、不限大小。东南区（Southeast）对银鳕（black cod）有单独限额，而且分居民和非居民；中南区（Cook Inlet、North Gulf Coast/Seward、威廉王子湾）和 Kodiak 没有单列银鳕，按"其他鱼类（other finfish）"不限数量、不限大小。截至 2026-12-19 没有查到涉及银鳕的 2026 年紧急令（EO）。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    min_size: 无最小尺寸
+    bag_limit: 东南区：阿拉斯加居民每日 6 条、持有 6 条；非居民每日 4 条、持有 4 条，每年最多 8 条（要填渔获记录）；在东南区离岸 3–200 海里的联邦水域（EEZ）所有人都按非居民限额并要填渔获记录。Cook Inlet、Seward、威廉王子湾、Kodiak：不限数量。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南区全年开放：居民每日 6 条、持有 6 条；非居民每日 4 条、持有 4 条、全年 8 条并要登记渔获记录；EEZ 内所有人按非居民规定。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，属"其他鱼类"，不限数量、不限大小（5 AAC 55.022、58.022、64.022）。
+    methods: 钓竿钓（hook and line）。银鳕生活在几百米以下的深水，一般要专门的深水航次（常用电动渔轮），或钓大比目鱼时兼捕。
+    other:
+      - 渔获记录（harvest record）：非居民在东南区留银鳕要登记渔获记录，在东南 EEZ 内居民也要登记；填写方法见 ADF&G 手册第 4 页。
+      - 只能持有正在钓的水域允许的限额：例如居民不能先在州水域按居民限额钓满，再进 EEZ 继续钓。
+      - 钓深水时常会顺带钓到石斑，按石斑规定处理；东南区和中南区的船上必须带可用的深水放流器，不留的石斑要送回原深度或 100 英尺。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（Sablefish、EEZ 规定）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 Southcentral 法规手册（Other finfish：No limit）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水（Other finfish：No limit）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+      - title: 5 AAC 58.022 Cook Inlet、North Gulf Coast 海水限额（州法典，未列鱼种不限）
+        url: https://www.akleg.gov/basis/aac.asp#5.58.022
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典，未列鱼种不限）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: 5 AAC 64.022 Kodiak 区限额（州法典，未列鱼种不限）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: ADF&G Sablefish 物种介绍
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=sablefish.main
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 华盛顿把银鳕（sablefish）算作底栖鱼（bottomfish），没有单独的尺寸和每日限额，计入 bottomfish 每日总量。外海岸 1–3 区和 4 区西部跟底栖鱼一起每年 3 月第二个周六到 10 月第三个周六开放；4 区东部和 5 区全年开放。以上是 2026–27 年手册（2026-07-01 至 2027-06-30）。截至 2026-12-19 外海岸关闭，4 区东部、5 区开放。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 1–4 区：底栖鱼每日合计 9 条（银鳕计入，没有单独子限额）；5 区：底栖鱼每日合计 15 条。持有上限一般为 2 份每日限额，但在 1–6 区的船上只能有 1 份。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        open:
+          - from: 03-13
+            to: 10-16
+        note: 外海底栖鱼季：3 月第二个周六至 10 月第三个周六（2026 年为 3/14–10/17，下一季 2027-03-13 开始；2027 年结束日按规则为 10/16，以 2027-28 手册为准）。3 区和 4 区西部 6/1–7/31 禁止在 20 英寻线以外钓底栖鱼，但比目鱼开放日可以留银鳕和太平洋鳕。
+      - zones:
+          - ma4
+        area: 4 区 Tatoosh–Bonilla 线以东
+        waters:
+          - ma4-east
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，底栖鱼每日 9 条；Bottomfish Closure 线以外只能在比目鱼开放日留 lingcod、银鳕和太平洋鳕。
+      - zones:
+          - ma5
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，底栖鱼每日 15 条；Bottomfish Closure 线以外只能在比目鱼开放日留银鳕和太平洋鳕。
+    methods: 底栖鱼只能用钓竿钓（hook and line）、鱼枪或弓箭；钓竿钓一般 1 根线、最多 2 个钩；5–13 区必须用无倒刺钩。船上钓底栖鱼必须备好降压器（descending device）。
+    other:
+      - 1 区：All-Depth 比目鱼开放期间船上有比目鱼时，大部分底栖鱼不能带上岸，但银鳕、太平洋鳕和比目鱼类等例外。
+      - 银鳕住在外海深水（几百米以下），华盛顿一般是钓比目鱼时兼捕；6、7 区很少见，如钓到按该区底栖鱼规定（6 区 Dungeness Spit 最东端以西在 Bottomfish Closure 线以外、以东在 120 英尺以深都禁止钓底栖鱼，没有银鳕例外）。
+      - 不能带上岸不符合本州登岸地规定的俄勒冈底栖鱼。
+    sources:
+      - title: eRegulations：Marine Area 1（2026–27）
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2（2026–27）
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3（2026–27）
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
+      - title: eRegulations：Marine Area 4（2026–27）
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5（2026–27）
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：华盛顿钓鱼名词定义（bottomfish 包括 sablefish）
+        url: https://www.eregulations.com/washington/fishing/definitions
+      - title: eRegulations：华盛顿海水通用规定（持有上限、钓具）
+        url: https://www.eregulations.com/washington/fishing/marine-area-rules-definitions
+    verified: 2026-12-19
+  or:
+    status: open
+    status_note: 全年开放、所有水深都可以钓。银鳕（black cod）每人每日 10 条，不计入普通海洋鱼类（general marine species）的每日总量。2027 年手册仍是每日 10 条；ODFW 委员会 2026-12-11 通过的 2027 年底栖鱼规定，除 5 月可留 1 条黄眼石斑外与 2026 年相同；季中可能因配额调整，出发前查 ODFW 或打 (541) 867-4741。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    min_size: 无最小尺寸
+    bag_limit: 每人每日 10 条（单独计算，不占普通海洋鱼类的每日限额）。
+    methods: 可用钓竿（angling）、徒手、弓箭、鱼枪、gaff 钩、snag hook 和鲱鱼串钩（herring jig）。船上钓底栖鱼必须带降压器（descending device），30 英寻线以外放生石斑必须用。
+    other:
+      - 全水深比目鱼（all-depth halibut）开放日、船上有太平洋大比目鱼时，Humbug Mountain 以北对底栖鱼的留取可能有限制，但银鳕、其他比目鱼类和太平洋鳕一直可以留。
+      - 外海长前导线（offshore long-leader）航次在 40 英寻线以外，同一趟除了指定的中层石斑以外不能留其他底栖鱼，银鳕、太平洋鳕和比目鱼类例外。
+      - Stonewall Bank 黄眼石斑保护区（Newport 外约 15 英里）禁止留银鳕、大比目鱼、lingcod、比目鱼类和普通海洋鱼类。
+      - 银鳕住在外海深水，Newport 有船家做离岸 30–40 英里、水深 700 英尺以上的 black cod 专门航次。
+    sources:
+      - title: ODFW Sport bottomfish seasons（2025-12-31 更新，银鳕每日 10 条）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 银鳕 10 条、Stonewall Bank）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW Pacific halibut sport regulations（与底栖鱼同船规定）
+        url: https://myodfw.com/pacific-halibut-sport-regulations
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+    verified: 2026-12-19
+  ca:
+    status: open
+    status_note: 2026 年现行规定（CDFW 2026 手册，2026-07-17 更新）：银鳕属于"其他 groundfish"（§28.49），全年、全水深开放，不受石斑类（RCG）的季节和水深限制；只有 Groundfish Exclusion Areas 内全年禁捕。2027 年：联邦 2027–28 groundfish 规则已公布，CDFW 尚未公布 2027 年州规定，出海前以 CDFW 总表为准。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。出船时船家一般可代售一日执照；进入墨西哥水域须另遵守墨西哥法规。
+    min_size: 无最小尺寸
+    bag_limit: 每日 10 条，计入普通鱼类每日 20 条总量（§28.49 的 20 条总量、同一种不超过 10 条）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 全年、全水深开放（Groundfish Exclusion Areas 除外）；CDFW 可以在年内或季中调整银鳕的规定（§27.20(e)）。
+    methods: 钓竿钓时每人限 1 根线、最多 2 个钩（双钩、三本钩算 1 个钩）。从船上钓 groundfish 必须随身带可立即使用的 descending device（放流减压器，§27.20(b)(2)）。
+    other:
+      - 银鳕是联邦 groundfish，CDFW 可以按 §27.20(e) 在年内调整规定，出发前查 CDFW 海洋钓鱼临时变更页。
+      - 南加 Groundfish Exclusion Areas（§27.50）内全年禁止捕捞和持有；海洋保护区（MPA）内按各 MPA 规定。
+      - 银鳕住在外海深水（几百米以下），要到深水区底钓才钓得到。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.49、27.20、27.50、27.60）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 休闲 Groundfish 法规总表
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262）
+        url: https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/10368966/medium.jpg
+  credit: (c) NOAA Photo Library, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/10368966

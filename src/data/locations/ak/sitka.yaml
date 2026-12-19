@@ -55,6 +55,14 @@ species:
     activities:
       - boat
     note: 仅限阿拉斯加居民（personal use），非居民禁捕。要免费 2026/2027 Southeast Regional Personal Use King Crab Permit，7/1–3/31，每日 3 只公蟹，每船 4 笼或 10 个蟹圈；Peril Strait（13-C 区 Pogibshi Point 以北一带）关闭。
+  - id: sablefish
+    activities:
+      - boat
+    note: black cod，住在几百米以下的深水，Cascade Creek Lodge 用电动渔轮做专门航次。东南区居民每日 6 条、持有 6 条；非居民每日 4 条、持有 4 条、年限 8 条（要登记渔获记录）；在 EEZ 内所有人按非居民限额。
+  - id: dusky-rockfish
+    activities:
+      - boat
+    note: 东南中层石斑之一，和黑石斑合计：Sitka 中层石斑特别区居民每日 3 条、持有 6 条，非居民每日 2 条、持有 4 条（2026 年 EO 到 12/31），EEZ 内所有人按 2 条/4 条。比黑石斑更常在深一点的礁石区，船上必须带深水放流器。
 best_time: King 5–6 月（6 月初高峰）；银鲑 8 月底到 9 月初；大比目鱼夏季，8 月底高峰、9 月仍好；石斑 5–8 月；非居民 lingcod 5/16–6/30 和 9 月起。
 access: 船家在市区港口出发，邮轮客由船长到 Sitka Sound Cruise Terminal 接送（Big Blue Charters）；Cascade Creek Lodge 在 Sitka Channel 边。
 mpa:
@@ -125,6 +133,11 @@ operators:
           - coho-salmon
           - pacific-halibut
         note: 住旅馆（10 间房、3 条船）加每日出海。
+      - type: specialty
+        name: Black Cod Fishing
+        targets:
+          - sablefish
+        note: 官网说用电动渔轮把 black cod 从深水拉上来，游钓也能钓到；航次时长、价格和季节官网没写，订船时问清楚。非居民每日 4 条、年限 8 条（要登记渔获记录）。
     note: Kraft 家族经营，官网已贴 2026 年季末回顾，并挂出 2027 年 5 月特价。
 sources:
   - title: ADF&G Sitka Area – Salmon Marine Fisheries
@@ -165,5 +178,7 @@ sources:
     url: https://www.fishsitka.com/day-fishing-charters
   - title: Cascade Creek Lodge – Fishing Charters
     url: https://www.fishsitka.com/fishing-charters
+  - title: Cascade Creek Lodge – Black Cod Fishing（电动渔轮钓 black cod）
+    url: https://www.fishsitka.com/blackcod-fishing
 verified: 2026-12-19
 tide_station: { id: "9451600", name: Sitka, distance_km: 0 }

@@ -20,6 +20,21 @@ species:
   - id: opakapaka
     activities: [ boat ]
     note: Kona 外海深水礁坡有 Deep 7；自驾船要先在 DAR 登记船只（BF 号），Deep 7 合计每人每日 5 条；Kaʻūpūlehu 保护区 20 英寻以内禁捕。
+  - id: blue-marlin
+    activities: [ boat ]
+    note: Kona 是世界有名的蓝枪鱼钓场，几家包船都以蓝枪鱼为主（船家说夏季大鱼多，经验）；州法无限额，很多船家标记放流。按联邦规定枪鱼只能在夏威夷境内卖。
+  - id: skipjack-tuna
+    activities: [ boat ]
+    note: aku，拖钓常顺带钓到，也常当活饵钓枪鱼；州法无限额。
+  - id: bigeye-tuna
+    activities: [ boat ]
+    note: Bite Me 列为目标鱼之一，游钓比黄鳍少见；和黄鳍都算 ahi（不足 3 磅不能卖、不能用矛打）。
+  - id: green-jobfish
+    activities: [ boat ]
+    note: uku，外海礁坡底钓或慢拖活饵；用矛打的、要卖的须 ≥1 磅。Kaʻūpūlehu 保护区 20 英寻以外才能钓；自驾船在联邦水域钓要 NOAA 非商业底层鱼许可证。
+  - id: mackerel-scad
+    activities: [ boat ]
+    note: ʻōpelu，Kona 海岸是传统 ʻōpelu 渔场（往南到 Miloliʻi），常用串钩撒饵钓来当活饵。Kona 海岸几个 FMA 区禁止喂鱼，但为钓 ʻōpelu 撒饵除外；南 Kona 不能用鱼肉等动物性饵料撒饵网捕。
 best_time: 全年都能出海；很多船家认为夏季（约 5–9 月）是大蓝枪鱼旺季，条纹四鳍旗鱼和短吻四鳍旗鱼 12–3 月较好（经验）。上午风最小。
 access: 港口在 Kailua-Kona 以北、Kona 机场以南，从 Queen Kaʻahumanu Hwy 转 Kealakehe Pkwy 进入（DOBOR 地址 74-380 Kealakehe Pkwy，办公室 (808) 327-3685）。燃油码头在 74-381 Kealakehe Pkwy，很多包船在燃油码头或指定泊位接客。
 mpa:
@@ -44,20 +59,20 @@ operators:
         name: 1/2 Day Shared Charter
         depart: "06:30 / 10:30 / 14:30"
         duration: 4 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna, bigeye-tuna ]
         note: 拼船，最少 3 人成行。
       - type: half-day
         name: Private 4 Hour
         duration: 4 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna, bigeye-tuna ]
       - type: three-quarter
         name: Private 6 Hour
         duration: 6 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna, bigeye-tuna ]
       - type: full-day
         name: Private 8 Hour
         duration: 8 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna, bigeye-tuna ]
     note: 不写价格。目标鱼还有蓝、黑、条纹枪鱼，短吻四鳍旗鱼，大眼金枪鱼，aku，纺锤鰤（rainbow runner）。FareHarbor 可订。
   - name: Camelot Sportfishing
     url: https://www.camelotsportfishing.com/
@@ -67,7 +82,7 @@ operators:
     trips:
       - type: specialty
         name: Private Custom Charter
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin ]
         season: 条纹四鳍旗鱼、短吻四鳍旗鱼 12–3 月较好（船家）
         note: 34 英尺包船，只做私人包船，时长按需安排；电话预订，没有网上预订。
     note: 不写价格。船家网站有 2026 年 12 月 15 日的 Kona 钓况。目标鱼还有蓝、条纹枪鱼和短吻四鳍旗鱼。
@@ -79,11 +94,11 @@ operators:
     trips:
       - type: full-day
         name: Full Day Private Charter
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin ]
         note: 57 英尺 Spencer，主打大蓝枪鱼；最多 6 人，10 岁以上。
       - type: three-quarter
         name: 3/4 Day Private Charter
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin ]
     note: 不写价格。以蓝枪鱼为主，也钓条纹枪鱼、短吻四鳍旗鱼、ahi、ono、mahimahi；官网有 2026 年钓赛日程。
 sources:
   - title: DOBOR Honokōhau Small Boat Harbor

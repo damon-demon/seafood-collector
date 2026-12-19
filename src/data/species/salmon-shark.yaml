@@ -1,0 +1,101 @@
+name_zh: 鲑鲨
+name_en: Salmon Shark
+scientific: Lamna ditropis
+aliases: [ 太平洋鼠鲨, Salmon Shark ]
+category: fish
+fish_group: shark-ray
+edibility: 2
+edibility_note: 肉色淡红、紧实，口感像灰鲭鲨；但要立即放血处理，否则有氨味，汞含量也高。多数人钓了是为了搏斗和拍照，放流居多。
+activities: [ boat ]
+summary: 北太平洋冷水里的大型鲨鱼，外形像缩小版大白鲨，能让体温保持在海水温度以上（"温血"鲨），跟着鲑鱼和鲱鱼群活动。一般 6.5–8 英尺长，最大可超过 660 磅。阿拉斯加威廉王子湾、Seward 一带夏季数量多，有小规模的游钓。
+identification: |
+  身体粗壮如纺锤，吻短、圆锥形；背部深灰到近黑色，腹部白色，成鱼腹部常有深色斑块。
+  尾鳍近乎新月形（上下叶差不多大）；尾柄两侧各有一条明显的主龙脊（keel），下方还有一条较短的次龙脊（双龙脊）。
+  牙齿尖锐、刀刃状，两侧带小尖。
+lookalikes:
+  - name: 大白鲨（White Shark）
+    scientific: Carcharodon carcharias
+    note: 体型大得多，牙齿宽三角形带锯齿，尾柄只有一条龙脊，腹部纯白没有斑块。多地禁止捕捞或留取，钓到必须立即放流。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/145303/medium.jpg
+      credit: (c) Ken Bondy, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/145303
+  - name: 灰鲭鲨（Shortfin Mako）
+    scientific: Isurus oxyrinchus
+    note: 体型修长、吻更尖长，背部深蓝、腹部纯白无斑，尾柄只有一条龙脊；多在较暖的水域。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70551905/medium.jpg
+      credit: (c) Obra Shalom Campo Grande, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/70551905
+  - name: 太平洋睡鲨（Pacific Sleeper Shark）
+    scientific: Somniosus pacificus
+    note: 行动缓慢、灰褐色，两个背鳍小而靠后、没有臀鳍，尾鳍上叶明显比下叶长；多在深水。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/96984196/medium.jpeg
+      credit: (c) Katie S, some rights reserved (CC BY-NC), uploaded by Katie S
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/96984196
+habitat: 北太平洋亚北极到温带的冷水外海和沿岸，从表层到几百米深都有；夏季聚到鲑鱼洄游的海湾、峡湾口附近（如阿拉斯加威廉王子湾），秋冬一部分往南迁移。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: 船上漂流撒碎鱼饵（chum，鲑鱼、鲱鱼碎）把鲨鱼引来，用整条鲱鱼或鲑鱼头做饵；也有在鲑鱼群附近拖钓大拟饵的。只有少数专门船家做这种航次。
+  gear: 重型竿和大渔轮、80–130 磅以上主线、钢丝前导线、大圆钩；船家介绍搏斗常要 1–4 小时。
+  best_time: 阿拉斯加：Seward 船家说鲑鲨每年春季到 North Gulf Coast，整个夏季跟着鲱鱼和鲑鱼洄游（船家介绍）。
+  tips: 鲨鱼上船极危险，多数船家在船边放流或由船员处理；决定放流就不要把鱼拉上船，尽量快速剪线或去钩。
+eating:
+  taste: 肉色淡红、紧实，味道像剑鱼或灰鲭鲨。
+  prep: 钓上立即放血、去内脏，尽快去皮、切块冰镇（鲨鱼体内有尿素，处理不及时会有氨味）；切排烤或裹粉炸。
+  recipes: [ 烤鲨鱼排, 炸鲨鱼块, 鲨鱼排配柠檬黄油 ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把鲨鱼列为汞最高、应避免的一类（Choices to Avoid）：可能怀孕、孕期和哺乳期的女性及儿童不要吃。
+    - 活鲨牙齿锋利、力大，靠船时手不要靠近嘴边，也小心被拖拽的钓线和甩动的尾巴。
+regulations:
+  ak:
+    status: open
+    status_note: 全年开放、不限大小。东南、中南（Cook Inlet、Seward、威廉王子湾）和 Kodiak 对鲨鱼（白斑角鲨 spiny dogfish 除外）规定相同：每日 1 条、持有 1 条、每年最多 2 条，并要填渔获记录（harvest record）。ADF&G 说 North Gulf Coast（Seward 一带）有"小规模、正在发展"的鲑鲨游钓。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    min_size: 无最小尺寸
+    bag_limit: 鲨鱼（spiny dogfish 除外）每日 1 条、持有 1 条，每年 2 条，要登记渔获记录。spiny dogfish 另计（每日 5 条）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放；鲨鱼（白斑角鲨除外）每日 1 条、持有 1 条、年限 2 条，要登记渔获记录。
+    methods: 钓竿钓（hook and line）。
+    other:
+      - 渔获记录：留下鲨鱼就要按 ADF&G 手册第 4 页的说明登记；东南区居民在州水域也要登记鲨鱼。
+      - 年限 2 条是所有鲨鱼（spiny dogfish 除外）合计，不是只算鲑鲨。
+      - 决定放流的鲨鱼尽量留在水里解钩或剪线，不要拉上船。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（Sharks）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 Southcentral 法规手册（Cook Inlet、North Gulf Coast、威廉王子湾 Sharks）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水（Sharks）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+      - title: ADF&G Salmon Shark 物种介绍
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=salmonshark.main
+      - title: ADF&G North Gulf Coast 与威廉王子湾海水钓鱼概况（鲑鲨游钓）
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralNorthGulfCoast.fishingInfo
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/243817630/medium.jpg
+  credit: (c) Dr Cherisse Du Preez, some rights reserved (CC BY-NC), uploaded by Dr Cherisse Du Preez
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/243817630

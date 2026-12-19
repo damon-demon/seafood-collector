@@ -1,0 +1,121 @@
+name_zh: 暗色石斑
+name_en: Dusky Rockfish
+scientific: Sebastes variabilis
+aliases: [ 暗色平鲉, Dusky Rockfish, Dusky, Light Dusky Rockfish（旧称） ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 白肉细嫩、片状，和黑石斑差不多，清蒸、炸都好。
+activities: [ boat ]
+summary: 主要分布在阿拉斯加湾到阿留申群岛一带的中层石斑（pelagic rockfish），常和黑石斑混群，在 Kodiak、Seward、Homer 一带的包船上很常见，平均三四磅。体色偏棕、带粉橙色调，比黑石斑更常在深一点的水里。
+identification: |
+  体色棕褐到橄榄棕，腹部偏白，身体和鳍常带粉红或橙色；颊部有两道暗色斜纹。
+  下颌每侧有三个小孔（pores）；背鳍硬棘尖。体长最长约 20 英寸。
+lookalikes:
+  - name: 黑石斑（Black Rockfish）
+    species: black-rockfish
+    note: 灰黑色带斑驳、腹部白，没有粉橙色调，多在较浅的礁石区。阿拉斯加：Kodiak 2026 年紧急令期间黑石斑每日最多 1 条，要分清。
+  - name: 暗黑石斑（Dark Rockfish）
+    scientific: Sebastes ciliatus
+    note: 全身均匀的黑到深蓝灰色，没有粉橙色调，更常在浅水。阿拉斯加：同属中层石斑，限额合计。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/195441801/medium.jpg
+      credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/195441801
+  - name: 黄尾石斑（Yellowtail Rockfish）
+    scientific: Sebastes flavidus
+    note: 尾鳍和其他鳍偏黄绿色，体侧有一排浅色斑点。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/106972140/medium.jpg
+      credit: (c) KJ, some rights reserved (CC BY-NC), uploaded by KJ
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/106972140
+habitat: 大陆架上的礁石、岩坡和海底高地附近，常在几十米到一两百米深的礁石上方成群游动，中层到近底层都有。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: 船钓：在礁石、海底高地上方用 shrimp fly 串钩、铅头钩软饵或小铁板；鱼群在中层时不必沉底，少挂底也少钓到受保护的深水石斑。
+  gear: 中型海竿、20–30 磅线；2–6 oz 铅头钩配 3–5 英寸软饵，或串钩加底部铅坠。
+  best_time: 阿拉斯加：夏季包船季（约 5–9 月）最常钓到，常和黑石斑、大比目鱼一起。
+  tips: 从深处拉上来胀气、要放回的石斑，用深水放流器送回原深度；阿拉斯加：中层和非中层石斑限额不同，暗色石斑属于中层石斑。
+eating:
+  taste: 白肉、细嫩鲜甜，片状，无腥味。
+  prep: 上船放血冰鲜；小的整条刮鳞去内脏清蒸，大的切片（阿拉斯加规定石斑鱼片要带皮到上岸）。鳍棘扎手，处理时先剪掉背鳍。
+  recipes: [ 清蒸石斑（葱姜豉油）, 椒盐炸鱼块, 鱼片粥, 炸鱼塔可（Fish Tacos） ]
+safety:
+  level: caution
+  notes:
+    - 石斑的背鳍、臀鳍和腹鳍硬棘带轻微毒性，扎到会红肿剧痛，处理时戴手套或先剪掉硬棘；扎伤后可用不烫手的热水浸泡止痛。
+    - FDA/EPA 把石斑（rockfish）列为"Good Choices"（中等汞）。
+regulations:
+  ak:
+    status: open
+    status_note: 暗色石斑属于中层石斑（pelagic rockfish），和黑石斑等合计限额，全年开放、不限大小。Kodiak、Cook Inlet、Seward 一带包船常钓到。Sitka（CSEO）和 Kodiak 2026 年有紧急令（EO）压低限额，2027 年看新 EO。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    min_size: 无最小尺寸
+    bag_limit: 东南中层石斑合计每日 3 条、持有 6 条（Sitka/CSEO 2026 年非居民每日 2 条、持有 4 条）；Cook Inlet、Seward、威廉王子湾石斑合计每日 3 条、持有 6 条；Kodiak 石斑合计每日 5 条、持有 10 条（2026 年 EO 期间同一种每日最多 2 条）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南中层石斑（black、dark、deacon、dusky、widow、yellowtail）合计每日 3 条、持有 6 条，不限大小。
+      - zones:
+          - cseo
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Sitka 区 2026 年 EO（1/31–12/31）：居民中层石斑每日 3 条、持有 6 条，非居民每日 2 条、持有 4 条；在联邦水域（EEZ）所有人都按 2 条、4 条。2027 年看新 EO。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 石斑合计每日 3 条、持有 6 条，其中非中层（如黄眼）每日最多 1 条、持有 2 条。2026 年 4/1–9/15 EO 曾把中层石斑降到每日 2 条、持有 4 条（已到期），2027 年夏季可能再限，看 EO。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 石斑合计每日 3 条、持有 6 条，其中非中层每日最多 1 条。包船船长和船员在客人在船上时不能留石斑。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 基本规定：石斑合计每日 5 条、持有 10 条，其中非中层最多 2 条、黄眼最多 1 条。2026 年 6/1–12/31 EO：Kodiak 岛北部（西侧 Cape Ikolik 以北、东侧 Dangerous Cape 以北）及 Afognak 南部每日 5 条中同一种最多 2 条（暗色石斑最多 2 条）、黑石斑最多 1 条、黄眼最多 1 条；Afognak、Shuyak 北部（Tonki Cape、Black Cape 以北）每日 3 条、同一种最多 1 条。
+    methods: 钓竿钓（hook and line）。东南区和中南区船上必须带可用的深水放流器。
+    other:
+      - 暗色石斑和暗黑石斑（dark rockfish，全身均匀黑色）、黑石斑很像，都属中层石斑、限额合计；Kodiak 2026 年 EO 下黑石斑每日只能 1 条，分不清时按黑石斑算最保险。
+      - 不留的石斑要用深水放流器送回原深度或 100 英尺（东南取较浅者）。
+      - 全州规定：石斑鱼片要带皮，直到船靠岸卸鱼或岸钓当天结束。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（中层石斑）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G：Sitka 区 2026 年中层石斑限额降低（NRID 3967）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3967
+      - title: ADF&G 2026 Southcentral 法规手册（石斑限额、石斑识别图）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G：North Gulf Coast 与 Cook Inlet 2026 年石斑限制（NRID 4002，9/15 到期）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4002
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: ADF&G：Kodiak 与 Afognak 岛石斑限额调整（NRID 4011）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4011
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+      - title: ADF&G Kodiak 钓鱼指南（PDF，常见石斑：黑、暗色、黄眼）
+        url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/245644437/medium.jpg
+  credit: (c) Michael Verdirame, some rights reserved (CC BY-NC), uploaded by Michael Verdirame
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/245644437

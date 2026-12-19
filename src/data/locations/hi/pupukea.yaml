@@ -42,6 +42,9 @@ species:
   - id: aama-crab
     activities: [ tidepool ]
     no_take: true
+  - id: slipper-lobster
+    activities: [ dive ]
+    no_take: true
 best_time: 只有夏季（约 5–9 月）北岸平静时才能下水；冬季（10–4 月）北涌浪很大，Sharks Cove 和 Waimea 湾都非常危险。
 access: Kamehameha Hwy 沿线，Pūpūkea Beach Park（Sharks Cove）对面和旁边有停车场，夏季很快停满；Waimea Bay Beach Park 有救生员和停车场。
 mpa:

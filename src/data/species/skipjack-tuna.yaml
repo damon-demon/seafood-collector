@@ -1,0 +1,101 @@
+name_zh: 鲣鱼
+name_en: Skipjack Tuna
+scientific: Katsuwonus pelamis
+aliases: [ 正鲣, Aku, Skipjack, Striped Tuna, Oceanic Bonito, Katsuo（鰹） ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 肉色深红、血合（深色肉）多，味道比黄鳍浓；新鲜时做刺身、炙烧（tataki）、poke 都很好，但不及时冰鲜很快变腥变软。
+activities: [ boat ]
+summary: 全球热带、亚热带外海数量最多的金枪鱼，个子不大（多数几磅到二十来磅）、成大群活动，是罐头"淡金枪鱼"（light tuna）的主要原料。夏威夷叫 aku，拖钓船经常钓到，也是钓枪鱼、大黄鳍的好活饵；美国本土两岸外海只在暖水季节、暖水年份才多。
+identification: |
+  纺锤形、身体浑圆；背部深紫蓝色，腹部银白，腹部两侧有 4–6 条深色纵纹（死后更明显），背部没有斑纹或条纹。
+  两个背鳍之间几乎连在一起，胸鳍短；身体除了胸部的"胸甲"（corselet）和侧线一带以外基本没有鳞。
+lookalikes:
+  - name: 巴鲣（Kawakawa）
+    scientific: Euthynnus affinis
+    note: 背部后半有斑驳的深色波浪纹，胸鳍下方常有几个黑点；腹部没有鲣鱼那样的纵纹。夏威夷叫 kawakawa，当地也有人叫它 bonito。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/347226630/medium.jpg
+      credit: (c) Yinan Li, some rights reserved (CC BY-NC), uploaded by Yinan Li
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/347226630
+  - name: 小鲔（False Albacore / Little Tunny）
+    species: false-albacore
+    note: 大西洋种。背部后半有波浪纹、胸鳍下有黑点，腹部无纵纹。
+  - name: 狐鲣（Pacific Bonito）
+    species: pacific-bonito
+    note: 条纹在背上（斜向深色条纹），腹部没有纵纹；嘴大、牙齿明显。
+  - name: 黄鳍金枪鱼（Yellowfin Tuna）
+    species: yellowfin-tuna
+    note: 小黄鳍腹部是白色竖向断纹和斑点（不是纵纹），离鳍鲜黄色。
+habitat: 热带、亚热带外海表层，适应的水温范围很广（约 59–86°F，15–30°C）；成大群追饵鱼，常跟着漂浮物、人工浮台（FAD）、鸟群、海豚群出现，也常和黄鳍混群。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+  ca: [ socal ]
+how_to:
+  methods: 只能出船：拖钓小羽毛钩、小型 cedar plug、小硬饵；看到鸟群、水面翻水时抛投小铁板、亮片。传统上也用活饵竿钓（pole-and-line）。
+  gear: 中型拖钓竿配 20–30 磅线就够；钩和拟饵用小号，鱼群挑食时换更小的羽毛钩。
+  best_time: |
+    夏威夷：全年都有，钓友和船家普遍认为夏季前后 aku 群较多（经验）；各岛的拖钓包船都会顺带钓到。
+    美国本土：两岸外海只在夏秋暖水季节、暖水年份较多。
+  tips: 鲣鱼是钓枪鱼、大黄鳍的好活饵，很多船钓到小 aku 会直接挂上当饵再放下去。留着吃的要马上放血冰镇。
+eating:
+  taste: 红肉、血合多、味道浓，油脂季节差别大；新鲜的有很好的鲜味。
+  prep: |
+    钓上马上敲晕、切鳃放血，去内脏后泡冰浆（冰 + 海水）降温；肉软，冰透后再切。
+    血合腥味重，做刺身时可以剔掉；炙烧（表面用火烤一下再泡冰水）能去掉部分腥味。
+  recipes: [ 鲣鱼炙烧（Katsuo Tataki）, 夏威夷 Aku Poke, 姜蒜酱油鲣鱼刺身, 鲣鱼角煮（甜辣酱油炖） ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把罐头淡金枪鱼（包括鲣鱼）列为汞最低的"Best Choices"，每周可吃 2–3 份。
+    - 鲣鱼保存温度不当很容易产生组胺，引起鲭鱼毒素中毒（scombroid poisoning：脸红、头痛、心跳快、起疹），加热也破坏不了；钓上必须马上冰鲜。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放、没有尺寸和每日限额。夏威夷州法（HAR 13-95）对 aku 没有专门的休闲规定，联邦 50 CFR 665 对远洋鱼也没有休闲限额。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。从私人船到联邦水域钓鱼的 16 岁以上美国居民可能还要在 NOAA NSAR 登记（见州页执照说明）。
+    min_size: 无最小尺寸
+    bag_limit: 无每日限额
+    methods: 钓竿拖钓、飘钓、手线、鱼枪都可以；禁止用枪械，只有已经用 gaff（鱼钩棒）钩住的金枪鱼和枪鱼例外。
+    other:
+      - 包船的渔获通常归船家，乘客按船家规定分一部分鱼肉，订船前问清楚。
+      - 大岛 Kaʻūpūlehu 海洋保护区 20 英寻以外可以钩钓 aku，以内全面禁捕；Molokini Shoal MLCD 只准在外圈 B 区拖钓。
+      - 不能在 FAD（浮标集鱼器）上系船、登上或损坏 FAD。
+      - 夏威夷卫生局提醒：aku、ahi、mahimahi 保存不当会引起组胺（scombroid）中毒，钓上马上放血冰鲜。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（州法有规定的鱼种清单，没有 aku）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR Gear Restrictions（枪械例外）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: DAR 夏威夷大岛管理区（Kaʻūpūlehu 海洋保护区）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: 50 CFR 665.212（联邦非商业限额只针对 Deep 7，eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+      - title: 夏威夷卫生局 Scombroid Fish Poisoning
+        url: https://health.hawaii.gov/docd/disease_listing/scrombroid/
+    verified: 2026-12-19
+  ca:
+    status: open
+    status_note: 全年开放、没有尺寸和数量限制（14 CCR §28.38(c) "There is no limit on skipjack tuna"，§27.60(b) 也把 skipjack 列为不限量鱼种），不计入普通鱼类每日 20 条总量。加州外海只在暖水年份较多，多在南加外海和墨西哥水域。
+    license: 需要加州钓鱼执照（16 岁以上）；Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）；出船时船家一般可代售一日执照。进入墨西哥水域须另遵守墨西哥法规。
+    min_size: 无最小尺寸
+    bag_limit: 不限数量（不计入 20 条总量）。
+    methods: 钓竿或手线钓（hook and line）、鱼枪都可以。
+    other:
+      - Point Conception（北纬 34°27′）以南，金枪鱼在船上切片或以鱼片带上岸时，每条鱼须单独装袋、袋上写明物种名，并切成带皮的 6 块（4 条主肉、带两侧胸鳍的鱼颈、含肛门和两侧腹鳍的腹肉，§27.65(b)(11)）——这条对所有金枪鱼都适用，包括鲣鱼。
+      - 金枪鱼属于 pelagic finfish：Catalina 的 Farnsworth Onshore/Offshore SMCA 允许拖钓金枪鱼等，其余多数 MPA 内禁止。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.38、§27.60、§27.65、§632 MPA）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
+  credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/31259311

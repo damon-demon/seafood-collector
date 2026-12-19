@@ -13,13 +13,8 @@ identification: |
   侧线后半段的棱鳞（scutes）一直延伸到尾柄。常见体长 15–25 cm，最大约 30 cm。夏威夷把成鱼叫 akule，幼鱼叫 halalū，夏秋常大群进入海湾和港口。
 lookalikes:
   - name: ʻŌpelu（Mackerel Scad，颌圆鲹）
-    scientific: Decapterus macarellus
     note: 身体更细长、更圆筒形，眼睛小得多，背鳍和臀鳍后各有一个分离的小鳍（finlet）；同样常当饵。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/188915/medium.jpg
-      credit: (c) BJ Stacey, some rights reserved (CC BY-NC)
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/188915
+    species: mackerel-scad
   - name: 竹荚鱼（Jack Mackerel）
     species: jack-mackerel
     note: 美西冷水的近亲，侧线全长都有棱鳞、侧线在胸鳍后明显下弯，眼睛没那么大。

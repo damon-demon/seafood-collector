@@ -23,6 +23,9 @@ species:
   - id: goatfish
     activities: [ boat ]
     note: 底钓航次常见；茂宜岛羊鱼规定比全州严（kūmū ≥12 英寸、每日 1 条，其他羊鱼 ≥8 英寸）。
+  - id: blue-marlin
+    activities: [ boat ]
+    note: 蓝枪鱼，Steady Pressure 说 5–9 月较多（经验）；州法无限额，很多船家标记放流。按联邦规定枪鱼只能在夏威夷境内卖。
 best_time: 全年；早上风小，下午 Māʻalaea 一带常起强风（贸易风），所以多数航次一早出发。座头鲸季（约 12–4 月）路上常能看到鲸。
 access: 港口地址 101 Māʻalaea Boat Harbor Rd（DOBOR 办公室 (808) 243-5818），Maui Ocean Center 旁。港口前、97 号泊位前有少量收费停车位，Maui Ocean Center 一侧停车位较多。按船家通知的泊位集合。
 mpa:
@@ -73,21 +76,21 @@ operators:
         name: 4 Hour Afternoon
         depart: "13:00"
         duration: 4 小时（13:00–17:00）
-        targets: [ wahoo, dorado, yellowfin-tuna ]
+        targets: [ wahoo, dorado, yellowfin-tuna, blue-marlin ]
       - type: three-quarter
         name: 6 Hour
         depart: "06:00"
         duration: 6 小时
-        targets: [ wahoo, dorado, yellowfin-tuna ]
+        targets: [ wahoo, dorado, yellowfin-tuna, blue-marlin ]
       - type: full-day
         name: 8 Hour
         depart: "06:00"
         duration: 8 小时
-        targets: [ wahoo, dorado, yellowfin-tuna ]
+        targets: [ wahoo, dorado, yellowfin-tuna, blue-marlin ]
       - type: full-day
         name: 10 Hour Exclusive
         duration: 10 小时
-        targets: [ wahoo, dorado, yellowfin-tuna ]
+        targets: [ wahoo, dorado, yellowfin-tuna, blue-marlin ]
     note: 不写价格。目标鱼还有蓝枪鱼（船家说 5–9 月较多）。网上日期多为电话预订。
   - name: Maui Fun Charters
     url: https://www.mauifuncharters.com/

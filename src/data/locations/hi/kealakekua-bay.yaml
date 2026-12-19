@@ -34,6 +34,9 @@ species:
   - id: hawaiian-sea-urchin
     activities: [ dive ]
     no_take: true
+  - id: slipper-lobster
+    activities: [ dive ]
+    note: B 区可用笼以外的合法方法抓甲壳类（扇虾本来就禁用矛，一般徒手）；5–8 月禁捕，尾宽 ≥2¾ 英寸。A 区禁止一切捕捞。
 best_time: 上午风小、水最清；长吻原海豚白天常在湾里休息，不要追、不要靠近。
 access: 南岸 Nāpōʻopoʻo（Napoopoo Park）可以开车到，从岸边礁石下水或钓鱼。北岸 Kaʻawaloa 纪念碑一带要坐有许可证的游船、划皮划艇或走步道到达；皮划艇下水和上岸有州立公园和 DOBOR 的许可规定，出发前查清楚。
 mpa:

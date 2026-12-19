@@ -1,0 +1,98 @@
+name_zh: 蓝枪鱼
+name_en: Blue Marlin
+scientific: Makaira nigricans
+aliases: [ 蓝马林鱼, 黑皮旗鱼（台湾）, Aʻu（夏威夷语，泛指枪鱼）, Kajiki（夏威夷市场名）, Blue Marlin, Pacific Blue Marlin ]
+category: fish
+fish_group: pelagic
+edibility: 2
+edibility_note: 肉色淡粉、紧实偏干，味道淡；夏威夷有人做烟熏枪鱼、poke 或炸鱼排。汞含量高，大多数钓手标记放流，不建议常吃。
+activities: [ boat ]
+summary: 最出名的大型外海游钓鱼：雌鱼可以长到上千磅，雄鱼一般不到 300 磅；中钩后跳水、狂奔，是"大物"游钓的头号目标。夏威夷大岛 Kona 是世界有名的蓝枪鱼钓场，各岛的拖钓包船都拖大拟饵找它；很多钓手钓上后标记放流。
+identification: |
+  上颌延长成粗圆的矛状"吻"；第一背鳍前高后低，最高处低于身体高度。
+  活鱼背部深钴蓝、腹部银白，体侧有十几条淡蓝色竖纹（兴奋时更亮，死后变暗）。
+  胸鳍柔软，可以贴着身体折叠（黑枪鱼的胸鳍是硬直的，折不下来）；侧线呈网状，要剥皮才看得清。
+lookalikes:
+  - name: 黑枪鱼（Black Marlin）
+    scientific: Istiompax indica
+    note: 胸鳍硬直、不能贴身折叠；第一背鳍更低；体侧一般没有明显竖纹。在夏威夷少见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/38638414/medium.jpeg
+      credit: (c) Michael Keogh, some rights reserved (CC BY-NC-SA), uploaded by Michael Keogh
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/38638414
+  - name: 红肉旗鱼（Striped Marlin）
+    scientific: Kajikia audax
+    note: 体型较细小（常见 100–200 磅），第一背鳍高而尖、最高处约等于或高于体高，体侧竖纹明显。夏威夷市场名 nairagi。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/33570742/medium.jpeg
+      credit: (c) Fernando Olea, some rights reserved (CC BY-NC), uploaded by Fernando Olea
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/33570742
+  - name: 短吻四鳍旗鱼（Shortbill Spearfish）
+    scientific: Tetrapturus angustirostris
+    note: 吻很短、身体细长，个子小（多不到 50 磅）。夏威夷市场名 hebi。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/382794323/medium.jpg
+      credit: (c) Brady Moore-Woedl, some rights reserved (CC BY-NC), uploaded by Brady Moore-Woedl
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/382794323
+  - name: 雨伞旗鱼（Sailfish）
+    scientific: Istiophorus platypterus
+    note: 第一背鳍像帆一样又高又长，比身体高得多。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/152543/medium.jpg
+      credit: (c) Robin Hughes, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/152543
+habitat: 热带、亚热带外海表层的暖水，大部分时间在表层 100 米以内，跟着黄鳍、鲣鱼、鬼头刀等鱼群活动；常在海流交汇处、人工浮台（FAD）和海底陡坡上方出现。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: 只能出船：高速拖钓大型拟饵（lure，一般 7–10 节），也有用活鲣鱼等活饵慢拖。中鱼后船长操船配合，钓手坐搏斗椅或用腰托慢慢收线。
+  gear: 50–130 磅线、重型拖钓竿和双速大渔轮、搏斗椅或腰托；包船都提供全套装备。
+  best_time: 夏威夷：全年都有，很多船家认为夏季（约 5–9 月）大鱼最多（经验）；Kona、Kewalo、Haleʻiwa、Māʻalaea、Nāwiliwili 都有拖钓包船。
+  tips: |
+    放流时尽量让鱼留在水里，用去钩器取钩或在靠近钩处剪断前导线；吻和尾部力量极大，不要徒手抓吻，交给船员处理。
+    包船的渔获通常归船家，订船前问清楚枪鱼是放流还是带回、乘客能分多少。
+eating:
+  taste: 肉质紧实、偏干，味道清淡。
+  prep: 大鱼一般由船家处理；肉适合烟熏、切块做 poke，或切排裹粉炸，煎烤时不要过火，否则很柴。
+  recipes: [ 烟熏枪鱼（Smoked Marlin）, 枪鱼 Poke, 炸枪鱼排 ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把枪鱼列为汞最高、应避免的一类（Choices to Avoid）：可能怀孕、孕期和哺乳期的女性及儿童不要吃。
+    - 大枪鱼跳水、甩头时吻和鱼体能撞伤人；搏斗时不要把线缠在手上，靠船时听船员指挥。
+regulations:
+  hi:
+    status: open
+    status_note: 全年开放、没有尺寸和每日限额（州 HAR 13-95 和联邦 50 CFR 665 都没有枪鱼的休闲限额）。很多船家和钓手提倡标记放流。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70），坐包船也要自己有。从私人船到联邦水域钓鱼的 16 岁以上美国居民可能还要在 NOAA NSAR 登记（见州页执照说明）。
+    min_size: 无最小尺寸
+    bag_limit: 无每日限额
+    methods: 钓竿拖钓（拟饵或活饵）；禁止用枪械，只有已经用 gaff（鱼钩棒）钩住的枪鱼和金枪鱼例外。
+    other:
+      - 联邦《枪鱼保育法》（Billfish Conservation Act，16 U.S.C. 1827a）禁止在美国卖枪鱼类（不含剑鱼）；例外是美国渔船钓到、在夏威夷（或太平洋岛屿地区）上岸的，只能留在当地卖，所以夏威夷鱼市上有 kajiki，但不能运到美国本土卖。
+      - 包船的渔获通常归船家，很多船家对枪鱼标记放流；订船前问清楚是放流还是带回、乘客能分多少。
+      - 大岛 Kaʻūpūlehu 海洋保护区 20 英寻以外可以钩钓 aʻu（枪鱼），以内全面禁捕；Molokini Shoal MLCD 只准在外圈 B 区拖钓。
+      - 不能在 FAD（浮标集鱼器）上系船、登上或损坏 FAD。
+    sources:
+      - title: DAR Marine Fishes and Other Vertebrates（州法有规定的鱼种清单，没有枪鱼）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR Gear Restrictions（枪械例外）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: 16 U.S.C. §1827a 禁止销售枪鱼（Cornell LII 条文）
+        url: https://www.law.cornell.edu/uscode/text/16/1827a
+      - title: DAR 夏威夷大岛管理区（Kaʻūpūlehu 海洋保护区）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-hawaii/
+      - title: 50 CFR 665.212（联邦非商业限额只针对 Deep 7，eCFR）
+        url: https://www.ecfr.gov/current/title-50/chapter-VI/part-665/subpart-C/section-665.212
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/242905003/medium.jpeg
+  credit: (c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/242905003

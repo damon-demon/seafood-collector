@@ -16,13 +16,8 @@ lookalikes:
     species: atlantic-bonito
     note: 背上是许多平行的深色斜条纹（从背部向前下方斜），嘴更大、牙齿明显；胸鳍下没有黑点。
   - name: 鲣鱼（Skipjack Tuna）
-    scientific: Katsuwonus pelamis
     note: 腹部有 4–6 条深色纵纹，背上没有蠕虫状斑纹；多在更外面的深蓝水域。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
-      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/31259311
+    species: skipjack-tuna
   - name: 黑鳍金枪鱼（Blackfin Tuna）
     scientific: Thunnus atlanticus
     note: 背上没有花纹，体侧有一条金黄色纵带，小鳍暗色；属于金枪鱼属，部分州和联邦有单独的规定。

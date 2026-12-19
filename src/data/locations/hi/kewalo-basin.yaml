@@ -23,6 +23,12 @@ species:
   - id: bigeye-scad
     activities: [ shore ]
     note: 夜里港边灯光下用串钩钓 akule/halalū（不要在船只进出的航道边钓）。
+  - id: blue-marlin
+    activities: [ boat ]
+    note: 蓝枪鱼（aʻu、kajiki），拖大拟饵；州法无限额，很多船家标记放流。按联邦规定枪鱼只能在夏威夷境内卖。
+  - id: skipjack-tuna
+    activities: [ boat ]
+    note: aku，拖钓常顺带钓到，也常当活饵钓枪鱼；州法无限额。
 best_time: 拖钓全年；包船多写夏季前后大鱼较多（经验）。冬季北风大时南岸相对平静，出海更舒服。
 access: Kewalo Basin 在 Ala Moana Blvd 旁（Ward Village 对面），包船码头在港内 F 排泊位（如 Maggie Joe 的 F9、Magic 的 F07），按船家通知的时间和泊位报到。港内停车位有限、多为收费，提前到。
 mpa:
@@ -47,21 +53,21 @@ operators:
         name: Half Day Shared / Private
         depart: "06:00 / 12:00"
         duration: 约 4–5 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
         note: 拖钓蓝枪鱼、ahi、mahimahi、ono、aku；可拼船或包船。
       - type: three-quarter
         name: 3/4 Day Shared / Private
         depart: "06:00"
         duration: 约 6–7 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: full-day
         name: Full Day Shared / Private
         depart: "06:00"
         duration: 约 8–10 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
       - type: multi-day
         name: Island Hopping
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin, skipjack-tuna ]
         note: 跨岛多日包船，需另询。
     note: 不写价格。船家规定乘客可分最多一半 100 磅以下的渔获、上限 50 磅（以船家现行规定为准）。2026-12-20 起的日期在 FareHarbor 可订。
   - name: Magic Sport Fishing
@@ -74,11 +80,11 @@ operators:
       - type: full-day
         name: Full Day Exclusive
         duration: 约 8 小时
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin ]
         note: 50 英尺 Pacifica 包船，最多 6 人；另有加 2 小时（10–12 小时）和 "Keep Your Catch"（8–10 小时）版本。
       - type: full-day
         name: Shared Full Day
-        targets: [ yellowfin-tuna, dorado, wahoo ]
+        targets: [ yellowfin-tuna, dorado, wahoo, blue-marlin ]
         note: 拼船需凑满 4 人，目前多为候补。
     note: 不写价格。没有半天航次。目标鱼还包括蓝枪鱼、条纹四鳍旗鱼（nairagi）、短吻四鳍旗鱼和 shibi（小黄鳍）。FareHarbor 上的日期多为电话预订。
 sources:

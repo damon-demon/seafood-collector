@@ -20,13 +20,8 @@ lookalikes:
     species: albacore
     note: 胸鳍特别长，一直延伸到第二背鳍之后；尾鳍后缘有白边，个头小。
   - name: 大眼金枪鱼（Bigeye Tuna）
-    scientific: Thunnus obesus
     note: 眼睛大、体形更胖，胸鳍中等长（到第二背鳍下方）；多在外海峡谷深水，按联邦"BAYS"金枪鱼类（大眼、长鳍、黄鳍、鲣鱼）管理，规定和蓝鳍不同。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
-      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/313027551
+    species: bigeye-tuna
   - name: 小鲔（False Albacore / Little Tunny）
     note: 夏末秋初在近岸成群出现，和 school 级小蓝鳍大小相近；背部后半有蠕虫状的深色斜纹，胸鳍下方有几个黑点，没有黄色小鳍。肉色深、口味差；部分州（如马萨诸塞）另有尺寸和限额。
     species: false-albacore

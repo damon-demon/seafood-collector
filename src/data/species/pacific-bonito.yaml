@@ -13,13 +13,8 @@ identification: |
   嘴较大、有明显的尖牙（金枪鱼和鲣鱼的牙很小）；第一背鳍长而连续。常见 3–8 磅，大的可超过 10 磅。
 lookalikes:
   - name: 鲣鱼（Skipjack Tuna）
-    scientific: Katsuwonus pelamis
     note: 深色纵纹在腹部（4–6 条），背部没有条纹；加州法规对 skipjack 不设限额。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
-      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/31259311
+    species: skipjack-tuna
   - name: 巴鲣（Black Skipjack）
     scientific: Euthynnus lineatus
     note: 背部后半有几条粗的深色纵纹，胸鳍下方有几个黑点；暖水年份偶见于南加。
@@ -31,6 +26,9 @@ lookalikes:
   - name: 太平洋鲭鱼（Pacific Mackerel）
     species: pacific-mackerel
     note: 体型小，背部是波浪状的深色横纹而不是斜直纹；加州不限数量。
+  - name: 大西洋狐鲣（Atlantic Bonito）
+    species: atlantic-bonito
+    note: 同属的大西洋种（大西洋、地中海），外形几乎一样（背上斜纹、嘴大牙明显）；和太平洋狐鲣分布不重叠，在美国西岸不会钓到。
 habitat: 近岸到外海的表层，成群快速洄游，常在海藻林外缘、防波堤和港口口、饵鱼群附近出现；喜暖水，冷水年份数量明显减少。
 distribution:
   ca: [ socal, central ]

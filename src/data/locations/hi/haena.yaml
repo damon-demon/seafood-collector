@@ -35,6 +35,9 @@ species:
     note: 每人最多 2 根竿、每线 2 个钩。
   - id: giant-trevally
     activities: [ shore ]
+  - id: slipper-lobster
+    activities: [ dive ]
+    note: Hāʻena 的龙虾规定（每日 2 只、只能徒手）未确认是否包括扇虾，保守起见按每日 2 只、徒手；5–8 月禁捕，带卵的不能留。
 best_time: 夏季（约 5–9 月）北岸浪小时；冬季北涌浪极大，礁湖外和礁石上非常危险。
 access: Kēʻē 海滩在 Hāʻena 州立公园内（Kūhiō Hwy 尽头）。非居民进园要提前在 gohaena.com 预约（入园 $5/人、停车 $10/车，或预约接驳车）；居民凭夏威夷驾照或州 ID 免费。开放时间夏季（4/1 起）7:00–19:45、冬季（劳动节次日起）7:00–18:45。
 mpa:

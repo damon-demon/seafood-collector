@@ -1,0 +1,90 @@
+name_zh: 扇虾（蝉虾）
+name_en: Slipper Lobster
+scientific: Scyllarides squammosus, Scyllarides haanii
+aliases: [ 蝉虾, 扇虾, 拖鞋龙虾, Ula pāpapa, Slipper Lobster, Scaly Slipper Lobster ]
+category: shrimp-lobster
+edibility: 5
+edibility_note: 尾肉比龙虾更厚实、甜味足，很多人认为比龙虾好吃；整只蒸、烤都好。
+activities: [ dive ]
+summary: 龙虾的近亲，但没有长触角：头前面是一对扁平宽大的"铲子"，全身扁平、贴在礁石上。夏威夷叫 ula pāpapa，常见的是 Scyllarides squammosus 和 S. haanii 两种；白天躲在礁洞里，夜潜时在礁石、碎石底上找，一般徒手抓。
+identification: |
+  身体扁平宽阔、像一只拖鞋；没有龙虾那样的长触角，第二触角变成一对扁平宽大的板状"铲子"挡在头前；没有大螯。
+  头胸甲表面粗糙、布满颗粒或鳞状突起，红褐到棕色、常带斑点；尾部（腹部）宽而厚。
+lookalikes:
+  - name: 夏威夷龙虾（Ula / Spiny Lobster）
+    species: hawaiian-spiny-lobster
+    note: 有一对很长、带刺的触角，身体圆筒形。夏威夷：量的是背甲长、只能留公虾，和扇虾规定不同。
+  - name: 雕刻扇虾（Sculptured Slipper Lobster）
+    scientific: Parribacus antarcticus
+    note: 身体更扁、边缘有一圈锯齿状尖齿，颜色偏灰褐。夏威夷：州法 ula pāpapa 的定义只写了 Scyllarides 两种，分不清时按扇虾规定处理最保险。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/115228857/medium.jpg
+      credit: (c) Jean-Paul Cassez, some rights reserved (CC BY-NC), uploaded by Jean-Paul Cassez
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/115228857
+habitat: 热带、亚热带的礁石、碎石和沙底交界处，从浅礁到几十米深；白天躲在礁洞、岩缝里（常贴在洞顶），夜里出来觅食，爱吃贝类。
+distribution:
+  hi: [ oahu, maui-nui, hawaii-island, kauai ]
+how_to:
+  methods: 夜潜徒手抓：用潜水灯照礁洞、岩壁下方和洞顶，扇虾常贴着岩面一动不动；戴手套从正面或上方按住扁平的头胸甲再取下。它没有长刺，比龙虾好抓，但壳的边缘也锋利。
+  gear: 两盏潜水灯、厚手套、网袋、量尾宽的量规（按当地规定的尺寸）、潜水旗和浮标。
+  best_time: 当地开放季的夜里，浪小、月亮小的晚上最好（夏威夷开放季见法规）。
+  tips: 抓到先翻过来看腹部有没有卵，带卵的按规定马上放回原处；不够尺寸的也轻轻放回洞里。
+eating:
+  taste: 尾肉厚、紧实、清甜，比龙虾更有嚼劲。
+  prep: 抓到后放在湿冷的地方保活或冰镇；刷洗外壳，整只蒸或煮约 8–10 分钟（看大小），也可以对半劈开烤或焗。
+  recipes: [ 蒜蓉蒸扇虾, 黄油烤扇虾, 姜葱焗扇虾, 扇虾刺身 ]
+safety:
+  level: low
+  notes:
+    - 夜潜风险高：结伴、带两盏灯、打潜水旗（夜里要有灯），提前看好出入水点；夏威夷礁石区离岸流和浪涌很强。
+    - 礁洞里常有海鳗，不要把手伸进看不清的洞；壳缘锋利，戴厚手套。
+regulations:
+  hi:
+    status: restricted
+    status_note: 全州 5–8 月禁捕、禁持有（HAR 13-95-54）；全年禁止捕捞、持有带卵的扇虾；禁止用矛；尾宽至少 2¾ 英寸。全州没有每日只数限额。欧胡 Maunalua 湾渔业管理区全年禁捕；茂宜 Kīpahulu 5–9 月禁捕、开放期与龙虾合计每日 2 只。
+    license: 居民免费、不用登记；15 岁及以上的非居民要先在 fishing.hawaii.gov 网上买 Nonresident Recreational Marine Fishing License（NRMFL：1 日 $20、7 日 $40、1 年 $70）。
+    min_size: 尾宽至少 2¾ 英寸（约 7 cm），在尾部第一和第二腹节之间最宽处直线量。
+    bag_limit: 全州无每日限额。Kīpahulu（茂宜）与龙虾 ula 合计每人每日 2 只。
+    seasons:
+      - open:
+          - from: 09-01
+            to: 04-30
+        note: 全州每年 5–8 月禁捕、禁持有（龙虾 ula 同样 5–8 月禁捕）。
+      - waters:
+          - kipahulu
+        area: Kīpahulu 社区维生渔区（茂宜东南）
+        open:
+          - from: 10-01
+            to: 04-30
+        note: Kīpahulu 5–9 月禁捕 ula 和 ula pāpapa，开放期两种合计每人每日 2 只。
+      - waters:
+          - maunalua-bay
+        area: Maunalua 湾渔业管理区（欧胡东南，HAR 13-48.5）
+        open: []
+        note: 全年禁止捕捉和持有 ula 和 ula pāpapa。
+    methods: 任何时候都不能用矛、鱼枪扎，也不能持有、卖被扎过的扇虾（全州所有甲壳类都禁叉）；一般夜潜戴手套徒手抓。必须整只带回，身体不能弄残。
+    other:
+      - 州法 ula pāpapa 指 Scyllarides squammosus 和 S. haanii 两种（也叫 ridgeback slipper lobster、shovel-nosed lobster）。
+      - 带卵的扇虾要马上放回原处；卵被刮掉的痕迹本身就算违法证据。和龙虾不同，不带卵的母扇虾可以留。
+      - Hāʻena 社区维生渔区（考艾北岸）的规定写的是"龙虾（lobster）每日 2 只、只能徒手"，未能确认是否包括扇虾；保守起见按每人每日 2 只、只能徒手处理，详情问 DAR 考艾办公室。
+      - MLCD 保护区内按各区规定，多数禁捕。欧胡 Waikīkī–Diamond Head 渔业管理区 2027 年全年关闭（见临时变更）。
+    sources:
+      - title: DAR Marine Invertebrates and Limu（ula、ula pāpapa）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-invertebrates/
+      - title: HAR 13-95（2024-02-22 修订汇编 PDF，ula pāpapa 定义、§13-95-54）
+        url: https://dlnr.hawaii.gov/dar/files/2018/12/ch95rev3.pdf
+      - title: DAR Gear Restrictions（甲壳类禁用矛）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/gear-restrictions/
+      - title: DAR 欧胡岛管理区（Maunalua Bay FMA、Waikīkī–Diamond Head FMA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/
+      - title: DAR 茂宜郡管理区（Kīpahulu CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-in-maui-county/
+      - title: DAR 考艾岛管理区（Hāʻena CBSFA）
+        url: https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-kauai/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/294603609/medium.jpg
+  credit: (c) max_forster, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/294603609

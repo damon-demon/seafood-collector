@@ -53,6 +53,14 @@ species:
     activities:
       - boat
     note: PWS 运动/自给捕虾要许可（居民、非居民都要），法规季节 5/1–9/15、每人和每船最多 5 个笼、不限量；2026 年因资源低，紧急令改为 5/1–6/8、每人每船 2 个笼（可多带 1 个备用），6/22 前必须报告（没去也要报）。2027 年开放日期和笼数会在春季公布，本站未能核实。
+  - id: salmon-shark
+    activities:
+      - boat
+    note: ADF&G：鲑鲨夏季大量进入威廉王子湾追鲑鱼，有的冬季也留在湾内。鲨鱼（白斑角鲨除外）每日 1 条、年限 2 条，要登记渔获记录。
+  - id: dusky-rockfish
+    activities:
+      - boat
+    note: 中层石斑（pelagic），和黑石斑合计：PWS 石斑每日 3 条、持有 6 条，其中非中层最多 1 条；船上必须带深水放流器。包船船长和船员客人在船时不能留任何石斑。
 best_time: king 5–6 月（放流鱼 7 月初结束）；粉鲑 8 月上中旬；银鲑 7 月中到 9 月（岸钓 8 月底以后）；大比目鱼 6–8 月；捕虾看当年许可公告（2026 年只有 5/1–6/8）。
 access: 从 Seward Highway 转 Portage Glacier Rd，经 Anton Anderson Memorial 隧道进出 Whittier；隧道单车道、与铁路共用，按时刻表定时放行、不是全天开放，夏冬时刻不同，出发前查 Alaska DOT&PF 隧道时刻表。港口有下水坡道、港务处和收费停车场。
 mpa:
@@ -98,5 +106,7 @@ sources:
     url: https://dot.alaska.gov/creg/whittiertunnel/
   - title: Alaska Department of Health：Shellfish Poisoning
     url: https://health.alaska.gov/en/education/shellfish-poisoning/
+  - title: ADF&G Salmon Shark 物种介绍（威廉王子湾）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=salmonshark.main
 verified: 2026-12-19
 tide_station: { id: "9454949", name: "Whittier, Passage Canal", distance_km: 1.2 }

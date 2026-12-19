@@ -60,6 +60,11 @@ species:
       - boat
     waters: []
     note: 全年开放，只留公蟹，每日 6 只、持有 6 只，背甲宽 ≥5½ 英寸（含侧刺）；但商业 Tanner 季开放前 14 天内，相关区段 25 英寻以深禁捕。Kodiak 地区所有帝王蟹全年禁捕。
+  - id: dusky-rockfish
+    activities:
+      - boat
+    waters: []
+    note: ADF&G：Kodiak 常见石斑是黑石斑、暗色石斑（dusky）和黄眼，黑石斑和暗色石斑平均 3–4 磅。2026 年 EO（Kodiak 岛北部，到 12/31）：每日 5 条中同一种最多 2 条、黑石斑最多 1 条、黄眼最多 1 条；Afognak/Shuyak 北部每日 3 条、同种 ≤1 条。2027 年以 ADF&G 公告为准。
 best_time: 大比目鱼 4 月底到 9 月；king 4–10 月；银鲑 7 月初到 9 月（8 月上半月最好）；lingcod 7 月起；石斑全年。
 access: 市区的 St. Paul 港和对面 Near Island 的 St. Herman 港。Kodiak 每天有从 Anchorage 来的航班，也有 Alaska Marine Highway 渡轮。船家 Kodiak Island Charters 早上 7 点出发。
 mpa:

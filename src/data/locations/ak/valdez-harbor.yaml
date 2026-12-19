@@ -50,6 +50,14 @@ species:
     activities:
       - boat
     note: PWS 运动/自给捕虾要许可（居民、非居民都要）；法规季节 5/1–9/15、每人每船最多 5 笼、不限量，2026 年紧急令缩到 5/1–6/8、每人每船 2 笼，6/22 前要报告。2027 年安排春季公布，本站未能核实。
+  - id: salmon-shark
+    activities:
+      - boat
+    note: Valdez Outfitters 说平常的航次偶尔会钓到鲑鲨；ADF&G 说鲑鲨夏季大量进入威廉王子湾追鲑鱼。鲨鱼（白斑角鲨除外）每日 1 条、年限 2 条，要登记渔获记录。
+  - id: dusky-rockfish
+    activities:
+      - boat
+    note: 中层石斑（pelagic），和黑石斑合计：PWS 石斑每日 3 条、持有 6 条，其中非中层最多 1 条；船上必须带深水放流器。包船船长和船员客人在船时不能留任何石斑。
 best_time: 粉鲑 7 月中到 8 月中；银鲑 8 月中到 9 月（Valdez 银鲑大赛在夏季到 9 月，具体日期看主办方）；大比目鱼 6–8 月；lingcod 7/1 起。
 access: 走 Richardson Highway 到 Valdez 镇，小船港在镇中心 N Harbor Dr，有下水坡道。镇外沿 Dayville Rd 往东南到 Allison Point 可以岸钓（另见 Allison Point）。
 mpa:
@@ -144,5 +152,7 @@ sources:
     url: https://valdezoutfitters.com/contact-us/
   - title: Valdez Outfitters 在线订位（FareHarbor，含过夜航次说明）
     url: https://fareharbor.com/embeds/book/valdezoutfitters/?full-items=yes
+  - title: ADF&G Salmon Shark 物种介绍（威廉王子湾）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=salmonshark.main
 verified: 2026-12-19
 tide_station: { id: "9454240", name: "VALDEZ, Port Valdez", distance_km: 0.7 }
