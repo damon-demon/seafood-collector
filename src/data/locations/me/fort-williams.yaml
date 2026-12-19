@@ -23,6 +23,14 @@ species:
     activities: [ tidepool ]
   - id: atlantic-seaweed
     activities: [ tidepool ]
+  - id: cunner
+    activities:
+      - shore
+    note: "礁岸边可钓，注意涌浪。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "潮池常见；入侵种，徒手抓免执照、不限量。"
 best_time: 条纹鲈 6–10 月；鲭鱼 7–9 月；潮池在大退潮前后。
 access: 从 Portland 过桥到 South Portland，沿 Shore Road 到 Cape Elizabeth 的 Fort Williams Park。公园由 Cape Elizabeth 镇管理，开放时间和停车（季节性收费）按镇规定。附近的 Two Lights 州立公园、Crescent Beach 州立公园也可以岸钓（按州立公园季节规定）。
 mpa:

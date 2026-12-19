@@ -43,6 +43,10 @@ species:
     activities:
       - shore
     note: 水道两侧的防波堤和码头岸边，春秋清晨、夜里；28 至不足 31 英寸。
+  - id: red-hake
+    activities:
+      - boat
+    note: "外海较深处底钓时偶有顺带钓到；州和联邦都不限尺寸、数量。"
 best_time: 6–9 月 fluke 和黑鲈；4–6 月夜钓鱿鱼；10–12 月 tautog、黑鲈、scup。冬季（1–3 月）黑鲈、scup、tautog 和鳕鱼都不能留，出船前问清楚目标鱼。
 access: Galilee 在 Narragansett 南端，沿 Great Island Road 进港，港区有收费停车场（Block Island 渡轮旺季车位紧张）。州立下水坡道在 Great Island 桥东南侧（DEM 出入点 #5）。
 mpa:

@@ -31,6 +31,18 @@ species:
     activities:
       - shore
     note: 6–10 月；用手线、折叠蟹笼、抄网。Fortescue 溪及周边的 Back、Cedar、Nantuxent 等溪禁止放 Chesapeake 式蟹笼和 trot line。硬壳 ≥4½ 英寸，每人每日 1 蒲式耳。
+  - id: black-drum
+    activities:
+      - shore
+    note: "春末（5–6 月）特拉华湾黑鼓季，蛤肉、蟹块底钓，夜里最好；≥16 英寸、每日 3 条。"
+  - id: atlantic-croaker
+    activities:
+      - shore
+    note: "盛夏到初秋（7–10 月）湾边和小河口；州规定不限。"
+  - id: spot
+    activities:
+      - shore
+    note: "夏季（6–9 月）小鱼多，也常当钓犬牙石首鱼的活饵；州规定不限。"
 best_time: 5–6 月犬牙石首鱼和黑鼓；6–10 月捕蟹。
 access: 从 NJ-49 或 NJ-47 转 Fortescue Rd（CR-637）一直往南到海边，村里有海滩和码头。离费城约 1.5 小时车程，没有公共交通。
 mpa:

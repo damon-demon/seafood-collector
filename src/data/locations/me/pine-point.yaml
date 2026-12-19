@@ -23,6 +23,10 @@ species:
   - id: blue-mussel
     activities: [ tidepool ]
     note: 防波堤石头上有，采来吃前查 DMR 关闭地图。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "Scarborough 河口泥滩上很多，是软壳蛤的大敌；徒手抓免执照、不限量。"
 best_time: 条纹鲈 5 月下旬–10 月，落潮最好；挖蛤在大退潮前后约 2 小时。
 access: 从 Route 9 到 Pine Point 的 King Street，Pine Point 合作社船坡有铺装船坡、码头、停车场和公共厕所，可以在码头和沙滩上钓，走几分钟就是防波堤。对岸（东岸）的 Ferry Beach 收费，有停车场和船坡。
 mpa:

@@ -36,6 +36,10 @@ species:
     activities:
       - boat
     note: 要另买 WELSCO 扇贝许可；只在 Boston Post Road 以南到 Route 156 桥以北的河段，8:00–16:00，每人每日 2 加仑，只要有清楚生长纹的成年扇贝。2025–26 季是 11/15–1/31；2026–27 季的公告未找到，出发前打热线确认。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "浅滩、石头和海草下常见；入侵种，不限量，16 岁以上要康州海水钓鱼执照（按饵料物种）。"
 best_time: 挖蛤选大退潮的低潮前后；Area A 和 E 全年有条件开放，Area B、F 大约 5/1–11/15 关闭（河里停船多时）。扇贝季 11/15–1/31（以当季公告为准）。
 access: 许可在 Waterford、East Lyme 两镇的镇书记处和 J&B Tackle、Mackey's Bait & Tackle 等渔具店买：单日居民 $10、非居民 $15；季票居民 $50、非居民 $75；老人季票居民 $25、非居民 $35，不退款。状态圆牌（白开红关）在 Waterford Rope Ferry Road 的州立下水点（Area A、B）、Hole in the Wall Beach（E）和 Crescent Beach（F）；也可以打热线 860-444-5812。
 mpa:

@@ -50,6 +50,22 @@ species:
     activities:
       - boat
     note: 私人船或 6 人包船去外海；船要有 NOAA HMS 许可，限额看 NOAA 当前公告。
+  - id: acadian-redfish
+    activities:
+      - boat
+    note: "全天外海底钓航次在深水礁区常钓到；≥9 英寸、不限量。"
+  - id: atlantic-wolffish
+    activities:
+      - boat
+    note: "外海底钓偶尔钓到；禁止持有，钓到立即放回。"
+  - id: cunner
+    activities:
+      - shore
+    note: "大桥桥墩和入海口石堤边常见，不限尺寸和数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夏夜港内泥底可钓；≥9 英寸、每日 25 条。"
 best_time: 出租船 4–10 月最旺（Eastman's 2026 年一直跑到 11 月底，2027 年 3 月起出航）；鳕鱼只在 9–10 月可留；条纹鲈 5–10 月，清晨、黄昏和涨落潮急流时；鲭鱼 6–9 月。
 access: Hampton 一侧：Al Gauron 在 1 Ocean Blvd（Hampton River Bridge 北端），Hampton Harbor State Marina 和州立公园季节性收费停车。Seabrook 一侧：Eastman's Docks 在 5 River St（1A 公路过桥前左转 River St），停车免费。大桥附近路边停车很少。
 mpa:

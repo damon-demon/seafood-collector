@@ -39,6 +39,11 @@ species:
   - id: blue-crab
     activities: [ shore ]
     note: 码头用手线、抄网。只留公蟹；在支流，捕蟹时间到日落。
+  - id: white-perch
+    activities:
+      - shore
+      - boat
+    note: "Thomas Johnson 大桥下的钓鱼码头和 Patuxent 河里常见；钩钓不限尺寸和数量。"
 best_time: 5 月下旬到 11 月；8 月湾内禁钓条纹鲈。
 access: 走 MD-4 往南到 Calvert 县尽头就是 Solomons。钓鱼码头在 Thomas Johnson 大桥北侧桥头下，charter 船分散在岛上和 Back Creek 的各个码头，出发地点订船时跟船家确认。
 mpa:

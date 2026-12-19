@@ -39,6 +39,15 @@ species:
       - tidepool
     no_take: true
     note: 硬壳蛤（quahog）在 NH 没有开放季，全年禁采。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "泥滩和蚝床边常见的入侵种；NH 不限量、不用执照，抓到别放回。"
+  - id: american-eel
+    activities:
+      - shore
+      - boat
+    note: "夏夜在河口泥底用虫、鱼块钓；≥9 英寸、每日 25 条，用鳗笼要 Harvest Permit。"
 best_time: 牡蛎 9–11 月和春季（7、8 月禁采）；挖蛤要大退潮的周六；条纹鲈 5–6 月最好。冬季湾里会结冰，不能破冰采牡蛎。
 access: Adams Point 在 Durham，Adams Point Rd 尽头，停车位有限，船坡低潮时不能用。湾东岸 Greenland 的 Great Bay Discovery Center（89 Depot Rd）只能放皮划艇、也不是每个潮位都能下水；Newmarket、Chapman's Landing（Stratham，各潮位可用）等处也有下水点。天然蚝床多要坐船或划艇去。
 mpa:

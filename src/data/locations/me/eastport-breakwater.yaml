@@ -16,6 +16,10 @@ species:
   - id: winter-flounder
     activities: [ shore, boat ]
     note: 最小 12 英寸、每人 8 条。
+  - id: cunner
+    activities:
+      - shore
+    note: "防波堤桩边可钓。"
 best_time: 鲭鱼 7–9 月；涨潮和平潮前后码头边水流较缓、更好钓。
 access: Eastport 市区 Water Street。防波堤有船坡、浮码头和简易厕所，拖车停车位有限。
 mpa:

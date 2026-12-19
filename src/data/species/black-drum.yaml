@@ -37,6 +37,7 @@ distribution:
   ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
   la: [ east, delta, central, atchafalaya, southwest ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  nj: [ central, south, delaware-bay ]
 how_to:
   methods: |
     底钓：用新鲜的大西洋浪蛤（surf clam）、硬壳蛤肉、蓝蟹块（去壳切半）、peeler 蟹或虾，fish-finder 滑动铅钓组贴底放，鱼咬饵很慢很稳，等竿子明显压下再收线。
@@ -183,6 +184,22 @@ regulations:
     sources:
       - title: TPWD 鼓鱼（红鼓、黑鼓）限额
         url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits/drum-bag-length-limits
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 全年开放，≥16 英寸、每人每日 3 条。特拉华湾 5–6 月是传统旺季。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 16 英寸（约 41 cm）全长。
+    bag_limit: 每人每日 3 条。
+    methods: 钩钓或鱼枪。
+    other:
+      - 有最小尺寸的鱼不准在海上切片（15 人以上的派对船可申请切片许可）。
+      - 联邦水域（3 海里外）没有黑鼓的联邦尺寸和限额，在新泽西上岸按新泽西规定。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NOAA Fisheries 大西洋东北部休闲法规（Black Drum：联邦水域不限）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/320937853/medium.jpeg

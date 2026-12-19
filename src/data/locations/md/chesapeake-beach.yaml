@@ -33,6 +33,10 @@ species:
   - id: weakfish
     activities: [ boat ]
     note: 偶尔有（当地叫 sea trout / gray trout）；≥13 英寸、每人 1 条。
+  - id: white-perch
+    activities:
+      - boat
+    note: "夏秋船家顺带钓白鲈；钩钓不限尺寸和数量。"
 best_time: 5 月下旬到 7 月和 9–11 月；8 月湾内禁钓条纹鲈，船家改钓 spot、croaker、蓝鱼。
 access: 从华盛顿走 MD-4 往南接 MD-260 往东到底，就是 Chesapeake Beach，约 50 分钟车程。到 MD-261 路口右转，再右转进 Harbor Road，charter 船停在港内各码头。
 mpa:

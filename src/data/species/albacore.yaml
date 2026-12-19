@@ -7,10 +7,10 @@ fish_group: pelagic
 edibility: 4
 edibility_note: 肉色浅粉近白、油脂适中，做半熟炙烤、刺身或自制油浸罐头都很好；"白肉金枪鱼罐头"就是它。
 activities: [ boat ]
-summary: 跟着暖水"蓝水"洄游到美西外海的中型金枪鱼，咬口积极、常整群上钩；北加到俄勒冈、华盛顿夏秋都能出船钓，加州北部每日限额 25 条。
+summary: 跟着暖水"蓝水"洄游的中型金枪鱼，咬口积极、常整群上钩。美西北加到俄勒冈、华盛顿夏秋都能出船钓；美东在新泽西到北卡外海大陆架边缘的海底峡谷（canyon）一带，夏秋跟着湾流暖水出现，要坐长途或过夜的峡谷航次去钓，常和黄鳍金枪鱼、大眼金枪鱼混在一起。大西洋的金枪鱼由 NOAA 高度洄游鱼类（HMS）规定管理，要 HMS 许可，限额见各州页面。
 identification: |
   纺锤形，背部深蓝、腹部银白，体侧没有明显黄色纵带。
-  胸鳍特别长，像一对长刀，向后延伸超过第二背鳍起点；尾鳍后缘有一道细白边。加州常见 15–40 磅。
+  胸鳍特别长，像一对长刀，向后延伸超过第二背鳍起点；尾鳍后缘有一道细白边。美西常见 15–40 磅；美东峡谷钓到的往往更大，常见 30–50 多磅。
 lookalikes:
   - name: 太平洋蓝鳍金枪鱼（Pacific Bluefin Tuna）
     species: pacific-bluefin-tuna
@@ -18,10 +18,18 @@ lookalikes:
   - name: 大眼金枪鱼（Bigeye Tuna）
     note: 小个体胸鳍也较长，但尾鳍没有白边、眼睛更大、体更胖；加州按"其他金枪鱼"每日 10 条并计入 20 条总量。
     species: bigeye-tuna
+  - name: 黄鳍金枪鱼（Yellowfin Tuna）
+    species: yellowfin-tuna
+    note: 美东峡谷里常和长鳍一起上钩；体侧有金黄色纵带，第二背鳍和臀鳍是长长的黄色镰刀状，胸鳍到不了第二背鳍后面，尾鳍没有白边。限额和尺寸与长鳍不同。
+  - name: 大西洋蓝鳍金枪鱼（Atlantic Bluefin Tuna）
+    species: atlantic-bluefin-tuna
+    note: 大西洋种，胸鳍很短，个头从几十磅到上千磅；规定按体长分级、季节性开放，认错可能违规。
   - name: 鲣鱼（Skipjack Tuna）
     note: 腹部有 3–5 条深色纵纹、个头小（常见 3–10 磅），胸鳍短；加州无限额。
     species: skipjack-tuna
-habitat: 外海表层洄游鱼，追随水温约 60–66°F（约 15–19°C）、清澈的"蓝水"和温度锋面（temperature break），通常离岸 20–100 英里以上；北太平洋洄游路线每年变化很大。
+habitat: |
+  外海表层洄游鱼，追随水温约 60–66°F（约 15–19°C）、清澈的"蓝水"和温度锋面（temperature break），通常离岸 20–100 英里以上；洄游路线每年变化很大。
+  太平洋这边常见于美西外海；大西洋这边主要在美东大陆架边缘（水深从几百英尺骤降到几千英尺的陆坡）和海底峡谷一带，如 Hudson、Baltimore、Washington、Norfolk 等峡谷，以及北卡 Hatteras 外海，靠近湾流暖水涡和温度锋面的地方最多；离岸一般 60–100 英里以上。
 distribution:
   ca: [ socal, central, bayarea, norcal ]
   or: [ north-coast, central-coast, south-coast ]
@@ -29,15 +37,16 @@ distribution:
   ma: [ cape-cod, islands ]
 how_to:
   methods: |
-    只能出船：外海慢速拖钓（trolling）羽毛钩、小型 cedar plug、软胶拖饵，有鱼上钩后船停下用活 anchovy/sardine 打窝、飘钓（bait stop），或抛铁板。
-    北加/中加多是私人船或六人包船（six-pack charter），南加有过夜和多日 CPFV 船。
-  gear: 拖钓用 30–50 磅线配中型船竿；飘钓活饵用 20–30 磅线、1/0–2/0 小钩配氟碳前导。准备充足冰块和大冰箱。
+    只能出船。美西：外海慢速拖钓（trolling）羽毛钩、小型 cedar plug、软胶拖饵，有鱼上钩后船停下用活 anchovy/sardine 打窝、飘钓（bait stop），或抛铁板。北加/中加多是私人船或六人包船（six-pack charter），南加有过夜和多日 CPFV 船。
+    美东：去大陆架边缘的峡谷，白天拖钓 cedar plug、羽毛钩、spreader bar 和挂 ballyhoo 的拖饵；过夜航次夜里在峡谷边下锚或漂流，用切块的 butterfish、鲭鱼打窝（chunking），顺着窝料放挂饵钩，也可以垂直打铁板。新泽西、纽约、马里兰、弗吉尼亚、北卡都有 24–36 小时的过夜峡谷航次和私人包船。
+  gear: 拖钓用 30–50 磅线配中型船竿；飘钓活饵或打窝用 20–30 磅（美东大鱼多可用 30–50 磅）线、1/0–4/0 钩配氟碳前导。准备充足冰块和大冰箱。
   best_time: |
     北加、中加：暖水年份大约 8–10 月最集中，海况平静的"窗口"出海；需看海表温度图（SST chart）找暖水离岸距离。
     俄勒冈、华盛顿：一般 7–9 月最集中，同样要看暖水离岸多远。
     南加：传统上夏秋（约 7–10 月），但近二十年时有时无，很多年几乎没有。
-    出发港口：北加 Eureka、Shelter Cove、Fort Bragg、Bodega Bay；湾区 Half Moon Bay（Pillar Point）、旧金山湾各码头；中加 Santa Cruz、Monterey、Morro Bay、Port San Luis；南加 San Diego、Dana Point、Newport Beach 等。
-  tips: 出外海往返常要 100 英里以上，务必看好海况、带足燃油和安全设备（EPIRB、VHF）。上鱼后整群会跟着船，保持有鱼在水里能留住鱼群。
+    美东中大西洋峡谷：大约 7–10 月，随湾流暖水涡的位置和水温锋面变化，看 SST 图和叶绿素图找水；出海要等一个平静的天气窗口。
+    出发港口：北加 Eureka、Shelter Cove、Fort Bragg、Bodega Bay；湾区 Half Moon Bay（Pillar Point）、旧金山湾各码头；中加 Santa Cruz、Monterey、Morro Bay、Port San Luis；南加 San Diego、Dana Point、Newport Beach 等；美东 Montauk、新泽西 Manasquan/Point Pleasant、Barnegat Light、Cape May，马里兰 Ocean City，弗吉尼亚 Virginia Beach，北卡 Oregon Inlet、Hatteras 等。
+  tips: 出外海往返常要 100 英里以上，务必看好海况、带足燃油和安全设备（EPIRB、VHF）。上鱼后整群会跟着船，保持有鱼在水里能留住鱼群。美东私人船出海钓金枪鱼要先办 NOAA HMS 许可（Angling 或 Charter/Headboat），钓获按联邦和州的规定上报。
 eating:
   taste: 熟了以后肉色变白、口感细致；生吃清甜，油脂比黄鳍多、比蓝鳍少。
   prep: |
@@ -49,7 +58,7 @@ safety:
   notes:
     - 金枪鱼会累积汞，长鳍比鲣鱼（light tuna）高，孕妇和儿童注意每周食用量。
     - 保存不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），钓上必须马上冰鲜。
-    - 外海作业离岸很远，海况变化快，小船务必注意安全。
+    - 外海作业离岸很远，海况变化快（美东湾流边缘风浪尤其大），小船务必注意安全。
 regulations:
   ca:
     status: open

@@ -18,6 +18,10 @@ species:
     activities: [ shore ]
   - id: winter-flounder
     activities: [ shore ]
+  - id: cunner
+    activities:
+      - shore
+    note: "防波堤乱石边夏秋常见。"
 best_time: 条纹鲈 5 月下旬–10 月，涨落潮转换前后和清晨傍晚最好；鲭鱼 7–9 月。
 access: 从 Saco 沿 Route 9 往东到 Camp Ellis。镇停车场收费（用船坡另收费），有简易厕所；可以在码头、沙滩或防波堤上钓。旁边 Ferry Beach 州立公园沙滩也适合冲浪钓（停车按州立公园规定）。
 mpa:

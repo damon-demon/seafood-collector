@@ -20,6 +20,18 @@ species:
   - id: atlantic-mackerel
     activities: [ boat ]
     note: 常在出港时钓作饵。
+  - id: acadian-redfish
+    activities:
+      - boat
+    note: "外海深水底钓的常见渔获；≥9 英寸、不限量。"
+  - id: atlantic-halibut
+    activities:
+      - boat
+    note: "外海底钓偶尔钓到；≥41 英寸、每船每航次 1 条，要挂 DMR 休闲标签，州水域只在 5/18–6/13 开放。"
+  - id: atlantic-wolffish
+    activities:
+      - boat
+    note: "外海礁区底钓偶尔钓到；禁止持有，钓到立即放回。"
 best_time: Bunny Clark 2026 年 4 月中到 11 月初出海；黑线鳕、青鳕夏秋最稳，鳕鱼只能在 9–10 月留。
 access: 从 Route 1 转 Shore Road 到 Perkins Cove。港区停车位少、多为收费停车，夏季很挤，提前到。
 mpa:

@@ -9,7 +9,7 @@ activities: [ shore, boat ]
 summary: 大西洋沿岸和墨西哥湾河口、海湾里最常见的螃蟹，夏秋在码头、桥边用鸡脖子和抄网就能抓，是美东华人最常去的"钓螃蟹"。
 identification: |
   背甲横宽、两侧各有一根又长又尖的侧刺，成年背甲宽（侧刺尖到侧刺尖）一般 5–7 英寸（约 13–18 cm）。背甲橄榄绿到蓝灰色，腹面白色。最后一对脚扁平成桨状，是会游泳的"梭子蟹"。
-  公蟹（jimmy）钳子是鲜艳的天蓝色，腹部的脐窄长像倒 T 字；母蟹钳尖带红色（俗称"涂了指甲油"），未成熟母蟹的脐是三角形，成熟母蟹（sook）是宽圆的半圆形。抱卵的母蟹腹下有一大团橙色到褐黑色的卵（sponge crab），各州一律要放回。
+  公蟹（jimmy）钳子是鲜艳的天蓝色，腹部的脐窄长像倒 T 字；母蟹钳尖带红色（俗称"涂了指甲油"），未成熟母蟹的脐是三角形，成熟母蟹（sook）是宽圆的半圆形。抱卵的母蟹腹下有一大团橙色到褐黑色的卵（sponge crab）。各州对母蟹、抱卵蟹的规定不同：多数州抱卵蟹一律放回，有的州（如弗吉尼亚）在部分时段可以留卵块亮橙色的或全部抱卵蟹，马里兰切萨皮克湾连不抱卵的母蟹也不准留，见各州法规。
   各州量法都是背甲最宽处、从一根侧刺尖量到另一根侧刺尖（point to point）。硬壳、软壳、将蜕壳（peeler，第五对脚桨边缘出现白线或红线）的最小尺寸往往不同。
 lookalikes:
   - name: 斑点梭子蟹（Lady Crab / Calico Crab）
@@ -21,13 +21,8 @@ lookalikes:
       license: CC-BY-NC-SA
       source_url: https://www.inaturalist.org/photos/119688474
   - name: 欧洲青蟹（European Green Crab）
-    scientific: Carcinus maenas
     note: 入侵种，个头小（一般不到 3 英寸），背甲前侧缘各有 5 个小齿、没有长侧刺，后脚不是桨状；多在礁石和码头下。常被当作钓黑鱼（tautog）的饵。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
-      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/6015089
+    species: european-green-crab
   - name: 大西洋石蟹（Atlantic Rock Crab）
     species: atlantic-rock-crab
     note: 背甲椭圆、边缘一排圆钝的小齿，没有长侧刺，后脚是尖的不是桨状，多在较冷的礁石和沙底。
@@ -63,7 +58,7 @@ how_to:
     船上：除上面的方法外，有的州允许在许可范围内放少量不可折叠的切萨皮克式蟹笼（Chesapeake-style crab pot），或在湾里放长绳挂饵的 trotline；这类工具多数州要另外的执照、标记和防龟装置，见各州法规。
   gear: 手线和鸡脖子/鸡腿或油鲱（bunker）、长柄抄网、可折叠蟹笼或蟹圈、量蟹尺（量侧刺尖到侧刺尖）、厚手套或长夹子、带盖的冷藏箱或篮子（蟹要保持湿冷、不要泡在水里）。
   best_time: 水温约 60°F（15°C）以上才活跃，美东北部大致 5 月到 10 月，越往南季节越长；秋天（劳动节以后）的蟹最大最满。涨潮、退潮有水流的时候比平潮好；清晨、傍晚和阴天也好。
-  tips: 鸡脖子用绳子绑牢、不用钩子，蟹会抱着饵不放；收线要慢而稳，蟹一受惊就松手。抓到后马上量，小于尺寸的和抱卵母蟹当场放回。蟹放冷藏箱里盖湿布或湿报纸、放冰袋但别让它泡在融化的冰水里，否则会死；死蟹不要吃。
+  tips: 鸡脖子用绳子绑牢、不用钩子，蟹会抱着饵不放；收线要慢而稳，蟹一受惊就松手。抓到后马上量，小于尺寸的当场放回；母蟹、抱卵蟹能不能留按本州规定，拿不准就放回。蟹放冷藏箱里盖湿布或湿报纸、放冰袋但别让它泡在融化的冰水里，否则会死；死蟹不要吃。
 eating:
   taste: 肉白、清甜、纤维细，蟹钳肉最结实；软壳蟹整只连壳可吃、口感酥脆多汁。
   prep: 活蟹刷洗后直接蒸或煮（约 15–20 分钟，壳变成橙红色），去掉背壳下的鳃（"蟹眉毛"）和胃。各地卫生部门普遍建议不吃蟹黄/肝胰脏（美国人叫 mustard 或 tomalley，绿黄色的部分），也不要用煮蟹的汤汁，因为污染物（PCBs、二噁英等）主要积在这里。只吃活着下锅的蟹。
@@ -74,6 +69,7 @@ safety:
     - 夹人很疼，从背甲后方抓或用夹子；蓝蟹比珍宝蟹凶得多。
     - 弧菌（Vibrio vulnificus 等）：夏季温暖的半咸水里天然存在。手上有伤口时不要碰海水和生蟹；被夹破或划伤后马上用肥皂和清水冲洗，伤口红肿发热、发烧要立即就医（有糖尿病、肝病、免疫力低下的人风险最高）。蟹要彻底煮熟，生蟹的汁水不要沾到熟食。
     - 大城市港口和工业河口（如纽约港、新泽西 Newark 湾一带）的蓝蟹 PCBs、二噁英、重金属偏高：新泽西禁止在 Newark Bay Complex 抓任何螃蟹；纽约州卫生局对纽约市水域的蓝蟹有限量食用建议。各地都建议不吃蟹黄、倒掉煮蟹水，孕妇和儿童更要少吃。
+    - 佐治亚 Brunswick 一带（旧化工厂和 Superfund 污染场址附近）：GA DNR 海岸资源处（CRD）提醒 Turtle River 中段、Purvis Creek 和 Gibson Creek 的蓝蟹多氯联苯（PCB）偏高，蟹肉可以按建议量吃，但蟹黄（绿色肝胰脏）不要吃，整只煮过的汤要倒掉，先去背壳、冲掉内脏和鳃再煮能减少摄入；GA EPD 2023 年食用指南建议 Turtle River 水系（Purvis、Gibson Creek 和上、中游）的蓝蟹每周最多吃 1 餐，Terry Creek、Dupree Creek 和 Back River 一带每月最多 1 餐，这几处的蛤、贻贝、牡蛎禁采也不要吃。
     - 采蟹和吃蟹前查所在州卫生部门的鱼蟹食用建议（fish & crab consumption advisory）。
 regulations:
   ma:

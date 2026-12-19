@@ -32,6 +32,15 @@ species:
       - shore
       - boat
     note: 6–9 月最好；鸡脖子手线、抄网或折叠蟹笼，每人每日 1 蒲式耳，硬壳公蟹 ≥5 英寸。
+  - id: white-perch
+    activities:
+      - shore
+      - boat
+    note: "Rappahannock 河半咸水和两条潮汐溪里常见；VMRC 不限尺寸和数量。公园在 Rt. 360 桥下游，用海水执照。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "钓底时常上钩；≥9 英寸、每日 25 条。VDH 建议 Rappahannock 河美洲鳗每月最多吃 2 餐。"
 best_time: 6–10 月（斑点鱼、黄花、蓝蟹）；秋季条纹鲈。
 access: 地址 1632 Belle Isle Rd., Lancaster, VA 22503。从 Warsaw 走 VA-3 东行转 SR-354，在 Somers 右转 SR-683 进公园。公园黎明到黄昏开放，入口自助缴停车费（现金或支票）。钓鱼码头在小船下水点旁边；也可以在 Humphreys、Rappahannock 两个野餐亭旁的河滩岸钓。
 mpa:

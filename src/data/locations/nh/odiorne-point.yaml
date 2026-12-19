@@ -38,6 +38,15 @@ species:
   - id: atlantic-mackerel
     activities:
       - shore
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "潮池石头下最常见的螃蟹之一；入侵种，不限量。"
+  - id: cunner
+    activities:
+      - shore
+      - dive
+    note: "Frost Point 防波堤和礁石边可钓，潜水常见。"
 best_time: 大退潮（负潮）前后 1–2 小时看潮池；春夏白天退潮好。钓条纹鲈 5–10 月清晨黄昏。
 access: 570 Ocean Blvd, Rye。旺季收门票（成人 $4，NH 65 岁以上居民免费），淡季无人值守时把钱投进自助收费箱。停车位有限，周末可提前网上预约；园内不准带宠物。Seacoast Science Center 另收门票，夏季每天 10:00–16:00 开放。北端船坡低潮时不能用。Sunken Forest 在公园南边 1A 公路路边停车处，翻过沙丘就到。
 mpa:

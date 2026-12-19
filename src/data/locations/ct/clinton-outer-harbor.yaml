@@ -31,6 +31,10 @@ species:
     activities:
       - tidepool
     note: 每日 ¼ bushel，不限尺寸。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "退潮时石头下、海草里很多；入侵种，不限量，16 岁以上要康州海水钓鱼执照（按饵料物种）。"
 best_time: 开放季（11/1–4/30）里的大退潮，低潮前后 1–2 小时；只能在日出前 30 分钟到日落后 30 分钟之间挖。
 access: 从 Clinton Town Beach 下滩，停在 Town Beach 停车场（某些时段要另买停车证；贝类许可不包括停车）。许可在 Andrews Memorial Town Hall 镇书记处（54 E Main St，电话 860-669-9101）买，只收现金或支票，要带驾照或居住证明；居民 $25、居民老人/军人 $15、非居民 $75、非居民老人/军人 $65、单日 $25。许可要一直挂在身上看得见。
 mpa:

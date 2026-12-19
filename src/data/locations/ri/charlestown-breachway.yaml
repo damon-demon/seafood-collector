@@ -50,6 +50,18 @@ species:
     activities:
       - shore
     note: 只限罗得岛居民，夏末秋初在池边用蟹网；5 英寸，每日 25 只，不留抱卵母蟹。
+  - id: cunner
+    activities:
+      - shore
+    note: "breachway 石堤边常见；不限尺寸、数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夜里在 breachway 和盐池边底钓可钓到，也常当条纹鲈饵；≥9 英寸，每日 25 条。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "盐池浅水和石堤下常见；州法规不限尺寸、数量。"
 best_time: 条纹鲈 5–6 月和 9–11 月；挖蛤选退潮；牡蛎季 9/15 起，扇贝 11 月第一个周六开季。
 access: Charlestown Breachway State Beach 在 Charlestown Beach Road 西端（州立海滩，夏季收停车费，停车场小、热天很快满）。breachway 旁有州立下水坡道（DEM 出入点 #3）通 Ninigret Pond 和 Block Island Sound，另有只供自带设备房车的州立营地。
 mpa:

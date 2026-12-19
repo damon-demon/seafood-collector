@@ -53,6 +53,15 @@ species:
     activities:
       - dive
     note: 州水域潜水徒手采 11/1–4/14，壳高 ≥3½ 英寸、带壳上岸；离岸 3 英里外禁止休闲采。
+  - id: cunner
+    activities:
+      - shore
+      - dive
+    note: "防波堤和 Ragged Neck 礁石边可钓。"
+  - id: acadian-redfish
+    activities:
+      - boat
+    note: "外海深水底钓的常见渔获；≥9 英寸、不限量。"
 best_time: 条纹鲈 5–10 月清晨、黄昏；鲭鱼 6–9 月；岸潜选无浪的平静天，冬季也有人潜。
 access: 州立码头在 1870 Ocean Blvd（Rye Harbor Marine Facility，季节性收费）；Rye Harbor State Park 在 1730 Ocean Blvd，计时停车（10/31 前收费），淡季无人值守。岸潜从州立公园停车场一侧沙滩最右端下水，岩石不平要小心。
 mpa:

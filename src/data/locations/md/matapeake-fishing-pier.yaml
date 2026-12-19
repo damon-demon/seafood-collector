@@ -39,6 +39,14 @@ species:
   - id: summer-flounder
     activities: [ shore ]
     note: 夏季偶尔有，6/1 起 ≥17½ 英寸。
+  - id: white-perch
+    activities:
+      - shore
+    note: "夏秋码头上常见；钩钓不限尺寸和数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "钩钓只在 1/1–8/31 可留，≥9 英寸、每日 25 条。"
 best_time: 6–10 月。
 access: 从 US-50/301 过 Bay Bridge 后走 Exit 37，沿 MD-8 往南约 2–3 英里到 Matapeake Clubhouse 旁的码头。码头由 Queen Anne's 县管理，钓鱼要另买码头许可，在现场买；在旁边下水要另买车辆许可。价格和开放时间以县政府页面为准。
 mpa:

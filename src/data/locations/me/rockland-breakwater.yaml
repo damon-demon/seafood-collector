@@ -16,6 +16,10 @@ species:
   - id: striped-bass
     activities: [ shore ]
     note: 偶尔有。只能留 28–31 英寸 1 条。
+  - id: cunner
+    activities:
+      - shore
+    note: "防波堤乱石边常见。"
 best_time: 鲭鱼、青鳕 7–9 月；涨潮时防波堤两侧都能钓。
 access: Route 1 北头转 Waldo Avenue，跟着"shore access"标牌走到 Samoset Road 尽头的防波堤入口。停车位很少。从岸边走到灯塔单程约 20–30 分钟，全程是不平的大石块。
 mpa:

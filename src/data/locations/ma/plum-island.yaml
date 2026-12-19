@@ -43,6 +43,18 @@ species:
     activities:
       - tidepool
     note: 保护区说泥滩也有竹蛏；Ipswich 规定至少 5 英寸、每日 1 个 10 夸脱桶。挖竹蛏时禁止携带或使用漂白剂。
+  - id: red-hake
+    activities:
+      - boat
+    note: "Captain's Fishing Parties 底钓航次常顺带钓到；不限尺寸、数量。"
+  - id: acadian-redfish
+    activities:
+      - boat
+    note: "外海深水底钓偶有；联邦水域 ≥9 英寸，不限量。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "岛后盐沼泥滩、石头下很多；先向 DMF 申请免费授权（LOA）。"
 best_time: 条纹鲈 5–10 月（清晨、黄昏、落潮河口急流）；蓝鱼 8 月底–9 月；保护区海滩大部分 4/1 到 8 月中关闭，8/15 以后才能在大部分海滩钓，8/15–10/31 可以夜钓（要保护区许可）。挖软壳蛤看镇开放日和潮汐，落潮前后最好。
 access: 从 Newburyport 走 Plum Island Turnpike 上岛。岛北端（Plum Island Point、河口防波堤）在 Newbury/Newburyport 一侧，停车位少。保护区入口在岛中部（6 Plum Island Turnpike 是总部），收入园费或用年票，日出到日落开放；只能步行或划无动力船进入泥滩，不准在盐沼上走或钓鱼。
 mpa:

@@ -27,6 +27,10 @@ species:
   - id: blue-crab
     activities: [ boat ]
     note: 自己开船放 trotline 或折叠蟹笼要捕蟹执照或捕蟹船执照；这里算湾体，捕蟹到下午 5 点结束。
+  - id: white-perch
+    activities:
+      - boat
+    note: "夏季（尤其 8 月条纹鲈禁钓时）船家常带客钓白鲈；钩钓不限尺寸和数量。"
 best_time: 5–7 月和 9–11 月条纹鲈；8 月湾内禁钓条纹鲈，船家改钓白鲈、蓝鲶。
 access: 从 US-301 或 MD-213 到 Chestertown，再走 MD-20 往西约 13 英里到 Rock Hall 镇。港口在镇西南的 Rock Hall Ave 尽头，周围有多个码头和公共下水坡道。
 mpa:

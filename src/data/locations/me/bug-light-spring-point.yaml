@@ -18,6 +18,10 @@ species:
   - id: bluefish
     activities: [ shore ]
     note: 盛夏偶有。
+  - id: cunner
+    activities:
+      - shore
+    note: "Spring Point 防波堤石缝边常见，缅因不限尺寸和数量。"
 best_time: 鲭鱼 7–9 月；条纹鲈 6–10 月，涨潮和清晨傍晚最好。
 access: 都在 South Portland 的 Route 77 边。Bug Light 旁是 South Portland 市立船坡（有大停车场、简易厕所，下水收费）。Spring Point Ledge 防波堤在 Southern Maine Community College 校园旁，停车位有限。
 mpa:

@@ -1,7 +1,7 @@
 name_zh: 北方王鱼
 name_en: Northern Kingfish
 scientific: Menticirrhus saxatilis
-aliases: [ 北方石首鱼, 北方须鱼, kingfish, northern whiting, king whiting, sea mullet（北卡、弗吉尼亚叫法）, roundhead ]
+aliases: [ 北方石首鱼, 北方须鱼, kingfish, whiting, northern whiting, king whiting, sea mullet（北卡、弗吉尼亚叫法）, roundhead ]
 category: fish
 fish_group: drum
 edibility: 4
@@ -35,6 +35,8 @@ distribution:
   nc: [ northern-obx, hatteras-ocracoke, crystal-coast, cape-fear, brunswick ]
   sc: [ grand-strand, charleston, edisto-beaufort, hilton-head ]
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
+  ny: [ nyc, south-shore ]
+  nj: [ north, central, south, delaware-bay ]
 how_to:
   methods: 底钓：两钩高低钩配小号细长钩或圆钩，挂沙蚕（bloodworm）、小段鱿鱼条、虾肉、沙蟹（mole crab）或人工饵条，抛到海滩浅槽、沙洲缺口或码头下，绷紧线等待；咬口是一连串轻敲。湾口和 inlet 附近船上慢漂也能钓到。
   gear: 海滩用 8–10 英尺冲浪竿配 2–4 盎司金字塔铅坠，码头用 7 英尺中轻型竿；#4–#1 小钩，钩子小上鱼率高。
@@ -120,6 +122,40 @@ regulations:
     sources:
       - title: 佐治亚 CRD：Recreational finfish season, limits, and sizes
         url: https://coastalgadnr.org/Limits
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: DEC 休闲海钓限额表和 6 NYCRR 40.1 都没有列北方无鳔石首鱼（northern kingfish），纽约州水域没有尺寸、数量和季节限制。夏季（大约 7–9 月）在纽约市和长岛南岸的冲浪区、入海口附近时有钓获，数量每年差别很大。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 钩钓。
+    other:
+      - 纽约不是它的主要产地，个头多半不大；只留够吃的。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: DEC 休闲海钓登记（谁需要登记）
+        url: https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 新泽西没有北方无鳔石首鱼（kingfish）的州尺寸、季节或数量规定（州规定表未列）；7–9 月在冲浪区、海湾和近岸最常见，是夏季冲浪钓的主要目标之一。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 无州规定。
+    bag_limit: 无州规定（不限）。
+    methods: 钩钓（竿钓或手线）。
+    other:
+      - 新泽西禁止浪费（Wanton Waste）：故意弄死的鱼即使没有限额也要留着，不能扔回水里。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鱼类规定（钓法、饵鱼网具、禁止浪费、禁捕物种，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers（各鱼种出现水域与月份表）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/236726310/medium.jpg

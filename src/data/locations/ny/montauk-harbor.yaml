@@ -47,6 +47,14 @@ species:
     activities:
       - boat
     note: 夏秋近海和远海；按 NOAA 当年公告，2026 年每船每日 2 条（27–73 英寸），trophy 已关闭。
+  - id: cunner
+    activities:
+      - boat
+    note: "黑鲷、黑鲈航次的常见副渔获；不限量。"
+  - id: red-hake
+    activities:
+      - boat
+    note: "冬春外海沉船、深水底钓时偶尔钓到（ling）；州和联邦水域都不限量。"
 best_time: 全年有船；fluke 5–10 月，黑鲈、porgy 7–11 月，黑鱼 10–12 月，金枪鱼和 tilefish 长航次夏秋。
 access: 开车走 NY-27（Montauk Hwy）到 Montauk 村，过村子往北走 West Lake Drive 到港口，各船码头有停车场。不开车可坐 LIRR Montauk 线到终点 Montauk 站，再打车约 5 分钟。从纽约市开车约 3 小时。
 mpa:

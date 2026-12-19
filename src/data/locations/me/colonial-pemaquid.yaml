@@ -16,6 +16,10 @@ species:
     note: 夏秋码头边有小青鳕。
   - id: striped-bass
     activities: [ shore ]
+  - id: cunner
+    activities:
+      - shore
+    note: "码头和礁石边常见。"
 best_time: 鲭鱼 7–9 月；条纹鲈 6–10 月。
 access: 从 Route 130 转 Huddle Road 到 Colonial Pemaquid。有几个停车场和柏油/碎石船坡，停车和用船坡免费，洗手间在博物馆旁；进古堡展馆要另买票。
 mpa:

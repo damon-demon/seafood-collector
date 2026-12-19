@@ -1,0 +1,112 @@
+name_zh: 大西洋红鲉
+name_en: Acadian Redfish
+scientific: Sebastes fasciatus
+aliases: [ 红鲉, 大西洋红石斑, 红鱼, redfish, ocean perch, Acadian redfish, rosefish, red perch ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 和美西的石斑（rockfish）是同一属，肉白、细嫩、微甜，整条清蒸或红烧都好吃；超市里的"ocean perch"鱼片多半就是它。注意美国南方说的 redfish 是红鼓（red drum），不是这种鱼。
+activities: [ boat ]
+summary: 缅因湾深水里的"大西洋石斑"，通体橙红、大眼睛，成群贴着深水泥底和礁区，船钓鳕鱼、青鳕时一串钩能上好几条。长得极慢、能活 50 年以上，资源在上世纪被过度捕捞，经过多年严格管理到 2010 年代初才恢复。从深水拉上来会胀肚、眼睛鼓出，放回很难存活，钓够了就换地方。
+identification: |
+  外形和美西的石斑几乎一样：身体椭圆、略侧扁，头大、眼睛很大，头部有多根骨棘，鳃盖上有尖棘。通体鲜橙红到红色，腹部略浅；背鳍前段是一排粗硬的棘，后段软条。
+  常见 8–14 英寸（20–35 cm）、半磅到 2 磅，最大约 18 英寸。卵胎生（母鱼直接产出仔鱼）。和同在北大西洋的深水红鲉（Sebastes mentella）外形几乎无法区分，渔业上通常合在一起叫 redfish。
+lookalikes:
+  - name: 深水红鲉（Deepwater Redfish）
+    scientific: Sebastes mentella
+    note: 外形几乎一样，主要在加拿大更深的海域；美国缅因湾钓到的基本都是大西洋红鲉，规定上也按 redfish 统一管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/112450119/medium.jpg
+      credit: (c) Bradley Rasmussen, some rights reserved (CC BY-NC), uploaded by Bradley Rasmussen
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/112450119
+  - name: 黑腹无鳔鲉（Blackbelly Rosefish）
+    scientific: Helicolenus dactylopterus
+    note: 同样红色、大眼、在深水，主要在新英格兰以南的大陆架外缘；嘴里和腹腔内壁是黑色的，体侧常有深色斑块。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/256319001/medium.jpg
+      credit: (c) Andrzej Otrębski, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/256319001
+habitat: |
+  北大西洋西部冷水鱼，美国这边主要在缅因湾、乔治浅滩和大南海峡（Great South Channel）一带，科德角以南很少。
+  生活在 150–1,000 英尺（约 45–300 m）的深水，多在泥底、深水盆地边缘和礁石附近，白天聚群贴底，夜里上浮觅食小虾、磷虾和小鱼。移动范围小、生长极慢，要很多年才长到可以留的个头。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod ]
+how_to:
+  methods: 深水底钓：在缅因湾 200–600 英尺的深水泥底、礁区边上下串钩（2–3 个钩），挂鲱鱼、鲭鱼条或蛤肉、鱿鱼条放到底；也可以用金属铁板（jig）加上面的挂饵钩（teaser）。鳕鱼、青鳕、黑线鳕的全天船常顺带钓到一桶。
+  gear: 中重型船竿，50–65 磅编织线，8–16 盎司铅坠或同等重量的铁板；深水手摇很累，有条件可以用电动轮。
+  best_time: 缅因湾全年都有，夏秋出海条件最好；深水底层鱼群稳定，跟着船长找到鱼群后一般连续上鱼。
+  tips: 红鲉有鳔，从深水拉上来会胀肚、眼睛鼓出、胃翻出嘴外，基本无法存活放回；按需要留够就换钓别的鱼，必须放回时用深水放流器（descending device）送回底层。
+eating:
+  taste: 肉白、细嫩、微甜，鲜度好时完全不腥，口感接近美西石斑。
+  prep: 冰鲜，去鳞去内脏整条蒸，或切成去皮鱼片；先剪掉背鳍、臀鳍和鳃盖上的硬棘。鱼头鱼骨熬汤很鲜。
+  recipes: [ 清蒸红鱼, 红烧红鱼, 红鱼鱼片粥, 椒盐炸红鱼块, 鱼头豆腐汤 ]
+safety:
+  level: caution
+  notes:
+    - 背鳍、鳃盖和头部的骨棘很尖，被扎到又疼又容易发炎，处理时戴手套。
+    - 缅因湾外海冷水、风浪大，出海穿救生衣，晕船的人提前吃药。
+regulations:
+  me:
+    status: open
+    status_note: 全年开放，最小 9 英寸，不限数量；缅因州水域和联邦水域相同。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
+    min_size: 全长 9 英寸（约 22.9 cm）。
+    bag_limit: 不限。
+    methods: 钩钓。
+    other:
+      - 鱼片可以小于最小尺寸，但必须来自合法尺寸的鱼，而且不能卖；联邦水域切片要保留一点皮。
+      - 红鲉多在 300 英尺以上的深水，一般要坐外海底钓船。Boothbay、Sheepscot 湾的底栖鱼禁捕区每年 5/1–6/30 禁止用任何渔具钓底栖鱼（红鲉在名单里）。
+      - 休闲船也受联邦 Whaleback 鳕鱼产卵保护区限制（缅因南部、新罕布什尔外海），出海前查 NOAA。
+    sources:
+      - title: 13-188 C.M.R. ch. 34 §06 Recreational Groundfish Restrictions（红鲉 9 英寸，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-34-SS-06
+      - title: 13-188 C.M.R. ch. 34 §03 Groundfish Spawning Closures（Boothbay–Sheepscot 湾 5/1–6/30 关闭，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-34-SS-03
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 全年开放，最小 9 英寸，不限数量；州水域和联邦水域相同。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 全长 9 英寸（约 23 cm）。
+    bag_limit: 不限。
+    methods: 钩钓。
+    other:
+      - 所有底栖鱼（groundfish，红鲉在内）切片去皮后，每片要保留至少 2 平方英寸连在一起的皮以便辨认。
+      - 红鲉在外海深水（Jeffreys Ledge 等），一般坐全天底钓出租船。Isles of Shoals 以南的鳕鱼产卵保护区（CSPA）每年 4、5、6 月禁止钓、持有底栖鱼（州水域部分只允许 1 盎司以下配重或假饵的手钓）。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 15 页 Redfish、第 6 页底栖鱼定义）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Cod Spawning Protection Area
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/cod-spawning-protection-area
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 全年开放、不限数量；州水域不限尺寸，联邦水域至少 9 英寸。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 州水域不限；联邦水域（离岸 3 英里外）至少 9 英寸（约 23 cm）。
+    bag_limit: 不限。
+    other:
+      - 红鱼生活在缅因湾较深的水里，船钓多在离岸较远的深水渔场，出租船去的地方多属联邦水域，按 9 英寸算。
+      - 冬季鳕鱼保护关闭区 11/15–1/31 禁止钩钓（范围见 322 CMR 8.07 地图）。
+      - 在船上切片的，每片至少留 2 平方英寸的皮（州规定）；联邦规定切片要带皮、大小要和合法尺寸的鱼相当。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 322 CMR 6.03 Regulated Multi-species Groundfish（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-03
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/25977998/medium.jpeg
+  credit: (c) J.D. Willson, some rights reserved (CC BY-NC), uploaded by J.D. Willson
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/25977998

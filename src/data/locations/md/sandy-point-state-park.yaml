@@ -31,6 +31,15 @@ species:
   - id: atlantic-menhaden
     activities: [ shore ]
     note: 可以用手抛网（半径 ≤10 英尺）抓来做饵，不限量。
+  - id: white-perch
+    activities:
+      - shore
+      - boat
+    note: "夏秋石堤、捕蟹码头和桥墩附近都很多；钩钓不限尺寸和数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "钩钓只在 1/1–8/31 可留，≥9 英寸、每日 25 条。"
 best_time: 6–10 月捕蟹、钓 spot 和 croaker；4–5 月和 10–11 月条纹鲈（4 月只能钓了放，以当年规定为准）。
 access: 从 US-50/301 往东，过 Bay Bridge 前最后一个出口（Exit 32）进公园。日间开放 7:00 到日落，收门票（价格以州公园官网为准）。钓鱼和下水 24 小时开放，但入园的人都必须在钓鱼，小孩也算。游泳区内禁止钓鱼，只能在沙滩标示的钓鱼区和防波堤钓。
 mpa:

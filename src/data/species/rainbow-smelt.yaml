@@ -1,0 +1,141 @@
+name_zh: 虹胡瓜鱼
+name_en: Rainbow Smelt
+scientific: Osmerus mordax
+aliases: [ 胡瓜鱼, 美洲胡瓜鱼, smelt, rainbow smelt, American smelt, frost fish ]
+category: fish
+fish_group: baitfish
+edibility: 4
+edibility_note: 新鲜时有一股黄瓜般的清香（"胡瓜鱼"名字的来历），肉细嫩微甜，整条裹粉油炸、连骨带刺一起吃是新英格兰冬天的传统吃法；个头小，处理只需去头去内脏。
+activities: [ shore ]
+summary: 新英格兰河口冬季的银色小鱼，秋冬聚在河口、码头和潮汐河里，缅因、新罕布什尔一带冬天在冰上搭小屋钓它；钓法简单、一晚能钓一桶，整条炸着吃很香。各州对季节、限额、能不能用网分得很细，春季产卵期很多地方禁捕。
+identification: |
+  身体细长、略侧扁，像一根银色的小铅笔，常见 6–9 英寸（15–23 cm），大的可到 12 英寸左右。背部橄榄绿到深绿，体侧银白，在光下泛紫、粉、蓝色的彩虹光泽（rainbow 的由来）；刚出水时闻起来有新鲜黄瓜味。
+  嘴大，下颌略突出，上颌骨向后延伸到眼睛中部以下；嘴里（包括舌头上）有明显的尖牙，这是和银汉鱼、小鲱鱼区分的好方法。背鳍一个，背后靠近尾柄有一个没有鳍条的小脂鳍（adipose fin）；尾鳍分叉。
+lookalikes:
+  - name: 大西洋银汉鱼（Atlantic Silverside）
+    scientific: Menidia menidia
+    note: 同样细长、银色，在海湾浅水成群；但有两个背鳍、没有脂鳍，体侧有一条明显的银色纵带，嘴小、没有尖牙。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/762245839/medium.jpg
+      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/762245839
+  - name: 河鲱（Alewife / Blueback Herring）
+    scientific: Alosa pseudoharengus
+    note: 体高而侧扁、腹部有锯齿状棱鳞，没有脂鳍、嘴里基本没牙；春季也溯河产卵，多个州全面禁止持有，钓到要放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/263780887/medium.jpg
+      credit: (c) joethenaturalist, some rights reserved (CC BY-NC), uploaded by joethenaturalist
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/263780887
+habitat: |
+  北美大西洋沿岸的溯河性小鱼（海里长大、回淡水产卵）。历史上从加拿大拉布拉多分布到新泽西一带，如今在长岛海峡以南已很少见，美国这边主要在缅因、新罕布什尔和马萨诸塞的河口；也有终生生活在湖里的陆封种群。
+  夏天在近岸较冷的海水里，秋冬回到河口和潮汐河段聚群越冬；早春（大约 3–5 月）冰化后夜里成群游进感潮上限附近的淡水小溪，把带黏性的卵产在砾石和水草上。资源在南新英格兰明显减少，多个州在产卵期禁捕、禁止在溪里用网。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth, great-bay ]
+  ma: [ north-shore, boston-harbor, south-shore ]
+how_to:
+  methods: |
+    冰钓：缅因等北方州冬天在潮汐河的冰面上搭"smelt camp"小屋，屋里开冰缝，挂一排细线小钩，随潮水上下调深度；不少地方有按晚出租的冰钓小屋。
+    岸钓：秋冬夜里在河口码头、浮桥、防波堤上，用小钩挂沙蚕、血蚕碎块或草虾，放在中下层；一根线上可以挂几个小钩。
+    抄网：只有少数州、少数时段允许用手抄网（dip net），先查本州规定。
+  gear: 轻竿或手线，2–6 磅细线，#6–#10 小钩或成串的小鱼钩，小铅坠；夜钓带头灯或灯笼（灯光会引鱼）。饵用沙蚕、血蚕切小段、草虾，或切一小条胡瓜鱼肉。
+  best_time: 秋末到冬季（大约 10 月到次年 2–3 月）最好，夜里和涨潮前后咬口最密；冰钓季大约 12 月底到 3 月，看当年结冰情况。春季产卵期很多州禁捕或限捕。
+  tips: 咬口很轻，竿尖或线一动就提；鱼群会随潮水移动深度，没口时上下换深度。钓上来马上放进冰水里，保持鲜味。
+eating:
+  taste: 肉白、细嫩、微甜，炸好后骨头酥脆可以一起吃；有淡淡的黄瓜清香，煮熟后基本闻不到。
+  prep: 剪掉头、挤掉内脏，冲洗干净沥干；小的整条裹薄粉油炸，大的可以从背部剖开去骨。
+  recipes: [ 椒盐炸胡瓜鱼, 日式胡瓜鱼天妇罗, 南蛮渍（炸后浸醋）, 香煎胡瓜鱼 ]
+safety:
+  level: low
+  notes:
+    - 潮汐河的冰受水流冲刷，厚度很不均匀，比湖冰危险；不要独自上冰，先问当地冰钓小屋或镇上的冰况，带冰锥和救生绳。
+    - 冬夜岸钓注意码头结冰打滑和低温。
+    - 内陆湖里的陆封胡瓜鱼按淡水规定管理，部分湖泊有汞的食用建议。
+regulations:
+  me:
+    status: restricted
+    status_note: 全年都有地方能钓，但按 DMR 的三个胡瓜鱼管理区（和本站 1/2/3 区的划法不同）规定不同：Owls Head 灯塔以西的胡瓜鱼 1 区 2/1–9/30 只准在冰上竿钓、10/1–1/31 只准竿钓；Owls Head 以东到 Naskeag Point 的 2 区 3/15–6/30 每日 1 夸脱、周二周三禁钓；Naskeag Point 以东的 3 区 7/1–3/14 不限量。全州都不准站在水里钓胡瓜鱼。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记，租用持证经营者冰钓小屋（smelt camp）的人也免登记。
+    min_size: 没有最小尺寸。
+    bag_limit: 按 DMR 胡瓜鱼管理区和日期：1 区 3/15–9/30 每人每日 2 夸脱（quart，约 1.9 升），10/1–3/14 每日 4 夸脱；2 区 3/15–6/30 每日 1 夸脱，7/1–3/14 每日 4 夸脱；3 区 3/15–6/30 每日 2 夸脱，7/1–3/14 不限量。
+    seasons:
+      - zones:
+          - zone-1
+        area: New Hampshire 州界至 Owls Head 灯塔（Rockland 港南口）以西（DMR 胡瓜鱼 1 区）
+        open:
+          - from: 10-01
+            to: 03-31
+        note: 10/1–1/31 只能竿钓（hook and line）；2/1–9/30 只能在冰上竿钓，冰化以后到 9/30 实际上不能钓。3/15–9/30 每日 2 夸脱，10/1–3/14 每日 4 夸脱。Kennebec 等潮汐河的冬季冰钓小屋都在这一区。本站 1 区里 Owls Head 灯塔以东的 Penobscot 湾西岸属胡瓜鱼 2 区，按下一条规定，边界以 DMR 为准。
+      - zones:
+          - zone-2
+        area: Owls Head 灯塔以东至 Naskeag Point（Brooklin），含 Penobscot 河、Castine、Deer Isle、Stonington（DMR 胡瓜鱼 2 区）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 3/15–6/30 可用手抄网（dip net）或竿钓，每日 1 夸脱，每周二、周三禁钓；7/1–3/14 只能竿钓，每日 4 夸脱。
+      - zones:
+          - zone-2
+          - zone-3
+        area: Naskeag Point 以东到加拿大边界：Blue Hill 湾、Mount Desert 岛、Schoodic、Downeast 和 Cobscook 湾（DMR 胡瓜鱼 3 区）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 只能用手抄网或竿钓；3/15–6/30 每日 2 夸脱，7/1–3/14 不限量。
+    methods: 竿钓（hook and line，含冰钓）；手抄网只在胡瓜鱼 2 区 3/15–6/30 和 3 区可以用。全州禁止站在海水或潮汐河、溪的水里钓胡瓜鱼。
+    other:
+      - 春季（约 3–6 月）胡瓜鱼上溯小溪产卵，各区春季限额都更严，请别在产卵溪里扰动。
+      - Washington 县几条潮汐河（East Machias、Pleasant、Narraguagus、Indian、Harrington、Chandler 河等）每年 1/1 至 4/1 或 4/10 允许持商业执照的人用刺网、袋网捕捞，休闲钓仍按上面的规定。
+      - 内陆淡水湖里的胡瓜鱼归缅因内陆渔业与野生动物局（IF&W）管，规定不同，本站不含。
+    sources:
+      - title: 13-188 C.M.R. ch. 40 §12 Taking of smelts from the coastal waters of Maine（DMR 胡瓜鱼规定，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-40-SS-12
+      - title: 12 MRSA §6312 海水休闲钓鱼登记（含冰钓小屋租客免登记，缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6312.html
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 全年开放，每人每日 4 液体夸脱（liquid quart），不限尺寸，要保留头尾。冬季 Great Bay 各支流结冰时冰钓最热门。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 没有最小尺寸。
+    bag_limit: 每人每日 4 液体夸脱（约 3.8 升），头尾要完整。
+    methods: 竿钓（岸钓、冰钓）。用网要先办免费的 Harvest Permit（Durham 办公室）：每年 3/1–12/15 禁止在 Portsmouth Memorial 大桥以内的州水域用网或 weir 捕胡瓜鱼；手持的 bow net、手抄网只能在 Oyster、Squamscott、Bellamy、Lamprey 河用；拖网（seine）禁止捕胡瓜鱼。
+    other:
+      - Fish and Game 冬季在冰上做胡瓜鱼调查（Winter Smelt Survey），遇到调查员请配合。
+      - 有鱼道（fishway）的水坝周边水域禁止钓鱼。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 15 页 Rainbow Smelt、第 20 页 Coastal Harvest）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 3/15–6/15（溯河产卵期）禁止钓留；其余时间每人每日最多 50 条，只准钩钓。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 不限尺寸。
+    bag_limit: 每人每 24 小时最多 50 条（取自州沿海水域）。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 03-14
+          - from: 06-16
+            to: 12-31
+        note: 3/15–6/15 禁止钓留胡瓜鱼（M.G.L. c.130 §34），期间钓到要立即放回。
+    methods: 只能钩钓（hook-and-line），不能用网（M.G.L. c.130 §35）。
+    other:
+      - DMF 手册：全州沿海的河口、潮汐河入海口和河道里都有，9 月到次年 2 月最好钓（冰钓或岸钓，饵用沙蚕、血蚕、草虾、小饵鱼，在鱼群里慢慢上下逗饵）；晚冬早春溯河产卵前也能钓到。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 322 CMR 6.23 Rainbow Smelt Restrictions（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-23
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，常见鱼种 Rainbow Smelt）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/32046130/medium.jpg
+  credit: (c) Claude Nozères, some rights reserved (CC BY-NC), uploaded by Claude Nozères
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/32046130

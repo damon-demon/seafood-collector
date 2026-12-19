@@ -44,6 +44,10 @@ species:
     activities:
       - shore
     note: 岸钓 ≥9½ 英寸、每日 30 条。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "潮间带石头和海草下常见的入侵种，可以随便抓（每人每天螃蟹合计 50 只），不要带到别处放生。"
 best_time: 挖蛤 5–10 月水暖时最舒服（Little Bay 东北部 5/1–10/31 季节性关闭，要避开）；扇贝 11 月起；钓鱼 5–11 月。
 access: 开车走 NY-25（Main Rd）往东过 Orient 村，在 Orient Point 渡轮码头前右转进公园。没有公共交通直达（LIRR 到 Greenport 后打车约 15 分钟）。旺季白天收停车费（2026 年 $8，旺季 $10）。公园电话 (631) 323-2440。
 mpa:

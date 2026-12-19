@@ -38,6 +38,8 @@ distribution:
   ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
   la: [ east, delta, central, atchafalaya, southwest, offshore ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  ny: [ south-shore, east-end ]
+  nj: [ central, south ]
 how_to:
   methods: |
     看鱼抛投（sight casting）：晴天平静时在浅滩、浮标、航道标志周围慢船巡游，看到水面下的军曹鱼（或跟着鳐鱼群的鱼）后，把 bucktail 鹿毛钩、大号软胶鳗鱼、活鳗鱼抛到鱼前方。
@@ -248,6 +250,35 @@ regulations:
         url: https://www.ecfr.gov/current/title-50/section-622.382
       - title: TPWD 在联邦水域钓鱼
         url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/fishing-in-federal-waters
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 全年开放，≥43 英寸。纽约不是军曹鱼的主要产地，夏末秋初偶尔在长岛南岸外海和 Montauk 一带出现。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 43 英寸（约 109 cm）全长。
+    bag_limit: 岸钓每人每日 1 条；船钓每人 1 条、每船每日最多 2 条。
+    methods: 钩钓。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 全年开放；2026 年起每人每日 1 条、每船最多 2 条，≥43 英寸。新泽西只在盛夏偶尔有，多在南部外海和 Cape May 一带的浅滩。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 43 英寸（约 109 cm）全长。
+    bag_limit: 每人每日 1 条，每船最多 2 条。
+    methods: 钩钓或鱼枪。
+    other:
+      - 有最小尺寸的鱼不准在海上切片（15 人以上的派对船可申请切片许可）。
+      - 新泽西的规定适用于在新泽西州水域持有或在新泽西上岸的鱼，不管在哪里钓的。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers（2026 年军曹鱼限额变更说明）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/19249056/medium.jpg

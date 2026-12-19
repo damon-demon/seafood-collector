@@ -39,6 +39,18 @@ species:
     activities:
       - shore
     note: 夏秋；硬壳 ≥4½ 英寸，抱卵母蟹放回。
+  - id: cunner
+    activities:
+      - shore
+    note: "护岸乱石边常见，钓黑鲷时的副渔获；不限量。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "护岸石缝里有，抓来当黑鲷饵；不限量（每人每天螃蟹合计 50 只），用作饵前要先弄死。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夏夜底钓偶尔上钩；≥9 英寸、每日 25 条。"
 best_time: 4–11 月；4–5 月冬比目鱼，6–9 月 porgy、fluke、蓝蟹，10–11 月黑鱼和条纹鲈。
 access: 坐地铁 6 线到终点 Pelham Bay Park，转 Bx29 公交到 City Island Rd 或 Orchard Beach，City Island 大桥大陆一侧下车。开车走 I-95 或 Hutchinson River Pkwy 到 Orchard Beach/City Island 出口；夏季 Orchard Beach 停车场收费。
 mpa:

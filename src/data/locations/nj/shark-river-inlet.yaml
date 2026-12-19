@@ -31,6 +31,14 @@ species:
     activities:
       - shore
     note: 防波堤边偶有；≥12.5 英寸。
+  - id: cunner
+    activities:
+      - shore
+    note: "防波堤石缝边常见；州规定不限。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "防波堤乱石里很多，用抄网或折叠蟹笼抓来当钓黑鲷的饵；按蟹类每人每日 1 蒲式耳以内，抱卵母蟹放回。"
 best_time: 10–12 月条纹鲈和黑鱼最好；夏季 fluke。
 access: 开车到 Belmar 或 Avon-by-the-Sea 沿海的 Ocean Ave，入海口在两镇交界；NJ Transit North Jersey Coast Line 的 Belmar 站步行约 15 分钟。夏季这一带海滩一般要镇海滩证（beach badge），防波堤和停车的具体规定本站未能核实，以现场标示为准。
 mpa:

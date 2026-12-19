@@ -36,6 +36,10 @@ species:
       - shore
     no_take: true
     note: 海滩上常有冲上来的浪蛤，但 Gateway 国家休闲区所有水域禁止采贝。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: "夏季（7–9 月）冲浪区小钩配沙蚕、蛤肉；州规定不限。"
 best_time: 春季 4–6 月、秋季 9–12 月；夏季白天有救生员的海滩不能钓，去 Fishing Beach 等允许钓鱼的地方。
 access: 开车走 NJ-36 过 Highlands 大桥进入 Sandy Hook，国家公园没有门票，但阵亡将士纪念日到劳动节海滩停车收费（只收电子支付）。晚上 9 点到早上 6 点钓鱼要 Gateway Fishing Access Pass（每年 3 月在 Recreation.gov 网上卖，2026 年已售完）。夏季可从曼哈顿坐 Seastreak 的 Sandy Hook 季节渡轮。
 mpa:

@@ -49,6 +49,10 @@ species:
     activities:
       - shore
     note: 每日 1 条、16 英寸。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "退潮时 Charles Island 沙洲两侧石头下常见；入侵种，不限量，16 岁以上要康州海水钓鱼执照（按饵料物种）。注意沙洲涨潮被淹。"
 best_time: 挖蛤选大退潮（新月、满月前后）低潮前后 1–2 小时；钓鱼春、秋最好，涨潮时沙洲两边的水流会带来饵鱼。
 access: 公园每天 8:00 到日落开放；康州车牌免费，外州车牌收停车费。夜钓停车：Surf Avenue 尽头右转 East Broadway，到街尾的 after-hours fishing 停车场。3/4 英里木栈道连到 Milford 市的 Walnut Beach。贝类区不要许可，但每次挖之前打 DoAg 203-874-0696（选第 4 项）确认开放。
 mpa:

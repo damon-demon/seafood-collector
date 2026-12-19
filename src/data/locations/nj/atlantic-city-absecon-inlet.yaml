@@ -31,6 +31,18 @@ species:
     activities:
       - shore
     note: 春末夏初；≥13 英寸、每日 1 条。
+  - id: cunner
+    activities:
+      - shore
+    note: "护堤石缝边常见，钓黑鲷时的偷饵鱼；州规定不限。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "防波堤乱石里很多，用抄网或折叠蟹笼抓来当钓黑鲷的饵；按蟹类每人每日 1 蒲式耳以内，抱卵母蟹放回。"
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: "夏季（7–9 月）附近沙滩冲浪区小钩配沙蚕、蛤肉；州规定不限。"
 best_time: 4–12 月；秋季条纹鲈和黑鱼最好。
 access: Atlantic City Expressway 或 US-30 进城，沿 Pacific Ave 往北到城市北端的 Absecon 灯塔和 Gardner's Basin 一带，就是入海口岸边。NJ Transit Atlantic City Line 火车和纽约、费城来的长途大巴都到 Atlantic City，再打车或坐市内公交。具体哪段护堤允许钓鱼、停车规定本站未能核实，以现场标示为准。
 mpa:

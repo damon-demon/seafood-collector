@@ -27,6 +27,14 @@ species:
     activities:
       - shore
     note: 运河护岸石块间，用绿蟹作饵。至少 16 英寸，季节性限额（1–3 月关闭）。
+  - id: cunner
+    activities:
+      - shore
+    note: "两岸石护岸边很多，平潮时好钓；不限尺寸、数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夜里沿岸底钓可钓到，也常当条纹鲈活饵；≥9 英寸，每日 25 条。"
 best_time: 条纹鲈 5 月中到 10 月；看运河潮流表（东流、西流转换前后鱼最活跃）。夏季白天人多，清晨最好。
 access: 两岸都有免费停车场和维护道路，例如北岸 Bournedale 的 Herring Run 停车场（Rt 6 旁）、东口 Sandwich 的 Canal Basin 和 Scusset Beach 州立公园（收停车费）。运河归美国陆军工程兵团（USACE）管理，沿岸有使用规定告示。
 mpa:

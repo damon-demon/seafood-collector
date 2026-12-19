@@ -35,6 +35,14 @@ species:
     activities:
       - shore
     note: 6–10 月，手线、折叠蟹笼；硬壳 ≥5 英寸、每人每日 1 蒲式耳。
+  - id: white-perch
+    activities:
+      - shore
+    note: "夏秋码头上很常见，用沙蚕、草虾钓底；≥8 英寸、不限量。食用建议：这一段特拉华湾白鲈每年最多 6 餐。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夜里钓底常上钩；≥9 英寸、每日 25 条。食用建议：特拉华湾美洲鳗每年最多 3 餐，育龄女性和儿童不要吃。"
 best_time: 5–10 月；涨潮前后和傍晚。
 access: 从 Smyrna 走 DE-6（Woodland Beach Rd）往东到底，码头在海湾一侧（DNREC 潮汐钓鱼点 #9，Duck Creek 一侧 #10 是两车道坡道）。DNREC 的潮汐钓鱼点不需要 Conservation Access Pass。
 mpa:

@@ -40,6 +40,19 @@ species:
     activities:
       - boat
     note: 夏秋峡谷航次；≥27 英寸、每人每日 3 条。
+  - id: cunner
+    activities:
+      - shore
+      - boat
+    note: "防波堤和外海沉船上常见；州规定不限。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "防波堤乱石里很多，用抄网或折叠蟹笼抓来当钓黑鲷的饵；按蟹类每人每日 1 蒲式耳以内，抱卵母蟹放回。"
+  - id: red-hake
+    activities:
+      - boat
+    note: "冬春外海沉船底钓时的兼获（当地叫 ling）；州和联邦都不限。"
 best_time: 防波堤 4–12 月，秋季条纹鲈和黑鱼最好；出海船夏秋。
 access: 开车走 Garden State Pkwy 63 出口转 NJ-72 过桥上 Long Beach Island，左转沿 Long Beach Blvd 一直往北到 Barnegat Light 镇和灯塔州立公园。没有公共交通直达。州立公园的开放时间和停车规定本站未能核实（NJ 州立公园网站有机器人防护），去之前打电话确认。
 mpa:

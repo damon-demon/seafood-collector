@@ -29,6 +29,10 @@ species:
     activities:
       - tidepool
     note: 任何人不用执照每日 12 只（徒手或钓），抱卵母蟹放回。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "挖蛤泥滩上到处是，青蟹是软壳蛤的头号天敌；不限量、不用执照，抓到别放回。"
 best_time: 11 月到次年 5 月周六的大退潮（低潮前 1–2 小时到场）。冬季泥滩可能结冰。热线每周五下午更新当周状态。
 access: 河口两岸都能下滩：Hampton 一侧从 Hampton Harbor State Park / State Marina（季节性收费）一带，Seabrook 一侧从 1A 公路大桥南端和 Seabrook 镇船坡（停车只限 Seabrook 居民）一带。大桥附近停车位很少。任何机动车都不能开上泥滩。
 mpa:

@@ -1,0 +1,100 @@
+name_zh: 大西洋狼鱼
+name_en: Atlantic Wolffish
+scientific: Anarhichas lupus
+aliases: [ 狼鱼, 海狼, wolffish, Atlantic wolffish, ocean catfish, Atlantic catfish, seawolf ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 肉白、紧实、带甜味，在挪威、冰岛和加拿大是常见的商业食用鱼（市场名 ocean catfish）；但美国自 2010 年起联邦水域全面禁止持有，缅因湾各州水域也禁止，钓到只能放回，不能吃。
+activities: [ boat ]
+summary: 缅因湾冷水深处长着一嘴獠牙的大型底栖鱼，样子凶、性情却不主动攻击人，专咬螃蟹、海胆和贝类。资源因过度捕捞严重下降，美国联邦从 2010 年起禁止休闲和商业持有，缅因、新罕布什尔、马萨诸塞的州水域同样禁止。钓鳕鱼、红鲉时偶尔会误钓上来，必须立刻放回。
+identification: |
+  身体长而粗壮，从头到尾逐渐变细，有点像大号的鳗鱼；头大而钝圆，嘴前面是几颗粗大外露的犬牙，嘴里还有臼齿般的磨牙，用来咬碎贝壳和海胆。
+  背鳍一条很长、几乎从头后延伸到尾巴；没有腹鳍。体色蓝灰、橄榄灰到褐色，体侧有 10 来道不规则的深色竖斑带（延伸到背鳍上）。常见 2–4 英尺，最大约 5 英尺（1.5 m）、40 多磅。
+lookalikes:
+  - name: 大洋绵鳚（Ocean Pout）
+    scientific: Zoarces americanus
+    note: 同样是缅因湾的长条底栖鱼，体色黄褐带斑；但头小、嘴里没有外露的獠牙，背鳍、尾鳍、臀鳍连成一圈。联邦和马萨诸塞同样禁止持有。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/33034539/medium.jpg
+      credit: (c) Derek Keats, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/33034539
+  - name: 美洲鳗（American Eel）
+    species: american-eel
+    note: 身体更细长像蛇、黏滑，头尖、有一对胸鳍，牙小；生活在河口和浅水，不会出现在狼鱼那种深水硬底。
+habitat: |
+  北大西洋冷水鱼，从格陵兰、冰岛、挪威到加拿大大西洋沿岸，美国这边主要在缅因湾和乔治浅滩（Georges Bank），科德角以南很少见。
+  贴底生活在岩石、卵石等硬底，常躲在石缝和洞里，水深大多在 80–500 英尺（约 25–150 m）之间，喜欢冷水。移动范围小，秋冬在石洞里产卵，雄鱼会守护卵团好几个月；生长慢，这也是资源恢复困难的原因之一。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod ]
+how_to:
+  methods: 不能作为目标鱼。在缅因湾硬底钓鳕鱼、黑线鳕、青鳕、红鲉时偶尔会误钓上来（多半咬的是蛤肉、鱿鱼等底饵）。
+  gear: 不适用。如果钓上来，用长柄脱钩器或尖嘴钳在船边脱钩，必要时直接剪线。
+  best_time: 不适用（全年禁止持有）。
+  tips: 狼鱼没有鳔，从深水拉上来一般不会像红鲉那样胀肚，放回存活率较高：尽量不要拎上甲板，在水面脱钩后马上放走。千万不要用手去碰嘴，咬合力可以把手指咬伤甚至咬断。
+eating:
+  taste: 肉白、紧实、少刺，味道清甜，有点像鮟鱇和鳕鱼之间。
+  prep: 美国水域禁止持有，只作介绍：在北欧一般去皮切成厚鱼排。
+  recipes: []
+safety:
+  level: caution
+  notes:
+    - 獠牙咬合力极强，脱钩时手远离嘴部，用脱钩器或钳子。
+    - 联邦和缅因湾各州禁止持有，钓到必须立即放回；在船上被查到持有会被罚款。
+regulations:
+  me:
+    status: closed
+    status_note: 缅因州水域和联邦水域都禁止休闲保留、杀死或带上岸大西洋狼鱼；钓到要立即小心放回。
+    license: 不适用（禁止保留）。
+    bag_limit: 0（禁止保留）。
+    seasons:
+      - open: []
+        note: 全年禁止保留。
+    other:
+      - 狼鱼多在外海礁石、乱石底，坐出租船钓底栖鱼时偶尔会上钩；牙齿粗大锋利，用钳子或去钩器摘钩，别把手伸进嘴里。
+      - 联邦水域（离岸 3 英里外）同样禁止休闲捕捞（NOAA GARFO：No recreational fishing allowed）。
+    sources:
+      - title: 13-188 C.M.R. ch. 34 §06 Recreational Groundfish Restrictions（禁止保留狼鱼，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-34-SS-06
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nh:
+    status: closed
+    status_note: 新罕布什尔州水域全年禁止持有大西洋狼鱼（休闲、商业都一样），联邦水域也禁止休闲捕捞；钓到要立即小心放回。
+    license: 不适用（禁止持有）。
+    bag_limit: 0（禁止持有）。
+    seasons:
+      - open: []
+        note: 全年禁止持有。
+    other:
+      - 从 NH 出发的出租船去 Jeffreys Ledge 等外海礁区钓底栖鱼时偶尔会钓到；牙齿粗大锋利，用钳子摘钩。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 12 页 Atlantic Wolffish）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: closed
+    status_note: 州水域和联邦水域都禁止休闲持有，钓到要立即放回。
+    license: 钓鱼本身 16 岁及以上要 MA Recreational Saltwater Fishing Permit；狼鱼不能留。
+    other:
+      - DMF 手册：全州外海深水都有，多是钓鳕鱼时误上钩。尽快解钩，连鱼带水放回。
+      - 联邦水域（离岸 3 英里外）同样禁止休闲捕捞（NOAA GARFO）。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 322 CMR 6.03 Regulated Multi-species Groundfish（(14)(b) 休闲禁止持有狼鱼，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-03
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/14456211/medium.jpg
+  credit: (c) Poul Erik Rasmussen, some rights reserved (CC BY-NC), uploaded by Poul Erik Rasmussen
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/14456211

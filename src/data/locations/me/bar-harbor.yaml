@@ -24,6 +24,10 @@ species:
   - id: atlantic-seaweed
     activities: [ tidepool ]
     no_take: true
+  - id: cunner
+    activities:
+      - shore
+    note: "镇码头桩边很多，用小钩挂虾、蛤肉就能钓；缅因不限量。"
 best_time: 鲭鱼 7–9 月；Bar Island 沙洲只在低潮前后约 1.5 小时露出，看准潮汐表（NPS 推荐查 Bar Harbor 潮汐）。
 access: 镇码头是市区海边、Main Street 北端的 Bar Harbor Town Landing，港务长办公室在旁边，船坡低潮和强东风时不能用，停车非常紧张。Bar Island 沙洲入口在 Bridge Street 尽头。
 mpa:

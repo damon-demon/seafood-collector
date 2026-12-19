@@ -36,6 +36,10 @@ species:
       - shore
     no_take: true
     note: 风暴后海滩上常冲上来大浪蛤，但 Gateway 园区（Fort Tilden、Breezy Point、Jacob Riis）禁止采贝；Fort Tilden 西界以西的 Rockaway Inlet 一侧是 DEC 不认证区。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: "夏季（大约 7–9 月）冲浪区偶有，用小钩挂沙蚕、蛤肉或鱿鱼条贴底钓；纽约州不限尺寸和数量，数量每年差别大。"
 best_time: 春季 4–6 月、秋季 9–12 月；夏季白天海滩有救生员值守的区域不能钓鱼。
 access: 坐地铁 A 线转 S（Rockaway Park Shuttle）到 Beach 116 St，就是 Rockaway Beach 的西段；去 Fort Tilden 和 Breezy Point 坐 Q35 公交到 Rockaway Point Blvd，再往西走。开车：Fort Tilden 的 193 街钓鱼停车场、Breezy Point 222 街钓鱼停车场全天都要 Gateway Fishing Access Pass；Breezy Point Tip 的沙地停车场要越野车通行证（Off-Road Vehicle Pass），每年 3/15–9/15 车辆不能开到 Tip。
 mpa:

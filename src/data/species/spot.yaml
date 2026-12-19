@@ -45,6 +45,7 @@ distribution:
   ga: [ savannah-tybee, liberty-mcintosh, golden-isles, camden ]
   al: [ dauphin-island, mobile-bay, fort-morgan-gulf-shores, orange-beach ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  nj: [ central, south, delaware-bay ]
 how_to:
   methods: 底钓：两钩高低钩配小钩，挂一小段沙蚕（bloodworm）、虾肉、鱿鱼条或人工饵条（Fishbites 一类），沉底后轻轻拖动。码头、桥边、牡蛎礁和航道边最多。要做活饵的话放进充氧的活饵桶，用来钓条纹鲈、海鳟、红鼓、军曹鱼。
   gear: 6–7 英尺轻型竿、6–10 磅线、½–2 盎司铅坠、#6–#4 小钩（钩子一大就钓不到）。
@@ -164,6 +165,23 @@ regulations:
     sources:
       - title: TPWD 海水鱼限额总表（2026–27）
         url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 新泽西没有斑点黄鱼（spot）的州尺寸、季节或数量规定（州规定表未列）；6–9 月在后湾、特拉华湾和冲浪区出现。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 无州规定。
+    bag_limit: 无州规定（不限）。
+    methods: 钩钓；当饵用的小 spot 也可以用 50 英尺以内的饵鱼围网（bait seine）、20 英尺以内的抛网等个人自用饵网捕（不用执照，不能卖）。
+    other:
+      - 新泽西禁止浪费（Wanton Waste）：故意弄死的鱼即使没有限额也要留着，不能扔回水里。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鱼类规定（钓法、饵鱼网具、禁止浪费、禁捕物种，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers（各鱼种出现水域与月份表）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/21705644/medium.jpg

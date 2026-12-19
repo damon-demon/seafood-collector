@@ -15,13 +15,8 @@ lookalikes:
     species: jonah-crab
     note: 背甲更厚更凸、表面粗糙，前侧缘的齿边缘有细锯齿、摸起来粗；体色砖红，螯更粗壮。多在更深的岩礁区。
   - name: 欧洲青蟹（European Green Crab）
-    scientific: Carcinus maenas
     note: 个头小（宽约 3 英寸以下），背甲前侧缘每边只有 5 个尖齿，体色多为墨绿（也有橙红色型）；入侵种，破坏软壳蛤和海草床，多数州鼓励不限量捕捉。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
-      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/6015089
+    species: european-green-crab
   - name: 太平洋石蟹（Pacific Rock Crab）
     species: rock-crab
     note: 美国西海岸的几种 Cancer 属石蟹，螯尖同样是黑色；只在太平洋。

@@ -27,6 +27,14 @@ species:
     activities:
       - shore
     note: 秋季饵鱼群靠岸时条纹鲈最活跃；每日 100 条。
+  - id: cunner
+    activities:
+      - shore
+    note: "灯塔下礁石边很多，钓黑鲷时常上钩；不限量。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "退潮时礁石下能翻到，可当黑鲷饵；不限量，不要带到别处放生。"
 best_time: 秋季 9–11 月最好；春季 5–6 月也有条纹鲈。退潮露出礁石时容易站位，但涨潮更有鱼。
 access: 开车走 NY-27（Montauk Hwy）一直到底就是公园（灯塔旁），有停车场；旺季白天收停车费（2026 年 $8）。没有公共交通直达，可从 LIRR Montauk 站打车约 15 分钟。
 mpa:

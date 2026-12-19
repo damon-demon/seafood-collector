@@ -54,6 +54,10 @@ species:
       - shore
       - boat
     note: 只在 4/1–5/30，≥12 英寸、每日 2 条。
+  - id: american-eel
+    activities:
+      - shore
+    note: "码头夜钓偶尔上钩；≥9 英寸、每日 25 条。"
 best_time: 4–12 月出海；fluke 6–9 月，秋季条纹鲈、蓝鱼和黑鱼。码头岸钓、捕蟹夏秋最好。
 access: 开车走 Robert Moses Causeway 往南，过 Great South Bay 后右转上 Ocean Pkwy 往西就是公园入口（3500 E. Ocean Pkwy, Babylon）。没有公共交通直达。公园全年开放钓鱼；4/1–12/31 夜间停车要州立公园 Night Sport Fishing Permit。
 mpa:

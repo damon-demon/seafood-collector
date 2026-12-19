@@ -27,6 +27,22 @@ species:
     activities:
       - boat
     note: Yankee Fleet 的 6 人船 Yankee Pearl 专钓蓝鳍；船要 HMS 许可，限额看 NOAA 当前公告。
+  - id: acadian-redfish
+    activities:
+      - boat
+    note: "Cape Ann 外深水底钓常一起上来；州水域不限，联邦水域 ≥9 英寸，不限量。"
+  - id: red-hake
+    activities:
+      - boat
+    note: "底钓黑线鳕、青鳕时常顺带钓到；州和联邦都不限尺寸、数量。"
+  - id: atlantic-halibut
+    activities:
+      - boat
+    note: "偶尔钓到；≥41 英寸，联邦水域每船每航次只能 1 条。"
+  - id: atlantic-wolffish
+    activities:
+      - boat
+    note: "深水钓鳕鱼、黑线鳕时偶尔误上钩；禁止持有，钓到立即放回。"
 best_time: 底钓 4–12 月（2026 年 Yankee Fleet 的深水 jig 航次一直排到 12 月）；鳕鱼只在 9–10 月可留；半天航次 6 月中到 9 月初；蓝鳍金枪鱼一般 6 月底到 10 月（看 NOAA 开放状态）。
 access: Yankee Fleet 在 1 Parker Street, Gloucester。开船准时、不等人，按确认邮件上的时间提前到；过夜航次开船前 2 小时开始登船。
 mpa:

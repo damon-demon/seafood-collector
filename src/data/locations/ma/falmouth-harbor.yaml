@@ -31,6 +31,10 @@ species:
     activities:
       - boat
     note: 和条纹鲈同一航次。每日 5 条（出租船 7 条）。
+  - id: cunner
+    activities:
+      - boat
+    note: "底钓鲷、黑鲷时常顺带上来；不限尺寸、数量。"
 best_time: 夏季到深秋（船家说全夏季到晚秋都有包船）；黑鲈 5/16–10/14；黑鲷 9 月底到 11 月中；10 月以后底钓以鲷和黑鲷为主。
 access: 码头在 Falmouth 内港的 Marine Park，140 Scranton Avenue。夏季 Falmouth 镇中心和去玛莎葡萄园的渡轮码头一带很堵，提前到。
 mpa:

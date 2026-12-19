@@ -35,6 +35,10 @@ species:
     activities:
       - shore
     note: 风暴后海滩上常有冲上来的浪蛤；要州贝类执照（非居民只限 6–9 月），日出到日落，紧邻禁采水域的海滩不准捡，先查分类图。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: "夏季（7–9 月）冲浪钓的主要目标之一，小钩配沙蚕、蛤肉；州规定不限。"
 best_time: 秋季 9–12 月最好，春季 4–6 月次之；夏季白天游泳区不能钓。
 access: 开车走 NJ-37 到 Seaside Heights，沿 Central Ave（NJ-35）往南就是公园入口。公园收停车费，四驱车上沙滩钓鱼要公园的 Mobile Sport Fishing Vehicle Permit；费用和开放时间本站未能核实（NJ 州立公园网站有机器人防护），去之前查公园公告。没有公共交通直达。
 mpa:

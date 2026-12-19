@@ -1,0 +1,130 @@
+name_zh: 红长鳍鳕
+name_en: Red Hake (Ling)
+scientific: Urophycis chuss
+aliases: [ 红鳕, 长鳍鳕, ling, red hake, squirrel hake ]
+category: fish
+fish_group: groundfish
+edibility: 3
+edibility_note: 肉白、细嫩、味道清淡，炸鱼块、鱼饼、熬汤都不错；但肉质偏软、容易变质，钓上来要马上冰镇，最好当天吃。纽约、新泽西叫它 ling，和美西的 lingcod、欧洲的 ling（Molva）都不是同一种鱼。
+activities: [ boat ]
+summary: 纽约、新泽西冬春外海沉船钓和新英格兰底钓常见的小型鳕类，当地叫 ling，常和银无须鳕（whiting）、鳕鱼一起钓上来；咬口积极、数量多，是淡季出海的"保底鱼"。各州和联邦对它基本没有尺寸和数量限制。
+identification: |
+  身体细长、前粗后细，头中等，下巴有一根小须。两个背鳍：第一背鳍短而呈三角形，其中一根鳍条延长成细丝；第二背鳍很长，几乎到尾柄。腹鳍退化成一对细长的丝状"触须"，向后可以伸到臀鳍起点附近，用来在海底探找食物。
+  背部红褐到橄榄褐，体侧较浅，腹部白色或带黄；侧线颜色浅。常见 10–16 英寸（25–40 cm）、1–2 磅，大的约 20 英寸。
+lookalikes:
+  - name: 白长鳍鳕（White Hake）
+    scientific: Urophycis tenuis
+    note: 外形很像，但个头大得多（常见 2–3 英尺、可超过 30 磅），鳞片更细，多在缅因湾较深的泥底。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/22917775/medium.jpg
+      credit: (c) Jean-François Rousseau, some rights reserved (CC BY-NC), uploaded by Jean-François Rousseau
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/22917775
+  - name: 斑长鳍鳕（Spotted Hake）
+    scientific: Urophycis regia
+    note: 更小，第一背鳍上有黑白相间的斑块，侧线上有一排深色和白色小点；主要在中大西洋近岸。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/73781556/medium.jpg
+      credit: (c) shayes-hrpk, some rights reserved (CC BY-NC), uploaded by shayes-hrpk
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/73781556
+  - name: 银无须鳕（Silver Hake / Whiting）
+    scientific: Merluccius bilinearis
+    note: 常和红长鳍鳕一起钓上来；通体银白，嘴大、满口尖牙，没有下巴须，腹鳍正常不成丝状。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/170996645/medium.jpg
+      credit: (c) asli ertekin, some rights reserved (CC BY-NC), uploaded by asli ertekin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/170996645
+  - name: 大西洋鳕（Atlantic Cod）
+    species: atlantic-cod
+    note: 有三个背鳍、两个臀鳍，侧线是明显的白线，体侧有褐色斑点；规定极严（尺寸、季节、部分地区禁留），不要混淆。
+habitat: |
+  从加拿大新斯科舍到北卡，以乔治浅滩到新泽西最多。贴底生活在软泥底、沙泥底和贝壳底，也常聚在沉船、人工鱼礁边；水深大多在 100–400 英尺（30–120 m）。
+  季节洄游明显：春夏游向较浅、较北的水域（新英格兰近岸），秋冬退到较深的外海（纽约、新泽西外海的沉船和峡谷边缘）。幼鱼有躲进活海扇贝壳里的习性。
+distribution:
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ lower-bay, south-shore, block-island ]
+  ny: [ nyc, south-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: 外海底钓：在沉船、礁区和泥底上方下锚或慢漂，高低钩挂鱿鱼条、蛤肉、鲭鱼或鲱鱼块放到底；纽约、新泽西冬春常有专门的 "ling & whiting" 或沉船底钓航次。在新英格兰，钓鳕鱼、青鳕、黑线鳕时也常顺带钓到。
+  gear: 中型船竿，30–50 磅编织线，2/0–4/0 钩的高低钩钓组，8–16 盎司铅坠（视水深和水流）。
+  best_time: 纽约、新泽西外海大约 11 月到次年 5 月（冬春最多）；新英格兰近岸以夏秋为主。夜钓、阴天时咬口更积极。
+  tips: 鱼群贴底，铅坠到底后收一两圈线；一钩上鱼常常一群，同一位置多放几次。
+eating:
+  taste: 肉白、细嫩、片状，味道清淡；肉质偏软，不适合久煮。
+  prep: 钓上来马上放血、冰镇；当天去皮切片，裹粉炸或做鱼饼；冷冻后会更软，最好绞成鱼浆做鱼丸、鱼饼。
+  recipes: [ 椒盐炸鳕鱼块, 鳕鱼鱼饼/鱼丸, 番茄鱼片汤, 鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 鳕类鱼肉里偶有线虫（鳕鱼虫），切片时对着光挑掉，彻底煮熟；生吃要先深度冷冻。
+    - 冬季外海冷、风浪大，出海穿保暖衣物和救生衣。
+regulations:
+  ma:
+    status: open
+    status_note: 州规定表没有列出红长鳍鳕（red hake / ling），州水域没有尺寸、数量和季节限制；联邦水域也不限。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 州法规没有规定；联邦水域不限尺寸。
+    bag_limit: 州法规没有规定；联邦水域不限数量。
+    other:
+      - 冬季鳕鱼保护关闭区 11/15–1/31 禁止任何钩钓（范围见 322 CMR 8.07 地图）。
+      - 常在深水底钓黑线鳕、青鳕时顺带钓到。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（Hake/Whiting，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 罗得岛州法规没有红长鳍鳕（red hake / ling）的尺寸、数量或季节规定；联邦水域也不限。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 州法规没有规定；联邦水域不限尺寸。
+    bag_limit: 州法规没有规定；联邦水域不限数量。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（Hake/Whiting，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: DEC 休闲海钓限额表没有列红长鳍鳕（ling），州水域不限尺寸和数量；联邦水域（离岸 3 海里外）NOAA 规定也是全年、不限尺寸、不限数量。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 钩钓。
+    other:
+      - 多在外海沉船、礁区和深水泥底，冬春底钓鳕鱼、黑鲈的航次常顺带钓到。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: NOAA Fisheries 大西洋东北部休闲法规（Hake/Whiting 含 red hake，2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 新泽西没有红长鳍鳕（red hake，当地叫 ling）的州尺寸、季节或数量规定（州规定表未列）；联邦水域也不限尺寸、不限数量。主要在外海沉船、礁区底钓，冬春派对船兼钓。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 无（州、联邦都没有）。
+    bag_limit: 不限（州、联邦都没有）。
+    methods: 钩钓。
+    other:
+      - 新泽西禁止浪费（Wanton Waste）：故意弄死的鱼即使没有限额也要留着，不能扔回水里。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NOAA Fisheries 大西洋东北部休闲法规（Hake/Whiting：联邦水域全年、不限尺寸和数量）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+      - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers（Ling：外海、全年）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/546370177/medium.jpg
+  credit: (c) Drew, some rights reserved (CC BY-NC), uploaded by Drew
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/546370177

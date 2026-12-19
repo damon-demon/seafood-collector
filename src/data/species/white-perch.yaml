@@ -1,0 +1,212 @@
+name_zh: 白鲈
+name_en: White Perch
+scientific: Morone americana
+aliases: [ 美洲狼鲈, 白鲈鱼, white perch, silver perch, stiffback ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 切萨皮克湾一带的"家常鱼"：肉白、细嫩、微甜，整条或切片裹粉油炸最受欢迎；个头小、刺稍多。部分河口有多氯联苯（PCB）等食用建议，吃之前查本州的建议。
+activities: [ shore, boat ]
+summary: 条纹鲈的小个子近亲，成群生活在大西洋沿岸的河口、潮汐河和咸淡水交界处，从码头、桥下、蚝床边就能一条接一条地钓；春季溯河产卵时最多，切萨皮克湾和特拉华湾一带最受欢迎。它在咸水、淡水里都有，海水、潮汐水域和淡水的规定、执照常常归不同部门管，先看清自己钓的是哪种水域。
+identification: |
+  身体高而侧扁，背部隆起，常见 7–10 英寸（18–25 cm），大的 12–15 英寸、1–2 磅。背部橄榄灰、灰绿到暗褐，体侧银白，没有明显的纵向条纹（幼鱼有时有很淡的线纹）。
+  两个背鳍：前面是硬棘、后面是软条，两者之间有一小段鳍膜相连（条纹鲈的两个背鳍是分开的）；臀鳍前面有 3 根硬棘。嘴中等大小，鳃盖后缘有一根扁平尖棘，抓鱼时容易扎手。
+lookalikes:
+  - name: 条纹鲈（Striped Bass）幼鱼
+    species: striped-bass
+    note: 同属，小条纹鲈常和白鲈一起钓上来；条纹鲈体侧有 7–8 条清楚的黑色纵纹，两个背鳍完全分开，身体更修长。条纹鲈有严格的尺寸和限额，分不清时放回。
+  - name: 金眼狼鲈（White Bass）
+    scientific: Morone chrysops
+    note: 主要在内陆淡水湖库和大河，体侧有几条较淡的纵纹，两个背鳍完全分开；按淡水规定管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/181905998/medium.jpg
+      credit: no rights reserved, uploaded by Nick Loveland
+      license: CC0
+      source_url: https://www.inaturalist.org/photos/181905998
+  - name: 黄鲈（Yellow Perch）
+    scientific: Perca flavescens
+    note: 淡水和低盐河段常见，体色金黄、体侧有 6–8 道深色竖带，腹鳍和臀鳍带橙色；不属于白鲈一类。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/441018034/medium.jpeg
+      credit: (c) Quinn, some rights reserved (CC BY), uploaded by Quinn
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/441018034
+habitat: |
+  北美大西洋沿岸，从加拿大新斯科舍到南卡罗来纳，以哈德逊河、特拉华湾、切萨皮克湾及其支流最多；也有很多完全生活在淡水湖塘里的种群。
+  典型的咸淡水鱼：大部分时间在河口、潮汐河和海湾的低盐水域，成群活动在码头桩、桥墩、蚝床、礁石岬角、草丛边和溪口；春季（大约 3–5 月）上溯到潮汐淡水或低盐河段产卵，夏秋分散到河口各处，冬天聚到较深的河道里。
+distribution:
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, south-shore ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, eastern-shore-bayside ]
+how_to:
+  methods: |
+    底钓：双钩或高低钩挂血蚕、沙蚕、草虾、软壳蟹（peeler）碎块或蚯蚓，放到底或稍离底；在码头、桥下、溪口和蚝床边成群咬口。
+    抛投：小旋转亮片（spinner、beetle spin）、小软饵、shad dart，在潮水流动时沿岸边和结构物抛投回收。
+    船钓：在湾内蚝床、浅滩边漂流或下锚，夏秋常和条纹鲈幼鱼、点斑石首鱼一起钓到。
+  gear: 轻竿、4–10 磅线，#6–#2 小钩或双钩钓组，1/4–1 盎司铅坠；抛投用 1/16–1/4 盎司小亮片或软饵。
+  best_time: 早春溯河产卵期（大约 3–4 月，越北越晚）最集中；夏秋在湾内蚝床和浅滩全天都有，傍晚和潮水开始流动时最好。
+  tips: 找到一条就是一群，原地多钓几条；鳃盖棘和背棘很尖，抓鱼时从头往后捋顺鳍再握。
+eating:
+  taste: 肉白、细嫩、微甜，炸好后外脆里嫩。
+  prep: 刮鳞去内脏整条炸或煎，或切两片去皮鱼片；小鱼刺较多，大一点的切片更方便。
+  recipes: [ 椒盐炸白鲈, 干煎白鲈, 姜葱蒸白鲈, 白鲈鱼片汤 ]
+safety:
+  level: caution
+  notes:
+    - 哈德逊河、特拉华河下游、切萨皮克湾部分支流等工业区附近河口有多氯联苯（PCB）或汞的食用建议，白鲈常在名单上；吃之前查本州卫生或环保部门的建议，孕妇和儿童尤其要注意。
+    - 鳃盖棘和背鳍硬棘很尖，容易扎手。
+regulations:
+  ma:
+    status: open
+    status_note: 沿海（海水、感潮）水域全年开放：至少 8 英寸，任何时候最多持有 25 条。淡水里的白鲈归 MassWildlife 管。
+    license: 在沿海水域钓：16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。在淡水（池塘、湖泊和河流的淡水段）钓归 MassWildlife（Division of Fisheries and Wildlife）管，要淡水钓鱼执照。
+    min_size: 8 英寸（约 20 cm）全长。
+    bag_limit: 任何时候最多持有 25 条（不是每日限额）。
+    other:
+      - DMF 的 8 英寸、25 条只管沿海水域（M.G.L. c.130 §1 定义的 coastal waters）钓到的白鲈；淡水里的白鲈按 MassWildlife 的淡水规定，本站未列。
+      - New Bedford 港防潮堤以北（PCB 禁采 I 区，含 Acushnet 河）禁止取任何鱼（饵鱼除外）。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 322 CMR 6.42 Other Minimum Sizes and Possession Limits（(4) White Perch，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-42
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 海水（感潮）水域的州海洋渔业规定没有列出白鲈；淡水里归 DEM 鱼类与野生动物处，属"其他淡水鱼"，全年开放、不限尺寸和数量。
+    license: 在盐淡水分界线以下的海水钓：16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。在分界线以上的淡水钓要 RI 淡水钓鱼执照。
+    min_size: 海水、淡水规定都没有最小尺寸。
+    bag_limit: 海水、淡水规定都没有数量限制。
+    other:
+      - 各河流的盐淡水分界线见 DEM 淡水手册的 Saltwater/Freshwater Boundaries，例如 Pawcatuck 河以 Westerly 的 US 1 号公路桥下游一侧为界。
+      - 白鲈在罗得岛多见于感潮河段、河口和盐池接淡水的半咸水处。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: RI DEM 2026 淡水手册：Seasons, Creel Limits & Minimum Size Limits（"All Other Freshwater Fish"，2026-09-23 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/freshwater/seasons-creel-limits-minimum-size-limits
+      - title: RI DEM 淡水手册：Saltwater/Freshwater Boundaries（2026-03-16 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/freshwater/saltwater-freshwater-boundaries
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 海水区（长岛海峡和各河分界线以下的感潮河段）全年开放，至少 7 英寸、每人每日 30 条。分界线以上的河段按内陆（淡水）规定，要 Inland 或 All Waters License。
+    license: 16 岁及以上要 Marine Waters Fishing License（在淡水区钓要 Inland 或 All Waters License）；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 7 英寸（约 18 cm）全长。
+    bag_limit: 每人每日 30 条。
+    other:
+      - 海水/淡水分界线多数是入海口往上的第一座桥，例如康涅狄格河是 I-95 大桥、Housatonic 河是 Merritt Parkway、Quinnipiac 河是 Route 17、Niantic 河是 Route 1 的 Golden Spur 桥、Thames 河是 Route 1 以北 500 英尺；完整列表见 DEEP 分界线页。
+      - 主要在河口和感潮河段的半咸水里，春季上溯产卵时最好钓。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP 海水/淡水分界线（Demarcation Line）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/demarcation-line
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 本站只收海水/潮汐部分：海洋与沿海区（Marine and Coastal District：离岸 3 英里内的海面、长岛海峡和各海湾河口，以及 Mario M. Cuomo 大桥以南的潮汐哈德逊河）DEC 海钓限额表没有列白鲈，不限尺寸、不限数量、全年可钓。大桥以北的哈德逊河和内陆淡水归 DEC 淡水规定管，白鲈属"其他鱼类"，同样全年、不限尺寸和数量。
+    license: 海洋与沿海区：16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记（持牌出租船乘客、持本州执照的康涅狄格和罗得岛居民免）。Mario M. Cuomo 大桥以北的潮汐哈德逊河和淡水河湖钓白鲈要纽约淡水钓鱼执照（16 岁及以上）。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 钩钓。
+    other:
+      - 长岛各潮汐河口、溪流下游（咸淡水交界处）和潮汐哈德逊河最多；春季上溯产卵时最好钓。
+      - 哈德逊河、纽约港一带的鱼有纽约州卫生局（DOH）的食用建议（多氯联苯等），具体份数本站未能核实（DOH 网站拒绝访问）；吃之前查 DOH 最新建议。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 淡水全州季节、尺寸和限额（2026-04-01 生效）
+        url: https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/statewide-season-sizes-catch-limits
+      - title: DEC 潮汐哈德逊河特别规定（执照与登记分界：Mario M. Cuomo 大桥）
+        url: https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/tidal-hudson-river-special-regulations
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 海水和咸淡水（淡水执照分界线以下）里，新泽西没有白鲈的尺寸、季节或数量规定（海水规定表未列）。分界线以上的潮汐淡水和淡水属淡水规定：不限尺寸，与太阳鱼、黄鲈、鲇鱼、美洲鳗等合计每人每日 25 条，要淡水钓鱼执照。
+    license: 海水/咸淡水：16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。淡水（各河流的执照分界线及其上游，特拉华河在 Burlington、Camden 县整段都算淡水）：16–69 岁居民和 16 岁以上非居民要 NJ 淡水钓鱼执照。
+    min_size: 海水无州规定；淡水也不限尺寸。
+    bag_limit: 海水无州规定；淡水与太阳鱼、黄鲈、鲇鱼、美洲鳗等合计每人每日 25 条。
+    methods: 钩钓。
+    other:
+      - 淡水执照分界线按河流列在 NJ 淡水 Digest 的 Fishing License Boundary Lines（如 Mullica 河在 Sweetwater 一线、Great Egg Harbor 河在 Gravelly Run 汇口的电线、Maurice 河在 Manumuskin 溪口）。
+      - 北部城市水域（Newark Bay Complex、潮汐 Passaic、Hackensack 河等）的白鲈有食用建议，查 Fish Smart–Eat Smart NJ（本站未能下载核对具体条目）。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 淡水 Digest：Size, Season & Creel Limits（2026-09-23 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/size-season-creel-limits
+      - title: NJ 淡水 Digest：Fishing License Boundary Lines（2026-03-02 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/fishing-license-boundary-lines
+      - title: NJ 淡水 Digest：License Information（2026-03-02 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/license-information
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 潮汐水域全年开放，至少 8 英寸，不限数量。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 8 英寸（约 20 cm）全长。
+    bag_limit: 潮汐水域不限。
+    other:
+      - 非潮汐淡水（池塘、上游）按 panfish 规定：白鲈、黄鲈、crappie、bluegill、pumpkinseed 合计每日 50 条，其中同一种不超过 25 条，不限尺寸。特拉华的钓鱼执照淡水海水通用。
+      - 食用建议（DNREC/DPH）：C&D 运河到湾口的特拉华河下游和特拉华湾，白鲈每年最多 6 餐（每餐 8 盎司）；C&D 运河以北的特拉华河所有鱼每年最多 3 餐，育龄女性和儿童一口都不要吃。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：非潮汐水域季节、尺寸和限额（2026-02-06 更新）
+        url: https://www.eregulations.com/delaware/fishing/non-tidal-season-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：鱼类食用建议
+        url: https://www.eregulations.com/delaware/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  md:
+    status: open
+    status_note: 潮汐水域（切萨皮克湾和潮汐支流、大西洋沿海湾）全年开放；用钩钓不限尺寸、不限数量。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 钩钓不限；用其他渔具抓的至少 8 英寸（约 20 cm）。
+    bag_limit: 不限。
+    other:
+      - 潮汐/非潮汐分界线（DNR 逐条河列出，如 Susquehanna 河是 Conowingo 大坝）以上按淡水规定，要 nontidal 钓鱼执照。
+      - 在切萨皮克湾用活鱼做饵（live-lining）一般要用圆钩；拿白鲈或 spot 做活饵时不管多小都必须用圆钩（4 英寸以下的其他小鱼才可以用 J 钩）。
+      - MDE 食用建议（每餐 8 盎司）：Middle River 的白鲈每两个月最多 1 餐，儿童不要吃；Patapsco 河/巴尔的摩港每月 1 餐；Northeast River 每月 3 餐（育龄女性 2 餐、儿童 1 餐）；其他水域多为每月 2–8 餐，详见 MDE 表。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰潮汐水域钓具规定（钩钓白鲈不限尺寸、活饵圆钩）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+      - title: 马里兰潮汐/非潮汐分界线（2026-01-27 更新）
+        url: https://www.eregulations.com/maryland/fishing/tidal-nontidal-dividing-lines
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: VMRC 管的潮汐水域对白鲈没有尺寸和数量限制（休闲规定表未列）；淡水执照分界线以上归 DWR 管，DWR 规定白鲈同样不限数量。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限。
+    bag_limit: 不限。
+    other:
+      - 淡水/海水执照分界线（DWR）：Rappahannock 河 Rt. 360 桥、James 河 Hog Island 的 Hog Point 到 College Creek 口一线、York 水系（Mattaponi、Pamunkey）Rt. 33 桥、Piankatank 河/Dragon Run 在 Anderson Point 上游第一组电线、Elizabeth 河 Great Bridge 船闸、Potomac 河 Rt. 301 桥。线以上要淡水钓鱼执照；线以下的各支流潮汐段淡水、海水执照都可以。Back Bay、North Landing 河、Northwest 河全段属淡水。
+      - 白鲈主要在各河的半咸水河段和支流，高盐度的湾口、大西洋一侧很少。
+      - VDH 食用建议：Potomac 河 Rt. 301 桥到河口之间的潮汐支流（Upper Machodoc Creek、Monroe Creek、Coan River）和 Mattaponi 河 Rt. 628 以下 55 英里的白鲈，每月最多 2 餐。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，未列白鲈）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: DWR 潮汐水域淡水/海水执照分界线
+        url: https://dwr.virginia.gov/fishing/regulations/tidal-waters/
+      - title: DWR 淡水钓鱼一般规定（白鲈不限持有数量）
+        url: https://dwr.virginia.gov/fishing/regulations/general/
+      - title: VDH 鱼类食用建议
+        url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/771798625/medium.jpg
+  credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/771798625

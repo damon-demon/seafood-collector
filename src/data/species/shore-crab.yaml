@@ -16,13 +16,8 @@ lookalikes:
     species: rock-crab
     note: 潮池里的小石蟹背甲是宽椭圆形、前缘一排齿、钳尖黑色。加州 Cancer 属螃蟹有 4 英寸最小尺寸（Humboldt Bay 除外），潮池里的小个体几乎都不合法，必须放回。
   - name: 欧洲青蟹（European Green Crab）
-    scientific: Carcinus maenas
     note: 外来入侵种，出现在中加到华盛顿州的海湾里；背甲前缘眼睛两侧各有 5 个尖齿，颜色绿到橙红。加州按"其他螃蟹"规定；华盛顿州等地把它当重点入侵物种管理，发现了拍照上报。无论在哪里都不要活体带去别的水域放生。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
-      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/6015089
+    species: european-green-crab
 habitat: 岩石海岸的高、中潮带石缝和石头底下，防波堤、码头石堆，海湾泥滩和河口的石块下、泥洞里；从开阔海岸到海湾都有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]

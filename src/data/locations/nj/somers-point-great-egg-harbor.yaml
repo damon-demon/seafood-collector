@@ -35,6 +35,20 @@ species:
     activities:
       - shore
     note: 夏秋湾边用蟹网或折叠蟹笼；硬壳 ≥4½ 英寸，每人每日 1 蒲式耳。
+  - id: atlantic-croaker
+    activities:
+      - shore
+      - boat
+    note: "盛夏到初秋（7–10 月）后湾常见；州规定不限。"
+  - id: spot
+    activities:
+      - shore
+      - boat
+    note: "夏季（6–9 月）后湾小鱼，也可当活饵；州规定不限。"
+  - id: northern-kingfish
+    activities:
+      - boat
+    note: "夏季后湾和入海口沙底；州规定不限。"
 best_time: 5 月初到劳动节（Duke O' Fluke 航季）；捕蟹 6–10 月。
 access: 开车走 Garden State Pkwy 到 Somers Point，Duke O' Fluke 码头在 Higbee Ave 尽头的湾边（Higbee Ave @ the Bay）。从 Ocean City 过 Route 52 大桥就到。
 mpa:

@@ -42,6 +42,11 @@ species:
     activities:
       - dive
     note: 每人每日 50 只，只能整只带走。
+  - id: cunner
+    activities:
+      - shore
+      - dive
+    note: "礁石边和水下乱石里很多，潜水常见；不限尺寸、数量。"
 best_time: 潜水以夏末到秋季（8–10 月）水温最高、能见度较好；选平潮下水。tautog 春季（4–5 月）和秋季（10–11 月）最好。
 access: 公园在 Jamestown 的 Fort Wetherill Road 尽头；潜水员从下水坡道旁的小湾（The Basin）下水。厕所只在 5/1–10/31 开放；州立公园实行"带进来、带出去"，垃圾要自己带走。团体潜水（俱乐部、潜店带队）要先联系 Goddard State Park 办公室安排并提供保险证明。
 mpa:

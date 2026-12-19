@@ -1,0 +1,163 @@
+name_zh: 突吻隆头鱼
+name_en: Cunner
+scientific: Tautogolabrus adspersus
+aliases: [ 坎纳鱼, 小隆头鱼, cunner, bergall, chogset, conner, sea perch, blue perch ]
+category: fish
+fish_group: nearshore
+edibility: 3
+edibility_note: 和黑鲷同科，肉白、细嫩、带甜味，味道其实不错；但个头小（常见 6–10 英寸）、皮厚刺多、出肉少，多数人钓到就放回或当饵，大的可以整条炸或熬鱼汤。
+activities: [ shore, boat, dive ]
+summary: 新英格兰到纽约、新泽西的礁石、码头桩和防波堤上最常见的小鱼，什么饵都抢、特别会偷饵，钓黑鲷的人又爱又恨；带孩子在码头边钓，一会儿就能钓好几条。各州大多没有尺寸和数量规定。
+identification: |
+  黑鲷的小个子近亲，身体侧扁、比黑鲷修长，常见 6–10 英寸（15–25 cm），大的 12–15 英寸、2–3 磅。吻部较尖、向前突出，嘴唇不厚，嘴里是一排小锥形牙。
+  体色变化大，随环境从棕红、橄榄绿、蓝灰到深褐，常带斑驳的深浅斑块；背鳍长而连续，前段硬棘、后段软条；尾鳍后缘平截或略圆。和黑鲷最好的区别：吻尖、头不圆钝，鳃盖和颊部有鳞（黑鲷的鳃盖光滑无鳞）。
+lookalikes:
+  - name: 黑鲷（Tautog）
+    species: tautog
+    note: 同科、同样在礁石和码头桩边，常一起钓上来；黑鲷头部圆钝拱起、嘴唇厚、门牙粗大，体色深黑灰，个头大得多，有严格的季节、尺寸和限额。拿不准时按黑鲷规定处理。
+  - name: 黑鲈（Black Sea Bass）
+    species: black-sea-bass
+    note: 嘴大、鳃盖后有尖棘、尾鳍上叶常有长丝，体色黑；突吻隆头鱼嘴小、没有鳃棘。黑鲈有季节和尺寸规定。
+habitat: |
+  从加拿大纽芬兰到切萨皮克湾口，以缅因湾到新泽西最多。终生贴着有结构的地方生活：礁石、乱石防波堤、码头和栈桥桩、沉船、海藻丛、贻贝床和海草床，从潮下带浅水到约 100 英尺（30 m）都有，幼鱼常在潮池和码头边。
+  活动范围很小，白天觅食、夜里躲在石缝里休息；冬天水温降到大约 40°F（5°C）以下时会钻进石缝里进入半休眠，所以冬天基本钓不到。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south ]
+how_to:
+  methods: |
+    岸钓：在码头、防波堤、礁石边往桩脚和石缝放饵，小钩挂蛤肉、贻贝肉、沙蚕或一小块青蟹，放到底或中下层。
+    船钓：钓黑鲷、黑鲈时在礁石和沉船上方常顺带钓到。
+    潜水：在礁石、沉船上很常见、不怕人。
+  gear: 轻竿或手线，6–12 磅线，#6–#2 小钩，小铅坠；饵切小，不然只会被啄光。
+  best_time: 春末到秋季（大约 5–10 月），水暖时最多；白天、潮水缓的时候最好钓。冬天半休眠基本不咬口。
+  tips: 它咬口快、会把饵一点点啄光，竿尖一动就提；想专钓黑鲷时，用硬一点的蟹饵能少被它偷饵。
+eating:
+  taste: 肉白、细嫩、微甜，和黑鲷相似，只是出肉少。
+  prep: 皮厚且滑，一般去鳞去内脏整条炸，或去皮取两片小鱼片；鱼头鱼骨熬汤也鲜。背鳍硬棘较尖，先剪掉。
+  recipes: [ 椒盐炸小鱼, 新英格兰鱼汤（fish chowder）, 鱼头豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - 背鳍硬棘较尖，握鱼时从头往后捋顺。
+    - 礁石和防波堤湿滑，穿防滑鞋，留意涌浪。
+regulations:
+  me:
+    status: open
+    status_note: 缅因没有针对 cunner 的尺寸、限额或季节规定，做了海水休闲钓鱼登记就能钓。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
+    min_size: 无。
+    bag_limit: 州法规没有限额；只留够吃的。
+    methods: 钩钓；也可以用鱼枪（个人自用的钩钓、鱼枪不需要商业执照）。
+    other:
+      - 本站在 DMR 海水规定里没有找到 cunner 的专门条款；它也不在 Chapter 34 的底栖鱼（groundfish）名单里，所以底栖鱼的季节、产卵区关闭不管它。
+    sources:
+      - title: 12 MRSA §6312 海水休闲钓鱼登记（缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6312.html
+      - title: 12 MRSA §6501 商业捕鱼执照（第 3 款：个人自用的钩钓、鱼枪等免执照）
+        url: https://legislature.maine.gov/statutes/12/title12sec6501.html
+      - title: 13-188 C.M.R. ch. 34 §03 Groundfish Spawning Closures（底栖鱼名单，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-34-SS-03
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: NH 法规手册没有列出 cunner（手册只列有专门规定的物种），所以不限尺寸、不限数量，有海水钓鱼执照就能钓。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 无。
+    bag_limit: 州法规没有限额；只留够吃的。
+    methods: 钩钓；也可以用鱼枪（spearfishing 同样要海水钓鱼执照）。
+    other:
+      - Cunner 不在 NH 的底栖鱼（groundfish）名单里，鳕鱼产卵保护区等底栖鱼规定不管它。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 6 页底栖鱼定义、第 10 页 Recreational Saltwater Fishing 说明）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 州规定表没有列出突吻隆头鱼（cunner），没有尺寸、数量和季节限制；New Bedford 港 PCB 禁采区除外。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 州法规没有规定。
+    bag_limit: 州法规没有规定。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+      - waters:
+          - new-bedford-harbor
+        open: []
+        note: New Bedford 港 PCB 禁采区：防潮堤以北（I 区）禁取任何鱼（饵鱼除外），以南 II 区禁取底栖鱼（法规列举鳗、鲷、比目鱼、黑鲷，用的是"包括"）；cunner 同样贴底吃贝类和小蟹，本站按禁取处理。
+    other:
+      - 联邦水域也没有休闲限额（NOAA GARFO 未列）。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 罗得岛州法规没有突吻隆头鱼（cunner）的尺寸、数量或季节规定。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。
+    min_size: 州法规没有规定。
+    bag_limit: 州法规没有规定。
+    other:
+      - 联邦水域也没有休闲限额（NOAA GARFO 未列）。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 康州海水钓鱼规定没有单列 cunner（当地也叫 bergall），不限尺寸、数量和季节。
+    license: 16 岁及以上要 Marine Waters Fishing License；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 不限。
+    bag_limit: 不限。
+    other:
+      - 礁石、防波堤、码头桩边很多，钓黑鲷时常把饵偷光；个头小，留够吃的就好。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新；未列 cunner）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: DEC 休闲海钓限额表没有列 cunner（bergall），纽约州水域没有尺寸、数量和季节限制。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 钩钓。
+    other:
+      - 常在钓黑鲷（tautog）时上钩、偷饵，个头小的建议放回。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓登记（谁需要登记）
+        url: https://dec.ny.gov/regulatory/permits-licenses/sporting-and-use/sporting/recreational-marine-fishing-registry
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 新泽西没有坎纳鱼（cunner，当地也叫 bergall）的州尺寸、季节或数量规定（州规定表未列）。防波堤、沉船和人工鱼礁上很常见，常在钓黑鲷时偷饵。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 无州规定。
+    bag_limit: 无州规定（不限）。
+    methods: 钩钓或鱼枪（潜水时完全没入水中才能用鱼枪）。
+    other:
+      - 新泽西禁止浪费（Wanton Waste）：故意弄死的鱼即使没有限额也要留着，不能扔回水里。
+      - 联邦水域没有坎纳鱼的联邦规定。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鱼类规定（钓法、鱼枪、禁止浪费，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/3584/medium.jpg
+  credit: (c) derekkeats, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/3584

@@ -17,6 +17,17 @@ lookalikes:
   - name: 女王凤螺（Queen Conch）
     note: 加勒比海和佛罗里达礁岛的大型凤凰螺，壳口外唇向外大大翻开、内面粉红色，和峨螺的梨形壳完全不同。佛罗里达州水域和联邦水域都禁止采集活螺，不要和"conch"这个俗名搞混。
     species: queen-conch
+  - name: 梨形峨螺（Pear Whelk）
+    scientific: Busycotypus spiratus
+    note: 右旋，壳面光滑、浅黄褐色带褐色纵纹，螺层缝有沟但比沟纹峨螺浅，螺肩没有瘤；佛州和墨西哥湾海湾里常见，得州捡到的峨螺多是它和闪电峨螺。各州一般按峨螺一起管理，规定看本州条目。
+  - name: 马螺（Horse Conch）
+    scientific: Triplofusus giganteus
+    note: 佛州和墨西哥湾东部的巨型螺，能长到 1.5–2 英尺，纺锤形、螺塔高，壳灰白色带褐色壳皮，幼螺和软体是橘红色；壳口比峨螺窄，螺层上有一圈圆钝的瘤。它也吃别的螺，个头再大也不是峨螺，采之前先查本州规定。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/44818533/medium.jpeg
+      credit: (c) Matthew Salkiewicz, some rights reserved (CC BY-NC), uploaded by Matthew Salkiewicz
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/44818533
   - name: 北方玉螺（Atlantic Moon Snail / Shark Eye）
     scientific: Neverita duplicata
     note: 圆球形、光滑，没有长水管沟，脐孔处有一块深色胼胝；同样在沙滩上找蛤蜊吃，常一起出现。
@@ -61,6 +72,7 @@ safety:
   level: caution
   notes:
     - 峨螺是吃贝类的肉食螺，会从蛤、贻贝身上累积麻痹性贝毒（PSP），毒素主要在内脏里；赤潮关闭期间有的州也禁采峨螺。处理时把内脏、唾液腺全部去掉、只吃足部肌肉更稳妥。
+    - 缅因等北方州：缅因湾春夏常有赤潮，肉食性螺从贝类身上累积的麻痹性贝毒（PSP，一种天然海洋毒素）可能很高。缅因海洋资源局（DMR）对肉食性螺设有因贝毒而起的关闭，并发过全州性的肉食性螺关闭公告（Area 1001），只有少数种类按规定可以采：如波纹峨螺（Buccinum undatum）只准用笼捕、壳长至少 2½ 英寸，赤潮关闭期间可以向 DMR 贝毒监测项目申请检测、设立例外区。在缅因湾一带看到的峨螺、荔枝螺（dogwinkle）、玉螺，采之前一定先查 DMR 的贝类关闭公告，拿不准就不要采来吃；其他北方州也可能因赤潮关闭峨螺，以各州公告为准。
     - 本条的三种峨螺和北方冷水的 Neptunea 属不同，一般不认为有四胺毒素问题；但市面上进口的"响螺"、"海螺"有的属于 Neptunea，吃后头痛、头晕、视力模糊、手脚发麻，多半是四胺中毒，及时就医。
     - 生吃有寄生虫和细菌风险，一定煮熟再吃。
     - 有的州允许在污染水域捕峨螺（因为只吃足部），这样的螺更要彻底去内脏、煮熟。

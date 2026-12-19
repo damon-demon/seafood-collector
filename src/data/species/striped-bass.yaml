@@ -13,13 +13,8 @@ identification: |
   两个背鳍分开（前硬棘、后软条），尾鳍微凹；鳃盖后缘有硬棘。常见 45–75 cm，大的可超过 1 m、30 磅以上；NOAA：最长约 5 英尺（1.5 m）、77 磅，寿命可达 30 年。
 lookalikes:
   - name: 白鲈（White Perch）
-    scientific: Morone americana
     note: 东岸的同属近亲，河口、半咸水和淡水里很常见；个头小（一般不到 1 磅）、体高，身上没有清楚的黑色纵条纹，两个背鳍之间有鳍膜相连。马萨诸塞等州另有尺寸和限额。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/771798625/medium.jpg
-      credit: (c) Fish_man, some rights reserved (CC BY-NC), uploaded by Fish_man
-      license: CC-BY-NC
-      source_url: https://www.inaturalist.org/photos/771798625
+    species: white-perch
   - name: 蓝鱼（Bluefish）
     species: bluefish
     note: 东岸夏秋常和条纹鲈在同一片水域追鱼群、吃同样的假饵；蓝鱼背部蓝绿、没有条纹，牙齿像剪刀，规定完全不同。

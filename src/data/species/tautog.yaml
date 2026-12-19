@@ -14,13 +14,8 @@ identification: |
   常见 2–6 磅、14–20 英寸，大的超过 10 磅；寿命可超过 30 年，长得很慢。
 lookalikes:
   - name: 小隆头鱼（Cunner / Bergall）
-    scientific: Tautogolabrus adspersus
     note: 同科的小型隆头鱼，和黑鲷长在同样的礁石、码头桩边，常把饵偷光；个头一般不到 1 英尺，嘴尖、嘴唇不厚，颜色偏棕红到橄榄绿，头部不像黑鲷那样圆钝。
-    image:
-      url: https://inaturalist-open-data.s3.amazonaws.com/photos/3584/medium.jpg
-      credit: (c) derekkeats, some rights reserved (CC BY-SA)
-      license: CC-BY-SA
-      source_url: https://www.inaturalist.org/photos/3584
+    species: cunner
   - name: 黑鲈（Black Sea Bass）
     species: black-sea-bass
     note: 同样黑色、同样在礁石沉船上，但嘴大、鳃盖后有尖棘、尾鳍上叶常有长丝；黑鲷嘴小唇厚、门牙粗大。

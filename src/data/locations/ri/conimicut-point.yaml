@@ -36,6 +36,14 @@ species:
     activities:
       - shore
     note: 岸钓 9.5 英寸，5/1–12/31，每日 30 条。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "挖蛤时在沙嘴浅滩和石头下常见；州法规不限尺寸、数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夏夜在沙嘴两侧底钓可钓到；≥9 英寸，每日 25 条。"
 best_time: 挖蛤选退潮前后两小时，夏季最舒服；先打 DEM 热线 401-222-2900 确认 Area A 当天开放（下雨后常关几天）。岸钓条纹鲈春季最好，fluke 6–9 月。
 access: Warwick 市的 Conimicut Point Park，开车到 Point Avenue 尽头进公园，走到沙滩后沿沙嘴往外。
 mpa:

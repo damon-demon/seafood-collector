@@ -36,6 +36,14 @@ species:
     activities:
       - tidepool
     note: 礁石上可采，州法规不限尺寸；先查 DEM 贝类地图确认是开放水域。
+  - id: cunner
+    activities:
+      - shore
+    note: "礁石边很多，钓 tautog 时常先上来偷饵；不限尺寸、数量。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "落潮翻礁石下的石头常见；州法规不限尺寸、数量。"
 best_time: 条纹鲈春季（5–6 月）和秋季（9–11 月）最好，清晨、傍晚和夜里；tautog 秋季。看潮池选大退潮。
 access: 公园在 Jamestown 的 Beavertail Road 尽头，有四个观景点（可以停车观景），从观景点可以走下礁石岸。灯塔博物馆和 Beavertail 水族馆（自然教育）季节性开放。
 mpa:

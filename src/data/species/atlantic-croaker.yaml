@@ -43,6 +43,7 @@ distribution:
   ms: [ hancock, harrison, biloxi-bay, pascagoula, barrier-islands ]
   la: [ east, delta, central, atchafalaya, southwest ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  nj: [ central, south, delaware-bay ]
 how_to:
   methods: 底钓为主：高低钩（top-bottom / high-low rig）或 Carolina 钓组，挂沙蚕（bloodworm）、鲜虾、鱿鱼条、软壳蟹块或人工饵条（Fishbites 一类），抛到沙沟、牡蛎礁边、航道边或码头桥墩下，绷紧线等咬口。码头夜钓在灯光下效果好。船钓在海湾的牡蛎礁、沉船、人工鱼礁和航道边下锚或慢漂。
   gear: 6.5–7 英尺中轻型竿、10–15 磅线；#2–1/0 的圆钩或细长钩；码头和船上 1–3 盎司铅坠，海滩冲浪钓用 2–4 盎司金字塔铅。
@@ -193,6 +194,23 @@ regulations:
         url: https://tpwd.texas.gov/regulations/outdoor-annual/fishing/saltwater-fishing/bag-length-limits
       - title: TPWD Sea Rim 州立公园钓鱼提示单（含常见鱼限额表）
         url: https://tpwd.texas.gov/publications/pwdpubs/media/pwd_lf_p4504_0055i.pdf
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 新泽西没有黄鱼（Atlantic croaker）的州尺寸、季节或数量规定（州规定表未列）；7–10 月在后湾、特拉华湾和冲浪区最常见。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 无州规定。
+    bag_limit: 无州规定（不限）。
+    methods: 钩钓（竿钓或手线）；海水里除法规另有规定外只能钩钓。
+    other:
+      - 新泽西禁止浪费（Wanton Waste）：故意弄死的鱼即使没有限额也要留着，不能扔回水里。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鱼类规定（钓法、饵鱼网具、禁止浪费、禁捕物种，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ Fish & Wildlife Digest：Fishing Tips for New Jersey Anglers（各鱼种出现水域与月份表）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/fishing-tips-for-new-jersey-anglers
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/38473136/medium.jpg

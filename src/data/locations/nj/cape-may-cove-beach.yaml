@@ -31,6 +31,10 @@ species:
     activities:
       - shore
     note: ≥13 英寸、每日 1 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: "夏季（7–9 月）冲浪区小钩配沙蚕、蛤肉；州规定不限。"
 best_time: 秋季 9–12 月最好；春季 4–6 月；夏季白天游泳区不能钓。
 access: Garden State Pkwy 一直往南到底（0 号出口）进 Cape May 市，沿 Beach Ave 往西到尽头就是 Cove Beach。夏季 Cape May 市海滩要海滩证（beach tag），停车多为收费路边车位；具体规定本站未能核实，以现场标示为准。
 mpa:

@@ -30,6 +30,14 @@ species:
     note: 河口靠近港口和船道，水质不稳定；采来吃前务必查 DMR 关闭地图。
   - id: atlantic-seaweed
     activities: [ tidepool ]
+  - id: cunner
+    activities:
+      - shore
+    note: "码头和礁石边常见，常和鲭鱼、小青鳕一起上钩。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "潮池石头下最常见的螃蟹之一；入侵种，徒手抓免执照、不限量。"
 best_time: 条纹鲈 5 月下旬–10 月，涨潮前后和清晨傍晚最好；鲭鱼 7–9 月；潮池在大退潮前后 1.5 小时。
 access: 从 Kittery 沿 Route 103 到 Kittery Point，再上 Gerrish Island 的 Pocahontas Road。公园收费（门票/停车），开放季节和时间按 Kittery 镇公告；有大停车场、游乐场和钓鱼码头。附近 Fort McClary 礁岸也能钓，但停车位很少。
 mpa:

@@ -1,0 +1,123 @@
+name_zh: 大西洋庸鲽
+name_en: Atlantic Halibut
+scientific: Hippoglossus hippoglossus
+aliases: [ 大西洋大比目鱼, 大比目鱼, 庸鲽, halibut, Atlantic halibut ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 和太平洋大比目鱼一样是顶级食用鱼：肉雪白、紧实、清甜、几乎无刺，切厚块香煎、清蒸都好；脂肪少，煮过头会变干，鱼脸颊肉（cheeks）最嫩。
+activities: [ boat ]
+summary: 世界上最大的比目鱼，缅因湾深水里偶尔能钓到上百磅的大鱼，是新英格兰船钓的梦想鱼种。资源历史上被过度捕捞，至今仍很低，规定极严：最小 41 英寸、限额按船算（联邦水域每船每航次只能 1 条），各州另有标签、季节或钩型要求，出海前先查本州规定。
+identification: |
+  典型的"右眼"比目鱼：两只眼睛都在身体右侧（朝上的一面），有眼的一面橄榄褐、深褐到近黑，可带浅色斑驳，无眼的一面纯白。身体比一般比目鱼厚实、轮廓较长；嘴大，口裂延伸到眼睛下方，牙齿尖利；尾鳍后缘内凹呈新月形（大多数比目鱼尾鳍是圆的或平的）；侧线在胸鳍上方明显向上拱起。
+  合法尺寸至少 41 英寸（约 104 cm），常见钓获 40–60 英寸、30–100 多磅；母鱼能长到 2 米以上、几百磅，公鱼小得多。
+lookalikes:
+  - name: 太平洋大比目鱼（Pacific Halibut）
+    species: pacific-halibut
+    note: 同属的姊妹种，外形几乎一样，只在太平洋（阿拉斯加到加州北部）；两洋的规定完全不同。
+  - name: 格陵兰庸鲽（Greenland Halibut / Turbot）
+    scientific: Reinhardtius hippoglossoides
+    note: 深水种，两面颜色都偏暗褐（无眼面也不白），左眼长在背缘附近；缅因湾极少见，市场上常叫 Greenland turbot。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/20517443/medium.jpeg
+      credit: (c) Jean-François Rousseau, some rights reserved (CC BY-NC), uploaded by Jean-François Rousseau
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/20517443
+  - name: 夏季牙鲆（Summer Flounder / Fluke）
+    species: summer-flounder
+    note: 是"左眼"比目鱼（眼睛在左侧），有眼面带眼状斑点，尾鳍不内凹；个头小得多，常见 15–25 英寸。
+habitat: |
+  北大西洋冷水鱼，从格陵兰、冰岛、挪威到加拿大大西洋沿岸，美国这边主要在缅因湾和乔治浅滩，科德角以南很少。
+  多在 150–3,000 英尺（约 50–900 m）的沙底、砾石底和黏土底，常在深水盆地、海底陡坡和礁区边缘；春夏会游到较浅的近岸水域觅食鳕鱼、鲱鱼、玉筋鱼和螃蟹。生长慢、成熟晚（母鱼大约 10 岁左右才产卵），这是资源恢复很慢的原因。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod ]
+how_to:
+  methods: |
+    多数是在缅因湾钓鳕鱼、青鳕时意外上钩。专门钓的人在深水礁区边缘、海底斜坡下锚或慢漂，用大圆钩挂整条鲱鱼、鲭鱼或大块鱿鱼贴底等待；也有人用大号软胶饵、铁板慢打。
+    大鱼拉到船边时力量极大，常用鱼叉（harpoon）或带绳的叉钩固定，再用尾绳绑住尾巴，不要直接拖上甲板。
+  gear: 重型船竿和大容量绕线轮，80–130 磅编织线、100–200 磅前导，10/0–16/0 圆钩（有的州规定必须用圆钩），1–2 磅铅坠；鱼叉或大号鱼钩（gaff）、尾绳、量尺。
+  best_time: 春末到夏季（大约 5–8 月）鱼较靠近岸、较浅；缅因州水域只有很短的春季开放期，联邦水域全年可留（每船每航次 1 条）。
+  tips: 上船前先确认够 41 英寸（量法见各州规定）；大鱼放血后立刻冰鲜。别在船上和活的大比目鱼"搏斗"，尾巴一甩就能伤人、打坏东西。
+eating:
+  taste: 肉雪白、紧实、清甜，片状肉纹，几乎没有小刺；脂肪少、味道干净。
+  prep: 放血冰鲜；大鱼一般切成四大片（上下各两片）去皮，再切厚块或鱼排；鱼头和鱼骨可以熬汤，脸颊肉单独取出香煎。烹调时间要短，刚熟就起锅。
+  recipes: [ 香煎大比目鱼, 清蒸大比目鱼, 豉汁蒸鱼块, 大比目鱼鱼片粥, 鱼骨鱼头汤 ]
+safety:
+  level: caution
+  notes:
+    - 大鱼在甲板上挣扎非常危险，可能撞伤人、打断船具；先在水里固定好、尾巴绑牢再上船。
+    - 大型、高龄的大比目鱼汞含量中等，孕妇和儿童适量吃（参考 FDA/EPA 的鱼类食用建议，大比目鱼属每周可吃 1 份的一类）。
+    - 缅因湾外海冷水、风浪大，出海穿救生衣。
+regulations:
+  me:
+    status: restricted
+    status_note: 缅因州水域（离岸 3 海里内）每年只在 5/18–6/13 开放，周三、周四禁钓；联邦水域全年开放、每船每航次 1 条。最小 41 英寸；留下的每一条都要马上挂 DMR 发的休闲上岸标签，每艘休闲船每年最多 5 条。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。休闲钓庸鲽不需要商业庸鲽执照，但要向 DMR 申报一条船来领取休闲上岸标签（recreational landing tag）。
+    min_size: 全长 41 英寸（约 104 cm）；去了头的按胸鳍长（pectoral length）32 英寸量。
+    bag_limit: 联邦水域每船每航次 1 条；缅因规定每艘休闲船每年最多上岸 5 条（出租船、商业船每年 25 条）。缅因州水域本站未查到单次限额，按每船 1 条最稳妥。
+    seasons:
+      - area: 缅因州水域（离岸 3 海里内）
+        open:
+          - from: 05-18
+            to: 06-13
+        note: 日出开始、日落结束；每周三、周四禁钓，也不能在周三、周四把州水域钓的庸鲽带上岸。只准用 14/0、15/0 或 16/0 圆钩（circle hook）。
+      - area: 联邦水域（离岸 3 海里外）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，41 英寸，每船每航次 1 条。在缅因上岸同样要挂 DMR 休闲标签；联邦水域钓的、已挂标签的可以在周三、周四上岸。
+    methods: 钩钓；在缅因州水域只准用 14/0–16/0 圆钩。休闲自用也可以用延绳（tub trawl），每船最多 100 个圆钩、每人最多 100 个钩，浮标要写姓名和 "Halibut Trawl"。
+    other:
+      - 合法尺寸的庸鲽一上船就要在尾柄挂好标签，标签一直留到鱼到家。除了去头，鱼要保持完整带到家里，私人船不能在海上切片（联邦持证出租船可以按规定切片，但要留骨架和标签）。
+      - 不够尺寸的庸鲽可以挂 DMR 研究标签后马上放回。
+      - 季节日期按 Chapter 34.07 现行版本（Cornell LII 转载）；DMR 可能逐年调整，出海前到 DMR 网站核对。
+    sources:
+      - title: 13-188 C.M.R. ch. 34 §07 Atlantic Halibut（季节、尺寸、标签、钩具，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-34-SS-07
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 全年开放；最小 41 英寸，每船每航次只能留 1 条（不是每人 1 条）。州水域和联邦水域相同。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。
+    min_size: 全长 41 英寸（约 104 cm）。
+    bag_limit: 每船每航次 1 条。
+    methods: 钩钓。
+    other:
+      - 在 NH 州水域里和离开州水域时，庸鲽要保留头尾；联邦水域允许在海上切片，但鱼片要带皮、大小要和合法尺寸的鱼相符。
+      - 所有底栖鱼切片去皮后，每片要保留至少 2 平方英寸连在一起的皮。
+      - Isles of Shoals 以南的鳕鱼产卵保护区（CSPA）每年 4、5、6 月禁止钓、持有底栖鱼（庸鲽在 NH 底栖鱼名单里）；联邦 Whaleback 产卵保护区对休闲船同样适用。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 11 页 Atlantic Halibut）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Cod Spawning Protection Area
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/cod-spawning-protection-area
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 全年开放；至少 41 英寸，州水域每人每日 1 条，联邦水域每船每航次只能 1 条。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 41 英寸（约 104 cm）全长（嘴闭合，从吻端量到尾鳍末端）。
+    bag_limit: 州水域每人每日 1 条；联邦水域（离岸 3 英里外）每船每航次 1 条（不论船上几人）。
+    other:
+      - 冬季鳕鱼保护关闭区 11/15–1/31 禁止钩钓（范围见 322 CMR 8.07 地图）。
+      - 在船上切片的，每片至少留 2 平方英寸的皮（州规定）；联邦允许海上切片，但要带皮、大小要和合法尺寸的鱼相当。
+      - 多是在深水底钓鳕鱼、黑线鳕时偶然钓到；不到 41 英寸要马上放回。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 322 CMR 6.03 Regulated Multi-species Groundfish（(2)(b) 尺寸、(9)(b) 每人每日 1 条，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-03
+      - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
+        url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/109037533/medium.jpg
+  credit: (c) shankar s., some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/109037533

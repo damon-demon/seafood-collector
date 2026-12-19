@@ -43,6 +43,19 @@ species:
     activities:
       - boat
     note: 夏秋 24 小时峡谷航次；≥27 英寸、每人每日 3 条。
+  - id: cunner
+    activities:
+      - shore
+      - boat
+    note: "防波堤和沉船上常见，钓黑鲷时偷饵；州规定不限。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "防波堤乱石里很多，用抄网或折叠蟹笼抓来当钓黑鲷的饵；按蟹类每人每日 1 蒲式耳以内，抱卵母蟹放回。"
+  - id: red-hake
+    activities:
+      - boat
+    note: "冬春派对船外海沉船底钓的兼获（ling）；州和联邦都不限。"
 best_time: 派对船全年；冬季黑鱼、黑鲈和条纹鲈，夏季 fluke，秋季金枪鱼。防波堤岸钓 10–12 月最好。
 access: 开车走 Garden State Pkwy 再转 NJ-35 到 Point Pleasant Beach 或 Brielle；NJ Transit North Jersey Coast Line 有 Point Pleasant Beach 站，走到 Broadway Basin 约 10 分钟。南防波堤在 Point Pleasant Beach 一侧，北防波堤在 Manasquan 一侧（夏季海滩停车可能收费）。
 mpa:

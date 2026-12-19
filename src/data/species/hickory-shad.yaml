@@ -1,0 +1,169 @@
+name_zh: 山核桃鲥
+name_en: Hickory Shad
+scientific: Alosa mediocris
+aliases: [ 鲥鱼, 小鲥鱼, 山核桃西鲱, hickory shad, hickory jack, tailor shad, shad ]
+category: fish
+fish_group: anadromous
+edibility: 2
+edibility_note: 和长江鲥鱼同科，肉有油香，但满身细小的 Y 形刺，很难吃得痛快；多数钓友钓了就放，或者切块当钓条纹鲈的饵。要吃的话做成腌鱼、烟熏或用高压锅把刺炖酥，鱼卵（shad roe）煎着吃很香。
+activities: [ shore, boat ]
+summary: 美东春天最早"开跑"的洄游鱼：每年 2–5 月成群从海里冲进潮汐河段产卵，个头不大但冲劲猛、上钩后不停跃出水面，用小鱼钩（shad dart）、小亮片一钓一个下午，是北卡、弗吉尼亚、马里兰一带春季最热闹的轻竿钓。各州规定差别很大：有的州每日几条，有的州只准钓了放；它的近亲美洲西鲱（American shad）和河鲱在很多州禁止持有，留鱼之前一定先认清种类。
+identification: |
+  典型的鲱鱼体形：身体侧扁、银白闪亮，背部灰绿到蓝灰；腹部边缘有一排锯齿状的棱鳞，摸起来像锯条。鳃盖后方体侧有一个深色圆斑，后面常跟着一排较淡、较小的斑点。
+  最好认的特征：下颌明显前突，闭着嘴时下巴伸出上颌之外（美洲西鲱的上下颌差不多齐）。常见 12–18 英寸（30–45 cm）、1–2 磅，最大约 2 英尺、3 磅左右。
+lookalikes:
+  - name: 美洲西鲱（American Shad）
+    scientific: Alosa sapidissima
+    note: 个头更大（常见 3–6 磅）、身体更高；上下颌长度差不多，下颌嵌进上颌的缺口里，不明显前突；体侧斑点同样一大几小。很多州（如弗吉尼亚全州、马里兰潮汐水域）禁止持有，分不清就放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/129937744/medium.jpg
+      credit: (c) sercfisheries, some rights reserved (CC BY-NC), uploaded by sercfisheries
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/129937744
+  - name: 河鲱（Alewife / Blueback Herring）
+    scientific: Alosa pseudoharengus
+    note: 小得多（常见 10–12 英寸），眼睛相对很大，体侧只有一个小黑斑；春季和鲥鱼同时溯河，大西洋沿岸多数州全面禁止持有。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/263780887/medium.jpg
+      credit: (c) joethenaturalist, some rights reserved (CC BY-NC), uploaded by joethenaturalist
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/263780887
+  - name: 大西洋油鲱（Atlantic Menhaden）
+    species: atlantic-menhaden
+    note: 头特别大、占身长近三分之一，体侧有一大斑后面跟着很多小斑点；不溯河产卵，主要在海湾和近岸成群，常被当饵。
+habitat: |
+  美国大西洋沿岸，从缅因湾（少见）到佛州 St. Johns 河，以切萨皮克湾到北卡最多。一生大部分时间在近岸海域，比美洲西鲱更爱吃小鱼。
+  春季水温回升时溯河产卵：北卡大约 2–4 月最早，弗吉尼亚、马里兰大约 3–4 月，再往北晚一些；成群聚在潮汐淡水河段、瀑布线（fall line）下、水坝下和支流汇口的急流处。产完卵后回到海里，秋季在部分州的近岸海湾和入海口也能钓到。
+distribution:
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay ]
+  md: [ upper-bay, middle-bay, lower-bay ]
+  va: [ northern-neck-middle-peninsula, hampton-roads ]
+how_to:
+  methods: |
+    抛投：在春季洄游河段的急流、回水边，用 shad dart（带彩色尾毛的小铅头钩）或小号金属亮片、小匙，两三个前后串着（tandem rig），顺流抛出、慢慢收线，让钓组在中下层摆动。
+    飞钓：沉水线配小号亮色鲥鱼飞（shad fly），是美东春季最受欢迎的飞钓之一。
+    船钓：在河道里下锚，把钓组顺流放下去来回摆动。
+  gear: 超轻到轻型旋转竿，4–8 磅线，1/16–1/4 盎司 shad dart 或 1/16–1/8 盎司小亮片；飞钓用 5–7 号竿配沉水线。
+  best_time: 春季洄游高峰，水温大约 50–60°F（10–16°C）时；北卡大约 3 月到 4 月初、弗吉尼亚和马里兰大约 3 月下旬到 4 月。阴天、早晚和水位稳定时最好。
+  tips: 嘴很软，泄力要调松，不要硬拉；它会连续跃出水面，提竿太猛容易脱钩。准备留鱼前先看下颌、对照本州规定，确认不是美洲西鲱或河鲱。
+eating:
+  taste: 肉色偏暗、油脂较多，味道浓，刺极多。
+  prep: 去鳞去内脏；要吃肉就用盐醋腌、热熏，或用高压锅连刺一起炖酥；鱼卵整副取出，裹薄粉小火煎。也可以切块冷冻，留着当钓条纹鲈、蓝鱼的饵。
+  recipes: [ 腌鲥鱼, 烟熏鲥鱼, 高压锅酥骨鲥鱼, 煎鲥鱼子 ]
+safety:
+  level: low
+  notes:
+    - 细刺非常多，给老人和小孩吃要特别小心，最好做成酥骨或只吃鱼卵。
+    - 春季洄游河段水急、水冷、岩石湿滑，在瀑布线和水坝下涉水钓要穿救生衣，注意上游放水。
+regulations:
+  ct:
+    status: open
+    status_note: 海水区全年开放，不限尺寸；和美洲鲥（American shad）合计每人每日 6 条。美洲鲥只有康涅狄格河水系能留，其他水域禁捕；river herring（alewife、blueback herring）全州禁捕。
+    license: 16 岁及以上要 Marine Waters Fishing License（在淡水区钓要 Inland 或 All Waters License）；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 不限。
+    bag_limit: 与美洲鲥合计每人每日 6 条。
+    other:
+      - 美洲鲥、river herring 和 hickory shad 长得像，留鱼前先分清：在康涅狄格河水系以外留下的鲥鱼只能是 hickory shad。
+      - 康涅狄格河 I-95 大桥以上等分界线以上的河段按内陆规定，要 Inland 或 All Waters License。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP 海水/淡水分界线（Demarcation Line）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/demarcation-line
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 海水全年开放，不限尺寸、每人每日 5 条。注意同时出现的美洲西鲱（American shad）全州禁止持有，乔治华盛顿大桥以南的河鲱（alewife、blueback herring）也禁止持有，钓到要放回。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 不限。
+    bag_limit: 每人每日 5 条。
+    methods: 钩钓（小型假饵、shad dart、小米诺）。
+    other:
+      - 内陆淡水（含 Mario M. Cuomo 大桥以北的哈德逊河）按 DEC 淡水规定：只在 8/1–11/30 开放，每日 5 条。
+      - 美洲西鲱和山核桃鲥长得像：美洲西鲱个头大、下颌不突出；山核桃鲥下颌明显突出、比上颌长。拿不准就放回。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: DEC 淡水全州季节、尺寸和限额（2026-04-01 生效）
+        url: https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/statewide-season-sizes-catch-limits
+    verified: 2026-12-19
+  nj:
+    status: restricted
+    status_note: 海水（含潮汐河的咸淡水段）全年开放、不限尺寸，与美洲西鲱（American shad）合计每人每日 6 条；淡水执照分界线以上（淡水）不准留 hickory shad（淡水 Digest 特拉华河表列为关闭，州淡水规定把没有单列限额的本地鱼列为禁捕）。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。在潮汐特拉华河钓溯河鱼也要登记；淡水段要淡水钓鱼执照。
+    min_size: 无。
+    bag_limit: 海水每人每日 6 条（shad 合计）：特拉华河及支流的海水段其中美洲西鲱最多 2 条；其他海水不准留美洲西鲱，6 条只能是 hickory shad。
+    methods: 钩钓（常用小 shad dart、小亮片假饵）。
+    other:
+      - 美洲西鲱和 hickory shad 很像：hickory shad 下颌明显突出、嘴闭上时下巴超过上颌，美洲西鲱不突出；在特拉华河以外的海水里钓到美洲西鲱必须放回。
+      - 河鲱（alewife、blueback herring）全年禁止捕捉和持有，别混在一起。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（Shad 条目，NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 淡水 Digest：Delaware River（Shad, Hickory 关闭，2026-03-02 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/delaware-river
+      - title: NJ 淡水 Digest：Size, Season & Creel Limits（无单列限额的本地鱼禁捕，2026-09-23 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/size-season-creel-limits
+      - title: NJ Marine Species Identification（Hickory Shad 下颌突出）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/marine-species-identification
+    verified: 2026-12-19
+  de:
+    status: restricted
+    status_note: Nanticoke 河及其支流全年禁止留 hickory shad 和美洲鲥；其他潮汐水域全年开放，不限尺寸，每人最多持有 10 条 hickory shad（美洲鲥另算，最多 2 条）。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 不限。
+    bag_limit: 每人最多持有 10 条 hickory shad（另可有美洲鲥 2 条）。
+    other:
+      - Nanticoke 河在特拉华西部（Seaford、Laurel 一带），流向切萨皮克湾；在那里钓到的 hickory shad 必须马上放掉。
+      - River herring（alewife、blueback herring）全州禁止留，和小个的 hickory shad 容易混，留鱼前先分清。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域一般规定（American Shad and Hickory Shad）
+        url: https://www.eregulations.com/delaware/fishing/tidal-fishing-regulations
+    verified: 2026-12-19
+  md:
+    status: closed
+    status_note: 马里兰潮汐水域（切萨皮克湾和支流、大西洋和沿海湾）禁止持有 hickory shad（和美洲鲥、river herring 一样），只准钓了马上放。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    other:
+      - DNR 规定明确允许钓放（catch and release）hickory shad、美洲鲥和 river herring。
+      - 每年 2–4 月 Magothy 河 Lake Waterford 大坝往下 3,300 英尺、Severn 河/Severn Run 的 Route 3 桥往下 2,400 英尺禁止钓鱼。
+      - 潮汐/非潮汐分界线以上按淡水规定（要 nontidal 执照）。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰潮汐水域钓具规定（允许钓放 hickory shad）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: VMRC 管的潮汐水域没有 hickory shad 的尺寸和数量规定（休闲规定表和 4VAC20-530 只禁止持有美洲鲥和 river herring）；DWR 规定切萨皮克湾各沿海河流瀑布线上下都按 VMRC 的潮汐规定执行。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 不限。
+    bag_limit: 潮汐水域不限；Albemarle 水系（Meherrin 河 Emporia 大坝以下、Nottoway、Blackwater、North Landing、Northwest 河及支流和 Back Bay，DWR 管）每日 10 条。
+    other:
+      - 美洲鲥（American shad）全州禁止持有，river herring（alewife、blueback herring）也禁止持有；它们和 hickory shad 长得像，留鱼前先分清。
+      - 春季洄游时多集中在各条潮汐河上游的瀑布线（fall line）附近，如 Rappahannock 河 Fredericksburg 的 Rt. 1 桥、James 河 Richmond 的 14th Street 桥一带；这些地方都在淡水执照分界线（Rappahannock 河是 Rt. 360 桥、James 河是 Hog Point–College Creek 一线）以上，要淡水钓鱼执照。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，美洲鲥禁止持有）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-530 Pertaining to American Shad
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter530/
+      - title: DWR 淡水鱼类尺寸和限额表（PDF，Hickory Shad 一栏）
+        url: https://dwr.virginia.gov/wp-content/uploads/media/creel-and-length-limits.pdf
+      - title: DWR 潮汐水域淡水/海水执照分界线
+        url: https://dwr.virginia.gov/fishing/regulations/tidal-waters/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/172741763/medium.jpg
+  credit: (c) Peter Wilson, some rights reserved (CC BY-NC), uploaded by Peter Wilson
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/172741763

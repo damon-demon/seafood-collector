@@ -51,6 +51,11 @@ species:
       - shore
     no_take: true
     note: Ricketson's Point–Wilbur Point 一线以北禁取龙虾，再往南到 Mishaum Point–Rocky Point 一线也禁取。
+  - id: american-eel
+    activities:
+      - shore
+    note: "这一带在 PCB 禁采 II 区，州卫生法规点名禁取鳗。"
+    no_take: true
 best_time: 条纹鲈 5–6 月、9–10 月；蓝鱼 8–10 月。
 access: 沿 East Rodney French Boulevard 有路边停车；Fort Taber 公园在大道南端（Clark's Point）。DMF 的 New Bedford 办公室也在这条大道上（836 S Rodney French Blvd）。
 mpa:

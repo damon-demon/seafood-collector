@@ -1,0 +1,270 @@
+name_zh: 美洲鳗
+name_en: American Eel
+scientific: Anguilla rostrata
+aliases: [ 鳗鱼, 河鳗, 白鳝, 美洲鳗鲡, American eel, eel, yellow eel, silver eel, elver（鳗苗）, glass eel（玻璃鳗） ]
+category: fish
+fish_group: baitfish
+edibility: 4
+edibility_note: 和亚洲的日本鳗（白鳝）是同属，肉肥厚、油香，红烧、蒲烧、烟熏都很好吃；但它常年在河口底层生活、脂肪多，很多河口有多氯联苯（PCB）、汞的食用建议，鳗鱼往往是"少吃"甚至"不要吃"的那一类。美东钓友更多是把它当活饵钓条纹鲈和军曹鱼。
+activities: [ shore, boat ]
+summary: 一辈子要横跨大洋的神奇鱼：在大西洋的马尾藻海出生，幼鳗漂到北美沿岸，在河口和河流里一住十几年，最后再游回马尾藻海产卵。美东从缅因到佛州的码头、桥下、潮汐溪里夜钓很常见，多数州最小 9 英寸、每人每日 25 条；资源处于低水平，玻璃鳗和鳗苗只准持证商业捕捞。
+identification: |
+  身体细长像蛇，前段圆筒形、后段侧扁，皮肤极黏滑，鳞片细小埋在皮下几乎看不见。头尖，下颌比上颌略长；有一对小胸鳍，没有腹鳍；背鳍起点在胸鳍之后很远的地方，和尾鳍、臀鳍连成一条长长的鳍边。
+  在河口生活的"黄鳗"（yellow eel）背部橄榄褐到黄褐、腹部黄白；准备回海产卵的"银鳗"（silver eel）背部变深近黑、腹部银白，眼睛变大。母鳗可长到 3–4 英尺以上，公鳗一般不到 2 英尺；钓到的多是 1–2 英尺。
+lookalikes:
+  - name: 美洲康吉鳗（Conger Eel）
+    scientific: Conger oceanicus
+    note: 海水鳗，在沉船、礁石和外海；体色灰褐、没有鳞，背鳍起点就在胸鳍上方或稍后（美洲鳗的背鳍起点要靠后得多），上颌比下颌长，个头更大。按各州一般海鱼规定处理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/170990091/medium.jpg
+      credit: (c) asli ertekin, some rights reserved (CC BY-NC), uploaded by asli ertekin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/170990091
+  - name: 海七鳃鳗（Sea Lamprey）
+    scientific: Petromyzon marinus
+    note: 外形像鳗但不是鱼类里的鳗：没有颌，嘴是一个布满角质齿的圆形吸盘，眼后每边有 7 个圆形鳃孔，没有胸鳍。春季溯河产卵，常吸附在别的鱼身上。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/449161/medium.jpg
+      credit: (c) NOAA Great Lakes Environmental Research Laboratory, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/449161
+habitat: |
+  分布极广：从格陵兰、加拿大拉布拉多一直到委内瑞拉，包括美国整个大西洋沿岸和墨西哥湾。所有美洲鳗都在马尾藻海产卵，柳叶状的幼体随湾流漂到沿岸，冬春变成透明的玻璃鳗游进河口，再长成褐色的鳗苗（elver）溯河而上。
+  在河口、潮汐溪、盐沼沟渠、河流、湖塘里生活 5–20 多年，白天躲在泥里、石缝里和码头桩下，夜里出来捕食小鱼、虾蟹和蠕虫；成熟后在秋季的雨夜成群顺流入海。ASMFC 评估资源处于枯竭（depleted）状态，原因包括水坝阻断、栖息地减少和捕捞。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth, great-bay ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+  de: [ upper-bay, lower-bay, ocean-inland-bays ]
+  md: [ upper-bay, middle-bay, lower-bay, coastal ]
+  va: [ northern-neck-middle-peninsula, hampton-roads, virginia-beach, eastern-shore-bayside, eastern-shore-seaside ]
+how_to:
+  methods: |
+    夜钓底钓：在码头、桥下、潮汐溪口、防波堤边，用钩挂蚯蚓、鱼块、蛤肉、鱿鱼条或虾放到底，等它吞饵。
+    鳗笼：带漏斗口的圆筒笼或方笼，放鲎、鲱鱼、油鲱等饵过夜。多数州对休闲鳗笼的数量、网眼和逃生口有规定，有的州要执照，先查本州。
+    当饵：钓到的鳗鱼（或在渔具店买的活鳗）是夜钓条纹鲈、钓军曹鱼的头号活饵。
+  gear: 中型竿、15–20 磅线，1/0–3/0 钩，铅坠够沉到底即可；带一块旧毛巾或粗布抓鳗，备钳子和剪刀（深吞的钩剪线比硬拔好）。
+  best_time: 水温回暖的季节（大约 5–10 月），天黑以后、下雨后的夜里和涨潮时最活跃；冬天基本钻泥不动。
+  tips: 鳗鱼上钩后会拼命打转缠线，提上来马上用布抓住或放进冰里降温，它就安静了。当饵用的活鳗放在加冰块和湿海藻的冷藏箱里，不要泡在水里闷死。
+eating:
+  taste: 肉厚、油润、细嫩，鱼皮胶质丰富，带独特的香气；烟熏和蒲烧最能体现油香。
+  prep: 宰杀后用粗盐或热水搓掉表面黏液，剖腹去内脏；欧美做法常把皮整张剥掉。鳗鱼血有毒，一定要彻底加热，不要生吃，处理时别让血进眼睛和伤口。
+  recipes: [ 红烧鳗鱼, 蒲烧鳗鱼（鳗鱼饭）, 豉汁蒸白鳝, 烟熏鳗鱼, 椒盐鳗鱼段 ]
+safety:
+  level: caution
+  notes:
+    - 鳗鱼的血液含有对热不稳定的毒性蛋白：生血进眼睛或伤口会刺痛发炎，生吃可能中毒；彻底煮熟后无害。
+    - 鳗鱼脂肪多、寿命长、贴底生活，是多氯联苯（PCB）、汞等污染物积累最多的鱼之一；哈德逊河、纽约港、特拉华河下游、切萨皮克湾多条支流等水域常建议少吃或不要吃，吃之前查本州的食用建议。
+    - 玻璃鳗和鳗苗（9 英寸以下）在各州基本都只准持证商业捕捞，休闲不能留。
+regulations:
+  me:
+    status: open
+    status_note: 全年开放。个人自用每人每日最多 25 条、至少 9 英寸，可用钓竿、鱼枪、鱼叉或鳗笼抓。透明的玻璃鳗（elver）只有持 elver 执照、有配额的人才能捕，休闲不能抓。
+    license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。个人自用用钓线、鱼枪、鱼叉或笼抓不需要鳗鱼捕捞执照（eel harvesting license）。
+    min_size: 9 英寸（约 23 cm）；9 英寸以下的有色幼鳗（pigmented eel）和玻璃鳗都不能留。
+    bag_limit: 每人每日 25 条（个人自用）。出租船的船长、大副为做饵每人可持有 50 条。
+    methods: 钓线、鱼枪、鱼叉（harpoon）或笼（trap）。
+    other:
+      - Kennebec 河 Gardiner–Randolph 大桥到 Gardiner 防波墙一段，以及 Cobbosseecontee 溪全年禁捕鳗鱼。
+      - 鳗鱼由 ASMFC 统一管理，资源下降，请只留够用的。
+    sources:
+      - title: 13-188 C.M.R. ch. 32 §03 Eel Harvesting Regulations（个人自用每日 25 条，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-32-SS-03
+      - title: 13-188 C.M.R. ch. 32 §01 定义（eel 指 9 英寸以上，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-32-SS-01
+      - title: 13-188 C.M.R. ch. 32 §05 鳗鱼禁捕区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-32-SS-05
+      - title: 12 MRSA §6505-C 鳗鱼捕捞执照（第 2 款个人自用免执照，缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6505-C.html
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 全年开放，至少 9 英寸，每人每日 25 条。用钓竿以外的方法（鳗笼、鱼叉等）要先办免费的 Harvest Permit。
+    license: 16 岁及以上要 NH Recreational Saltwater Fishing License（持有效缅因或马萨诸塞海水执照的也可以）；坐有 NH 执照的出租船的乘客免执照。用钓竿以外的方法抓鳗鱼还要 Harvest Permit（免费，Durham 的 Region 3 办公室发，每月报告渔获）。
+    min_size: 全长 9 英寸（约 23 cm）。
+    bag_limit: 每人每日 25 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 没有禁渔期；但鱼道（fishway）下游一段每年 10/2–6/14 关闭。有鱼道的水坝周边水域禁止钓鱼，只有 6/15–10/1 可以在感潮段用笼、鱼叉抓鳗鱼。
+    methods: 钓竿；持 Harvest Permit 可用鳗笼（网目至少 ½ 英寸，只能在日出到日落之间收笼）或鱼叉。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 10 页 American Eel、第 20 页 Coastal Harvest）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Recreational & Commercial Regulations（2026-08-17 更新）
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/recreational-commercial-regulations
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 全年开放；至少 9 英寸，每日 25 条（在船上是整船合计 25 条）。部分市镇另有规定。
+    license: 16 岁及以上要 MA Recreational Saltwater Fishing Permit（居民、非居民都是 $10；60 岁以上免费但要办）；坐持证出租船的乘客免。持 NH、RI、CT 有效执照的人可以在 MA 钓。
+    min_size: 9 英寸（约 23 cm）全长。
+    bag_limit: 每人每日最多 25 条，钓鱼时持有不超过 25 条；在船上这是整船的上限（不论几人）。持证出租船整船每日 50 条。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+      - waters:
+          - new-bedford-harbor
+        open: []
+        note: New Bedford 港 PCB 禁采区：防潮堤以北（I 区）禁取任何鱼，以南到 Ricketson's Point–Wilbur Point 一线（II 区）法规点名禁取鳗；再往南的 III 区只禁龙虾。
+    methods: 9/1–12/31 只能用钓竿、鳗笼（eel pot/trap）或鱼叉；2/15–6/15 在沿海水域和河岸禁止放置或持有网眼小于 ⅛ 英寸的网具（防止捞幼鳗）；鳗笼的铁丝网眼至少 ½ × ½ 英寸。
+    other:
+      - 不到 9 英寸的玻璃鳗、幼鳗（elver）不能留。
+      - 州规定表注明鳗鱼同时受 DMF 和市镇管理；在镇管水域抓（尤其放鳗笼）前先查当地镇规定。
+      - 超过休闲限额或要卖鳗，要商业许可加鳗鱼签注。
+    sources:
+      - title: eRegulations：MA Recreational Saltwater Fishing Regulations（DMF 2026 规定，2026-10-05 更新，表注 1）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-saltwater-fishing-regulations
+      - title: 322 CMR 6.30 American Eels（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-30
+      - title: 105 CMR 260.005 New Bedford Harbor 禁采区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/105-CMR-260-005
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 全年开放；至少 9 英寸，每人每日 25 条。
+    license: 16 岁及以上要 RI 海水钓鱼执照（或纽约、康州、马萨诸塞、缅因执照）；持证 party/charter 船的付费乘客免执照。在淡水抓鳗要 RI 淡水钓鱼执照。
+    min_size: 9 英寸（约 23 cm）。
+    bag_limit: 每人每日 25 条。持证 party/charter 船的船长和受雇船员每人每日 50 条，付费乘客每人 25 条。
+    other:
+      - 淡水规定相同：9 英寸、每人每日 25 条、全年开放，但要淡水钓鱼执照。
+      - 不到 9 英寸的玻璃鳗、幼鳗（elver）不能留。
+    sources:
+      - title: RI DEM 2026 手册：Size, Season & Possession Limits（2026-10-05 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/size-season-possession-limits
+      - title: 250-RICR-90-00-3 Finfish（§3.11 American Eel）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-3
+      - title: RI DEM 2026 淡水手册：Seasons, Creel Limits & Minimum Size Limits（American Eel，2026-09-23 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/freshwater/seasons-creel-limits-minimum-size-limits
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 海水区全年开放，至少 9 英寸、每人每日 25 条。分界线以上的河段按内陆规定。
+    license: 16 岁及以上要 Marine Waters Fishing License（在淡水区钓要 Inland 或 All Waters License）；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 9 英寸（约 23 cm）全长。
+    bag_limit: 每人每日 25 条。
+    methods: 钩钓；美洲鳗也是规定里的饵料物种，持海水执照可以用最多 2 个鳗鱼笼（eel pot）抓。
+    other:
+      - 夜里在码头、港湾、河口最好钓；很多人抓来做钓条纹鲈的活饵。
+    sources:
+      - title: CT DEEP Species Regulations（2026 年海水钓鱼规定，2026-11 更新）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/species-regulations
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations（饵料物种、最多 2 个鳗鱼笼）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+      - title: CT DEEP 海水/淡水分界线（Demarcation Line）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/demarcation-line
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 海水全年开放，≥9 英寸、每人每日 25 条。例外：纽约市 Harlem River、East River 和哈德逊河（Battery 往北到 Troy 大坝）及支流，鳗鱼只能留 9–14 英寸当饵（每日 25 条），禁止留作食用。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 9 英寸（约 23 cm）全长；Harlem、East River 和哈德逊河只能留 9–14 英寸（约 23–36 cm）当饵。
+    bag_limit: 每人每日 25 条；持牌 party/charter 船上每人 50 条。Harlem、East River 和哈德逊河每日 25 条，只能当饵。
+    methods: 钩钓。
+    other:
+      - 9 英寸最小尺寸意味着不能抓玻璃鳗、鳗苗（glass eel、elver）。
+      - 哈德逊河（Battery 至 Troy 大坝）禁止持有鳗鱼作食用（DEC 原文：No eels may be possessed for food）。
+      - 内陆淡水的全州规定同样是 ≥9 英寸、每日 25 条。
+      - 城市港口水域的鳗鱼有纽约州卫生局（DOH）的食用建议，具体内容本站未能核实（DOH 网站拒绝访问）；吃之前查 DOH 最新建议。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+      - title: DEC 潮汐哈德逊河特别规定（鳗鱼只能当饵）
+        url: https://dec.ny.gov/things-to-do/freshwater-fishing/regulations/tidal-hudson-river-special-regulations
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 全年开放，≥9 英寸、每人每日 25 条（派对船/租船的船员 50 条）。淡水里同样是 9 英寸，但与太阳鱼、白鲈等合计每日 25 条；当饵用的也算在内。
+    license: 海水/咸淡水：16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。淡水（执照分界线及其上游）要 NJ 淡水钓鱼执照（16–69 岁居民、16 岁以上非居民）。
+    min_size: 9 英寸（约 23 cm）全长；不足 9 英寸的幼鳗（玻璃鳗、elver）不能留。
+    bag_limit: 每人每日 25 条；派对船/租船的船员每人 50 条。
+    methods: 钩钓；当饵自用可以不用执照放最多 2 个小型鳗鱼笼或 miniature fyke（不准卖）。淡水当饵捕鳗算在每日 35 条饵鱼合计里，其中鳗最多 25 条。
+    other:
+      - 有些水域的鳗鱼有食用建议（尤其北部城市水域和特拉华河），查 Fish Smart–Eat Smart NJ（本站未能下载核对具体条目）。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
+      - title: NJ 鱼类规定（饵鱼网具：最多 2 个鳗鱼笼，2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/finfish-regulations
+      - title: NJ 淡水 Digest：Baitfish（美洲鳗当饵限额，2026-09-23 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/baitfish
+      - title: NJ 淡水 Digest：Size, Season & Creel Limits（2026-09-23 更新）
+        url: https://www.eregulations.com/newjersey/fishing/freshwater/size-season-creel-limits
+    verified: 2026-12-19
+  de:
+    status: open
+    status_note: 潮汐水域全年开放，至少 9 英寸、每人每日 25 条。
+    license: 16 岁及以上要特拉华钓鱼执照和免费 FIN；坐持证出租船由船方执照覆盖。
+    min_size: 9 英寸（约 23 cm）全长。
+    bag_limit: 每人每日 25 条。
+    other:
+      - 食用建议（DNREC/DPH）：C&D 运河到湾口的特拉华河下游和特拉华湾，美洲鳗每年最多 3 餐（每餐 8 盎司），育龄女性和儿童一口都不要吃；C&D 运河以北特拉华河所有鱼同样。
+    sources:
+      - title: DNREC 2026 特拉华钓鱼指南：潮汐水域季节、尺寸和限额（2026-09-23 更新）
+        url: https://www.eregulations.com/delaware/fishing/tidal-seasons-size-creel-limits
+      - title: DNREC 2026 特拉华钓鱼指南：鱼类食用建议
+        url: https://www.eregulations.com/delaware/fishing/fish-consumption-advisories
+    verified: 2026-12-19
+  md:
+    status: restricted
+    status_note: 至少 9 英寸、每人每日 25 条。钩钓只在 1/1–8/31 开放；鱼枪和带饵的鳗鱼笼（baited traps/pots）全年可以。截至 2026-12-19 钩钓不能留，2027-01-01 重开。
+    license: 16 岁及以上要 Chesapeake Bay and Coastal Sport Fishing License（免执照区要免费登记）；坐持照 charter 船或在持照商业码头钓不用执照。
+    min_size: 9 英寸（约 23 cm）。
+    bag_limit: 每人每日 25 条。
+    seasons:
+      - activities:
+          - shore
+          - boat
+        open:
+          - from: 01-01
+            to: 08-31
+        note: 钩钓 9/1–12/31 不能留；这段时间用带饵的鳗鱼笼抓仍然可以留。切萨皮克湾和大西洋沿海湾规定相同。
+      - activities:
+          - dive
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 鱼枪全年可以。
+    other:
+      - 在切萨皮克湾和潮汐支流用钩钓时，12/6–5/15 和 8/1–8/31 不能用鳗鱼做饵（保护条纹鲈）。
+      - MDE 食用建议：Back River、Elk River、Patapsco 河/巴尔的摩港、Conowingo 大坝下的 Susquehanna 河的美洲鳗都不要吃；Middle River 每两个月最多 1 餐（儿童不要吃）。
+    sources:
+      - title: 马里兰切萨皮克湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/chesapeake-bay-seasons-sizes-limits
+      - title: 马里兰大西洋与沿海湾鱼类季节、尺寸和限额（2026-09-16 更新）
+        url: https://www.eregulations.com/maryland/fishing/atlantic-seasons-sizes-limits
+      - title: 马里兰潮汐水域钓具规定（禁用鳗鱼做饵的时段）
+        url: https://www.eregulations.com/maryland/fishing/saltwater-fishing-regulations
+      - title: MDE 鱼类食用建议（按物种，PDF）
+        url: https://mde.maryland.gov/programs/marylander/fishandshellfish/Documents/Fish%20Consumption%20Docs/Maryland_Fish_Advisories_Species.pdf
+    verified: 2026-12-19
+  va:
+    status: open
+    status_note: 全年开放，至少 9 英寸、每人每日 25 条；6 英寸以下的幼鳗（elver）不能持有。
+    license: 16–64 岁要弗吉尼亚海水钓鱼执照（持证码头、持证出租船、持船执照的私人船、自家土地上免执照）；免执照的 16 岁以上要做免费 FIP 登记。
+    min_size: 9 英寸（约 23 cm）全长。
+    bag_limit: 每人每日 25 条（船上合并持有时 = 船上合法钓鱼人数 × 25）。持证出租船的船长、大副每人每日 50 条，乘客每人 25 条。
+    methods: 钩钓、手线、鱼枪/gig；海水执照包括最多 2 个鳗鱼笼（eel pot），笼网眼不能小于 ½×½ 英寸，这种网眼的笼子要留一个 4×4 英寸、½×1 英寸网眼的逃生窗。
+    other:
+      - VDH 食用建议：Rappahannock 河 Fredericksburg 上方 I-95 桥到河口的美洲鳗每月最多 2 餐；Potomac 河 I-395 桥到 Rt. 301 桥之间的潮汐支流和小湾（Four Mile Run、Occoquan 河、Aquia Creek 等）的美洲鳗不要吃。
+    sources:
+      - title: VMRC 弗吉尼亚海水休闲钓鱼规定（2026，美洲鳗）
+        url: https://webapps.mrc.virginia.gov/public/reports/swrecfishingrules.php
+      - title: 4VAC20-500 Pertaining to the Catching of Eels
+        url: https://law.lis.virginia.gov/admincodefull/title4/agency20/chapter500/
+      - title: VDH 鱼类食用建议
+        url: https://www.vdh.virginia.gov/environmental-health/public-health-toxicology/fish-consumption-advisory/
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/9901094/medium.jpg
+  credit: (c) EricksonSmith, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/9901094

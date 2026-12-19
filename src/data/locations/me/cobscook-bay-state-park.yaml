@@ -19,6 +19,10 @@ species:
   - id: atlantic-seaweed
     activities: [ tidepool ]
     note: Cobscook 湾是岩藻（rockweed）管理区；自用每日 50 磅以内不需要许可。
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "退潮翻石头、泥滩边能抓到；入侵种，徒手抓免执照、不限量。"
 best_time: 大退潮（朔望大潮）前后，NOAA Eastport 站平均潮差约 5.6 米，涨潮非常快。
 access: Route 1 转 South Edmunds Road。州立公园收门票，有营地、船坡（除极低潮外都能用）、浮码头和停车场。
 mpa:

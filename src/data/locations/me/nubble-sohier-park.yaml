@@ -24,6 +24,14 @@ species:
     activities: [ tidepool ]
   - id: atlantic-seaweed
     activities: [ tidepool ]
+  - id: cunner
+    activities:
+      - shore
+    note: "礁岸边可钓。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "潮池石头下常见；入侵种，徒手抓免执照、不限量。"
 best_time: 条纹鲈 6–10 月；鲭鱼 7–9 月；潮池在大退潮前后。日出日落时人少、景色也最好。
 access: 沿 Route 1A 到 Cape Neddick，转 Nubble Road 到底。停车很挤（DMR 钓鱼指南写有限时停车），有洗手间。灯塔在隔着窄水道的小岛上，不对公众开放，不要涉水过去。附近 Long Sands、Short Sands 沙滩可以冲浪钓；York 镇码头只准白天钓。
 mpa:

@@ -26,6 +26,14 @@ species:
   - id: bluefish
     activities: [ shore ]
     note: 夏秋偶尔有小蓝鱼。
+  - id: white-perch
+    activities:
+      - shore
+    note: "Choptank 河里白鲈多，护岸和防波堤上都能钓；钩钓不限尺寸和数量。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "钩钓只在 1/1–8/31 可留，≥9 英寸、每日 25 条。"
 best_time: 6–10 月。
 access: 在 Cambridge 市区 High Street 北端靠水的 Long Wharf Park，从 US-50 进城沿 High Street 往北走到底。公园有路边停车位，护岸和防波堤开放步行进入。
 mpa:

@@ -39,6 +39,14 @@ species:
   - id: weakfish
     activities:
       - shore
+  - id: american-eel
+    activities:
+      - shore
+    note: "夜里栈桥边常见；≥9 英寸、每日 25 条，很多人抓来做条纹鲈活饵。"
+  - id: cunner
+    activities:
+      - shore
+    note: "栈桥桩和岸边石头旁很多，钓 tautog 时常来偷饵；不限尺寸和数量。"
 best_time: 4–5 月冬季比目鱼和条纹鲈；夏季 scup、fluke、夜里 bluefish；秋季条纹鲈、bluefish 和 tautog。
 access: 公园 8:00 到日落开放，园区免费进，康州车牌停车免费；行人可以 24 小时从 Riverfront Walk 走到 Pier 4 钓鱼，但必须带着钓具和执照、正在钓鱼。栈桥上贴有规定。栈桥、炮台和游客中心不准带宠物。
 mpa:

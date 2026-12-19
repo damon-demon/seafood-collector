@@ -19,6 +19,10 @@ species:
   - id: winter-flounder
     activities: [ shore ]
     note: 春季在港内泥沙底贴底钓。
+  - id: cunner
+    activities:
+      - shore
+    note: "防波堤乱石边夏秋常见。"
 best_time: 条纹鲈 5 月下旬–10 月，落潮前后、清晨傍晚和夜间最好；鲭鱼 7–9 月。
 access: Wells Beach 一侧：从 Route 1 走 Mile Road 到海滩，沿 Atlantic Avenue 走到底就是防波堤，镇停车场收费、有洗手间。Drakes Island 一侧：Route 1 往北转 Drakes Island Road 到底的小停车场。两条防波堤之间的 Wells Harbor 有镇码头和船坡（收费），从 Route 1 在消防站转 Harbor Road。
 mpa:

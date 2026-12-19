@@ -44,6 +44,18 @@ species:
     activities:
       - boat
     note: 只在 9/1–10/31 可留 1 条、至少 23 英寸。
+  - id: red-hake
+    activities:
+      - boat
+    note: "全日底钓航次常顺带钓到；不限尺寸、数量。"
+  - id: acadian-redfish
+    activities:
+      - boat
+    note: "去 Stellwagen、Jeffreys Ledge 的深水底钓偶有；联邦水域 ≥9 英寸，不限量。"
+  - id: cunner
+    activities:
+      - shore
+    note: "Town Wharf 桩边、石堤边常见，小钩小饵；不限尺寸、数量。"
 best_time: Captain John 的 party boat 一般春季到秋季（2026 季已结束，2027 年春季重开）；与 Helen H 合作的全天底钓在 4 月和 10–12 月。岸钓条纹鲈 5–10 月，鲭鱼 6–9 月。
 access: Town Wharf 在 Plymouth 市中心海滨（Water Street 旁），附近有收费停车场；Captain John Boats 售票处在 10 Town Wharf。
 mpa:

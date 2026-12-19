@@ -36,6 +36,10 @@ species:
     activities:
       - shore
     note: 只在公园指定区域抓；5/1–11/30，硬壳蟹壳宽至少 5 英寸，抱卵母蟹必须放回；不用执照。具体位置问园方。
+  - id: cunner
+    activities:
+      - shore
+    note: "西端石堤；不限尺寸和数量。"
 best_time: 春季冬季比目鱼和条纹鲈；夏季 bluefish、fluke 和蓝蟹；秋季 tautog。
 access: 公园在 Route 156 边。公园每天 8:00 到日落开放，康州车牌停车免费，外州车牌旺季收费。jetty 全年可钓；淡季（9/15 到阵亡将士纪念日）整段海滩和 jetty 都能钓。夜钓要在当天向公园申请许可，电话 (860) 739-5471（办公时间）。
 mpa:

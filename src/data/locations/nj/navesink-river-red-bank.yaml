@@ -38,6 +38,18 @@ species:
     activities:
       - tidepool
     note: 只能在分类图标为 Approved 或当季 Seasonally Approved 的河段挖；Navesink、Shrewsbury 河的季节性开放区 11/1–4/30 星期日也可以挖。非居民执照只在 6–9 月有效，所以冬季季节区实际上只有本州居民能挖。壳长 ≥1½ 英寸，贝类合计每日 150 个。
+  - id: white-perch
+    activities:
+      - shore
+    note: "河里全年有，冬末到春季最集中；海水段州规定不限，淡水执照分界线以上按淡水规定（合计每日 25 条、要淡水执照）。"
+  - id: american-eel
+    activities:
+      - shore
+    note: "夏季夜钓，或当饵自用放最多 2 个鳗鱼笼；≥9 英寸、每日 25 条。"
+  - id: european-green-crab
+    activities:
+      - shore
+    note: "河岸石头和沼泽边常见，可抓来当饵；与其他蟹合计每人每日 1 蒲式耳以内。"
 best_time: 捕蟹 6–10 月；条纹鲈春秋；冬季挖蛤（居民）。涨落潮时比平潮好。
 access: Red Bank 镇在 Garden State Pkwy 109 出口附近，河边有公园和码头可以岸上捕蟹、钓鱼（具体哪些码头允许钓鱼、停车怎么收费本站未能核实，以现场标示为准）。NJ Transit North Jersey Coast Line 有 Red Bank 站，离河边步行约 10 分钟。
 mpa:

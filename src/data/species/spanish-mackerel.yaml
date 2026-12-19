@@ -41,6 +41,8 @@ distribution:
   ms: [ harrison, biloxi-bay, pascagoula, barrier-islands ]
   la: [ east, delta, central, atchafalaya, southwest ]
   tx: [ upper-coast, freeport-matagorda, middle-coast, coastal-bend, lower-coast ]
+  ny: [ nyc, south-shore, east-end ]
+  nj: [ central, south ]
 how_to:
   methods: |
     码头、防波堤：抛投 1/2–1 盎司的子弹形金属假饵（Got-Cha plug 一类）或金属勺，快速抽收；清晨鱼群靠近码头时最好。
@@ -208,6 +210,33 @@ regulations:
         url: https://www.ecfr.gov/current/title-50/section-622.380
       - title: 联邦法规 50 CFR 622.382（墨西哥湾洄游鱼类限额）
         url: https://www.ecfr.gov/current/title-50/section-622.382
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: 全年开放，≥14 英寸、每人每日 15 条。纽约只在夏末到秋初（大约 8–10 月）水温高时偶尔有，常和小金枪鱼（false albacore）、狐鲣混在一起。
+    license: 16 岁及以上要 DEC Recreational Marine Fishing Registry 免费登记；坐纽约持牌出租船的乘客、持本州执照的康涅狄格和罗得岛居民免登记。
+    min_size: 14 英寸（约 36 cm）全长。
+    bag_limit: 每人每日 15 条。
+    methods: 钩钓。
+    sources:
+      - title: DEC 休闲海钓法规（2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 休闲海钓限额 PDF（2026-05-12 修订）
+        url: https://dec.ny.gov/sites/default/files/2024-04/recreationalsaltwaterfishinglimits.pdf
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 全年开放，≥14 英寸、每人每日 10 条。新泽西只在夏末水温最高时（大约 8–9 月）偶尔在南部近岸出现。
+    license: 16 岁及以上要 NJ Saltwater Recreational Registry 免费登记（每年 12/31 到期）；只坐登记过的出租船的乘客免。
+    min_size: 14 英寸（约 36 cm）全长。
+    bag_limit: 每人每日 10 条。
+    methods: 钩钓或鱼枪。
+    other:
+      - 有最小尺寸的鱼不准在海上切片（15 人以上的派对船可申请切片许可）。
+      - 新泽西的规定适用于在新泽西上岸的鱼，即使是在联邦水域钓的。
+    sources:
+      - title: NJ 2026 休闲鱼类季节、尺寸和限额（NJDEP Fish & Wildlife Digest 网页版，2026-10-05 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/state-size-possession-limits
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/414572804/medium.jpg

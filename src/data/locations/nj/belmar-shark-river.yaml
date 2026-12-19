@@ -43,6 +43,10 @@ species:
     activities:
       - shore
     note: Shark River 河里夏秋用蟹网或折叠蟹笼；硬壳 ≥4½ 英寸，每人每日 1 蒲式耳。
+  - id: red-hake
+    activities:
+      - boat
+    note: "冬春派对船去外海沉船钓黑鲈时常兼获 ling；州和联邦都不限。"
 best_time: 派对船全年（冬季看天气）；fluke 和黑鲈夏季，条纹鲈 11–12 月，金枪鱼夏秋。捕蟹 6–10 月。
 access: 开车走 Garden State Pkwy 或 NJ-18 到 Belmar，码头在 NJ-35（River Rd）旁 Shark River 南岸，有停车场。NJ Transit North Jersey Coast Line 火车有 Belmar 站。
 mpa:

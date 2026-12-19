@@ -27,6 +27,10 @@ species:
     activities:
       - shore
     note: 春末夏初；≥13 英寸、每日 1 条。
+  - id: northern-kingfish
+    activities:
+      - shore
+    note: "夏季（7–9 月）湾口沙滩小钩配沙蚕、蛤肉；州规定不限。"
 best_time: 秋季 9–11 月；夏季 fluke。傍晚看日落顺便钓。
 access: 从 Cape May 市沿 Sunset Blvd（CR-606）往西开到尽头就是海滩，有停车场。没有公共交通直达。
 mpa:

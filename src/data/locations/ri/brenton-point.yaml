@@ -31,6 +31,10 @@ species:
     activities:
       - shore
     note: 岸钓 9.5 英寸，5/1–12/31。
+  - id: cunner
+    activities:
+      - shore
+    note: "礁石岸边常见，不限尺寸、数量。"
 best_time: 条纹鲈 5–6 月和 9–11 月；风浪不大的日子。
 access: 公园在 Newport 的 Ocean Drive 上，有停车场；从草地走下礁石岸。厕所只在 5/1–10/31 开放；可带宠物。
 mpa:

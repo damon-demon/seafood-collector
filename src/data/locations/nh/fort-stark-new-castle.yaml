@@ -46,6 +46,15 @@ species:
       - shore
       - dive
     note: 沙底常见；钓：每日 8 条、≥12 英寸。
+  - id: cunner
+    activities:
+      - shore
+      - dive
+    note: "礁石和防波堤边很多，常把饵偷光；NH 不限尺寸和数量。"
+  - id: european-green-crab
+    activities:
+      - tidepool
+    note: "入侵种，退潮翻石头就有；NH 不限量、不用执照。"
 best_time: 潜水全年可以（冬季有海蛞蝓），高潮前后最好，低潮时太浅；钓条纹鲈 5–10 月清晨黄昏。
 access: Fort Stark 在 211 Wild Rose Ln, New Castle，场地黎明到黄昏全年开放，约 30 个车位，没有厕所；淡季大门关闭时现场不能停车。从堡垒旁的小沙滩下水（缓坡、有些大石，高潮时最好下，低潮时石头多、太浅）。Great Island Common 收费、车位多，可在防波堤和岸边钓鱼。
 mpa:

@@ -1,0 +1,192 @@
+name_zh: 欧洲青蟹
+name_en: European Green Crab
+scientific: Carcinus maenas
+aliases: [ 绿蟹, 欧洲绿蟹, 青蟹（入侵种）, green crab, European green crab, shore crab ]
+category: crab
+edibility: 3
+edibility_note: 个头小、出肉少，很少有人剥肉吃；但蟹味浓，整只炒过再熬汤、做浓汤（bisque）非常鲜，刚蜕壳的软壳蟹可以整只油炸（意大利威尼斯的 moeche 就是用它）。注意它不是中餐馆里卖的锯缘青蟹（Scylla，东南亚和华南的"青蟹"）。
+activities: [ tidepool, shore ]
+summary: 从欧洲带过来的入侵蟹，在新英格兰到中大西洋的礁石、泥滩、盐沼里多得数不清，吃掉大量软壳蛤、小贻贝和小牡蛎，还会破坏海草床。各州大多不限数量、鼓励清除，低潮翻石头就能抓一桶，用来钓黑鲷、熬蟹汤都好；具体要不要执照、能不能用笼、能不能活着带走，各州规定不同。
+identification: |
+  中小型蟹，背甲宽一般 2–3 英寸（5–8 cm），最大约 4 英寸（10 cm）；背甲前宽后窄，略呈扇形或五边形。颜色变化很大：背面多是暗绿、橄榄绿到深褐，带黄色小斑点，腹面黄绿、橙色到红色（蜕壳间隔长的老蟹偏红），名字虽叫"绿蟹"但不一定是绿的。
+  最好认的特征：两眼之外、背甲前侧边缘每边各有 5 个尖齿；两眼之间有 3 个圆钝的小突起。最后一对步足末节扁而尖，但不像蓝蟹那样是宽桨状的游泳足。两只螯大小常不一样，动作很快，受惊会举螯迎敌。
+lookalikes:
+  - name: 大西洋岩蟹（Atlantic Rock Crab）
+    species: atlantic-rock-crab
+    note: 背甲更宽、呈椭圆形，前侧边缘每边有 9 个光滑的浅齿，颜色偏黄带紫红小点；个头大，是可以吃肉的蟹，有尺寸规定。
+  - name: 乔纳蟹（Jonah Crab）
+    species: jonah-crab
+    note: 背甲宽大厚重、边缘齿粗糙，螯粗、螯尖黑色；多在较深的礁石处，有尺寸和执照规定。
+  - name: 亚洲岸蟹（Asian Shore Crab）
+    scientific: Hemigrapsus sanguineus
+    note: 另一种入侵蟹，和青蟹常在同一片石头下；背甲近方形，每边只有 3 个齿，腿上有深浅相间的环纹，螯基部有小肉球。一些州对它管得更严（如纽约禁止运输活蟹）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/128030484/medium.jpg
+      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/128030484
+  - name: 蓝蟹（Blue Crab）
+    species: blue-crab
+    note: 背甲两侧各有一根长尖刺，最后一对足是宽桨状的游泳足，螯带蓝色；有尺寸和母蟹规定，不能当作青蟹随便拿。
+habitat: |
+  原产欧洲和北非沿岸，19 世纪初随船只来到美国东海岸，现在从加拿大纽芬兰、新斯科舍一直到特拉华湾、马里兰一带都有，以缅因湾和南新英格兰最多；西海岸 1989 年在旧金山湾发现，已扩散到俄勒冈、华盛顿和加拿大不列颠哥伦比亚。
+  生活在潮间带和浅水潮下带：礁石和卵石下面、岩藻（rockweed）丛里、码头桩边、泥滩、盐沼沟渠和海草床，耐冷、耐热、耐低盐，适应力极强。夏秋最活跃，冬天水冷时退到稍深处或钻进泥里。
+distribution:
+  me: [ south-coast, casco-bay, midcoast, penobscot-acadia, downeast ]
+  nh: [ hampton-seabrook, rye, portsmouth, great-bay ]
+  ma: [ north-shore, boston-harbor, south-shore, cape-cod, islands, south-coast ]
+  ri: [ upper-bay, lower-bay, south-shore, block-island ]
+  ct: [ west, central, east ]
+  ny: [ nyc, south-shore, north-shore, east-end ]
+  nj: [ north, central, south, delaware-bay ]
+how_to:
+  methods: |
+    徒手：低潮时翻礁石、卵石和岩藻，抓住背甲后半部拿起；翻过的石头放回原位。
+    蟹笼/小笼：在码头、防波堤边放折叠蟹笼或小型诱捕笼，用鱼骨、鱼头当饵，一两个小时就能装不少。用笼抓要先查本州是否要执照、笼具规格和标记要求。
+    手线：绳子绑鱼骨放到码头桩边，慢慢拉上来用抄网接。
+  gear: 厚手套、桶或网袋、小抄网；用笼的话备鱼骨饵。拿来当黑鲷饵的话，用冷藏箱加湿海藻保存。
+  best_time: 夏秋水暖时最多（大约 6–10 月），大低潮前后最好翻石头；码头放笼全天都行。
+  tips: 抓到的青蟹不要活着带到别的水域放生；很多州鼓励"抓了就别放回去"。钓黑鲷用整只小蟹或半只大蟹（去掉螯和腿），是东北部最好的黑鲷饵之一。
+eating:
+  taste: 肉少但蟹味浓、带甜，蟹黄香；熬汤颜色金黄、味道很鲜。
+  prep: 洗刷干净，冷冻 15–30 分钟让蟹昏迷后处理；熬汤时整只拍碎，先用油炒到变红出香，再加水和香料炖 30–60 分钟后滤渣。软壳蟹（刚蜕壳）剪去眼和鳃，整只裹粉油炸。
+  recipes: [ 青蟹浓汤（bisque）, 蟹汤泡饭/蟹汤面, 香辣炒青蟹, 软壳青蟹天妇罗 ]
+safety:
+  level: low
+  notes:
+    - 螯夹人很疼，抓背甲后半部，戴手套。
+    - 不要在有污染食用警告的水域（如工业港口、各州公布的禁食水域）抓来吃；只当饵的话不受影响。
+    - 处理活蟹后洗手，螃蟹不要在室温下久放，死蟹不要吃。
+regulations:
+  me:
+    status: open
+    status_note: 入侵种。个人自用徒手或用钓线抓不需要执照，州法规没有尺寸和数量限制，抓得越多越好；用蟹笼要有执照。
+    license: 个人自用徒手或用免执照的方式（钓线、手抄网等）抓青蟹不需要执照（12 MRSA §6808 第 4-A 款）。用青蟹笼要有 commercial green crab only license（居民 $2 加 $8 附加费）或商业龙虾/蟹执照，笼子要符合 DMR 规格。
+    min_size: 没有最小尺寸。
+    bag_limit: 州法规没有数量限制。
+    methods: 徒手、钓线（绑饵的线）、手抄网；笼捕要有执照，笼子开口、可降解逃生口（至少 3¾ × 3¾ 英寸）和写执照号的浮标都要符合 Chapter 25.40，每根浮标线最多 3 个笼。
+    other:
+      - Penobscot 河 Castine 的 Perkins Point 到 Stockton Springs 的 Squaw Point 一线以北全年禁止用任何方式捕龙虾和螃蟹（原文没有把青蟹除外）。
+      - 镇贝类委员会组织的青蟹清除活动免执照（12 MRSA §6808 第 4-B 款），这样抓的青蟹不能卖。
+      - 青蟹大量吃软壳蛤苗和海草，抓到的请带走或处理掉，不要放回去，也不要把活蟹带到别的水域。
+    sources:
+      - title: 12 MRSA §6808 Commercial green crab only license（第 4-A 款个人自用免执照，缅因州法典）
+        url: https://legislature.maine.gov/statutes/12/title12sec6808.html
+      - title: 13-188 C.M.R. ch. 25 §40 Green Crabs（笼具规格与捕捞方法，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-25-SS-40
+      - title: 13-188 C.M.R. ch. 25 §65 Penobscot 河龙虾和螃蟹禁捕区（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/maine/13-188-C-M-R-ch-25-SS-65
+    verified: 2026-12-19
+  nh:
+    status: open
+    status_note: 入侵种，用任何合法方法抓都不限量，也不需要龙虾/蟹执照。
+    license: 不需要执照：NH 龙虾和螃蟹执照的法条（RSA 211:18 第 V 款）明确不适用于青蟹；海水钓鱼执照只管有鳍鱼（finfish）。
+    min_size: 无。
+    bag_limit: 不限量。
+    methods: 任何合法方法，如徒手、绑饵的线、手抄网。
+    other:
+      - 抓到的青蟹请带走或处理掉，不要放回去，也不要把活蟹带到别的水域；它们吃软壳蛤苗和小牡蛎。
+      - 挖蛤、拾牡蛎时顺手抓青蟹也可以，但贝类本身仍按贝类执照和开放区规定。
+    sources:
+      - title: NH Fish and Game 2027 New Hampshire Saltwater Fishing Digest（eRegulations PDF，第 28 页 Lobster & Crab：Green Crabs）
+        url: https://www.eregulations.com/assets/docs/resources/NH/27NHSW_LR.pdf
+      - title: eRegulations：NH Lobster & Crab
+        url: https://www.eregulations.com/newhampshire/fishing/saltwater/lobster-crab
+      - title: NH RSA 211:18 龙虾和螃蟹执照（第 V 款：不适用于青蟹）
+        url: https://www.gencourt.state.nh.us/rsa/html/XVIII/211/211-18.htm
+    verified: 2026-12-19
+  ma:
+    status: open
+    status_note: 入侵种，州法规没有尺寸、数量和季节限制，但要先向 DMF 申请免费的采捕授权。
+    license: 不需要 Recreational Lobster & Crabbing Permit（绿蟹是入侵种）；但州法要求采绿蟹的人持有 DMF 授权，这份授权（Letter of Authorization，LOA）免费，打 DMF (978) 491-6256 申请或咨询。
+    min_size: 州法规没有规定。
+    bag_limit: 州法规没有规定。
+    methods: 徒手、抄网、蟹笼都可以；落潮时翻石头、在泥滩和盐沼边抓。
+    other:
+      - 州法规里的"食用蟹"（edible crab）明确不包括欧洲青蟹和亚洲岸蟹，所以蓝蟹、岩蟹的尺寸、限额、潜水季节和夜间收笼规定都不适用于它。
+      - 钓黑鲷（tautog）常用它当饵。
+    sources:
+      - title: eRegulations：MA Recreational Lobster & Crabbing（DMF，2026-02-20 更新，"Do I need the permit for green crabs?"）
+        url: https://www.eregulations.com/massachusetts/fishing/saltwater/recreational-lobster-crabbing
+      - title: 2026 Massachusetts Recreational Saltwater Guide（DMF 手册 PDF，龙虾与螃蟹部分）
+        url: https://www.eregulations.com/assets/docs/guides/26MASW-LR2_2026-06-25-175925_suau.pdf
+      - title: 322 CMR 6.19 Edible Crab Management（定义：食用蟹不含欧洲青蟹，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/massachusetts/322-CMR-6-19
+    verified: 2026-12-19
+  ri:
+    status: open
+    status_note: 入侵种；罗得岛州法规没有针对欧洲青蟹的尺寸、数量或季节规定。
+    license: 州法规没有为休闲抓欧洲青蟹单设执照（海水钓鱼执照只管鱼类和鱿鱼）。用蟹笼时，笼和浮标要按州的龙虾/蟹笼规定标记（250-RICR-90-00-5 §5.4）；用笼是否另需执照法规没写明，可问 DEM 海洋渔业处 (401) 423-1923。
+    min_size: 州法规没有规定。
+    bag_limit: 州法规没有规定。
+    methods: 落潮翻石头徒手抓、蟹网、手线绑饵或蟹笼。
+    other:
+      - DEM 手册把它列为常见入侵种：通常深绿色，躲在石头下和潮间带，非常多。
+      - DEM 提醒不要放生饵料、贝类等水生生物；抓到的绿蟹不要带到别的水域放掉。
+    sources:
+      - title: RI DEM 2026 手册：Rhode Island Commonly Caught Species（Green Crab）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/rhode-island-commonly-caught-species
+      - title: RI DEM 2026 手册：Invasive Species（2026-05-20 更新）
+        url: https://www.eregulations.com/rhodeisland/fishing/saltwater/invasive-species
+      - title: 250-RICR-90-00-5 Lobsters, Crabs and Other Crustaceans（§5.4 笼具规定）
+        url: https://rules.sos.ri.gov/regulations/part/250-90-00-5
+    verified: 2026-12-19
+  ct:
+    status: open
+    status_note: 康州把欧洲青蟹（green crab）列为可以抓的饵料物种（bait species），没有尺寸、数量和季节限制，全年可抓。它是入侵种，抓多少都可以。
+    license: 16 岁及以上要 Marine Waters Fishing License（在海水区抓饵料物种也要）；在登记的 party/charter 船上付费乘客免执照。
+    min_size: 不限。
+    bag_limit: 不限。
+    methods: 徒手、钩钓，或用饵料规定允许的小渔具：抄网（scoop/scap net）直径不超过 36 英寸、小鱼笼不超过 20×15 英寸、伞网不超过 4×4 英尺、拉网（seine）不超过 30 英尺、抛网。
+    other:
+      - 钓友常拿它（和亚洲岸蟹 Asian shore crab）当钓黑鲷（tautog）的饵，在礁石、防波堤缝里翻石头就能抓到。
+      - 抓到的活蟹不要带到别的水域放生。
+    sources:
+      - title: CT DEEP Bait Species, Crab, Lobster, Shellfish Regulations（饵料物种和可用渔具）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/bait-species-blue-crab-and-lobster-regulations
+      - title: CT DEEP Marine Recreational Fishing：Regulatory Terms and Additional Restrictions（饵料物种清单含 green crabs Carcinus maenas）
+        url: https://portal.ct.gov/deep/fishing/saltwater-fishing-guide/definitions
+    verified: 2026-12-19
+  ny:
+    status: open
+    status_note: DEC 把欧洲青蟹列为"受管制入侵种"（regulated invasive species）：休闲抓不限尺寸、不限持有量、全年开放，鼓励多抓；只是每人每天抓的螃蟹（所有种类合计）不能超过 50 只。
+    license: 不需要执照，也不需要海钓登记（登记不管螃蟹）。
+    min_size: 不限尺寸。
+    bag_limit: 不限持有量；但州法规定每人每天抓的螃蟹（各种类合计）最多 50 只，超过要商业捕蟹许可。
+    methods: 徒手翻石头、蟹笼、蟹网都可以。
+    other:
+      - 不得故意把欧洲青蟹放进野外（6 NYCRR 575.4），抓到的不要带到别处放生。可以活着运输和买卖，但用作鱼饵前必须先弄死。
+      - 钓黑鲷（tautog）常用青蟹当饵；向持 Food Fish and Crustacea（FF&C）执照的商家买的青蟹不限数量，建议保留购买凭证。
+      - 外形相近的亚洲岸蟹（Asian shore crab）是"禁止类"入侵种：不得买卖、运输、放生，只能在抓到的地方弄死后当饵。
+    sources:
+      - title: DEC 休闲海钓法规（饵用蟹限额与青蟹、亚洲岸蟹规定，2026-05-12 更新）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/recreational-fishing-regulations
+      - title: DEC 纽约捕蟹入门（Crabbing in New York，欧洲青蟹属受管制入侵种）
+        url: https://dec.ny.gov/things-to-do/saltwater-fishing/crabbing
+    verified: 2026-12-19
+  nj:
+    status: open
+    status_note: 新泽西没有专门针对欧洲青蟹（green crab）的尺寸或数量规定；州法规里的"蟹"包括除鲎以外的所有蟹，所以一般蟹类规定同样适用：每人每日最多 1 蒲式耳，抱卵母蟹要放回，Newark Bay Complex 禁止捕任何蟹。
+    license: 手线、折叠蟹笼、抄网不要执照；用 Chesapeake 式不可折叠蟹笼（最多 2 个）或 trot line（最多 2 条）要 $2 非商业蟹笼执照。
+    min_size: 无（州尺寸规定只针对蓝蟹和 Jonah 蟹）。
+    bag_limit: 每人每日最多 1 蒲式耳（州规定按"蟹"计，未单列青蟹）。
+    methods: 手线、折叠蟹笼、抄网（退潮时在防波堤石缝、沼泽边用抄网捞）；Chesapeake 式蟹笼有季节（特拉华湾 4/6–12/4、其他水域 3/15–11/30）和标号、逃生板等要求，见蓝蟹规定。
+    other:
+      - 抱卵（带卵块）的母蟹不准拿：N.J.A.C. 7:25-14.9 适用于所有"蟹"，不只蓝蟹。
+      - Newark Bay Complex（Newark 湾、Hackensack 河和 Passaic 河下游、Arthur Kill、Kill Van Kull）禁止捕任何蟹（N.J.A.C. 7:25-14.11）。
+      - 不准出售或交换（没有商业执照时）。青蟹是入侵种，常被拿来当钓黑鲷（tautog）的饵；不要把活蟹带到别的水域放生。
+    sources:
+      - title: NJ 贝类和甲壳类规定（2026-05-11 更新）
+        url: https://www.eregulations.com/newjersey/fishing/saltwater/mollusks-crustaceans
+      - title: N.J.A.C. 7:25-14.1 定义（"Crab" 指除鲎以外所有蟹，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-14-1
+      - title: N.J.A.C. 7:25-14.9 抱卵母蟹（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-14-9
+      - title: N.J.A.C. 7:25-14.11 Harvesting crabs（Newark Bay Complex 禁捕，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-7-25-14-11
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
+  credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/6015089
