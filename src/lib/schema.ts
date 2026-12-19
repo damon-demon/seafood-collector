@@ -97,8 +97,7 @@ export const speciesSchema = z.object({
   safety: z.object({
     level: z.enum(['low', 'caution', 'danger']),
     notes: z.array(z.string()),
-    /** 每年固定的卫生禁食期（例：贻贝 05-01 ~ 10-31 隔离期） */
-    no_eat_periods: z.array(period).optional(),
+    // 每年固定的禁食期按州不同，放在 regulations.<州>.no_eat_periods
   }),
   /** 州 id -> 法规 */
   regulations: z.record(z.string(), stateRegulation),
@@ -222,6 +221,16 @@ export const stateSchema = z.object({
     .optional(),
   alerts: z.array(z.object({ title: z.string(), url: z.url(), note: z.string() })),
   activities: z.object({ tidepool: activityGuide, shore: activityGuide, boat: activityGuide, dive: activityGuide }),
+  /** 地图上的海洋保护区边界：public/data/<file>；没有可靠数据的州不写 */
+  mpa: z
+    .object({
+      file: z.string().regex(/^mpa-[a-z]+\.geojson$/),
+      /** 数据来源（地图署名、说明里用），如 CDFW */
+      source: z.string(),
+      /** 保护区官方说明页 */
+      url: z.url(),
+    })
+    .optional(),
   verified: isoDate,
 });
 

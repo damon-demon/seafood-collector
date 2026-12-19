@@ -1,0 +1,21 @@
+---
+import SpeciesView from '../../../views/SpeciesView.astro';
+import { getAllSpecies, getStateIds, type SpeciesEntry } from '../../../lib/data';
+import { US, inState } from '../../../lib/views';
+
+// 全美：所有物种；各州：只生成属于该州的物种
+export async function getStaticPaths() {
+  const all = await getAllSpecies();
+  const states = await getStateIds();
+  return [
+    ...all.map((s) => ({ params: { view: US, id: s.id }, props: { species: s } })),
+    ...states.flatMap((view) => all.filter((s) => inState(s.data, view)).map((s) => ({ params: { view, id: s.id }, props: { species: s } }))),
+  ];
+}
+interface Props {
+  species: SpeciesEntry;
+}
+const { view } = Astro.params;
+---
+
+<SpeciesView view={view} species={Astro.props.species} />

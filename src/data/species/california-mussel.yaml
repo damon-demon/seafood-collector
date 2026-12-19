@@ -42,8 +42,6 @@ safety:
     - 2026 年隔离期已于 10 月 31 日午夜结束。但截至 2026-12-11，CDPH 对 Northern Channel Islands（北海峡群岛）休闲采集的贻贝、蛤、扇贝、牡蛎的食用警告（软骨藻酸）仍未解除。
     - 赤潮时可含麻痹性贝毒（PSP）和软骨藻酸（domoic acid），外观看不出来，加热不能可靠破坏毒素；PSP 严重时 30 分钟内可致命，没有解药。隔离期外也不能默认安全，采前先查 CDPH 警告。
     - 吃后嘴唇/舌头/指尖发麻、恶心、头晕、意识混乱，立即就医或打 911，把剩下的贻贝冷藏留样。
-  no_eat_periods:
-    - { from: "05-01", to: "10-31" }
 regulations:
   ca:
     status: open
@@ -56,6 +54,8 @@ regulations:
       - 不能在州立海洋保护区（SMR）内采集；州立海洋保育区（SMCA）和海洋公园（SMP）按各自规定，出发前查 MPA 地图。
       - 在贻贝床里不能挖虫子（沙蚕等），除非是采贻贝时附带的。
       - 采集时须随身带执照；潜水时执照可放在船上，或岸潜时放在离岸 500 码内。
+    no_eat_periods:
+      - { from: "05-01", to: "10-31" }
     sources:
       - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10、§29.55）
         url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline

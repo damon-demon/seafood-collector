@@ -1,16 +1,25 @@
 ---
 import '../styles/global.css';
-import { href, getState } from '../lib/data';
+import { href, getStates } from '../lib/data';
+import { US, alternates, type PageRef } from '../lib/views';
 
 interface Props {
   title: string;
+  /** 当前视图：'us'（全美）或州 id */
+  view: string;
+  /** 当前页面类型，用于算"切换到别的视图时去哪一页" */
+  page: PageRef;
   active?: 'species' | 'tidepool' | 'shore' | 'boat' | 'dive' | 'map';
   description?: string;
   /** 浏览器端计算"今日开放"所需的数据 */
   seasonData?: unknown;
 }
-const { title, active, description, seasonData } = Astro.props;
-const state = await getState();
+const { title, view, page, active, description, seasonData } = Astro.props;
+const states = await getStates();
+const current = states.find((s) => s.id === view);
+const viewName = (v: string) => (v === US ? '全美' : (states.find((s) => s.id === v)?.name_zh ?? v));
+const alt = alternates(page, states.map((s) => s.id));
+const views = [US, ...states.map((s) => s.id)];
 
 const tabs = [
   { key: 'species', label: '物种', path: '' },
@@ -20,33 +29,53 @@ const tabs = [
   { key: 'dive', label: '潜水', path: 'dive/' },
   { key: 'map', label: '地图', path: 'map/' },
 ] as const;
-
+// 有警示的州（全美视图逐州列出官方公告）
+const noticeStates = current ? [current] : states;
 const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : null;
 ---
 
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-view={view}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{title === '海获图鉴' ? title : `${title} · 海获图鉴`}</title>
+    <title>{title === '海获图鉴' ? title : `${title} · ${viewName(view)} · 海获图鉴`}</title>
     <meta name="description" content={description ?? '美国沿海赶海、岸钓、船钓、潜水行程规划：能抓什么、在哪里、法规是什么。'} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+    <script is:inline>
+      try { localStorage.setItem('sc-view', document.documentElement.dataset.view); } catch (e) {}
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">跳到正文</a>
     <header class="site-header">
       <div class="wrap header-row">
-        <a class="brand" href={href()}>
+        <a class="brand" href={href(`${view}/`)}>
           <span class="brand-name">海获图鉴</span>
           <span class="brand-sub">赶海 · 钓鱼 · 潜水 行程规划</span>
         </a>
-        <span class="state-pill" title="目前只有加州数据">{state.name_zh} {state.name_en}</span>
+        <details class="state-switch">
+          <summary aria-label={`当前：${viewName(view)}，切换州`}>
+            {viewName(view)}{current && <span class="state-en"> {current.name_en}</span>}
+          </summary>
+          <ul>
+            {
+              views.map((v) => (
+                <li>
+                  <a href={href(alt[v])} aria-current={v === view ? 'true' : undefined}>
+                    {viewName(v)}
+                    {v === US && <span class="muted-on-dark">所有州</span>}
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+        </details>
       </div>
       <nav class="wrap tabs" aria-label="主导航">
         {
           tabs.map((t) => (
-            <a href={href(t.path)} class:list={['tab', { 'is-active': active === t.key }]} aria-current={active === t.key ? 'page' : undefined}>
+            <a href={href(`${view}/${t.path}`)} class:list={['tab', { 'is-active': active === t.key }]} aria-current={active === t.key ? 'page' : undefined}>
               {t.label}
             </a>
           ))
@@ -59,10 +88,17 @@ const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : 
         <strong>法规仅供参考，出发前以官方为准。</strong>
         临时关闭（赤潮、开季推迟）不会自动更新：
         {
-          state.alerts.map((a, i) => (
+          noticeStates.map((s, si) => (
             <>
-              {i > 0 && ' · '}
-              <a href={a.url} target="_blank" rel="noopener">{a.title}</a>
+              {si > 0 && '；'}
+              {!current && <b>{s.name_zh}</b>}
+              {!current && ' '}
+              {s.alerts.map((a, i) => (
+                <>
+                  {i > 0 && ' · '}
+                  <a href={a.url} target="_blank" rel="noopener">{a.title}</a>
+                </>
+              ))}
             </>
           ))
         }
@@ -75,10 +111,24 @@ const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : 
 
     <footer class="site-footer">
       <div class="wrap">
-        <p>
-          数据整理自 {state.agency.name}、CDPH、NOAA 等公开资料，每条法规附来源和核实日期；州级资料最后核实 {state.verified}。
-          内容可能有误或已过期，请以 <a href={state.agency.url} target="_blank" rel="noopener">{state.agency.name}</a> 为准。
-        </p>
+        {
+          current ? (
+            <p>
+              数据整理自 {current.agency.name}、州卫生部门、NOAA 等公开资料，每条法规附来源和核实日期；州级资料最后核实 {current.verified}。
+              内容可能有误或已过期，请以 <a href={current.agency.url} target="_blank" rel="noopener">{current.agency.name}</a> 为准。
+            </p>
+          ) : (
+            <p>
+              数据整理自各州渔业主管机构、州卫生部门、NOAA 等公开资料，每条法规附来源和核实日期。内容可能有误或已过期，请以各州官方为准：
+              {states.map((s, i) => (
+                <>
+                  {i > 0 && ' · '}
+                  <a href={s.agency.url} target="_blank" rel="noopener">{s.agency.name}</a>
+                </>
+              ))}
+            </p>
+          )
+        }
         <p>物种图片来自 iNaturalist 用户，按各自 Creative Commons 许可使用，作者见各物种页。</p>
       </div>
     </footer>
@@ -86,6 +136,11 @@ const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : 
     {json && <script type="application/json" id="season-data" set:html={json} />}
     <script>
       import '../scripts/status';
+      // 点菜单外关闭州切换菜单
+      document.addEventListener('click', (e) => {
+        const sw = document.querySelector<HTMLDetailsElement>('.state-switch');
+        if (sw?.open && !sw.contains(e.target as Node)) sw.open = false;
+      });
     </script>
   </body>
 </html>

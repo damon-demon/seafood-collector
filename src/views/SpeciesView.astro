@@ -1,0 +1,454 @@
+---
+import Base from '../layouts/Base.astro';
+import Edibility from '../components/Edibility.astro';
+import SeasonStrip from '../components/SeasonStrip.astro';
+import SpeciesImage from '../components/SpeciesImage.astro';
+import TempRules from '../components/TempRules.astro';
+import FillImage from '../components/FillImage.astro';
+import {
+  buildSeasonData,
+  getAllSpecies,
+  getLocations,
+  getStates,
+  getTempRules,
+  href,
+  locationPath,
+  locationsWithSpecies,
+  seasonSegments,
+  usSeasonData,
+  type SpeciesEntry,
+} from '../lib/data';
+import { ACTIVITY_LABEL, CATEGORY_LABEL, FISH_GROUP_LABEL, KIND_LABEL, REG_STATUS_LABEL, SAFETY_LABEL } from '../lib/labels';
+import { ACTIVITIES, type Activity } from '../lib/schema';
+import { US, inState, statesOf } from '../lib/views';
+
+interface Props {
+  species: SpeciesEntry;
+  /** 'us'（全美：各州对照）或州 id */
+  view: string;
+}
+const { species, view } = Astro.props;
+const isUs = view === US;
+const all = await getAllSpecies();
+const d = species.data;
+const states = await getStates();
+const here = statesOf(d, states.map((s) => s.id));
+const hereStates = states.filter((s) => here.includes(s.id));
+const state = states.find((s) => s.id === view);
+const zones = state?.zones.map((z) => z.id) ?? [];
+const reg = isUs ? undefined : d.regulations[view];
+const locations = await getLocations(isUs ? undefined : view);
+const stateName = (id: string) => states.find((s) => s.id === id)?.name_zh ?? id;
+// 这个物种在别的州也有
+const otherStates = isUs ? [] : hereStates.filter((s) => s.id !== view);
+const byId = new Map(all.map((s) => [s.id, s]));
+// 物种链接：本视图有这个物种就留在本视图，否则去全美页
+const spHref = (t: SpeciesEntry) => href(`${!isUs && inState(t.data, view) ? view : US}/species/${t.id}/`);
+
+const regionNames = (d.distribution[view] ?? []).map(
+  (r) => state?.regions.find((x) => x.id === r)?.name_zh ?? r,
+);
+// 全美：各州分布
+const distByState = hereStates.map((s) => ({
+  state: s,
+  regions: (d.distribution[s.id] ?? []).map((r) => s.regions.find((x) => x.id === r)?.name_zh ?? r),
+}));
+// 船钓：除了地点物种表，船家航次的目标鱼也算
+const tripNote = (l: (typeof locations)[number]) => {
+  const ops = (l.data.operators ?? []).filter((o) => o.trips.some((t) => t.targets.includes(species.id)));
+  return ops.length ? `船家：${ops.map((o) => o.name).join('、')}` : undefined;
+};
+const locByActivity = ACTIVITIES.map((a) => {
+  const base = locationsWithSpecies(locations, species.id, a);
+  const extra = a === 'boat' ? locations.filter((l) => !base.includes(l) && tripNote(l)) : [];
+  const list = [...base, ...extra]
+    .sort((x, y) => y.data.coords.lat - x.data.coords.lat)
+    .map((l) => ({
+      loc: l,
+      note: [l.data.species.find((s) => s.id === species.id)?.note, a === 'boat' ? tripNote(l) : undefined].filter(Boolean).join('；') || undefined,
+    }));
+  return { activity: a, list };
+}).filter((g) => g.list.length > 0);
+const locCount = (st: string) =>
+  new Set(locByActivity.flatMap((g) => g.list.filter((x) => x.loc.data.state === st).map((x) => x.loc.id))).size;
+
+// 季节图：若有"只针对某些活动"的季节条目，则按活动分组（结果相同的活动合并）；
+// 各管理区结果都相同时合并成一行"全州"；另加特殊水域（如旧金山湾）行。
+type ChartRow = { label: string; segments: ReturnType<typeof seasonSegments> };
+const noEat = reg?.no_eat_periods;
+const seasons = reg?.seasons ?? [];
+const hasActSpecific = seasons.some((s) => s.activities?.length);
+const waterIds = [...new Set(seasons.flatMap((s) => s.waters ?? []))];
+function rowsFor(acts: Activity[]): ChartRow[] {
+  if (!state) return [];
+  const rows: ChartRow[] = state.zones.map((z) => ({
+    label: z.name_zh.replace('管理区', ''),
+    segments: seasonSegments(reg, noEat, { zone: z.id, activities: acts }),
+  }));
+  const same = rows.every((r) => JSON.stringify(r.segments) === JSON.stringify(rows[0].segments));
+  const out = same ? [{ label: '全州', segments: rows[0].segments }] : rows;
+  for (const w of waterIds) {
+    const info = state.waters?.find((x) => x.id === w);
+    out.push({
+      label: info?.short_zh ?? info?.name_zh ?? w,
+      segments: seasonSegments(reg, noEat, { zone: info?.zone, activities: acts, waters: [w] }),
+    });
+  }
+  return out;
+}
+const chartGroups: { label?: string; rows: ChartRow[] }[] = [];
+if (!isUs) {
+  if (hasActSpecific) {
+    const byKey = new Map<string, Activity[]>();
+    for (const a of d.activities) {
+      const key = JSON.stringify(rowsFor([a]).map((r) => r.segments));
+      byKey.set(key, [...(byKey.get(key) ?? []), a]);
+    }
+    for (const acts of byKey.values()) chartGroups.push({ label: acts.map((a) => ACTIVITY_LABEL[a]).join(' · '), rows: rowsFor(acts) });
+  } else {
+    chartGroups.push({ rows: rowsFor(d.activities) });
+  }
+}
+const zoneName = (id: string) => state?.zones.find((z) => z.id === id)?.name_zh ?? id;
+// 临时规定：单州只看本州；全美逐州
+const ruleSets = await Promise.all(
+  (isUs ? hereStates : hereStates.filter((s) => s.id === view)).map(async (s) => ({
+    state: s,
+    rules: (await getTempRules(s.id)).filter((r) => r.species.includes(species.id)),
+  })),
+);
+const seasonData = isUs
+  ? await usSeasonData([species])
+  : buildSeasonData([species], zones, { state: view, tz: state!.timezone, rules: ruleSets[0]?.rules ?? [] });
+// 每年禁食期（按州）
+const noEatByState = hereStates
+  .filter((s) => isUs || s.id === view)
+  .map((s) => ({ state: s, periods: d.regulations[s.id]?.no_eat_periods ?? [] }))
+  .filter((x) => x.periods.length > 0);
+
+// 容易混淆：本物种 vs 对方，左右并排对比图
+type Pic = { url: string; credit: string; license: string; source_url: string } | undefined;
+const compares = (d.lookalikes ?? []).map((l) => {
+  const target = l.species ? byId.get(l.species) : undefined;
+  const pic: Pic = target?.data.image ?? l.image;
+  // 禁捕标签：单州看本州；全美看是否在所有有法规的州都禁
+  const regs = target ? (isUs ? Object.values(target.data.regulations) : [target.data.regulations[view]]) : [];
+  return {
+    name: l.name,
+    note: l.note,
+    target,
+    scientific: target?.data.scientific ?? l.scientific,
+    pic,
+    banned: regs.length > 0 && regs.every((r) => r?.status === 'closed'),
+  };
+});
+const viewName = state?.name_zh ?? '全美';
+---
+
+<Base title={d.name_zh} view={view} page={{ kind: 'species', id: species.id, states: here }} active="species" seasonData={seasonData} description={d.summary}>
+  <nav class="crumbs" aria-label="位置"><a href={href(`${view}/`)}>{viewName}物种</a> / <span>{d.name_zh}</span></nav>
+  {
+    otherStates.length > 0 && (
+      <p class="cross-state">
+        这个物种在
+        {otherStates.map((s, i) => (
+          <>
+            {i > 0 && '、'}
+            <a href={href(`${s.id}/species/${species.id}/`)}>{s.name_zh}</a>
+          </>
+        ))}
+        也能抓 · <a href={href(`${US}/species/${species.id}/`)}>各州对照 →</a>
+      </p>
+    )
+  }
+
+  <section class="sp-hero">
+    <div class="sp-hero-img">
+      <SpeciesImage species={species} eager />
+      {
+        d.image && (
+          <p class="credit">
+            图片：<a href={d.image.source_url} target="_blank" rel="noopener">{d.image.credit}</a>（{d.image.license}）
+          </p>
+        )
+      }
+    </div>
+    <div class="sp-hero-text">
+      <p class="eyebrow">{CATEGORY_LABEL[d.category]}{d.fish_group && ` · ${FISH_GROUP_LABEL[d.fish_group]}`}</p>
+      <h1 class="sp-title">{d.name_zh}</h1>
+      <p class="sp-latin sp-latin--lg"><span>{d.name_en}</span> · <em>{d.scientific}</em></p>
+      {d.aliases && d.aliases.length > 0 && <p class="aliases">又名：{d.aliases.join('、')}</p>}
+      <p class="sp-summary-lg">{d.summary}</p>
+      <div class="edib-block">
+        <Edibility value={d.edibility} />
+        <p>{d.edibility_note}</p>
+      </div>
+      <ul class="acts" aria-label="适用活动">
+        {d.activities.map((a) => <li class={`act act--${a}`}><a href={href(`${view}/${a}/`)}>{ACTIVITY_LABEL[a]}</a></li>)}
+      </ul>
+
+      {
+        reg && (
+          <dl class="quick">
+            <div>
+              <dt>今天</dt>
+              <dd><span class="badge" data-status={species.id}>…</span></dd>
+            </div>
+            <div>
+              <dt>法规状态</dt>
+              <dd class={`reg-${reg.status}`}>{REG_STATUS_LABEL[reg.status]}</dd>
+            </div>
+            {reg.min_size && (
+              <div>
+                <dt>最小尺寸</dt>
+                <dd>{reg.min_size}</dd>
+              </div>
+            )}
+            {reg.bag_limit && (
+              <div>
+                <dt>每日限额</dt>
+                <dd>{reg.bag_limit}</dd>
+              </div>
+            )}
+            <div>
+              <dt>执照</dt>
+              <dd>{reg.license}</dd>
+            </div>
+          </dl>
+        )
+      }
+    </div>
+  </section>
+
+  <nav class="toc" aria-label="本页目录">
+    {isUs ? <a href="#states">各州对照</a> : <a href="#season">季节</a>}<a href="#id">识别</a><a href="#where">在哪里</a><a href="#how">怎么抓</a>{!isUs && <a href="#rules">法规</a>}<a href="#eat">食用</a><a href="#safety">安全</a>
+  </nav>
+
+  {ruleSets.map((r) => <TempRules rules={r.rules} title="临时变更" view={r.state.id} stateName={isUs ? r.state.name_zh : undefined} />)}
+
+  {
+    isUs && (
+      <section id="states" class="block">
+        <h2>各州对照</h2>
+        <p class="muted">"今天"按各州法规和当地日期计算（<span data-today-label></span>）。季节图、管理区和法规全文见各州页面。</p>
+        <div class="table-wrap">
+          <table class="sp-table state-table">
+            <thead>
+              <tr><th>州</th><th>今天</th><th>法规状态</th><th>最小尺寸</th><th>每日限额</th><th>地点</th></tr>
+            </thead>
+            <tbody>
+              {hereStates.map((s) => {
+                const r = d.regulations[s.id];
+                return (
+                  <tr>
+                    <td><a href={href(`${s.id}/species/${species.id}/`)}><b>{s.name_zh}</b></a></td>
+                    <td data-label="今天">{r ? <span class="badge" data-status={species.id} data-sd={s.id}>…</span> : <span class="muted">未整理</span>}</td>
+                    <td data-label="法规状态" class={r ? `reg-${r.status}` : undefined}>{r ? REG_STATUS_LABEL[r.status] : '—'}</td>
+                    <td class="small" data-label="最小尺寸">{r?.min_size ?? '—'}</td>
+                    <td class="small" data-label="每日限额">{r?.bag_limit ?? '—'}</td>
+                    <td data-label="地点">
+                      {locCount(s.id) > 0 ? <a href={href(`${s.id}/map/?sp=${species.id}`)}>{locCount(s.id)} 处</a> : <span class="muted">—</span>}
+                      {' · '}
+                      <a href={href(`${s.id}/species/${species.id}/`)}>详情 →</a>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    !isUs && (
+  <section id="season" class="block">
+    <h2>各法规管理区开放季节</h2>
+    <p class="muted">竖线是今天（<span data-today-label></span>）。管理区边界见下方说明；临时关闭以{state?.agency.name}公告为准。</p>
+    <div class="season-chart">
+      {
+        chartGroups.map((g) => (
+          <div class="chart-group">
+            {g.label && <p class="chart-group-label">{g.label}</p>}
+            {g.rows.map((r, i) => (
+              <SeasonStrip segments={r.segments} size="full" label={r.label} showMonths={i === g.rows.length - 1} />
+            ))}
+          </div>
+        ))
+      }
+    </div>
+    <ul class="legend">
+      <li><i class="seg--open"></i>开放</li>
+      <li><i class="seg--partial"></i>部分开放</li>
+      <li><i class="seg--noeat"></i>可捕但禁食</li>
+      <li><i class="seg--closed"></i>关闭</li>
+    </ul>
+    <details class="zones-help">
+      <summary>管理区范围</summary>
+      <ul>{state?.zones.map((z) => <li><b>{z.name_zh}</b>（{z.name_en}）：{z.range}</li>)}</ul>
+    </details>
+  </section>
+    )
+  }
+
+  <section id="id" class="block">
+    <h2>识别</h2>
+    <p class="prose">{d.identification}</p>
+    {
+      compares.length > 0 && (
+        <>
+          <h3>容易混淆</h3>
+          <p class="muted small">左边是本页物种，右边是容易认错的对象。</p>
+          <ul class="compare-list">
+            {compares.map((c) => (
+              <li class="compare">
+                <figure class="cmp-side cmp-self">
+                  <div class="cmp-img">
+                    {d.image ? <FillImage src={d.image.url} alt={d.name_zh} /> : <span class="cmp-empty">暂无图片</span>}
+                  </div>
+                  <figcaption>
+                    <b>{d.name_zh}</b>
+                    <em>{d.scientific}</em>
+                  </figcaption>
+                </figure>
+                <span class="cmp-vs" aria-hidden="true">vs</span>
+                <figure class="cmp-side cmp-other">
+                  <div class="cmp-img">
+                    {c.pic ? <FillImage src={c.pic.url} alt={c.name} /> : <span class="cmp-empty">暂无图片</span>}
+                  </div>
+                  <figcaption>
+                    <b>{c.target ? <a href={spHref(c.target)}>{c.name}</a> : c.name}</b>
+                    {c.banned && <span class="tag tag--danger">禁捕</span>}
+                    {c.scientific && <em>{c.scientific}</em>}
+                  </figcaption>
+                </figure>
+                <p class="cmp-note">{c.note}</p>
+                {(d.image || c.pic) && (
+                  <p class="credit cmp-credit">
+                    图片：
+                    {d.image && <a href={d.image.source_url} target="_blank" rel="noopener">{d.image.credit}</a>}
+                    {d.image && c.pic && '；'}
+                    {c.pic && <a href={c.pic.source_url} target="_blank" rel="noopener">{c.pic.credit}</a>}
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    }
+  </section>
+
+  <section id="where" class="block">
+    <h2>在哪里</h2>
+    <p class="prose">{d.habitat}</p>
+    {!isUs && regionNames.length > 0 && <p><b>{viewName}分布：</b>{regionNames.join('、')}</p>}
+    {isUs && distByState.map((x) => <p><b>{x.state.name_zh}：</b>{x.regions.length > 0 ? x.regions.join('、') : '有法规，分布见州页'}</p>)}
+    {
+      locByActivity.length > 0 ? (
+        <>
+        <p><a href={href(`${view}/map/?sp=${species.id}`)}>地图上看哪里能抓 →</a></p>
+        <div class="where-groups">
+          {locByActivity.map((g) => (
+            <div>
+              <h3>{ACTIVITY_LABEL[g.activity]}</h3>
+              <ul class="loc-mini">
+                {g.list.map(({ loc, note }) => (
+                  <li>
+                    <a href={href(locationPath(loc))}>{loc.data.name_zh}</a>
+                    <span class="muted"> · {isUs && `${stateName(loc.data.state)} · `}{KIND_LABEL[loc.data.kind]}</span>
+                    {note && <span class="loc-note">{note}</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        </>
+      ) : (
+        <p class="muted">站内还没有收录能抓到它的具体地点。</p>
+      )
+    }
+  </section>
+
+  <section id="how" class="block">
+    <h2>怎么抓</h2>
+    <dl class="facts">
+      <div><dt>方法</dt><dd class="prose">{d.how_to.methods}</dd></div>
+      <div><dt>装备</dt><dd class="prose">{d.how_to.gear}</dd></div>
+      <div><dt>最佳时间</dt><dd class="prose">{d.how_to.best_time}</dd></div>
+      {d.how_to.tips && <div><dt>技巧</dt><dd class="prose">{d.how_to.tips}</dd></div>}
+    </dl>
+  </section>
+
+  {
+    !isUs && (
+  <section id="rules" class="block">
+    <h2>{viewName}法规</h2>
+    {
+      reg ? (
+        <>
+          <p class:list={['reg-status', `reg-${reg.status}`]}>
+            <b>{REG_STATUS_LABEL[reg.status]}</b>
+            {reg.status_note && <span>{reg.status_note}</span>}
+          </p>
+          <dl class="facts">
+            <div><dt>执照</dt><dd>{reg.license}</dd></div>
+            {reg.min_size && <div><dt>最小尺寸</dt><dd>{reg.min_size}</dd></div>}
+            {reg.bag_limit && <div><dt>每日限额</dt><dd>{reg.bag_limit}</dd></div>}
+            {reg.methods && <div><dt>方法限制</dt><dd class="prose">{reg.methods}</dd></div>}
+          </dl>
+          {reg.seasons && reg.seasons.length > 0 ? (
+            <table class="season-table">
+              <caption>季节</caption>
+              <thead><tr><th>范围</th><th>适用</th><th>开放时段</th><th>备注</th></tr></thead>
+              <tbody>
+                {reg.seasons.map((s) => (
+                  <tr>
+                    <td>{s.area ?? (s.zones ? s.zones.map(zoneName).join('、') : '全州')}</td>
+                    <td>{s.activities ? s.activities.map((a) => ACTIVITY_LABEL[a]).join('、') : '所有方式'}</td>
+                    <td class="mono">{s.open.length === 0 ? '全年关闭' : s.open.map((p) => `${p.from} ~ ${p.to}`).join('，')}</td>
+                    <td>{s.note ?? ''}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ) : (
+            reg.status !== 'closed' && <p><b>季节：</b>全年开放</p>
+          )}
+          {reg.other && reg.other.length > 0 && (
+            <ul class="rule-list">{reg.other.map((o) => <li>{o}</li>)}</ul>
+          )}
+          <div class="sources">
+            <p><b>来源</b>（核实于 {reg.verified}）</p>
+            <ul>{reg.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>)}</ul>
+          </div>
+        </>
+      ) : (
+        <p class="muted">尚未整理{viewName}法规。</p>
+      )
+    }
+  </section>
+    )
+  }
+
+  <section id="eat" class="block">
+    <h2>食用</h2>
+    <dl class="facts">
+      <div><dt>口感</dt><dd class="prose">{d.eating.taste}</dd></div>
+      <div><dt>处理</dt><dd class="prose">{d.eating.prep}</dd></div>
+      <div><dt>推荐做法</dt><dd><ul class="recipes">{d.eating.recipes.map((r) => <li>{r}</li>)}</ul></dd></div>
+    </dl>
+  </section>
+
+  <section id="safety" class:list={['block', `safety--${d.safety.level}`]}>
+    <h2>安全 <span class={`tag tag--${d.safety.level}`}>{SAFETY_LABEL[d.safety.level]}</span></h2>
+    <ul class="rule-list">{d.safety.notes.map((n) => <li>{n}</li>)}</ul>
+    {
+      noEatByState.map((x) => (
+        <p><b>{x.state.name_zh}每年禁食期：</b><span class="mono">{x.periods.map((p) => `${p.from} ~ ${p.to}`).join('，')}</span></p>
+      ))
+    }
+  </section>
+</Base>

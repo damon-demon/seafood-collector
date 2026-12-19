@@ -1,0 +1,163 @@
+---
+import Base from '../layouts/Base.astro';
+import SpeciesCard from '../components/SpeciesCard.astro';
+import TempRules from '../components/TempRules.astro';
+import { getAllSpecies, getState, getStates, getTempRules, href, stateSeasonData, usSeasonData } from '../lib/data';
+import { ACTIVITY_LABEL, EDIBILITY_LABEL } from '../lib/labels';
+import { groupByCategory } from '../lib/groups';
+import { ACTIVITIES } from '../lib/schema';
+import { US, inState } from '../lib/views';
+
+interface Props {
+  /** 'us' 或州 id */
+  view: string;
+}
+const { view } = Astro.props;
+const isUs = view === US;
+const states = await getStates();
+const state = isUs ? undefined : await getState(view);
+const species = await getAllSpecies(isUs ? undefined : view);
+const zones = state?.zones.map((z) => z.id) ?? [];
+const names = new Map((await getAllSpecies()).map((s) => [s.id, s.data.name_zh]));
+// 临时变更：单州只列本州；全美逐州列
+const ruleSets = await Promise.all(
+  (isUs ? states : states.filter((s) => s.id === view)).map(async (s) => ({ state: s, rules: await getTempRules(s.id) })),
+);
+const seasonData = isUs ? await usSeasonData(species) : await stateSeasonData(view, species, ruleSets[0].rules);
+const groups = groupByCategory(species, (s) => s.data);
+const count = (st: string) => species.filter((s) => inState(s.data, st)).length;
+---
+
+
+<Base title="物种" view={view} page={{ kind: 'index' }} active="species" seasonData={seasonData}>
+  <section class="page-head">
+    <h1>物种图鉴</h1>
+    {
+      state ? (
+        <p class="lede">
+          {state.name_zh}沿海能赶海、钓到、潜水抓到的 {species.length} 种海鲜。
+          卡片上的季节条是全年开放情况，竖线是今天（<span data-today-label></span>）。
+        </p>
+      ) : (
+        <p class="lede">
+          全美已收录的 {species.length} 种海鲜（{states.map((s, i) => `${i > 0 ? '、' : ''}${s.name_zh} ${count(s.id)} 种`).join('')}）。
+          卡片上的小方块是各州今天的状态（<span data-today-label></span>），颜色含义见下；点进去看各州对照，季节和法规细节在各州页面。
+        </p>
+      )
+    }
+    <ul class="legend" aria-label={state ? '季节条图例' : '各州状态图例'}>
+      <li><i class="seg--open"></i>开放</li>
+      <li><i class="seg--partial"></i>部分开放（部分区域或方式）</li>
+      <li><i class="seg--noeat"></i>可捕但禁食（贝毒期）</li>
+      <li><i class="seg--closed"></i>关闭</li>
+      {!state && <li><i class="seg--banned"></i>该州全年禁捕</li>}
+    </ul>
+  </section>
+
+  {
+    isUs ? (
+      ruleSets.some((r) => r.rules.length > 0) && (
+        <p class="temp-summary">
+          <b>当前临时变更</b>（赤潮、推迟开季、禁用蟹笼等）：
+          {ruleSets
+            .filter((r) => r.rules.length > 0)
+            .map((r, i) => (
+              <>
+                {i > 0 && ' · '}
+                <a href={href(`${r.state.id}/#temp`)}>{r.state.name_zh} {r.rules.length} 条</a>
+              </>
+            ))}
+          。各州对照表里的"今天"已按这些变更计算。
+        </p>
+      )
+    ) : (
+      <div id="temp"><TempRules rules={ruleSets[0].rules} title="当前临时变更" speciesNames={names} compact view={view} /></div>
+    )
+  }
+
+  <form id="filters" class="filters" role="search" aria-label="筛选物种">
+    <label class="f-search">
+      <span class="sr-only">搜索</span>
+      <input type="search" name="q" placeholder="搜索中文名、英文名、学名…" autocomplete="off" />
+    </label>
+    <fieldset class="f-chips">
+      <legend class="sr-only">活动</legend>
+      <label><input type="radio" name="act" value="" checked /><span>全部活动</span></label>
+      {
+        ACTIVITIES.map((a) => (
+          <label>
+            <input type="radio" name="act" value={a} />
+            <span>{ACTIVITY_LABEL[a]}</span>
+          </label>
+        ))
+      }
+    </fieldset>
+    <div class="f-row">
+      <label class="f-select">
+        <span>{state ? '区域' : '州'}</span>
+        <select name="region">
+          <option value="">{state ? '全部区域' : '全部州'}</option>
+          {(state ? state.regions : states).map((r) => <option value={r.id}>{r.name_zh}</option>)}
+        </select>
+      </label>
+      <label class="f-select">
+        <span>可食</span>
+        <select name="edib">
+          <option value="0">不限</option>
+          {[5, 4, 3].map((v) => <option value={v}>{EDIBILITY_LABEL[v]}{v < 5 ? '及以上' : ''}</option>)}
+        </select>
+      </label>
+      <label class="f-check">
+        <input type="checkbox" name="open" value="1" />
+        <span>只看今天能抓的</span>
+      </label>
+      <button type="reset" class="f-reset">清除筛选</button>
+      <span id="result-count" class="f-count" aria-live="polite"></span>
+    </div>
+  </form>
+
+  <nav class="cat-jump" aria-label="按大类跳转">
+    {
+      groups.map((g) => (
+        <a href={`#cat-${g.category}`} data-jump={g.category}>
+          {g.label} <span data-count={g.category}>{g.items.length}</span>
+        </a>
+      ))
+    }
+  </nav>
+
+  {
+    groups.map((g) => (
+      <section class="cat" id={`cat-${g.category}`} data-cat={g.category} aria-labelledby={`cat-h-${g.category}`}>
+        <h2 class="cat-head" id={`cat-h-${g.category}`}>
+          {g.label} <span class="cat-count" data-count={g.category}>{g.items.length}</span>
+        </h2>
+        {g.subgroups.length > 0 ? (
+          g.subgroups.map((sg) => (
+            <div class="subcat" data-subcat={sg.group}>
+              <h3 class="subcat-head">
+                {sg.label} <span class="cat-count" data-subcount>{sg.items.length}</span>
+              </h3>
+              <div class="sp-grid">
+                {sg.items.map((s) => (
+                  <SpeciesCard species={s} view={view} zones={zones} states={states} />
+                ))}
+              </div>
+            </div>
+          ))
+        ) : (
+          <div class="sp-grid">
+            {g.items.map((s) => (
+              <SpeciesCard species={s} view={view} zones={zones} states={states} />
+            ))}
+          </div>
+        )}
+      </section>
+    ))
+  }
+  <p id="empty" class="empty" hidden>没有符合条件的物种。试试放宽{state ? '区域' : '州'}或可食程度，或点"清除筛选"。</p>
+
+  <script>
+    import '../scripts/filter';
+  </script>
+</Base>

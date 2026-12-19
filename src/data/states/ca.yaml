@@ -193,4 +193,8 @@ activities:
         url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Lobster
       - title: CDFW Groundfish 季节与规定汇总
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+mpa:
+  file: mpa-ca.geojson
+  source: CDFW
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
 verified: 2026-12-11

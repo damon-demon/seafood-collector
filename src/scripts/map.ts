@@ -2,19 +2,24 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { MPA_TYPE_LABEL } from '../lib/labels';
-import { mpaClass, spotMatches, type MapSpot, type MarkerGroup } from '../lib/mapdata';
+import { mpaLevel, spotMatches, type MapSpot, type MarkerGroup } from '../lib/mapdata';
 import type { Activity } from '../lib/schema';
-import { todayIn, todayState } from './status';
+import { pickSeason, todayIn, todayState, type SeasonRaw } from './status';
 
 interface Payload {
   spots: MapSpot[];
   names: Record<string, { zh: string; url: string }>;
   acts: Record<Activity, string>;
-  mpaUrl: string;
+  /** 各州保护区边界文件；空 = 不显示保护区 */
+  mpa: { url: string; source: string; page: string; state: string }[];
 }
 const payload = JSON.parse(document.getElementById('map-data')!.textContent!) as Payload;
-const season = JSON.parse(document.getElementById('season-data')?.textContent || 'null');
-const iso = todayIn(season?.tz ?? 'America/Los_Angeles');
+const season = JSON.parse(document.getElementById('season-data')?.textContent || 'null') as SeasonRaw | null;
+const isoByTz = new Map<string, string>();
+const isoOf = (tz: string) => {
+  if (!isoByTz.has(tz)) isoByTz.set(tz, todayIn(tz));
+  return isoByTz.get(tz)!;
+};
 
 const COLOR: Record<MarkerGroup, string> = {
   intertidal: '#3d7a4f',
@@ -54,7 +59,9 @@ const mpaStatus = document.getElementById('mpa-status')!;
 const map = L.map('map', { zoomControl: true, scrollWheelZoom: true }).setView([37.2, -120.5], 6);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 18,
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者 · 保护区：CDFW',
+  attribution:
+    '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> 贡献者' +
+    (payload.mpa.length ? ` · 保护区：${[...new Set(payload.mpa.map((m) => m.source))].join('、')}` : ''),
 }).addTo(map);
 map.createPane('mpa').style.zIndex = '350';
 
@@ -63,7 +70,7 @@ function readFilters() {
   return {
     acts: fd.getAll('act').map(String) as Activity[],
     sp: String(fd.get('sp') ?? ''),
-    mpa: fd.get('mpa') !== null,
+    mpa: payload.mpa.length > 0 && fd.get('mpa') !== null,
   };
 }
 
@@ -90,9 +97,12 @@ function popup(s: MapSpot, sp: string): HTMLElement {
     if (x.noTake) {
       dot.dataset.state = 'mpaclosed';
       dot.title = '此地在保护区内，禁采';
-    } else if (season) {
-      const st = todayState(season, x.id, { zone: s.zone, acts: x.acts, waters: x.waters ?? s.waters, location: s.id }, iso);
-      dot.dataset.state = st.state;
+    } else {
+      const data = pickSeason(season, s.state);
+      if (data) {
+        const st = todayState(data, x.id, { zone: s.zone, acts: x.acts, waters: x.waters ?? s.waters, location: s.id }, isoOf(data.tz));
+        dot.dataset.state = st.state;
+      }
     }
     li.append(dot, link(n.zh, n.url));
     ul.append(li);
@@ -114,28 +124,40 @@ for (const s of payload.spots) {
   markers.set(s.id, m);
 }
 
-let mpaLayer: L.GeoJSON | null = null;
+// 各州保护区边界放进同一个图层组，一起开关
+let mpaLayer: L.LayerGroup | null = null;
 async function loadMpa() {
-  try {
-    const res = await fetch(payload.mpaUrl);
-    if (!res.ok) throw new Error(String(res.status));
-    const gj = await res.json();
-    mpaLayer = L.geoJSON(gj, {
-      pane: 'mpa',
-      style: (f) => ({ weight: 1, ...MPA_STYLE[mpaClass(String(f?.properties?.type ?? ''))] }),
-      onEachFeature: (f, lyr) => {
-        const p = f.properties as { name: string; type: string; ccr?: string };
-        const root = el('div', 'mp');
-        root.append(el('b', undefined, p.name), el('p', 'mp-meta', MPA_TYPE_LABEL[p.type] ?? p.type));
-        if (p.ccr) root.append(el('p', 'small muted', `法规：14 CCR ${p.ccr.replace(/^Section\s*/, '§')}`));
-        root.append(link('CDFW 保护区说明 →', 'https://wildlife.ca.gov/Conservation/Marine/MPAs', true));
-        lyr.bindPopup(root);
-      },
-    });
-    if (readFilters().mpa) mpaLayer.addTo(map);
-  } catch {
+  if (!payload.mpa.length) return;
+  const group = L.layerGroup();
+  const failed: string[] = [];
+  await Promise.all(
+    payload.mpa.map(async (cfg) => {
+      try {
+        const res = await fetch(cfg.url);
+        if (!res.ok) throw new Error(String(res.status));
+        const gj = await res.json();
+        L.geoJSON(gj, {
+          pane: 'mpa',
+          style: (f) => ({ weight: 1, ...MPA_STYLE[mpaLevel(f?.properties ?? {})] }),
+          onEachFeature: (f, lyr) => {
+            const p = f.properties as { name: string; type: string; type_zh?: string; url?: string; ccr?: string };
+            const root = el('div', 'mp');
+            root.append(el('b', undefined, p.name), el('p', 'mp-meta', MPA_TYPE_LABEL[p.type] ?? p.type_zh ?? p.type));
+            if (p.ccr) root.append(el('p', 'small muted', `法规：14 CCR ${p.ccr.replace(/^Section\s*/, '§')}`));
+            root.append(link(`${cfg.source} 保护区说明 →`, p.url ?? cfg.page, true));
+            lyr.bindPopup(root);
+          },
+        }).addTo(group);
+      } catch {
+        failed.push(cfg.state);
+      }
+    }),
+  );
+  mpaLayer = group;
+  if (readFilters().mpa) mpaLayer.addTo(map);
+  if (failed.length) {
     mpaStatus.hidden = false;
-    mpaStatus.textContent = '保护区边界暂时无法显示。';
+    mpaStatus.textContent = `${failed.join('、')}的保护区边界暂时无法显示。`;
   }
 }
 
@@ -160,7 +182,7 @@ function apply(fit: boolean) {
   const params = new URLSearchParams();
   if (f.acts.length) params.set('act', f.acts.join(','));
   if (f.sp) params.set('sp', f.sp);
-  if (!f.mpa) params.set('mpa', '0');
+  if (payload.mpa.length && !f.mpa) params.set('mpa', '0');
   const qs = params.toString();
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 }
@@ -172,7 +194,8 @@ function restore() {
   const sp = p.get('sp');
   const sel = form.querySelector<HTMLSelectElement>('select[name="sp"]')!;
   if (sp && [...sel.options].some((o) => o.value === sp)) sel.value = sp;
-  form.querySelector<HTMLInputElement>('input[name="mpa"]')!.checked = p.get('mpa') !== '0';
+  const mpaBox = form.querySelector<HTMLInputElement>('input[name="mpa"]');
+  if (mpaBox) mpaBox.checked = p.get('mpa') !== '0';
   return p.get('loc');
 }
 

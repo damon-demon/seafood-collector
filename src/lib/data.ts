@@ -1,9 +1,7 @@
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import type { Activity, Period, StateRegulation, TempRule } from './schema';
 import { inAnyPeriod, seasonStatus, type StatusOpts } from './season';
-
-/** v1 只有加州；以后多州时改为页面参数 */
-export const CURRENT_STATE = 'ca';
+import { inState, locationPathOf } from './views';
 
 export type SpeciesEntry = CollectionEntry<'species'>;
 export type LocationEntry = CollectionEntry<'locations'>;
@@ -14,36 +12,48 @@ export function href(path = ''): string {
   return `${base}/${path.replace(/^\//, '')}`;
 }
 
-export async function getState(id = CURRENT_STATE) {
+/** 所有州 id（按文件名排序：ca、or、wa…） */
+export async function getStateIds(): Promise<string[]> {
+  return (await getCollection('states')).map((s) => s.id).sort();
+}
+
+export async function getState(id: string) {
   const s = await getEntry('states', id);
   if (!s) throw new Error(`找不到州数据：${id}`);
   return s.data;
 }
 
 /** 该州的临时法规变更（构建时已过期的不再输出） */
-export async function getTempRules(state = CURRENT_STATE) {
+export async function getTempRules(state: string) {
   const entry = await getEntry('temporary', state);
   const today = new Date().toISOString().slice(0, 10);
   return (entry?.data.rules ?? []).filter((r) => !r.to || r.to >= today);
 }
 
-export async function getAllSpecies() {
-  const all = await getCollection('species');
-  // 禁捕的排最后，其余按可食程度、中文名排序
-  const banned = (s: SpeciesEntry) => (s.data.regulations[CURRENT_STATE]?.status === 'closed' ? 1 : 0);
+/**
+ * 物种列表：禁捕的排最后，其余按可食程度、中文名排序。
+ * 给了 state：只要该州的物种，禁捕按该州算；不给：全部物种，所有州都禁捕才算禁捕。
+ */
+export async function getAllSpecies(state?: string) {
+  const all = (await getCollection('species')).filter((s) => !state || inState(s.data, state));
+  const banned = (s: SpeciesEntry) => {
+    const regs = state ? [s.data.regulations[state]] : Object.values(s.data.regulations);
+    return regs.length > 0 && regs.every((r) => r?.status === 'closed') ? 1 : 0;
+  };
   return all.sort(
     (a, b) =>
       banned(a) - banned(b) || b.data.edibility - a.data.edibility || a.data.name_zh.localeCompare(b.data.name_zh, 'zh'),
   );
 }
 
-export async function getLocations(state = CURRENT_STATE) {
-  const all = await getCollection('locations', (l) => l.data.state === state);
+/** 某州的地点（不给州 = 所有州），由北到南 */
+export async function getLocations(state?: string) {
+  const all = await getCollection('locations', (l) => !state || l.data.state === state);
   return all.sort((a, b) => b.data.coords.lat - a.data.coords.lat);
 }
 
-/** 地点 URL 段：locations/<州>/<id>/ */
-export const locationPath = (l: LocationEntry) => `locations/${l.id}/`;
+/** 地点页路径（不含 base）：<州>/locations/<slug>/ */
+export const locationPath = (l: LocationEntry) => locationPathOf(l.id);
 
 /** 物种 id -> 物种；地点引用了不存在的物种时构建直接失败 */
 export function speciesMap(all: SpeciesEntry[]) {
@@ -103,9 +113,9 @@ export const MONTH_START_DAYS = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 30
 export function buildSeasonData(
   species: SpeciesEntry[],
   zones: string[],
-  opts: { state?: string; tz: string; rules: TempRule[] },
+  opts: { state: string; tz: string; rules: TempRule[] },
 ) {
-  const state = opts.state ?? CURRENT_STATE;
+  const { state } = opts;
   const ids = new Set(species.map((s) => s.id));
   return {
     zones,
@@ -118,7 +128,7 @@ export function buildSeasonData(
     species: Object.fromEntries(
       species.map((s) => [
         s.id,
-        { reg: s.data.regulations[state], noEat: s.data.safety.no_eat_periods, acts: s.data.activities },
+        { reg: s.data.regulations[state], noEat: s.data.regulations[state]?.no_eat_periods, acts: s.data.activities },
       ]),
     ),
   };
@@ -126,3 +136,29 @@ export function buildSeasonData(
 
 /** Google Maps 链接 */
 export const mapsUrl = (lat: number, lng: number) => `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+
+/** 某州页面的季节数据（只放属于该州的物种） */
+export async function stateSeasonData(state: string, species: SpeciesEntry[], rules?: TempRule[]) {
+  const info = await getState(state);
+  return buildSeasonData(
+    species.filter((s) => inState(s.data, state)),
+    info.zones.map((z) => z.id),
+    { state, tz: info.timezone, rules: rules ?? (await getTempRules(state)) },
+  );
+}
+
+/** 全美页面的季节数据：每个州一份 */
+export async function usSeasonData(species: SpeciesEntry[]) {
+  const ids = await getStateIds();
+  const entries = await Promise.all(ids.map(async (st) => [st, await stateSeasonData(st, species)] as const));
+  return { states: Object.fromEntries(entries) };
+}
+
+/** 所有州的基本信息，按 id 排序 */
+export async function getStates() {
+  const ids = await getStateIds();
+  return Promise.all(ids.map(async (id) => ({ id, ...(await getState(id)) })));
+}
+
+/** 州的单字简称（全美卡片上的小标签）：加 / 俄 / 华 */
+export const stateShort = (name_zh: string) => name_zh.slice(0, 1);

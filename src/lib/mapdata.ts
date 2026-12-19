@@ -29,6 +29,8 @@ export interface MapSpecies {
 }
 export interface MapSpot {
   id: string;
+  /** 所在州 id，浏览器端按它取该州的季节数据 */
+  state: string;
   name: string;
   en: string;
   kind: string;
@@ -48,12 +50,13 @@ export interface MapSpot {
 export function buildMapSpots(
   locs: { id: string; data: Location }[],
   species: Map<string, { data: Species }>,
-  opts: { url: (id: string) => string; maps: (lat: number, lng: number) => string; state: string },
+  opts: { url: (id: string) => string; maps: (lat: number, lng: number) => string },
 ): MapSpot[] {
-  const rank = (id: string) => {
+  // 禁捕按地点所在州算
+  const rank = (id: string, state: string) => {
     const s = species.get(id)?.data;
     if (!s) return 0;
-    return s.regulations[opts.state]?.status === 'closed' ? -1 : s.edibility;
+    return s.regulations[state]?.status === 'closed' ? -1 : s.edibility;
   };
   return locs.map(({ id, data: d }) => {
     const list: MapSpecies[] = d.species.map((s) => ({ id: s.id, acts: s.activities, note: s.note, waters: s.waters, ...(s.no_take ? { noTake: true } : {}) }));
@@ -65,10 +68,11 @@ export function buildMapSpots(
       list.push({ id: t, acts: ['boat'], trip: true, note: `船家：${names.join('、')}` });
     }
     // 可食程度降序；全州禁捕 -1、此地禁采 -2 排最后（sort 是稳定的，同分保持原顺序）
-    const score = (x: MapSpecies) => (x.noTake ? -2 : rank(x.id));
+    const score = (x: MapSpecies) => (x.noTake ? -2 : rank(x.id, d.state));
     list.sort((a, b) => score(b) - score(a));
     return {
       id,
+      state: d.state,
       name: d.name_zh,
       en: d.name_en,
       kind: d.kind,
@@ -99,4 +103,10 @@ export function mpaClass(type: string): MpaClass {
   if (type === 'SMR' || type === 'FMR' || type === 'Special Closure' || /no-take/i.test(type)) return 'no-take';
   if (type.startsWith('SMCA') || type === 'FMCA') return 'limited';
   return 'other';
+}
+
+/** 保护区分级：数据里给了 level（各州数据整理时已分好）就用，否则按加州的类型代码推断 */
+export function mpaLevel(p: { type?: string; level?: string }): MpaClass {
+  if (p.level === 'no-take' || p.level === 'limited' || p.level === 'other') return p.level;
+  return mpaClass(String(p.type ?? ''));
 }

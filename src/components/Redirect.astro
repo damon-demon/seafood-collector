@@ -1,0 +1,27 @@
+---
+// 旧网址跳转页：保留 ?参数 和 #锚点；不让搜索引擎收录
+import { href } from '../lib/data';
+
+interface Props {
+  /** 站内目标路径（不含 base），如 'ca/map/' */
+  to: string;
+}
+const target = href(Astro.props.to);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={target} />
+    <title>海获图鉴 · 跳转中</title>
+    <script is:inline define:vars={{ target }}>
+      location.replace(target + location.search + location.hash);
+    </script>
+  </head>
+  <body>
+    <p>页面已搬到 <a href={target}>{target}</a>。</p>
+  </body>
+</html>

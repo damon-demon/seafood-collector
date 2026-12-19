@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import { getAllSpecies, getLocations, getStates, href, locationPath, mapsUrl, stateSeasonData, usSeasonData } from '../lib/data';
+import { flatBlocks, groupByCategory } from '../lib/groups';
+import { ACTIVITY_LABEL, MARKER_GROUP_LABEL } from '../lib/labels';
+import { buildMapSpots, MARKER_GROUPS } from '../lib/mapdata';
+import { ACTIVITIES } from '../lib/schema';
+import { US, inState } from '../lib/views';
+
+interface Props {
+  /** 'us' 或州 id */
+  view: string;
+}
+const { view } = Astro.props;
+const isUs = view === US;
+const states = (await getStates()).filter((s) => isUs || s.id === view);
+const species = await getAllSpecies();
+const locations = await getLocations(isUs ? undefined : view);
+const byId = new Map(species.map((s) => [s.id, s]));
+const pathById = new Map(locations.map((l) => [l.id, href(locationPath(l))]));
+const spots = buildMapSpots(locations, byId, { url: (id) => pathById.get(id)!, maps: mapsUrl });
+const used = new Set(spots.flatMap((s) => s.species.map((x) => x.id)));
+const usedSpecies = species.filter((s) => used.has(s.id));
+const blocks = flatBlocks(groupByCategory(usedSpecies, (s) => s.data));
+const seasonData = isUs ? await usSeasonData(usedSpecies) : await stateSeasonData(view, usedSpecies);
+// 物种链接：单州页链到本州物种页（本州没有的链到全美页）
+const spUrl = (s: (typeof species)[number]) => href(`${!isUs && inState(s.data, view) ? view : US}/species/${s.id}/`);
+const names = Object.fromEntries(usedSpecies.map((s) => [s.id, { zh: s.data.name_zh, url: spUrl(s) }]));
+const mpa = states.filter((s) => s.mpa).map((s) => ({ url: href(`data/${s.mpa!.file}`), source: s.mpa!.source, page: s.mpa!.url, state: s.name_zh }));
+const noMpa = states.filter((s) => !s.mpa).map((s) => s.name_zh);
+const payload = { spots, names, acts: ACTIVITY_LABEL, mpa };
+const json = JSON.stringify(payload).replace(/</g, '\\u003c');
+const where = isUs ? states.map((s) => s.name_zh).join('、') : states[0].name_zh;
+const sources = [...new Set(mpa.map((m) => m.source))].join('、');
+---
+
+
+<Base title="地图" view={view} page={{ kind: 'map' }} active="map" seasonData={seasonData} description={`${where}赶海、岸钓、船钓、潜水地点地图，含海洋保护区边界。`}>
+  <h1 class="sr-only">地点地图</h1>
+  <div class="map-page">
+    <aside class="map-panel" data-open="false">
+      <button class="map-toggle" type="button" aria-expanded="false" aria-controls="map-filters">筛选 · 图例</button>
+      <form id="map-filters" class="map-filters" aria-label="地图筛选">
+        <fieldset class="f-chips">
+          <legend>活动（可多选）</legend>
+          {
+            ACTIVITIES.map((a) => (
+              <label>
+                <input type="checkbox" name="act" value={a} />
+                <span>{ACTIVITY_LABEL[a]}</span>
+              </label>
+            ))
+          }
+        </fieldset>
+        <label class="map-field">
+          <span>想抓什么</span>
+          <select name="sp">
+            <option value="">全部物种</option>
+            {
+              blocks.map((b) => (
+                <optgroup label={b.label}>
+                  {b.items.map((s) => (
+                    <option value={s.id}>
+                      {s.data.name_zh}（{s.data.name_en}）
+                    </option>
+                  ))}
+                </optgroup>
+              ))
+            }
+          </select>
+        </label>
+        {
+          mpa.length > 0 && (
+            <label class="f-check">
+              <input type="checkbox" name="mpa" checked />
+              <span>显示海洋保护区边界</span>
+            </label>
+          )
+        }
+        <p id="map-count" class="small muted" aria-live="polite"></p>
+        <p id="mpa-status" class="small muted" hidden></p>
+        <div class="map-legend">
+          <p class="small"><b>地点类型</b></p>
+          <ul>
+            {
+              MARKER_GROUPS.map((g) => (
+                <li>
+                  <i class={`mk mk--${g}`} />
+                  {MARKER_GROUP_LABEL[g]}
+                </li>
+              ))
+            }
+          </ul>
+          {
+            mpa.length > 0 && (
+              <>
+                <p class="small"><b>海洋保护区</b></p>
+                {view === 'ca' ? (
+                  <ul>
+                    <li><i class="mpa-key mpa-key--no-take"></i>全面禁采 / 禁入（SMR 等）</li>
+                    <li><i class="mpa-key mpa-key--limited"></i>部分允许（SMCA，见规定）</li>
+                    <li><i class="mpa-key mpa-key--other"></i>其他管理区（SMRMA、SMP）</li>
+                  </ul>
+                ) : (
+                  <ul>
+                    <li><i class="mpa-key mpa-key--no-take"></i>全面禁采 / 禁入</li>
+                    <li><i class="mpa-key mpa-key--limited"></i>部分允许（见各区规定）</li>
+                    <li><i class="mpa-key mpa-key--other"></i>其他管理区</li>
+                  </ul>
+                )}
+                <p class="small muted">保护区边界来自 {sources} 官方数据，已简化，边缘以官方地图为准。</p>
+              </>
+            )
+          }
+          {noMpa.length > 0 && <p class="small muted">{noMpa.join('、')}暂未找到可靠的保护区边界数据，地图上不显示；去之前请查当地官方保护区地图。</p>}
+        </div>
+      </form>
+    </aside>
+    <div id="map" class="map" role="region" aria-label="地点地图"></div>
+  </div>
+  <script type="application/json" id="map-data" set:html={json} />
+  <script>
+    import '../scripts/map';
+  </script>
+</Base>

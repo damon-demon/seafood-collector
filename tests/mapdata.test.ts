@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildMapSpots, mpaClass, spotMatches } from '../src/lib/mapdata';
+import { buildMapSpots, mpaClass, mpaLevel, spotMatches } from '../src/lib/mapdata';
 
 const sp = (edibility: number, status = 'open') => ({ data: { edibility, regulations: { ca: { status } } } }) as any;
 const species = new Map([
@@ -19,13 +19,14 @@ const locs = [
   loc('ca/pools', { kind: 'rocky-intertidal', activities: ['tidepool'], species: [{ id: 'abalone', activities: ['tidepool'] }, { id: 'crab', activities: ['tidepool'] }] }),
   loc('ca/reserve', { kind: 'rocky-intertidal', activities: ['tidepool'], species: [{ id: 'crab', activities: ['tidepool'], no_take: true }] }),
 ];
-const spots = buildMapSpots(locs, species, { url: (id) => `/locations/${id}/`, maps: (a, b) => `g:${a},${b}`, state: 'ca' });
+const spots = buildMapSpots(locs, species, { url: (id) => `/locations/${id}/`, maps: (a, b) => `g:${a},${b}` });
 
 describe('buildMapSpots', () => {
   it('类型分组与链接', () => {
     expect(spots.map((s) => s.group)).toEqual(['harbor', 'intertidal', 'intertidal']);
     expect(spots[0].url).toBe('/locations/ca/harbor/');
     expect(spots[0].maps).toBe('g:36,-122');
+    expect(spots[0].state).toBe('ca');
   });
   it('航次目标并入物种，已有的不重复', () => {
     const ids = spots[0].species.map((s) => s.id);
@@ -61,5 +62,15 @@ describe('mpaClass', () => {
     expect(mpaClass('SMRMA')).toBe('other');
     expect(mpaClass('FMR')).toBe('no-take');
     expect(mpaClass('FMCA')).toBe('limited');
+  });
+});
+
+describe('mpaLevel', () => {
+  it('优先用数据里的 level，否则按类型推断', () => {
+    expect(mpaLevel({ type: 'Marine Reserve', level: 'no-take' })).toBe('no-take');
+    expect(mpaLevel({ type: 'SMR', level: 'limited' })).toBe('limited');
+    expect(mpaLevel({ type: 'SMR' })).toBe('no-take');
+    expect(mpaLevel({ type: 'SMCA', level: 'bogus' })).toBe('limited');
+    expect(mpaLevel({})).toBe('other');
   });
 });

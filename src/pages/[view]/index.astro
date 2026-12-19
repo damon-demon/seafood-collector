@@ -1,0 +1,12 @@
+---
+import SpeciesIndex from '../../views/SpeciesIndex.astro';
+import { getStateIds } from '../../lib/data';
+import { US } from '../../lib/views';
+
+export async function getStaticPaths() {
+  return [US, ...(await getStateIds())].map((view) => ({ params: { view } }));
+}
+const { view } = Astro.params;
+---
+
+<SpeciesIndex view={view} />

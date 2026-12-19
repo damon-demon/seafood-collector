@@ -1,0 +1,14 @@
+---
+import ActivityView from '../../views/ActivityView.astro';
+import { getStateIds } from '../../lib/data';
+import { ACTIVITIES, type Activity } from '../../lib/schema';
+import { US } from '../../lib/views';
+
+export async function getStaticPaths() {
+  const views = [US, ...(await getStateIds())];
+  return views.flatMap((view) => ACTIVITIES.map((activity) => ({ params: { view, activity } })));
+}
+const { view, activity } = Astro.params;
+---
+
+<ActivityView view={view} activity={activity as Activity} />

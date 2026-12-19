@@ -8,6 +8,15 @@ const empty = document.getElementById('empty');
 
 const CATCHABLE = new Set(['open', 'partial', 'noeat']);
 
+/** 卡片今天的状态；全美页面选了某州时按该州算 */
+function todayOf(c: HTMLElement, state: string): string {
+  if (state && c.dataset.todayBy) {
+    const hit = c.dataset.todayBy.split(' ').find((x) => x.startsWith(`${state}:`));
+    return hit ? hit.slice(state.length + 1) : 'unknown';
+  }
+  return c.dataset.today ?? '';
+}
+
 function readForm() {
   const fd = new FormData(form!);
   return {
@@ -45,7 +54,7 @@ function apply() {
       (!f.act || (c.dataset.activities ?? '').split(' ').includes(f.act)) &&
       (!f.region || (c.dataset.regions ?? '').split(' ').includes(f.region)) &&
       Number(c.dataset.edibility) >= f.edib &&
-      (!f.open || CATCHABLE.has(c.dataset.today ?? ''));
+      (!f.open || CATCHABLE.has(todayOf(c, f.region)));
     c.hidden = !ok;
     if (ok) shown++;
   }

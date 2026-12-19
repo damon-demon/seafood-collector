@@ -2,11 +2,31 @@
 import { inAnyPeriod, statusOn, type TempRuleLite } from '../lib/season';
 import type { Activity, Period, StateRegulation } from '../lib/schema';
 
-interface SeasonData {
+export interface SeasonData {
   zones: string[];
   tz: string;
   rules: TempRuleLite[];
   species: Record<string, { reg?: StateRegulation; noEat?: Period[]; acts?: Activity[] }>;
+}
+/** 单州页面是一个 SeasonData；全美页面按州分开打包 */
+export type SeasonRaw = SeasonData | { states: Record<string, SeasonData> };
+
+/** 取某州的季节数据；不给州 = 单州数据本身，或多州数据里的第一个州 */
+export function pickSeason(raw: SeasonRaw | null | undefined, state?: string): SeasonData | undefined {
+  if (!raw) return undefined;
+  if ('states' in raw) return raw.states[state ?? Object.keys(raw.states)[0]];
+  return raw;
+}
+
+const RANK = ['open', 'partial', 'noeat', 'tempclosed', 'closed', 'banned', 'unknown'];
+/** 多个州的今日状态里最"能抓"的一个（全美卡片的"只看今天能抓的"用） */
+export function bestState(states: string[]): string {
+  let best = 'unknown';
+  for (const s of states) {
+    const r = RANK.indexOf(s);
+    if (r !== -1 && r < RANK.indexOf(best)) best = s;
+  }
+  return best;
 }
 
 interface Ctx {
@@ -62,40 +82,52 @@ function dayOfYear(iso: string): number {
 
 export function applyToday(now = new Date()) {
   const el = document.getElementById('season-data');
-  const data = el ? (JSON.parse(el.textContent || '{}') as SeasonData) : null;
-  const tz = data?.tz ?? 'America/Los_Angeles';
-  const iso = todayIn(tz, now);
-  const titles = new Map((data?.rules ?? []).map((r) => [r.id, r.title]));
+  const raw = el ? (JSON.parse(el.textContent || '{}') as SeasonRaw) : null;
+  const first = pickSeason(raw);
+  const isoCache = new Map<string, string>();
+  const isoOf = (tz: string) => {
+    if (!isoCache.has(tz)) isoCache.set(tz, todayIn(tz, now));
+    return isoCache.get(tz)!;
+  };
+  const iso = isoOf(first?.tz ?? 'America/Los_Angeles');
   const list = (v?: string) => (v ? v.split(' ').filter(Boolean) : undefined);
 
-  if (data) {
-    document.querySelectorAll<HTMLElement>('[data-status]').forEach((b) => {
-      const { state, temp, rules } = todayState(
-        data,
-        b.dataset.status!,
-        {
-          zone: b.dataset.zone || undefined,
-          acts: list(b.dataset.acts) as Activity[] | undefined,
-          waters: list(b.dataset.waters),
-          location: b.dataset.location || undefined,
-        },
-        iso,
-      );
-      b.dataset.state = state;
-      if (temp) b.dataset.temp = temp;
-      else delete b.dataset.temp;
-      const tip = [LABEL[state], ...rules.map((r) => `临时：${titles.get(r) ?? r}`)].join('\n');
-      if (b.classList.contains('dot')) {
-        b.title = tip;
-        b.setAttribute('role', 'img');
-        b.setAttribute('aria-label', tip);
-      } else {
-        b.textContent = LABEL[state] + (temp === 'restricted' && state !== 'tempclosed' ? ' · 有临时限制' : '');
-        b.title = tip;
-      }
-      b.closest<HTMLElement>('[data-card]')?.setAttribute('data-today', state);
-    });
-  }
+  document.querySelectorAll<HTMLElement>('[data-status]').forEach((b) => {
+    const data = pickSeason(raw, b.dataset.sd);
+    if (!data) return;
+    const titles = new Map(data.rules.map((r) => [r.id, r.title]));
+    const { state, temp, rules } = todayState(
+      data,
+      b.dataset.status!,
+      {
+        zone: b.dataset.zone || undefined,
+        acts: list(b.dataset.acts) as Activity[] | undefined,
+        waters: list(b.dataset.waters),
+        location: b.dataset.location || undefined,
+      },
+      isoOf(data.tz),
+    );
+    b.dataset.state = state;
+    if (temp) b.dataset.temp = temp;
+    else delete b.dataset.temp;
+    const tip = [(b.dataset.label ?? '') + LABEL[state], ...rules.map((r) => `临时：${titles.get(r) ?? r}`)].join('\n');
+    if (b.classList.contains('dot') || 'keep' in b.dataset) {
+      b.title = tip;
+      b.setAttribute('aria-label', tip);
+      if (b.classList.contains('dot')) b.setAttribute('role', 'img');
+    } else {
+      b.textContent = LABEL[state] + (temp === 'restricted' && state !== 'tempclosed' ? ' · 有临时限制' : '');
+      b.title = tip;
+    }
+    const card = b.closest<HTMLElement>('[data-card]');
+    if (card && !('multi' in card.dataset)) card.dataset.today = state;
+  });
+  // 全美卡片：每个州一个小标签；"今天能抓"取最好的州，另记各州状态供按州筛选
+  document.querySelectorAll<HTMLElement>('[data-card][data-multi]').forEach((card) => {
+    const chips = [...card.querySelectorAll<HTMLElement>('[data-status][data-sd]')];
+    card.dataset.today = bestState(chips.map((c) => c.dataset.state ?? 'unknown'));
+    card.dataset.todayBy = chips.map((c) => `${c.dataset.sd}:${c.dataset.state ?? 'unknown'}`).join(' ');
+  });
 
   // 临时规定条目：过期隐藏，未开始标"即将生效"
   document.querySelectorAll<HTMLElement>('[data-rule-from]').forEach((r) => {
@@ -119,4 +151,4 @@ export function applyToday(now = new Date()) {
   });
 }
 
-applyToday();
+if (typeof document !== "undefined") applyToday();

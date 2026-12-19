@@ -1,0 +1,15 @@
+---
+import LocationView from '../../../views/LocationView.astro';
+import { getLocations, type LocationEntry } from '../../../lib/data';
+import { locationSlug } from '../../../lib/views';
+
+export async function getStaticPaths() {
+  const locations = await getLocations();
+  return locations.map((l) => ({ params: { view: l.data.state, slug: locationSlug(l.id) }, props: { location: l } }));
+}
+interface Props {
+  location: LocationEntry;
+}
+---
+
+<LocationView location={Astro.props.location} />

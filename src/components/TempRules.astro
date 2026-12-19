@@ -8,8 +8,12 @@ interface Props {
   /** 物种 id -> 中文名；提供时列出受影响物种 */
   speciesNames?: Map<string, string>;
   compact?: boolean;
+  /** 物种链接指向的视图（州 id） */
+  view: string;
+  /** 全美页面：在标题前标出州名 */
+  stateName?: string;
 }
-const { rules, title = '临时法规变更', speciesNames, compact = false } = Astro.props;
+const { rules, title = '临时法规变更', speciesNames, compact = false, view, stateName } = Astro.props;
 const fmt = (iso: string) => {
   const [y, m, d] = iso.split('-').map(Number);
   return `${y}年${m}月${d}日`;
@@ -19,7 +23,7 @@ const fmt = (iso: string) => {
 {
   rules.length > 0 && (
     <section class:list={['temp-rules', { 'temp-rules--compact': compact }]} data-rules-box>
-      <h2>{title}</h2>
+      <h2>{stateName && `${stateName} · `}{title}</h2>
       <p class="muted small">有明确起止日期的临时规定，过期后自动不再显示。最新情况以来源页面为准。{compact && '点击展开范围和来源。'}</p>
       <ul>
         {rules.map((r) => {
@@ -34,7 +38,7 @@ const fmt = (iso: string) => {
                   {r.species.map((id, i) => (
                     <>
                       {i > 0 && '、'}
-                      <a href={href(`species/${id}/`)}>{speciesNames.get(id) ?? id}</a>
+                      <a href={href(`${view}/species/${id}/`)}>{speciesNames.get(id) ?? id}</a>
                     </>
                   ))}
                 </p>
