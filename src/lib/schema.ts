@@ -46,6 +46,8 @@ export const stateRegulation = z.object({
   seasons: z.array(season).optional(),
   methods: z.string().optional(),
   other: z.array(z.string()).optional(),
+  /** 该州卫生部门每年固定的禁食期（如加州贻贝 5/1–10/31 隔离期），MM-DD；季节条显示为"可捕但禁食" */
+  no_eat_periods: z.array(period).optional(),
   sources: z.array(source).min(1),
   verified: isoDate,
 });
