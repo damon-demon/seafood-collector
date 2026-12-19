@@ -1,0 +1,196 @@
+name_zh: 加州
+name_en: California
+timezone: America/Los_Angeles
+agency:
+  name: 加州鱼类与野生动物局（CDFW）
+  url: https://wildlife.ca.gov/
+license_summary: 16 岁及以上在海洋捕捞任何鱼类、贝类、甲壳类及其他无脊椎动物都需要加州钓鱼执照（Sport Fishing License）；采海藻目前不需要执照（见海藻页）。在公共码头（public pier）上钓鱼不需要执照（但仍须遵守尺寸、数量、季节规定）。部分物种另需报告卡（如龙虾）。
+zones:
+  - id: northern
+    name_zh: 北部管理区
+    name_en: Northern Management Area
+    range: 俄勒冈州界 – 北纬 40°10′（Cape Mendocino 附近）
+  - id: mendocino
+    name_zh: 门多西诺管理区
+    name_en: Mendocino Management Area
+    range: 北纬 40°10′ – 38°57.5′（Point Arena）
+  - id: san-francisco
+    name_zh: 旧金山管理区
+    name_en: San Francisco Management Area
+    range: 北纬 38°57.5′（Point Arena）– 37°11′（Pigeon Point）
+  - id: central
+    name_zh: 中部管理区
+    name_en: Central Management Area
+    range: 北纬 37°11′（Pigeon Point）– 34°27′（Point Conception）
+  - id: southern
+    name_zh: 南部管理区
+    name_en: Southern Management Area
+    range: 北纬 34°27′（Point Conception）– 美墨边界
+regions:
+  - id: norcal
+    name_zh: 北加海岸
+    description: Del Norte、Humboldt、Mendocino 三县海岸。人少、礁石多，石斑和珍宝蟹资源好，竹蛏海滩在这里。
+    zones: [northern, mendocino]
+    tide_station: { id: "9418767", name: "HUMBOLDT BAY (North Spit)", lat: 40.7669, lng: -124.2173 }
+  - id: bayarea
+    name_zh: 湾区
+    description: Sonoma、Marin、旧金山、San Mateo 海岸以及旧金山湾。码头多、交通方便，条纹鲈、珍宝蟹、海鲫热门。
+    zones: [san-francisco]
+    tide_station: { id: "9414290", name: "SAN FRANCISCO (Golden Gate)", lat: 37.8063, lng: -122.4659 }
+  - id: central
+    name_zh: 中加海岸
+    description: Santa Cruz 到 Point Conception（含 Monterey、Big Sur、Morro Bay、Pismo）。海藻林潜水、皮斯莫蛤、石斑。
+    zones: [central]
+    tide_station: { id: "9413450", name: "MONTEREY, MONTEREY BAY", lat: 36.6089, lng: -121.8914 }
+  - id: socal
+    name_zh: 南加海岸
+    description: Point Conception 以南到圣地亚哥，含海峡群岛。龙虾、黄尾、金枪鱼、加州鲈，水温最暖。
+    zones: [southern]
+    tide_station: { id: "9410660", name: "LOS ANGELES (Outer Harbor)", lat: 33.72, lng: -118.272 }
+waters:
+  - id: sf-bay
+    name_zh: 旧金山湾及 San Pablo 湾
+    short_zh: 旧金山湾
+    zone: san-francisco
+    description: Golden Gate Bridge 以东至 west Carquinez Bridge 之间的湾内水域。海鲫、珍宝蟹、条纹鲈等有湾内专属规定。
+  - id: monterey-bay-counties
+    name_zh: Santa Cruz、Monterey 两县海岸
+    short_zh: 蒙特雷湾两县
+    zone: central
+    description: Santa Cruz 县北界至 Monterey 县南界的海岸（含 Monterey 湾）。Pismo 蛤在这两县只在 9/1–4/30 开放。
+alerts:
+  - title: CDFW 海洋休闲钓鱼法规（含临时变更）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing
+    note: 出发前最后确认尺寸、数量、季节，尤其是石斑类（groundfish）年中常有调整。
+  - title: CDPH 贝类毒素警告
+    url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Marine-Biotoxin-Quarantines-and-Health-Advisories.aspx
+    note: 赤潮期间贻贝、蛤、扇贝、螃蟹内脏可能含致命毒素，采前必查。
+  - title: CDFW 海洋保护区（MPA）
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+    note: 加州有 124 个海洋保护区，很多潮间带和潜点在保护区内，禁止或限制捕捞。
+activities:
+  tidepool:
+    intro: 加州有漫长的礁石海岸，冬季（约 11 月–次年 3 月）傍晚到夜间、夏季清晨会出现 −1 ft 以下的负潮，是赶海最好的时机。能合法带走的东西比很多人以为的少：潮间带只能采法规列出的几类贝类、螃蟹、海胆等，海星、海葵、海参、石鳖、海蛞蝓都不能拿。很多热门潮池位于海洋保护区（SMR）内，只能看不能采，出发前先查地图。
+    rules:
+      - 16 岁以上采集任何鱼类、贝类、甲壳类或其他无脊椎动物都需要加州钓鱼执照，执照要随身带。
+      - 潮间带（平均较高高潮线 MHHW 到平均较低低潮线 MLLW 向海及两侧 1,000 英尺范围）只能采这些：帽贝（limpets）、玉螺（moon snails）、蝾螺（turban snails）、chiones、蛤类、鸟蛤（cockles）、贻贝、岩扇贝、本地牡蛎、章鱼、鱿鱼、螃蟹、龙虾、虾、沙钱（sand dollars）、海胆和沙虫；贻贝床里不能挖虫（采贻贝时附带的除外）。名单上的红鲍鱼目前全面禁捕。名单以外的（海星、海葵、海参、石鳖、海蛞蝓、其他螺类等）一律不能带走。
+      - 州立海洋保护区（SMR）内禁止采集任何生物（包括海藻）；州立海洋公园（SMP）和保护区（SMCA）按各自规定限制，出发前查 CDFW 海洋休闲钓鱼互动地图。
+      - 没有专门限额的无脊椎动物，默认每种每日 35 个；任何时候持有量不能超过一个日限额（新鲜、冷冻都算）。贻贝为每日 10 磅（带壳）。
+      - 贝类、螺类、章鱼等软体动物只能徒手或用钓钩采集。挖蛤只能用铲、叉、锄、耙、clam gun 等手动工具，时间限于日出前半小时到日落后半小时，夜间不得在海滩上携带挖蛤工具。禁止在可能有无脊椎动物的地方 100 码内使用或携带液压泵等能液化沙子的装置。
+      - 采集有尺寸限制的物种（如蛤、螃蟹）必须随身带能准确量出最小合法尺寸的量具。尺寸不够或不要的蛤必须立即埋回原处；每人用自己的容器装蛤，不能混装；蛤要保持完整直到准备烹调。
+      - 海藻每人每日合计 10 磅湿重；eelgrass（Zostera）、surfgrass（Phyllospadix）和 sea palm（Postelsia）不得割或扰动。
+      - 潮池里钓鱼（如用 poke pole 钓 monkeyface prickleback）属于钓鱼，鱼类只能用钓钩（hook and line）或徒手，适用一般鱼类限额。
+      - 食品安全：CDPH 每年 5 月 1 日至 10 月 31 日对全州休闲采集的贻贝实施隔离（禁止食用）；隔离期外以及其他双壳贝（蛤、扇贝、牡蛎）也要先查 CDPH 贝类毒素警告。
+    gear:
+      - 潮汐表（找负潮日子，提前到场、涨潮前撤离）
+      - 防滑潮靴或溯溪鞋、手套
+      - 钝刮刀或螺丝刀（采贻贝、帽贝）；挖蛤用铲子或 clam gun
+      - 量规或卷尺、可称重的小秤（贻贝按重量算限额）
+      - 每人一个网袋或桶
+      - 头灯（冬季负潮多在傍晚和夜间）
+      - 钓鱼执照（纸本或 CDFW License App）
+    sources:
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.05、§29.10、§29.20）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§1.17、§28.65、§29.05–§29.55、§30.00、§30.10、§632）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 海藻与海洋植物法规
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Marine-Plants
+      - title: CDFW 海洋保护区（MPA）
+        url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+      - title: CDPH 年度贻贝隔离期
+        url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Annual-Mussel-Quarantine.aspx
+  shore:
+    intro: 加州岸钓包括公共码头、防波堤、沙滩冲浪钓（surf fishing）和礁石钓。公共码头免执照、交通方便，是新手入门首选；沙滩上主钓海鲫（surfperch）、条纹鲈、加州比目鱼，礁石区可钓石斑和六线鱼，冬季在码头放 hoop net 抓螃蟹。岸钓 groundfish（石斑等）全年开放、不受船钓的季节和水深限制。
+    rules:
+      - 16 岁以上需要执照；在公共码头（public pier）钓鱼免执照，但尺寸、限额、季节和报告卡（如龙虾报告卡）照样适用。公共码头指公有、在平均高潮线以上与海岸相连、免费开放、主要用于钓鱼的结构；构成港口最外侧屏障的公有防波堤（jetty/breakwater）也算，其他防波堤、海堤、码头（dock）不算。在码头上中鱼后走到沙滩上去拉，就需要执照。
+      - 公共码头上每人最多同时用 2 根竿和线、2 条手线，或 2 个捕蟹网/蟹笼。旧金山湾（Golden Gate Bridge 至 Carquinez Bridge）内只能用 1 条线、最多 3 个钩。
+      - Pigeon Point（San Mateo 县）以南，在岸上（沙滩、码头、防波堤等）或平均高潮线 1,000 码以内钓鱼，禁止用钢丝/金属线和前导，钩子最宽内径不得超过 1.5 英寸。
+      - 岸钓 groundfish（石斑、lingcod、cabezon、六线鱼等）全年开放、不受水深限制，但 quillback、yelloweye、cowcod、bronzespotted 四种石斑任何时候都禁止持有；岸钓这些鱼时不能用任何船只或皮划艇协助。身上或身边有这些鱼时，只能用 1 条线、最多 2 个钩。
+      - 一般限额：每人每日所有鱼类合计 20 条、同一物种不超过 10 条（有专门规定的按专门规定）；anchovy、jacksmelt、topsmelt、Pacific mackerel、jack mackerel、queenfish、sanddab 等不限量。
+      - 小于尺寸的鱼必须立即放回原水域；不得用 gaff（鱼钩）钩取小于尺寸的鱼。
+      - 夜间：鱼类一般没有禁钓时段；但旧金山湾（Golden Gate Bridge 以东）日落后 1 小时到日出前 1 小时只能从岸上或码头钓鱼，湾内夜间采集无脊椎动物也只能从岸上。
+      - 螃蟹和龙虾只能徒手、用 hoop net 或蟹笼等合法工具抓，钓钩钓上来的必须马上放回；hoop net 至少每 2 小时拉起检查。用蟹笼（包括在码头、岸上放）需 Crab Trap Validation。珍宝蟹在旧金山湾内全年禁捕。
+      - Point Arguello（Santa Barbara 县）以南钓鱼，持年度执照的还需 Ocean Enhancement Validation（1 日、2 日执照不需要）。
+      - 海洋保护区内很多禁止或限制岸钓，出发前查 CDFW 互动地图。
+    gear:
+      - 冲浪钓竿（约 9–11 英尺）或中轻型路亚竿、码头用中短竿
+      - 饵：沙虫、sand crab、虾、鱿鱼、沙丁鱼；软饵 grub
+      - 码头吊网（pier net），从高码头吊起大鱼
+      - Hoop net 或 crab snare（码头抓蟹）
+      - 量鱼尺/卷尺、尖嘴钳（摘钩）
+      - 偏光镜（看浪区里的鱼）、防滑鞋、头灯
+      - 涉水时穿美国海岸警卫队认可的救生衣
+      - 冷藏箱和冰
+    sources:
+      - title: CDFW 加州沙滩/码头钓鱼（含免执照公共码头名单）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§1.88、§27.20、§27.56、§27.60、§28.65、§29.05、§29.80、§29.85）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW Groundfish 季节与规定汇总
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 钓鱼执照与费用
+        url: https://wildlife.ca.gov/Licensing/Fishing
+  boat:
+    intro: 加州船钓分自驾小船/皮划艇和付费的 CPFV（commercial passenger fishing vessel，俗称 party boat，有半日、全日和多日船）。北加主打石斑（rockfish）、lingcod、珍宝蟹和三文鱼，南加主打海藻鲈、黄尾、白海鲈和金枪鱼。groundfish 船钓有季节和水深限制，每年 1–3 月全州关闭。新手建议从 CPFV 开始：船家提供竿组和饵，船长熟悉当季法规。
+    rules:
+      - 船上每个 16 岁以上钓鱼的人都要有执照（CPFV 也一样，公共码头免执照不适用于船）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation。驾驶机动船须持 California Boater Card。
+      - Groundfish 季节和水深（2026 年）：Point Conception 以北四个管理区 1/1–3/31 关闭、4/1–12/31 全水深开放；南部管理区 1–3 月关闭、4–6 月不限水深、7–9 月只能在 50 英寻（300 英尺）以内、10–12 月只能在 50 英寻以外钓 shelf/slope 石斑和 lingcod，nearshore 石斑、cabezon、六线鱼关闭。南加 8 个 Groundfish Exclusion Areas 全年禁捕 groundfish，Groundfish Summary 另注明 Cordell Bank 一带禁止 groundfish 捕捞。规定会在季中调整，出发前查 Groundfish Summary。
+      - 从船或任何漂浮装置上捕捞或持有 federal groundfish（石斑、lingcod 等）和六线鱼时，船上必须备有可随时使用的 descending device（下沉放流器），把有气压伤的石斑放回捕获深度。
+      - 船上有石斑、lingcod、cabezon、六线鱼等时，每人只能用 1 条线、最多 2 个钩。Point Conception 以北钓三文鱼或船上有三文鱼时每人只能用 1 根竿。Point Arguello 以北禁用超过 4 磅的铅坠和动力绞盘（收蟹笼用的绞盘和运动钓专用电动渔轮除外）。
+      - 从船上钓鱼必须备有口径不小于 18 英寸的抄网，用来捞起并放回小于尺寸的鱼；禁止用 gaff 钩取小于尺寸的鱼。
+      - 船上切鱼片（§27.65）：有尺寸限制的鱼一般不能切片，除非法规给了鱼片尺寸；其他鱼片要保留一块 1 英寸见方的鱼皮。石斑、cabezon、六线鱼鱼片须带完整鱼皮；lingcod 鱼片至少 14 英寸并带完整鱼皮；Point Arena 以南的加州比目鱼鱼片至少 16¾ 英寸并带完整鱼皮。
+      - 船限（boat limit）：船上两人以上持证钓鱼时，可以一起钓到"人数 × 个人日限额"为止，但下船时每人持有量不能超过个人限额。船方提交 Declaration for Multi-Day Fishing Trip 的多日航次，每人最多可持有 3 个日限额的鱼、龙虾和岩扇贝（三文鱼、steelhead、条纹鲈、鲟鱼除外），但每天仍只能捕一个日限额。
+      - 船上放蟹笼/hoop net：蟹笼每人最多操作 10 个、CPFV 每船最多 60 个，主浮标标 GO ID（CPFV 标船舶登记号）；CPFV 由船方持 CPFV Crab Trap Validation，乘客不需要个人 validation。Point Arguello 以南 hoop net 每人最多 5 个、船上两人以上整船最多 10 个。
+      - 可以带着渔获穿越或锚泊海洋保护区，但在 SMR 内穿越或锚泊时渔具不能下水；在 SMCA、SMP 内只能下用于该区允许物种的合法渔具。
+      - 旧金山湾（Golden Gate Bridge 以东）内夜间（日落后 1 小时到日出前 1 小时）不能从船上钓鱼，也不能从船上采集无脊椎动物。
+    gear:
+      - 救生衣、VHF 无线电、手机防水袋
+      - Descending device（下沉放流器，船上有 groundfish 时必备）
+      - 口径 18 英寸以上的抄网
+      - 量鱼尺、鱼类识别卡（CDFW Fish ID）
+      - 船钓竿配 20–40 磅线、铅坠（Point Arguello 以北单个铅坠不超过 4 磅）
+      - 冷藏箱和冰、鱼袋、晕船药
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§27.15、§27.20–§27.50、§27.56、§27.60、§27.65、§28.65、§28.70、§29.80、§29.85、§632）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW Groundfish 季节与规定汇总
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 珍宝蟹与石蟹（Crabs，含 CPFV 蟹笼规定）
+        url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Crabs
+      - title: CDFW 钓鱼执照与费用
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼法规
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing
+  dive:
+    intro: 加州潜水捕猎以自由潜（freedive）为主，也可以水肺（SCUBA）。北加水冷、浪大、能见度低，现在主要采海胆、岩扇贝和打鱼（红鲍鱼已禁捕）；中加 Monterey、Carmel 一带海藻林适合打石斑和 lingcod；南加和海峡群岛水温较暖，秋冬夜潜抓龙虾，春夏打白海鲈和黄尾。
+    rules:
+      - 16 岁以上需要执照；潜水时执照可以放在船上（船潜）或下水点 500 码以内（岸潜）。抓龙虾还要带本人的龙虾报告卡，存放规则相同。
+      - Yankee Point（Monterey 县，Carmel 以南）以北，水肺只能用来采海胆、岩扇贝和 Cancer 属螃蟹（含珍宝蟹、石蟹），其他无脊椎动物只能自由潜（呼吸管不算水肺）。Yankee Point 以南水肺可采所有合法的无脊椎动物。
+      - 潜水抓龙虾、螃蟹等甲壳类只能徒手，下水时不能携带任何带钩工具；可以带鱼枪，但不能用来辅助抓甲壳类。
+      - 鱼枪（spearfishing）可以打大多数鱼类，但禁止打 giant (black) sea bass、garibaldi、gulf grouper、broomtail grouper、鳟鱼、三文鱼和剑鱼（broadbill）；Ventura 县以北的海域，河口 100 码以内禁止持有或使用鱼枪。
+      - 潜水或用鱼枪捕 groundfish（石斑、lingcod 等）全年开放、不受季节和水深限制（四种禁捕石斑除外）；但在船钓 groundfish 关闭的时段或区域，船上除了鱼枪不能有任何其他钓具。
+      - 所有鲍鱼禁止采集和持有（至少到 2036-04-01）。岩扇贝只能用手、潜水刀或合规的 abalone iron 采。
+      - 采集有尺寸限制的物种必须随身带量具；龙虾必须在水中量，小于尺寸的不能带出水。
+      - 州立海洋保护区（SMR）内禁止采集任何生物；带着鱼枪或渔获穿越禁止 spearfishing 的保护区时，鱼枪必须卸下（unloaded）、不能拿在手上，潜水员要留在水面。
+      - 带上岸：龙虾必须保持整只、可量状态，直到准备马上烹调；在船上切鱼片按 §27.65 保留鱼皮。
+    gear:
+      - 潜水服（北加约 7 mm，南加约 5 mm）、头套、手套、潜水靴
+      - 面镜、呼吸管、长脚蹼、配重带
+      - 潜水浮标和潜水旗（标示潜水员位置）
+      - 潜水刀、网袋、龙虾量规（3¼ 英寸）
+      - 潜水灯（夜潜、照岩缝）
+      - 鱼枪（打鱼用）
+      - 潜伴——北加浪大水冷，不要单独下水
+    sources:
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.05、§29.15、§29.80）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（执照携带、§27.20、§28.90、§28.95、§29.05、§29.60、§29.80、§29.90、§29.91）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 海洋保护区常见问题（含鱼枪穿越规定）
+        url: https://wildlife.ca.gov/Conservation/Marine/MPAs/FAQs
+      - title: CDFW 加州龙虾
+        url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Lobster
+      - title: CDFW Groundfish 季节与规定汇总
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-11

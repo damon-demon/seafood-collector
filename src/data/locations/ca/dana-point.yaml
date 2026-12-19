@@ -1,0 +1,124 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 达纳角港（Dana Point Harbor / Dana Wharf）
+name_en: Dana Point Harbor (Dana Wharf Sportfishing)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 33.4599, lng: -117.6925 }
+summary: 橙县南部最大的出海码头，半日船钓加州鲈、沙鲈、比目鱼，3/4 日船追黄尾、金枪鱼、白海鲈；港内码头和防波堤免执照。西边岬角下的潮池属于 Dana Point SMCA，禁止采集。
+species:
+  - id: kelp-bass
+    activities: [ boat, shore ]
+  - id: barred-sand-bass
+    activities: [ boat ]
+  - id: california-halibut
+    activities: [ boat, shore ]
+    note: 1–3 月出租船办 Halibut Derby。
+  - id: california-scorpionfish
+    activities: [ boat ]
+    note: 半日船常见（钓友叫 sculpin），背鳍有毒刺。
+  - id: pacific-barracuda
+    activities: [ boat ]
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: yellowtail
+    activities: [ boat ]
+  - id: white-seabass
+    activities: [ boat ]
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 夏秋远海限载船和过夜船。
+  - id: dorado
+    activities: [ boat ]
+    note: 暖水年份 8–10 月远海。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 全关。
+  - id: spiny-lobster
+    activities: [ boat ]
+    note: 出租船有龙虾包船（Reel Fun）；须带报告卡。
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+best_time: 加州鲈、黄尾 5–10 月；金枪鱼夏秋；比目鱼 1–3 月（Derby）；龙虾 10 月–次年 3 月。
+access: Dana Wharf Sportfishing 在 34675 Golden Lantern（Dana Point Harbor 内），报到处已搬到港口停车楼旁的临时拖车（trailers）。船票以官网为准；16 岁以上须有钓鱼执照，码头店里可买。Dana Point Harbor Pier、Dana Point Jetty 免执照；Dana Point Jetty South 与陆地相连的岩石段要执照。
+mpa:
+  status: nearby
+  note: 港口本身不在保护区内。港口西北边从 Dana Point 岬角到 South Laguna 是 Dana Point SMCA：允许竿钓或叉鱼、捕龙虾和海胆，但"禁止从潮池采集任何海洋生物"；再往北紧接 Laguna Beach SMCA（No-Take）和 Laguna Beach SMR，全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Dana-Point
+hazards:
+  - 外海午后起风，小船注意。
+tips:
+  - Dana Point 岬角（Headlands）一带的潮池在 SMCA 范围内，只能观察不能采；SMCA 东南端边界就在港口西端附近，以 CDFW 地图为准。
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭；岸钓和潜水者不受季节水深限制。
+operators:
+  - name: Dana Wharf Sportfishing & Whale Watching
+    url: https://danawharf.com/fishing-trips/
+    booking_url: https://fareharbor.com/embeds/book/danawharf/items/calendar/?full-items=yes&flow=310851
+    phone: "(888) 224-0603"
+    landing: 34675 Golden Lantern, Dana Point
+    boats: [ Dana Pride, New San Mateo, Clemente, Sum Fun, Reel Fun, Fury, Helena ]
+    trips:
+      - type: half-day
+        name: 1/2 Day Fishing
+        duration: 约 5 小时
+        targets: [ kelp-bass, barred-sand-bass, california-scorpionfish, california-halibut, pacific-barracuda, pacific-bonito ]
+        season: 全年
+        note: 白天多班，具体时间看订票日历。2027-01-01 至 03-31 有 Halibut Derby（比目鱼大赛）；周日有儿童钓鱼课（Kids Fishing Clinic，14 岁以下，须成人陪同）。南部管理区 1/1–3/31 船钓石斑关闭，10/1–12/31 近岸石斑关闭、陆架石斑只能在 50 英寻以外。
+      - type: twilight
+        name: Twilight Fishing
+        depart: "17:30"
+        duration: 约 4 小时
+        targets: [ kelp-bass, barred-sand-bass, pacific-barracuda, pacific-bonito ]
+        season: 春夏部分日期
+      - type: three-quarter
+        name: 3/4 Day Fishing
+        depart: "06:00"
+        duration: 约 9 小时（06:00–15:00）
+        targets: [ yellowtail, white-seabass, pacific-bonito, pacific-bluefin-tuna, kelp-bass ]
+        season: 全年（按鱼情）
+      - type: full-day
+        name: All Day Fishing（Catalina 或远海）
+        depart: "05:00"
+        duration: 约 12 小时
+        targets: [ yellowtail, white-seabass, kelp-bass, pacific-bluefin-tuna ]
+        season: 4 月起
+        note: 8–10 月 5 点班可能临时改为远海限载船追 dorado、黄尾、金枪鱼（当天早上才通知，票价更高）。
+      - type: full-day
+        name: 10 Hour Offshore Limited Load
+        duration: 约 10 小时
+        targets: [ yellowfin-tuna, pacific-bluefin-tuna, dorado, yellowtail, pacific-bonito ]
+        season: 夏秋（看远海鱼情）
+        note: 限载船，去哪里、钓什么由船长按当天鱼情决定。
+      - type: overnight
+        name: Overnight Fishing
+        duration: 约 1–1.5 天
+        targets: [ yellowtail, white-seabass, kelp-bass, dorado, albacore, yellowfin-tuna, pacific-bluefin-tuna ]
+        season: 4 月起
+        note: 去 San Clemente 岛或 Catalina 岛，天气好时 1.5 天船跑 Cortez Bank。
+      - type: specialty
+        name: Lobster Charters
+        targets: [ spiny-lobster ]
+        season: 龙虾季（2026–27 季 10/2–3/17）
+        note: Reel Fun 晚间龙虾包船（private charter），须整船预订；每人须带龙虾报告卡。
+sources:
+  - title: Dana Wharf Sportfishing
+    url: https://www.danawharf.com/
+  - title: Dana Wharf 钓鱼航次（半日/黄昏、3/4 日、全日、远海限载、过夜）
+    url: https://danawharf.com/fishing-trips/
+  - title: Dana Wharf Halibut Derby 2027
+    url: https://danawharf.com/fishing-trips/halibut-derby/
+  - title: Dana Wharf Reel Fun（龙虾包船）
+    url: https://danawharf.com/our-boats/reel-fun/
+  - title: CDFW Dana Point SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Dana-Point
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: TWC0419, name: San Clemente, distance_km: 8.5 }

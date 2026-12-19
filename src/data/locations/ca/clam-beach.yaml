@@ -1,0 +1,39 @@
+state: ca
+region: norcal
+zone: northern
+name_zh: Clam Beach（竹蛏海滩）
+name_en: Clam Beach County Park
+kind: beach
+activities: [ shore, tidepool ]
+coords: { lat: 40.9985, lng: -124.1159 }
+summary: 加州最有名的竹蛏海滩，但 Humboldt 县休闲竹蛏渔业自 2024-05-02 起因软骨藻酸关闭，截至 2026-12-11 仍未重开——现在来这里只能冲浪钓海鲫、挖沙蟹当饵，千万别挖竹蛏。
+species:
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: 冲浪钓主力，用沙蟹或虫饵，冬春成群靠岸。
+  - id: sand-crab
+    activities: [ tidepool ]
+    note: 浪退时在湿沙带用手或沙蟹耙挖，主要当海鲫鱼饵；每日 50 只。
+  - id: walleye-surfperch
+    activities: [ shore ]
+    note: 和红尾海鲫一起在冲浪区上钩，个头小但数量多。
+best_time: 海鲫冬春最好，涨潮前后 2 小时；挖沙蟹在退浪的湿沙带。
+access: Humboldt 县立公园，在 McKinleyville 以西 101 公路边，有停车场。法规里的 "Clam Beach 南停车场步道口" 纬线 40°59.67′N 是竹蛏单双年分区的界线。
+mpa:
+  status: none
+  note: 不在保护区内。南边约 5 英里 Samoa 半岛北段外有 Samoa SMCA（只准拖钓三文鱼、surf smelt、珍宝蟹）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Samoa
+hazards:
+  - 开阔海滩，离岸流和疯狗浪常见，水温很低，不要背对海浪。
+tips:
+  - 竹蛏重开后的规则（CDFW 2026 手册）：Mad River 到 40°59.67′N 以南只在偶数年开放，40°59.67′N 以北到 Moonstone Beach 只在奇数年开放；每日 20 个，挖到的前 20 个不论大小破损都必须留下。出发前打 CDFW 软骨藻酸热线 (831) 649-2883 确认。
+  - 珍宝蟹：截至 2026-12-11 这一带在软骨藻酸暂缓区内，暂不能捕捞。
+sources:
+  - title: CDFW 健康警告与渔业关闭（Humboldt/Del Norte 竹蛏关闭）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（竹蛏 §29.45）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: CDFW Samoa SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Samoa
+verified: 2026-12-11
+tide_station: { id: "9419059", name: Trinidad Harbor, distance_km: 7 }

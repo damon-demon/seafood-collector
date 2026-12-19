@@ -1,0 +1,45 @@
+---
+import Edibility from './Edibility.astro';
+import SeasonStrip from './SeasonStrip.astro';
+import SpeciesImage from './SpeciesImage.astro';
+import { CURRENT_STATE, href, seasonSegments, type SpeciesEntry } from '../lib/data';
+import { ACTIVITY_LABEL } from '../lib/labels';
+
+interface Props {
+  species: SpeciesEntry;
+  zones: string[];
+}
+const { species, zones } = Astro.props;
+const d = species.data;
+const reg = d.regulations[CURRENT_STATE];
+const segments = seasonSegments(reg, d.safety.no_eat_periods, { zones, activities: d.activities });
+const searchText = [d.name_zh, d.name_en, d.scientific, ...(d.aliases ?? [])].join(' ').toLowerCase();
+---
+
+<article
+  class="sp-card"
+  data-card
+  data-activities={d.activities.join(' ')}
+  data-regions={(d.distribution[CURRENT_STATE] ?? []).join(' ')}
+  data-edibility={d.edibility}
+  data-category={d.category}
+  data-fish-group={d.fish_group}
+  data-search={searchText}
+>
+  <a class="sp-card-link" href={href(`species/${species.id}/`)}>
+    <SpeciesImage species={species} />
+    <div class="sp-card-body">
+      <div class="sp-card-top">
+        <span class="badge" data-status={species.id}>…</span>
+        <Edibility value={d.edibility} />
+      </div>
+      <h3 class="sp-name">{d.name_zh}</h3>
+      <p class="sp-latin"><span>{d.name_en}</span> · <em>{d.scientific}</em></p>
+      <p class="sp-summary">{d.summary}</p>
+      <SeasonStrip segments={segments} label="全年" />
+      <ul class="acts" aria-label="适用活动">
+        {d.activities.map((a) => <li class={`act act--${a}`}>{ACTIVITY_LABEL[a]}</li>)}
+      </ul>
+    </div>
+  </a>
+</article>

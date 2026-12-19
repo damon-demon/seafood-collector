@@ -1,0 +1,109 @@
+name_zh: 长尾鲨
+name_en: Common Thresher Shark
+scientific: Alopias vulpinus
+aliases: [ 狐形长尾鲨, 普通长尾鲨, 狐鲛, Thresher, Common Thresher, Thrasher ]
+category: fish
+fish_group: shark-ray
+edibility: 4
+edibility_note: 鲨鱼里口感最好的之一，肉白紧实、像剑鱼，烤鱼排很棒；但汞含量高，孕妇、备孕女性和儿童不要吃，其他成人每周最多 1 份。
+activities: [ boat ]
+summary: 尾鳍上叶几乎和身体一样长的大型外海鲨，春夏会靠近南加海岸追饵鱼群，是私人船慢拖活饵的热门大鱼；州法每种每日 2 条、无尺寸限制，但汞高，留鱼要有节制。
+identification: |
+  最明显的是尾鳍上叶极长，约占全长一半，用来抽打、击晕饵鱼。背部紫灰到灰褐色、带金属光泽，腹部白色，白色区域会向上延伸到胸鳍基部上方（这是普通长尾鲨和另两种长尾鲨的区别）。
+  眼睛中等大小，吻短而尖，牙小。加州钓获多为 4–10 英尺（含尾）。
+lookalikes:
+  - name: 大眼长尾鲨（Bigeye Thresher）
+    scientific: Alopias superciliosus
+    note: 眼睛特别大、向上延伸到头顶，头后两侧各有一道深沟；同样每日 2 条（按种分别计）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11997705/medium.jpg
+      credit: (c) Gonzalo Mucientes Sandoval, some rights reserved (CC BY-NC), uploaded by Gonzalo Mucientes Sandoval
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/11997705
+  - name: 浅海长尾鲨（Pelagic Thresher）
+    scientific: Alopias pelagicus
+    note: 腹部白色不延伸到胸鳍基部上方；在加州很少见。同样每日 2 条（按种分别计）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70679970/medium.jpg
+      credit: (c) Klaus Stiefel, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/70679970
+  - name: 尖吻鲭鲨（Shortfin Mako）
+    scientific: Isurus oxyrinchus
+    note: 尾鳍上下叶几乎等长、呈新月形，长而尖的牙齿外露；同属 §28.42，每日 2 条。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/70551905/medium.jpg
+      credit: (c) Obra Shalom Campo Grande, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/70551905
+  - name: 大白鲨（White Shark）
+    scientific: Carcharodon carcharias
+    note: 禁止捕捞；误钓须立即放生，不得拉出水面。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/145303/medium.jpg
+      credit: (c) Ken Bondy, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/145303
+habitat: 温带外海表层到中层，也会靠近海岸；在北美西岸随水温季节性洄游，春夏追随 anchovy、sardine、鲭鱼群进入南加沿岸海湾和陆架水域，幼鲨常在近岸浅水活动。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: |
+    私人船为主：在饵鱼群附近慢速拖（slow-troll）活鲭鱼、sardine，或拖深潜型假饵；也可漂流放活饵。
+    长尾鲨会用尾巴抽打饵鱼，所以经常被钩到尾巴（tail-hooked），这种鱼被倒着拉、很难起，也不容易放生存活；用圆钩（circle hook）挂活饵更容易钩在嘴上。
+  gear: 中重型竿配 30–50 磅线，渔轮要有足够线容量；Pigeon Point 以南离岸 1,000 码以内禁止钢丝/金属前导线和内宽超过 1.5 英寸的钩，用粗尼龙或氟碳前导。
+  best_time: |
+    南加约 4–7 月（春末到初夏）最集中，鱼追饵鱼靠近海岸；中加和湾区外海夏秋也有，但少得多。
+    出发港口：Marina del Rey、King Harbor（Redondo Beach）、Long Beach、Newport Beach、Dana Point、Oceanside、Mission Bay/San Diego 的私人船和小型包船（six-pack charter）。
+    航次：多是半天到一天的私人船或包船，在离岸不远的饵鱼区作业；大型载客船（CPFV）很少专门跑长尾鲨航次，偶尔在其他航次中钓到。
+  tips: 鱼到船边先控制尾巴，大尾巴抽人很危险；不打算留的鱼尽量在水里剪线或解钩放生，被钩尾、搏斗很久的鱼存活率低，可考虑留下（在限额内）而不是硬放。
+eating:
+  taste: 肉白、紧实、无小刺，口感像剑鱼，味道清淡。
+  prep: |
+    上船后马上放血（割断尾柄或鳃弓）、去内脏、冰镇，可减少氨味；回家剥皮切鱼排，可用淡盐水或牛奶浸泡 1–2 小时去味。
+    注意：海上不能割下鱼鳍（见法规），鳍要连在鱼身上带回岸。
+  recipes: [ 碳烤长尾鲨鱼排, 香煎鲨鱼排配柠檬黄油, 红烧鲨鱼块, 椒盐鲨鱼 ]
+safety:
+  level: caution
+  notes:
+    - 汞：OEHHA 对全州沿海（无单独建议地点）的鲨鱼类建议：18–49 岁女性和 1–17 岁儿童不要吃（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼肉）。
+    - FDA/EPA 把鲨鱼列为汞含量最高、应避免的鱼，适用于孕妇、哺乳期、可能怀孕的女性以及 1–11 岁儿童。
+    - 汞存在于鱼肉中，去皮、去脂肪和烹饪都不能降低汞。
+    - 大鱼上船时尾巴和身体甩动力量大，注意别被尾巴、钩子和钓线伤到。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放、无最小尺寸。州法（14 CCR §28.42）普通、浅海、大眼长尾鲨每种每日 2 条。联邦把普通长尾鲨列为高度洄游鱼类（HMS）管理物种（只设商业收获指导量），联邦休闲钓限额条款（50 CFR 660.721）不涉及长尾鲨，以州规定为准。未能核实：加州 Fish and Game Code §2021（鱼翅持有/买卖禁令）对休闲钓获鲨鱼保留鱼鳍的例外条款（官方条文页面无法打开），想保留鱼鳍请先向 CDFW 确认。截至 2026-12-14，CDFW 临时变更页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无最小尺寸
+    bag_limit: 每种每日 2 条（普通、浅海、大眼长尾鲨分别计），计入普通鱼类每日 20 条总量。
+    methods: 钓竿或手线钓（hook and line）；鱼叉（spear）、标枪（harpoon）和弓箭渔具可用于捕鲨鱼（大白鲨除外），但不得在 Ventura County 以北的溪流河口 100 码内使用，捕获剑鱼或 marlin 的当天/当次行程船上也不得使用（§28.95）。Pigeon Point 以南岸钓或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+    other:
+      - 联邦 Shark Conservation Act（2010）：禁止在海上割下鲨鱼鳍（包括尾鳍），船上的鲨鱼鳍必须自然连在鱼身上。
+      - 船上切片：每片须保留一块 1 英寸见方的鱼皮（§27.65(b)(13)）。
+      - 大白鲨严禁捕捞（§28.06、FGC §5517）；看得见或已知有大白鲨时，不得在任何海岸、码头、防波堤 1 海里内投放鲨鱼饵、诱饵或窝料。
+      - 长尾鲨属于 pelagic finfish：少数 SMCA 允许以钩钓或鱼枪捕 pelagic finfish（如 Blue Cavern Offshore、Farnsworth Offshore、South La Jolla 限钩钓）；其余 MPA 内禁止。
+      - 联邦规定：在美国专属经济区（EEZ）捕 HMS 的商业载客钓鱼船（CPFV/包船）须持联邦 HMS 许可证，这是船家的责任。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.42、§1.49、§27.60、§27.65、§28.65、§28.95、§28.06、FGC §5517、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: NOAA Fisheries 美国西海岸 HMS 渔业管理计划合规指南（2025-07-09，含 Shark Conservation Act 说明）
+        url: https://www.fisheries.noaa.gov/s3/2025-07/west-coast-hms-fmp-compliance-guide-2025.pdf
+      - title: NOAA Fisheries 太平洋长尾鲨物种页
+        url: https://www.fisheries.noaa.gov/species/pacific-common-thresher-shark
+      - title: 50 CFR §660.721 联邦休闲钓 HMS 限额（Cornell LII 条文）
+        url: https://www.law.cornell.edu/cfr/text/50/660.721
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov，2026-12-07 更新）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+      - title: FDA/EPA Advice about Eating Fish
+        url: https://www.fda.gov/food/consumers/advice-about-eating-fish
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/165807506/medium.jpg
+  credit: (c) arapp5, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/165807506

@@ -1,0 +1,27 @@
+---
+interface Props {
+  station: { id: string; name: string; distance_km?: number };
+  lat: number;
+  lng: number;
+  tz: string;
+  mode?: 'lows' | 'week';
+  days?: number;
+  title?: string;
+}
+const { station, lat, lng, tz, mode = 'lows', days = 30, title } = Astro.props;
+const noaa = `https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=${station.id}`;
+---
+
+<div class="tides" data-tides data-station={station.id} data-lat={lat} data-lng={lng} data-tz={tz} data-mode={mode} data-days={days}>
+  {title && <h3 class="tides-title">{title}</h3>}
+  <p class="tides-station muted small">
+    NOAA 潮汐站：<a href={noaa} target="_blank" rel="noopener">{station.name}</a>
+    {station.distance_km !== undefined && <>（距此约 {Math.round(station.distance_km)} km）</>}
+  </p>
+  <div class="tides-body"><p class="muted small">正在读取潮汐预报…</p></div>
+  <noscript><p class="muted small">需要开启 JavaScript 才能显示潮汐。<a href={noaa}>去 NOAA 查看</a></p></noscript>
+</div>
+
+<script>
+  import '../scripts/tides';
+</script>

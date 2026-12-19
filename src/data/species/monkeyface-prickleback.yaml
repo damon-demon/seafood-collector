@@ -1,0 +1,79 @@
+name_zh: 猴脸鳚
+name_en: Monkeyface Prickleback
+scientific: Cebidichthys violaceus
+aliases: [ Monkeyface Eel, 猴脸鳗（俗称，其实不是鳗鱼）, 猴面鳚 ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 白肉细嫩、微甜，刺少，很多老钓友认为是潮间带最好吃的鱼之一。
+activities: [ tidepool, shore ]
+summary: 退潮时躲在礁石缝里的"鳗鱼"，其实是鳚类；用长竿把饵塞进石缝的 poke-poling 钓法专门钓它，是湾区和中加岸边的传统玩法。
+identification: |
+  身体细长像鳗鱼，可达约 76 cm；背鳍和臀鳍很长、一直连到尾部。体色橄榄绿到深褐，常带深色斑纹；眼睛后方有两条斜向的橙红色条纹（边缘深色）。
+  成鱼头顶有一道肉质隆起，脸型像猴子，这是名字由来。与真正的鳗鱼不同，它有胸鳍、身体侧扁、黏液多。
+lookalikes:
+  - name: 岩鳚 / 黑鳚（Rock Prickleback / Black Prickleback）
+    scientific: Xiphister mucosus
+    note: 同在礁石缝里，个头小得多（一般 20–30 cm），没有头顶隆起和眼后橙色条纹；无单独规定，按一般限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/105102949/medium.jpeg
+      credit: (c) passiflora4, some rights reserved (CC BY-NC), uploaded by passiflora4
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/105102949
+  - name: 狼鳗（Wolf-eel）
+    scientific: Anarrhichthys ocellatus
+    note: 体型更大更粗、头大、满嘴獠牙，多在潮下较深的礁洞（潜水时见到），岸边石缝很少见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/88468317/medium.jpeg
+      credit: (c) Sara Thiebaud, some rights reserved (CC BY-NC), uploaded by Sara Thiebaud
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/88468317
+  - name: 加州海鳝（California Moray）
+    scientific: Gymnothorax mordax
+    note: 南加礁石缝里偶尔会钓到，没有胸鳍、牙齿锋利会咬人；不要用手去抓。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/1827371/medium.JPG
+      credit: (c) Kiloueka, some rights reserved (CC BY-NC), uploaded by Kiloueka
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/1827371
+habitat: 中潮带到低潮带的礁石缝、大石头下面和潮池，也到潮下浅水（约 24 m 以内）；常躲在有海藻的石缝里，成鱼以红藻、绿藻为主食。湾区到中加最多。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: Poke-poling：退潮时沿礁石走，把挂饵的钩用长竿慢慢送进石缝、大石底下，等鱼咬住后稳稳拉出来。也可以用短竿在石缝口垂钓。
+  gear: 2.5–4 m 长的竹竿或玻璃纤维竿，竿头绑一段硬铁丝（常用衣架铁丝）做导杆，挂 10–15 cm 短子线和 1/0–2/0 钩；饵用鱿鱼条、虾、贻贝肉或蛤肉。潮靴/防滑鞋、手套、鱼袋。
+  best_time: 秋冬到春季的大潮负潮（−0.5 ft 以下）最好，低潮前后 1–2 小时；浪小的日子才去。
+  tips: 感觉到咬口后先别急着拉，等一两秒让它吞稳，再慢慢、持续地往外拉，猛拉容易被它卡在缝里；永远面朝大海，盯着涌浪。
+eating:
+  taste: 白肉、细嫩、微甜，刺少，口感有点像鳕鱼和鳗鱼之间。
+  prep: 体表黏液多，用盐或粗布搓掉黏液后去内脏；剥皮或带皮切段都可以。
+  recipes: [ 豉汁蒸猴脸鳚段, 椒盐炸鱼段, 红烧鱼段, 鱼段豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - 鱼本身无毒无刺伤风险；主要危险在环境：潮间带湿滑、疯狗浪（sneaker wave）和涨潮被困，留意潮汐表，不要背对大海。
+regulations:
+  ca:
+    status: open
+    status_note: 猴脸鳚不属于 groundfish，没有专门的季节、尺寸规定，按一般鱼类限额（14 CCR §27.60(a)）。以上为 2026 年现行规定；截至 2026-12-11 未见 2027 年相关拟议变更。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但限额照常适用。
+    min_size: 无最小尺寸
+    bag_limit: 每人每日 10 条，计入所有鱼类合计 20 条的一般限额
+    methods: 鱼类只能用钩线或徒手捕捉，poke-poling 属于钩线钓。Pigeon Point（San Mateo 县）以南从岸上钓鱼时，禁止使用金属线或钢丝子线，鱼钩内宽不得超过 1.5 英寸——子线请用尼龙/氟碳线。
+    other:
+      - 很多礁石潮间带在海洋保护区（MPA）内：州立海洋保护区（SMR）禁止一切捕捞；部分 SMCA 允许岸边钩线钓鱼，下去前查清楚具体 MPA 规定。
+      - 潮池里的无脊椎动物大多不能采（只有法规列出的少数种类可以，且需执照），饵最好自备，不要随手翻石头抓螺、蟹、海星当饵。
+      - 如果顺带钓到 cabezon、石斑、greenling，按 groundfish/RCG 规定计算；岸钓这些鱼全年可捕，但 quillback 等禁捕石斑必须放生。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.60、28.65 及鱼类法规总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §27.60 General Limit（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-27.60
+      - title: CDFW 休闲 Groundfish 法规总表（岸钓豁免、禁捕石斑）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/336622936/medium.jpg
+  credit: (c) Andrew Harmer, some rights reserved (CC BY-NC), uploaded by Andrew Harmer
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/336622936

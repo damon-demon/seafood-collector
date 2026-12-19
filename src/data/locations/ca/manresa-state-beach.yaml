@@ -1,0 +1,47 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Manresa 州立海滩（Aptos/La Selva Beach）
+name_en: Manresa State Beach
+kind: beach
+activities: [ shore, tidepool ]
+coords: { lat: 36.9276, lng: -121.8595 }
+summary: Monterey 湾北岸开阔沙滩，州立公园自己列出的冲浪钓鱼种就有斑纹海鲫、条纹鲈、比目鱼、星斑川鲽；9 月–次年 4 月 Pismo 蛤开放时可以在浪区摸蛤（这两县最小 5 英寸）。不在保护区内。
+species:
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春主力，沙蟹饵。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 夏秋；每日 2 条、最小 18 英寸。
+  - id: california-halibut
+    activities: [ shore ]
+    note: Point Sur 以北每日 2 条、最小 22 英寸。
+  - id: starry-flounder
+    activities: [ shore ]
+  - id: pismo-clam
+    activities: [ tidepool ]
+    note: Santa Cruz 县只在 9/1–4/30 开放，最小 5 英寸、每日 10 个；不够尺寸立即原处埋回。数量不多，摸到算运气。
+  - id: sand-crab
+    activities: [ tidepool ]
+    note: 浪退湿沙带挖，做海鲫饵；每日 50 只。
+best_time: 海鲫 12 月–次年 4 月；鲈鱼 6–10 月；摸蛤看 9 月–次年 4 月白天的大潮负潮。
+access: 从 1 号公路 San Andreas Rd 出口进入，8:00 到日落开放，vehicle day use $10（老人 $9），停车含在内。州立公园写明冲浪钓需要执照。南边相连的 Sunset State Beach 也能钓。
+mpa:
+  status: none
+  note: Manresa 和 Sunset 州立海滩不在海洋保护区内。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 离岸流和大浪常见，海滩坡陡；摸蛤时始终面向来浪。
+  - 雪鸻在沙滩上筑巢，围起来的区域不能进（违反联邦法）。
+tips:
+  - Pigeon Point 以南岸钓禁止钢丝前导，钩子最宽内径不超过 1.5 英寸。
+  - 挖蛤只能在日出前半小时到日落后半小时之间，每人用自己的容器。
+sources:
+  - title: California State Parks - Manresa SB（冲浪钓鱼种、执照）
+    url: https://www.parks.ca.gov/?page_id=545
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（皮斯莫蛤 §29.40、蛤类通则 §29.20）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-14
+tide_station: { id: "9413745", name: "Santa Cruz, Monterey Bay", distance_km: 14.4 }

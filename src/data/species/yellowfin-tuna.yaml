@@ -1,0 +1,94 @@
+name_zh: 黄鳍金枪鱼
+name_en: Yellowfin Tuna
+scientific: Thunnus albacares
+aliases: [ 黄鳍, 黄鳍鲔, Ahi, Yellowfin, YFT ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 赤身鲜红、口感细腻，刺身、腌渍、炙烤都是一流；脂肪比蓝鳍大腹少，熟吃别煎过头，否则会柴。
+activities: [ boat ]
+summary: 热带金枪鱼，南加只有暖水年份才在美国水域常见，多数年份要坐过夜船或多日长途船到墨西哥水域；加州每日 10 条且计入 20 条总量，联邦对休闲钓没有另设限额。
+identification: |
+  纺锤形，背部深蓝黑色，腹部银白、常有断续的白色横纹和斑点；活体体侧有一条金黄色纵带。
+  第二背鳍、臀鳍和后面的小离鳍（finlet）都是鲜黄色；大鱼的第二背鳍和臀鳍会延长成镰刀状。胸鳍较长，末端可达第二背鳍起点附近。
+lookalikes:
+  - name: 太平洋蓝鳍金枪鱼（Pacific Bluefin Tuna）
+    species: pacific-bluefin-tuna
+    note: 胸鳍很短，末端到不了第二背鳍；体型更粗壮，没有明显的金黄色纵带。每日只能 2 条（在 20 条总量之外另计），别弄错。
+  - name: 长鳍金枪鱼（Albacore）
+    species: albacore
+    note: 胸鳍特别长，一直延伸到第二背鳍之后；尾鳍后缘有白边。南加每日 10 条，在 20 条总量之外另计。
+  - name: 大眼金枪鱼（Bigeye Tuna）
+    scientific: Thunnus obesus
+    note: 眼大、体型较胖，小鱼外观和黄鳍很难分；最可靠的是看肝脏——大眼的肝脏腹面有条纹，黄鳍没有。限额与黄鳍同属 §28.38(d) 的 10 条。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
+      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/313027551
+  - name: 鲣鱼（Skipjack Tuna）
+    scientific: Katsuwonus pelamis
+    note: 体型小，腹部有 4–6 条深色纵纹；加州不限数量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
+      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/31259311
+habitat: 热带、亚热带外海表层到中层，喜欢约 68°F（20°C）以上的暖水；常跟着海豚群、漂浮物（kelp paddy）、饵鱼群和外海 bank 出现。在加州外海的位置和数量每年差别很大，主要看暖水离岸多远。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: 只能出船：拖钓羽毛钩、拖饵找鱼群，看鸟群、海豚群和水面翻水（foamer）；停船后用活 sardine/anchovy 飘钓（fly-line），或抛投、垂直抽铁板。大鱼也会用风筝或气球挂活饵。
+  gear: 20–40 磅的鱼用 25–40 磅线配中重型竿；长途船追 100 磅以上的大鱼需 60–130 磅线、双速渔轮和腰托（fighting belt/harness）。船家通常可租借装备。
+  best_time: |
+    南加美国水域：只有暖水年份（例如 2014–2015 年前后）才多，大约 7–11 月；多数年份要到墨西哥水域才稳定。
+    出发港口：San Diego（Point Loma 的 H&M Landing、Fisherman's Landing、Point Loma Sportfishing，Mission Bay 的 Seaforth）为主，Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro 也有船。
+    航次：过夜船（overnight）、1.5 日、2 日船到外海 bank 和 Coronado Islands 以外的墨西哥水域；San Diego 出发的多日长途船（long-range，约 3 天到两周以上）去下加州太平洋沿岸外海，是最稳定的黄鳍航次。
+  tips: |
+    去墨西哥水域需遵守墨西哥法规（通常需墨西哥钓鱼执照，船家一般代办）。黄鳍常和蓝鳍、长鳍混群，上船先认清种类再计限额。
+    钓上马上放血冰镇；鱼片带上岸要按 Point Conception 以南的"6 块分装"规定处理（见法规）。
+eating:
+  taste: 赤身鲜红、味道干净，口感细腻；腹部有少量油脂。
+  prep: |
+    钓上立刻敲晕、切鳃放血（也可做 ike-jime），尽快泡在冰+海水（slush）里降温，否则肉会"烧"（burnt tuna）变酸变色。
+    Point Conception 以南带鱼片上岸须切成 6 块并分袋标注（见法规）。
+  recipes: [ 黄鳍刺身, 夏威夷 Ahi Poke, 腌渍鲔鱼丼（Zuke-don）, 香煎芝麻金枪鱼排 ]
+safety:
+  level: caution
+  notes:
+    - FDA/EPA 把黄鳍金枪鱼列为"Good Choices"（中等汞）：可能怀孕、孕期和哺乳期的女性每周最多吃 1 份（4 盎司），1–11 岁儿童按年龄减量；大眼金枪鱼则属于汞最高、应避免的一类。
+    - 金枪鱼保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），加热也破坏不了；钓上必须马上冰鲜。
+    - 大鱼搏斗时注意卷线和钓竿伤人，不要把线缠在手上。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放、无尺寸限制。州法（14 CCR §28.38(d)）规定黄鳍每日 10 条，并且计入 20 条总量。联邦把黄鳍列为高度洄游鱼类（HMS）管理物种，但联邦休闲钓限额条款（50 CFR 660.721）只规定长鳍和蓝鳍，NOAA 合规指南注明其他 HMS 物种适用州规定。截至 2026-12-14，CDFW 临时变更页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）；出船时船家一般可代售一日执照。进入墨西哥水域须另遵守墨西哥法规。
+    min_size: 无最小尺寸
+    bag_limit: 每日 10 条，计入普通鱼类每日 20 条总量（与长鳍、蓝鳍不同，不能另计）。§28.38(d) 原文是"黄鳍、大眼及其他未单列的金枪鱼限额 10 条"，没写明是各 10 条还是合计；保守起见按黄鳍 + 大眼合计不超过 10 条。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。
+    other:
+      - Point Conception（北纬 34°27′）以南，金枪鱼在船上切片或以鱼片带上岸，每条鱼须单独装袋、袋上写明物种名，并切成带皮的 6 块：4 条主肉（loin）、带两侧胸鳍的鱼颈整块、含肛门和两侧腹鳍的腹肉（州 §27.65(b)(11)；NOAA 合规指南对在美国水域 Point Conception 以南切片的金枪鱼也有同样要求）。
+      - 多日船：船东/船长向 CDFW 报备 Declaration for Multi-Day Fishing Trip 后，每人最多可持有 3 天份的每日限额，但每个日历日仍不能超过 1 份每日限额（§27.15）。
+      - 船上多人可合计"船限额"（boat limit）继续钓，但从加州出发、在其他司法管辖区（如墨西哥）钓的鱼不适用船限额（§27.60(c)）。
+      - 金枪鱼属于 pelagic finfish：Catalina 的 Farnsworth Onshore/Offshore SMCA 允许拖钓（trolling）marlin、金枪鱼和鬼头刀，少数 SMCA 允许以钩钓或鱼枪捕 pelagic finfish；其余 MPA 内禁止。
+      - 联邦规定：在美国专属经济区（EEZ）捕 HMS 的商业载客钓鱼船（CPFV/包船）须持联邦 HMS 许可证，这是船家的责任，钓客不用另办。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.38、§1.49、§27.60、§27.65、§27.15、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: NOAA Fisheries 美国西海岸 HMS 渔业管理计划合规指南（2025-07-09）
+        url: https://www.fisheries.noaa.gov/s3/2025-07/west-coast-hms-fmp-compliance-guide-2025.pdf
+      - title: 50 CFR §660.721 联邦休闲钓 HMS 限额（Cornell LII 条文）
+        url: https://www.law.cornell.edu/cfr/text/50/660.721
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: FDA/EPA Advice about Eating Fish
+        url: https://www.fda.gov/food/consumers/advice-about-eating-fish
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/207078977/medium.jpg
+  credit: (c) Almcglashan, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/207078977

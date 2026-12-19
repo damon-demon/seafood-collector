@@ -1,0 +1,106 @@
+name_zh: 灵鳕
+name_en: Lingcod
+scientific: Ophiodon elongatus
+aliases: [ Ling, 蛇鳕, 蛇齿单线鱼 ]
+category: fish
+fish_group: groundfish
+edibility: 5
+edibility_note: 肉白、片大、少刺、紧实，是加州底栖鱼里最受欢迎的食用鱼之一；个头大、出肉率高。
+activities: [ shore, boat, dive ]
+summary: 礁石区的大嘴猛鱼，不是真鳕鱼（属六线鱼科），体型大、肉质好，是北加和中加船钓、岸钓的头号大货。
+identification: |
+  身体长而粗，头大、嘴极大，满口尖牙，下颌略突出。体色灰褐、绿褐到铜褐，背部和体侧有深色和浅色不规则斑块。
+  背鳍很长、中间有一道缺刻；尾鳍截形。大的可超过 1 m，常见 50–90 cm。部分个体鱼肉是蓝绿色（无害，煮熟变白）。
+lookalikes:
+  - name: 海藻六线鱼（Kelp Greenling）
+    species: kelp-greenling
+    note: 同科近亲，小的灵鳕和它很像；greenling 嘴小、牙不明显、体型短，算进 RCG 10 条限额，而灵鳕单独每日 2 条、22 英寸以上。
+  - name: 大杜父鱼（Cabezon）
+    species: cabezon
+    note: 同样大头大嘴、花斑，但 cabezon 无鳞、眼上有肉质须、胸鳍宽大像扇子，牙小。
+habitat: 岩礁、礁石边缘和海藻林，从潮下浅水到 100 多米深都有；冬季繁殖期雄鱼在浅水礁石缝守卵，大鱼常靠岸。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 船钓（铅头钩/swimbait、铁板、活饵）在礁石上方贴底钓；岸钓在防波堤、礁石岸用铅头钩软饵或整条小鱼；潜水用鱼枪。
+  gear: 中重型海竿、30–50 磅 PE 线配 40–60 磅碳线前导；4–12 oz 铅头钩 + 6–9 英寸软饵或铁板；抄网或下巴钳（牙很利）。
+  best_time: 4 月开季后到 12 月都能钓；秋末到 12 月大灵鳕进浅水，北加岸钓机会最好；平潮、流水缓时最容易贴底。
+  tips: 常咬住上钩的小石斑不放，慢慢收线、到水面用抄网接；先量尺寸再决定留不留，不够 22 英寸尽快放生。
+eating:
+  taste: 白肉、片状、鲜甜，口感接近鳕鱼但更紧实；做鱼汤鱼头也很好。
+  prep: 上船放血冰鲜；鱼片规定必须带整块鱼皮、至少 14 英寸，回家再去皮。蓝绿色的肉照常吃，加热后变白。
+  recipes: [ 清蒸灵鳕片, 炸鱼薯条, 椒盐鱼块, 灵鳕鱼头豆腐汤, 鱼片粥 ]
+safety:
+  level: caution
+  notes:
+    - 牙齿和鳃耙非常锋利，取钩用钳子或下巴钳，不要把手伸进嘴或鳃里。
+    - 部分个体肉呈蓝绿色，是天然色素，无害，煮熟后变白。
+regulations:
+  ca:
+    status: open
+    status_note: 以上为 2026 年现行规定（CDFW 总表 2026-06-23 更新；截至 2026-12-11 无 groundfish 临时变更）。2027 年：联邦 2027–28 规则已于 2026-11-30 公布、2027-01-01 起适用于联邦水域（离岸 3 海里外），灵鳕五个管理区均为 1/1–3/31 关闭、4/1–12/31 全水深开放（南区不再有 50 英寻限制），每日 2 条、22 英寸不变；但 CDFW 尚未公布 2027 年州规定（FGC 的"休闲 groundfish 自动与联邦一致"规则制定仍待定），2027 年出海前以 CDFW 总表为准。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但季节、尺寸、限额规定照常适用。
+    min_size: 22 英寸（约 56 cm）全长
+    bag_limit: 每人每日 2 条（单独计算，不计入石斑/cabezon/greenling 的 RCG 10 条）
+    seasons:
+      - zones: [ northern ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭，任何水域都不得持有。
+        activities: [ boat ]
+      - zones: [ mendocino ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ san-francisco ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。Cordell Bank 全年禁止钓任何 groundfish。
+        activities: [ boat ]
+      - zones: [ central ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "04-01", to: "06-30" }
+        note: 1/1–3/31 关闭；4/1–6/30 全水深开放。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "07-01", to: "09-30" }
+        note: 仅限 50 英寻（300 英尺）RCA 线以内（向岸一侧），线外禁止。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "10-01", to: "12-31" }
+        note: 仅限 50 英寻 RCA 线以外（向海一侧），线内浅水禁止。
+        activities: [ boat ]
+    methods: 钓鱼时每人限一根线、最多两个钩（双钩/三本钩算一个钩）；可用鱼枪。从船上钓 groundfish 必须随身带可立即使用的 descending device（放流减压器）。
+    other:
+      - 岸钓（沙滩、礁石、码头、防波堤等与岸相连的地方）和鱼枪潜水不受季节和水深限制，全年可捕；但岸钓不能用任何船只辅助，船钓关闭期从船上下水打鱼时船上只能带鱼枪类装备。
+      - 鱼片：可在船上切片，每片至少 14 英寸长且必须带整块鱼皮。
+      - 某管理区全区关闭（或已超出该区限额）时，即使鱼是在别区合法钓的也不能在该区持有；只是水深关闭时，可以带着渔获在关闭水域锚泊、漂流、经过，但不能放下钓具（蟹网/蟹笼等例外）。
+      - 南加 8 个 Groundfish Exclusion Areas（cowcod 保护区）全年禁止；海洋保护区（MPA）内按各 MPA 规定。
+      - 2027-01-01 起"全长"量法微调：从吻端或下颌（取更靠前者）量到尾鳍最长处，鱼自然平放，可捏拢尾鳍。
+    sources:
+      - title: CDFW 休闲 Groundfish 法规总表（2026-06-23 更新）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.20–27.50、28.27、27.65）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360）
+        url: https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery
+      - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
+        url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
+      - title: FGC Sport Fishing 2026 通过条文（§1.62 全长定义，2027-01-01 生效，PDF）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247915&inline
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/4705/medium.jpg
+  credit: (c) Dan Hershman, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/4705

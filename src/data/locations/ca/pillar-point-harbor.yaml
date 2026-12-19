@@ -1,0 +1,170 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Pillar Point 港（Half Moon Bay）
+name_en: Pillar Point Harbor, Half Moon Bay
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 37.5007, lng: -122.4823 }
+summary: 湾区南半岛最方便的出海港，十几家出租船跑石斑/Lingcod、珍宝蟹组合和季节性三文鱼；港内公共钓鱼码头可捞蟹、钓银汉鱼。出港就是保护区，界线要清楚。
+species:
+  - id: black-rockfish
+    activities: [ boat ]
+    note: 必须在 Pillar Point SMCA（港口西外侧）和 Montara SMR（北边）以外钓。船钓 1/1–3/31 关闭。
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: dungeness-crab
+    activities: [ boat, shore ]
+    note: 出租船 crab combo，或在港内钓鱼码头用 hoop net。2026–27 季蟹笼暂时禁用。
+  - id: rock-crab
+    activities: [ shore, boat ]
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: Pillar Point SMCA 内也允许拖钓三文鱼；2026 季已结束，2027 季待定。
+  - id: albacore
+    activities: [ boat ]
+    note: 夏秋暖水靠近时出租船拖钓，看天气和水温。
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+    note: 近年夏秋偶有，属机会性目标。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 港内外沙滩冲浪钓，冬春最好；这里在湾外，不受旧金山湾海鲫禁捕期限制。
+best_time: 石斑船钓 4–12 月；捞蟹 11 月开季后；海鲫冬春。
+access: 圣马刁县港务区（San Mateo County Harbor District）管理，有 6 车道下水坡道、公共钓鱼码头、厕所和热水淋浴。Pillar Point Harbor Fishing Pier 和 Half Moon Bay 东、西防波堤都列入 CDFW 免执照名单。出租船主要在 Johnson Pier 的 H 码头一带上船（港务区网站有完整出租船名单和电话），Pillar Point 港内停车免费。
+mpa:
+  status: nearby
+  note: 港内水域不在保护区。港口西外侧的 Pillar Point SMCA（到约 37°28.33′N，Mavericks 在其南界附近）只允许用蟹笼捕珍宝蟹、手抄网捞鱿鱼、捕远洋鱼类（三文鱼、金枪鱼等）——不能钓石斑、Lingcod，也不能潜水采集。北边 37°30′N 到 37°32.7′N 是 Montara SMR（含 Fitzgerald Marine Reserve），全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+hazards:
+  - 外防波堤和 Mavericks 一带冬季巨浪，不要上外侧堤。
+tips:
+  - quillback rockfish 全年禁止保留；copper rockfish 每人 1 条。
+operators:
+  - name: Half Moon Bay Sportfishing & Tackle
+    url: https://www.hmbfishing.com/
+    booking_url: https://hmb.fishingreservations.net/sales/
+    phone: "(650) 728-3377"
+    landing: 27 Johnson Pier, Half Moon Bay
+    boats: [ Queen of Hearts ]
+    trips:
+      - type: full-day
+        name: Rockfishing（Coastal / Unrestricted Depth）
+        depart: "07:00"
+        duration: 约 8 小时
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, canary-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 旧金山管理区石斑船钓 1/1–3/31 关闭；必须在 Pillar Point SMCA、Montara SMR 以外钓。
+      - type: half-day
+        name: 1/2 Day Rockfishing
+        depart: "10:00"
+        duration: 约 5 小时
+        targets: [ black-rockfish, blue-rockfish ]
+        season: 不定期加开
+      - type: specialty
+        name: Crab Combo
+        depart: "06:30"
+        duration: 约 8.5 小时
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 2026–27 季休闲蟹笼至少禁用到 2027-01-01，用 hoop net 等合规工具；另有只捕蟹的 Dungeness Crab 船次。
+      - type: full-day
+        name: Salmon
+        depart: "06:00"
+        duration: 约 9 小时
+        targets: [ chinook-salmon ]
+        season: 开放年份夏秋
+        note: 2026 季已结束，2027 季待 PFMC/CDFW 春季决定。
+    note: 每船最少 6 人成行；报到时间为开船前 45 分钟。
+  - name: New Captain Pete Sportfishing
+    url: https://www.newcaptainpete.com/
+    booking_url: https://newcaptainpete.fishingreservations.net/sales/
+    phone: "(650) 726-6224"
+    landing: Pillar Point Harbor，1 Johnson Pier H dock slip 1
+    boats: [ New Captain Pete ]
+    trips:
+      - type: specialty
+        name: Crab Combo
+        depart: "06:30"
+        duration: 约 9 小时
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 珍宝蟹 + 石斑/Lingcod；竿、钓组、饵已包含。
+      - type: specialty
+        name: Dungeness Crab
+        depart: "07:00"
+        duration: 约 8 小时
+        targets: [ dungeness-crab ]
+        season: 蟹季内
+        note: 只捕蟹。
+      - type: half-day
+        name: 1/2 Day Rockfish
+        targets: [ black-rockfish, blue-rockfish ]
+        season: 4 月–12 月
+        note: 出发时间以订票页为准。
+      - type: full-day
+        name: Salmon
+        targets: [ chinook-salmon ]
+        season: 开放年份春夏秋
+        note: 2026 季已结束，2027 季待 PFMC/CDFW 春季决定。
+    note: 2023 年底起由 Lighthouse Charters LLC 经营，船长 Mike Cabanas；53 英尺，最多 38 人。
+  - name: Riptide Charters
+    url: https://www.riptide.net/
+    booking_url: https://riptide.fishingreservations.net/sales/
+    phone: "(650) 455-7191"
+    landing: 1 Johnson Pier, Dock H, Berth 1, Half Moon Bay
+    boats: [ Riptide ]
+    trips:
+      - type: full-day
+        name: Rockfish
+        depart: "07:00"
+        duration: 约 6–8 小时
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 浅水一般 5–12 月，深水 4–12 月；开船前 30 分钟到船边报到。
+      - type: full-day
+        name: Salmon
+        depart: "05:00"
+        duration: 约 8–10 小时
+        targets: [ chinook-salmon ]
+        season: 开放年份夏秋
+        note: 拖钓三文鱼；2026 季已结束，2027 季待 PFMC/CDFW 春季决定。若三文鱼临时关闭会改钓比目鱼/鲈鱼或石斑。
+      - type: full-day
+        name: Tuna
+        targets: [ albacore, pacific-bluefin-tuna ]
+        season: 6 月–11 月（看天气）
+        note: 最多 6 人，拖钓装备已包含。
+    note: 40 英尺船，船长 Capt. William Smith。
+sources:
+  - title: CDFW Montara SMR / Pillar Point SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+  - title: San Mateo County Harbor District - Pillar Point 商户（出租船名单）
+    url: https://www.smharbor.com/businesses-at-pillar-point-harbor
+  - title: San Mateo County Harbor District - Pillar Point 设施
+    url: https://www.smharbor.com/facilities-and-services-at-pph
+  - title: Half Moon Bay Sportfishing 船次与时间（Prices）
+    url: https://www.hmbfishing.com/prices
+  - title: Half Moon Bay Sportfishing 时刻表（FishingReservations）
+    url: https://hmb.fishingreservations.net/sales/?mode=table
+  - title: New Captain Pete Sportfishing
+    url: https://www.newcaptainpete.com/
+  - title: New Captain Pete 时刻表（FishingReservations）
+    url: https://newcaptainpete.fishingreservations.net/sales/?mode=table
+  - title: Riptide Charters 船次与报到时间（Charter Rates）
+    url: https://www.riptide.net/rates.php
+  - title: Riptide Charters Deep Sea Fishing
+    url: https://www.riptide.net/deep-sea-fishing.php
+  - title: CDFW Whale Safe Fisheries（2026–27 休闲蟹笼禁用）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 鲑鱼法规
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Salmon
+verified: 2026-12-14
+tide_station: { id: "9414131", name: "Pillar Point Harbor, Half Moon Bay", distance_km: 0.2 }

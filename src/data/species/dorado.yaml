@@ -1,0 +1,81 @@
+name_zh: 鬼头刀
+name_en: Dorado (Mahi-mahi)
+scientific: Coryphaena hippurus
+aliases: [ 鲯鳅, 飞乌虎, Mahi-mahi, Dorado, Dolphinfish, Bull（大公鱼）, Peanut（小鬼头刀） ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 肉白细嫩、微甜少刺，煎、烤、做鱼塔可都好吃；属于容易产生组胺的鱼，钓上一定要马上冰鲜。
+activities: [ boat ]
+summary: 热带外海鱼，南加只有暖水年份才会较多地进入美国水域，喜欢躲在漂浮海藻（kelp paddy）下，颜色鲜艳、上钩后会连续跳跃；加州按一般限额每日 10 条。
+identification: |
+  身体长而侧扁，头大、额头陡，成年公鱼额头几乎垂直、像一堵墙，母鱼额头较圆；背鳍从头顶一直延伸到尾柄前。
+  活体呈耀眼的蓝绿色和金黄色，体侧有蓝色小点；离水后颜色很快褪成灰银色。尾鳍深叉。加州钓获多为 5–25 磅。
+  注意：英文 dolphinfish 和海豚（dolphin，哺乳动物）无关。
+lookalikes:
+  - name: 棘鲯鳅（Pompano Dolphinfish）
+    scientific: Coryphaena equiselis
+    note: 同属的小型种，身体较高、体长多不到 50 cm；在加州极少见。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/593012566/medium.jpg
+      credit: (c) Michael Falk, some rights reserved (CC BY-NC), uploaded by Michael Falk
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/593012566
+  - name: 黄尾鰤（Yellowtail）
+    species: yellowtail
+    note: 也常聚在漂浮海藻下；体侧有黄色纵带、尾巴鲜黄，背鳍短，不会从头一直延伸到尾。有 24 英寸叉长尺寸规定，别混。
+habitat: 热带、亚热带外海表层，随暖水团移动；常聚在漂浮海藻、木头、浮标等漂浮物下，追食小鱼、飞鱼和鱿鱼。南加一般要表层水温明显偏高的年份才多。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: |
+    船家在外海找漂浮海藻（kelp paddy），停在海藻旁向下风处撒活饵，用活 sardine/anchovy 飘钓；也可拖钓羽毛钩、小型拖饵找鱼，或抛小铁板、软胶饵。
+    中鱼后不急着拉上船，让一条鱼留在船边，鱼群常会跟着不散。
+  gear: 中型竿配 20–30 磅线、1/0–2/0 活饵钩；鬼头刀会跳，全程保持线紧。
+  best_time: |
+    只有暖水年份才好：大约 7–10 月，南加外海表层水温高时会进入美国水域；正常和冷水年份在加州水域很少，多数要到墨西哥水域才稳定。
+    出发港口：San Diego（Point Loma 的 H&M Landing、Fisherman's Landing、Point Loma Sportfishing，Mission Bay 的 Seaforth）为主，Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro 也有。
+    航次：一般是过夜船（overnight、1.5 日、2 日）到外海 bank 和漂浮海藻区；鱼近的暖水年份 3/4 日、一日船也可能碰到。San Diego 出发的多日长途船（long-range）去下加州墨西哥水域更稳定。
+  tips: 去墨西哥水域的行程需遵守墨西哥法规（通常需墨西哥钓鱼执照，船家一般代办）。小鬼头刀（peanut）长得快，放回去明年就是大鱼。
+eating:
+  taste: 肉白偏粉、细嫩、微甜、少刺。
+  prep: 钓上马上敲晕、切鳃放血、泡冰水（冰+海水）降温；剥皮切片，去掉中间的暗红色肉。
+  recipes: [ 香煎鬼头刀配柠檬黄油, 鬼头刀鱼塔可（fish taco）, 椒盐鬼头刀, 鬼头刀酸辣汤 ]
+safety:
+  level: caution
+  notes:
+    - 鬼头刀保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning：面红、头痛、心悸），加热也破坏不了；钓上必须马上冰鲜。
+    - FDA/EPA 把 mahi mahi/dolphinfish 列为"Good Choices"（中等汞）：可能怀孕、孕期和哺乳期的女性每周最多吃 1 份（4 盎司），1–11 岁儿童按年龄减量。
+regulations:
+  ca:
+    status: open
+    status_note: 加州法规没有鬼头刀专门条款：全年开放、无尺寸限制，按一般限额（14 CCR §27.60(a)）。联邦把鬼头刀列为高度洄游鱼类（HMS）管理物种，但联邦休闲钓限额条款（50 CFR 660.721）只规定长鳍和蓝鳍金枪鱼；NOAA 合规指南注明其他 HMS 物种适用州规定。截至 2026-12-14，CDFW 临时变更页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）；出船时船家一般可代售一日执照。进入墨西哥水域须另遵守墨西哥法规。
+    min_size: 无最小尺寸
+    bag_limit: 每日 10 条，计入普通鱼类每日 20 条总量。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。
+    other:
+      - 船上切片：每片须保留一块 1 英寸见方的鱼皮，长度不限（§27.65(b)(13)）。
+      - 在报备过的多日船行程（Declaration for Multi-Day Fishing Trip）上，最多可持有 3 天的每日限额，但每个日历日仍不能超过 1 份每日限额（§27.15）。
+      - 船上多人可合计"船限额"（boat limit）继续钓，但从加州出发、在其他司法管辖区（如墨西哥）钓的鱼不适用船限额（§27.60(c)）。
+      - 鬼头刀属于 pelagic finfish：Catalina 的 Farnsworth Onshore/Offshore SMCA 允许拖钓（trolling）marlin、金枪鱼和鬼头刀，少数 SMCA 允许以钩钓或鱼枪捕 pelagic finfish；其余 MPA 内禁止。
+      - 联邦规定：在美国专属经济区（EEZ）捕 HMS 的商业载客钓鱼船（CPFV/包船）须持联邦 HMS 许可证，这是船家的责任，钓客不用另办。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§1.49、§27.60、§27.65、§28.90、§28.95、§27.15、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: NOAA Fisheries 美国西海岸 HMS 渔业管理计划合规指南（2025-07-09）
+        url: https://www.fisheries.noaa.gov/s3/2025-07/west-coast-hms-fmp-compliance-guide-2025.pdf
+      - title: 50 CFR §660.721 联邦休闲钓 HMS 限额（Cornell LII 条文）
+        url: https://www.law.cornell.edu/cfr/text/50/660.721
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: FDA/EPA Advice about Eating Fish
+        url: https://www.fda.gov/food/consumers/advice-about-eating-fish
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/361046671/medium.jpg
+  credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/361046671

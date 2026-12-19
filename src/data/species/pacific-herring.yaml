@@ -1,0 +1,75 @@
+name_zh: 太平洋鲱
+name_en: Pacific Herring
+scientific: Clupea pallasii
+aliases: [ 鲱鱼, 青鱼, Herring ]
+category: fish
+fish_group: baitfish
+edibility: 3
+edibility_note: 油脂多、味道浓，细刺多，适合炸到骨酥或腌制；也是钓条纹鲈、比目鱼的上等饵。
+activities: [ shore, boat ]
+summary: 每年冬天成群涌进旧金山湾产卵的小型群游鱼，鱼群一来码头上用串钩、抛网都能大量捞；限额按体积算，每人每天 10 加仑。
+identification: |
+  身体细长侧扁，背部蓝绿到墨绿色，体侧和腹部银白，鳞片很容易掉。
+  体侧没有黑点、没有明显侧线；只有一个背鳍，位于身体正中；腹部中线有一排不太尖的小棱鳞，摸起来略粗糙。下颌略突出。
+  常见 15–25 cm。
+lookalikes:
+  - name: 太平洋沙丁鱼（Pacific Sardine）
+    scientific: Sardinops sagax
+    note: 体侧有一到几排明显的黑色小圆点，鳃盖上有放射状细纹；鲱鱼没有黑点。沙丁鱼不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/1339276/medium.jpg
+      credit: (c) harum.koh, some rights reserved (CC BY-SA), uploaded by harum.koh
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/1339276
+  - name: 北方鳀（Northern Anchovy）
+    scientific: Engraulis mordax
+    note: 个头更小，吻尖突出、嘴裂极大一直延伸到眼睛后方；鳀鱼不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/19101/medium.jpg
+      credit: (c) Beth Hoffman, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/19101
+  - name: 加州银汉鱼（Jacksmelt）
+    species: jacksmelt
+    note: 体侧有一条明亮的银色纵带，有两个分开的背鳍；鲱鱼只有一个背鳍、没有纵带。银汉鱼不限量。
+habitat: 平时在外海成群活动；冬季游进旧金山湾、Tomales 湾、Humboldt 湾等内湾的浅水区产卵，卵黏在 eelgrass、海藻、礁石和码头桩上。
+distribution:
+  ca: [ norcal, bayarea ]
+how_to:
+  methods: 鱼群进湾时，从码头和岸边用 sabiki 串钩上下抽动，或用抛网（Hawaiian type throw net）、手抄网（dip net）直接捞；船上可以找海鸟、海狮聚集处或用鱼探找鱼群。
+  gear: 7–9 英尺轻型竿、6–10 磅线，sabiki 串钩（旧金山湾内要剪到只剩 3 个钩）配 ½–1 盎司铅坠；6–8 英尺抛网或长柄手抄网；带刻度的桶（量 10 加仑）和冰。
+  best_time: 旧金山湾大约 12 月–次年 3 月，1–2 月最旺；产卵多在夜里到清晨，大潮前后、下雨后水变淡时常有大群进湾。
+  tips: 看到海鸥、鹈鹕、海狮一下子扎堆，近岸海水发白（雄鱼排精），就是鲱鱼在产卵；常见于 Sausalito、Tiburon、Richmond 和旧金山、Oakland 沿岸码头。湾内夜间只能从岸上和码头捞，船上不行。
+eating:
+  taste: 油脂丰富、味道浓郁，新鲜时不腥；细刺很多。
+  prep: 去鳞、去头和内脏，冷水洗净；小鱼整条炸到骨头酥脆，大鱼可盐腌或醋渍。生吃需先冷冻（可能有异尖线虫）。鱼子可单独腌制。
+  recipes: [ 椒盐炸鲱鱼, 酥骨焖鲱鱼, 醋渍鲱鱼（pickled herring）, 盐烤鲱鱼 ]
+safety:
+  level: low
+  notes:
+    - 可能有异尖线虫等寄生虫，不要生吃未经冷冻的鱼。
+    - OEHHA 鱼类食用建议数据集中没有找到太平洋鲱的单独建议。
+    - 冬季夜里在码头和湿滑礁石上捞鱼，注意落水和低温。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，无最小尺寸；限额按体积算（每日 10 加仑）。旧金山湾内一根线最多 3 个钩，夜间不能在湾内船上捕。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头（public pier）免执照。
+    min_size: 无
+    bag_limit: 每人每日 10 加仑（约 38 升）太平洋鲱（§28.62）。鲱鱼卵（含附着的海藻）每日 25 磅（约 11 kg）湿重（§28.60）。
+    methods: 可以钩钓；也可用任何尺寸的手抄网（dip net）和直径不超过 36 英寸的带饵 hoop net（§28.80）；Point Conception 以北还可用 Hawaiian type throw net（抛网）。刺网、拖网等其他网具不能用。旧金山湾内一根线最多 3 个钩；公共码头每人最多同时用 2 根竿（或 2 根手线）。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge）内，日落后 1 小时到日出前 1 小时不能捕鱼，从岸上和码头捕除外（§27.56）——鲱鱼常在夜里产卵，湾内夜里只能从岸上或码头捞。
+      - 采鲱鱼卵时不能割或扰动 eelgrass（Zostera）、surfgrass 和 sea palm（§30.10）；连海藻一起带走的卵，海藻重量也算进 25 磅。
+      - 不能在海洋保护区（MPA）内捕捞；部分 SMCA 允许捕"pelagic finfish"（太平洋鲱在其列），以各保护区规定为准。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.62、§28.60、§28.80、§28.65、§27.56、§30.10、公共码头执照规定）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/44485075/medium.jpg
+  credit: (c) Karolle Wall, some rights reserved (CC BY-NC), uploaded by Karolle Wall
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/44485075

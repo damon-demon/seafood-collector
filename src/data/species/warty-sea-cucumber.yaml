@@ -1,0 +1,73 @@
+name_zh: 疣海参
+name_en: Warty Sea Cucumber
+scientific: Apostichopus parvimensis
+aliases: [ 加州海参, 南加海参, 刺参, warty sea cucumber, Parastichopus parvimensis ]
+category: urchin-cucumber
+edibility: 4
+edibility_note: 体壁和里面五条白色肌肉带（"海参筋"）都能吃，干制后就是出口亚洲的刺参；鲜吃要处理得当。休闲采只能潜水在潮下采，潮间带不能碰。
+activities: [ dive ]
+summary: 南加海底常见的褐色"肉刺棒"，加州有商业潜水海参渔业；休闲可以潜水采（按一般限额每日 35 条），但潮间带禁止采集。
+identification: |
+  身体圆柱形、软，常见 15–25 cm（会强烈收缩或吸水膨胀，长度和重量都不稳定）；背面褐色到红褐、黄褐，散布着许多圆锥形肉刺，刺尖常是黑色的；腹面平，有成排的管足贴着底爬。
+  受惊时会收缩变硬，压力大时可能把内脏吐出来（之后能再生）。
+lookalikes:
+  - name: 加州海参 / 大红海参（California Sea Cucumber）
+    scientific: Apostichopus californicus
+    note: 更大（可达 40 cm 以上），红褐色、肉刺更大更尖、刺尖不是黑色；从阿拉斯加到下加州都有，加州多在较深的水里（南加主要是拖网捕）。休闲规定同样按一般限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/69280081/medium.jpg
+      credit: (c) Karolle Wall, some rights reserved (CC BY-NC), uploaded by Karolle Wall
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/69280081
+habitat: 礁石区的碎石、礁石边缘的沙地和海藻林底部，水流较平缓处；从低潮带到约 90 英尺（27 m）深。分布从 Monterey Bay 到墨西哥下加州，但 Point Conception 以北少见；南加和海峡群岛最多。
+distribution:
+  ca: [ central, socal ]
+how_to:
+  methods: 自由潜或水肺潜水，在礁石旁的沙地、碎石区直接用手捡。必须在低潮线外 1,000 英尺以外的水域采（潮间带禁采）。
+  gear: 潜水装备（南加约 5 mm 湿衣）、网袋、手套、潜水旗/浮标、装海水的冷藏箱。
+  best_time: 全年都可以；秋冬南加能见度和海况较好。春末夏季是它们的产卵期，可以少拿。
+  tips: 采上来放在冷海水里尽快处理，否则会自溶、吐内脏。只拿需要的量，商业潜水员和海獭、海星都在吃它们。
+eating:
+  taste: 鲜的体壁口感爽脆带胶质，肌肉带像蛤肉，嫩而清甜；干制泡发后软糯有弹性，本身味道淡，靠汤汁入味。
+  prep: 从腹面剖开，取出内脏（可留下五条白色肌肉带另做），刮掉体壁内侧的薄膜，沸水焯烫后切段；做干海参要经过煮、盐渍、晒干，过程复杂。
+  recipes: [ 葱烧海参, 海参小米粥, 海参肌肉带蒜蓉炒（海参筋）, 海参炖鸡汤 ]
+safety:
+  level: low
+  notes:
+    - 没有特别的毒素记录；彻底加热后再吃。
+    - 潜水注意涌浪、船只和海况，结伴下水、使用潜水旗。
+regulations:
+  ca:
+    status: restricted
+    status_note: 休闲可以采，但有限制：海参不在 §29.05(b)(1) 潮间带可采名单内，潮间带（高潮线至低潮线外 1,000 英尺）全年不能采；更远的水域按无脊椎动物一般限额每日 35 条，全年开放。未能核实：2026 年手册和 CDFW 网页都没有单列海参的休闲规定，以上按 §29.05 一般条款及 CDFW《Status of the Fisheries Report》对休闲采海参的说明（"general 35 count bag limit"、潮间带禁采）；如有疑问请问 CDFW（askmarine@wildlife.ca.gov）。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）；潜水时执照可放在船上，或岸潜时放在离下水点 500 码内
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 条（§29.05(a) 无脊椎动物一般限额）；潮间带内禁止采集。持有量不得超过一天的限额
+    seasons:
+      - activities: [ tidepool ]
+        area: 潮间带：tidepool 及高潮线（MHHW）至低潮线（MLLW）外 1,000 英尺以内的区域
+        open: []
+        note: 海参不在潮间带可采名单内，全年不能采。
+    methods: 法规没有针对海参的专门工具规定，潜水徒手捡即可。Yankee Point（Monterey 县）以北不能用水肺（scuba）采海参，只能浮潜/自由潜；以南（含整个南加）可以用水肺。
+    other:
+      - 加州另有需要许可证的商业海参渔业（主要是潜水采疣海参、拖网捕加州海参）；凭休闲钓鱼执照采的海参不能买卖、交换（Fish and Game Code §7121）。
+      - 州立海洋保护区（SMR）内禁止采集任何无脊椎动物；海峡群岛和南加沿岸 MPA 很多，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05，无脊椎动物汇总表脚注：表外物种潮间带不可采）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.05 General（潮间带可采名单、一般限额 35、Yankee Point 以北水肺限制）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: CDFW Status of the Fisheries Report（2006）：Sea Cucumbers（休闲采集说明、分布与生物学）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=34418&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW Ask Marine FAQ：Can I sell my sport caught fish?（FGC §7121）
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/general-commercial-and-recreational-recreational-sale-of-sport-caught-fish
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/19669029/medium.jpg
+  credit: (c) Comunidad y Biodiversidad A. C., some rights reserved (CC BY-NC), uploaded by Comunidad y Biodiversidad A. C.
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/19669029

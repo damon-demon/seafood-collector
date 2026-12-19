@@ -1,0 +1,84 @@
+state: ca
+region: norcal
+zone: northern
+name_zh: Trinidad 港与 Trinidad 码头
+name_en: Trinidad Harbor & Pier
+kind: harbor
+activities: [ boat, shore, tidepool ]
+coords: { lat: 41.0556, lng: -124.1472 }
+summary: Humboldt 县北部的小渔港，Trinidad Head 挡住北风，出港很快就到礁石区，黑石斑、Lingcod 资源好；码头和周边礁石也能岸钓、赶海。
+species:
+  - id: black-rockfish
+    activities: [ boat, shore ]
+    note: 船钓主力；岸钓可在 Trinidad Head 周边礁石。船钓 1/1–3/31 关闭，岸钓不受季节限制。
+  - id: lingcod
+    activities: [ boat ]
+    note: 礁石区船钓，用大号软饵或活饵。
+  - id: cabezon
+    activities: [ boat, shore ]
+  - id: kelp-greenling
+    activities: [ boat, shore ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 北部管理区每人 4 条（与 sunset 合计），算在石斑总限额内。
+  - id: dungeness-crab
+    activities: [ boat, shore ]
+    note: 截至 2026-12-14，Trinidad 仍在 CDFW 软骨藻酸暂缓区内（Reading Rock MPA 南界 41°17.6′N 到 Cape Mendocino 40°10′N），暂时禁止捕捞和持有珍宝蟹，开放以 CDFW 公告为准（Cape Mendocino 以南一段已于 12-14 开放）。
+  - id: pacific-halibut
+    activities: [ boat ]
+    note: 夏季出租船跑深水（约 180–400 英尺）钓太平洋大比目鱼，联邦配额用完即关。
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 开放年份夏季拖钓；2026 季已结束，2027 季待 PFMC 决定。
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 港口两侧和 Trinidad State Beach 礁石退潮时可采；5/1–10/31 隔离期不能吃。
+best_time: 船钓石斑 4–12 月（1–3 月关闭）；夏秋风浪较小；赶海看冬季大潮负潮。
+access: Trinidad 码头不在 CDFW 免执照公共码头名单上，在码头上钓鱼/捕蟹也要带执照。港内只有 6 人小型出租船（见下方船家），要提前电话订位；小船下水和停车收费等情况本站未能从官方渠道核实，出发前请向 Trinidad 港查询。
+mpa:
+  status: nearby
+  note: Trinidad 港、码头及附近海滩不在保护区内。北边约 15 英里 Orick 外海有 Reading Rock SMR（全禁）和 Reading Rock SMCA（只准拖钓三文鱼、用网捞 surf smelt、捕珍宝蟹，不能钓石斑）；南边 Samoa 半岛外海有 Samoa SMCA（规则同样只允许三文鱼拖钓、surf smelt 和珍宝蟹）。船往北/往南跑远时注意。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Reading-Rock
+hazards:
+  - 外海涌浪大，小船出港前看浪高和风；礁石岸钓注意疯狗浪。
+tips:
+  - quillback rockfish 全年禁止保留，钓到立即放回（建议用减压器 descending device 放回深水）。
+  - copper rockfish 每人只能 1 条。
+operators:
+  - name: Wind Rose Charters
+    url: https://windrosecharters.com/
+    booking_url: https://windrosecharters.com/rates-reservations/
+    phone: "(707) 497-4354"
+    landing: Trinidad Harbor
+    boats: [ Wind Rose ]
+    trips:
+      - type: half-day
+        name: Half Day Trip
+        depart: "06:30 / 12:30"
+        targets: [ black-rockfish, lingcod, chinook-salmon ]
+        season: 5 月起
+        note: 石斑/三文鱼/蟹视当季法规而定；北部管理区石斑船钓 1/1–3/31 关闭；三文鱼 2026 季已结束，2027 季待 PFMC 决定；珍宝蟹目前暂缓。
+      - type: full-day
+        name: Full Day Trip
+        depart: "06:30"
+        targets: [ black-rockfish, lingcod, pacific-halibut, chinook-salmon ]
+        season: 5 月起
+        note: 可加钓太平洋大比目鱼；北部管理区石斑船钓 1/1–3/31 关闭；三文鱼 2026 季已结束，2027 季待 PFMC 决定。
+    note: 38 英尺船，最多 6 人；需付 50% 订金，以电话订位为主。
+sources:
+  - title: CDFW Reading Rock SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Reading-Rock
+  - title: CDFW Samoa SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Samoa
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Whale Safe Fisheries（珍宝蟹暂缓区）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+  - title: CDFW 新闻：Humboldt、Mendocino 部分海域休闲珍宝蟹开放（2026-12-14）
+    url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishery-opens-in-portions-of-humboldt-and-mendocino-counties
+  - title: Wind Rose Charters 2026 航次与订位
+    url: https://windrosecharters.com/rates-reservations/
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9419059", name: Trinidad Harbor, distance_km: 0.1 }

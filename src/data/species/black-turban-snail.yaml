@@ -1,0 +1,75 @@
+name_zh: 黑塔螺
+name_en: Black Turban Snail
+scientific: Tegula funebralis
+aliases: [ 黑螺, 黑钟螺, 黑蝾螺, black tegula, Chlorostoma funebralis ]
+category: snail
+edibility: 3
+edibility_note: 个头小、肉少，但炒螺、煮螺的味道不错，用牙签挑着吃；加州礁石潮间带到处都是，是最容易合法采到的螺。
+activities: [ tidepool ]
+summary: 加州礁石潮间带数量最多的黑色小螺，法规上属于 turban snail，全年开放、每日 35 个，赶海随手可得。
+identification: |
+  壳圆锥形、矮胖，常见 2–3 cm，最大约 4 cm；外表紫黑色，壳顶常被磨掉露出白色或珍珠色。壳口圆，里面有珍珠光泽，轴唇上有 1–2 个小齿。
+  成群爬在中、高潮带的岩石上和潮池里，退潮时常一堆堆挤在石缝和海藻下面。寿命可达二三十年，长得很慢。
+  注意：很多空壳被寄居蟹占用，拿起来看一眼里面是螺还是蟹。
+lookalikes:
+  - name: 褐塔螺（Brown Turban Snail）
+    scientific: Tegula brunnea
+    note: 壳橙褐色、更大一些，多在低潮带和海藻林；同属 turban snail，规定相同（合计 35 个）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/13682469/medium.jpeg
+      credit: (c) Asa Spade, some rights reserved (CC BY-NC), uploaded by Asa Spade
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/13682469
+  - name: 犬岩螺（Dogwinkle）
+    scientific: Nucella ostrina
+    note: 同样在礁石上，但壳偏纺锤形、有螺肋，壳口椭圆、前端有水管缺口，里面没有珍珠光泽；它不是 turban snail，不在潮间带可采名单内，不能拿。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/442481929/medium.jpeg
+      credit: (c) Sebastián Pardo, some rights reserved (CC BY-NC), uploaded by Sebastián Pardo
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/442481929
+habitat: 礁石海岸的中潮带到高潮带，岩石表面、石缝、潮池和海藻下面；开阔海岸和海湾口的礁石都有。分布从加拿大温哥华岛到墨西哥下加州。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 退潮时在礁石区、潮池边直接用手捡，挑个头大的。只能徒手采。
+  gear: 防滑潮靴或溯溪鞋、手套、网袋或桶（装点海水）。
+  best_time: 全年开放；任何退潮都能找到，不需要大负潮。冬季负潮多在傍晚，夏季在清晨。
+  tips: 永远面向大海，别在大浪天下礁石。只拿大的、分散着拿，不要一块石头上全扫光；寄居蟹放回原处。
+eating:
+  taste: 肉小但有嚼劲，带海藻香和淡淡的苦味（螺尾）。
+  prep: 海水养半天吐沙吐黏液，刷洗外壳；剪掉壳尖（方便吸食）或直接煮，滚水煮 5–8 分钟，用牙签挑出肉，去掉尾部内脏。
+  recipes: [ 辣炒黑螺, 紫苏炒螺, 五香煮螺, 酱油姜汁煮螺 ]
+safety:
+  level: low
+  notes:
+    - 吃藻类为生，没有特别的毒素记录；彻底煮熟再吃。
+    - 礁石潮间带注意疯狗浪、湿滑海藻和涨潮被困。
+regulations:
+  ca:
+    status: open
+    status_note: 法规以"turban snails"统称蝾螺/钟螺类（没有列学名），黑塔螺按 turban snail 管理：全年开放、无尺寸限制，可以在潮间带采集。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 个（手册汇总表 Snail, Turban：35 snails）；持有量不得超过一天的限额。未能核实：不同种类的 turban snail 是否分开计算，保守按所有蝾螺合计 35 个。
+    methods: 按 §29.10(a)，海洋软体动物只能用钓线（hook and line）或徒手（with the hands）采集。
+    other:
+      - Turban snails 在潮间带可采名单内；同一片礁石上的其他螺类（犬岩螺 dogwinkle、滨螺 periwinkle 等）不在名单内，不能带走。
+      - 州立海洋保护区（SMR）内禁止采集任何无脊椎动物；很多热门潮池在保护区内，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10，无脊椎动物汇总表 Snail, Turban）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.05 General（潮间带可采名单）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.10 Mollusks General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/326794442/medium.png
+  credit: (c) not-so-great-ape, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/326794442

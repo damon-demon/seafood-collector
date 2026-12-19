@@ -1,0 +1,57 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 拉霍亚（La Jolla Cove 与南侧海藻林）
+name_en: La Jolla Cove & La Jolla kelp beds
+kind: dive-site
+activities: [ dive ]
+coords: { lat: 32.8504, lng: -117.273 }
+summary: 圣地亚哥最有名的潜水/浮潜点，但 La Jolla Cove 和 La Jolla Shores 都在 Matlahuayl SMR 内，什么都不能抓；南边 Bird Rock 一带又是 South La Jolla SMR。只有两个保护区中间一段（Point La Jolla 以南到约 32°49.6′N）可以合法抓龙虾、叉鱼。
+species:
+  - id: spiny-lobster
+    activities: [ dive ]
+    note: 只能在 Matlahuayl SMR 以南、South La Jolla SMR（32°49.573′N）以北之间；夜潜徒手抓，须带报告卡，2026–27 季 10/2–3/17。
+  - id: kelp-bass
+    activities: [ dive ]
+    note: 同上范围内用鱼枪。
+  - id: california-sheephead
+    activities: [ dive ]
+  - id: yellowtail
+    activities: [ dive ]
+    note: 夏秋外侧海藻林边。
+  - id: white-seabass
+    activities: [ dive ]
+  - id: wavy-turban-snail
+    activities: [ dive ]
+    note: 只能在两个保护区之间的开放段；Yankee Point 以南可以用水肺，只能徒手。
+  - id: kelletts-whelk
+    activities: [ dive ]
+    note: 只能在开放段、且在低潮线外 1,000 英尺以外（外侧海藻林）——它不在潮间带可采名单内；7/1 至 3 月中旬开放（2026–27 季到 2027-03-17）。
+  - id: california-scorpionfish
+    activities: [ dive ]
+    note: 开放段鱼枪；鳍棘有毒，处理时戴手套。每日 5 条。
+  - id: ocean-whitefish
+    activities: [ dive ]
+    note: 开放段海藻林边鱼枪；不属于 groundfish，全年开放。
+best_time: 能见度和水温 7–10 月最好；龙虾季 10 月–次年 3 月。
+access: La Jolla Cove 有常设救生员站、厕所、淋浴，禁酒、禁狗；周边路边停车难找。Children's Pool 海滩每年 12/15–5/15 海豹育幼期封闭，不能从那里下水。
+mpa:
+  status: partial
+  note: 由北到南——San Diego–Scripps Coastal SMCA（32°51.964′–32°53′N，Scripps 一带）只允许竿钓沿岸小型远洋鱼（鳀鱼、沙丁鱼、太平洋鲭、竹筴鱼，不含鱿鱼）；Matlahuayl SMR（La Jolla Shores 到 La Jolla Cove）全禁，市政府也写明 Cove 内禁止钓鱼和拿走任何东西；Point La Jolla 以南到 32°49.573′N（Children's Pool、Windansea 一带）不在保护区，按一般法规；32°47.945′–32°49.573′N（Bird Rock 到 Pacific Beach Point）是 South La Jolla SMR（岸边到约 180 英尺深全禁），外侧 South La Jolla SMCA 只准竿钓远洋鱼。中间开放段的边界是按 CDFW 坐标推算的，下水前用 GPS 确认。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Diego-Scripps-Coastal-Matlahuayl
+hazards:
+  - 外侧礁石区浪大时水流强；海狮海豹多，不要靠近或触碰。
+tips:
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭；潜水者不受季节水深限制。
+  - Giant sea bass 和 garibaldi 禁捕。
+sources:
+  - title: CDFW San Diego–Scripps Coastal SMCA / Matlahuayl SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Diego-Scripps-Coastal-Matlahuayl
+  - title: CDFW South La Jolla SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/South-La-Jolla
+  - title: City of San Diego Lifeguards - La Jolla Cove
+    url: https://www.sandiego.gov/lifeguards/beaches/cove
+  - title: City of San Diego Lifeguards - Children's Pool
+    url: https://www.sandiego.gov/lifeguards/beaches/pool
+verified: 2026-12-11
+tide_station: { id: "9410230", name: La Jolla (Scripps Institution Wharf), distance_km: 2.4 }

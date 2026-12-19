@@ -1,0 +1,83 @@
+name_zh: 玉螺
+name_en: Lewis's Moon Snail
+scientific: Neverita lewisii
+aliases: [ 大玉螺, 香螺, 月螺, moon snail, Euspira lewisii, Polinices lewisii ]
+category: snail
+edibility: 3
+edibility_note: 巨大的腹足切片后脆韧鲜甜，做法和海螺片一样；但每天只能拿 5 个，而且 Golden Gate Bridge 以北不能采。
+activities: [ tidepool, dive ]
+summary: 海湾沙泥滩上拳头大的圆球形螺，伸出的肉足比壳还大，专吃蛤蜊；全年开放但每日限 5 个，金门大桥以北禁采。
+identification: |
+  壳圆球形、光滑，奶白到浅褐色，大的直径可达 12–14 cm；壳口大，脐孔部分被一块褐色的胼胝遮住。
+  活动时伸出巨大的肉足，把整个壳都包住，看起来像一大团肉；受惊时要先挤出大量水才能缩回壳里。
+  春夏在沙滩上产卵，留下一个个橡胶质感、像无底花盆或衣领的"沙领"（sand collar）——那是卵块，不要破坏。
+  沙滩上捡到的蛤壳如果有一个边缘呈斜面的圆孔，就是玉螺钻的。
+lookalikes:
+  - name: 雷氏玉螺（Recluz's Moon Snail）
+    scientific: Neverita reclusiana
+    note: 南加海湾较常见，个头较小、壳偏褐色、脐部胼胝更厚；同样按 moon snail 规定（每日 5 个）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/19726849/medium.jpeg
+      credit: (c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/19726849
+habitat: 海湾、潟湖和较平静海岸的沙滩、沙泥滩，从潮间带低位到潮下较深的沙底；常在沙里半埋着爬行，追踪蛤类。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 负潮时在海湾的沙泥滩上找沙面上隆起的"小土包"或爬行留下的沟痕，用手扒开沙子拿出来；潜水时在沙底直接捡。只能徒手采。
+  gear: 潮靴、手套、桶；不需要工具（法规也只允许徒手）。
+  best_time: 全年开放；秋冬到春季的负潮，夏季清晨的负潮也行。
+  tips: 每天只能拿 5 个，挑大的；沙领卵块和小玉螺留下。在 Golden Gate Bridge 以北（Marin、Sonoma 及更北的海岸和海湾）任何时候都不能采。
+eating:
+  taste: 腹足肉厚，口感介于鲍鱼和响螺之间，脆而有嚼劲。
+  prep: 冷水下锅煮 10 分钟左右取肉，去掉口盖、内脏和黑色外膜，用盐搓掉黏液，切薄片；也可生取肉后拍松煎。
+  recipes: [ 白灼玉螺片, 姜葱炒螺片, 凉拌螺片, 玉螺炖汤 ]
+safety:
+  level: low
+  notes:
+    - 没有特别的毒素记录，但它以蛤类为食，在 CDPH 对该县发布双壳贝类毒素警告时谨慎食用；彻底煮熟。
+    - 泥滩会陷脚、涨潮快，冬季夜间负潮带头灯、结伴。
+regulations:
+  ca:
+    status: restricted
+    status_note: Golden Gate Bridge 以北禁止采集玉螺（§29.71(b)），以南全年开放，每日 5 个。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 5 个（§29.71(a)）；持有量不得超过一天的限额
+    seasons:
+      - zones: [ northern, mendocino ]
+        open: []
+        note: Golden Gate Bridge 以北禁采。
+      - zones: [ san-francisco ]
+        area: Golden Gate Bridge 以北（Marin、Sonoma 海岸及 Tomales Bay、Bodega Harbor 等）
+        open: []
+        note: 法规边界是 Golden Gate Bridge，在旧金山管理区中间。按"选最接近的管理区"处理，本管理区整体标为关闭；实际上 Golden Gate Bridge 以南的旧金山、San Mateo 海岸全年开放。未能核实：金门大桥以东的旧金山湾内是否算"以北"，保守视为不能采，建议问 CDFW。
+      - zones: [ central, southern ]
+        area: Golden Gate Bridge 以南
+        open:
+          - { from: "01-01", to: "12-31" }
+    methods: 按 §29.10(a)，海洋软体动物只能用钓线（hook and line）或徒手（with the hands）采集。潜水采集时，Yankee Point（Monterey 县）以北不能用水肺（scuba），只能浮潜/自由潜。
+    other:
+      - Moon snails 在潮间带可采名单内（Golden Gate Bridge 以南）。
+      - 旧金山湾、圣巴勃罗湾及金门大桥以东的咸水支流，夜间只能从岸上采集无脊椎动物。
+      - 州立海洋保护区（SMR）内禁止采集任何无脊椎动物；Elkhorn Slough、Morro Bay 等海湾有保护区，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10、§29.71，无脊椎动物汇总表 Snail, Moon）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.71 Moon Snails（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.71
+      - title: 14 CCR §29.05 General（潮间带可采名单）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.10 Mollusks General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/254156033/medium.jpeg
+  credit: (c) Charlotte Seid, some rights reserved (CC BY-NC), uploaded by Charlotte Seid
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/254156033

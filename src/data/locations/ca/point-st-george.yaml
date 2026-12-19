@@ -1,0 +1,57 @@
+state: ca
+region: norcal
+zone: northern
+name_zh: Point St. George（新月城北边的礁石岬角）
+name_en: Point St. George Heritage Area, Crescent City
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 41.7828, lng: -124.2522 }
+summary: 新月城以北约 3 英里的开阔礁石岬角，人很少。退潮时在礁石上采青口、紫海胆，石缝里摸石蟹、用 poke pole 钓猴脸鳚；两侧沙滩冲浪钓红尾海鲫。岸边不在保护区内。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 外侧礁石最多；每日 10 磅（带壳）。5/1–10/31 是 CDPH 隔离期，不能吃。
+  - id: purple-sea-urchin
+    activities: [ tidepool ]
+    note: 潮间带徒手采按一般限额，每日 35 个。
+  - id: rock-crab
+    activities: [ tidepool, shore ]
+    note: 退潮翻石缝徒手抓，或从礁石上放 hoop net；最小 4 英寸。CDPH 建议不要吃北加石蟹的内脏。
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: 退潮礁石缝 poke poling。
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: 岬角两侧沙滩（北边 Kellogg/Pebble Beach 方向）冲浪钓，冬春最好。
+  - id: cabezon
+    activities: [ shore ]
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 从礁石上钓；岸钓不受石斑船钓季节和水深限制。
+  - id: kelp-greenling
+    activities: [ shore ]
+best_time: 青口和海胆看 11 月–次年 4 月的大潮负潮（冬季多在傍晚）；海鲫冬春涨潮前后。
+access: Del Norte 县的 Point St. George Heritage Area，从新月城沿 Washington Blvd 往西北开到尽头（旧海岸警卫队建筑和无线电塔旁），停车免费但车位不多，步道下到礁石和两侧海滩。采集和钓鱼需要执照。
+mpa:
+  status: nearby
+  note: 岸边礁石不在保护区内，按一般法规。岸外的 Point St. George Reef Offshore SMCA 只准拖钓三文鱼和用蟹笼捕珍宝蟹；南边新月城外的 Castle Rock 是特别禁区（平均低潮线外 300 英尺内禁止进入）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-St-George-Reef
+hazards:
+  - 完全迎着西北涌浪，疯狗浪常见；外侧礁石涨潮会被截断。
+  - 风大、雾多，冬季负潮常在天黑后，带头灯。
+tips:
+  - 北边 Pebble Beach Drive 一带礁石也能采青口，同样不在保护区内。
+  - Del Norte 县的休闲竹蛏渔业已于 2026-10-09 因软骨藻酸关闭，附近沙滩不要挖竹蛏。
+sources:
+  - title: CDFW Point St. George Reef Offshore SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-St-George-Reef
+  - title: CDFW Castle Rock Special Closure
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Castle-Rock
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+  - title: CDFW 健康警告与渔业关闭
+    url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+  - title: Visit Del Norte County - Point St. George Heritage Area
+    url: https://visitdelnortecounty.com/
+verified: 2026-12-14
+tide_station: { id: "9419750", name: CRESCENT CITY, distance_km: 7 }

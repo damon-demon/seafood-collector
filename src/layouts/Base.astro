@@ -1,0 +1,91 @@
+---
+import '../styles/global.css';
+import { href, getState } from '../lib/data';
+
+interface Props {
+  title: string;
+  active?: 'species' | 'tidepool' | 'shore' | 'boat' | 'dive' | 'map';
+  description?: string;
+  /** 浏览器端计算"今日开放"所需的数据 */
+  seasonData?: unknown;
+}
+const { title, active, description, seasonData } = Astro.props;
+const state = await getState();
+
+const tabs = [
+  { key: 'species', label: '物种', path: '' },
+  { key: 'tidepool', label: '赶海', path: 'tidepool/' },
+  { key: 'shore', label: '岸钓', path: 'shore/' },
+  { key: 'boat', label: '船钓', path: 'boat/' },
+  { key: 'dive', label: '潜水', path: 'dive/' },
+  { key: 'map', label: '地图', path: 'map/' },
+] as const;
+
+const json = seasonData ? JSON.stringify(seasonData).replace(/</g, '\\u003c') : null;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === '海获图鉴' ? title : `${title} · 海获图鉴`}</title>
+    <meta name="description" content={description ?? '美国沿海赶海、岸钓、船钓、潜水行程规划：能抓什么、在哪里、法规是什么。'} />
+    <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="brand" href={href()}>
+          <span class="brand-name">海获图鉴</span>
+          <span class="brand-sub">赶海 · 钓鱼 · 潜水 行程规划</span>
+        </a>
+        <span class="state-pill" title="目前只有加州数据">{state.name_zh} {state.name_en}</span>
+      </div>
+      <nav class="wrap tabs" aria-label="主导航">
+        {
+          tabs.map((t) => (
+            <a href={href(t.path)} class:list={['tab', { 'is-active': active === t.key }]} aria-current={active === t.key ? 'page' : undefined}>
+              {t.label}
+            </a>
+          ))
+        }
+      </nav>
+    </header>
+
+    <aside class="notice">
+      <div class="wrap">
+        <strong>法规仅供参考，出发前以官方为准。</strong>
+        临时关闭（赤潮、开季推迟）不会自动更新：
+        {
+          state.alerts.map((a, i) => (
+            <>
+              {i > 0 && ' · '}
+              <a href={a.url} target="_blank" rel="noopener">{a.title}</a>
+            </>
+          ))
+        }
+      </div>
+    </aside>
+
+    <main id="main" class="wrap">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>
+          数据整理自 {state.agency.name}、CDPH、NOAA 等公开资料，每条法规附来源和核实日期；州级资料最后核实 {state.verified}。
+          内容可能有误或已过期，请以 <a href={state.agency.url} target="_blank" rel="noopener">{state.agency.name}</a> 为准。
+        </p>
+        <p>物种图片来自 iNaturalist 用户，按各自 Creative Commons 许可使用，作者见各物种页。</p>
+      </div>
+    </footer>
+
+    {json && <script type="application/json" id="season-data" set:html={json} />}
+    <script>
+      import '../scripts/status';
+    </script>
+  </body>
+</html>

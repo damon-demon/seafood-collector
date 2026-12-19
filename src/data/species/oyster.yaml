@@ -1,0 +1,81 @@
+name_zh: 牡蛎
+name_en: Oysters (Olympia & Pacific)
+scientific: Ostrea lurida, Magallana gigas
+aliases: [ 生蚝, 蚝, 海蛎子, 原生牡蛎, 奥林匹亚牡蛎, 太平洋牡蛎, 日本真牡蛎, Olympia oyster, native oyster, Pacific oyster, Crassostrea gigas ]
+category: clam
+edibility: 4
+edibility_note: 味道没得说，但野外能合法采到的主要是个头只有硬币到瓶盖大的原生牡蛎；大个的太平洋牡蛎在加州基本是养殖的，野生的不多。
+activities: [ tidepool ]
+summary: 加州海湾里有原生的小个 Olympia 牡蛎和引进的太平洋牡蛎；法规上休闲采牡蛎是允许的（每日 35 个），但潮间带只列了"原生牡蛎"，而且只能徒手采。
+identification: |
+  原生牡蛎（Olympia oyster，Ostrea lurida）：加州唯一的本地牡蛎，个头小，常见 3–6 cm；壳薄、轮廓圆到卵圆、不规则，外面灰褐到紫灰色，壳内常带橄榄绿或紫色光泽。成片或零散地粘在海湾的石头、贝壳、码头桩上。CDFW 早年资料用的学名是 Ostrea conchaphila。
+  太平洋牡蛎（Pacific oyster，Magallana gigas，旧名 Crassostrea gigas）：原产日本，20 世纪 30 年代起引进加州养殖（Humboldt Bay、Tomales Bay、Morro Bay 等），个头大（10–20 cm 以上），壳厚、长条形，边缘有锋利的波浪状褶边。
+lookalikes:
+  - name: 岩扇贝（Rock Scallop）
+    species: rock-scallop
+    note: 同样把壳粘在石头上，但多在外海礁石潮下，壳面粗糙带放射肋、张口时能看到橙色外套膜和一排小眼点；限额 10 个，可用潜水刀采。
+  - name: 不等蛤（Pearly Jingle Shell）
+    scientific: Pododesmus macrochisma
+    note: 薄壳、近圆、半透明发绿，下壳有个孔用足丝穿过固定在石头上；不是牡蛎，没什么肉。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/164452508/medium.jpeg
+      credit: (c) Lena Dietz Chiasson, some rights reserved (CC BY-NC), uploaded by Lena Dietz Chiasson
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/164452508
+habitat: 只在海湾、潟湖、河口等平静的半咸水到海水里，潮间带中低位到浅水潮下；原生牡蛎喜欢粘在石块、旧贝壳和人工构筑物上。开阔外海礁石基本没有。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 退潮时在海湾的石堆、贝壳滩、码头桩附近找，徒手把松动的、或长在小石块/旧壳上的牡蛎拿起来；牢牢粘死在大石头上的，法规没有明文允许用刀撬（见法规）。只拿个头大的，小的留着繁殖。
+  gear: 厚手套（壳边像刀片）、防割潮靴、网袋或桶。
+  best_time: 秋冬到春季的负潮；采前先查 CDPH 贝类警告。
+  tips: 很多海湾有原生牡蛎恢复项目（贝壳袋、人工礁），别动这些设施和上面的牡蛎；商业养殖区的牡蛎是养殖户的财产，不能采。想吃大生蚝，去 Tomales Bay、Morro Bay 等地的养殖场直接买，更安全。
+eating:
+  taste: 原生牡蛎个小但味道浓，带明显的金属感和海水咸鲜；太平洋牡蛎肥厚、奶油感强。
+  prep: 刷洗外壳，用蚝刀从铰合部撬开，切断闭壳肌；野生的建议一律加热吃（烤、蒸至壳开再多煮几分钟）。
+  recipes: [ 蒜蓉烤生蚝, 潮汕蚝烙（牡蛎煎）, 炸蚝仔, 生蚝豆腐汤 ]
+safety:
+  level: caution
+  notes:
+    - 牡蛎是滤食性双壳贝类，赤潮期间可能富集麻痹性贝毒（PSP）和软骨藻酸，加热不能可靠破坏；CDPH 年度贻贝隔离期不包括牡蛎，但会按县发布"贻贝、蛤、扇贝、牡蛎"的警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。
+    - 截至 2026-12-14，CDPH 对北海峡群岛（Northern Channel Islands）休闲采集的贻贝、蛤、扇贝、牡蛎的软骨藻酸警告仍未解除；Monterey 县的双壳贝类警告已于 2026-10-12 解除。
+    - 野生牡蛎多在靠近城市的海湾，生吃有诺如病毒、弧菌等风险，雨后和排污口、码头、船坞附近尤其不要采来生吃。
+    - 壳边锋利，割伤后在海水里容易感染，务必戴厚手套。
+regulations:
+  ca:
+    status: restricted
+    status_note: 加州允许休闲采集野生牡蛎：全年开放、无尺寸限制、每日 35 个（手册汇总表 Oysters, All）。限制在于：§29.05(b)(1) 潮间带可采名单只写了"native oysters"（原生牡蛎），按条文字面，非原生的太平洋牡蛎不能在潮间带（高潮线至低潮线外 1,000 英尺）采；另外软体动物只能徒手或用钓钩采。未能核实：手册汇总表的脚注写"除表中所列物种外"潮间带不可采、表中列的是"Oysters, All"，与条文的"native oysters"不一致，以条文为准；如要采太平洋牡蛎，先问 CDFW（askmarine@wildlife.ca.gov）。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 个（手册汇总表 Oysters, All：35 oysters）；持有量不得超过一天的限额。未能核实：两种牡蛎是否分开各算 35 个，保守按合计 35 个。
+    methods: 按 §29.10(a)，海洋软体动物（含牡蛎）除另有规定外只能用钓线（hook and line）或徒手（with the hands）采集；法规没有明文允许用蚝刀、锤子、撬棍把牡蛎从石头上撬下来（未能核实：用工具撬是否合法，建议先问 CDFW）。潜水采集时，Yankee Point（Monterey 县）以北不能用水肺（scuba），只能浮潜/自由潜。
+    other:
+      - 潮间带可采名单只有原生牡蛎（native oysters）；名单以外的无脊椎动物在潮间带不能带走。
+      - 不能采商业养殖区（水底租赁地）里的牡蛎；也别动原生牡蛎恢复项目的贝壳袋和人工礁。
+      - 旧金山湾、圣巴勃罗湾及金门大桥以东的咸水支流，夜间只能从岸上采集无脊椎动物。
+      - 州立海洋保护区（SMR）内禁止采集；SMCA 按各自规定，Elkhorn Slough、Morro Bay、Upper Newport Bay 等海湾都有保护区，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10，无脊椎动物汇总表 Oysters, All）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.05 General（潮间带可采名单：native oysters）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.10 Mollusks General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW Status of the Fisheries Report 2008：Culture of Oysters（原生牡蛎与太平洋牡蛎引进历史）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=34440&inline
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDPH 贝类警告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+      - title: CDPH 2026-10-28 通告：年度贻贝隔离期 10/31 结束，北海峡群岛双壳贝类警告保留
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
+      - title: CDPH 年度贻贝隔离期 FAQ（隔离期不含牡蛎、蛤）
+        url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Annual-Mussel-Quarantine.aspx
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/514899505/medium.jpg
+  credit: (c) Evan Hessels, some rights reserved (CC BY-NC), uploaded by Evan Hessels
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/514899505

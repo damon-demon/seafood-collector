@@ -1,0 +1,53 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Moss Landing 州立海滩与北防波堤（Jetty Road）
+name_en: Moss Landing State Beach & North Breakwater
+kind: beach
+activities: [ shore ]
+coords: { lat: 36.8105, lng: -121.7893 }
+summary: Monterey 湾正中、Moss Landing 港口北侧的长沙滩，冲浪钓斑纹海鲫、条纹鲈、比目鱼、星斑川鲽；港口北防波堤（Moss Landing Breakwater North）列入 CDFW 免执照名单。港口东侧的 Elkhorn Slough 是保护区，规矩不同。
+species:
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春主力，沙蟹或虫饵。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 夏秋；每日 2 条、最小 18 英寸。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏港口口门和沙滩；Point Sur 以北每日 2 条、最小 22 英寸。
+  - id: starry-flounder
+    activities: [ shore ]
+    note: 冬春。
+  - id: leopard-shark
+    activities: [ shore ]
+  - id: bat-ray
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+    note: 防波堤和港口口门。
+best_time: 海鲫 12 月–次年 4 月；比目鱼和鲈鱼 5–10 月；涨潮前后。
+access: 从 1 号公路转 Jetty Road，免费，州立公园写的开放时间是 8:00 到日落后半小时；超过 21 英尺的车辆不能进（掉头空间小）。2026-12-14 州立公园公告：Jetty Road 车辆通行因紧急加固工程封闭，预计到 12-17 左右，出发前查官网。北防波堤本身免执照，但相邻的岸边石堤和港内防波堤要执照；沙滩冲浪钓 16 岁以上要执照。沙滩和沙丘禁止带狗。
+mpa:
+  status: nearby
+  note: 海滩和北防波堤不在保护区内。港口东侧 1 号公路桥以东的 Elkhorn Slough SMCA 只允许钩钓鱼类，以及在 Moss Landing State Wildlife Area 附近的北岸挖蛤；再往里（西经 121°46.4′ 以东）是 Elkhorn Slough SMR，全禁。港口南侧的 Moro Cojo Slough 也是 SMR，全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Elkhorn-Slough
+hazards:
+  - 离岸流强，州立公园提醒下水危险；港口口门水流急。
+  - 沙滩上有雪鸻（snowy plover）筑巢区，围起来的区域不能进。
+tips:
+  - Pigeon Point 以南岸钓禁止钢丝前导，钩子最宽内径不超过 1.5 英寸。
+  - 大车可以停南边约 2 英里的 Salinas River State Beach。
+sources:
+  - title: California State Parks - Moss Landing SB
+    url: https://www.parks.ca.gov/?page_id=574
+  - title: CDFW Elkhorn Slough SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Elkhorn-Slough
+  - title: CDFW Moro Cojo Slough SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Moro-Cojo-Slough
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+verified: 2026-12-14
+tide_station: { id: "9413626", name: Elkhorn Yacht Club, distance_km: 0.4 }

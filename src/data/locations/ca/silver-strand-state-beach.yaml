@@ -1,0 +1,44 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Silver Strand 州立海滩（Coronado）
+name_en: Silver Strand State Beach, Coronado
+kind: beach
+activities: [ shore ]
+coords: { lat: 32.6335, lng: -117.1417 }
+summary: Coronado 与 Imperial Beach 之间的长沙洲，海侧冲浪钓 corbina、斑纹海鲫、黄鳍石首鱼，夏季有 grunion 跑滩。注意：这一带常因 Tijuana 河污水被县卫生部门关闭水体接触，出发前一定查水质。
+species:
+  - id: california-corbina
+    activities: [ shore ]
+    note: 夏季浅水浪区，沙蟹饵。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春主力。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏；Point Sur 以南每日 5 条、最小 22 英寸。
+  - id: california-grunion
+    activities: [ shore ]
+    note: 只能徒手抓，4–6 月禁捕只能观看，每日 30 条，16 岁以上要执照。
+best_time: corbina 6–9 月；海鲫 12 月–次年 4 月；grunion 3 月、7–8 月的夜间高潮后。
+access: 地址 5000 Highway 75，入口 7:00 开门，冬季（11/1–2/28）19:00 锁门，春秋 20:00、夏季 21:00。day use 每车 $12–$20（按需求浮动）。四个大停车场可停约 1,000 辆车；狗只能在停车场和湾侧铺装步道上。州立公园写明海侧可以钓 perch、corbina、grunion 和 yellow-fin croaker。16 岁以上需要执照（Point Arguello 以南年度执照另需 Ocean Enhancement Validation）。
+mpa:
+  status: nearby
+  note: 海滩不在保护区内。南边 Imperial Beach 以南、北纬 32°34.0′ 以南到美墨边界是 Tijuana River Mouth SMCA，只允许徒手抄网捕沿岸小型远洋鱼（不含鱿鱼）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Tijuana-River-Mouth
+hazards:
+  - 污水污染：州立公园说明海岸和湾侧会因公共卫生威胁间歇性关闭水体接触；查 San Diego County 水质网站 sdbeachinfo.com，关闭期间不要涉水，也不建议吃这里的鱼贝。
+  - 离岸流强，浅水有魟鱼。
+tips:
+  - 冲浪钓不要涉水太深；关闭水体接触期间就算只是站在浪区抛竿也会接触海水。
+sources:
+  - title: California State Parks - Silver Strand SB
+    url: https://www.parks.ca.gov/?page_id=654
+  - title: San Diego County Beach & Bay Water Quality
+    url: https://www.sdbeachinfo.com/
+  - title: CDFW Tijuana River Mouth SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Tijuana-River-Mouth
+  - title: CDFW California Grunion
+    url: https://wildlife.ca.gov/Fishing/Ocean/Grunion
+verified: 2026-12-14
+tide_station: { id: "9410120", name: Imperial Beach, distance_km: 6.2 }

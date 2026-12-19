@@ -1,0 +1,172 @@
+state: ca
+region: norcal
+zone: northern
+name_zh: 洪堡湾（King Salmon 泥滩、南北防波堤、Eureka）
+name_en: Humboldt Bay (King Salmon flats, North & South Jetty, Eureka)
+kind: mudflat
+activities: [ tidepool, shore, boat ]
+coords: { lat: 40.7392, lng: -124.218 }
+summary: 加州北部最大的海湾，退潮泥滩挖马蛤、奶油蛤（Washington clam）、小圆蛤，限额比别处宽；南北防波堤可岸钓石斑，Eureka 的 Woodley Island 有小型出租船出海钓石斑、大比目鱼、三文鱼和金枪鱼。
+species:
+  - id: gaper-clam
+    activities: [ tidepool ]
+    note: 湾内限额特别：与 Washington 蛤合计每日 50 个，其中马蛤最多 25 个；挖到的必须留下直到满额，不能挑大扔小。King Salmon、Fields Landing 一带泥滩常见。
+  - id: butter-clam
+    activities: [ tidepool ]
+    note: 法规里叫 Washington clam，与马蛤合计湾内 50 个。
+  - id: pacific-littleneck-clam
+    activities: [ tidepool ]
+    note: 与其他小圆蛤类合计每日 50 个，最小 1.5 英寸。
+  - id: dungeness-crab
+    activities: [ shore, boat ]
+    note: 截至 2026-12-14，洪堡湾仍在 CDFW 软骨藻酸暂缓区内（Reading Rock MPA 南界 41°17.6′N 到 Cape Mendocino 40°10′N），暂时禁止捕捞和持有，开放以 CDFW 公告为准。
+  - id: rock-crab
+    activities: [ shore ]
+    note: CDPH 建议不要吃北加石蟹内脏。
+  - id: black-rockfish
+    activities: [ shore, boat ]
+    note: 南北防波堤岸钓（不受季节限制）；船钓 1/1–3/31 关闭。
+  - id: lingcod
+    activities: [ shore, boat ]
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: 防波堤两侧沙滩和湾口。
+  - id: pacific-halibut
+    activities: [ boat ]
+    note: Eureka 出租船夏季跑深水钓，联邦配额用完即关。
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 开放年份夏季外海拖钓；2026 季已结束，2027 季待 PFMC 决定。
+  - id: albacore
+    activities: [ boat ]
+    note: 7–10 月暖水靠近时跑远海。
+  - id: california-halibut
+    activities: [ boat ]
+    note: 湾内风浪小，出租船夏季在湾里钓加州比目鱼。
+  - id: fat-innkeeper-worm
+    activities: [ tidepool ]
+    note: 湾里有，但不如 Bodega Harbor 多；零星出现在 King Salmon、Fields Landing 往南的 South Bay 泥滩低潮位，大负潮时找成对洞口快挖，每日 35 条。冬季负潮多在傍晚后，夜间海滩上不能携带挖蛤工具。湾西南角 SMRMA 和 Humboldt Bay 国家野生动物保护区的土地（Hookton Slough 一带，只准在指定步道竿钓）不能挖。
+  - id: ghost-shrimp
+    activities: [ tidepool ]
+    note: King Salmon 一带泥滩洞口密集，退潮用吸泥枪抽，拿来钓防波堤和湾口的海鲫很好使；每日 50 只（与 blue mud shrimp 合计）。
+  - id: shore-crab
+    activities: [ tidepool ]
+    note: 泥滩边石块下多是小个的黄岸蟹（hairy shore crab），防波堤石缝里有条纹岸蟹；按其他螃蟹每日 35 只。湾里也有入侵的欧洲青蟹，按其他螃蟹算，不要活着带去别处放生。
+  - id: oyster
+    activities: [ tidepool ]
+    note: 原生 Olympia 牡蛎数量少，多长在低潮线以下的石块、桩柱等硬底上，大负潮时在 Eureka、Arcata 一带偶尔能见到。北湾（Arcata Bay）大片是太平洋牡蛎养殖租赁区，养殖的不能碰；潮间带只能采原生牡蛎、只能徒手，每日 35 个。
+best_time: 挖蛤看冬春大潮负潮（−1 ft 以下最好）；防波堤岸钓选风浪小的日子；Eureka 出租船 5–11 月（石斑/大比目鱼 5 月起，三文鱼夏季，金枪鱼 7–10 月）。
+access: Humboldt Bay Harbor District 管理 King Salmon 海滩和 Woodley Island Marina（Eureka），Fields Landing 有下水坡道。南北防波堤（Humboldt Bay North/South Jetty）列入 CDFW 免执照名单，但与陆地相连的岩石堤段要执照；Eureka 的 Del Norte Street Pier、Adorni Center Pier 也免执照。
+mpa:
+  status: partial
+  note: 湾内西南角靠 Table Bluff 的 South Humboldt Bay SMRMA（约 40°42′–40°43′N、124°15′–124°16.1′W）只允许猎水禽，禁止钓鱼、挖蛤和采集任何海洋生物；King Salmon、Fields Landing 等主要挖蛤泥滩不在此范围。湾口北侧外海 Samoa SMCA 只准拖钓三文鱼、surf smelt、珍宝蟹，不能钓石斑。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/South-Humboldt-Bay
+hazards:
+  - 防波堤常有大浪越堤，已有多起被浪卷走的事故，浪大时绝对不要上堤。
+  - 湾口（Humboldt Bar）对小船非常危险，出海前查 bar 状况和天气。
+  - 泥滩很软，涨潮来得快，留足回程时间。
+tips:
+  - 每人必须用自己的容器装蛤，不能和同伴混装；带硬质量尺。
+  - 挖蛤时间只限日出前半小时到日落后半小时，夜间海滩上不能带挖蛤工具。
+  - 采前查 CDPH 贝毒警告。
+operators:
+  - name: Humboldt Charter Company
+    url: https://www.humboldtchartercompany.com/
+    booking_url: https://humboldt.fishingreservations.net/sales/
+    phone: "(707) 498-2826"
+    landing: Woodley Island Marina D 码头，601 Startare Dr, Eureka
+    boats: [ Steller Sunrise ]
+    trips:
+      - type: full-day
+        name: Rockfish
+        duration: 约 8 小时或钓满
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, lingcod, cabezon ]
+        season: 5 月–11 月
+        note: 常跑 Cape Mendocino 礁区；北部管理区石斑船钓 1/1–3/31 关闭。
+      - type: full-day
+        name: Halibut
+        duration: 约 8 小时或钓满
+        targets: [ pacific-halibut ]
+        season: 5 月–10 月
+        note: 联邦配额用完即关；也可选石斑+大比目鱼 Combo。
+      - type: full-day
+        name: Salmon
+        duration: 约 8 小时或钓满
+        targets: [ chinook-salmon ]
+        season: 开放年份 6 月–9 月
+        note: 2026 季已结束，2027 季待 PFMC 决定。
+      - type: full-day
+        name: Tuna
+        duration: 约 10–12 小时
+        targets: [ albacore ]
+        season: 7 月–10 月
+      - type: specialty
+        name: Crab
+        targets: [ dungeness-crab ]
+        season: 11 月–12 月
+        note: 2026-12-14 时 Humboldt 外海珍宝蟹仍暂缓，开放后才出船。
+    note: 43 英尺船，最多 12 人；出发和报到时间由船家提前通知，至少提前 15 分钟到船边。
+  - name: Reel Steel Sportfishing
+    url: https://reelsteelsportfishing.com/
+    phone: "(707) 499-4925"
+    landing: Woodley Island Marina D 码头（Café Marina 前），Eureka
+    boats: [ New Reel Steel ]
+    trips:
+      - type: full-day
+        name: Rockfish
+        duration: 约 8 小时或钓满
+        targets: [ black-rockfish, blue-rockfish, lingcod ]
+        season: 5 月–10 月
+        note: 常去 Lost Coast 的 Cape Mendocino 一带；北部管理区石斑船钓 1/1–3/31 关闭。
+      - type: full-day
+        name: Halibut
+        duration: 约 8 小时或钓满
+        targets: [ pacific-halibut, california-halibut ]
+        season: 5 月–10 月
+        note: 怕晕船可选湾内钓加州比目鱼、鲨鱼和鳐鱼。
+      - type: full-day
+        name: Salmon
+        duration: 约 8 小时或钓满
+        targets: [ chinook-salmon ]
+        season: 开放年份 5 月–9 月
+        note: 2026 季已结束，2027 季待 PFMC 决定。
+      - type: full-day
+        name: Tuna
+        duration: 约 10 小时
+        targets: [ albacore ]
+        season: 7 月–10 月
+      - type: specialty
+        name: Crab
+        targets: [ dungeness-crab ]
+        season: 11 月
+        note: 2026-12-14 时 Humboldt 外海珍宝蟹仍暂缓。
+    note: 36 英尺 6 人小船，竿、钓组和饵已包含；电话或网站表单订位。
+sources:
+  - title: CDFW South Humboldt Bay SMRMA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/South-Humboldt-Bay
+  - title: CDFW Samoa SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Samoa
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（蛤类 §29.20–29.35）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Humboldt Bay Harbor District 休闲设施
+    url: https://humboldtbay.org/recreation-overview
+  - title: CDFW 健康警告与渔业关闭
+    url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+  - title: CDFW 新闻：Humboldt、Mendocino 部分海域休闲珍宝蟹开放（2026-12-14）
+    url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishery-opens-in-portions-of-humboldt-and-mendocino-counties
+  - title: Humboldt Charter Company 航次与季节
+    url: https://www.humboldtchartercompany.com/fishing-seasons
+  - title: Humboldt Charter Company 航次时长（Fishing）
+    url: https://www.humboldtchartercompany.com/fishing
+  - title: Reel Steel Sportfishing（Eureka）
+    url: https://reelsteelsportfishing.com/
+  - title: Reel Steel Sportfishing 航次时长（Prices）
+    url: https://reelsteelsportfishing.com/prices
+  - title: 50 CFR §32.24 California（Humboldt Bay NWR 只准在 Hookton Slough 指定步道竿钓）（Cornell LII）
+    url: https://www.law.cornell.edu/cfr/text/50/32.24
+  - title: CDFW Status of the Fisheries Report 2008：Culture of Oysters（原生牡蛎分布、Humboldt Bay 养殖）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=34440&inline
+verified: 2026-12-14
+tide_station: { id: "9418723", name: Fields Landing, distance_km: 1.8 }

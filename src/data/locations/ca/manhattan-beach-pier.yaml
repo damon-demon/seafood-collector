@@ -1,0 +1,48 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 曼哈顿海滩码头（Manhattan Beach Pier）
+name_en: Manhattan Beach Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 33.8842, lng: -118.4115 }
+summary: 洛杉矶南湾的地标码头，末端圆顶屋有小水族馆，免执照。码头和两侧沙滩钓鲭鱼、银汉鱼、海鲫、corbina、比目鱼，夏夜偶有豹纹鲨。2026 年 11 月因大浪和地震两次临时封闭，11-29 已重开。
+species:
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: 不限量。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春，码头两侧浪区。
+  - id: california-corbina
+    activities: [ shore ]
+    note: 夏季浅水浪区，沙蟹饵；无尺寸限制，适用一般限额每日 10 条。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏；Point Sur 以南每日 5 条、最小 22 英寸。
+  - id: leopard-shark
+    activities: [ shore ]
+best_time: 鲭鱼、银汉鱼夏秋；corbina 6–9 月；海鲫冬春；清晨人少时最好。
+access: 在 Manhattan Beach Blvd 尽头，列入 CDFW 免执照名单（码头免执照，沙滩冲浪钓要执照，Point Arguello 以南年度执照还需 Ocean Enhancement Validation）。周边是收费停车场和咪表，夏季周末很难停。2026 年 11 月市政府曾因大浪、11-28 地震后封闭码头，11-29 宣布重开；风浪大时仍可能临时封闭。
+mpa:
+  status: none
+  note: 不在海洋保护区内。洛杉矶县大陆沿岸的保护区只有西边 Point Dume 一带和南边 Palos Verdes 半岛的 Point Vicente/Abalone Cove。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+hazards:
+  - 码头两侧冲浪的人多，抛竿注意安全；浅水有魟鱼，涉水拖着脚走。
+tips:
+  - 公共码头每人最多同时用 2 根竿；Pigeon Point 以南禁止钢丝前导、钩子最宽内径不超过 1.5 英寸。
+  - FCEC（Fish Contamination Education Collaborative）对 Santa Monica 湾各码头的鱼有食用建议，白姑鱼（white croaker）等底层鱼尤其要少吃，详见 pvsfish.org。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: City of Manhattan Beach - Emergency Alerts（2026-11-29 码头重开）
+    url: https://www.manhattanbeach.gov/community/emergency-alerts
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+verified: 2026-12-14
+tide_station: { id: "9410777", name: "El Segundo, Santa Monica Bay", distance_km: 3.3 }

@@ -1,0 +1,52 @@
+state: ca
+region: norcal
+zone: san-francisco
+name_zh: Point Arena 码头（Arena Cove）
+name_en: Point Arena Pier, Arena Cove
+kind: pier
+activities: [ shore ]
+coords: { lat: 38.9146, lng: -123.7107 }
+summary: Mendocino 县南端 Arena Cove 里的混凝土码头，列入 CDFW 免执照公共码头名单。码头下面是礁石底，钓黑石斑、蓝石斑、六线鱼、海鲫，用 hoop net 捞石蟹。注意这里已在 Point Arena 以南，属于旧金山管理区。
+species:
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 码头钓属于岸钓，不受石斑船钓季节和水深限制；quillback 等四种石斑任何时候禁止持有。
+  - id: blue-rockfish
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: cabezon
+    activities: [ shore ]
+  - id: lingcod
+    activities: [ shore ]
+    note: 冬季偶尔有。
+  - id: striped-seaperch
+    activities: [ shore ]
+    note: 码头桩边用虫饵、虾。
+  - id: pile-perch
+    activities: [ shore ]
+  - id: rock-crab
+    activities: [ shore ]
+    note: Hoop net 或蟹套，公共码头每人最多 2 个网；最小 4 英寸。
+best_time: 夏末到秋季涌浪小时最好钓；冬季风暴期码头常因大浪封闭。
+access: 码头和 Arena Cove 停车场在 Point Arena 镇西边 Port Rd 尽头，属于市政码头，商业和休闲渔民共用，旁边有餐馆。免执照（尺寸、限额照样适用）。截至 2026-12-14 市政府网站没有关闭公告，大浪天气常临时封闭，出发前可打市政府 707-882-2122。
+mpa:
+  status: nearby
+  note: 码头不在保护区内。往北约 1 英里起依次是 Sea Lion Cove SMCA（北纬 38°55.79′–38°56.40′，只准休闲和商业捕鱼类，不能采无脊椎动物）、灯塔周围的 Point Arena SMR（全禁）和外侧 Point Arena SMCA（只准拖钓三文鱼）；南边 Schooner Gulch 一带还有 Saunders Reef SMCA。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Arena-Sea-Lion-Cove
+hazards:
+  - 冬季大浪会越过码头，2026–27 是强厄尔尼诺冬季，风浪大时不要上码头。
+tips:
+  - 码头每人最多同时用 2 根竿或 2 个捕蟹网。
+  - 从码头上中的鱼拿到沙滩/礁石上去拉就需要执照。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Point Arena SMR / Point Arena SMCA / Sea Lion Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Arena-Sea-Lion-Cove
+  - title: City of Point Arena（Arena Cove 市政码头）
+    url: https://www.pointarena.ca.gov/
+  - title: CDFW Groundfish 季节与规定汇总
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9416841", name: ARENA COVE, distance_km: 0 }

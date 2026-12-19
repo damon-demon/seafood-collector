@@ -1,0 +1,69 @@
+name_zh: 星斑川鲽
+name_en: Starry Flounder
+scientific: Platichthys stellatus
+aliases: [ 星鲽, Starry ]
+category: fish
+fish_group: flatfish
+edibility: 3
+edibility_note: 肉白、细嫩、偏软，新鲜时清蒸香煎都不错；河口里的个体偶尔带一点泥味。
+activities: [ shore, boat ]
+summary: 鳍上有黑橙相间条纹、身上摸着像砂纸的比目鱼，住在海湾、河口和港口的泥沙底，旧金山湾和北加海湾码头岸钓常见；不限量、全年开放。
+identification: |
+  有眼侧深褐、橄榄褐到近黑色，无眼侧白色；背鳍、臀鳍和尾鳍上有明显的黑色与橙黄/白色相间的条纹，这是最好认的特征。
+  有眼侧皮肤上散布星状粗糙小骨板，摸起来像砂纸（名字由来）。两只眼睛在左侧或右侧的都有。常见 30–50 cm，最大约 90 cm。
+lookalikes:
+  - name: 加州比目鱼（California Halibut）
+    species: california-halibut
+    note: 嘴大、满口尖牙，侧线在胸鳍上方有一段高拱，鳍上没有黑橙条纹，皮肤光滑；最小 22 英寸、有每日限额。星斑川鲽嘴小、鳍有条纹、皮粗糙，不限量。
+  - name: 钻石鲽（Diamond Turbot）
+    scientific: Pleuronichthys guttulatus
+    note: 体型呈菱形，嘴很小，无眼侧靠近嘴的地方是黄色，鳍上没有黑橙条纹；也常在海湾泥底钓到。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/3911410/medium.jpg
+      credit: (c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/3911410
+habitat: 海湾、河口、潟湖、港口和沙滩外的泥沙底，常进入半咸水甚至河流下游；多在 0–50 m 浅水，冬春季常进到浅滩和河口。北太平洋广布，加州以北加、湾区最多，Point Conception 以南很少。
+distribution:
+  ca: [ norcal, bayarea, central ]
+how_to:
+  methods: 码头、海湾岸边和港口岸钓为主，饵沉底慢慢等；小船在海湾和河口泥底慢漂也行。
+  gear: 中轻型竿、10–15 磅线，滑动铅（Carolina rig）配 #2–#4 小钩；饵用沙虫（pile worm）、ghost shrimp、草虾、蛤肉。
+  best_time: 全年可钓（不受 groundfish 季节限制）；冬春季鱼进浅滩和河口时最好，涨潮初期到平潮咬口较好。
+  tips: 嘴小，咬口轻，看到竿尖轻点先别急着扬竿，等竿尖被往下拉再提；泥底容易藏鱼，饵贴底不要动。
+eating:
+  taste: 白肉、细嫩、偏软，味道清淡。
+  prep: 刮掉粗糙骨板（或直接剥皮）、去头去内脏；整条清蒸或切块香煎。河口的鱼放血冲洗干净可减少泥味。
+  recipes: [ 清蒸比目鱼（葱姜豉油）, 香煎鱼块, 干煎豉油鱼, 炸鱼 ]
+safety:
+  level: low
+  notes:
+    - 不建议生吃（可能有寄生虫），要充分加热。
+    - 旧金山湾、三角洲等水域对部分鱼种有 OEHHA 食用量建议，常吃湾内鱼之前查 OEHHA 鱼类食用建议。
+regulations:
+  ca:
+    status: open
+    status_note: 全年、全水深开放，不限量（14 CCR §28.47、§27.60(b)，CDFW 2026 手册 2026-07-17 更新；截至 2026-12-14 无临时变更）。星斑川鲽属联邦 groundfish，但按 §27.20(b)(1)(B) 不受石斑类船钓季节和水深限制。2027 年：联邦 2027–28 规则（2026-11-30 公布）在联邦水域同样全年开放、无每日限额。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照。
+    min_size: 无最小尺寸
+    bag_limit: 不限量
+    methods: 钓竿或手线钓。旧金山湾内每人 1 根线、最多 3 个钩，湾内日落后 1 小时到日出前 1 小时只能从岸上或码头钓；公共码头上每人最多 2 根竿。船上有石斑、灵鳕等 groundfish 时每人只能 1 根线、最多 2 个钩。从船上捕捞必须随身带可立即使用的 descending device（星斑川鲽属联邦 groundfish）。
+    other:
+      - 船上切鱼片：鱼片大小不限，但每片要保留一块 1 英寸见方的鱼皮。
+      - 南加 8 个 Groundfish Exclusion Areas 内全年不得捕捞或持有；海洋保护区（MPA）内按各 MPA 规定。
+      - 进入三角洲等内陆水域钓鱼时，以 CDFW 内陆（Freshwater）钓鱼法规为准。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.47、27.60(b)、27.20(b)、27.65(b)(13)、28.65、1.91(a)(9)）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.47 Petrale Sole and Starry Flounder（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.47
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360(c)(3)(vi)；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24262.htm
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/453819611/medium.jpeg
+  credit: (c) André Giraldi, some rights reserved (CC BY-NC), uploaded by André Giraldi
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/453819611

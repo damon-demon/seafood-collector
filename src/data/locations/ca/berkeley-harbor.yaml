@@ -1,0 +1,125 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: 伯克利码头出海点（Berkeley Marina）
+name_en: Berkeley Marina Sportfishing Docks
+kind: harbor
+activities: [ boat ]
+coords: { lat: 37.864, lng: -122.3134 }
+summary: 东湾另一个 party boat 基地，University Ave 尽头的 Berkeley Marina 有 California Dawn、Happy Hooker 等大船，春夏湾内活饵钓比目鱼和条纹鲈，秋冬出金门跑 Farallon 群岛石斑 + 珍宝蟹组合。
+species:
+  - id: striped-bass
+    activities: [ boat ]
+    note: 湾内活饵漂钓主力，每日 2 条、最小 18 英寸。
+  - id: california-halibut
+    activities: [ boat ]
+    note: 3 月底到夏季湾内 Bay Potluck 船次；最小 22 英寸，Point Sur 以北每日 2 条。
+  - id: leopard-shark
+    activities: [ boat ]
+    note: 湾内钓比目鱼时常顺带上钩。
+  - id: black-rockfish
+    activities: [ boat ]
+    note: 出金门后沿岸或 Farallon 群岛钓；船钓 1/1–3/31 关闭。
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: dungeness-crab
+    activities: [ boat ]
+    waters: []
+    note: 只能在金门大桥以外的海里捕（crab combo 船次）；旧金山湾内全年禁捕。
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 开放年份有三文鱼船次；2026 季已于 10 月结束，2027 季待定。
+best_time: 湾内比目鱼、条纹鲈 3 月底–夏季；外海石斑/Lingcod 4–12 月；珍宝蟹组合 11 月第一个周六开季到年底。
+access: 船都停在 University Avenue 尽头的 Berkeley Marina。California Dawn 在 225 University Ave 的 K 码头，所有船次 4:45–5:15 报到；Happy Hooker 在 201 University Ave。16 岁以上必须有钓鱼执照，建议出发前在 CDFW 网上买好。Berkeley Marina 一带没有列入 CDFW 免执照名单的码头，岸钓要执照。
+mpa:
+  status: none
+  note: 码头附近没有海洋保护区。湾内较近的是北边约 3 公里的 Albany Mudflats SMP（只准从岸上竿钓）。出金门去 Farallon 群岛时，Southeast Farallon Island SMR 全禁，外侧 SMCA 只准拖钓三文鱼，岛周 300 英尺 Special Closure 大部分禁止进入，船长会避开。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+hazards:
+  - 湾内下午常起大风；出金门和去 Farallon 的航程长、浪大，晕船的提前吃药。
+tips:
+  - 旧金山湾内珍宝蟹全年禁捕；quillback rockfish 全年禁止保留。
+  - 湾内大型掠食鱼（条纹鲈、鲨鱼）汞含量偏高，孕妇和儿童少吃。
+operators:
+  - name: California Dawn Sportfishing
+    url: https://californiadawn.com/
+    booking_url: https://californiadawn.com/book-your-trip/
+    phone: "(510) 417-5557"
+    landing: 225 University Ave, Dock K, Berkeley
+    boats: [ California Dawn, California Dawn II, New California Dawn ]
+    trips:
+      - type: full-day
+        name: Bay Potluck
+        targets: [ california-halibut, striped-bass ]
+        season: 3 月底–夏季
+        note: 湾内钓比目鱼和条纹鲈，偶有白海鲈、鲨鱼；4:45–5:15 报到。
+      - type: full-day
+        name: Ocean Potluck
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, lingcod ]
+        season: 7 月底–10 月
+        note: 出金门钓石斑和 Lingcod；旧金山管理区石斑船钓 1/1–3/31 关闭。
+      - type: specialty
+        name: Crab Combo
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月第一个周六–12 月底
+        note: 外海钓石斑 + 收蟹网；2026–27 季休闲蟹笼至少禁用到 2027-01-01。
+      - type: half-day
+        name: Crab Only
+        targets: [ dungeness-crab ]
+        season: 蟹季内
+        note: 在原来的 California Dawn 号上，只捕蟹。
+      - type: full-day
+        name: Salmon
+        targets: [ chinook-salmon ]
+        season: 开放年份夏秋
+        note: 2026 季已于 10 月结束，2027 季待 PFMC/CDFW 春季决定。
+    note: 船上有厨师卖餐；包船 20–30 人。
+  - name: Happy Hooker Sportfishing
+    url: http://www.happyhookersportfishing.com/
+    booking_url: https://happyhooker.fishingreservations.net/sales/
+    phone: "(510) 993-4414"
+    landing: 201 University Ave, Berkeley Marina
+    boats: [ Happy Hooker, Pacific Dream ]
+    trips:
+      - type: specialty
+        name: Crab/Rockcod Combo
+        depart: "05:00"
+        duration: 约 11 小时
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 天气允许时去 Farallon 群岛钓石斑，否则沿岸；每人限额 10 只蟹 + 10 条石斑。
+      - type: full-day
+        name: Live Bait Halibut/Striped Bass
+        depart: "05:30"
+        duration: 约 10.5 小时
+        targets: [ california-halibut, striped-bass ]
+        season: 春夏
+      - type: full-day
+        name: Captain's Choice
+        depart: "05:30"
+        duration: 约 10.5 小时
+        targets: [ california-halibut, striped-bass, black-rockfish, lingcod ]
+        note: 哪里好钓去哪里，季节以时刻表为准。
+    note: Happy Hooker 号 56 英尺，开放拼船也可包船（最多 30 人）。
+sources:
+  - title: California Dawn Sportfishing 航次介绍（Services）
+    url: https://californiadawn.com/services/
+  - title: California Dawn 订票页
+    url: https://californiadawn.com/book-your-trip/
+  - title: Happy Hooker Sportfishing
+    url: http://www.happyhookersportfishing.com/
+  - title: Happy Hooker 时刻表（FishingReservations）
+    url: https://happyhooker.fishingreservations.net/sales/?mode=table
+  - title: CDFW 旧金山湾 MPA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+  - title: CDFW Southeast Farallon Island SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Southeast-Farallon-Island
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Whale Safe Fisheries（2026–27 休闲蟹笼禁用）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+verified: 2026-12-14
+tide_station: { id: "9414816", name: Berkeley, distance_km: 0.6 }

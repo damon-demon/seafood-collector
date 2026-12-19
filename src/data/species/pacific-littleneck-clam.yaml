@@ -1,0 +1,82 @@
+name_zh: 小颈蛤
+name_en: Pacific Littleneck Clam
+scientific: Leukoma staminea
+aliases: [ 太平洋小颈蛤, 花蛤, 本地花蛤, native littleneck, rock cockle, steamer clam ]
+category: clam
+edibility: 4
+edibility_note: 个头适中、肉嫩味鲜，做法跟国内花蛤一样，是最好吃的"蒸蛤"之一。
+activities: [ tidepool ]
+summary: 海湾和礁石间砂砾里的本地小花蛤，埋得浅、好挖，限额 50 个，适合全家一起赶海。
+identification: |
+  壳长一般 4–7 cm，圆润略呈椭圆，颜色灰白、米黄到褐色，常带深色斑纹或折线纹。
+  壳面同时有放射肋和同心纹，交织成细格子纹；壳内缘有细齿。埋在泥沙或砂砾下 5–25 cm（2–10 英寸）。
+  海湾里还常见外来的 Manila clam（日本花蛤，Ruditapes philippinarum），壳更长、偏椭圆，内侧常带紫色。
+lookalikes:
+  - name: 奶油蛤 / Washington 蛤
+    species: butter-clam
+    note: 个头大得多、壳面只有同心环纹没有放射肋；属于另一套限额（每日 10 个、挖到的都要留）。
+  - name: Manila clam（日本花蛤）
+    scientific: Ruditapes philippinarum
+    note: 外来种，常与小颈蛤混生；法规未单列，未能核实是否按 littleneck 计，本站建议按 littleneck 计入 50 个合计。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/628903360/medium.jpg
+      credit: (c) Roger Debenham, some rights reserved (CC BY-NC), uploaded by Roger Debenham
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/628903360
+  - name: 鸟蛤（Cockle，Clinocardium nuttallii）
+    scientific: Clinocardium nuttallii
+    note: 壳圆、放射肋粗而明显，铰合部尖；与小颈蛤合计 50 个，最小 1.5 英寸。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/253030401/medium.jpg
+      credit: (c) Jeff Ward, some rights reserved (CC BY-NC-SA), uploaded by Jeff Ward
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/253030401
+habitat: 有遮蔽的海湾、河口和礁石区之间的泥沙或砂砾滩，潮间带中低位；也出现在礁石脚下的粗砂砾里。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 负潮时在海湾砂砾滩用短耙或小叉翻开表层 5–20 cm 的沙石，捡出蛤，当场用量规量，不够 1.5 英寸的立即埋回。
+  gear: 短柄耙或挖蛤叉、1.5 英寸量规（必须随身带）、每人一个网袋或桶、手套、潮靴。
+  best_time: 秋冬到春季的大潮负潮；只能在日出前半小时至日落后半小时之间挖。
+  tips: 找有碎贝壳和小石子混在泥里的地方；翻过的地方把沙石填平，给小蛤留活路。
+eating:
+  taste: 肉嫩、汁水多、鲜甜，比 Manila clam 略有嚼劲。
+  prep: 海水（或 3% 盐水）静置吐沙 2–3 小时，中间换水；刷洗外壳，死的（不闭合）丢弃。
+  recipes: [ 辣炒花蛤, 蛤蜊蒸蛋, 冬瓜蛤蜊汤, 白酒蒜香蛤蜊意面 ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类在赤潮期间可能富集麻痹性贝毒（PSP）和软骨藻酸，加热不能可靠破坏；年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。截至 2026-12-11，北海峡群岛的蛤类食用警告仍有效。
+    - 海湾里的蛤大雨后可能受污水和细菌影响，最好过几天再去；煮到开口后再多煮几分钟。
+regulations:
+  ca:
+    status: open
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）
+    min_size: 1.5 英寸（约 3.8 cm），按壳的最大直径（greatest shell diameter）量
+    bag_limit: 每人每日 50 个，与 soft-shell clam（砂海螂）、chione、northern quahog、cockle（鸟蛤）合计；持有量不得超过一天的限额
+    methods: 只能用手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、clam gun/slurp gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置。只能在日出前半小时至日落后半小时挖；夜间（日落后半小时至日出前半小时）在加州任何海滩上都不能携带挖蛤工具。
+    other:
+      - 有尺寸限制的蛤挖出后要立即测量，不够尺寸或不想留的必须立即在原处埋回；采集时必须随身带能准确测量最小尺寸的量具。
+      - 蛤要保持完整、可测量的状态，直到准备马上吃为止。
+      - 每人必须用自己单独的容器装蛤，不得与他人的混装。
+      - 同一合计组里的 soft-shell clam 没有尺寸限制，但挖到的都必须留下，直到满额。
+      - 不能在州立海洋保护区（SMR）内采集；SMCA 按各自规定。
+    sources:
+      - title: 14 CCR §29.35 Littleneck Clams, Soft-Shell Clams, Chiones, Northern Quahogs, and Cockles（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.35
+      - title: 14 CCR §29.20 Clams General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05(c)、§29.20、§29.35，无脊椎动物汇总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW Ask Marine FAQ：Can I keep my whole group's clams in one cooler?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-clams-can-i-keep-my-whole-groups-clams-in-one-cooler
+      - title: CDPH 2026-10-28 通告（北海峡群岛贝类警告保留）
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/6532782/medium.jpg
+  credit: (c) C. Mallory, some rights reserved (CC BY-NC), uploaded by C. Mallory
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/6532782

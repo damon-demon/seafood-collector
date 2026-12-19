@@ -1,0 +1,35 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Cabrillo 国家纪念地潮池（Point Loma 南端）
+name_en: Cabrillo National Monument tidepools
+kind: rocky-intertidal
+activities: [ tidepool ]
+coords: { lat: 32.6738, lng: -117.2448 }
+summary: 南加最好的潮池观察点之一，但整片潮池在 Cabrillo SMR 内，国家公园也禁止采集——海星、章鱼、螺、贝壳、石头一律不能拿，只能看。收录在这里是提醒；想合法赶海去北边约 3 英里外的 Sunset Cliffs。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 保护区内绝对禁采。最近的合法礁石在北边保护区外的 Sunset Cliffs（北纬 32°40.6′ 以北）。
+    no_take: true
+  - id: octopus
+    activities: [ tidepool ]
+    note: 同上，只能在 Sunset Cliffs 一带依法徒手抓。
+    no_take: true
+best_time: 冬季下午的大潮负潮，只用来观察；负潮日周末停车场满时，通往潮池的路会临时封闭 30–45 分钟。
+access: 在 Point Loma 半岛南端，国家纪念地收门票（可用国家公园年票）。从园区入口后沿 Cabrillo Road 开到下方潮池停车场（Tidepools Parking Lot）。潮池附近没有手机信号。电话 (619) 523-4285。
+mpa:
+  status: inside
+  note: Cabrillo SMR（北纬 32°39.7′–32°40.6′，Point Loma 南端岸边到近岸海藻林）禁止伤害、采集、持有任何生物、地质或文化资源，包括空贝壳和石头。保护区以北的 Point Loma 西侧海岸和海藻林不在保护区内。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+hazards:
+  - 礁面湿滑、长满海藻；涨潮会截断外侧礁区。
+tips:
+  - 走在裸露的岩石上，不要踩海藻和生物；翻开的石头要原样放回。
+sources:
+  - title: CDFW Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+  - title: NPS Cabrillo National Monument - Basic Information
+    url: https://www.nps.gov/cabr/planyourvisit/basicinfo.htm
+verified: 2026-12-14
+tide_station: { id: TWC0405, name: Point Loma, distance_km: 1.3 }

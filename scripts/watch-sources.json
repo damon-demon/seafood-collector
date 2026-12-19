@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cdfw-inseason",
+    "name": "CDFW 年内临时法规变更（In-Season）",
+    "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
+    "start": "In-Season Ocean Fishing Regulation Changes",
+    "end": "About CDFW"
+  },
+  {
+    "id": "cdfw-health",
+    "name": "CDFW 健康警告与渔业关闭",
+    "url": "https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories",
+    "start": "Health Advisories and Closures for California",
+    "end": "About CDFW"
+  },
+  {
+    "id": "cdfw-whale-safe",
+    "name": "CDFW 鲸鱼安全渔业（蟹笼限制）",
+    "url": "https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries",
+    "start": "Whale Safe Fisheries",
+    "end": "About CDFW"
+  },
+  {
+    "id": "cdph-shellfish",
+    "name": "CDPH 贝类与海产警告",
+    "url": "https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx",
+    "start": "Please see below for recent news announcing seafood",
+    "end": "Page Last Updated"
+  }
+]

@@ -1,0 +1,57 @@
+state: ca
+region: central
+zone: central
+name_zh: Montaña de Oro 州立公园（Hazard Canyon Reef / Spooner's Cove）
+name_en: Montaña de Oro State Park (Hazard Canyon Reef, Spooner's Cove)
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 35.2889, lng: -120.8825 }
+summary: Los Osos 以南的页岩礁海岸，Hazard Canyon Reef 退潮露出大片礁台，采青口、帽贝、黑蝾螺，礁石边钓石斑、cabezon、六线鱼。公园海岸不在保护区内，但南边 Point Buchon SMR 全禁，往南走别越过北纬 35°15.25′。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 外侧礁石；5/1–10/31 CDPH 隔离期不能吃，每日 10 磅（带壳）。
+  - id: owl-limpet
+    activities: [ tidepool ]
+  - id: black-turban-snail
+    activities: [ tidepool ]
+    note: 礁台上很常见，属于潮间带可采的蝾螺类。
+  - id: rock-crab
+    activities: [ tidepool ]
+    note: 最小 4 英寸。
+  - id: octopus
+    activities: [ tidepool ]
+    note: 大潮退潮石缝偶有，只能徒手或钓钩。
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: 礁台石缝 poke poling。
+  - id: grass-rockfish
+    activities: [ shore ]
+    note: 浅礁石缝，傍晚和夜间；岸钓不受石斑船钓季节、水深限制。
+  - id: black-rockfish
+    activities: [ shore ]
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+best_time: 冬季傍晚到夜间、春季清晨的大潮负潮；钓鱼选涌浪小的日子。
+access: 州立公园 6:00–22:00 开放，从 Los Osos 沿 Pecho Valley Rd 进入（道路在 Coon Creek 停车场终止，不能穿行到南边）。Hazard Canyon Reef 停车点在公园入口后不远的 Pecho Valley Rd 西侧，有小路下到礁区。2026-12-14 公园公告：Corallina Cove 因风暴侵蚀无限期关闭；Spooner's Cove 因大浪临时关闭。电话 (805) 772-6101。采集和钓鱼需要执照。
+mpa:
+  status: nearby
+  note: 公园海岸（Hazard Canyon、Spooner's Cove、Corallina Cove 一带）不在保护区内，按一般法规。南边北纬 35°15.25′（Coon Creek 以南的 Point Buchon 一带）以南是 Point Buchon SMR，禁止伤害、采集、持有任何生物、地质或文化资源；外侧 Point Buchon SMCA 只准捕三文鱼和长鳍金枪鱼。北边 Morro Bay 湾内另有 Morro Bay SMR/SMRMA。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Buchon
+hazards:
+  - 页岩礁面锋利湿滑，外缘直接面对涌浪；疯狗浪常见，退潮后注意涨潮时间。
+  - 崖边土质松散，风暴后常有塌方，跟着开放的步道走。
+tips:
+  - 公园陆地部分的岩石、贝壳、植物受州立公园规定保护，不能带走。
+  - 再往南沿 Point Buchon Trail 走就进入 Point Buchon SMR，什么都不能采、不能钓。
+sources:
+  - title: CDFW Point Buchon SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Buchon
+  - title: California State Parks - Montaña de Oro SP
+    url: https://www.parks.ca.gov/?page_id=592
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+verified: 2026-12-14
+tide_station: { id: "9412110", name: PORT SAN LUIS, distance_km: 17.7 }

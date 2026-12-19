@@ -1,0 +1,91 @@
+name_zh: 可食海藻
+name_en: Edible Seaweeds (Nori, Sea Lettuce, Winged Kelp, etc.)
+scientific: Pyropia spp., Ulva spp., Alaria marginata 等
+aliases: [ 紫菜, 野生紫菜, 海苔, 海莴苣, 石莼, 翅藻, 野生裙带菜, 海带, nori, laver, sea lettuce, wakame, seaweed ]
+category: seaweed
+edibility: 4
+edibility_note: 野生紫菜晒干后香气远胜超市海苔；翅藻焯水后像裙带菜；海莴苣适合煮汤和做海苔酥。
+activities: [ tidepool, dive ]
+summary: 春天退潮时礁石上满是紫菜、海莴苣和翅藻，每天可采 10 磅湿重，是最轻松、最安全的赶海收获——但 sea palm（海棕榈）绝对不能碰。
+identification: |
+  紫菜（Pyropia/Porphyra，nori、laver）：薄如塑料纸的片状藻，紫褐、橄榄绿到近黑色，湿时滑亮、干时发脆，贴在潮间带中高位的岩石上，常一大片。
+  海莴苣（Ulva，sea lettuce）：鲜绿色、半透明的薄片，像生菜叶，潮间带到潮池里都有，港湾里也多。
+  翅藻（Alaria marginata，winged kelp，野生"裙带菜"）：褐色长带状叶片，中间有一条明显的中肋，基部有一簇小的生殖叶（孢子叶），长在浪大的潮间带低位。
+  其他常见可食：海带类（Saccharina、Laminaria）、公牛海带（bull kelp，Nereocystis，长柄顶端有一个大气囊）等。
+lookalikes:
+  - name: 海棕榈（Sea Palm，Postelsia palmaeformis）
+    scientific: Postelsia palmiformis
+    note: 像一棵 30–60 cm 高的迷你棕榈树：直立有弹性的茎，顶端一簇下垂的叶片，长在浪最大的岩石上。加州法律禁止采集或扰动，被冲上岸的也不能捡。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/11250501/medium.jpg
+      credit: (c) Jackson W.F. Chu, some rights reserved (CC BY-NC-SA)
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/11250501
+  - name: 冲浪草 / 大叶藻（Surfgrass Phyllospadix、Eelgrass Zostera）
+    scientific: Phyllospadix scouleri
+    note: 鲜绿色细长草带，是开花的海草而不是海藻；冲浪草在礁石潮间带，大叶藻在海湾泥滩。两者都禁止采集或扰动，别和海莴苣、翅藻搞混。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/126592018/medium.jpeg
+      credit: (c) LSchare (she/her), some rights reserved (CC BY-NC), uploaded by LSchare (she/her)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/126592018
+  - name: 酸藻（Acid Kelp，Desmarestia 属）
+    scientific: Desmarestia ligulata
+    note: 褐色、多分枝或带状，体内含硫酸，误采放在一起会让其他海藻变色腐烂，误食会引起胃部不适；捏碎有酸味、很快变绿发软的就是。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/753540/medium.jpg
+      credit: (c) Brenna Green, some rights reserved (CC BY-NC-SA), uploaded by Brenna Green
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/753540
+habitat: 礁石海岸潮间带到潮下浅水。紫菜在潮间带中高位的岩石上；海莴苣在潮间带和潮池、港湾；翅藻和海带类在浪大的潮间带低位到浅水；公牛海带在潮下海藻林。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 退潮时用剪刀或小刀在叶片上部剪取，留下基部和固着器（holdfast）让它继续生长；每丛只剪一部分，分散采。只采固着在岩石上、颜色鲜亮的，不捡腐烂的漂流藻。
+  gear: 剪刀或小刀、网袋（方便沥水）、防滑潮靴、手套、秤（限额按湿重算）。
+  best_time: 春季到初夏（约 3–6 月）海藻最嫩、最多，这时负潮多在清晨；紫菜早春到初夏最好，翅藻春夏最好。
+  tips: 采后在海水里涮掉沙子和小虾，回家用淡水再洗；紫菜摊在网上或晾衣架上晒干，干透密封保存可放一年。别顺手拿海藻上附着的藤壶、海星等无脊椎动物——很多在潮间带不能采。
+eating:
+  taste: 紫菜鲜香浓郁；海莴苣清淡带海味；翅藻脆嫩爽滑；海带类味鲜、富含胶质。
+  prep: 淡水反复冲洗去沙和小生物。紫菜晒干后小火烘烤至变绿变脆；翅藻沸水焯 10–30 秒变翠绿后过冷水；海莴苣可直接煮汤或烘干揉碎当调味料。
+  recipes: [ 野生紫菜蛋花汤, 凉拌翅藻（仿裙带菜沙拉）, 海莴苣海苔酥, 自制烤紫菜片, 海带排骨汤 ]
+safety:
+  level: caution
+  notes:
+    - 海藻会吸收水中的重金属和污染物：不要在港湾、污水排放口、雨水排放口附近和大雨后采，海莴苣在污染水域尤其会大量生长。
+    - 海带类含碘量很高，不宜大量、天天吃，甲状腺有问题的人注意。
+    - 酸藻（Desmarestia）含硫酸，误食引起胃部不适；不认识的海藻不要吃。
+    - 采紫菜的潮间带中高位岩石湿滑，翅藻长在浪大的低位礁石，始终面向大海，注意疯狗浪。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，按 10 磅湿重合计限额。海棕榈（sea palm）、冲浪草（surfgrass）、大叶藻（eelgrass）全面禁止采集或扰动，被冲上岸的也不能捡。
+    license: 目前采集海藻不需要钓鱼执照（CDFW Ask Marine FAQ）；仍须遵守限额和保护区规定
+    min_size: 无尺寸限制
+    bag_limit: 所有允许采集的海藻（marine aquatic plants）合计每日 10 磅湿重（wet weight）
+    methods: 法规对采集工具没有特别规定；禁止割取或扰动 sea palm（Postelsia）、eelgrass（Zostera）、surfgrass（Phyllospadix），不管是长在岩石上的还是被冲上岸的。
+    other:
+      - 州立海洋保护区（SMR）内禁止割取或采集任何海藻；州立海洋保育区（SMCA）和海洋公园（SMP）可能也禁止，按各自规定，出发前查 MPA 地图。
+      - 附着鲱鱼卵的海藻另有规定：每日 25 磅湿重鲱鱼卵（含海藻）（§28.60）。
+      - 海藻上附着的无脊椎动物（藤壶、海星等）多数不能在潮间带采集，不要一并带走。
+    sources:
+      - title: 14 CCR §30.00 Kelp General（10 磅湿重限额）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-30.00
+      - title: 14 CCR §30.10 Prohibited Species（sea palm、eelgrass、surfgrass）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-30.10
+      - title: CDFW 海藻和海洋植物法规（Kelp and Ocean Plant Regulations）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Marine-Plants
+      - title: CDFW 海藻休闲采集（Recreational Harvest of Kelp and Other Marine Algae）
+        url: https://wildlife.ca.gov/Conservation/Marine/Kelp/Recreational-Harvest
+      - title: CDFW Ask Marine FAQ：Do I need a fishing license to collect kelp or algae?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-kelp-and-algae-recreational-kelp-harvest
+      - title: CDFW Ask Marine FAQ：If a sea palm is washed up on the beach, is it legal to take?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-kelp-and-algae-sea-palm-harvest
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§28.60、§30.00、§30.10，海藻汇总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/49101370/medium.jpg
+  credit: no rights reserved, uploaded by Peter de Lange
+  license: CC0
+  source_url: https://www.inaturalist.org/photos/49101370

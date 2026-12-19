@@ -1,0 +1,50 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Greyhound Rock（Davenport 以北钓鱼点）
+name_en: Greyhound Rock Fishing Access, Santa Cruz County
+kind: beach
+activities: [ shore ]
+coords: { lat: 37.0796, lng: -122.2649 }
+summary: Santa Cruz 北海岸有名的岸钓点，沙滩加大礁石，冲浪钓条纹鲈、海鲫，礁石边钓石斑、cabezon、六线鱼。整段在 Greyhound Rock SMCA 内——只允许从岸上用钩钓鱼，青口、螃蟹、贝类等一律不能采。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 夏秋，清晨和傍晚路亚；每日 2 条、最小 18 英寸。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春。
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 礁石边；岸钓不受石斑船钓季节、水深限制。
+  - id: blue-rockfish
+    activities: [ shore ]
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: poke poling 属于从岸上钩钓鱼类，SMCA 允许。
+best_time: 鲈鱼 6–10 月；海鲫 12 月–次年 4 月；礁石钓选涌浪小的退潮前后。
+access: Davenport 以北约 5 英里、1 号公路西侧有专用停车场（Greyhound Rock Beach Parking），一条陡坡铺装路下到海滩，回程上坡吃力。16 岁以上需要执照。
+mpa:
+  status: inside
+  note: Greyhound Rock SMCA（海岸北界在北纬 37°04.742′，基本就在 Greyhound Rock 大礁石处；南界北纬 37°02.57′；外到 3 海里）只允许：休闲和商业捕三文鱼、鱿鱼，徒手采 giant kelp；以及"只能从岸上用钩钓"捕其他鱼类。采集任何无脊椎动物（青口、螃蟹、海胆、贝类等）和海藻（giant kelp 除外）都违法，从船或皮划艇上钓其他鱼类也不行。大礁石以北的海岸已经是 Año Nuevo SMR，什么都不能钓、不能采——下到沙滩后只在礁石及其以南钓。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Ano-Nuevo-Greyhound-Rock
+hazards:
+  - 外侧大礁石退潮能走过去，涨潮会被截断；疯狗浪常见。
+  - 下海滩的路很陡，带竿和冰箱要量力。
+tips:
+  - Pigeon Point 以南岸钓禁止用钢丝前导，钩子最宽内径不超过 1.5 英寸。
+  - 想赶海采贝类，要去保护区以外的海岸。
+sources:
+  - title: CDFW Año Nuevo SMR / Greyhound Rock SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Ano-Nuevo-Greyhound-Rock
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§28.65 岸钓钩具、§632 MPA）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-14
+tide_station: { id: "9413878", name: Ano Nuevo Island, distance_km: 7.2 }

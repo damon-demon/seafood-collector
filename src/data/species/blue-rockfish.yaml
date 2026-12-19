@@ -1,0 +1,101 @@
+name_zh: 蓝石斑
+name_en: Blue Rockfish（含 Deacon Rockfish）
+scientific: Sebastes mystinus / Sebastes diaconus
+aliases: [ 蓝鲉, Blues, Blue Bass（俗称）, Deacon Rockfish, 执事石斑 ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 白肉细嫩，略软，新鲜清蒸味道很好；个头中等，中加船钓和潜水最常见的石斑之一。
+activities: [ shore, boat, dive ]
+summary: 中加和湾区最常见的石斑，成群在海藻林和礁石上方游动；2015 年起北方的一部分被分出来叫 deacon rockfish，钓法和法规一样。
+identification: |
+  体色蓝灰到蓝黑，带深色不规则斑驳；头前部有 2–4 条暗色斜带。嘴小，上颌只到眼睛中部下方；臀鳍下缘斜直。常见 25–40 cm，最大约 53 cm。
+  Deacon rockfish（S. diaconus）：2015 年才从蓝石斑中分出的新种，外形几乎一样，但体色更均匀、斑驳少（多为细小斑点），下颌略突出（地包天），主要分布在北加和更北的海域。
+lookalikes:
+  - name: 黑石斑（Black Rockfish）
+    species: black-rockfish
+    note: 黑石斑嘴大，上颌延伸到眼后缘，臀鳍下缘圆，背鳍鳍膜有黑点；蓝石斑嘴小、头前有暗带、臀鳍斜。两者都算普通 RCG 限额。
+  - name: 橄榄石斑（Olive Rockfish）/ 黄尾石斑（Yellowtail Rockfish）
+    species: olive-rockfish
+    note: 同样成群在海藻林中层活动，体色偏橄榄绿、鳍带黄色；都可留，计入 RCG。
+habitat: 海藻林、岩礁上方的中上层水域，0–90 m，常见于 30 m 以内；中加（Monterey、Morro Bay）和湾区最多，南加海峡群岛也有。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 船钓在海藻林边缘和浅礁上方用 shrimp fly、小软饵、小块鱿鱼钓中层；防波堤岸钓也能钓到；潜水用鱼枪很常见。
+  gear: 中轻型海竿、12–20 磅线；1/0 左右小钩或 shrimp fly 双钩串 + 底铅，或 1/2–2 oz 小铅头钩。
+  best_time: 船钓 4 月开季后到年底；海况平静、水清时海藻林边鱼群明显。清晨和涨潮更活跃。
+  tips: 嘴小，钩和饵都要小；鱼群在中层时把饵停在鱼群深度，不必贴底。
+eating:
+  taste: 白肉、细嫩、偏软，鲜甜；放久了容易变软，越新鲜越好。
+  prep: 上船放血冰鲜；整条清蒸或切片（规定必须带整块鱼皮）。剪掉背鳍硬棘再处理。
+  recipes: [ 清蒸石斑（葱姜豉油）, 豆豉蒸鱼, 炸鱼块, 鱼片粥 ]
+safety:
+  level: caution
+  notes:
+    - 石斑的背鳍、臀鳍和腹鳍硬棘带轻微毒性，扎到会红肿剧痛，处理时戴手套或先剪掉硬棘；扎伤后可用不烫手的热水浸泡止痛。
+regulations:
+  ca:
+    status: open
+    status_note: 以上为 2026 年现行规定（CDFW 总表 2026-06-23 更新；截至 2026-12-11 无 groundfish 临时变更）。加州法规条文只列 blue rockfish（S. mystinus），没有单独提 deacon rockfish；deacon 同属 Sebastes，按 RCG 普通石斑计算（这是根据"所有石斑都属 RCG"的条文推断，未见 CDFW 单独说明）。2027 年：联邦 2027–28 规则已于 2026-11-30 公布、2027-01-01 起适用于联邦水域（离岸 3 海里外），石斑类五个管理区均为 1/1–3/31 关闭、4/1–12/31 全水深开放（南区不再有 50 英寻限制）；但 CDFW 尚未公布 2027 年州规定（FGC 的"休闲 groundfish 自动与联邦一致"规则制定仍待定），2027 年出海前以 CDFW 总表为准。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但季节、限额规定照常适用。
+    min_size: 无最小尺寸
+    bag_limit: 计入 RCG 复合体（所有石斑 + cabezon + kelp/rock greenling）每人每日合计 10 条，蓝石斑/deacon 无单独子限额。RCG 内子限额：copper 1 条；vermilion/sunset 北部管理区 4 条、其余四区 2 条；canary 2 条；quillback、yelloweye、cowcod、bronzespotted 0 条（禁捕）。
+    seasons:
+      - zones: [ northern ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭，任何水域都不得持有。
+        activities: [ boat ]
+      - zones: [ mendocino ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ san-francisco ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。Cordell Bank 全年禁止钓任何 groundfish。
+        activities: [ boat ]
+      - zones: [ central ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "04-01", to: "06-30" }
+        note: 1/1–3/31 关闭；4/1–6/30 全水深开放。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "07-01", to: "09-30" }
+        note: 仅限 50 英寻（300 英尺）RCA 线以内（向岸一侧）。蓝石斑属近岸石斑（nearshore），10/1–12/31 船钓关闭，且在南区所有水域都不得持有。
+        activities: [ boat ]
+    methods: 钓鱼时每人限一根线、最多两个钩（双钩/三本钩算一个钩，shrimp fly 串钩也要算钩数）；可用鱼枪。从船上钓必须随身带可立即使用的 descending device（放流减压器）。
+    other:
+      - 岸钓（沙滩、礁石、码头、防波堤等与岸相连的地方）和鱼枪潜水不受季节和水深限制，全年可捕；但岸钓不能用任何船只辅助，船钓关闭期从船上下水打鱼时船上只能带鱼枪类装备。
+      - 鱼片：可在船上切片，无最小长度，但必须带整块鱼皮。
+      - 某管理区全区关闭（或已超出该区限额）时，即使鱼是在别区合法钓的也不能在该区持有；只是水深关闭时，可以带着渔获在关闭水域锚泊、漂流、经过，但不能放下钓具（蟹网/蟹笼等例外）。
+      - 南加 8 个 Groundfish Exclusion Areas 全年禁止；海洋保护区（MPA）内按各 MPA 规定。
+    sources:
+      - title: CDFW 休闲 Groundfish 法规总表（2026-06-23 更新）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§1.91、27.20–27.50、28.55、27.65）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.55 Rockfish（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.55
+      - title: CDFW 加州近岸石斑识别图（Nearshore Rockfish ID，PDF）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=36305&inline
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360）
+        url: https://www.federalregister.gov/documents/2026/11/30/2026-24262/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery
+      - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
+        url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/26245/medium.jpg
+  credit: (c) NOAA Photo Library, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/26245

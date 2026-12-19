@@ -1,0 +1,91 @@
+name_zh: 白海鲈
+name_en: White Seabass
+scientific: Atractoscion nobilis
+aliases: [ White Seabass, WSB, 白鲈, 白石首鱼, Sea Trout（幼鱼）, Ghost of the Kelp ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 雪白蒜瓣肉、鲜甜不腥，清蒸、香煎都很出色，是南加钓友公认最好吃的近岸鱼之一。
+activities: [ boat, shore, dive ]
+summary: 加州最大的石首鱼（不是真正的鲈鱼），春季跟着鱿鱼群进海藻林，警惕难钓，被称为"海藻林里的幽灵"，钓到或枪到一条都很有成就感。
+identification: |
+  身体修长，背部蓝灰到青铜色、带细小深色斑点，体侧银色，腹部白色；腹部中线（腹鳍到肛门之间）有一条明显的隆起棱脊；胸鳍基部有一个深色斑。
+  幼鱼体侧有 3–6 条深色竖条纹。成鱼常见 15–40 磅，最大可达约 5 英尺（约 1.5 m）、80 磅以上。
+lookalikes:
+  - name: 巨型黑鲈（Giant Sea Bass / Black Sea Bass）
+    scientific: Stereolepis gigas
+    note: 名字相近但完全不同：体型粗壮、颜色深灰黑带斑点；加州禁止捕捞和持有，误钓必须立刻放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/260710655/medium.jpg
+      credit: (c) uwkwaj, some rights reserved (CC BY-NC), uploaded by uwkwaj
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/260710655
+  - name: 加州石首鱼（California Corbina）
+    species: california-corbina
+    note: 同为石首鱼，但下巴有一根短须、体色灰暗无蓝光，主要在沙滩冲浪区，个头小得多。
+  - name: 短鳍石首鱼（Shortfin Corvina）
+    scientific: Cynoscion parvipinnis
+    note: 南加海湾和沙底偶见，上颌前端有一对明显犬齿、腹部没有棱脊，体型较小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/512245170/medium.jpg
+      credit: (c) Jacob, some rights reserved (CC BY-NC), uploaded by Jacob
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/512245170
+habitat: 南加和中加沿海的海藻林、礁石区、沙底与海藻交界处，常见水深 10–150 英尺（约 3–45 m）；春季常在鱿鱼产卵区附近大量出现。暖水年份可北上到 Monterey Bay 和旧金山湾外。
+distribution:
+  ca: [ socal, central, bayarea ]
+how_to:
+  methods: |
+    船钓：鱿鱼产卵季用活鱿鱼（整只挂钩）在海藻林边缘或沙底飘钓、dropper loop 贴底；也可用铁板、大号软饵 swimbait。
+    岸钓：南加部分沙滩和码头（如 Huntington Beach、Oceanside 一带）偶有人用活饵或大软饵钓到，多在清晨或夜间。
+    潜水：自由潜在海藻林里伏击（"守株待兔"式下潜），用大号鱼枪。
+  gear: 中重型船竿配 25–40 磅线，4/0–6/0 活饵钩或 2/0–4/0 双钩鱿鱼钩组；自由潜用 110–130 cm 以上鱼枪、浮标线。
+  best_time: |
+    主季约 3–6 月（鱿鱼产卵季），夏秋也有；黎明、黄昏和夜间（船家常在夜里灯诱鱿鱼）最佳。
+    出发港口：San Diego、Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro、Redondo Beach、Marina del Rey、Oxnard/Ventura、Santa Barbara；常去 Catalina、San Clemente Island、Channel Islands（Santa Rosa、Santa Cruz）及 La Jolla、Point Loma 海藻林。暖水年份中加 Monterey、Santa Cruz 及湾区船也会专门出海钓白海鲈。
+  tips: 鱼口很软，不要硬扬竿，让鱼把鱿鱼吞稳再慢慢收线；28 英寸以下必须放回，船上要用抄网而不是鱼钩（gaff）捞鱼。Point Conception 以南 3/15–6/15 每人每天只能留 1 条。
+eating:
+  taste: 雪白蒜瓣肉，细嫩鲜甜、几乎不腥，脂肪适中。
+  prep: 钓上立刻放血冰鲜；去鳞去内脏，切大块鱼排。鱼头和鱼骨熬汤很鲜。
+  recipes: [ 清蒸白海鲈, 香煎鱼排, 潮州鱼片粥, 鱼骨鱼头汤 ]
+safety:
+  level: caution
+  notes:
+    - 大个体是顶级肉食鱼，可能累积较多汞，孕妇和儿童适量食用。
+    - 南加部分受污染海域可能有 OEHHA 食用量建议，常吃前查 OEHHA 鱼类食用建议。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放；仅 Point Conception 以南水域在 3 月 15 日–6 月 15 日每日限额降为 1 条。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头（public pier）钓鱼免执照，但尺寸和限额照样适用。
+    min_size: 28 英寸（约 71 cm）全长，或 20.5 英寸（约 52 cm）alternate length（第一背鳍最前硬棘基部到尾鳍最长叶末端）。
+    bag_limit: 每日 3 条；Point Conception 以南水域 3 月 15 日–6 月 15 日期间每日只能 1 条。计入普通鱼类每日 20 条总量。
+    seasons:
+      - zones: [ southern ]
+        area: Point Conception 以南
+        open:
+          - { from: "01-01", to: "12-31" }
+        note: 全年开放；3/15–6/15 每日限 1 条，其余时间每日 3 条。
+      - zones: [ northern, mendocino, san-francisco, central ]
+        area: Point Conception 以北
+        open:
+          - { from: "01-01", to: "12-31" }
+        note: 全年开放，每日 3 条。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。Pigeon Point 以南岸钓或离岸 1,000 码（约 914 m）以内，禁止用金属线/钢丝前导，钩子最宽内径不得超过 1.5 英寸（约 3.8 cm）。
+    other:
+      - 船上可以切鱼片，但每片至少 19 英寸（约 48 cm）长，并保留一块 1 英寸见方的银色鱼皮。
+      - 船钓必须随船备有口径不小于 18 英寸（约 46 cm）的抄网；不得用鱼钩（gaff）钩取小于尺寸的鱼。
+      - 部分 SMCA（Naples、Point Dume、Abalone Cove、Farnsworth Onshore、Swami's 等）明确允许以鱼枪捕白海鲈和 pelagic finfish；其余 MPA 内禁止捕捞，下水前查清边界。
+      - 注意：2026 手册汇总表把 alternate length 印成 21½ 英寸，但 §28.35 条文为 20½ 英寸，以条文为准；拿不准就按 28 英寸全长量。
+      - 在报备过的多日船行程（Declaration for Multi-Day Fishing Trip）上，最多可持有 3 天的每日限额，但每个日历日仍不能超过 1 份每日限额。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§28.35、§27.65、§27.15、§28.65、§28.90、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: 14 CCR §28.35 Seabass, White（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.35
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/228543659/medium.jpg
+  credit: (c) mornelas, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/228543659

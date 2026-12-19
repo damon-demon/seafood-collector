@@ -1,0 +1,98 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Oceanside 港（Helgren's 出海码头、Oceanside 码头）
+name_en: Oceanside Harbor (Helgren's Sportfishing) & Oceanside Pier
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 33.207, lng: -117.3927 }
+summary: 圣地亚哥县北端的小渔港，Helgren's 全年有半日船，夏秋加开 3/4 日、全日和黄昏船，钓加州鲈、沙鲈、比目鱼、黄尾；港内码头、港口东防波堤和城里的 Oceanside Pier 都免执照，附近沙滩夏季钓 corbina。
+species:
+  - id: kelp-bass
+    activities: [ boat, shore ]
+    note: 防波堤石头边也能岸钓。
+  - id: barred-sand-bass
+    activities: [ boat, shore ]
+  - id: california-halibut
+    activities: [ boat, shore ]
+    note: 春夏沙底漂钓活饵；最小 22 英寸全长。
+  - id: yellowtail
+    activities: [ boat ]
+    note: 夏秋 3/4 日和全日船。
+  - id: white-seabass
+    activities: [ boat ]
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: pacific-barracuda
+    activities: [ boat ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 船钓全关。
+  - id: california-scorpionfish
+    activities: [ boat ]
+    note: 钓友叫 sculpin，背鳍有毒刺。
+  - id: pacific-mackerel
+    activities: [ shore, boat ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: california-corbina
+    activities: [ shore ]
+    note: 港口两侧沙滩夏季浅水，用沙蟹饵。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春沙滩冲浪钓。
+best_time: 加州鲈、黄尾、bonito 夏秋（这时出租船才有 3/4 日、全日和黄昏船）；比目鱼春夏；冬季以半日船为主，1–3 月船钓石斑关闭。
+access: Helgren's Sportfishing 在 1395 N Harbor Dr（Joe's Crab Shack 北侧），North Harbor Drive 边的停车场免费停车；船票以官网为准，16 岁以上须有钓鱼执照。CDFW 免执照名单包括 Oceanside Pier、Oceanside Harbor Pier 和 Oceanside Jetty East（与陆地相连的岩石段要执照）。
+mpa:
+  status: nearby
+  note: 港口、码头和附近沙滩不在保护区内。往南约 7 英里 Carlsbad 的 Batiquitos Lagoon SMCA（No-Take，I-5 桥以东的潟湖水域）禁止任何捕捞；再往南 Encinitas 一带还有其他保护区，出船或岸钓前查 CDFW 地图。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Batiquitos-Lagoon
+hazards:
+  - 港口出口和防波堤外侧冬季涌浪大，浪高时不要上堤。
+  - 码头和沙滩一带离岸流常见，涉水钓 corbina 时注意。
+tips:
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；1/1–3/31 船钓全关。岸钓不受季节水深限制。
+  - Giant sea bass（巨型黑鲈）、garibaldi 全州禁捕，误钓立即放生。
+operators:
+  - name: Helgren's Oceanside Sportfishing
+    url: https://www.helgrensportfishing.com/charters/daily-fishing-trips/
+    booking_url: https://fareharbor.com/embeds/book/helgrensportfishing/items/calendar/?full-items=yes
+    phone: "(760) 722-2133"
+    landing: 1395 N Harbor Dr, Oceanside
+    boats: [ Electra, Fisherman III ]
+    trips:
+      - type: half-day
+        name: Half Day
+        targets: [ kelp-bass, barred-sand-bass, california-halibut, california-scorpionfish ]
+        season: 全年每天
+        note: 按季节钓石斑、鲈鱼、比目鱼，偶有黄尾；出发时间看订票日历。钓石斑受南部管理区季节和水深限制。
+      - type: three-quarter
+        name: Three Quarter Day
+        targets: [ yellowtail, kelp-bass, barred-sand-bass, pacific-bonito, california-halibut ]
+        season: 夏秋（2026 年 12 月仍在跑）
+      - type: full-day
+        name: Full Day
+        targets: [ yellowtail, white-seabass, pacific-bonito, kelp-bass ]
+        season: 夏秋
+      - type: twilight
+        name: Twilight
+        targets: [ kelp-bass, barred-sand-bass, pacific-mackerel ]
+        season: 夏秋
+    note: 1978 年开业的家族码头；夏秋航次时长 5–12 小时不等，更长的航次需电话询问。
+sources:
+  - title: Helgren's Sportfishing - Daily Fishing Trips
+    url: https://www.helgrensportfishing.com/charters/daily-fishing-trips/
+  - title: Helgren's Sportfishing - About（船队）
+    url: https://www.helgrensportfishing.com/about/
+  - title: Helgren's Sportfishing - Fishing Reports（当前航次）
+    url: https://www.helgrensportfishing.com/fishing-reports/
+  - title: Helgren's Sportfishing - Contact（地址、停车）
+    url: https://www.helgrensportfishing.com/contact/
+  - title: CDFW Batiquitos Lagoon SMCA (No-Take)
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Batiquitos-Lagoon
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: TWC0419, name: San Clemente, distance_km: 31.3 }

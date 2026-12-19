@@ -1,0 +1,78 @@
+name_zh: 沙鲽
+name_en: Pacific Sanddab
+scientific: Citharichthys sordidus
+aliases: [ 太平洋沙鲽, Sanddab, Dab ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 肉白、细嫩、带甜味，刺少好拆，整条香煎是加州海边餐馆的招牌菜；个头小但不限量。
+activities: [ boat, shore ]
+summary: 小型左眼比目鱼，成群住在中深水沙泥底，北加到南加都有；不限量、全年全水深开放，1–3 月石斑船钓关闭时也能钓，是最好吃的小鱼之一。
+identification: |
+  左眼型（两只眼睛都在身体左侧），体型椭圆、扁而薄。有眼侧浅褐到灰褐，带深色斑驳，常有橙色或锈色小斑点；无眼侧白色。侧线几乎平直，嘴小，鳞片较大。
+  有眼侧胸鳍比头短。常见 15–25 cm，最大约 41 cm。
+lookalikes:
+  - name: 斑点沙鲽（Speckled Sanddab）
+    scientific: Citharichthys stigmaeus
+    note: 个头小得多（多在 15 cm 以下），身上是细密的黑色小斑点，多在浅水湾口和沙滩外；同样不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/434064618/medium.jpeg
+      credit: (c) André Giraldi, some rights reserved (CC BY-NC), uploaded by André Giraldi
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/434064618
+  - name: 长鳍沙鲽（Longfin Sanddab）
+    scientific: Citharichthys xanthostigma
+    note: 有眼侧胸鳍很长（比头还长），主要在南加；同样不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/402941077/medium.jpg
+      credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/402941077
+  - name: 加州比目鱼（California Halibut）小鱼
+    species: california-halibut
+    note: 嘴大、满口尖牙，上颌延伸到眼睛后面，侧线在胸鳍上方有一段高拱；最小 22 英寸，小的必须放生。
+habitat: 沙底、泥沙底，约 9–550 m，多在 50–150 m（约 150–500 英尺）；常成大群贴底。白令海到下加州都有，全加州外海常见。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 船钓为主：在沙泥底下锚或慢漂，用多钩 sanddab 钩组挂鱿鱼小块、虾或鱼肉条，铅坠贴底；码头偶尔能钓到小的。
+  gear: 中轻型竿、12–20 磅线；多钩钩组配 #4–#8 小钩，6–16 oz 铅坠（视水深和水流，Point Arguello 以北单个铅坠不超过 4 磅）。
+  best_time: 全年可钓（不受 groundfish 季节和水深限制）；1–3 月石斑船钓关闭期间也能合法出船钓 sanddab（但船上不能有石斑）。平潮、流小时更好贴底。
+  tips: 鱼群密集时一次能上好几条，找到鱼就下锚或反复漂同一段；钩一定要小，饵切成指甲大小。船上一旦有石斑、灵鳕、加州红鲉等，就只能用 1 根线、最多 2 个钩，多钩钩组要换掉。
+eating:
+  taste: 白肉、极细嫩、带甜味，刺少，整条吃最好。
+  prep: 去头去内脏，刮掉细鳞或剥皮，剪去鳍边；整条下锅煎或炸，骨头一挑就下来。
+  recipes: [ 香煎沙鲽（黄油柠檬）, 干煎沙鲽（豉油汁）, 椒盐沙鲽, 清蒸沙鲽 ]
+safety:
+  level: low
+  notes:
+    - 鱼很新鲜也不建议生吃（可能有寄生虫），煎熟或蒸熟吃。
+regulations:
+  ca:
+    status: open
+    status_note: 全年、全水深开放，不限量（14 CCR §28.48、§27.60(b)，CDFW 2026 手册 2026-07-17 更新；截至 2026-12-14 无临时变更）。沙鲽属联邦 groundfish 的 "other flatfish"，但按 §27.20(b)(1)(B) 不受石斑类船钓季节和水深限制。2027 年：联邦 2027–28 规则（2026-11-30 公布）在联邦水域同样全年开放、Pacific sanddab 无每日限额。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照。Point Arguello 以南钓鱼，持年度执照的还需 Ocean Enhancement Validation（1 日、2 日执照不需要）。
+    min_size: 无最小尺寸
+    bag_limit: 不限量（speckled、longfin 等其他 sanddab 也不限量）。同属 "other flatfish" 的 rock sole、sand sole、butter sole、curlfin sole、rex sole、flathead sole 适用一般限额：同种每日 10 条、所有鱼类合计 20 条。
+    methods: 钓竿或手线钓，船上没有石斑等 groundfish 限钩鱼种时钩数不限（多钩 sanddab 钩组可用）；船上或身边有石斑、灵鳕、cabezon、六线鱼、加州红鲉时每人只能 1 根线、最多 2 个钩。旧金山湾内每人 1 根线、最多 3 个钩。从船上捕捞必须随身带可立即使用的 descending device（沙鲽属联邦 groundfish）。
+    other:
+      - 船上切鱼片：鱼片大小不限，但每片要保留一块 1 英寸见方的鱼皮。
+      - 南加 8 个 Groundfish Exclusion Areas 内全年不得捕捞或持有；海洋保护区（MPA）内按各 MPA 规定。
+      - 不限量的鱼不计入船限（boat limit），但别贪多，钓够吃的就好。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.48、27.60(b)、27.20(b)、27.65(b)(13)、28.65、1.91(a)(10)）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.48 Pacific Sanddab 等 other flatfish（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.48
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360(c)(3)(vi)；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24262.htm
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/39245722/medium.jpeg
+  credit: (c) Eric Running, some rights reserved (CC BY-NC), uploaded by Eric Running
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/39245722

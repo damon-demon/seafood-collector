@@ -1,0 +1,71 @@
+name_zh: 鹅颈藤壶
+name_en: Gooseneck Barnacle
+scientific: Pollicipes polymerus
+aliases: [ 佛手, 龟足, 狗爪螺, percebes, goose barnacle ]
+category: other
+edibility: 5
+edibility_note: 西班牙、葡萄牙的顶级海鲜 percebes，柄部肉质鲜甜像龙虾；但加州潮间带全面禁采，这里只作识别了解。
+activities: [ tidepool ]
+summary: 长在浪最大的礁石上的"佛手"，欧洲名贵海鲜——但在加州潮间带一律不能采，看到了别动手。
+identification: |
+  成簇生长，每个由两部分组成：下面是棕黑色、皮革质、可伸缩的肉柄（就是吃的部分），上面是由多块白色/灰白色石灰质板组成的"头"（capitulum），整体像鹅脖子或鸡爪。
+  单个长 3–8 cm，常和加州贻贝混生在一起，一大片紧挨着。
+lookalikes:
+  - name: 加州贻贝（California Mussel）
+    species: california-mussel
+    note: 和藤壶长在同一片礁石上；贻贝可以按规定采，藤壶不行，采贻贝时别顺手掰藤壶。
+  - name: 远洋鹅颈藤壶（Pelagic Gooseneck Barnacle，Lepas 属）
+    scientific: Lepas anatifera
+    note: 柄短、半透明，挂在漂流木、浮标上随浪冲上岸；同样属于藤壶，潮间带同样不能拿。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/2756169/medium.JPG
+      credit: (c) tangatawhenua, some rights reserved (CC BY-NC), uploaded by tangatawhenua
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/2756169
+habitat: 外海开阔海岸潮间带中高位、浪冲击最强的岩石缝和岩壁上，常与加州贻贝混生；海峡群岛和外海礁岩也有。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 加州潮间带禁止采集任何藤壶，只能观察拍照。
+  gear: 观察用：防滑潮靴、相机。
+  best_time: 观察可在大潮退潮时（负潮），但它们长在浪区边缘，最好在潮最低时远观。
+  tips: 鹅颈藤壶生长的地方正是最危险的浪冲区，即使在允许采集的国家，采 percebes 也以危险著称；在加州不要为了它靠近浪区。
+eating:
+  taste: 柄部肉质嫩弹，带浓郁海水鲜味，口感介于龙虾和蛤之间。
+  prep: （仅供了解，加州不能采）欧洲做法是整只放进大量沸腾的盐水里煮 1–2 分钟，捏住头部撕开柄部外皮，吃里面的粉色肉柱。
+  recipes: [ 西班牙盐水煮佛手（仅供了解） ]
+safety:
+  level: caution
+  notes:
+    - 违法风险：加州潮间带采集藤壶属违法行为，CDFW 明确说明鹅颈藤壶和所有藤壶都不能在加州潮间带采集。
+    - 生长在浪冲击最强的岩石上，靠近时极易被疯狗浪卷走或在湿滑岩石上摔伤。
+    - 滤食浮游生物，赤潮期间理论上也可能富集贝毒（未见 CDPH 针对藤壶的专门监测）。
+regulations:
+  ca:
+    status: restricted
+    status_note: 藤壶不在 §29.05(b)(1) 潮间带可采名单内。CDFW 明确：鹅颈藤壶及所有藤壶都不能在加州潮间带（tidal areas）采集。它们几乎只长在这个范围内，实际上等于不能采。
+    license: 16 岁及以上采集任何无脊椎动物需加州钓鱼执照；但执照不能让你在潮间带采藤壶
+    bag_limit: 潮间带内禁止采集（限额为 0）
+    seasons:
+      - area: 全州潮间带：tidepool 及高潮线（MHHW）至低潮线（MLLW）外 1000 英尺以内的区域
+        open: []
+        note: 藤壶不在潮间带可采名单内，全年不能采
+    methods: 潮间带内任何方法都不允许。
+    other:
+      - 未能核实：低潮线外 1000 英尺以外是否可以采藤壶（推测适用无脊椎动物通用限额 35 个、甲壳类只能徒手），CDFW 没有针对藤壶的明确说明；鹅颈藤壶基本不长在那里，不建议尝试。
+      - 所有州立海洋保护区（SMR）内禁止采集任何无脊椎动物。
+    sources:
+      - title: CDFW Ask Marine FAQ：Can gooseneck barnacles be foraged in California?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-miscellaneous-invertebrates-can-gooseneck-barnacles-be-foraged-in-california
+      - title: 14 CCR §29.05 无脊椎动物通则（潮间带可采名单）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05 及无脊椎动物汇总表注释）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/81268996/medium.jpeg
+  credit: (c) lisamaree, some rights reserved (CC BY-NC), uploaded by lisamaree
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/81268996

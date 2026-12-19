@@ -1,0 +1,73 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Salt Point 州立公园与 Ocean Cove
+name_en: Salt Point State Park & Ocean Cove
+kind: dive-site
+activities: [ dive, tidepool, shore ]
+coords: { lat: 38.5555, lng: -123.301 }
+summary: Sonoma 海岸湾区潜水员最常去的一段：Salt Point 州立公园海域是 SMCA，只能抓鱼；紧挨南边的 Ocean Cove 在保护区外，海胆、石扇贝、青口都能采。界线一定要分清。
+species:
+  - id: purple-sea-urchin
+    activities: [ dive, tidepool ]
+    note: 只能在保护区外（Ocean Cove 一带，38°33.5′N 以南）采。Sonoma 县潜水采紫海胆每日 40 加仑。
+  - id: red-sea-urchin
+    activities: [ dive ]
+    note: 只能在 Ocean Cove 等保护区外。
+  - id: rock-scallop
+    activities: [ dive ]
+    note: 只能在保护区外；每日 10 个。
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 只能在 Ocean Cove 等保护区外的礁石；5/1–10/31 隔离期不能吃。
+  - id: black-rockfish
+    activities: [ dive, shore ]
+    note: Salt Point SMCA 内允许休闲捕鱼（岸钓、鱼枪都可）；Gerstle Cove SMR 和北边 Stewarts Point SMR 除外。
+  - id: blue-rockfish
+    activities: [ dive ]
+  - id: lingcod
+    activities: [ dive, shore ]
+  - id: cabezon
+    activities: [ dive, shore ]
+  - id: kelp-greenling
+    activities: [ dive, shore ]
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: 退潮礁石缝里 poke poling，SMCA 内属于"捕鱼"可以做（Gerstle Cove SMR 内不行）。
+  - id: china-rockfish
+    activities: [ dive ]
+    note: Salt Point SMCA 内允许叉鱼（Gerstle Cove SMR 除外）。
+  - id: gopher-rockfish
+    activities: [ dive ]
+  - id: striped-seaperch
+    activities: [ dive, shore ]
+    note: SMCA 内钓、叉都可以（Gerstle Cove SMR 除外）。
+  - id: black-turban-snail
+    activities: [ tidepool ]
+    note: 只能在 Ocean Cove 等保护区外的礁石采；Salt Point SMCA 内不能采任何无脊椎动物。
+  - id: rock-crab
+    activities: [ dive, tidepool ]
+    note: 只能在保护区外（Ocean Cove 一带）；最小 4 英寸，潜水只能徒手。
+best_time: 8–10 月涌浪小、能见度好；赶海看冬季负潮。
+access: Salt Point 州立公园日出到日落开放，vehicle day use $10（老人 $9），旺季可能另有价格；公园内有 Gerstle Cove、Fisk Mill Cove、Stump Beach 等停车点。Ocean Cove 在公园南边 1 号公路旁，是私人营地/下海点，收费和开放情况以现场为准。
+mpa:
+  status: partial
+  note: 由南到北——Ocean Cove（约 38°33.3′N）在保护区外，按一般法规；Salt Point SMCA（38°33.5′–38°35.6′N）只允许休闲捕鱼类（鲍鱼已全面禁采），海胆、扇贝、青口、螃蟹、海藻等一律不能采；SMCA 中间的 Gerstle Cove SMR 全禁（连鱼也不行）；38°35.6′N 以北（Fisk Mill Cove 起）是 Stewarts Point SMR，全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Salt-Point-Gerstle-Cove
+hazards:
+  - 外海直接面对涌浪，入水点多是礁石，浪大时进出很危险。
+  - 1 号公路弯多路窄，停车注意安全。
+tips:
+  - 红鲍鱼全州禁采至少到 2036 年，不能采不能带。
+  - 下水前用手机 GPS 或 CDFW 地图确认自己在哪个区域；Gerstle Cove 停车场一下去就是 SMR。
+sources:
+  - title: CDFW Salt Point SMCA / Gerstle Cove SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Salt-Point-Gerstle-Cove
+  - title: CDFW Stewarts Point SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Stewarts-Point
+  - title: California State Parks - Salt Point SP
+    url: https://www.parks.ca.gov/?page_id=453
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（海胆 §29.06）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-11
+tide_station: { id: "9416024", name: Fort Ross, distance_km: 6.8 }

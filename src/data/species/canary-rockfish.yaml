@@ -1,0 +1,109 @@
+name_zh: 金丝雀石斑
+name_en: Canary Rockfish
+scientific: Sebastes pinniger
+aliases: [ Canary, Orange Rockfish（俗称）, Pacific Red Snapper（市场俗称，泛指多种红色石斑，并非真鲷） ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 白肉、细嫩鲜甜，典型石斑口感；个头中大，清蒸红烧切片都行。
+activities: [ boat ]
+summary: 鲜橙色带灰色斑驳的陆架石斑（shelf rockfish），北加和中加深礁船钓常见；曾长期禁捕、资源恢复后现在每人每日限 2 条（计入 RCG 10 条）。
+identification: |
+  体色鲜橙到橙黄，底上有浅灰色斑驳；侧线上有一条从头到尾鳍的粗而清楚的灰白色带。头部有几道橙色斜纹，鳍为鲜橙色。
+  下巴和上颌光滑（不粗糙）；臀鳍下缘斜直；尾鳍微分叉。小鱼背鳍后部有一个黑斑，长大后渐消失。最大约 76 cm，常见 30–50 cm。
+lookalikes:
+  - name: 红石斑（Vermilion / Sunset Rockfish）
+    species: vermilion-rockfish
+    note: 体色橙红到深红带暗色斑驳，下巴和上颌摸起来粗糙，臀鳍下缘圆，尾鳍不分叉；金丝雀石斑是橙色带灰色斑驳、侧线有整条灰白带、下巴光滑、臀鳍斜。两者都有子限额（红石斑北区 4 条、其余 2 条；金丝雀 2 条）。
+  - name: 黄眼石斑（Yelloweye Rockfish）
+    scientific: Sebastes ruberrimus
+    note: 禁捕。橙红色、眼睛鲜黄，眼睛上方有一块粗糙的锉状区域，鳍尖发黑；小鱼体侧有两条从头到尾的白色纵带。拿不准就用 descending device 放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/616141651/medium.jpg
+      credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/616141651
+habitat: 成鱼多在约 50–250 m 的岩礁、碎石底和礁石边缘上方，常成群离底活动；小鱼在较浅的礁石区。阿拉斯加到下加州都有，加州主要在 Point Conception 以北，北加最多。
+distribution:
+  ca: [ norcal, bayarea, central ]
+how_to:
+  methods: 船钓在中深水礁石上方用 shrimp fly 串钩、鱿鱼条、铁板（jig）或软饵；常和黄尾石斑、寡妇石斑（widow）等陆架石斑一起上来。
+  gear: 中重型船竿、30–50 磅线；4–16 oz 铅坠（Point Arguello 以北单个铅坠不超过 4 磅）或 6–10 oz 铁板，双钩钩组。
+  best_time: 船钓 4 月开季后到年底；北加夏秋浪小时去深礁最好。
+  tips: 每人只能留 2 条，中鱼多时边钓边数，第 3 条起要用 descending device 放回原深度（深水上来的鱼气压伤严重，水面放生多半活不了）。小心和禁捕的黄眼石斑分清。
+eating:
+  taste: 白肉、细嫩鲜甜、片状，无腥味。
+  prep: 上船放血冰鲜；小的整条刮鳞清蒸，大的切片（规定必须带整块鱼皮）。剪掉背鳍硬棘再处理。
+  recipes: [ 清蒸石斑（葱姜豉油）, 红烧石斑, 豆豉蒸鱼, 椒盐炸鱼块, 鱼片粥 ]
+safety:
+  level: caution
+  notes:
+    - 石斑的背鳍、臀鳍和腹鳍硬棘带轻微毒性，扎到会红肿剧痛，处理时戴手套或先剪掉硬棘；扎伤后可用不烫手的热水浸泡止痛。
+regulations:
+  ca:
+    status: restricted
+    status_note: 有单独子限额：每人每日 2 条。以上为 2026 年现行规定（CDFW 总表 2026-06-23 更新；截至 2026-12-14 无 groundfish 临时变更）。注意 Cornell LII 的 §28.55 条文还没有 canary 子限额（已过时），以 CDFW 手册和总表为准。2027 年：联邦 2027–28 规则已于 2026-11-30 公布、2027-01-01 起适用于联邦水域（离岸 3 海里外），石斑类五个管理区均为 1/1–3/31 关闭、4/1–12/31 全水深开放（南区不再有 50 英寻限制），canary 子限额仍为 2 条；但 CDFW 尚未公布 2027 年州规定（FGC 的"休闲 groundfish 自动与联邦一致"规则制定仍待定），2027 年出海前以 CDFW 总表为准。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但季节、限额规定照常适用。
+    min_size: 无最小尺寸
+    bag_limit: 每人每日最多 2 条金丝雀石斑，计入 RCG 复合体（所有石斑 + cabezon + kelp/rock greenling）合计 10 条。其他子限额：copper 1 条；vermilion/sunset 北部管理区 4 条、其余四区 2 条；quillback、yelloweye、cowcod、bronzespotted 0 条（禁捕）。
+    seasons:
+      - zones: [ northern ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭，任何水域都不得持有。子限额 2 条。
+        activities: [ boat ]
+      - zones: [ mendocino ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。子限额 2 条。
+        activities: [ boat ]
+      - zones: [ san-francisco ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。子限额 2 条。Cordell Bank 全年禁止钓任何 groundfish。
+        activities: [ boat ]
+      - zones: [ central ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。子限额 2 条。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "04-01", to: "06-30" }
+        note: 1/1–3/31 关闭；4/1–6/30 全水深开放。子限额 2 条。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "07-01", to: "09-30" }
+        note: 仅限 50 英寻（300 英尺）RCA 线以内（向岸一侧），线外禁止。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "10-01", to: "12-31" }
+        note: 金丝雀石斑属陆架石斑（shelf rockfish）：仅限 50 英寻 RCA 线以外（向海一侧），线内浅水禁止。
+        activities: [ boat ]
+    methods: 钓鱼时每人限一根线、最多两个钩（双钩/三本钩算一个钩）；可用鱼枪。从船上钓必须随身带可立即使用的 descending device（放流减压器）。
+    other:
+      - 岸钓（沙滩、礁石、码头、防波堤等与岸相连的地方）和鱼枪潜水不受季节和水深限制，全年可捕（2 条子限额照常）；但岸钓不能用任何船只辅助，船钓关闭期从船上下水打鱼时船上只能带鱼枪类装备。
+      - 鱼片：可在船上切片，无最小长度，但必须带整块鱼皮（方便执法人员辨认种类）。
+      - 某管理区全区关闭（或已超出该区限额）时，即使鱼是在别区合法钓的也不能在该区持有；只是水深关闭时，可以带着渔获在关闭水域锚泊、漂流、经过，但不能放下钓具（蟹网/蟹笼等例外）。
+      - 南加 8 个 Groundfish Exclusion Areas 全年禁止；海洋保护区（MPA）内按各 MPA 规定。
+    sources:
+      - title: CDFW 休闲 Groundfish 法规总表（2026-06-23 更新）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§1.90、1.91、27.20–27.50、28.55(b)(4)、27.65）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 黄眼 / 红石斑（Vermilion/Sunset）/ 金丝雀石斑识别图（PDF）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=138378&inline
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24262.htm
+      - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
+        url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/149875693/medium.jpg
+  credit: (c) Andrew Harmer, some rights reserved (CC BY-NC), uploaded by Andrew Harmer
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/149875693

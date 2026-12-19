@@ -1,0 +1,50 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: Point Pinole 码头（Richmond，San Pablo 湾）
+name_en: Point Pinole Regional Shoreline Fishing Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 38.0139, lng: -122.3654 }
+summary: 东湾区域公园里伸进 San Pablo 湾的长码头，免执照，钓条纹鲈、豹纹鲨、蝙蝠鳐、星斑川鲽；冬春也是钓白鲟的老地方，但白鲟现在只能钓了放（catch-and-release）。从停车场要走约 1.5 英里。
+species:
+  - id: white-sturgeon
+    activities: [ shore ]
+    note: 只能钓了放，不能带走（每日、年度限额都是 0），10/1–6/30 开放；免执照码头上也必须随身带 Sturgeon Fishing Report Card，只能用单个无倒刺单钩。超过 60 英寸叉长的不能拉出水面。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 每日 2 条、最小 18 英寸。
+  - id: leopard-shark
+    activities: [ shore ]
+  - id: bat-ray
+    activities: [ shore ]
+  - id: starry-flounder
+    activities: [ shore ]
+    note: 冬春。
+  - id: jacksmelt
+    activities: [ shore ]
+best_time: 鲈鱼春秋；白鲟（钓放）11 月–次年 3 月雨后浑水和大潮期；星斑川鲽冬春。
+access: East Bay Regional Park District 管理，从 Richmond 的 Atlas Rd 入口停车（4–10 月有人值守时停车 $5），步行约 1.5 英里到码头（以园区地图为准）。开放时间随月份变：11–12 月 8:00–16:00，1–2 月 8:00–17:00，3–4 月和 10 月 8:00–18:00，5–9 月 8:00–19:00。码头禁止带狗。2026-12-14 公园公告：Atlas Bridge 入口以东的 Bay Trail 因大塌陷关闭，暂无重开时间。
+mpa:
+  status: none
+  note: 不在海洋保护区内。属于旧金山湾（San Pablo 湾）水域，适用湾内专门规定。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 码头长、无遮挡，冬季冷风大；公园关门时间早，注意别被锁在停车场里。
+tips:
+  - 旧金山湾内每人只能用 1 条线、最多 3 个钩；珍宝蟹湾内全年禁捕；湾内海鲫 4/1–7/31 禁捕。
+  - OEHHA 对 San Pablo 湾鱼类有食用建议，条纹鲈、豹纹鲨等大型鱼汞含量高，要控制食用量。
+sources:
+  - title: CDFW White Sturgeon（钓放规定）
+    url: https://wildlife.ca.gov/Fishing/Inland/White-Sturgeon
+  - title: EBRPD - Point Pinole Regional Shoreline
+    url: https://www.ebparks.org/parks/point-pinole
+  - title: EBRPD Alerts & Closures
+    url: https://www.ebparks.org/alerts-closures
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: OEHHA 旧金山湾鱼类食用建议
+    url: https://oehha.ca.gov/fish/advisories/san-francisco-bay
+verified: 2026-12-14
+tide_station: { id: "9415056", name: Pinole Point, distance_km: 0.2 }

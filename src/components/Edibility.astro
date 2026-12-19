@@ -1,0 +1,14 @@
+---
+import { EDIBILITY_LABEL } from '../lib/labels';
+interface Props {
+  value: number;
+}
+const { value } = Astro.props;
+---
+
+<span class="edib" data-level={value} aria-label={`可食程度 ${value}/5：${EDIBILITY_LABEL[value]}`}>
+  <span class="edib-dots" aria-hidden="true">
+    {[1, 2, 3, 4, 5].map((i) => <i class:list={{ on: i <= value }} />)}
+  </span>
+  <span class="edib-label">{EDIBILITY_LABEL[value]}</span>
+</span>

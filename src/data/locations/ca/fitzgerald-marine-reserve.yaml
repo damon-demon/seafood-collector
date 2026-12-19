@@ -1,0 +1,34 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Fitzgerald Marine Reserve（Moss Beach）
+name_en: James V. Fitzgerald Marine Reserve
+kind: rocky-intertidal
+activities: [ tidepool ]
+coords: { lat: 37.5241, lng: -122.5116 }
+summary: 湾区最有名的潮间带观察点——但整个保护区在 Montara SMR 内，任何采集都违法（包括青口、螺、螃蟹、海藻、贝壳、石头），连用桶装生物都不允许。只看不拿，每年都有人在这里被开罚单。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 保护区内绝对禁采。Montara SMR 范围是 37°30′N（Pillar Point）到 37°32.7′N，南边紧接的 Pillar Point SMCA 也不准采贝类；要采青口只能去 37°32.7′N 以北的非保护区礁石，并查好 CDPH 隔离期（5/1–10/31）。
+    no_take: true
+best_time: 冬季傍晚、春季清晨的大潮负潮，只用来观察。
+access: 圣马刁县公园，地址 200 Nevada Ave, Moss Beach，电话 (650) 728-3584。狗只能走 Coastal Trail，不能带到潮池。
+mpa:
+  status: inside
+  note: 整个 Fitzgerald Marine Reserve 都在 Montara SMR（州海洋保护区，全禁捕）内，禁止伤害、采集、持有任何生物、地质或文化资源；Pillar Point SMCA 也只允许珍宝蟹（蟹笼）、鱿鱼、远洋鱼类。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+hazards:
+  - 礁面湿滑，涨潮会截断外侧礁区；冬季高潮可能淹到步道。
+tips:
+  - 县公园规定只能看、不要触摸或翻动生物，不能用任何容器装生物。
+  - 想合法赶海，去 Pillar Point 港内钓鱼码头捞蟹，或去保护区以外的海岸。
+sources:
+  - title: CDFW Montara SMR / Pillar Point SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+  - title: San Mateo County Parks - Fitzgerald Marine Reserve
+    url: https://www.smcgov.org/parks/fitzgerald-marine-reserve
+  - title: San Mateo County Parks - Fitzgerald Marine Reserve 规定
+    url: https://www.smcgov.org/parks/fitzgerald-marine-reserve-regulations
+verified: 2026-12-11
+tide_station: { id: "9414131", name: "Pillar Point Harbor, Half Moon Bay", distance_km: 3.5 }

@@ -1,0 +1,56 @@
+state: ca
+region: norcal
+zone: mendocino
+name_zh: Russian Gulch 州立公园海湾（Mendocino 镇北）
+name_en: Russian Gulch State Park Beach
+kind: rocky-intertidal
+activities: [ tidepool, shore, dive ]
+coords: { lat: 39.3295, lng: -123.8045 }
+summary: Mendocino 镇北 2 英里、1 号公路大桥下的小海湾，两侧礁石退潮能采青口、紫海胆，湾内适合岸潜采海胆、石扇贝和叉石斑。海湾在 Russian Gulch SMCA 内，但该保护区允许按一般法规休闲捕捞。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 海湾两侧礁石；5/1–10/31 隔离期不能吃。
+  - id: purple-sea-urchin
+    activities: [ tidepool, dive ]
+    note: Mendocino 县潜水采紫海胆每日 40 加仑；潮间带徒手采按一般限额 35 个。
+  - id: red-sea-urchin
+    activities: [ dive ]
+  - id: rock-scallop
+    activities: [ dive ]
+    note: 每日 10 个；Yankee Point 以北水肺只准采海胆、石扇贝和 Cancer 属蟹。
+  - id: rock-crab
+    activities: [ tidepool, dive ]
+    note: 最小 4 英寸；潜水只能徒手。CDPH 建议不要吃北加石蟹内脏。
+  - id: black-rockfish
+    activities: [ shore, dive ]
+    note: 岸钓和鱼枪不受石斑船钓季节、水深限制。
+  - id: cabezon
+    activities: [ shore, dive ]
+  - id: kelp-greenling
+    activities: [ shore, dive ]
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+best_time: 潜水看 8–10 月涌浪小的日子；赶海看冬季傍晚和春季清晨的大潮负潮。
+access: 州立公园日间 6:00 到日落开放，vehicle day use $10。2026-12-14 公园公告：下方海滩停车场（Lower Day Beach）因积水和大浪关闭，可停 Devil's Punch Bowl 一带或 Recreation Hall 旁再走下去；营地冬季关闭至 2027-04-02。公园写明溪里禁止钓鱼，海里钓鱼 16 岁以上要执照。
+mpa:
+  status: partial
+  note: 整个海湾在 Russian Gulch SMCA（北纬 39°19.47′–39°19.86′）内，但规定是"按现行法规允许休闲和商业捕捞"，只禁止商业采集 bull kelp 和 giant kelp——休闲赶海、钓鱼、潜水按一般法规即可。往北约 1 英里的 Point Cabrillo SMR 全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Russian-Gulch
+hazards:
+  - 湾口浪大时有强回流，海水常年 10 ℃ 左右；公园提醒没有常驻救生员、随时可能有疯狗浪。
+  - 不要靠近悬崖边（Devil's Punch Bowl 塌陷坑周边尤其）。
+tips:
+  - 红鲍鱼全州禁采至少到 2036 年。州立公园页面上"持执照可以带走鲍鱼"的说法已过时，鲍鱼一律不能采。
+  - 往南约 2 英里的 Big River 河口是 Big River Estuary SMCA，规定不同，去之前另查。
+sources:
+  - title: CDFW Russian Gulch SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Russian-Gulch
+  - title: CDFW Point Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Cabrillo
+  - title: California State Parks - Russian Gulch SP
+    url: https://www.parks.ca.gov/?page_id=432
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（海胆 §29.06、无脊椎 §29.05）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-14
+tide_station: { id: TWC0777, name: "Mendocino, Mendocino Bay", distance_km: 3.3 }

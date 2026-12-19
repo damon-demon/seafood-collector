@@ -1,0 +1,82 @@
+name_zh: 豹纹鲨
+name_en: Leopard Shark
+scientific: Triakis semifasciata
+aliases: [ 豹鲨, 半带皱唇鲨, Leopard Shark ]
+category: fish
+fish_group: shark-ray
+edibility: 3
+edibility_note: 肉白无小刺、口感紧实，处理得当很好吃；但汞含量高，孕妇、备孕女性和儿童不要吃，其他成人每周最多一份。
+activities: [ shore, boat ]
+summary: 加州海湾里最常见的小型鲨鱼，旧金山湾、Elkhorn Slough、Tomales Bay 等浅湾都能岸钓到，拉力大、好玩；有 36 英寸最小尺寸，食用要注意汞。
+identification: |
+  典型小型鲨鱼体形，身体灰色到灰褐色，背部横跨一道道黑色鞍状斑，斑之间和体侧散布黑色圆斑，非常好认。
+  两个背鳍、无硬棘，五对鳃裂。常见 90–150 cm，最大约 2 m。
+lookalikes:
+  - name: 宽鼻七鳃鲨（Broadnose Sevengill Shark）
+    species: sevengill-shark
+    note: 也有黑色小斑点，但只有一个背鳍、七对鳃裂，体型大得多；每日限 1 条。
+  - name: 灰星鲨 / 褐星鲨（Gray / Brown Smoothhound）
+    scientific: Mustelus californicus
+    note: 体色单一、没有黑色鞍斑；适用一般限额，没有 36 英寸尺寸。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/250034344/medium.png
+      credit: (c) Alexis, some rights reserved (CC BY-NC), uploaded by Alexis
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/250034344
+  - name: 翅鲨（Soupfin Shark）
+    scientific: Galeorhinus galeus
+    note: 体色灰、无斑纹，吻尖长；每日限 1 条。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/84400443/medium.jpeg
+      credit: (c) alexburton, some rights reserved (CC BY-NC), uploaded by alexburton
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/84400443
+habitat: 浅海湾、河口、潟湖和沙泥底滩涂，也出现在海藻林和沙滩外；多在 4 m 以内浅水，夏季常成群进入浅湾。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 岸边或码头底钓：滑动铅钓组挂鱿鱼、鲭鱼块、鳀鱼或鬼虾，抛到湾内沙泥底的水道边；船上抛锚或慢漂底钓。
+  gear: 7–9 英尺中重竿、20–30 磅线、2–4 盎司铅、#2/0–#4/0 圆钩（Pigeon Point 以南岸钓钩子内宽不能超过 1.5 英寸，前导线用粗尼龙线）。
+  best_time: 春末到秋季（约 4–10 月）浅湾里最多；涨潮时会游上滩涂觅食，傍晚到夜间咬口更好（旧金山湾内只限岸钓或码头夜钓）。
+  tips: 用圆钩（circle hook）多半钩在嘴角，放生更容易；量不到 36 英寸的尽快在水里解钩放回。
+eating:
+  taste: 肉白、紧实、无小刺，味道清淡。
+  prep: 钓上后马上放血、去内脏、冰镇；剥皮后用淡盐水、柠檬水或牛奶浸泡 1–2 小时去氨味。
+  recipes: [ 红烧鲨鱼块, 椒盐鲨鱼, 香煎鲨鱼排 ]
+safety:
+  level: caution
+  notes:
+    - 汞：OEHHA 对全州沿海（无单独建议地点）的鲨鱼类、旧金山湾的鲨鱼类，以及 Tomales Bay、Elkhorn Slough、Humboldt Bay 的豹纹鲨，建议都是：18–49 岁女性和 1–17 岁儿童不要吃（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼肉，且当周不再吃其他鱼）。
+    - FDA/EPA 把鲨鱼列为汞含量最高、应避免的鱼，适用于孕妇、哺乳期、可能怀孕的女性以及 1–11 岁儿童。
+    - 汞存在于鱼肉中，去皮、去脂肪和烹饪都不能降低汞。
+    - 鲨鱼皮粗糙、牙小但锋利，解钩时戴手套或用钳子。
+regulations:
+  ca:
+    status: open
+    status_note: 全年、所有水深开放（虽属联邦 groundfish，但不受石斑类季节和水深限制）；南加离岸的 Groundfish Exclusion Areas 内禁捕。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 36 英寸（约 91 cm）全长
+    bag_limit: 每日 3 条（持有上限同为 3 条）。
+    methods: 钩钓；鱼叉、鱼枪和弓箭钓具也可用于鲨鱼（§28.95）。Pigeon Point 以南岸钓（含沙滩、码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。旧金山湾内一根线最多 3 个钩。
+    other:
+      - 从船上捕捞或持有豹纹鲨（联邦 groundfish）时，船上必须备有可随时使用的降压放流器（descending device）。
+      - 有尺寸限制的鱼不得在船上切片或以鱼片带上岸（§27.65(c)），豹纹鲨要整条带回；船钓须备开口至少 18 英寸的抄网，不足尺寸的鱼不能用 gaff。
+      - 南加离岸 8 处 Groundfish Exclusion Areas（Hidden Reef、Potato Bank、Cherry Bank 等）全年禁捕所有联邦 groundfish，含豹纹鲨。
+      - 很多豹纹鲨聚集地（如 La Jolla）在海洋保护区（MPA）内，禁止捕捞。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新，含 §28.56 Leopard Shark）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 旧金山湾区法规（San Francisco Bay District）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/SF-Bay
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+      - title: FDA/EPA Advice about Eating Fish
+        url: https://www.fda.gov/food/consumers/advice-about-eating-fish
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/520058171/medium.jpg
+  credit: (c) Brian Gratwicke, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/520058171

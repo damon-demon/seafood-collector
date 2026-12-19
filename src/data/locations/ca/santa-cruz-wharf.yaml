@@ -1,0 +1,126 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: 圣克鲁兹码头（Santa Cruz Wharf）
+name_en: Santa Cruz Municipal Wharf
+kind: pier
+activities: [ shore, boat ]
+coords: { lat: 36.9604, lng: -122.0203 }
+summary: 加州最长的木结构码头之一，免执照，几乎 24 小时开放，钓银汉鱼、鲭鱼、海鲫、比目鱼，捞石蟹；东边约 2 公里的 Santa Cruz Harbor 有全年营业的 Stagnaro 出租船，夏秋钓石斑，冬季钓沙鲽（sanddab）。
+species:
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: 夏秋成群，用串钩（sabiki）。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 码头靠岸一段对着沙滩的位置。
+  - id: california-halibut
+    activities: [ shore, boat ]
+    note: 春末到秋季，活饵底钓。
+  - id: rock-crab
+    activities: [ shore ]
+    note: 码头上用 hoop net，最小 4 英寸。
+  - id: blue-rockfish
+    activities: [ boat ]
+    note: 船钓 1/1–3/31 关闭。
+  - id: gopher-rockfish
+    activities: [ boat ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: black-rockfish
+    activities: [ boat ]
+    note: 近岸浅礁和北海岸（Davenport 以北）较多。
+  - id: olive-rockfish
+    activities: [ boat ]
+  - id: pacific-sanddab
+    activities: [ boat ]
+    note: 1–3 月石斑船钓关闭期间出租船的主打（flatfish 不受石斑季节限制）。
+best_time: 码头鲭鱼/银汉鱼夏秋；比目鱼 5–9 月；船钓石斑 4–12 月，冬季（1–3 月）出租船改钓沙鲽。
+access: 码头每天 5:00–次日 2:00 开放，码头上停车收费（费率见市政停车页面）；列入 CDFW 免执照公共码头名单。码头末端有维修工程（2025 Wharf End Interim Repair 等），部分区域可能围起，以现场为准。Santa Cruz 港东西防波堤也免执照，但与陆地相连的岩石段要执照。出租船不从码头出发，而是在 Santa Cruz Harbor（见下方船家）。
+mpa:
+  status: nearby
+  note: 码头不在保护区内。往西约 2 英里，从 Natural Bridges State Beach 到 Four Mile Beach 是 Natural Bridges SMR（平均低低潮线外 200 英尺以内），全禁——那一段海滩不能钓鱼、不能赶海。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Natural-Bridges
+hazards:
+  - 码头边缘有缺口和维修区，夜钓注意脚下；冬季风暴期间可能临时关闭。
+tips:
+  - Monterey 湾（Pigeon Point 到 Point Lobos）鳀鱼的休闲"只作饵"限制已于 2026-11-17 解除，但卫生部门仍建议不要吃鳀鱼内脏。
+  - 中部管理区（Pigeon Point 以南）休闲蟹笼另有鲸鱼保护限制，以 CDFW 公告为准。
+operators:
+  - name: Stagnaro Sport Fishing
+    url: https://www.stagnaros.com/
+    booking_url: https://fareharbor.com/embeds/book/stagnaro/?full-items=yes&flow=77519
+    phone: "(831) 427-2334"
+    landing: 先到 1718 Brommer St, Santa Cruz 办公室报到（开船前 60 分钟），船停在 Santa Cruz Harbor 西港 F Dock
+    boats: [ Velocity ]
+    trips:
+      - type: half-day
+        name: Deep Sea Half Day Cod Fishing
+        depart: "06:30"
+        duration: 约 5 小时
+        targets: [ blue-rockfish, vermilion-rockfish, olive-rockfish, lingcod ]
+        season: 4 月–12 月
+      - type: half-day
+        name: Nearshore Half Day Cod Fishing
+        duration: 约 4.5 小时
+        targets: [ blue-rockfish, black-rockfish, gopher-rockfish, olive-rockfish ]
+        season: 4 月–12 月
+        note: 近岸浅礁，离港不远，适合新手和晕船的人。
+      - type: three-quarter
+        name: Deep Sea 7 hour Cod Fishing
+        duration: 约 7 小时
+        targets: [ vermilion-rockfish, blue-rockfish, olive-rockfish, lingcod ]
+        season: 4 月–12 月
+      - type: twilight
+        name: Twilight Cod Fishing (nearshore)
+        duration: 约 4–5 小时
+        targets: [ blue-rockfish, black-rockfish, gopher-rockfish ]
+        season: 5 月–12 月
+        note: 傍晚班直接在码头报到。
+      - type: full-day
+        name: North Coast Cod Fishing - Full Day
+        duration: 约 9 小时
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, lingcod ]
+        season: 约 6 月–9/10 月，选定日子
+        note: 北上 Davenport 到 Pigeon Point 之间的礁区。
+      - type: half-day
+        name: Santa Cruz Sand Dab Fishing
+        duration: 约 4.5 小时
+        targets: [ pacific-sanddab ]
+        season: 1 月–3 月
+      - type: three-quarter
+        name: Salmon Fishing Trip
+        duration: 约 8 小时
+        targets: [ chinook-salmon ]
+        season: 视当年三文鱼开放期（2026 季 4/11 起）
+        note: 2026 季已结束，2027 季待 PFMC 春季会议决定。
+      - type: specialty
+        name: Albacore
+        targets: [ albacore ]
+        season: 7 月–11 月（视鱼情）
+        note: 暖水靠近时才加开，需电话询问。
+    note: 官网写明全年营业。中部管理区石斑船钓 1/1–3/31 关闭，此期间只有沙鲽船。各班次出发时间不固定，以订票页为准。
+sources:
+  - title: City of Santa Cruz - Santa Cruz Wharf
+    url: https://www.santacruzca.gov/Government/City-Departments/Parks-Recreation/Santa-Cruz-Wharf
+  - title: CDFW Natural Bridges SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Natural-Bridges
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Stagnaro Sport Fishing
+    url: https://www.stagnaros.com/
+  - title: Stagnaro Sport Fishing - Fishing Trips（航次、季节、报到地点）
+    url: https://www.stagnaros.com/fishtrips.html
+  - title: Stagnaro 订票页（FareHarbor）
+    url: https://fareharbor.com/embeds/book/stagnaro/?full-items=yes&flow=77519
+  - title: Santa Cruz Port District - Boat Charters（港内许可的出租船名单）
+    url: https://www.santacruzharbor.org/boat-charters
+  - title: CDFW 健康警告与渔业关闭（Monterey 湾鳀鱼）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+verified: 2026-12-14
+tide_station: { id: "9413745", name: "Santa Cruz, Monterey Bay", distance_km: 0.4 }

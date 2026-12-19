@@ -1,0 +1,76 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Marina del Rey 出海码头（Marina del Rey Sportfishing）
+name_en: Marina del Rey Sportfishing (Dock 52)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 33.971, lng: -118.4457 }
+summary: 洛杉矶西区（Santa Monica、Venice 一带）最近的 party boat 码头，3/4 日船在 Santa Monica 湾钓加州鲈、沙鲈、whitefish、sculpin，暖水时有黄尾和 bonito；港口南北防波堤免执照岸钓。
+species:
+  - id: kelp-bass
+    activities: [ boat ]
+  - id: barred-sand-bass
+    activities: [ boat ]
+  - id: ocean-whitefish
+    activities: [ boat ]
+  - id: california-scorpionfish
+    activities: [ boat ]
+    note: 俗称 sculpin，鳍刺有毒，抓时戴手套。
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: yellowtail
+    activities: [ boat ]
+    note: 暖水年份夏秋到初冬。
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 船钓全关。
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: 南北防波堤。
+best_time: 加州鲈、沙鲈 5–10 月；bonito、黄尾夏秋暖水；冬季以 whitefish、sculpin 和深水石斑为主（10–12 月石斑只能在 50 英寻以外），1–3 月船钓石斑关闭。
+access: Marina del Rey Sportfishing 在 Dock 52（Fiji Way，Fisherman's Village 一带）。官网 2026-12-14 查询时 SSL 证书异常打不开，订位和出发时间请打电话确认。16 岁以上出海要钓鱼执照。Marina Del Rey North Jetty、South Jetty 在 CDFW 免执照名单上（North Jetty 与陆地相连的石堤段要执照）。
+mpa:
+  status: none
+  note: 港口和 Santa Monica 湾中段没有海洋保护区。最近的是北边 Malibu 的 Point Dume SMR（全禁）和 Point Dume SMCA（只准潜水叉白海鲈和远洋鱼类），南边 Palos Verdes 半岛的 Point Vicente SMCA（No-Take）全禁、Abalone Cove SMCA 只准手抄网捞鱿鱼和潜水叉白海鲈/远洋鱼类。出租船跑远时由船长避开。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Dume
+hazards:
+  - 港口出口航道窄，周末帆船和小船多；冬季风暴浪大时不要上防波堤外侧。
+tips:
+  - FCEC（DDT/PCB 污染鱼类教育计划）把附近的 Venice Pier、Santa Monica Pier 列为"红区"，按 pvsfish.org 的建议控制食用量；加州鲈、比目鱼、鲭鱼、bonito、石斑类、sculpin 在其"较健康鱼类"名单上。
+  - 南部管理区 2026 石斑类：1/1–3/31 船钓关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；羊头鱼船钓 1/1–2 月底关闭。岸钓不受季节水深限制。
+operators:
+  - name: Marina del Rey Sportfishing
+    url: https://www.marinadelreysportfishing.com/
+    phone: "(310) 822-3625"
+    landing: Dock 52, Marina del Rey
+    boats: [ New Del Mar, Spitfire ]
+    trips:
+      - type: three-quarter
+        name: 3/4 Day
+        targets: [ kelp-bass, barred-sand-bass, ocean-whitefish, california-scorpionfish, pacific-bonito, california-sheephead ]
+        season: 全年
+        note: New Del Mar、Spitfire 几乎每天出船（SportfishingReport 有 2026-12 的每日渔获记录），冬季也有黄尾。出发时间请电话确认。石斑和羊头鱼季节限制见上。
+    note: 营业状态依据 SportfishingReport 的每日渔获；官网查询时打不开，详情以电话为准。
+sources:
+  - title: SportfishingReport - Marina Del Rey Sportfishing（地址、每日渔获）
+    url: https://www.sportfishingreport.com/landings/marina-del-rey-sportfishing.php
+  - title: SportfishingReport - New Del Mar（电话、渔获记录）
+    url: https://www.sportfishingreport.com/charter_boats/newdelmar.php
+  - title: CDFW Point Dume SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Dume
+  - title: CDFW Point Vicente SMCA / Abalone Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9410840", name: "Santa Monica, Municipal Pier", distance_km: 6.5 }

@@ -1,0 +1,47 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Crystal Cove 州立公园（Newport Coast）
+name_en: Crystal Cove State Park
+kind: rocky-intertidal
+activities: [ shore, dive ]
+coords: { lat: 33.5671, lng: -117.833 }
+summary: Newport Beach 和 Laguna Beach 之间 3 英里的礁石海岸，潮池非常漂亮——但整段在 Crystal Cove SMCA 内，潮池里任何生物都不能拿。保护区允许的是：竿钓或鱼枪捕鱼、抓龙虾和海胆（潜水或 hoop net），所以这里适合岸钓和秋冬夜潜抓龙虾，不适合赶海。
+species:
+  - id: spiny-lobster
+    activities: [ dive ]
+    note: SMCA 允许休闲抓龙虾；潜水只能徒手，须带龙虾报告卡，2026–27 季 10/2–3/17。潮池里不能抓。
+  - id: kelp-bass
+    activities: [ shore, dive ]
+    note: 礁石岸边或鱼枪。
+  - id: california-sheephead
+    activities: [ shore, dive ]
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 礁石之间的沙滩段，冬春。
+  - id: california-corbina
+    activities: [ shore ]
+    note: 夏季沙滩浅水。
+  - id: red-sea-urchin
+    activities: [ dive ]
+    note: SMCA 允许休闲采海胆，但不能从潮池采。
+best_time: 龙虾季 10 月–次年 3 月夜潜；corbina 夏季；看潮池用冬季负潮（只看不拿）。
+access: 州立公园日间 6:00 到日落开放，vehicle day use $15（节假日、周末 $20）。沿 PCH 有 Pelican Point、Reef Point 等多个停车场，下到海滩要走坡道或楼梯。2026-12-14 公园状态为"部分设施受限开放"：10 月起因大浪和海岸侵蚀部分区域临时关闭，Historic District 受涌浪和高潮影响。电话 (949) 494-3539。
+mpa:
+  status: inside
+  note: Crystal Cove SMCA 覆盖公园整段海岸：休闲只允许竿钓或鱼枪捕鱼类、抓龙虾和海胆；明文规定"禁止从潮池采集任何海洋生物"——青口、螺、螃蟹、章鱼、海藻、贝壳都不能拿。南边从 Abalone Point（Laguna Beach 北端）起紧接 Laguna Beach SMR，再往南是 Laguna Beach SMCA（No-Take），都全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Crystal-Cove
+hazards:
+  - 礁石区涌浪大时不要下水；夜潜结伴、带灯和潜水浮标。
+tips:
+  - 往南过了 Abalone Point 进入 Laguna Beach，就是全禁保护区，鱼也不能钓。
+  - Point Arguello 以南持年度执照钓鱼需要 Ocean Enhancement Validation。
+sources:
+  - title: CDFW Crystal Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Crystal-Cove
+  - title: CDFW Laguna Beach SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Laguna-Beach
+  - title: California State Parks - Crystal Cove SP
+    url: https://www.parks.ca.gov/?page_id=644
+verified: 2026-12-14
+tide_station: { id: "9410580", name: "Newport Bay Entrance, Corona del Mar", distance_km: 6.1 }

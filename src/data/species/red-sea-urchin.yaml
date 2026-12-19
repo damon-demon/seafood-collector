@@ -1,0 +1,58 @@
+name_zh: 红海胆
+name_en: Red Sea Urchin
+scientific: Mesocentrotus franciscanus
+aliases: [ 海胆, 大红海胆, Uni, 红胆 ]
+category: urchin-cucumber
+edibility: 5
+edibility_note: 海胆黄（性腺）就是日料里的 uni，加州红海胆是世界有名的 uni 产地之一；饱满程度看季节和当地海藻多少，空的也常见。
+activities: [ dive, tidepool ]
+summary: 加州海藻林里个头最大的海胆，金黄的海胆黄现开现吃，全年开放、无尺寸限制，北加也允许用水肺采。
+identification: |
+  壳（test）直径可达约 7 英寸（约 18 cm），是加州最大的海胆；棘又粗又长，可达约 3 英寸（约 7–8 cm）。
+  颜色从鲜红、橙红到深酒红甚至紫黑色都有，深色个体容易被当成紫海胆。紫海胆个头小得多（壳径一般不超过 4 英寸 / 约 10 cm），棘短而密、颜色是鲜艳的紫色。
+lookalikes:
+  - name: 紫海胆（Purple Sea Urchin）
+    species: purple-sea-urchin
+    note: 个头小、棘短、通体鲜紫。两种海胆分别各算限额；紫海胆在 Humboldt、Mendocino、Sonoma 三县潜水采集时每日 40 加仑且无持有上限，红海胆不适用这个特例。
+habitat: 低潮线以下的礁石区和海藻林，从极低潮时的潮池最低处到约 300 英尺（约 90 m）都有，常见于 10–80 英尺（约 3–25 m）的礁石缝和岩石平台上，靠吃漂流的海藻为生。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 自由潜或水肺潜水在礁石区找，戴厚手套用潜水刀或海胆耙从底部撬起放进网袋；极低负潮时偶尔能在潮间带最低处捡到小个的。
+  gear: 厚手套（能防刺）、潜水刀或海胆耙（urchin rake）、网袋、厚潜水服和配重；处理用厨房剪刀或海胆开壳器、小勺、冰盐水。
+  best_time: 全年开放，选浪小、能见度好的日子下水。海胆黄的饱满度随季节和食物变化，海藻（kelp）丰富的礁区通常更饱满。
+  tips: 北加很多地方已经变成"海胆荒漠"（urchin barren，只剩海胆没有海藻），那里的海胆往往又空又瘦；挑海藻边缘、个大、棘挺立有光泽的。带回后尽快处理，放久了海胆黄会化掉、变苦。
+eating:
+  taste: 海胆黄金黄到橙色，口感绵密如奶油，鲜甜带海水味；新鲜的完全不苦不腥。
+  prep: 用剪刀从底面中央的口部剪开一圈，倒掉内脏和海水，用小勺把 5 瓣海胆黄完整挖出，放在冰盐水里轻轻洗掉黑色杂质，沥干后尽快吃。
+  recipes: [ 海胆刺身（uni）, 海胆寿司/海胆丼, 海胆蒸蛋, 海胆奶油意面, 海胆炒饭 ]
+safety:
+  level: caution
+  notes:
+    - 棘刺能扎穿薄手套，扎进皮肤后容易断在里面、发炎；一定戴厚手套、穿潜水靴。
+    - 生吃要非常新鲜并全程冷藏，肠胃弱或免疫力低的人谨慎。
+    - 采海胆的礁石区涌浪大，潜水时注意浪涌把人推向礁石，不要单独下水。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，无尺寸限制。未能核实：法规条文（29.05、29.06）没有专门规定休闲采海胆可用的工具，本页工具建议来自常见做法。
+    license: 需要加州钓鱼执照（16 岁以上）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 35 个（每种海胆各自计算；持有上限同为 35 个）。
+    methods: 可自由潜或水肺采集。海胆是 Yankee Point（Monterey 县）以北少数允许用水肺采集的无脊椎动物之一（另外两类是岩扇贝和 Cancer 属螃蟹）。海胆在潮间带允许采集的名单上，潮池里也可以采。
+    other:
+      - 不能在州立海洋保护区（SMR）内采集；SMCA、SMP 按各自规定，出发前查 CDFW 互动地图。
+      - 紫海胆的 40 加仑限额（Humboldt、Mendocino、Sonoma 三县潜水）和 Caspar Cove 不限量（至 2029-04-01）只适用于紫海胆，红海胆仍是每日 35 个。
+    sources:
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.05、§29.06）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§29.05、§29.06 及无脊椎动物法规汇总表）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: Title 14 CCR §29.06 海胆（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.06
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/484400937/medium.jpeg
+  credit: (c) Paul Norwood, some rights reserved (CC BY-NC), uploaded by Paul Norwood
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/484400937

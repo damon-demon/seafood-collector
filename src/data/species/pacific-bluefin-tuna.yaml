@@ -1,0 +1,84 @@
+name_zh: 太平洋蓝鳍金枪鱼
+name_en: Pacific Bluefin Tuna
+scientific: Thunnus orientalis
+aliases: [ 蓝鳍, 黑鲔, 本鲔（Hon-maguro）, Bluefin, BFT, Cow（300 磅以上的大鱼） ]
+category: fish
+fish_group: pelagic
+edibility: 5
+edibility_note: 刺身级顶级食材，赤身、中腹、大腹（toro）口感层次分明；处理得当的话比餐厅的还新鲜。
+activities: [ boat ]
+summary: 南加外海最受追捧的大型金枪鱼，个体从 15 磅到 300 磅以上，力量惊人；州和联邦都限定每人每天 2 条。
+identification: |
+  身体粗壮呈纺锤形，背部深蓝黑色，腹部银白带浅色横纹或斑点；第二背鳍和臀鳍后方有一排黄色小鳍（finlet）、边缘黑色。
+  胸鳍很短，末端到不了第二背鳍起点——这是和长鳍金枪鱼、黄鳍金枪鱼最重要的区别。
+lookalikes:
+  - name: 长鳍金枪鱼（Albacore）
+    species: albacore
+    note: 胸鳍特别长，一直延伸到第二背鳍之后；尾鳍后缘有白边。限额不同（南加 10 条、北加 25 条）。
+  - name: 黄鳍金枪鱼（Yellowfin Tuna）
+    species: yellowfin-tuna
+    note: 体侧有金黄色纵带，第二背鳍和臀鳍（大鱼）很长、呈黄色，胸鳍较长；限额 10 条且计入 20 条总量。
+  - name: 大眼金枪鱼（Bigeye Tuna）
+    scientific: Thunnus obesus
+    note: 眼睛大、体型较胖，胸鳍中等长；限额与黄鳍相同（10 条，计入 20 条总量）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
+      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/313027551
+habitat: 外海表层洄游鱼，在南加主要出现在离岸数英里到 100 多英里的外海、海底隆起（bank）和群岛附近，追随 sardine、anchovy、鱿鱼和秋刀鱼群；水温和饵鱼决定位置，每年差别很大；暖水年份偶尔北到中加外海。
+distribution:
+  ca: [ bayarea, central, socal ]
+how_to:
+  methods: |
+    只能出船：用活 sardine/anchovy 飘钓（fly-line，常配细氟碳前导），铁板（flat-fall、knife jig）垂直钓，抛投水面系/重铁板打追饵鱼群，大鱼常用风筝（kite）或气球挂活饵/假鱿鱼。
+    自由潜鱼枪捕蓝鳍在法规上也允许，但只适合经验丰富的蓝水猎手。
+  gear: 视鱼大小：20–60 磅鱼用 30–60 磅线；100 磅以上需 80–130 磅线、大型双速渔轮和腰托（fighting belt/harness）。船家通常可租借重装备。
+  best_time: |
+    近年南加主力季节约 5–11 月，夏秋最好；暖水年份和饵鱼多的年份前后会延长，部分年份冬春也有报告。季节性和鱼的位置年年不同，跟船家最新渔获报告走。
+    出发港口：San Diego（Point Loma 的 H&M Landing、Fisherman's Landing、Point Loma Sportfishing、Seaforth/Mission Bay）为主，Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro、Redondo Beach、Oxnard/Ventura 也有船。
+    船型：南加一般是过夜船（overnight、1.5 日、2 日）或多日船；鱼近时也有一日船。常去钓区包括 San Clemente Island 周边、Tanner/Cortes Bank、9-Mile Bank 等外海 bank，以及 Coronado Islands 外侧和更南的墨西哥水域。
+  tips: |
+    一定要用最细能接受的前导和锋利小钩，蓝鳍眼尖。去墨西哥水域的行程需要墨西哥钓鱼执照（船家一般代办），并且蓝鳍每日 2 条的限额"不论在哪里钓到"都适用。
+    多日船报备后每人最多可带 3 天份，即最多 6 条蓝鳍。
+eating:
+  taste: 赤身瘦肉味浓，中腹、大腹油脂丰富入口即化；鱼颈、鱼尾肉也好吃。
+  prep: |
+    钓上立刻敲晕、切鳃放血（也可做 ike-jime 刺脑和通脊髓），尽快泡在冰+海水（slush）里把核心温度降下来，否则肉会"烧"（burnt tuna）变酸变色。
+    Point Conception 以南带鱼片上岸须按法规切成 6 块并分袋标注（见法规）。
+  recipes: [ 蓝鳍刺身（赤身/中腹/大腹）, 腌渍鲔鱼丼（Zuke-don）, 炙烤大腹, 香煎金枪鱼排配芝麻 ]
+safety:
+  level: caution
+  notes:
+    - 大型金枪鱼汞含量较高，孕妇、哺乳期妇女和儿童要限量。
+    - 金枪鱼保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），加热也破坏不了；钓上必须马上冰鲜。
+    - 大鱼搏斗时注意卷线和钓竿伤人，不要把线缠在手上。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放、无尺寸限制。州（14 CCR §28.38(b)）和联邦（50 CFR 660.721(b)，适用于加州外海美国专属经济区）都规定每人每日 2 条。
+    license: 需要加州钓鱼执照（16 岁以上）；出船时船家一般可代售执照。在墨西哥水域钓鱼须另遵守墨西哥法规。
+    min_size: 无最小尺寸
+    bag_limit: 每日 2 条，在普通鱼类每日 20 条总量之外另计；州法规定该限额适用于你持有的所有蓝鳍，不论在哪里（包括墨西哥水域）钓到。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。
+    other:
+      - 联邦规定（50 CFR 660.721）：限额按每 24 小时海上时间计算，不论一天出几趟；船长/船东负责确保不超限。
+      - 多日船：船东/船长向 CDFW 报备 Declaration for Multi-Day Fishing Trip 后，每人最多可持有 3 天份的每日限额（蓝鳍最多 6 条），但每个日历日仍不能超过 1 份每日限额；联邦规定认可这种多日持有。
+      - Point Conception（北纬 34°27′）以南，金枪鱼在船上切片或以鱼片带上岸，每条鱼须单独装袋、袋上写明物种名，并切成带皮的 6 块：4 条主肉（loin）、带两侧胸鳍的鱼颈整块、含肛门和两侧腹鳍的腹肉（州 §27.65(b)(11)，联邦 660.721(e) 同样要求）。
+      - 船上多人可以合计"船限额"（boat limit）继续钓，但从加州出发、在其他司法管辖区（如墨西哥）钓的鱼不适用船限额。
+      - 联邦 50 CFR 300.25(g) 的太平洋蓝鳍年度配额只针对商业渔船，不管休闲钓。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§28.38、§27.60、§27.65、§27.15）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: 14 CCR §28.38 Tunas（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.38
+      - title: 50 CFR §660.721 联邦休闲钓 HMS 限额（Cornell LII 条文）
+        url: https://www.law.cornell.edu/cfr/text/50/660.721
+      - title: 50 CFR §300.25 东太平洋金枪鱼（商业蓝鳍配额，Cornell LII 条文）
+        url: https://www.law.cornell.edu/cfr/text/50/300.25
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/708767034/medium.jpg
+  credit: (c) txbirdkid3, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/708767034

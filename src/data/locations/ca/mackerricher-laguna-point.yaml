@@ -1,0 +1,54 @@
+state: ca
+region: norcal
+zone: mendocino
+name_zh: MacKerricher 州立公园 Laguna Point（Fort Bragg）
+name_en: MacKerricher State Park - Laguna Point
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 39.4897, lng: -123.8037 }
+summary: Fort Bragg 以北 3 英里的平坦礁台，海豹常在岬角外礁石上晒太阳。整段海岸在 MacKerricher SMCA 内，但这个保护区允许按一般法规休闲捕捞——青口、紫海胆、石蟹都能合法采，两侧沙滩还能冲浪钓海鲫。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 礁台外缘；5/1–10/31 CDPH 隔离期不能吃。
+  - id: purple-sea-urchin
+    activities: [ tidepool ]
+    note: 潮间带徒手采按一般限额每日 35 个。
+  - id: rock-crab
+    activities: [ tidepool ]
+    note: 退潮石缝徒手抓，最小 4 英寸；CDPH 建议不要吃北加石蟹内脏。
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: 礁台石缝 poke poling。
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: 北边 Ten Mile Beach、南边 Virgin Creek Beach 沙滩冲浪钓，冬春最好。
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: black-rockfish
+    activities: [ shore ]
+best_time: 冬季大潮负潮（傍晚）与春季清晨负潮；海豹 3–6 月产仔期尽量远离岬角外侧礁石。
+access: 州立公园 6:00 到日落开放，vehicle day use $8（旺季、周末可能另有价格）。Laguna Point 停车场在公园主入口内，有木栈道和观海豹平台。2026-12-14 州立公园公告：通往 Laguna Point 潮池的楼梯因王潮（King Tides）损坏关闭；Mill Creek Rd 因大浪关闭，Haul Road 停车可用 Pudding Creek Beach、Silvergate、Virgin Creek、Ward Ave。出发前打 (707) 964-9112 确认。
+mpa:
+  status: partial
+  note: MacKerricher SMCA（北纬 39°27.12′–39°30.10′，约从 Glass Beach 北侧到 Ward Ave 一带）规定"按现行法规允许休闲和商业捕捞"，只禁止商业采集 bull kelp 和 giant kelp——所以按一般法规赶海、钓鱼都合法。北边紧接的 Ten Mile SMR 全禁，南边 Caspar 附近的 Point Cabrillo SMR 也全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/MacKerricher
+hazards:
+  - 礁台外侧直接面对涌浪，疯狗浪常见；礁面湿滑。
+  - 海豹受《海洋哺乳动物保护法》保护，靠近导致它们下水就算骚扰（罚款可达上万美元）。
+tips:
+  - 再往北过了约 39°30.1′N 就进入 Ten Mile SMR，任何东西都不能采，边界附近用 GPS 确认。
+  - 公园陆地部分的岩石、贝壳、植物受州立公园规定保护，不能带走。
+sources:
+  - title: CDFW MacKerricher SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/MacKerricher
+  - title: CDFW Ten Mile SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Ten-Mile
+  - title: California State Parks - MacKerricher SP
+    url: https://www.parks.ca.gov/?page_id=436
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+verified: 2026-12-14
+tide_station: { id: "9417426", name: NOYO HARBOR, distance_km: 7.1 }

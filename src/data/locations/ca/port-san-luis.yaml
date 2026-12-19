@@ -1,0 +1,102 @@
+state: ca
+region: central
+zone: central
+name_zh: Port San Luis（Harford 码头，Avila Beach）
+name_en: Port San Luis Harbor & Harford Pier
+kind: pier
+activities: [ shore, boat ]
+coords: { lat: 35.1696, lng: -120.7547 }
+summary: San Luis 湾西端的老渔港，Harford 码头和港口防波堤都免执照，钓鲭鱼、银汉鱼、比目鱼，捞石蟹；码头上的 Patriot Sportfishing 出租船 4–12 月出海钓石斑、Lingcod。Point San Luis 挡住西北风，比开阔海滩好钓。
+species:
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore, boat ]
+    note: 春夏码头底钓活饵；出租船小船班次也会顺带钓。
+  - id: rock-crab
+    activities: [ shore, boat ]
+    note: 码头上用 hoop net，最小 4 英寸；出租船有 Crab & Cod 组合。
+  - id: gopher-rockfish
+    activities: [ shore, boat ]
+    note: 防波堤石头边；岸钓不受石斑季节限制，船钓 1/1–3/31 关闭。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 中部管理区每人 2 条（与 sunset 合计）。
+  - id: copper-rockfish
+    activities: [ boat ]
+    note: 每人 1 条。
+  - id: brown-rockfish
+    activities: [ boat ]
+  - id: bocaccio
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: cabezon
+    activities: [ boat ]
+  - id: dungeness-crab
+    activities: [ boat ]
+    note: 出租船 Crab & Cod 组合；Point Conception 以北休闲蟹笼至少禁用到 2027-01-01。
+  - id: pacific-bonito
+    activities: [ boat ]
+    note: 暖水年份夏秋。
+best_time: 码头春到秋季，冬季风暴后水浑时较差；船钓石斑 4–12 月（1–3 月关闭）。
+access: Port San Luis Harbor District 管理（办公室 3950 Avila Beach Dr，805-595-5400，周一至五 8:00–16:30）。Harford Pier 和 Port San Luis Breakwater 在 CDFW 免执照名单上；Avila Pier 目前临时关闭。出租船在 Harford Pier 上（见下方船家）。
+mpa:
+  status: nearby
+  note: 港口和码头不在保护区内。西北边 Diablo Canyon 核电站到 Coon Creek 一段海岸是 Point Buchon SMR（全禁），外侧 Point Buchon SMCA 只准捕三文鱼和长鳍金枪鱼；岸上那一段是 PG&E 私人土地，须登记才能走步道。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Buchon
+hazards:
+  - 码头上车辆和作业渔船往来，注意避让。
+tips:
+  - quillback rockfish 全年禁止保留。
+  - 船上要更多选择可去北边 Morro Bay（Morro Bay Landing、Virg's Landing）。
+operators:
+  - name: Patriot Sportfishing
+    url: https://www.patriotsportfishing.com/
+    booking_url: https://patriot.fishingreservations.net/sales/
+    phone: "(805) 595-7200"
+    landing: Harford Pier, Avila Beach（Port San Luis）
+    boats: [ Patriot, Flying Fish, Sunny Day ]
+    trips:
+      - type: half-day
+        name: AM Half Day
+        depart: "07:00 / 08:00"
+        duration: 约 6 小时
+        targets: [ vermilion-rockfish, copper-rockfish, brown-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 部分班次一名付费大人可带一名 12 岁以下小孩免费（小孩也要预约）。小船 Sunny Day 只有约 4 个位，06:30 出发 5 小时，自由钓石斑、Lingcod、比目鱼、bonito。
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "07:00"
+        duration: 约 8 小时
+        targets: [ vermilion-rockfish, bocaccio, copper-rockfish, lingcod ]
+        season: 4 月–12 月
+      - type: full-day
+        name: Full Day
+        depart: "06:00"
+        duration: 约 10 小时
+        targets: [ vermilion-rockfish, bocaccio, copper-rockfish, lingcod ]
+        season: 4 月–12 月
+      - type: specialty
+        name: 8 hour Crab & Cod
+        duration: 约 8 小时
+        targets: [ rock-crab, dungeness-crab, vermilion-rockfish, lingcod ]
+        note: 官网价目表列有此组合，但 2026-12 时刻表上没有排班；开航日期以电话确认。Point Conception 以北休闲蟹笼至少禁用到 2027-01-01。
+    note: 官网写"4 月 1 日开季"——中部管理区石斑船钓 1/1–3/31 关闭，冬季（12–3 月）主做观鲸。开船前 1 小时报到；船票须 100% 预付，船上只收现金。
+sources:
+  - title: Port San Luis Harbor District
+    url: https://www.portsanluis.com/
+  - title: CDFW Point Buchon SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Buchon
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Patriot Sportfishing（航次、须知）
+    url: https://www.patriotsportfishing.com/
+  - title: Patriot Sportfishing - Contact（Harford Pier 地址）
+    url: https://www.patriotsportfishing.com/contact/
+  - title: Patriot Sportfishing 时刻表（FishingReservations）
+    url: https://patriot.fishingreservations.net/sales/?mode=table
+verified: 2026-12-14
+tide_station: { id: "9412110", name: PORT SAN LUIS, distance_km: 0.1 }

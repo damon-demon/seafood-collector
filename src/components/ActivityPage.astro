@@ -1,0 +1,142 @@
+---
+import Base from '../layouts/Base.astro';
+import MpaBadge from './MpaBadge.astro';
+import TideBox from './TideBox.astro';
+import {
+  buildSeasonData,
+  getAllSpecies,
+  getLocations,
+  getState,
+  getTempRules,
+  href,
+  locationPath,
+  mapsUrl,
+  speciesMap,
+} from '../lib/data';
+import { ACTIVITY_LABEL, KIND_LABEL, TRIP_LABEL } from '../lib/labels';
+import { TRIP_TYPES } from '../lib/schema';
+import type { Activity } from '../lib/schema';
+
+interface Props {
+  activity: Activity;
+}
+const { activity } = Astro.props;
+const label = ACTIVITY_LABEL[activity];
+const state = await getState();
+const guide = state.activities[activity];
+const allSpecies = await getAllSpecies();
+const sp = speciesMap(allSpecies);
+const locations = (await getLocations()).filter((l) => l.data.activities.includes(activity));
+const zones = state.zones.map((z) => z.id);
+const activitySpecies = allSpecies.filter((s) => s.data.activities.includes(activity));
+const rules = await getTempRules();
+const seasonData = buildSeasonData(allSpecies, zones, { tz: state.timezone, rules });
+const tideRegions = activity === 'tidepool' ? state.regions.filter((r) => r.tide_station) : [];
+
+const groups = state.regions
+  .map((r) => ({ region: r, list: locations.filter((l) => l.data.region === r.id) }))
+  .filter((g) => g.list.length > 0);
+---
+
+<Base title={label} active={activity} seasonData={seasonData} description={guide.intro}>
+  <section class="page-head">
+    <h1>{label}</h1>
+    <p class="lede">{guide.intro}</p>
+    <p class="lede-links">
+      <a href={href(`?act=${activity}`)}>可{label}的 {activitySpecies.length} 个物种 →</a>
+      <a href={href(`map/?act=${activity}`)}>在地图上看 →</a>
+    </p>
+  </section>
+
+  <section class="block rules-box">
+    <h2>{state.name_zh}{label}通用规定</h2>
+    <ul class="rule-list">{guide.rules.map((r) => <li>{r}</li>)}</ul>
+    {
+      guide.gear && guide.gear.length > 0 && (
+        <>
+          <h3>推荐装备</h3>
+          <ul class="gear">{guide.gear.map((g) => <li>{g}</li>)}</ul>
+        </>
+      )
+    }
+    <p class="sources-inline">
+      来源：{guide.sources.map((s, i) => (<>{i > 0 && ' · '}<a href={s.url} target="_blank" rel="noopener">{s.title}</a></>))}
+    </p>
+  </section>
+
+  {
+    tideRegions.length > 0 && (
+      <section class="block tides-overview">
+        <h2>未来 30 天负潮</h2>
+        <p class="muted small">负潮（低于平均最低低潮 MLLW 0 ft）时潮间带露出最多，是赶海最好的时机。按各区域代表性潮汐站计算，具体地点的潮汐见地点页。时间为加州当地时间。</p>
+        <div class="tides-grid">
+          {tideRegions.map((r) => (
+            <TideBox station={r.tide_station!} lat={r.tide_station!.lat} lng={r.tide_station!.lng} tz={state.timezone} mode="lows" days={30} title={r.name_zh} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <nav class="region-jump" aria-label="按区域跳转">
+    {groups.map((g) => <a href={`#${g.region.id}`}>{g.region.name_zh}<span>{g.list.length}</span></a>)}
+  </nav>
+
+  {
+    groups.length === 0 && <p class="empty">还没有收录{label}地点。</p>
+  }
+
+  {
+    groups.map((g) => (
+      <section id={g.region.id} class="region">
+        <header class="region-head">
+          <h2>{g.region.name_zh}</h2>
+          <p class="muted">{g.region.description}</p>
+        </header>
+        <div class="loc-grid">
+          {g.list.map((l) => {
+            const items = l.data.species.filter((s) => s.activities.includes(activity));
+            return (
+              <article class="loc-card">
+                <header>
+                  <p class="eyebrow">{KIND_LABEL[l.data.kind]}</p>
+                  <h3><a href={href(locationPath(l))}>{l.data.name_zh}</a></h3>
+                  <p class="loc-en">{l.data.name_en}</p>
+                  <MpaBadge status={l.data.mpa.status} />
+                </header>
+                <p class="loc-summary">{l.data.summary}</p>
+                {items.length > 0 && (
+                  <ul class="chips" aria-label={`可${label}物种`}>
+                    {items.map((s) => (
+                      <li>
+                        <a href={href(`species/${s.id}/`)} title={s.note}>
+                          <span class="dot" data-status={s.id} data-zone={l.data.zone} data-location={l.id} data-acts={activity} data-waters={(s.waters ?? l.data.waters)?.join(' ')} />
+                          {sp(s.id).data.name_zh}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {activity === 'boat' && l.data.operators && l.data.operators.length > 0 && (
+                  <p class="loc-ops small">
+                    <b>船家 {l.data.operators.length} 家</b>
+                    {' · '}
+                    {TRIP_TYPES.filter((t) => l.data.operators!.some((o) => o.trips.some((x) => x.type === t)))
+                      .map((t) => TRIP_LABEL[t])
+                      .join(' / ')}
+                  </p>
+                )}
+                <p class="loc-time"><b>最佳时间</b> {l.data.best_time}</p>
+                <p class="loc-links">
+                  <a href={href(locationPath(l))}>详情</a>
+                  <a href={mapsUrl(l.data.coords.lat, l.data.coords.lng)} target="_blank" rel="noopener">Google 地图</a>
+                </p>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+    ))
+  }
+  <p class="muted legend-note">物种前的圆点：<i class="dot-key dot-open"></i>今日开放 <i class="dot-key dot-noeat"></i>禁食期 <i class="dot-key dot-closed"></i>今日关闭/禁捕（按该地点所在管理区计算）</p>
+</Base>

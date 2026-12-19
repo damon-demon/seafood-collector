@@ -1,0 +1,176 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 文图拉 / 奥克斯纳德（Channel Islands Harbor、Ventura Harbor）
+name_en: Ventura & Oxnard (Channel Islands Harbor, Ventura Harbor)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 34.1642, lng: -119.2243 }
+summary: 去海峡群岛（Anacapa、Santa Cruz、Santa Rosa、San Miguel、San Nicolas）最近的出发港，钓石斑、加州鲈、羊头鱼、白海鲈；Ventura 码头在 2026 年 11 月风暴后受损关闭（据 2026-12 报道，重开时间以 Ventura 市公告为准）；岸钓可去 Port Hueneme 码头（见单独地点页）。
+species:
+  - id: kelp-bass
+    activities: [ boat ]
+    note: 夏季海藻林水面钓（活饵、铁板、软饵）。
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外，1/1–3/31 全关。
+  - id: lingcod
+    activities: [ boat ]
+  - id: white-seabass
+    activities: [ boat ]
+  - id: yellowtail
+    activities: [ boat ]
+  - id: spiny-lobster
+    activities: [ boat ]
+    note: 海峡群岛 hoop net（只能在允许捕龙虾的区域，如 Anacapa SMCA 允许，SMR 不行）；须带报告卡。
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: Ventura、Oxnard 沙滩冲浪钓。
+  - id: california-corbina
+    activities: [ shore ]
+    note: 夏季沙滩浅水，用沙蟹饵。
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: ocean-whitefish
+    activities: [ boat ]
+    note: 岛屿船和过夜船的大宗渔获，石斑关闭期也能钓。
+  - id: pacific-sanddab
+    activities: [ boat ]
+    note: 淡季出租船会跑深水 sanddab。
+  - id: pacific-barracuda
+    activities: [ boat ]
+    note: 夏季暖水时近岸和岛边。
+  - id: barred-sand-bass
+    activities: [ boat ]
+    note: 近岸半日船。
+best_time: 加州鲈、黄尾 6–10 月；白海鲈春季；龙虾 10 月–次年 3 月；1–3 月船钓石斑关闭，出租船改钓 whitefish、sanddab 等，并兼做观鲸。
+access: 两个港口相邻——Oxnard 的 Channel Islands Harbor 有 Channel Islands Sportfishing（4151 S. Victoria Ave）和 Hook's Landing（免费停车），北边 Ventura Harbor 有 Ventura Harbor Sportfishing（1500 Anchors Way Dr）。一般开船前 1 小时报到，执照、租竿和钓组可在 landing 现场买/租。Port Hueneme Pier 在 CDFW 免执照名单上；Ventura Pier 也在名单上，但目前因风暴受损关闭，去之前先查 Ventura 市公告。
+mpa:
+  status: nearby
+  note: 港口和沿岸码头不在保护区内。离港约 12 英里的 Anacapa 岛：东侧 Anacapa Island SMR 全禁；西侧 SMCA 只允许休闲捕龙虾和远洋鱼类（金枪鱼、黄尾、梭鱼等），不能钓石斑和加州鲈；岛周 20 英尺以浅禁止下网和笼；西 Anacapa 北侧褐鹈鹕育雏区 1/1–10/31 禁止进入（20 英寻以内）。其他岛也有多个 SMR/SMCA。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Anacapa-Island
+hazards:
+  - 外海和海峡下午风浪大，岛周涌浪强。
+tips:
+  - FCEC（DDT/PCB 污染鱼类教育计划）把 Ventura 一带码头列为"黄区"，按其建议控制食用量，详见 pvsfish.org。
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭；岸钓和潜水者不受季节水深限制。
+operators:
+  - name: Channel Islands Sportfishing
+    url: https://www.channelislandssportfishing.com/
+    booking_url: https://ciscos.fishingreservations.net/sales/
+    phone: "(805) 382-1612"
+    landing: 4151 S. Victoria Ave, Oxnard（Channel Islands Harbor）
+    boats: [ Aloha Spirit, Cobra, Gentleman, Indicator, Island Fox, Mirage, Speed Twin ]
+    trips:
+      - type: half-day
+        name: AM Half Day
+        depart: "08:00"
+        targets: [ kelp-bass, barred-sand-bass, california-halibut, pacific-sanddab ]
+        season: 全年
+        note: 冬季班表是 8:00–16:00 的加长半日（Extended 1/2 Day）；淡季也跑 sanddab。
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "06:00 / 07:00"
+        duration: 约 9–10 小时
+        targets: [ vermilion-rockfish, lingcod, ocean-whitefish, california-sheephead, white-seabass ]
+        season: 全年
+        note: Anacapa、Santa Cruz 等近岛。南部管理区 1/1–3/31 船钓石斑关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；羊头鱼船钓 1/1–2 月底关闭。
+      - type: full-day
+        name: Full Day
+        depart: "04:00 / 05:00"
+        duration: 约 11–12 小时
+        targets: [ vermilion-rockfish, lingcod, white-seabass, yellowtail, california-halibut ]
+        season: 全年
+        note: 可跑 Santa Rosa、San Miguel 等外岛；石斑季节和水深限制同上。
+      - type: overnight
+        name: Overnight
+        depart: "22:00"
+        duration: 约 20 小时（次日傍晚回港）
+        targets: [ white-seabass, california-halibut, yellowtail, vermilion-rockfish, ocean-whitefish, california-sheephead, lingcod ]
+        season: 全年
+        note: Mirage、Indicator；自带枕头和毯子，燃油附加费船上现金付。石斑季节和水深限制同上。
+    note: 船都是船东自营，landing 统一售票。官网还列有 1.5–3 天外岛船和黄昏（Twilight）航次，季节性开，以班表为准；冬春 Ranger 85 做观鲸。
+  - name: Ventura Harbor Sportfishing
+    url: https://www.venturasportfishing.com/
+    booking_url: https://ventura.fishingreservations.com/sales/
+    phone: "(805) 676-3474"
+    landing: 1500 Anchors Way Dr, Ventura（Ventura Harbor）
+    boats: [ Pacific Eagle, Californian, Island Spirit, Endeavor ]
+    trips:
+      - type: half-day
+        name: AM Half Day
+        depart: "08:00"
+        targets: [ kelp-bass, california-halibut, california-sheephead ]
+        season: 全年
+        note: Island Spirit；冬季班表写 8:00–16:00，回港时间以班表为准。
+      - type: full-day
+        name: Full Day
+        depart: "04:00"
+        duration: 约 12 小时
+        targets: [ vermilion-rockfish, lingcod, white-seabass, yellowtail, california-halibut ]
+        season: 全年
+        note: Pacific Eagle（Californian 约 6:00 出发）去海峡群岛。南部管理区 1/1–3/31 船钓石斑关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外。
+      - type: overnight
+        name: Overnight
+        depart: "22:00"
+        duration: 约 21 小时（次日傍晚回港）
+        targets: [ vermilion-rockfish, lingcod, white-seabass, yellowtail ]
+        note: Endeavor，不定期开散客票，其余时间包船；石斑季节和水深限制同上。
+  - name: Hook's Landing（Hook's Sportfishing）
+    url: https://www.hookslanding.net/
+    booking_url: https://hooks.fishingreservations.net/sales/
+    phone: "(805) 382-6233"
+    landing: 3600 Cabezone Cir. Suite 115, Oxnard（Channel Islands Harbor）
+    boats: [ Coroloma, Estella, New Hustler ]
+    trips:
+      - type: half-day
+        name: 1/2 Day
+        depart: "08:00"
+        targets: [ ocean-whitefish, california-sheephead, california-halibut, vermilion-rockfish ]
+        season: 全年
+        note: Estella；石斑季节和水深限制同下。
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "06:00"
+        duration: 约 10 小时
+        targets: [ vermilion-rockfish, ocean-whitefish, california-sheephead, lingcod, white-seabass ]
+        season: 全年
+        note: Coroloma。南部管理区 1/1–3/31 船钓石斑关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；羊头鱼船钓 1/1–2 月底关闭。
+      - type: overnight
+        name: Overnight
+        depart: "22:00"
+        duration: 约 21 小时（次日傍晚回港）
+        targets: [ vermilion-rockfish, ocean-whitefish, lingcod, white-seabass, yellowtail ]
+        season: 全年
+        note: New Hustler，自带睡袋和枕头；石斑季节和水深限制同上。
+    note: 船东各自经营，Hook's 只做售票代理；免费停车。
+sources:
+  - title: CDFW Anacapa Island SMR/SMCA 与 Special Closure
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Anacapa-Island
+  - title: Channel Islands Sportfishing
+    url: https://www.channelislandssportfishing.com/
+  - title: Channel Islands Sportfishing 航次类型
+    url: https://www.channelislandssportfishing.com/trip-types/
+  - title: Channel Islands Sportfishing 订票时刻表（FishingReservations）
+    url: https://ciscos.fishingreservations.net/sales/
+  - title: Ventura Harbor Sportfishing
+    url: https://www.venturasportfishing.com/
+  - title: Ventura Harbor Sportfishing 订票时刻表（FishingReservations）
+    url: https://ventura.fishingreservations.com/sales/
+  - title: Hook's Landing
+    url: https://www.hookslanding.net/
+  - title: Hook's Landing 订票时刻表（FishingReservations）
+    url: https://hooks.fishingreservations.net/sales/
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9411065", name: Port Hueneme, distance_km: 2.6 }

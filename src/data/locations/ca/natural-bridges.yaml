@@ -1,0 +1,41 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Natural Bridges 州立海滩潮池（Santa Cruz）
+name_en: Natural Bridges State Beach tidepools
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 36.9521, lng: -122.0571 }
+summary: Santa Cruz 西边最有名的潮池和海蚀拱，但潮池在 Natural Bridges SMR 内——"不摸不拿"，青口、螃蟹、海胆、海藻、贝壳都不能带走，也不能钓鱼。收录在这里是提醒；想合法赶海、岸钓，要去保护区以东的 West Cliff Drive 一带。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 保护区内绝对禁采。SMR 东端在 Natural Bridges 海滩一带（约西经 122°03.50′），以东 West Cliff Drive 沿岸的礁石不在保护区内，可以按一般法规采（5/1–10/31 隔离期不能吃）。
+    no_take: true
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 保护区内禁钓。可以去以东 West Cliff Drive、Lighthouse Point 一带礁石岸钓。
+    no_take: true
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 同上，只能在保护区外的海滩钓。
+    no_take: true
+best_time: 潮位 2 英尺以下时看潮池（州立公园建议），冬季傍晚和春季清晨负潮最好；只用来观察。
+access: 州立海滩 8:00 到日落开放，vehicle day use $10（老人 $9）。访客中心 10 月–次年 1 月每天 11:00–16:00 开放，有潮池地图；低潮的周末有导览。电话 (831) 423-4609。
+mpa:
+  status: inside
+  note: Natural Bridges SMR 从平均高潮线到平均较低低潮线外 200 英尺，沿岸从约西经 122°07.65′（Wilder Ranch 一带）到约西经 122°03.50′（Natural Bridges），禁止伤害、采集、持有任何生物、地质或文化资源。保护区只到低潮线外 200 英尺，更外侧的海域不在保护区内。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Natural-Bridges
+hazards:
+  - 只在退潮时进入潮池；疯狗浪、湿滑岩石和深色海藻很危险。
+tips:
+  - 州立公园明确潮池是"no touch and no take"，执法人员和志愿者常在现场。
+  - 往西的 Wilder Ranch 海岸同样在这个 SMR 内。
+sources:
+  - title: CDFW Natural Bridges SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Natural-Bridges
+  - title: California State Parks - Natural Bridges SB
+    url: https://www.parks.ca.gov/?page_id=541
+verified: 2026-12-14
+tide_station: { id: "9413745", name: "Santa Cruz, Monterey Bay", distance_km: 3.6 }

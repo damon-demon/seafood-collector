@@ -1,0 +1,156 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 纽波特海滩出海码头（Balboa 半岛：Newport Landing、Davey's Locker）
+name_en: Newport Beach Sportfishing (Newport Landing & Davey's Locker, Balboa)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 33.6027, lng: -117.8989 }
+summary: 橙县北部的两家老牌 party boat 码头都在 Balboa 半岛的 Balboa Village，相隔一个街区：半日船沿 Newport、Laguna、Huntington 海岸钓加州鲈、沙鲈、羊头鱼和 sculpin，3/4 日船常去 Catalina 岛钓黄尾、白海鲈，夏秋有过夜船追金枪鱼；旁边的 Balboa Pier、Newport Pier 免执照岸钓。
+species:
+  - id: kelp-bass
+    activities: [ boat, shore ]
+    note: 半日船主力（calico bass）；防波堤石头边也能岸钓。
+  - id: barred-sand-bass
+    activities: [ boat ]
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: california-scorpionfish
+    activities: [ boat ]
+    note: 钓友叫 sculpin，冬季半日船常见；背鳍有毒刺。
+  - id: ocean-whitefish
+    activities: [ boat ]
+    note: 冬季深水礁石常成群上钩。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 船上叫 red snapper。南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 全关。
+  - id: bocaccio
+    activities: [ boat ]
+    note: 深水石斑航次常见，季节水深限制同上。
+  - id: pacific-sanddab
+    activities: [ boat ]
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: pacific-barracuda
+    activities: [ boat ]
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: yellowtail
+    activities: [ boat ]
+    note: 3/4 日船去 Catalina 岛为主。
+  - id: white-seabass
+    activities: [ boat ]
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 夏秋过夜船，暖水年份半日船也可能碰到。
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+  - id: albacore
+    activities: [ boat ]
+    note: 过夜船去外海浅滩。
+  - id: pacific-mackerel
+    activities: [ boat, shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+    note: Balboa Pier、Newport Pier。
+best_time: 加州鲈、沙鲈、梭鱼、bonito 春夏；黄尾、白海鲈、金枪鱼夏秋（黄昏船 7–8 月）；10–12 月半日船以深水石斑、whitefish、羊头鱼、sculpin 为主；1–3 月船钓石斑关闭。
+access: Davey's Locker 在 Balboa Pavilion（400 Main St），Newport Landing 在 309 Palm St #A，两家相隔一个街区。船票以官网为准；16 岁以上须有钓鱼执照，两家码头店都卖一日执照。Balboa Pier、Newport Beach Pier 免执照；Newport Harbor 南北防波堤也在免执照名单上，但与陆地相连的岩石段要执照。
+mpa:
+  status: nearby
+  note: 出海码头和 Balboa、Newport 两座码头不在保护区内。港湾北端 PCH 以北的 Upper Newport Bay SMCA 只准从岸上竿钓鱼类，其他一律禁止；港口出口往南从 Corona del Mar（约 33°35.4′N）起是 Crystal Cove SMCA：允许竿钓或叉鱼、捕龙虾和海胆，但禁止从潮池采集任何生物；再往南 Laguna Beach 的 Abalone Point 到 Goff Island 是 Laguna Beach SMR，Goff Island 到 Table Rock 是 Laguna Beach SMCA（No-Take），全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Crystal-Cove
+hazards:
+  - 港口西侧防波堤旁的 The Wedge 夏季南涌浪极大，不要在那里下水或站在堤头。
+  - 夏季港内游船和小船很多，进出港注意避让。
+tips:
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；1/1–3/31 船钓全关。岸钓和潜水者不受季节水深限制。
+  - 过夜/多日船可能进入墨西哥海域，报到时要买墨西哥一日钓鱼许可（船家会提前说明）。
+  - Giant sea bass（巨型黑鲈）、garibaldi 全州禁捕，误钓立即放生。
+operators:
+  - name: Davey's Locker Sportfishing
+    url: https://daveyslocker.com/deep-sea-fishing/
+    booking_url: https://daveyslocker.rezdy.com/catalog/88490/deep-sea-fishing
+    phone: "(949) 673-1434"
+    landing: 400 Main St, Newport Beach（Balboa Pavilion）
+    boats: [ Freelance, Western Pride, Blackfish, Thunderbird ]
+    trips:
+      - type: half-day
+        name: 1/2 Day Fishing
+        depart: "06:00 / 09:00 / 12:30"
+        duration: 约 5–6 小时
+        targets: [ kelp-bass, barred-sand-bass, california-sheephead, california-scorpionfish, pacific-bonito, pacific-barracuda ]
+        season: 全年
+        note: 沿海岸礁石和近岸水域钓；季节性有限载班（人数减半）。冬季多钓深水石斑和 whitefish。南部管理区 1/1–3/31 船钓石斑关闭、10/1–12/31 近岸石斑关闭（陆架石斑只能在 50 英寻以外）；羊头鱼船钓 1/1–2 月底关闭。
+      - type: twilight
+        name: Twilight
+        depart: "19:00"
+        duration: 约 5 小时
+        targets: [ kelp-bass, barred-sand-bass, pacific-barracuda, pacific-bonito ]
+        season: 夏季（以订票页为准）
+      - type: three-quarter
+        name: 3/4 Day / Extended 3/4 Day
+        depart: "07:00"
+        duration: 约 10 小时（Extended 06:30–18:30 约 12 小时）
+        targets: [ yellowtail, white-seabass, pacific-bonito, pacific-barracuda, kelp-bass, california-sheephead ]
+        season: 全年
+        note: 另有限载 Extended 3/4（06:00–18:00）。
+      - type: overnight
+        name: Overnight
+        depart: "21:00"
+        duration: 约 22 小时（次日 19:00 回）
+        targets: [ yellowtail, white-seabass, yellowfin-tuna, albacore, pacific-bluefin-tuna, dorado ]
+        season: 夏秋为主
+        note: 可能进入墨西哥海域，届时报到时须买墨西哥一日钓鱼许可。
+  - name: Newport Landing Sportfishing
+    url: https://newportlanding.com/fish.htm
+    booking_url: https://newportlanding.rezdy.com/catalog/91378/fishing-reservation-page
+    phone: "(949) 675-0550"
+    landing: 309 Palm St #A, Newport Beach
+    trips:
+      - type: half-day
+        name: 1/2 Day
+        duration: 约 5–6 小时
+        targets: [ kelp-bass, barred-sand-bass, california-sheephead, california-scorpionfish, pacific-barracuda, pacific-bonito ]
+        season: 全年（每天多班）
+        note: 沿 Laguna Beach、Newport、Huntington 海岸钓，偶尔有黄尾、白海鲈；季节性有限载班。石斑和羊头鱼的季节限制同 Davey's Locker。
+      - type: twilight
+        name: Twilight
+        duration: 约 5–6 小时
+        targets: [ kelp-bass, barred-sand-bass, pacific-barracuda, pacific-bonito ]
+        season: 7–8 月
+      - type: three-quarter
+        name: 3/4 Day / Extended 3/4
+        depart: "07:00"
+        duration: 约 10 小时（Extended 约 12 小时）
+        targets: [ yellowtail, white-seabass, pacific-bonito, kelp-bass, pacific-barracuda ]
+        season: 全年
+        note: 常去 Catalina 岛；开船日期以订票页为准。
+      - type: overnight
+        name: Overnight
+        depart: "21:00"
+        duration: 约 22 小时（次日 19:00 回）
+        targets: [ yellowtail, white-seabass, yellowfin-tuna, albacore, pacific-bluefin-tuna, dorado ]
+        season: 夏秋为主
+        note: 去 San Clemente 岛、Catalina 岛或外海浅滩。
+sources:
+  - title: Davey's Locker - Deep Sea Fishing（航次与出发时间）
+    url: https://daveyslocker.com/deep-sea-fishing/
+  - title: Davey's Locker 鱼获报告
+    url: https://daveyslocker.com/fish-count/
+  - title: Newport Landing Sportfishing - Fishing Trips
+    url: https://newportlanding.com/fish.htm
+  - title: Newport Landing 鱼获报告
+    url: https://newportlanding.com/fishcount.htm
+  - title: CDFW Upper Newport Bay SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Upper-Newport-Bay
+  - title: CDFW Crystal Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Crystal-Cove
+  - title: CDFW Laguna Beach SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Laguna-Beach
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9410583", name: "Balboa Pier, Newport Beach", distance_km: 0.3 }

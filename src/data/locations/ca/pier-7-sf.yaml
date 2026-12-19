@@ -1,0 +1,51 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: 旧金山 Pier 7（Embarcadero 钓鱼码头）
+name_en: Pier 7 Public Fishing Pier, The Embarcadero
+kind: pier
+activities: [ shore ]
+coords: { lat: 37.7994, lng: -122.3955 }
+summary: 市中心 Embarcadero 旁的长木栈码头，免执照，交通最方便。钓条纹鲈、银汉鱼、海鲫，冬季鲱鱼进湾时可以钓鲱鱼，hoop net 捞石蟹；这里在旧金山湾内，珍宝蟹全年禁捕。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 每日 2 条、最小 18 英寸；湾内一根线最多 3 个钩。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: pacific-herring
+    activities: [ shore ]
+    note: 约 12 月–次年 3 月鲱鱼进湾产卵时用小钩串钩钓；湾内一根线最多 3 个钩，现成的 Sabiki 要剪到 3 个钩以内。限额见物种页。
+  - id: pile-perch
+    activities: [ shore ]
+    note: 湾内海鲫（shiner perch 除外）4/1–7/31 禁捕，其余时间合计每日 5 条。
+  - id: rock-crab
+    activities: [ shore ]
+    note: Hoop net，公共码头每人最多 2 个；最小 4 英寸。湾内夜间只能从岸上（含码头）采无脊椎动物。
+  - id: leopard-shark
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 夏秋偶有。
+best_time: 鲈鱼 5–10 月；鲱鱼 12 月–次年 3 月；平潮前后水流慢时最好钓。
+access: Port of San Francisco 管理，在 The Embarcadero 与 Broadway 路口，列入 CDFW 免执照名单。周边是收费路边停车和停车场，坐 F 线电车或 BART Embarcadero 站步行可到。
+mpa:
+  status: none
+  note: 不在海洋保护区内。属于旧金山湾水域，适用湾内专门规定（见 tips）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 码头边水深流急，冬季风大，小孩注意看护。
+tips:
+  - 珍宝蟹在旧金山湾和 San Pablo 湾全年禁捕，捞上来马上放回。
+  - 旧金山湾内钓鱼每人只能用 1 条线、最多 3 个钩（码头上也一样）。
+  - 加州环境健康危害评估办公室（OEHHA）对旧金山湾鱼类有食用建议，条纹鲈、豹纹鲨等大型鱼汞含量较高，孕妇和儿童尤其要少吃。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（湾内钩数 §28.65、海鲫 §27.60、珍宝蟹 §29.85）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: OEHHA 旧金山湾鱼类食用建议
+    url: https://oehha.ca.gov/fish/advisories/san-francisco-bay
+verified: 2026-12-14
+tide_station: { id: "9414317", name: "Rincon Point, Pier 22 1/2", distance_km: 1.3 }

@@ -1,0 +1,76 @@
+name_zh: 黄尾鰤
+name_en: California Yellowtail
+scientific: Seriola dorsalis
+aliases: [ 黄尾, Yellowtail, Yellows, 油甘鱼（同属鰤鱼）, Forkie（小黄尾）, Mossback（大黄尾） ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 肉质紧实、油脂适中，做刺身、照烧、烤鱼颈都好吃；一定要现场放血冰鲜，否则容易有腥味。
+activities: [ boat, dive ]
+summary: 南加夏季外海和群岛的明星鱼，力气大、会钻礁石，是半日到多日船的主要目标之一，也是自由潜鱼枪的热门猎物。
+identification: |
+  身体修长呈纺锤形，背部蓝绿到橄榄色，腹部银白；从吻部到尾柄有一条明显的黄铜色/黄色纵带，尾鳍鲜黄、深叉形。
+  加州常见 5–25 磅；10 磅以下的小鱼俗称 Forkie，20 磅以上的大鱼俗称 Mossback。
+lookalikes:
+  - name: 高体鰤（Almaco Jack）
+    scientific: Seriola rivoliana
+    note: 体更高、更扁，背鳍和臀鳍前端呈镰刀状，没有明显黄色纵带；在加州少见，按普通鱼 20 条总量、单种 10 条计。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/166671542/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/166671542
+  - name: 黄尾石斑（Yellowtail Rockfish）
+    scientific: Sebastes flavidus
+    note: 只是名字像，是北中加的石斑类（groundfish），按石斑法规管理，别搞混。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/106972140/medium.jpg
+      credit: (c) KJ, some rights reserved (CC BY-NC), uploaded by KJ
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/106972140
+habitat: 外海表层到中层的洄游鱼，喜欢有饵鱼聚集的礁石、海藻林外缘、海底隆起（bank）、海峡群岛和漂浮海藻（paddy）附近，水温约 62°F（约 17°C）以上最活跃。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: 出船为主：用活 sardine、anchovy、鱿鱼飘钓（fly-line），或用铁板（surface iron / yo-yo iron）抛投、上下抽；在群岛礁区常用 dropper loop 挂活鱿鱼贴底。自由潜在海藻林外缘用鱼枪。
+  gear: 中重型船竿配 25–40 磅线（在礁区用 40–60 磅），2/0–4/0 活饵钩，配 7–8 英尺铁板竿；鱼枪建议 110 cm 以上并配浮标线。
+  best_time: |
+    大约 4–10 月为主，夏季最旺；暖水年份季节更长、鱼群会北上到 Santa Barbara/Channel Islands 一带。
+    出发港口：San Diego（Point Loma 各码头、Mission Bay）、Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro、Redondo Beach、Marina del Rey、Oxnard/Ventura、Santa Barbara。
+    常去钓区：Coronado Islands（墨西哥水域）、La Jolla 海藻林、Catalina、San Clemente Island、Channel Islands 及外海 bank 和漂浮海藻。
+  tips: |
+    半日船偶尔能碰到近岸黄尾，但更稳的是 3/4 日、一日或 1.5 日过夜船。去 Coronado Islands 等墨西哥水域通常需要墨西哥钓鱼执照，船家一般会代办，订票时确认。
+    中鱼后马上收紧刹车、把鱼拉离礁石；24 英寸以下的小鱼每人最多只能留 5 条。
+eating:
+  taste: 肉色淡粉到乳白，脂肪集中在腹部和鱼颈，生吃清甜有嚼劲，熟吃紧实不柴。
+  prep: |
+    钓上立刻切鳃放血、泡冰水（冰+海水）；回家后去皮、去暗红色血合肉可减少腥味。
+    腹肉和肌肉里有时会有寄生虫（俗称 spaghetti worm），切掉即可；要生吃建议先冷冻（-20°C / -4°F 以下至少 7 天）。
+  recipes: [ 黄尾刺身/寿司（先冷冻）, 照烧黄尾, 盐烤鱼颈（Kama）, 鱼头豆腐味噌汤 ]
+safety:
+  level: caution
+  notes:
+    - 鰤鱼类保存不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning：面红、头痛、心悸），钓上必须马上冰鲜。
+    - 大型肉食鱼会累积汞，孕妇和儿童不宜大量食用。
+    - 有寄生虫的可能，生吃前先冷冻。
+regulations:
+  ca:
+    status: open
+    license: 需要加州钓鱼执照（16 岁以上）；出船时船家一般可代售一日执照。进入墨西哥水域需另遵守墨西哥法规。
+    min_size: 24 英寸（约 61 cm）叉长（fork length，吻端到尾叉中央），但每人每天可保留最多 5 条小于 24 英寸的鱼。
+    bag_limit: 每日 10 条（其中最多 5 条可小于 24 英寸叉长），计入普通鱼类每日 20 条总量。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。
+    other:
+      - 船上可以切鱼片：每片至少 17 英寸（约 43 cm）长，但最多可有 10 片短于 17 英寸；每片须保留一块 1 英寸见方的鱼皮。
+      - 船钓必须随船备有口径不小于 18 英寸（约 46 cm）的抄网；不得用鱼钩（gaff）钩取小于尺寸的鱼。
+      - 黄尾属于 pelagic finfish：部分 SMCA（Naples、Point Dume、Abalone Cove、Farnsworth Onshore、Swami's 等）允许以鱼枪捕 pelagic finfish，其余 MPA 内禁止捕捞，下水前查清边界。
+      - 在报备过的多日船行程（Declaration for Multi-Day Fishing Trip）上，最多可持有 3 天的每日限额，但每个日历日仍不能超过 1 份每日限额。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§28.37、§27.60、§27.65、§27.15、§28.65、§28.90、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/83112837/medium.jpg
+  credit: (c) martinmoscovich, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/83112837

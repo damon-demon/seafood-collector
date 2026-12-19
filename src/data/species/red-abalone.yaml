@@ -1,0 +1,68 @@
+name_zh: 红鲍鱼
+name_en: Red Abalone
+scientific: Haliotis rufescens
+aliases: [ 鲍鱼, 红鲍, Ab ]
+category: snail
+edibility: 5
+edibility_note: 曾是北加最珍贵的休闲海鲜，足肉厚实鲜甜；但目前全面禁捕，野生鲍鱼不能采也不能持有，想吃只能买养殖的。
+activities: [ dive, tidepool ]
+summary: 世界上最大的鲍鱼，曾是北加自由潜的招牌猎物；因海藻林崩溃数量骤减，2018 年起禁捕，至少关闭到 2036-04-01。
+identification: |
+  壳可达约 12 英寸（约 30 cm），是世界上最大的鲍鱼；壳外砖红色，壳缘有一圈明显的红边，表面常长满附着生物。
+  壳上有一排 3–4 个开着的、略微隆起的呼吸孔；足和外套膜（裙边）呈黑色。用强壮的腹足吸在岩石上。
+lookalikes:
+  - name: 其他鲍鱼（黑鲍、绿鲍、粉鲍、白鲍、平鲍、斑鲍等）
+    scientific: Haliotis cracherodii
+    note: 全加州所有鲍鱼都禁止采集和持有；其中黑鲍和白鲍还是联邦濒危物种。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/33549799/medium.jpeg
+      credit: (c) Jeff Goddard, some rights reserved (CC BY-NC), uploaded by Jeff Goddard
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/33549799
+  - name: 猫头鹰帽贝（Owl Limpet）
+    species: owl-limpet
+    note: 椭圆形单壳、壳上没有呼吸孔、壳顶只有一个尖，个头小得多；潮间带可以合法采（默认每日 35 个）。
+habitat: 北加和中加外海的礁石区与海藻林，从低潮线（潮池最低处）到约 60 英尺（约 18 m）的岩缝、岩壁下和大石底下，靠吃海藻（kelp）为生。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 目前禁捕：不能采集、不能持有，只能在潜水或赶海时观赏、拍照。不要撬动或翻动它们。
+  gear: 不适用（禁捕）。
+  best_time: 不适用：全年禁捕，至少到 2036-04-01。
+  tips: 看到有人偷采鲍鱼，可以通过 CalTIP 匿名举报：电话 (888) 334-2258，或发短信到 TIP411（847411）。
+eating:
+  taste: 足肉厚实，切片敲松后煎，鲜甜有嚼劲（只能吃养殖鲍）。
+  prep: 野生鲍鱼禁止持有；加州有持牌的红鲍养殖场，可以买养殖红鲍。去壳、去内脏，刷掉黑色外膜，切厚片用肉锤敲松再下锅。
+  recipes: [ 香煎鲍鱼排（abalone steak，养殖鲍）, 蚝油扣鲍鱼, 鲍鱼鸡粥 ]
+safety:
+  level: low
+  notes:
+    - 持有野生鲍鱼违法：所有加州海域禁止采集和持有任何鲍鱼。
+    - 北加外海礁石区浪大、水冷、能见度差，过去每年都有采鲍潜水员遇险，观赏潜水也要结伴、看好海况。
+regulations:
+  ca:
+    status: closed
+    status_note: 全加州海域禁止采集和持有任何鲍鱼（14 CCR 29.15(a)）。北加红鲍休闲渔业自 2018 年关闭；加州渔猎委员会于 2025-12-10/11 一致投票再延长 10 年，至少关闭到 2036-04-01。CDFW 没有预计的重开日期，在数量继续下降期间"非常不可能"重开。南加的鲍鱼渔业自 1997 年起就已关闭。
+    license: 禁捕期间，任何执照或报告卡都不能合法采集或持有鲍鱼。
+    seasons:
+      - open: []
+        note: 全年关闭，至少到 2036-04-01；届时是否重开取决于渔猎委员会的新规定。
+    methods: 禁止以任何方式采集。
+    other:
+      - 关闭原因：2014 年海洋热浪后北加海藻林崩溃、紫海胆暴增，红鲍因缺食大量饿死，数量下降约 85%，海岸上出现大量刚死的空壳。
+      - CDFW 正在把鲍鱼管理从 2005 年的《鲍鱼恢复与管理计划》（ARMP）过渡到红鲍渔业管理计划（Red Abalone FMP），仍在制定中。
+    sources:
+      - title: CDFW 鲍鱼（Abalone）
+        url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Abalone
+      - title: CDFW 新闻 2025-12：渔猎委员会将红鲍休闲渔业关闭延长至 2036 年
+        url: https://wildlife.ca.gov/News/Archive/california-fish-and-game-commission-extends-red-abalone-recreational-fishery-closure-finds-cesa-listing-of-bear-lake-buckwheat-warranted
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.15）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§29.15）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/3647914/medium.JPG
+  credit: (c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/3647914

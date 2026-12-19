@@ -1,0 +1,106 @@
+name_zh: 大杜父鱼
+name_en: Cabezon
+scientific: Scorpaenichthys marmoratus
+aliases: [ 杜父鱼, 加州大杜父鱼, marbled sculpin ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 肉厚、白、紧实，味道很好；但鱼卵有毒，绝对不能吃。
+activities: [ shore, boat, dive ]
+summary: 加州最大的杜父鱼（sculpin），大头大嘴、花纹斑驳，礁石岸边、海藻林都能钓到，肉好吃——但鱼卵有毒。
+identification: |
+  头特别大、身体粗壮，皮肤光滑无鳞；每只眼睛上方有一根肉质须，吻部中间也有一根。胸鳍宽大像扇子。
+  体色变化大：红褐、绿褐、灰色，布满深浅斑驳的云纹。最大可达约 1 m，常见 40–60 cm。肉有时呈蓝绿色（无害，煮熟变白）。
+lookalikes:
+  - name: 灵鳕（Lingcod）
+    species: lingcod
+    note: 灵鳕有鳞、身体修长、满口尖牙；cabezon 无鳞、眼上有须、牙小。两者限额不同。
+  - name: 加州鲉 / 南加俗称的 "sculpin"（California Scorpionfish）
+    species: california-scorpionfish
+    note: 南加钓友说的 sculpin 其实是 California scorpionfish，背鳍硬刺有毒、扎到非常痛；它有鳞、体型小、体侧有深色斑点，另有每日 5 条的单独限额。
+  - name: 其他小型杜父鱼（Red Irish Lord、Buffalo Sculpin 等）
+    scientific: Hemilepidotus hemilepidotus
+    note: 个头小得多，北加潮池和岸边常见，同样不要吃来路不明的鱼卵。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/588322337/medium.jpg
+      credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/588322337
+habitat: 岩礁潮间带到约 100 m 深的礁石、海藻林底部，常趴在礁石上或缝隙口不动；浪大的外海礁石岸很多。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 岸钓在礁石缝、浪花区底部钓（螃蟹、虾、鱿鱼、贻贝做饵）；poke-poling 也常钓到；船钓贴底；潜水用鱼枪（它常趴着不动，很好打）。
+  gear: 中型岸竿或船竿、20–30 磅线，1/0–3/0 钩配滑动铅或铅头钩；岸钓准备耐磨前导，礁石区容易挂底。
+  best_time: 船钓 4 月开季后都可以；冬春是繁殖期，雄鱼在浅水守卵。低潮、浪小的日子岸钓最好。
+  tips: 喜欢吃螃蟹，用小螃蟹或蟹肉做饵很有效；咬口重但会往缝里钻，中鱼后要立刻把它拉离礁石。
+eating:
+  taste: 白肉厚实、微甜，口感介于石斑和龙虾肉之间；蓝绿色肉煮熟后变白，味道一样。
+  prep: 宰杀时小心去除内脏，鱼卵（橙黄或红色卵块）直接丢弃，别让它混进鱼肉或汤里；可以切片（规定必须带鱼皮），头大肉少，适合煲汤。
+  recipes: [ 清蒸大杜父鱼, 杜父鱼头豆腐汤, 椒盐鱼块, 红烧鱼块 ]
+safety:
+  level: caution
+  notes:
+    - 鱼卵有毒：cabezon 的卵含毒素，误食会引起剧烈呕吐、腹泻等中毒症状，加热不能消除。只吃肉，鱼卵一律丢掉，也不要拿来喂宠物。
+    - 鱼肉本身可以正常食用；部分个体肉呈蓝绿色，是天然色素，无害。
+regulations:
+  ca:
+    status: open
+    status_note: 以上为 2026 年现行规定（CDFW 总表 2026-06-23 更新；截至 2026-12-11 无 groundfish 临时变更）。2027 年：联邦 2027–28 规则已于 2026-11-30 公布（只管离岸 3 海里外的联邦水域），CDFW 尚未公布 2027 年州规定（FGC 的"休闲 groundfish 自动与联邦一致"规则制定仍待定），2027 年出海前以 CDFW 总表为准。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但季节、限额规定照常适用。
+    min_size: 无最小尺寸（2026 年现行规定；很多旧资料写的最小尺寸已不适用）
+    bag_limit: 计入 RCG 复合体（所有石斑 + cabezon + kelp/rock greenling）每人每日合计 10 条，cabezon 本身最多 10 条
+    seasons:
+      - zones: [ northern ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭，任何水域都不得持有。
+        activities: [ boat ]
+      - zones: [ mendocino ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ san-francisco ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。Cordell Bank 全年禁止钓任何 groundfish。
+        activities: [ boat ]
+      - zones: [ central ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "04-01", to: "06-30" }
+        note: 1/1–3/31 关闭；4/1–6/30 全水深开放。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "07-01", to: "09-30" }
+        note: 仅限 50 英寻（300 英尺）RCA 线以内（向岸一侧）。10/1–12/31 船钓关闭，且在南区所有水域都不得持有（不能带着别区钓的经过）。
+        activities: [ boat ]
+    methods: 钓鱼时每人限一根线、最多两个钩（双钩/三本钩算一个钩）；可用鱼枪。从船上钓必须随身带可立即使用的 descending device（放流减压器）。
+    other:
+      - 岸钓（沙滩、礁石、码头、防波堤等与岸相连的地方）和鱼枪潜水不受季节和水深限制，全年可捕；但岸钓不能用任何船只辅助，船钓关闭期从船上下水打鱼时船上只能带鱼枪类装备。
+      - 鱼片：可在船上切片，无最小长度，但必须带整块鱼皮。
+      - 某管理区全区关闭（或已超出该区限额）时，即使鱼是在别区合法钓的也不能在该区持有。
+      - 南加 8 个 Groundfish Exclusion Areas 全年禁止捕 cabezon；海洋保护区（MPA）内按各 MPA 规定。
+    sources:
+      - title: CDFW 休闲 Groundfish 法规总表（2026-06-23 更新）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.20–27.50、28.28、27.65）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.28 Cabezon（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.28
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
+        url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/112504004/medium.jpeg
+  credit: (c) Sara Thiebaud, some rights reserved (CC BY-NC), uploaded by Sara Thiebaud
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/112504004

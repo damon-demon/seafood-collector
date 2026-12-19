@@ -1,0 +1,70 @@
+name_zh: 马蛤
+name_en: Gaper Clam (Horse Clam)
+scientific: Tresus nuttallii, Tresus capax
+aliases: [ Gaper 蛤, 马脖子蛤, 假象拔蚌, horse clam, horseneck clam, Pacific gaper, fat gaper ]
+category: clam
+edibility: 3
+edibility_note: 粗壮的"脖子"（虹管）去皮后脆甜，口感接近象拔蚌；身体肉较韧，适合剁碎煮汤。
+activities: [ tidepool ]
+summary: 海湾泥沙滩里的大型蛤，露着一根粗"象拔"脖子，挖一个就有半斤肉，是北加海湾挖蛤的主角。
+identification: |
+  壳长可达约 25 cm（10 英寸），椭圆形，白色带棕色斑驳，外面常盖一层棕色薄皮（易剥落）。壳的一端永远合不拢（gaper = 张口），粗大的虹管从这里伸出。
+  虹管末端有两片皮质小盾片（常附着藻类），露出泥面时像一个碗口大小的洞或"花"。
+  埋得很深，常在泥下 2–3 英尺（60–90 cm）。两种：Pacific gaper（T. nuttallii）和 fat gaper（T. capax），法规上一样对待。
+lookalikes:
+  - name: 象拔蚌（Geoduck，Panopea generosa）
+    species: geoduck
+    note: 虹管更长更粗、壳更方，壳两端都张开；法规单列：每日 3 个，挖到的前 3 个必须留下。horse clam/horseneck clam 在法规里算马蛤，不算象拔蚌。
+  - name: 奶油蛤 / Washington 蛤
+    species: butter-clam
+    note: 常和马蛤在同一片泥滩，壳上有明显的同心环纹、虹管短得多、埋得浅（约 45 cm 内）；与马蛤共用 §29.25 的限额规则。
+habitat: 有遮蔽的海湾和河口的泥沙滩，从潮间带低位到潮下浅水；Humboldt Bay、Tomales Bay、Bodega Harbor、Elkhorn Slough、Morro Bay 等都是传统挖蛤点。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 负潮时在海湾泥滩找碗口大的虹管孔（踩一下会喷水），确认后用长铲在孔旁快速挖深坑，或插入一段硬管防塌孔，一路挖到 2–3 英尺深摸到蛤为止。挖到的都要留下计入限额，不论大小、是否挖破。
+  gear: 长柄窄铲（clamming shovel）、防塌孔硬管（可选）、水桶（每人一个）、长筒胶靴或连体防水裤、手套。
+  best_time: 秋冬到春季的大潮负潮；只能在日出前半小时至日落后半小时之间挖，冬季负潮常在傍晚，要算好天黑时间。
+  tips: 挖坑时一边挖一边把泥水舀出，动作要快，马蛤受惊会往深处缩；看准一个孔再挖，挖到的不管大小都得留，所以别乱挖小孔。挖完把坑填回。
+eating:
+  taste: 虹管脆嫩、带甜味；身体肉和裙边偏韧、味浓。
+  prep: 开壳取肉，切下虹管，用开水烫 10–20 秒后剥掉外层黑皮，剖开冲净；去掉胃和内脏。身体肉剁碎或切片。
+  recipes: [ 白灼马蛤颈蘸芥末酱油, 韭黄炒马蛤颈, 蛤肉巧达浓汤, 马蛤肉剁碎煎蛤饼 ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类在赤潮期间可能富集麻痹性贝毒（PSP）和软骨藻酸，加热不能可靠破坏；年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。截至 2026-12-11，北海峡群岛的蛤类食用警告仍有效。
+    - 海湾泥滩涨潮很快，泥深的地方容易陷脚，留意退路；大雨后河口附近的蛤可能受污水和细菌影响，最好过几天再去。
+    - 生吃有细菌和寄生虫风险，建议至少焯熟。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放。Humboldt Bay 和 Elkhorn Slough 有特别限额。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）
+    min_size: 无尺寸限制（但挖到的都必须留下）
+    bag_limit: 一般地区：马蛤每日 10 个（与 Washington 蛤各自 10 个分开算）；Humboldt Bay：马蛤与 Washington 蛤合计 50 个，其中马蛤不超过 25 个；Elkhorn Slough：两者合计 12 个。挖到的马蛤和 Washington 蛤不论大小、是否破损，都必须留下计入限额，直到满额为止。
+    methods: 只能用手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、clam gun/slurp gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置。只能在日出前半小时至日落后半小时挖；夜间（日落后半小时至日出前半小时）在加州任何海滩上都不能携带挖蛤工具。
+    other:
+      - 每人必须用自己单独的容器装蛤，不得与他人的混装。
+      - 蛤要保持完整、可测量的状态，直到准备马上吃为止。
+      - 俗称 horse clam、horseneck clam 的就是马蛤，按马蛤规定，不按象拔蚌（geoduck）规定。
+      - 不能在州立海洋保护区（SMR）内采集；Elkhorn Slough、Morro Bay 等地有保护区，挖前查 MPA 边界。
+    sources:
+      - title: 14 CCR §29.25 Gaper Clams and Washington Clams（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.25
+      - title: 14 CCR §29.20 Clams General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: 14 CCR §29.30 Geoduck Clams（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.30
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.20、§29.25，蛤类识别页）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW Ask Marine FAQ：Can I keep my whole group's clams in one cooler?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-clams-can-i-keep-my-whole-groups-clams-in-one-cooler
+      - title: CDPH 2026-10-28 通告（北海峡群岛贝类警告保留）
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/983435/medium.jpg
+  credit: (c) Ken-ichi Ueda, some rights reserved (CC BY), uploaded by Ken-ichi Ueda
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/983435

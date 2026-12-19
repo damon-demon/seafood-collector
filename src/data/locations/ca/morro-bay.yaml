@@ -1,0 +1,146 @@
+state: ca
+region: central
+zone: central
+name_zh: 莫罗湾（Morro Bay：T 码头、Morro Rock 防波堤、出海码头）
+name_en: Morro Bay Harbor & Morro Rock
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 35.3694, lng: -120.8559 }
+summary: 中加南段最主要的出海港，Morro Bay Landing 和 Virg's Landing 两家出租船 4–12 月钓石斑、Lingcod（半日到 12 小时远礁）；T 码头和防波堤免执照岸钓。但整个莫罗湾湾内是保护区，只能钓鱼，不能挖蛤、捞蟹、采青口。
+species:
+  - id: blue-rockfish
+    activities: [ boat ]
+    note: 船钓 1/1–3/31 关闭（出租船写着 4 月 1 日开季）。
+  - id: gopher-rockfish
+    activities: [ boat, shore ]
+    note: Morro Rock 一带防波堤外侧岸钓。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+  - id: copper-rockfish
+    activities: [ boat ]
+    note: 每人 1 条。
+  - id: lingcod
+    activities: [ boat ]
+  - id: dungeness-crab
+    activities: [ boat ]
+    note: 只能在湾外海里捕，湾内禁止捕蟹；Morro Bay 两家出租船目前没有螃蟹组合（南边 Port San Luis 的 Patriot 有 Crab & Cod）。
+  - id: rock-crab
+    activities: [ boat ]
+    note: 同上，只能在湾外。
+  - id: bocaccio
+    activities: [ boat ]
+    note: 深水礁区主力之一，算在石斑总限额内。
+  - id: ocean-whitefish
+    activities: [ boat ]
+  - id: albacore
+    activities: [ boat ]
+    note: 夏秋暖水年份才有。
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+    note: 2026 年暖水，Morro Bay Landing 的船有过蓝鳍金枪鱼航次，属偶发。
+  - id: pacific-bonito
+    activities: [ boat ]
+    note: 暖水年份秋季。
+  - id: california-halibut
+    activities: [ shore, boat ]
+    note: 湾内（35°19.7′N 以北）可以钓鱼类。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: Morro Rock 北边的 Morro Strand 沙滩冲浪钓。
+  - id: jacksmelt
+    activities: [ shore ]
+    note: T 码头。
+best_time: 石斑船钓 4–12 月；1–3 月石斑关闭，出租船主要做观鲸。
+access: CDFW 免执照名单包括 Morro Bay South Jetty、North Jetty、South T-Pier、North T-Pier、Anchor Memorial Park Pier。出租船见下方船家，船票价格以官网为准，一般不含执照和租竿；提前 1 小时到店报到，船上（小卖部、洗鱼）多只收现金。
+mpa:
+  status: partial
+  note: 防波堤以内的整个莫罗湾都是保护区——Morro Bay SMRMA（入口防波堤以东、120°50.340′W 以西）只允许在 35°19.700′N 以北休闲捕鱼类（以及猎水禽），南半湾任何海洋生物都不能捕；120°50.340′W 以东是 Morro Bay SMR，全禁。所以湾内挖蛤、捞蟹、采青口、捡螺全部违法。湾外南边约 8 英里有 Point Buchon SMR（全禁）和 SMCA（只准三文鱼、长鳍金枪鱼）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Morro-Bay
+hazards:
+  - 港口出口（Morro Bay bar）浪大时非常危险，小船看 bar 警告。
+  - 防波堤外侧常有越堤浪。
+tips:
+  - quillback rockfish 全年禁止保留。
+  - 鲸鱼保护：Point Conception 以北休闲蟹笼至少禁用到 2027-01-01，hoop net、蟹套索不受影响，以 CDFW 公告为准。
+operators:
+  - name: Morro Bay Landing
+    url: https://www.morrobaylanding.com/
+    booking_url: https://morrobaylanding.fishingreservations.net/sales/
+    phone: "(805) 771-5500"
+    landing: 1215 Embarcadero, Suite A, Morro Bay（Harbor Hut 餐厅旁）
+    boats: [ Avenger, Endeavor, Starfire ]
+    trips:
+      - type: half-day
+        name: AM Half Day
+        depart: "07:00 / 08:00"
+        duration: 约 6 小时
+        targets: [ blue-rockfish, gopher-rockfish, vermilion-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 部分日子有"大人带一名 12 岁以下小孩免费"班次，小孩也要预约。
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "06:00 / 07:00"
+        duration: 约 8 小时
+        targets: [ vermilion-rockfish, bocaccio, copper-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 另有 Shallow Water（浅水）版本。
+      - type: full-day
+        name: Full Day
+        depart: "06:00"
+        duration: 约 10 小时
+        targets: [ vermilion-rockfish, bocaccio, copper-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 另有 Full Day Shallow Water。
+      - type: full-day
+        name: 12 Hour Trip
+        depart: "05:00"
+        duration: 约 12 小时
+        targets: [ vermilion-rockfish, bocaccio, lingcod ]
+        season: 4 月–12 月，选定日子
+    note: 中部管理区石斑船钓 1/1–3/31 关闭（官网写"4 月 1 日开季"），冬季主做观鲸。
+  - name: Virg's Landing
+    url: https://www.virgslanding.com/
+    booking_url: https://virgs.fishingreservations.com/sales/
+    phone: "(805) 772-1222"
+    landing: 1169 Market Ave, Morro Bay
+    boats: [ Fiesta, Rita G ]
+    trips:
+      - type: half-day
+        name: Half Day (6 hours)
+        depart: "08:00"
+        duration: 约 6 小时
+        targets: [ blue-rockfish, gopher-rockfish, vermilion-rockfish, lingcod ]
+        season: 4 月–12 月
+      - type: three-quarter
+        name: 3/4 Day (8 hours)
+        depart: "06:00 / 07:00"
+        duration: 约 8 小时
+        targets: [ vermilion-rockfish, copper-rockfish, canary-rockfish, lingcod ]
+        season: 4 月–12 月
+      - type: full-day
+        name: Long-Range (12 hours)
+        depart: "05:00"
+        duration: 约 12 小时
+        targets: [ vermilion-rockfish, bocaccio, lingcod ]
+        season: 4 月–12 月，选定日子
+        note: 北上 Cape San Martin 一带，限载；部分班次只准用假饵和铁板。
+    note: 1954 年开业的老字号，带渔具店；开船前 1 小时到店报到，执照在店里只收现金或支票。中部管理区石斑船钓 1/1–3/31 关闭。
+sources:
+  - title: CDFW Morro Bay SMR/SMRMA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Morro-Bay
+  - title: CDFW Point Buchon SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Buchon
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Morro Bay Landing（地址、电话）
+    url: https://www.morrobaylanding.com/contact/
+  - title: Morro Bay Landing 时刻表（FishingReservations）
+    url: https://morrobaylanding.fishingreservations.net/sales/?mode=table
+  - title: Virg's Landing
+    url: https://www.virgslanding.com/
+  - title: Virg's Landing - Sportfishing 须知
+    url: https://www.virgslanding.com/sportfishing.php
+  - title: Virg's Landing 时刻表（FishingReservations）
+    url: https://virgs.fishingreservations.com/sales/?mode=table
+verified: 2026-12-14
+tide_station: { id: "9412110", name: PORT SAN LUIS, distance_km: 24.1 }

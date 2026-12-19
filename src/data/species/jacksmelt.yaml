@@ -1,0 +1,73 @@
+name_zh: 大银汉鱼
+name_en: Jacksmelt
+scientific: Atherinopsis californiensis
+aliases: [ Jacksmelt, 银汉鱼, 银条, Smelt ]
+category: fish
+fish_group: baitfish
+edibility: 3
+edibility_note: 肉软味淡、细刺多，但新鲜炸酥连刺吃很香，是码头钓最容易"装满桶"的鱼。
+activities: [ shore ]
+summary: 全加州码头和海湾最常见的小型群游鱼，一根轻竿、小钩小饵就能连竿，带小孩钓鱼的首选，而且不限量。
+identification: |
+  身体细长呈圆筒形，背部蓝绿色，腹部银白，体侧有一条明显的银色纵带。
+  有两个分得很开的背鳍（前小后大），没有脂鳍。常见 20–35 cm，大的可达 40 多 cm，是银汉鱼里最大的一种。
+lookalikes:
+  - name: Topsmelt（小银汉鱼）
+    scientific: Atherinops affinis
+    note: 外形很像但个头小，多在 25 cm 以下；法规上同样不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/265679018/medium.jpg
+      credit: (c) Thomas Menut, some rights reserved (CC BY-NC), uploaded by Thomas Menut
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/265679018
+  - name: 真胡瓜鱼（Night Smelt、Surf Smelt 等 true smelt）
+    scientific: Spirinchus starksi
+    note: 背上只有一个背鳍、尾柄前有一个小脂鳍；true smelt 有每日 25 磅的合计限额，规定不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/236460321/medium.jpg
+      credit: (c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/236460321
+habitat: 海湾、港口、码头和海藻林边缘的表中层，成群游动；冬春在海湾里的海草（eelgrass）和海藻上产卵。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 码头或防波堤用小钩（#8–#6）挂一小块鱿鱼条、虾肉、贻贝或沙虫，配小浮漂钓上中层；鱼群来时也可用小型串钩（注意钩数限制）。
+  gear: 7–9 英尺轻竿、4–8 磅线、小浮漂、#8–#6 小钩、少量鱿鱼条或虾肉。
+  best_time: 全年都能钓到，CDFW 中加沙滩指南列 4–8 月为旺季；涨潮和早晚鱼群更靠近码头。
+  tips: 鱼群在哪层就钓哪层，调浮漂深度最关键；旧金山湾内一根线最多 3 个钩，6 钩、10 钩的串钩（sabiki）在湾内不能用。
+eating:
+  taste: 肉质细软、味道清淡，炸透后骨刺酥脆。
+  prep: 去头去内脏、洗净腹腔黑膜；小的整条裹粉油炸，大的可以剖开去骨。
+  recipes: [ 椒盐银汉鱼, 酥炸小鱼, 豆豉蒸银汉鱼 ]
+safety:
+  level: low
+  notes:
+    - OEHHA 旧金山湾（2023）：18–49 岁女性及 1–17 岁儿童每周最多 1 份，其他成人每周 2 份；Tomales Bay：女性儿童每周 2 份、其他成人每周 7 份；南加 Ventura Harbor 至 San Mateo Point 沿岸：女性儿童每周 4 份、其他成人每周 7 份（1 份≈烹饪前 8 盎司/227 g）。
+    - 旧金山湾的银汉鱼主要受汞和 PCBs 影响，湾内钓的少吃为宜。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，不限量、无最小尺寸（14 CCR §27.60(b) 列为不限量物种）。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 不限量（§27.60(b)）。不受每日 20 条鱼的一般限额约束。
+    methods: 只能钩钓或徒手（§28.65）。jacksmelt 不在可用手抄网、hoop net 或手抛网（Hawaiian throw net）的物种名单里（§28.80 只列了 topsmelt、true smelt、鳀鱼、鲱鱼等），所以不能用网捞。旧金山湾内一根线最多 3 个钩。
+    other:
+      - 公共码头上每人最多同时用 2 根竿（或 2 根手线）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §27.60 一般限额与不限量物种（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-27.60
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/440510564/medium.jpeg
+  credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/440510564

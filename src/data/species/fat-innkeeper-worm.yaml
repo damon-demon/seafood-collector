@@ -1,0 +1,74 @@
+name_zh: 海肠
+name_en: Fat Innkeeper Worm
+scientific: Urechis caupo
+aliases: [ 加州海肠, 海肠子, 肥客栈虫, innkeeper worm, penis fish ]
+category: other
+edibility: 4
+edibility_note: 和山东、辽宁的海肠（单环刺螠 Urechis unicinctus）是同属近亲，口感脆嫩鲜甜，韭菜炒海肠的味道；要在泥滩里深挖，费力，一次挖不了多少。
+activities: [ tidepool ]
+summary: 海湾泥滩深处 U 形洞里的粉红色"肉肠"，大负潮时挖出来，就是北方馆子里的韭菜炒海肠。
+identification: |
+  身体像一根粉红到肉色的软香肠，常见长 10–25 cm，伸展时更长；体表光滑、没有分节和脚，前端有一个短短的吻、下方一对金黄色刚毛，尾端有一圈刚毛。离水后会不停收缩蠕动。
+  住在沙泥里的 U 形洞穴，洞深约 30–50 cm，两个洞口相距数十厘米，其中一个洞口旁常有一小堆细粒排泄物。它靠在洞里织黏液网、泵水滤食。
+  洞里常"住客"：小虾虎鱼（arrow goby）、豆蟹、鳞沙蚕，所以英文叫"客栈老板虫"。
+lookalikes:
+  - name: 鬼虾（Ghost Shrimp）
+    species: ghost-shrimp
+    note: 同一片泥滩常一起出现，洞口更多更密、常有小火山状土堆；挖出来是有钳子的透明粉色小虾，不是虫。限额另算（鬼虾 50 只，海肠 35 条）。
+  - name: 沙蠋（Lugworm）
+    scientific: Abarenicola pacifica
+    note: 也在泥滩里挖洞，洞口有一圈圈面条状的排泄物；身体细长、分节、带红色鳃丛，比海肠细得多，一般只当饵。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/86036496/medium.jpeg
+      credit: (c) abbyt, some rights reserved (CC BY-NC), uploaded by abbyt
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/86036496
+habitat: 海湾、潟湖、河口内较平静的沙泥滩，潮间带低位到浅水潮下；喜欢细沙混泥、不太软烂的底质。开阔海岸的浪区沙滩基本没有。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 大负潮（−1 ft 以下更好）时到海湾泥滩，找成对的小洞口（一个旁边有排泄物小堆），在两洞之间快速下铲挖到 30–50 cm 深，海肠受惊会往深处缩，要快；也有人用 slurp gun（吸泥枪/yabby pump）对着洞口抽。挖完把坑填回。
+  gear: 窄头铲或 clam gun（吸泥枪）、桶（装海水）、手套、防陷的高筒潮靴；要量限额就带个计数的习惯（每天 35 条）。
+  best_time: 冬季（12 月–次年 2 月）傍晚到夜间、春夏清晨的大负潮；但注意夜间海滩上不能携带挖蛤工具（见法规）。
+  tips: 泥滩踩上去会陷，先试探再走，别单独去，涨潮前早撤。挖出来的海肠放在凉海水里，尽快回家处理；不要一次挖光一片，洞里的小鱼小蟹也靠它生活。
+eating:
+  taste: 爽脆弹牙，带海鲜的鲜甜，嚼起来像"脆的鱿鱼+蛤蜊"。
+  prep: 剪掉两头，挤出体内的红色体液和泥沙，用盐和清水反复搓洗至不黏，切段；下锅只能大火快炒几十秒，炒久了缩水变韧。
+  recipes: [ 韭菜炒海肠, 海肠捞饭, 海肠水饺（韭菜海肠馅）, 姜葱爆海肠 ]
+safety:
+  level: caution
+  notes:
+    - 海肠是滤食动物，生活在海湾泥滩，可能富集细菌、污染物；赤潮期间是否会富集贝毒没有官方监测资料（未能核实）。保险起见，在 CDPH 对该县发布双壳贝类警告时不要吃，靠近排污口、码头、雨后的海湾也别挖。
+    - 一定要彻底加热，不要生吃。
+    - 泥滩陷脚、涨潮很快，冬季夜间负潮更要带头灯、结伴并提前看潮汐表。
+regulations:
+  ca:
+    status: open
+    status_note: 法规上属于"worms"（虫类），全年开放、无尺寸限制，可以在潮间带采集（贻贝床里除外）。CDFW 没有单独针对海肠的规定页面，以下按 §29.05 一般规定和手册无脊椎动物汇总表（Worms, All）。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 条（手册汇总表 Worms, All：35 worms）；持有量不得超过一天的限额
+    methods: 法规没有专门针对挖虫的工具条款。禁止在可能有海洋无脊椎动物的地方 100 码内使用或携带液压泵等能液化沙子的装置（§29.05(e)）。另外 §29.20(c) 规定日落后半小时至日出前半小时，加州任何海滩（beach）上都不得携带能挖蛤的工具——夜间负潮带铲子上滩挖海肠会违反这条。
+    other:
+      - 虫类在潮间带可采名单内，但贻贝床里不能挖虫（采贻贝时附带的除外）。
+      - 旧金山湾、圣巴勃罗湾及金门大桥以东的咸水支流，夜间只能从岸上采集无脊椎动物。
+      - 州立海洋保护区（SMR）内禁止采集任何无脊椎动物；Elkhorn Slough、Morro Bay 等海湾有保护区，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.20，无脊椎动物汇总表 Worms, All）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: 14 CCR §29.05 General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.20 Clams General（夜间海滩携带挖蛤工具禁令）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDPH 贝类警告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/42069398/medium.jpg
+  credit: (c) Rebecca Johnson, some rights reserved (CC BY), uploaded by Rebecca Johnson
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/42069398

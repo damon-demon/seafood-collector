@@ -1,0 +1,150 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Bodega Bay（博德加湾）
+name_en: Bodega Bay & Bodega Harbor
+kind: harbor
+activities: [ boat, shore, tidepool ]
+coords: { lat: 38.3288, lng: -123.0572 }
+summary: 湾区北边最全能的海港：出租船跑石斑/Lingcod、蟹组合、三文鱼和秋季金枪鱼，Spud Point 公共码头和 Doran 防波堤能岸钓、捞蟹，退潮时 Westshore Road 泥滩可以挖马蛤和奶油蛤。
+species:
+  - id: dungeness-crab
+    activities: [ boat, shore ]
+    note: 2026–27 季 11 月 7 日开放，蟹笼暂时禁用，可用 hoop net 和蟹套（snare）；Spud Point 码头上捞蟹很热门。
+  - id: rock-crab
+    activities: [ shore, boat ]
+  - id: black-rockfish
+    activities: [ boat, shore ]
+    note: 船钓 1/1–3/31 关闭；Doran 防波堤岸钓不受季节限制。
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: cabezon
+    activities: [ boat, shore ]
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 2026 季已结束，2027 季待定。
+  - id: california-halibut
+    activities: [ boat ]
+    note: 夏秋出租船有比目鱼船次。
+  - id: albacore
+    activities: [ boat ]
+    note: 秋季暖水靠近时出租船跑远海。
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+    note: 近年 10–11 月有船追蓝鳍金枪鱼。
+  - id: gaper-clam
+    activities: [ tidepool ]
+    note: Bodega Harbor 退潮泥滩（Westshore Road 一带）；每日 10 个，挖到的必须留下直到满额。
+  - id: butter-clam
+    activities: [ tidepool ]
+    note: 法规名 Washington clam，每日 10 个。
+  - id: fat-innkeeper-worm
+    activities: [ tidepool ]
+    note: Bodega Harbor 的海肠记录很多：港口入口内侧 Doran 沙嘴西端（港湾那一面）和 Westshore Road 泥滩的低潮位沙泥里，大负潮时找成对洞口快挖；每日 35 条。冬季负潮多在傍晚后，夜间海滩上不能携带挖蛤工具。
+  - id: ghost-shrimp
+    activities: [ tidepool ]
+    note: Westshore Road 泥滩和 Doran 沙嘴港湾一侧洞口密集，退潮用吸泥枪抽，拿来钓 Doran 防波堤、Spud Point 码头的鱼；每日 50 只（与 blue mud shrimp 合计）。
+  - id: shore-crab
+    activities: [ tidepool ]
+    note: Westshore Road 泥滩边的石块下、港内石堤缝里都有；按其他螃蟹每日 35 只。港里入侵的欧洲青蟹很多，按其他螃蟹算，不要活着带去别处放生。
+best_time: 挖蛤看春秋和冬季的大潮负潮；船钓石斑 4–12 月；捞蟹 11 月开季后。
+access: Doran Regional Park 7:00 到日落，day use $8，西端防波堤可岸钓，有下水坡道（拖车船 $4）。Spud Point Marina 有钓鱼码头（Spud Point Public Pier 免执照），办公 8:00–16:00。Bodega Bay South Jetty 免执照；North Jetty 与陆地相连的岩石段要执照。Westshore Road（2099 号附近）退潮露出泥滩，免费公共停车。
+mpa:
+  status: nearby
+  note: 港湾内和 Doran 不在保护区内。Bodega Head 外侧海岸（到 38°20.1′N）是 Bodega Head SMR，全禁，连岸钓也不行；Bodega Head 以南、123°03.51′W 以西是 Bodega Head SMCA，只准用蟹笼捕珍宝蟹、手抄网捞鱿鱼、捕远洋鱼类（三文鱼等），不能钓石斑。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Bodega-Head
+hazards:
+  - Doran 防波堤外侧浪大时越堤；Bodega Head 礁石区疯狗浪多。
+  - 节假日 Doran 停车场满了会封门，早点到。
+tips:
+  - 每人自备容器装蛤，不能混装；挖蛤只限日出前半小时到日落后半小时。
+  - quillback rockfish 全年禁止保留。
+  - Cordell Bank（Bodega 外海约 20 英里）禁止钓任何 groundfish（石斑、Lingcod 等）。
+operators:
+  - name: Bodega Bay Sportfishing（Capt. Rick Powers）
+    url: https://www.bodegacharters.com/
+    phone: "(707) 875-3495"
+    landing: Porto Bodega Marina, Bodega Bay
+    boats: [ Surf Scooter ]
+    trips:
+      - type: specialty
+        name: Dungeness Crab and Rockcod/Lingcod Combo
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 2026–27 季休闲蟹笼至少禁用到 2027-01-01，用 hoop net 等合规工具。
+      - type: specialty
+        name: Salmon, Rockcod, Lingcod Combo
+        targets: [ chinook-salmon, black-rockfish, lingcod ]
+        season: 开放年份夏季
+        note: 2026 季已结束，2027 季待 PFMC/CDFW 春季决定；石斑船钓 1/1–3/31 关闭。
+      - type: full-day
+        name: Halibut / Albacore Tuna
+        targets: [ california-halibut, albacore ]
+        season: 夏秋，看鱼情
+    note: 58 英尺大船，个人票和包船都有；只接电话订位，当季航次和出发时间打电话问。
+  - name: North Bay Fishing Charters
+    url: https://northbayfishingcharters.com/
+    booking_url: https://northbayfishingcharters.com/book-now/
+    landing: 1500 Bay Flat Road, Bodega Bay
+    boats: [ Sorta Salty, Bigeye ]
+    trips:
+      - type: full-day
+        name: Inshore Rock Cod Trip
+        depart: "06:30"
+        duration: 约 8 小时
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 旧金山管理区石斑船钓 1/1–3/31 关闭。
+      - type: full-day
+        name: Offshore Rock Cod Trip
+        depart: "06:30"
+        duration: 约 8.5 小时
+        targets: [ vermilion-rockfish, canary-rockfish, bocaccio, lingcod ]
+        season: 4 月–12 月
+        note: 跑约 25 英里外的深水礁，天气不好常改期。
+      - type: specialty
+        name: Crab-Combination Trip
+        depart: "06:30"
+        duration: 约 8 小时
+        targets: [ dungeness-crab, black-rockfish, lingcod ]
+        season: 11 月–12 月 31 日
+        note: 另有只捕蟹的 Crab Only 船次（11 月–1 月）。
+      - type: full-day
+        name: King Salmon Fishing Trip
+        depart: "06:30"
+        duration: 约 8 小时
+        targets: [ chinook-salmon ]
+        season: 开放年份夏季
+        note: 2026 季已结束，2027 季待 PFMC/CDFW 春季决定。
+      - type: full-day
+        name: Bodega Bay Albacore/Bluefin Tuna Trip
+        duration: 约 11–12 小时
+        targets: [ albacore, pacific-bluefin-tuna ]
+        season: 一般 10 月–11 月
+        note: 看天气窗口和鱼情临时开。
+    note: 6 人小船（6-pack），可拼船买个人票，也可包船；竿、饵、铅坠和杀鱼切片都包含。
+sources:
+  - title: CDFW Bodega Head SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Bodega-Head
+  - title: Sonoma County Regional Parks - Doran Regional Park
+    url: https://parks.sonomacounty.gov/visit/find-a-park/doran-regional-park
+  - title: Sonoma County Regional Parks - Spud Point Marina
+    url: https://parks.sonomacounty.gov/visit/find-a-park/spud-point-marina
+  - title: Lawson's Landing 挖蛤说明（含 Bodega Bay Westshore Rd 泥滩）
+    url: https://www.lawsonslanding.com/clamming.html
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Bodega Bay Sportfishing（Rick Powers）
+    url: https://www.bodegacharters.com/
+  - title: North Bay Fishing Charters 航次与时间（Charter Rates）
+    url: https://northbayfishingcharters.com/sportfishing-charter-rates/
+  - title: CDFW 石斑类（Groundfish）2026 季节总表（含 Cordell Bank 禁钓）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+  - title: CDFW Whale Safe Fisheries（2026–27 休闲蟹笼禁用）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+verified: 2026-12-14
+tide_station: { id: "9415625", name: Bodega Harbor entrance, distance_km: 2.3 }

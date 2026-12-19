@@ -1,0 +1,83 @@
+name_zh: 狐鲣
+name_en: Pacific Bonito
+scientific: Sarda chiliensis
+aliases: [ 太平洋狐鲣, 鲣鱼（钓友俗称）, Bonito, California Bonito ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 红肉、油脂多、味道浓，现场放血冰鲜后做炙烤刺身（tataki）、盐烤、烟熏都不错；不放血的话腥味很重。鲭科鱼保存不当会产生组胺。
+activities: [ boat, shore ]
+summary: 南加夏秋常见的小型"金枪鱼类"，力气大、咬口凶，半日船、防波堤和码头都能钓到；每日 10 条，24 英寸叉长（或 5 磅）以下的每人最多留 5 条。
+identification: |
+  纺锤形，像一条小金枪鱼；背部钢蓝色，背上有多条向后下方倾斜的深色细纵纹（最主要的辨认点），腹部银白、没有条纹。
+  嘴较大、有明显的尖牙（金枪鱼和鲣鱼的牙很小）；第一背鳍长而连续。常见 3–8 磅，大的可超过 10 磅。
+lookalikes:
+  - name: 鲣鱼（Skipjack Tuna）
+    scientific: Katsuwonus pelamis
+    note: 深色纵纹在腹部（4–6 条），背部没有条纹；加州法规对 skipjack 不设限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
+      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/31259311
+  - name: 巴鲣（Black Skipjack）
+    scientific: Euthynnus lineatus
+    note: 背部后半有几条粗的深色纵纹，胸鳍下方有几个黑点；暖水年份偶见于南加。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/551035883/medium.jpg
+      credit: (c) Zach Fratello, some rights reserved (CC BY-NC), uploaded by Zach Fratello
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/551035883
+  - name: 太平洋鲭鱼（Pacific Mackerel）
+    species: pacific-mackerel
+    note: 体型小，背部是波浪状的深色横纹而不是斜直纹；加州不限数量。
+habitat: 近岸到外海的表层，成群快速洄游，常在海藻林外缘、防波堤和港口口、饵鱼群附近出现；喜暖水，冷水年份数量明显减少。
+distribution:
+  ca: [ socal, central ]
+how_to:
+  methods: |
+    船钓：飘钓活 anchovy、抛投小铁板/金属亮片快速收线，或慢速拖钓羽毛钩（feather）。
+    岸钓：防波堤和码头上用"bonito splasher"（浮标）+ 羽毛钩，或 Krocodile、Kastmaster 一类金属亮片远投快收。
+  gear: 船钓用 7 英尺左右中轻型竿配 12–20 磅线；岸钓用 9–10 英尺能远投的竿。
+  best_time: |
+    南加大约 6–10 月较多，暖水年份季节更长、鱼群更大，并可北上越过 Point Conception 到中加（如 Monterey 湾一带）；冷水年份很少。
+    出发港口/地点：Redondo Beach 的 King Harbor（防波堤、码头）传统上最有名；Marina del Rey、Long Beach/San Pedro、Newport Beach、Dana Point、Oceanside、San Diego（Point Loma、Mission Bay）的半日船。
+    航次：半日、3/4 日船为主；在 Catalina、Coronado Islands 等群岛也常是黄尾、梭鱼船次的附带渔获。
+  tips: 看到鸟群扎水、水面"炸水"（boil）就往鱼群前方抛；鱼群过得快，要连续快速收线。留鱼前量叉长（吻端到尾叉中央），24 英寸以下的每天最多留 5 条。
+eating:
+  taste: 红色肉、油脂较多、味道浓，接近鲣鱼和小金枪鱼。
+  prep: 钓上立刻切鳃放血、泡冰水（冰+海水）；切掉中间的暗红色血合肉可明显减少腥味。要生吃先冷冻（-20°C / -4°F 以下至少 7 天）。
+  recipes: [ 炙烤狐鲣（Tataki）, 盐烤狐鲣, 烟熏狐鲣, 油浸狐鲣（自制罐头式） ]
+safety:
+  level: caution
+  notes:
+    - 鲭科鱼（狐鲣、金枪鱼、鲭鱼）保存温度不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning：面红、头痛、心悸），加热也破坏不了；钓上必须马上冰鲜。
+    - OEHHA 没有针对狐鲣的单独食用建议。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放（14 CCR §28.32）。截至 2026-12-14，CDFW 临时变更（In-Season）页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。出船时船家一般可代售一日执照；进入墨西哥水域须另遵守墨西哥法规。
+    min_size: 24 英寸（约 61 cm）叉长（fork length）或 5 磅（约 2.3 kg），但每人每天可保留最多 5 条小于 24 英寸叉长或不足 5 磅的鱼。
+    bag_limit: 每日 10 条（其中最多 5 条可小于上述尺寸），计入普通鱼类每日 20 条总量。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。Pigeon Point 以南岸钓（含沙滩、码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。公共码头上每人最多 2 根竿。
+    other:
+      - 船上切片：每人最多持有 10 片狐鲣鱼片（长短不限），所有鱼片都算在"每天 5 条小鱼"的配额里（即切片最多相当于 5 条）；每片须保留一块 1 英寸见方的鱼皮（§27.65(b)(5)）。
+      - 船钓必须随船备有开口直径不小于 18 英寸（约 46 cm）的抄网；不得用鱼钩（gaff）钩取小于最小尺寸的鱼（§28.65(e)）。
+      - 狐鲣属于 pelagic finfish：少数 SMCA 允许捕捞——如 South La Jolla 只限钩钓，Blue Cavern Offshore 和 Farnsworth Offshore（Catalina）可钩钓或鱼枪，Naples、Point Dume、Abalone Cove、Swami's 等只限鱼枪；其余 MPA 内禁止，下竿前查清边界。
+      - 在报备过的多日船行程（Declaration for Multi-Day Fishing Trip）上，最多可持有 3 天的每日限额，但每个日历日仍不能超过 1 份每日限额（§27.15）。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.32、§27.60、§27.65、§28.65、§28.90、§27.15、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov，2026-12-07 更新）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/229544907/medium.jpg
+  credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/229544907

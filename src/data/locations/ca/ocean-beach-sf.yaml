@@ -1,0 +1,48 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: 旧金山 Ocean Beach（海洋海滩）
+name_en: Ocean Beach, San Francisco
+kind: beach
+activities: [ shore ]
+coords: { lat: 37.7562, lng: -122.5102 }
+summary: 旧金山西边 3.5 英里长的开阔沙滩，春夏冲浪钓条纹鲈，全年钓海鲫；交通方便但浪和离岸流是湾区最危险的之一。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 春末到秋季鲈鱼追鳀鱼群靠岸，清晨和傍晚用路亚。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春最好，用沙蟹或 Gulp 软虫。这里在湾外，不受旧金山湾 4/1–7/31 海鲫禁捕。
+  - id: redtail-surfperch
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 夏秋偶尔有。
+  - id: walleye-surfperch
+    activities: [ shore ]
+    note: 和斑纹海鲫一起上钩，湾外不受湾内海鲫禁捕期限制。
+  - id: dungeness-crab
+    activities: [ shore ]
+    note: 只在开季期间，从沙滩抛蟹套（snare）或用 hoop net；这里在湾外可以抓（金门大桥以东的湾内全年禁捕）。季节和临时蟹笼禁令见物种页。
+  - id: sand-crab
+    activities: [ shore ]
+    note: 浪退湿沙带挖，做海鲫饵；每日 50 只。
+best_time: 鲈鱼 5–10 月；海鲫 12 月–次年 4 月；涨潮前后、浪小的日子。9–10 月天气最晴。
+access: 金门国家游乐区（GGNRA）管理，沿 Great Highway 有多个停车场和台阶下海滩。7/1–5/15 Stairwell 21 到 Sloat Blvd 是雪鸻保护区，狗必须拴绳（6 英尺以内）。岸钓需要执照（16 岁以上）。
+mpa:
+  status: none
+  note: 不在任何海洋保护区内。也不属于旧金山湾内水域。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 离岸流和大浪极其危险，NPS 说这里的水流"除了最有经验的冲浪者外对所有人都危险"；不要下水涉水抓鱼，不要背对海浪。
+  - 水冷、雾大。
+tips:
+  - 条纹鲈在海里和湾里规则相同：每日 2 条、最小 18 英寸，详见物种页。
+sources:
+  - title: NPS Golden Gate - Ocean Beach
+    url: https://www.nps.gov/goga/planyourvisit/oceanbeach.htm
+  - title: NPS Golden Gate - Fishing
+    url: https://www.nps.gov/goga/planyourvisit/fishing.htm
+verified: 2026-12-11
+tide_station: { id: "9414275", name: "Ocean Beach, outer coast", distance_km: 2.1 }

@@ -1,0 +1,192 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 圣地亚哥 Point Loma（出海码头与海藻林）
+name_en: Point Loma, San Diego (sportfishing landings & kelp beds)
+kind: harbor
+activities: [ boat, dive, shore ]
+coords: { lat: 32.7248, lng: -117.2268 }
+summary: 南加 party boat 和远程船的大本营，Point Loma Sportfishing、H&M Landing、Fisherman's Landing 三家码头相邻：半日船钓 Point Loma 海藻林的加州鲈、羊头鱼，3/4 日和全日船追黄尾、金枪鱼，冬季有晚间龙虾船，还有去墨西哥海域的多日船；Point Loma 海藻林也是龙虾潜水热点。半岛尖端的 Cabrillo SMR 全禁。
+species:
+  - id: kelp-bass
+    activities: [ boat, dive ]
+  - id: barred-sand-bass
+    activities: [ boat, shore ]
+  - id: california-sheephead
+    activities: [ boat, dive ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 全关。
+  - id: yellowtail
+    activities: [ boat ]
+  - id: pacific-barracuda
+    activities: [ boat ]
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 暖水年份 3/4 日船在近海就能钓到（2026 年 12 月仍有）。
+  - id: albacore
+    activities: [ boat ]
+    note: 远程/多日船为主。
+  - id: dorado
+    activities: [ boat ]
+    note: 夏秋远海和多日船。
+  - id: white-seabass
+    activities: [ boat ]
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: spiny-lobster
+    activities: [ boat, dive ]
+    note: 出租船有晚间 hoop net 龙虾船（约 18:00 出发、午夜前回）；潜水在 Point Loma 海藻林（Cabrillo SMR 以外）徒手抓；须带报告卡。
+  - id: pacific-mackerel
+    activities: [ shore, boat ]
+    note: Shelter Island 码头。
+best_time: 黄尾、金枪鱼 6–11 月；加州鲈夏季；龙虾 10 月–次年 3 月。
+access: 三家出海码头在 Point Loma 靠 Shelter Island 一侧的港湾边相邻：Point Loma Sportfishing（1403 Scott St）、H&M Landing（2803 Emerson St）、Fisherman's Landing（2838 Garrison St）。船票以官网为准，执照另买（码头店里可买），一般要求开船前 30 分钟到 1 小时报到。去墨西哥海域（Coronado 群岛、Baja 沿岸、远程）的船需护照/护照卡和墨西哥钓鱼许可。附近 Shelter Island Pier 免执照；Ocean Beach Pier 目前临时关闭。
+mpa:
+  status: nearby
+  note: 出海码头和 Shelter Island 不在保护区内。Point Loma 半岛西南尖端（Cabrillo National Monument 下方潮池及近岸海藻林，约 32°39.7′–32°40.6′N）是 Cabrillo SMR，禁止采集任何东西（包括石头和贝壳）；Point Loma 西侧往北的海藻林在保护区外。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+hazards:
+  - 港口航道船只多，潜水要拉潜水旗；Point Loma 外侧海况变化快。
+tips:
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭、陆架石斑只能在 50 英寻以外；1/1–3/31 船钓全关。
+  - Giant sea bass 和 garibaldi 禁捕。
+  - Coronado 群岛属墨西哥海域，"Full Day"船多数去那里——没带护照/护照卡上不了船。
+operators:
+  - name: Point Loma Sportfishing
+    url: https://www.pointlomasportfishing.com/
+    booking_url: https://www.pointlomasportfishing.com/schedules
+    phone: "(619) 223-1627"
+    landing: 1403 Scott St, San Diego
+    boats: [ Point Loma, Got Bait, Daily Double, Mission Belle, New Lo-An, Wildcard 95, American Angler, Intrepid, Independence, Vagabond ]
+    trips:
+      - type: three-quarter
+        name: 3/4 Day Local
+        depart: "06:00"
+        duration: 约 10 小时
+        targets: [ yellowtail, yellowfin-tuna, kelp-bass, barred-sand-bass, pacific-bonito ]
+        season: 按时刻表（2026 年 12 月每天出）
+        note: 美国一侧近海，按季节追黄尾、金枪鱼、加州鲈等；回港时间看鱼情。
+      - type: specialty
+        name: Lobster（Got Bait）
+        depart: "18:45"
+        duration: 约 5 小时
+        targets: [ spiny-lobster ]
+        season: 龙虾季（2026–27 季 10/2–3/17）
+        note: 晚间 hoop net 捕龙虾；须带龙虾报告卡。
+      - type: overnight
+        name: 1.5 Day Baja Coast
+        depart: "19:00"
+        duration: 约 1.5 天
+        targets: [ yellowtail, yellowfin-tuna, pacific-bluefin-tuna ]
+        season: 按时刻表（冬季也有）
+        note: 去墨西哥 Baja 沿岸，需护照/护照卡和墨西哥钓鱼许可。
+      - type: multi-day
+        name: 2–16 Day Long Range
+        duration: 2–16 天
+        targets: [ yellowfin-tuna, pacific-bluefin-tuna, yellowtail, dorado, albacore ]
+        season: 全年（夏秋最多）
+        note: American Angler、Intrepid、Independence、Vagabond、New Lo-An 等远程船去墨西哥海域，需护照和墨西哥钓鱼许可（不少船票已含许可）。
+    note: 时刻表里还有季节性的 AM Half Day（半日船），以官网时刻表为准。
+  - name: H&M Landing
+    url: https://www.hmlanding.com/
+    booking_url: https://www.hmlanding.com/trip-calendar
+    phone: "(619) 222-1144"
+    landing: 2803 Emerson St, San Diego
+    boats: [ Malihini, Old Glory, Premier, Legend, Red Rooster III, Excalibur, Spirit of Adventure ]
+    trips:
+      - type: half-day
+        name: Half Day
+        depart: "06:30 / 13:00"
+        duration: 约 5–6 小时
+        targets: [ kelp-bass, barred-sand-bass, pacific-barracuda, pacific-bonito, pacific-mackerel ]
+        season: 夏季每天两班；其他季节看日历
+        note: 在 Imperial Beach 到 Point Loma 海藻林之间按鱼情找点，按季节也钓石斑（受南部管理区季节和水深限制）。
+      - type: full-day
+        name: Full Day
+        depart: "05:30"
+        duration: 约 12 小时（17:00–19:00 回港）
+        targets: [ yellowtail, pacific-barracuda, pacific-bonito, kelp-bass, yellowfin-tuna, dorado ]
+        season: 全年
+        note: 主要去墨西哥 Coronado 群岛或 Baja 沿岸，需护照/护照卡和墨西哥钓鱼许可；条件好时改跑远海追金枪鱼、dorado。Malihini 目前周五至周日出全日船。
+      - type: multi-day
+        name: Multi-Day / Long Range
+        duration: 1.5–21 天
+        targets: [ yellowfin-tuna, pacific-bluefin-tuna, yellowtail, dorado ]
+        season: 全年（夏秋最多）
+        note: 1.5–3.5 天为多日船，更长的是 Baja 远程船；需护照和墨西哥钓鱼许可。
+    note: 船都是船东各自经营，出发时间以订票日历为准。
+  - name: Fisherman's Landing
+    url: https://www.fishermanslanding.com/
+    booking_url: https://fishermanslanding.fishingreservations.net/resos/?mode=table
+    phone: "(619) 221-8500"
+    landing: 2838 Garrison St, San Diego
+    boats: [ Dolphin, Liberty, Pacific Queen, Hot Reeling, Constitution, Royal Polaris, Royal Star, Excel, Searcher, Shogun, Tomahawk ]
+    trips:
+      - type: half-day
+        name: AM / PM Half Day（Dolphin）
+        depart: "06:30 / 13:00"
+        duration: 约 5–6 小时
+        targets: [ kelp-bass, barred-sand-bass, pacific-bonito, pacific-mackerel ]
+        season: 全年（冬季多为周末）
+        note: 家庭友好的半日船；钓石斑时受南部管理区季节和水深限制。
+      - type: three-quarter
+        name: 3/4 Day（Dolphin）
+        depart: "05:30"
+        duration: 约 11.5 小时
+        targets: [ yellowfin-tuna, yellowtail, pacific-bonito, pacific-barracuda, kelp-bass ]
+        season: 按时刻表（2026 年 12 月每天出）
+        note: 美国一侧近海；需提前 30 分钟到。
+      - type: full-day
+        name: Full Day（Liberty）
+        targets: [ yellowtail, white-seabass, kelp-bass, california-halibut, yellowfin-tuna, pacific-bluefin-tuna ]
+        season: 按时刻表
+        note: 原来叫 3/4 day；主要在墨西哥 Coronado 群岛钓黄尾、白海鲈，夏秋有机会改跑远海追金枪鱼；去 Coronado 需护照/护照卡和墨西哥钓鱼许可。
+      - type: specialty
+        name: Lobster（Hot Reeling）
+        depart: "18:00"
+        duration: 约 5 小时
+        targets: [ spiny-lobster ]
+        season: 龙虾季（2026–27 季 10/2–3/17）
+        note: hoop net 捕龙虾，船上提供全部龙虾工具；所有年龄都要龙虾报告卡，16 岁以上要执照。
+      - type: overnight
+        name: 1.5 Day（Constitution）
+        depart: "18:00"
+        duration: 约 1.5 天
+        targets: [ yellowfin-tuna, pacific-bluefin-tuna, yellowtail ]
+        season: 按时刻表
+        note: 远海自由找鱼；这班注明不需护照，进墨西哥海域时须另买墨西哥钓鱼许可。
+      - type: multi-day
+        name: Multi-Day / Long Range
+        duration: 2–16 天
+        targets: [ yellowfin-tuna, pacific-bluefin-tuna, yellowtail, dorado ]
+        season: 全年
+        note: Royal Polaris、Royal Star、Excel、Searcher、Shogun 等远程船去 Baja 海域，需护照和墨西哥钓鱼许可。
+sources:
+  - title: Point Loma Sportfishing
+    url: https://www.pointlomasportfishing.com/
+  - title: Point Loma Sportfishing 时刻表
+    url: https://www.pointlomasportfishing.com/schedules
+  - title: H&M Landing 半日船
+    url: https://www.hmlanding.com/trip/half-day-fishing
+  - title: H&M Landing 全日船
+    url: https://www.hmlanding.com/trip/full-day-fishing-trips
+  - title: H&M Landing 多日船
+    url: https://www.hmlanding.com/trip/multi-day-fishing
+  - title: Fisherman's Landing 时刻表（FishingReservations.net）
+    url: https://fishermanslanding.fishingreservations.net/resos/?mode=table
+  - title: Fisherman's Landing - Liberty Full Day
+    url: https://www.fishermanslanding.com/content/liberty-full-day.php
+  - title: CDFW Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9410166", name: "San Diego, Quarantine Station", distance_km: 2.5 }

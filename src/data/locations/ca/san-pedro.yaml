@@ -1,0 +1,153 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 圣佩德罗（22nd Street Landing、Cabrillo 码头）
+name_en: San Pedro (22nd Street Landing, Cabrillo Beach Pier)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 33.7242, lng: -118.2807 }
+summary: 洛杉矶港的老牌 party boat 码头，半日船钓加州鲈、沙鲈，冬季有"钓鱼+龙虾 hoop net"组合和去 San Nicolas 岛的石斑过夜船；Cabrillo 码头免执照岸钓。注意 Palos Verdes Shelf 的 DDT/PCB 污染。
+species:
+  - id: kelp-bass
+    activities: [ boat ]
+  - id: barred-sand-bass
+    activities: [ boat ]
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 全关。
+  - id: lingcod
+    activities: [ boat ]
+  - id: yellowtail
+    activities: [ boat ]
+  - id: white-seabass
+    activities: [ boat ]
+  - id: spiny-lobster
+    activities: [ boat ]
+    note: 出租船的钓鱼+龙虾 hoop net 组合（Ghost、Pride、Amigo 等船）；须带龙虾报告卡。
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: ocean-whitefish
+    activities: [ boat ]
+    note: 冬季半日船和岛屿船的主要渔获。
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: pacific-barracuda
+    activities: [ boat ]
+    note: 夏秋暖水时近岸。
+  - id: yellowfin-tuna
+    activities: [ boat ]
+    note: 夏秋 1.5 天离岸船，看水温。
+  - id: dorado
+    activities: [ boat ]
+    note: 暖水年份离岸船偶有。
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+    note: 夏秋离岸船。
+  - id: bocaccio
+    activities: [ boat ]
+    note: 冬季 San Nicolas 岛过夜船的深水石斑；10/1–12/31 只能在 50 英寻以外。
+best_time: 加州鲈、沙鲈夏季；黄尾、金枪鱼夏秋（离岸船）；龙虾组合 10 月–次年 3 月；12 月有 San Nicolas 岛过夜船（天气允许）。
+access: 两个出船点：22nd Street Landing（141 W. 22nd St）在 Miner St 西侧、W. 22nd St 以南的 Cabrillo Way Marina Berths 37–41 停车场停车，咪表每天 $10；LA Waterfront Cruises and Sportfishing 在 LA Waterfront（550 S. Harbor Blvd）。开船前 1 小时到售票窗口报到，提前 30 分钟登船；执照、租竿可在 landing 现场办。2026 年 Vincent Thomas Bridge 大修，landing 提醒绕行。Cabrillo Beach Fishing Pier 免执照（相邻防波堤要执照）。
+mpa:
+  status: nearby
+  note: 港口和 Cabrillo 码头不在保护区内。往西 Palos Verdes 半岛的 Abalone Cove SMCA 只允许手抄网捞鱿鱼、潜水叉白海鲈和远洋鱼类，再往西 Point Vicente SMCA（No-Take）全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+hazards:
+  - 港区船只往来频繁；冬季出外海浪大。
+tips:
+  - FCEC 把 Cabrillo Pier 列为"红区"（Palos Verdes Shelf DDT/PCB 污染），食用前看 pvsfish.org 的建议；码头上优先留鲭鱼、银汉鱼、比目鱼、加州鲈等"较健康鱼类"。
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭；岸钓和潜水者不受季节水深限制。
+operators:
+  - name: 22nd Street Landing
+    url: https://www.22ndstreet.com/
+    booking_url: https://22ndstreet.fishingreservations.net/sales/
+    phone: "(310) 832-8304"
+    landing: 141 W. 22nd St, San Pedro
+    boats: [ Monte Carlo, Native Sun, Amigo, Pride, Freedom, Ghost ]
+    trips:
+      - type: half-day
+        name: AM Half Day
+        depart: "10:00"
+        targets: [ kelp-bass, barred-sand-bass, ocean-whitefish, california-sheephead, pacific-barracuda ]
+        season: 全年
+        note: Monte Carlo，跑 Horseshoe Kelp、Rocky Point、Huntington Beach Flats 等近岸钓场；10:00 是 12 月班表，其他季节以班表为准。羊头鱼船钓 1/1–2 月底关闭。
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "07:00"
+        duration: 约 10 小时
+        targets: [ kelp-bass, barred-sand-bass, yellowtail, pacific-bonito ]
+        note: Native Sun，近岸或岛屿；该船也开黄昏（twilight）班，季节性，以班表为准。
+      - type: specialty
+        name: Lobster Combo
+        depart: "11:00 / 12:00"
+        duration: 约 12 小时（午夜前后回港）
+        targets: [ spiny-lobster, ocean-whitefish, kelp-bass ]
+        season: 龙虾季（2026–27 季 10/2–3/17）
+        note: Amigo、Pride、Ghost（6 人小船）白天钓鱼，天黑后在 Catalina 或 Santa Monica 湾下 hoop net；须带钓鱼执照和龙虾报告卡。
+      - type: overnight
+        name: Overnight
+        depart: "21:00"
+        duration: 约 22 小时（次日傍晚回港）
+        targets: [ vermilion-rockfish, bocaccio, lingcod, ocean-whitefish ]
+        season: 12 月（天气允许）
+        note: Freedom 12 月去 San Nicolas 岛钓深水石斑；10/1–12/31 陆架石斑/Lingcod 只能在 50 英寻以外，1/1–3/31 船钓石斑全关。其他季节 Freedom、Pride 跑 Catalina、San Clemente 等岛。
+      - type: multi-day
+        name: 1.5 Day
+        targets: [ yellowtail, pacific-bluefin-tuna, yellowfin-tuna, dorado ]
+        season: 夏秋（看水温）
+        note: Freedom、Pride 跑离岸和 Tanner、Cortez Bank，以班表为准。
+    note: 6 人小船 Ghost 另有 Catalina 全日船（4:00 出发，含竿具）。
+  - name: LA Waterfront Cruises and Sportfishing
+    url: https://www.laharbor.net/
+    booking_url: https://triton.fishingreservations.net/sales/
+    phone: "(310) 844-3814"
+    landing: 550 S. Harbor Blvd, San Pedro（LA Waterfront）
+    boats: [ Gail Force, Triton, Sport King ]
+    trips:
+      - type: specialty
+        name: Catalina Lobster Combo Trip
+        depart: "12:00"
+        duration: 约 12 小时（午夜前回港）
+        targets: [ spiny-lobster, vermilion-rockfish ]
+        season: 龙虾季（2026–27 季 10/2–3/17）
+        note: 去 Catalina 先钓石斑到天黑再下 hoop net，限 10 人，龙虾网和饵料含在船票里；上船前必须已有钓鱼执照和龙虾报告卡。石斑季节和水深限制同 22nd Street Landing 一栏。
+      - type: full-day
+        name: Full Day
+        depart: "06:00"
+        duration: 约 11 小时
+        targets: [ california-halibut, kelp-bass, yellowtail ]
+        note: Sport King 去 Catalina 钓比目鱼和浅水鱼。
+      - type: multi-day
+        name: 1.5 Day / 2 Day Offshore
+        targets: [ pacific-bluefin-tuna, yellowfin-tuna, yellowtail ]
+        season: 夏秋（看水温）
+        note: Triton 有铺位，跑过夜和离岸金枪鱼船，以班表为准。
+    note: 三条船各自独立订票（Gail Force、Triton、Sport King 各有 FishingReservations 页面），载客 10–40 人。
+sources:
+  - title: 22nd Street Landing
+    url: https://www.22ndstreet.com/
+  - title: 22nd Street Landing 订票时刻表（FishingReservations）
+    url: https://22ndstreet.fishingreservations.net/sales/
+  - title: 22nd Street Landing - Freedom / Pride / Native Sun / Monte Carlo 船页
+    url: https://www.22ndstreet.com/fleet.php
+  - title: LA Waterfront Cruises and Sportfishing
+    url: https://www.laharbor.net/
+  - title: Gail Force / Triton / Sport King 订票时刻表（FishingReservations）
+    url: https://gailforce.fishingreservations.net/sales/
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Point Vicente SMCA / Abalone Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9410660", name: LOS ANGELES (Outer Harbor), distance_km: 0.9 }

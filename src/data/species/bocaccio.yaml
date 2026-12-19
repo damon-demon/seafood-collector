@@ -1,0 +1,119 @@
+name_zh: 大嘴石斑
+name_en: Bocaccio
+scientific: Sebastes paucispinis
+aliases: [ 博卡乔, Salmon Grouper, Rock Salmon, Tomcod（小鱼俗称） ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 白肉、片大，口感比贴底石斑软嫩一些；个头大、出肉多，切片油炸或做酸菜鱼都好。
+activities: [ boat ]
+summary: 中深水礁石上方成群活动的大型陆架石斑（shelf rockfish），嘴巨大、下巴突出，中加和南加深水船钓的常见大货，计入 RCG 10 条、没有单独子限额。
+identification: |
+  体型修长、略侧扁，头部几乎没有硬棘。嘴非常大，下颌明显前突（闭嘴时下颌尖比上颌长出一截），上颌延伸到眼睛后缘以后。
+  成鱼背部橄榄褐到暗红褐，体侧红褐、橙红到粉红，腹部浅粉白；小鱼体色偏铜褐，身上有许多褐色小斑点。最大约 90 cm，常见 40–70 cm。
+lookalikes:
+  - name: 辣椒石斑（Chilipepper Rockfish）
+    scientific: Sebastes goodei
+    note: 同样修长、粉红到橙红，但侧线本身是一条清楚的粉红/红线，下颌只稍微突出，个头较小（多在 40 cm 以下）。同属陆架石斑，计入 RCG。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/168292638/medium.jpg
+      credit: (c) Lauren Martin, some rights reserved (CC BY-NC), uploaded by Lauren Martin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/168292638
+  - name: 银灰石斑（Silvergray Rockfish）
+    scientific: Sebastes brevispinis
+    note: 下颌也明显突出，但背部灰黑、体侧银灰到白，没有红褐色调；多在北加以北。可留，计入 RCG。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/242710266/medium.jpg
+      credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/242710266
+habitat: 成鱼多在约 50–250 m（最深近 480 m）的岩礁、陡坡、海底山和沉船上方，常离底数米成群活动；小鱼春夏会出现在浅水海藻林和码头附近。阿拉斯加到下加州都有，中加和南加最多，北加较少。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 船钓为主：在中深水礁石、陡坡上方用 shrimp fly 串钩、鱿鱼条、铁板（jig）或大号软饵，离底一点钓，鱼群常浮在礁石上方。
+  gear: 中重型船竿、30–50 磅线；4–16 oz 铅坠（Point Arguello 以北单个铅坠不超过 4 磅），双钩钩组或 6–10 oz 铁板；运动钓用的电动渔轮可以用。
+  best_time: 船钓开季期间（4–12 月）。南区 10–12 月只能在 50 英寻（300 英尺）以外钓陆架石斑，这时深水的大嘴石斑反而是主要渔获之一。
+  tips: 深水上来的鱼气压伤明显（眼睛凸出、胃从嘴里翻出），不留的鱼用 descending device 送回原深度；嘴大，常一口吞下整串 shrimp fly，注意每人最多 2 个钩。
+eating:
+  taste: 白肉、鲜甜、片大，肉质偏软嫩、含水略多，炸和炖比清蒸更出彩。
+  prep: 上船放血冰鲜；大的切片（规定必须带整块鱼皮），回家再去皮；小的整条刮鳞清蒸。剪掉背鳍硬棘再处理。
+  recipes: [ 椒盐炸鱼块, 酸菜鱼, 红烧石斑, 清蒸石斑（葱姜豉油）, 鱼片粥 ]
+safety:
+  level: caution
+  notes:
+    - 石斑的背鳍、臀鳍和腹鳍硬棘带轻微毒性，扎到会红肿剧痛，处理时戴手套或先剪掉硬棘；扎伤后可用不烫手的热水浸泡止痛。
+    - OEHHA 南加 Ventura Harbor 至 San Mateo Point 沿岸（2009，汞和 PCB）：石斑类 18–49 岁女性及 1–17 岁儿童每周最多 1 份，其他成人每周 2 份（1 份≈烹饪前 8 盎司/227 g 鱼片）。
+regulations:
+  ca:
+    status: open
+    status_note: 以上为 2026 年现行规定（CDFW 总表 2026-06-23 更新；截至 2026-12-14 无 groundfish 临时变更）。大嘴石斑 2026 年没有单独子限额（CDFW 总表和 §28.55 都没有列 bocaccio 子限额，旧资料如有写的以现行规定为准）。2027 年：联邦 2027–28 规则已于 2026-11-30 公布、2027-01-01 起适用于联邦水域（离岸 3 海里外），石斑类五个管理区均为 1/1–3/31 关闭、4/1–12/31 全水深开放（南区不再有 50 英寻限制）、合计 10 条，bocaccio 仍无单独子限额；但 CDFW 尚未公布 2027 年州规定（FGC 的"休闲 groundfish 自动与联邦一致"规则制定仍待定），2027 年出海前以 CDFW 总表为准。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但季节、限额规定照常适用。Point Arguello 以南钓鱼，持年度执照的还需 Ocean Enhancement Validation（1 日、2 日执照不需要）。
+    min_size: 无最小尺寸
+    bag_limit: 计入 RCG 复合体（所有石斑 + cabezon + kelp/rock greenling）每人每日合计 10 条，大嘴石斑本身无单独子限额。RCG 内子限额：copper 1 条；vermilion/sunset 北部管理区 4 条、其余四区 2 条；canary 2 条；quillback、yelloweye、cowcod、bronzespotted 0 条（禁捕）。
+    seasons:
+      - zones: [ northern ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭，任何水域都不得持有。
+        activities: [ boat ]
+      - zones: [ mendocino ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ san-francisco ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。Cordell Bank 全年禁止钓任何 groundfish。
+        activities: [ boat ]
+      - zones: [ central ]
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 船钓 4/1–12/31 全水深开放；1/1–3/31 关闭。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "04-01", to: "06-30" }
+        note: 1/1–3/31 关闭；4/1–6/30 全水深开放。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "07-01", to: "09-30" }
+        note: 仅限 50 英寻（300 英尺）RCA 线以内（向岸一侧），线外禁止。
+        activities: [ boat ]
+      - zones: [ southern ]
+        open:
+          - { from: "10-01", to: "12-31" }
+        note: 大嘴石斑属陆架石斑（shelf rockfish）：仅限 50 英寻 RCA 线以外（向海一侧），线内浅水禁止。
+        activities: [ boat ]
+    methods: 钓鱼时每人限一根线、最多两个钩（双钩/三本钩算一个钩，shrimp fly 串钩也要算钩数）；可用鱼枪。从船上钓必须随身带可立即使用的 descending device（放流减压器）。
+    other:
+      - 岸钓（沙滩、礁石、码头、防波堤等与岸相连的地方）和鱼枪潜水不受季节和水深限制，全年可捕；但岸钓不能用任何船只辅助，船钓关闭期从船上下水打鱼时船上只能带鱼枪类装备。
+      - 鱼片：可在船上切片，无最小长度，但必须带整块鱼皮。
+      - 某管理区全区关闭（或已超出该区限额）时，即使鱼是在别区合法钓的也不能在该区持有；只是水深关闭时，可以带着渔获在关闭水域锚泊、漂流、经过，但不能放下钓具（蟹网/蟹笼等例外）。
+      - 南加 8 个 Groundfish Exclusion Areas（cowcod 保护区）全年禁止；海洋保护区（MPA）内按各 MPA 规定。
+    sources:
+      - title: CDFW 休闲 Groundfish 法规总表（2026-06-23 更新）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§1.90、1.91、27.20–27.50、28.55、27.65、28.65）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.55 Rockfish（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.55
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24262.htm
+      - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
+        url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/168880674/medium.jpg
+  credit: (c) Josh Maxwell, some rights reserved (CC BY-NC), uploaded by Josh Maxwell
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/168880674

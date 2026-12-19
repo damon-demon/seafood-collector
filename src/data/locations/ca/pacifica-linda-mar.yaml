@@ -1,0 +1,47 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Pacifica State Beach（Linda Mar 海滩）
+name_en: Pacifica State Beach (Linda Mar Beach)
+kind: beach
+activities: [ shore ]
+coords: { lat: 37.6006, lng: -122.5001 }
+summary: Pacifica 南端的半月形冲浪沙滩，湾区岸钓条纹鲈最热门的海滩之一（夏末秋初鳀鱼群靠岸时最疯），冬春钓斑纹海鲫，开季后可以从沙滩抛蟹套抓珍宝蟹。Pacifica 钓鱼码头已关闭（2026 年 11 月部分坍塌），只能在沙滩钓。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 6–10 月清晨和傍晚，路亚（金属片、软饵）或活鳀鱼；每日 2 条、最小 18 英寸。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 12 月–次年 4 月，沙蟹或 Gulp 软虫；湾外海岸不受旧金山湾海鲫禁捕期限制。
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 夏秋偶有，最小 22 英寸。
+  - id: dungeness-crab
+    activities: [ shore ]
+    note: 只在开季期间，用蟹套（snare）或 hoop net；季节和临时蟹笼禁令见物种页。
+  - id: sand-crab
+    activities: [ shore ]
+    note: 浪退湿沙带挖，做海鲫饵；每日 50 只。
+best_time: 鲈鱼 6–10 月（看鳀鱼和鸟群）；海鲫 12 月–次年 4 月；涨潮前后、浪小的早晨。
+access: 在 Pacifica 1 号公路与 Linda Mar Blvd 交口西侧，海滩旁有停车场和厕所，周末冲浪的人多、停车紧张。16 岁以上需要执照。北边 Rockaway Beach、Sharp Park Beach 也能冲浪钓。Pacifica Pier（Sharp Park）在 CDFW 名单上标为关闭，2026-11-25 风暴中末端坍塌，不要去。
+mpa:
+  status: none
+  note: 不在海洋保护区内。往南约 4 英里，Montara State Beach 南段到 Pillar Point 是 Montara SMR（全禁）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+hazards:
+  - 离岸流常见，冬季大浪；不要涉水太深，不要背对海浪。
+  - 冲浪的人多，抛竿避开冲浪区。
+tips:
+  - 南端礁石（San Pedro Point 方向）有石斑、六线鱼，但浪大时很危险。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单（Pacifica Pier 标为关闭）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Montara SMR / Pillar Point SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（海鲫 §27.60、珍宝蟹 §29.85）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-14
+tide_station: { id: "9414131", name: "Pillar Point Harbor, Half Moon Bay", distance_km: 11 }

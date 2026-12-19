@@ -1,0 +1,65 @@
+state: ca
+region: norcal
+zone: northern
+name_zh: 新月城 B Street 码头与 Battery Point
+name_en: Crescent City B Street Pier & Battery Point
+kind: pier
+activities: [ shore, tidepool ]
+coords: { lat: 41.7435, lng: -124.1965 }
+summary: 加州最北端的免执照公共码头，冬季用 hoop net 在码头上捞珍宝蟹是这里的招牌；旁边 Battery Point 灯塔一带的礁石退潮时可以采青口。注意 Del Norte 县竹蛏海滩已于 2026-10-09 关闭。
+species:
+  - id: dungeness-crab
+    activities: [ shore ]
+    note: 冬季码头上用 hoop net 或 loop trap（蟹套）。新月城在 CDFW 软骨藻酸暂缓区（Reading Rock MPA 南界 41°17.6′N 以南）以北，2026–27 季已于 11 月 7 日开放；但蟹笼（trap）至少禁用到 2027-01-01。
+  - id: rock-crab
+    activities: [ shore ]
+    note: 和珍宝蟹同一套工具，常一起上来；最小 4 英寸，CDPH 建议不要吃内脏。
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: 码头根部和两侧沙滩冲浪区可钓，冬春最好。
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 港口防波堤石头边偶有；岸钓不受石斑季节/水深限制。
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: Battery Point 灯塔周边礁石，大潮退潮时采；5/1–10/31 为 CDPH 隔离期，不能吃。
+  - id: walleye-surfperch
+    activities: [ shore ]
+    note: 码头和港内常见，冬春成群；海鲫类合计每日 20 条。
+  - id: pile-perch
+    activities: [ shore ]
+    note: 码头桩边，用虾或青口肉做饵。
+  - id: starry-flounder
+    activities: [ shore ]
+    note: 港内沙泥底，冬春。
+  - id: pacific-herring
+    activities: [ shore ]
+    note: 冬季鲱鱼进港时在码头用小钩串钩钓；每日 10 加仑。
+  - id: black-turban-snail
+    activities: [ tidepool ]
+    note: Battery Point 礁石上很常见，潮间带可采，蝾螺类每日 35 个。
+best_time: 珍宝蟹 11 月开季后到次年春；青口 11 月–次年 4 月的大潮负潮（冬季多在傍晚到夜间）。
+access: B Street Pier 在新月城港区，列入 CDFW 免执照公共码头名单，码头上钓鱼/捕蟹免执照（但尺寸、限额照样适用）。Battery Point 灯塔所在小岛只有退潮时能步行过去，涨潮会被截断。
+mpa:
+  status: nearby
+  note: 码头和 Battery Point 本身不在保护区内。离岸约半英里的 Castle Rock 是特别禁区（Special Closure）：平均低潮线外 300 英尺以内全年禁止人员进入和船只航行/下锚。西北外海约 8 英里的 Point St. George Reef Offshore SMCA 只准拖钓三文鱼和用蟹笼捕珍宝蟹，其余一律禁捕。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Castle-Rock
+hazards:
+  - 冬季风暴浪大，码头和防波堤可能被浪打上，风浪大时不要上去。
+  - Battery Point 步道涨潮被淹，一定看好潮汐时间。
+tips:
+  - Del Norte 县的休闲竹蛏渔业已于 2026-10-09 因软骨藻酸关闭，附近海滩不要挖竹蛏，重开以 CDFW 公告为准。
+  - CDPH 建议不要吃北加（加俄州界到 Mendocino/Sonoma 县界）捕的石蟹内脏；珍宝蟹也建议去掉蟹黄/内脏再煮。
+sources:
+  - title: CDFW Castle Rock Special Closure
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Castle-Rock
+  - title: CDFW Point St. George Reef Offshore SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-St-George-Reef
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 健康警告与渔业关闭（竹蛏、珍宝蟹、石蟹）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+  - title: CDFW Whale Safe Fisheries（2026–27 珍宝蟹季状态）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+verified: 2026-12-11
+tide_station: { id: "9419750", name: CRESCENT CITY, distance_km: 1 }

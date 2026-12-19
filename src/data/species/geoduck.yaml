@@ -1,0 +1,73 @@
+name_zh: 象拔蚌
+name_en: Pacific Geoduck
+scientific: Panopea generosa
+aliases: [ 皇帝蚌, 女神蛤, 管蛤, geoduck clam, gooey-duck ]
+category: clam
+edibility: 5
+edibility_note: 虹管（"象拔"）切薄片刺身或涮火锅，脆甜无比，是餐馆里的高价货；但加州数量少、埋得极深，能挖到一只就算运气好。
+activities: [ tidepool ]
+summary: 世界上最大的穴居蛤，粗长的"象鼻"虹管伸出沙面；加州限额每天 3 只，而且挖到的头 3 只不论大小破损都必须留下。
+identification: |
+  壳长方形，白色到灰色、光滑，最长可达约 10 英寸（约 25 cm）；壳两端张开，合不上——又粗又长的虹管和外套膜完全露在壳外，伸展时可达 1 米左右，表皮褐色、皱巴巴。
+  埋得很深：CDFW 手册给的埋深是 2–3 英尺（约 60–90 cm）。退潮时沙面上能看到一个硬币大小的圆孔，或虹管尖端露出一点。
+  个体寿命很长，可活一百多年。
+lookalikes:
+  - name: 马蛤（Gaper / Horseneck Clam）
+    species: gaper-clam
+    note: 最容易认错。马蛤虹管尖端有一对褐色角质小板、虹管较短，壳带褐色斑驳；法规上 horse clam / horseneck clam 都算马蛤，不算象拔蚌（限额 10 个，不是 3 个）。
+  - name: 奶油蛤 / Washington clam
+    species: butter-clam
+    note: 壳厚、有同心纹，虹管短、能缩回壳内，埋深只有约 18 英寸以内；按 Washington clam 规定每日 10 个。
+habitat: 海湾和近岸的沙、泥沙或沙砾底，从极低潮带一直到潮下几十米甚至更深；能在潮间带挖到的只在少数海湾的最低潮位。加州的象拔蚌远少于华盛顿州 Puget Sound 和加拿大 BC，零星分布。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 只有一年里最低的几次大负潮（−1.5 ft 以下）才有机会。找到虹管孔后，在旁边用铲子大开大挖，最好套一根无底的硬管（法规允许的"防塌孔硬管"）往下压，边挖边把管里的沙掏出来，直到摸到壳，从壳底下托出来。千万别抓着虹管硬拔——会拉断，拉断的也算在限额里。
+  gear: 长柄窄铲、直径约 1 英尺的硬管（PVC 或金属桶去底）、手套、桶、高筒潮靴或防水裤；挖一只常要半小时以上。
+  best_time: 冬季傍晚到夜间、春夏清晨的极端负潮；只能在日出前半小时到日落后半小时之间挖。
+  tips: 动手前先确认是象拔蚌不是马蛤（看虹管尖端有没有角质小板）——因为挖到的头 3 只象拔蚌必须留下，不能挑。挖完把坑填回去，免得别人掉进去或闷死周围的小蛤。
+eating:
+  taste: 虹管脆嫩爽甜，带淡淡海水味；外套膜（蚌裙）口感更软，适合炒或煮汤。
+  prep: 刀沿壳内壁切断闭壳肌取出肉，去掉内脏团；整条虹管放进沸水烫 10–15 秒，马上冰水冷却，剥掉外层褐色厚皮；虹管纵向剖开洗净，斜刀切薄片。
+  recipes: [ 象拔蚌刺身, 象拔蚌火锅涮片, XO 酱炒象拔蚌, 象拔蚌鸡粥（蚌裙熬粥） ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类在赤潮期间可能富集麻痹性贝毒（PSP）和软骨藻酸，加热不能可靠破坏，生吃风险更大；年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。
+    - 截至 2026-12-14，CDPH 对北海峡群岛（Northern Channel Islands）休闲采集的贻贝、蛤、扇贝、牡蛎的软骨藻酸警告仍未解除。
+    - 想做刺身，最好只用来自清洁水域、刚挖出的活蚌；海湾里雨后和靠近排污口的不要生吃。
+    - 极端负潮时人在低潮线附近挖深坑，注意回潮和坑壁塌陷，冬季夜间带头灯、结伴。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放；象拔蚌在加州数量少、可挖的潮间带地点很少。horse clam / horseneck clam 在法规上属于马蛤（gaper clam），不是象拔蚌。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 3 只；挖到的头 3 只必须作为当天限额留下，不论大小或是否破损（§29.30）。持有量不得超过一天的限额
+    methods: 只能用手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、clam gun/slurp gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置（§29.20(c)）。只能在日出前半小时至日落后半小时挖；夜间在加州任何海滩上都不能携带挖蛤工具。潜水采集时，Yankee Point（Monterey 县）以北不能用水肺（scuba），只能浮潜/自由潜。
+    other:
+      - 每人必须用自己单独的容器装蛤，不得与他人的混装。
+      - 蛤要保持完整、可测量的状态，直到准备马上烹调（现场去壳、只带虹管走属违规）。
+      - 蛤类在潮间带可采名单内。
+      - 不能在州立海洋保护区（SMR）或其他禁止采蛤的海洋保护区内采集，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.20、§29.25、§29.30，无脊椎动物汇总表，Selected California Clams 识别图）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.30 Geoduck Clams（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.30
+      - title: 14 CCR §29.20 Clams General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDPH 贝类警告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+      - title: CDPH 2026-10-28 通告：年度贻贝隔离期 10/31 结束，北海峡群岛双壳贝类警告保留
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/45490079/medium.jpg
+  credit: (c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/45490079

@@ -1,0 +1,137 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: 旧金山渔人码头出海点（Jefferson Street 泊位）
+name_en: San Francisco Fisherman's Wharf Sportfishing Berths
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 37.8083, lng: -122.4172 }
+summary: 旧金山城里主要的 party boat 上船点，Jefferson Street 旁泊位的 Lovely Martha、Bass-Tub 等老牌船家出金门跑石斑 + 珍宝蟹组合、三文鱼，也在湾内钓比目鱼和条纹鲈；旁边 Pier 45 可免执照岸钓。
+species:
+  - id: black-rockfish
+    activities: [ boat ]
+    note: 出金门后沿岸或 Farallon 群岛钓；船钓 1/1–3/31 关闭。
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: dungeness-crab
+    activities: [ boat ]
+    waters: []
+    note: 只能在金门大桥以外的海里捕（crab combo 船次）；旧金山湾内全年禁捕。
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 开放年份夏秋出金门拖钓或漂钓；2026 季已结束，2027 季待定。
+  - id: california-halibut
+    activities: [ boat ]
+    note: 湾内漂钓活饵，夏季最好。
+  - id: striped-bass
+    activities: [ boat ]
+    note: 湾内全年可钓，每日 2 条、最小 18 英寸。
+  - id: albacore
+    activities: [ boat ]
+    note: 暖水年份 9–10 月才有，要跑很远。
+  - id: jacksmelt
+    activities: [ shore ]
+    note: Pier 45 免执照岸钓。
+best_time: 珍宝蟹 + 石斑组合 11 月开季到 12 月底；石斑/Lingcod 4–12 月；三文鱼看当年开放期（一般夏秋）；湾内比目鱼、条纹鲈春夏。
+access: 船停在 Jefferson Street 旁渔人码头内湾泊位（Lovely Martha 在 272 Jefferson St Berth 3，Bass-Tub 在 286 Jefferson St）。周边都是收费停车场：Lovely Martha 只给 500 Beach St 的 Anchorage 停车场盖章（4:00 以后取票才有效）；Bass-Tub 建议平日停 450 Beach St、周末停 500 Beach St。开船前 30 分钟到；Lovely Martha 要求登船时出示有效证件和订票用的原信用卡。Pier 45 在 CDFW 免执照公共码头名单上，Municipal（Muni）Pier 目前关闭。
+mpa:
+  status: none
+  note: 渔人码头一带和旧金山湾中部没有海洋保护区。出金门去 Farallon 群岛时，Southeast Farallon Island SMR 全禁，外侧 SMCA 只准拖钓三文鱼，岛周 300 英尺 Special Closure 大部分禁止进入，船长会避开。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Southeast-Farallon-Island
+hazards:
+  - 出金门（Golden Gate）后涌浪大、潮流急，晕船的提前吃药；湾内下午常起大风。
+tips:
+  - 旧金山湾内珍宝蟹全年禁捕；quillback rockfish 全年禁止保留。
+  - 湾内大型掠食鱼（条纹鲈、鲨鱼）汞含量偏高，孕妇和儿童少吃。
+operators:
+  - name: Lovely Martha Sportfishing
+    url: https://www.lovelymartha.com/
+    booking_url: https://lovelymartha.fishingreservations.net/sales/
+    phone: "(650) 619-6629"
+    landing: 272 Jefferson St, Berth 3, San Francisco
+    boats: [ Lovely Martha ]
+    trips:
+      - type: specialty
+        name: Crab/Rockcod Combo
+        depart: "05:00"
+        duration: 约 11 小时
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 2026–27 季休闲蟹笼至少禁用到 2027-01-01，船上用合规工具。
+      - type: specialty
+        name: Dungeness Crab
+        depart: "05:00"
+        duration: 约 8 小时
+        targets: [ dungeness-crab ]
+        season: 蟹季内
+        note: 只捕蟹。
+      - type: full-day
+        name: Salmon
+        targets: [ chinook-salmon ]
+        season: 开放年份夏秋
+        note: 2026 季已结束，2027 季待 PFMC/CDFW 春季决定。
+      - type: full-day
+        name: Full Day Halibut & Bass
+        targets: [ california-halibut, striped-bass ]
+        season: 春夏秋
+        note: 湾内漂钓或拖钓，看鱼情决定。
+      - type: full-day
+        name: Rockfish
+        targets: [ black-rockfish, blue-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 旧金山管理区石斑船钓 1/1–3/31 关闭；沿岸或去 Farallon 群岛。
+    note: 50 英尺木壳老船，Rescino 家族自 1908 年经营；开放拼船和包船都有，另有半日（AM Half Day）包船。
+  - name: Bass-Tub Sportfishing
+    url: https://www.basstub.com/
+    booking_url: https://basstub.fishingreservations.net/openparty/
+    phone: "(415) 456-9055"
+    landing: 286 Jefferson St, San Francisco
+    boats: [ Bass-Tub ]
+    trips:
+      - type: specialty
+        name: Crab Combo
+        depart: "05:30"
+        duration: 约 9.5 小时
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 竿、铅坠、子线等装备包含在票价里。
+      - type: half-day
+        name: AM Half Day - Crab Only
+        depart: "05:30"
+        duration: 约 8 小时
+        targets: [ dungeness-crab ]
+        season: 蟹季内
+      - type: full-day
+        name: Full Day Limited Load
+        depart: "06:00"
+        duration: 约 9 小时
+        targets: [ chinook-salmon, california-halibut, striped-bass, black-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: Potluck 式，看鱼情钓三文鱼（开放时）、比目鱼、条纹鲈或石斑；5:30 报到。三文鱼 2026 季已结束。
+    note: 也做湾内游船和撒骨灰包船。
+sources:
+  - title: Lovely Martha Sportfishing
+    url: https://www.lovelymartha.com/
+  - title: Lovely Martha 航次类型（Sportfishing Charters）
+    url: https://www.lovelymartha.com/sportfishing-charters
+  - title: Lovely Martha 时刻表与停车说明（FishingReservations）
+    url: https://lovelymartha.fishingreservations.net/sales/
+  - title: Bass-Tub Sport Fishing 航次介绍
+    url: https://www.basstub.com/sport-fishing.php
+  - title: Bass-Tub 时刻表（FishingReservations）
+    url: https://basstub.fishingreservations.net/openparty/
+  - title: Bass-Tub 停车与地址
+    url: https://www.basstub.com/directions.php
+  - title: CDFW Southeast Farallon Island SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Southeast-Farallon-Island
+  - title: CDFW 旧金山湾 MPA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Whale Safe Fisheries（2026–27 休闲蟹笼禁用）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+verified: 2026-12-14
+tide_station: { id: "9414305", name: "San Francisco, North Point, Pier 41", distance_km: 0.4 }

@@ -1,0 +1,89 @@
+name_zh: 石蟹
+name_en: Rock Crab (Red, Yellow & Brown)
+scientific: Cancer productus, Metacarcinus anthonyi, Romaleon antennarium
+aliases: [ 岩蟹, 红石蟹, 黄石蟹, 棕石蟹, red rock crab, yellow rock crab, brown rock crab ]
+category: crab
+edibility: 4
+edibility_note: 蟹钳又大又满、肉质鲜甜不输珍宝蟹；身体肉少、壳硬，主要吃钳子。
+activities: [ tidepool, shore, boat, dive ]
+summary: 加州沿岸最常见的大螃蟹，全年开放、限额 35 只，码头放网、礁石翻找、潜水都能抓，是珍宝蟹季外的好替代。
+identification: |
+  三种都属于 Cancer 类螃蟹（法规仍统称 Cancer 属），共同特征：背甲呈宽椭圆形、前缘有一排齿，两只大钳的钳尖是黑色的（珍宝蟹钳尖是白色）。
+  红石蟹（red rock crab，C. productus）：背甲砖红到暗红，壳厚重，海湾和北加多见。
+  黄石蟹（yellow rock crab，M. anthonyi）：背甲黄褐色、密布细小颗粒，个头最大（背甲可达约 18 cm），中加南加沙底多见。
+  棕石蟹（brown rock crab，R. antennarium）：背甲棕红、较光滑，腹面和腿根有红色斑点，礁石区常见。
+lookalikes:
+  - name: 珍宝蟹（Dungeness Crab）
+    species: dungeness-crab
+    note: 钳尖白色、背甲紫褐色、钳子较细；季节、尺寸（5¾ 英寸）、限额（10 只）都不同，而且旧金山湾内不能抓。与石蟹的限额分开算。
+  - name: 海藻蟹 / 羊蟹（Kelp Crab、Sheep Crab 等非 Cancer 属螃蟹）
+    scientific: Pugettia producta
+    note: 腿长、背甲呈盾形或梨形；不属于 Cancer 属，按"其他螃蟹"规定（每日 35 只、无尺寸限制）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/109877730/medium.jpg
+      credit: (c) Kristi Monahan, some rights reserved (CC BY-NC), uploaded by Kristi Monahan
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/109877730
+habitat: 从潮间带礁石缝、海湾码头桩脚到 100 多米深的礁石和沙底都有；红石蟹偏好海湾和河口，黄石蟹偏好沙底，棕石蟹偏好礁石。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（目前蟹笼暂禁，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：只能徒手。
+  gear: hoop net 和绳子（码头最多 2 个）、诱饵袋、石蟹量规（4 英寸）、厚手套、冰箱；船上放网需标有 GO ID 的浮标。
+  best_time: 全年开放，夜间和涨潮时进食更积极；冬季常与珍宝蟹同时抓（限额分开算）。
+  tips: 抓住蟹的后背或从后方压住，避开大钳——石蟹钳力很大，能夹伤手指。量好尺寸再放进桶，不够 4 英寸的立刻放回水里。
+eating:
+  taste: 钳肉紧实鲜甜，蟹黄浓郁；但建议不吃内脏（蟹黄、蟹膏）。
+  prep: 冰镇或冷冻 15–30 分钟让蟹昏迷，刷洗；按 CDPH 建议先掀壳去掉内脏和鳃、冲洗体腔再煮，煮蟹的水不要拿来做汤或酱汁。钳子用刀背敲裂再下锅。
+  recipes: [ 清蒸石蟹蘸姜醋, 姜葱炒蟹, 避风塘炒蟹, 蟹肉蟹钳粥 ]
+safety:
+  level: caution
+  notes:
+    - 螃蟹内脏（蟹黄、蟹膏）可能富集软骨藻酸。CDPH 2025-12-12 起建议不要吃从加俄州界到 Sonoma/Mendocino 县界之间捕获的石蟹内脏；CDFW 健康警告页（2026-11-17 更新）还列出 Santa Rosa Island 及北海峡群岛海域的石蟹内脏警告。
+    - 任何地方抓的螃蟹都建议去掉内脏再煮、倒掉煮蟹水；软骨藻酸加热不能破坏。
+    - 钳力很大，处理时戴厚手套。
+regulations:
+  ca:
+    status: restricted
+    status_note: 季节全年开放；但自 2026-10-30 起 CDFW 局长声明暂时禁止在 Fishing Zones 1–5（加俄州界至 Point Conception）的任何休闲渔业中使用蟹笼（crab trap），至少到 2027-01-01，之后视鲸鱼缠绕风险评估再定（下次评估约在 12 月中旬）。hoop net、crab snare/loop trap、徒手、钓线不受影响。
+    license: 16 岁及以上需加州钓鱼执照；在公共码头（public pier）上抓不需要执照。用蟹笼必须另有 Recreational Crab Trap Validation；用 hoop net、loop trap/snare 或徒手不需要 validation。
+    min_size: 4 英寸（约 10.2 cm）背甲宽：在背甲最宽处，量壳边到壳边穿过身体的最短直线距离。Humboldt Bay（Fish and Game Districts 8、9）内无尺寸限制。
+    bag_limit: 每人每日 35 只，黄石蟹、红石蟹、棕石蟹、slender crab 等除珍宝蟹外的 Cancer 属螃蟹合计；与珍宝蟹的 10 只限额分开计算，同一天可各抓各的限额
+    methods: 可徒手、钓线、hoop net（每 2 小时内至少起网检查一次；Point Arguello 以南每人最多 5 个、两人以上同船最多 10 个，以北不限；公共码头每人最多 2 个）、crab loop trap（最多 6 个圈，只能在 Point Arguello 以北用）。蟹笼只能在 Point Arguello 以北用，每人最多 10 个，至少每 9 天收一次，不得遗弃，珍宝蟹开季前 7 天内不得放笼——且目前 Zones 1–5 暂禁蟹笼（见上）。潜水（浮潜或水肺）只能徒手，潜水时不能携带带钩工具；Yankee Point 以北也允许用水肺抓 Cancer 属螃蟹。
+    other:
+      - 所有 Cancer 属螃蟹可以拉到水面量尺寸，但不够尺寸的不能放进任何容器或留在身边，必须立即放回水里；抓蟹时必须随身带量具。
+      - 从船上或岸外放的 hoop net 要有标 GO ID 的主浮标；2026-01-01 起 Point Arguello 以北 hoop net 主浮标不超过 6×14 英寸，可加一个标 H 的橙色副浮标。从岸上或与岸相连的人工建筑（码头）放的不需要浮标。
+      - 旧金山湾、圣巴勃罗湾及金门大桥以东的咸水支流里，夜间只能从岸上（含码头）抓，不能在船上夜间抓（§29.05(a)，适用于所有无脊椎动物）。
+      - 不能动、拉或损坏别人的 hoop net 和蟹笼。
+      - 不能在州立海洋保护区（SMR）内抓；SMCA 按各自规定。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.80、§29.85，执照与公共码头规定）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.85 Crabs（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.85
+      - title: CDFW 海洋无脊椎动物休闲法规摘要（含 §29.80 蟹具规定）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 螃蟹页面（Dungeness and Rock Crab，validation 与 2026 浮标新规）
+        url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Crabs
+      - title: CDFW Whale Safe Fisheries（休闲蟹笼禁令现状）
+        url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+      - title: CDFW 局长声明 2026-10-30：Fishing Zones 1–5 暂禁休闲渔业蟹笼
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247860&inline
+      - title: 14 CCR §132.8 Fishing Zones 定义（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-132.8
+      - title: Fish and Game Code §11016（District 8，Humboldt Bay 北部）（FindLaw 法条文本）
+        url: https://codes.findlaw.com/ca/fish-and-game-code/fgc-sect-11016.html
+      - title: Fish and Game Code §11017（District 9，Humboldt Bay 南部）（FindLaw 法条文本）
+        url: https://codes.findlaw.com/ca/fish-and-game-code/fgc-sect-11017.html
+      - title: CDFW Ask Marine FAQ：Can I catch Dungeness crab AND rock crab on the same day?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-invertebrates-cancer-crabs-can-i-catch-dungeness-crab-and-rock-crab-on-the-same-day
+      - title: CDFW 健康警告与渔业关闭（含石蟹内脏警告）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+      - title: CDPH 2025-12-12 通告：不要食用北加石蟹内脏
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-030.aspx
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/100280808/medium.jpeg
+  credit: (c) Sara Thiebaud, some rights reserved (CC BY-NC), uploaded by Sara Thiebaud
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/100280808

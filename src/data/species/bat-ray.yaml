@@ -1,0 +1,93 @@
+name_zh: 加州鹞鲼
+name_en: Bat Ray
+scientific: Myliobatis californica
+aliases: [ 蝙蝠魟, 魔鬼鱼, 鹞鱼, Mud Marlin ]
+category: fish
+fish_group: shark-ray
+edibility: 3
+edibility_note: 两侧"翅膀"（胸鳍）的肉可以吃，纤维呈条状、口感像鳐鱼翅，红烧、煎、做咖喱都行；必须马上放血，否则有氨味；大个体汞高。
+activities: [ shore, boat ]
+summary: 加州海湾里最常见的大型魟类，夏季在旧金山湾、Tomales Bay、Elkhorn Slough、Morro Bay 和南加各海湾都能钓到几十磅的大鱼，拉力十足；按一般限额每日 10 条，但尾部有毒刺。
+identification: |
+  身体是宽大的菱形扁盘，两侧"翅膀"（胸鳍）尖、宽度大于长度；头部明显隆起、伸出盘外，像蝙蝠的头，眼睛长在头两侧。
+  背面深褐、橄榄色到黑色，腹面白色；尾巴细长如鞭，尾基部小背鳍后方有 1 根以上带锯齿的毒刺。大的母鱼翼展可达 6 英尺（约 1.8 m）、超过 150 磅，公鱼小得多。
+  注：华人钓友常叫它"蝠鲼"或"燕魟"，但严格说蝠鲼是 manta/devil ray（Mobula 属），燕魟是 butterfly ray（Gymnura 属），bat ray 的正式中文名是加州鹞鲼。
+lookalikes:
+  - name: 圆魟（Round Stingray）
+    scientific: Urobatis halleri
+    note: 小（盘宽多在 30 cm 以内）、圆盘形，尾短而粗、末端有小尾鳍；南加沙滩浅水很多，是踩到被刺伤的主要来源。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/17184576/medium.jpeg
+      credit: (c) Stefanie, some rights reserved (CC BY-NC), uploaded by Stefanie
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/17184576
+  - name: 菱魟（Diamond Stingray）
+    scientific: Hypanus dipterurus
+    note: 盘呈菱形、头不突出，尾长且有毒刺；多在南加。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/351417853/medium.jpg
+      credit: (c) Luis P. B., some rights reserved (CC BY-NC), uploaded by Luis P. B.
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/351417853
+  - name: 加州燕魟（California Butterfly Ray）
+    scientific: Gymnura marmorata
+    note: 盘特别宽、尾巴极短；多在南加沙底。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/39370381/medium.jpg
+      credit: (c) bandonman, some rights reserved (CC BY-NC), uploaded by bandonman
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/39370381
+  - name: 铲鼻犁头鳐（Shovelnose Guitarfish）
+    scientific: Pseudobatos productus
+    note: 前半身扁平、后半身像鲨鱼，有两个背鳍和尾鳍，没有毒刺。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/2441883/medium.jpg
+      credit: (c) Brenna Green, some rights reserved (CC BY-NC-SA), uploaded by Brenna Green
+      license: CC-BY-NC-SA
+      source_url: https://www.inaturalist.org/photos/2441883
+habitat: 海湾、河口、潟湖和沙泥底浅海，也会在海藻林和礁石边的沙地出现；多在十几米以内浅水，夏季大量进入浅湾，在滩涂上用"翅膀"扇开泥沙挖食蛤、螃蟹、虾和沙虫。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 岸钓或码头底钓为主：滑动铅钓组挂鱿鱼、鲭鱼块、虾、蛤肉或鬼虾，抛到湾内沙泥底和水道边；船上抛锚底钓也可以。中鱼后鹞鲼常贴在底上不动，要持续施压把它拉离海底。
+  gear: 中重型竿配 20–40 磅线，3–6 盎司铅，2/0–6/0 圆钩；Pigeon Point 以南岸钓禁用钢丝前导和内宽超过 1.5 英寸的钩，用粗尼龙前导。
+  best_time: |
+    约 5–10 月浅湾里最多，夏季最旺；涨潮时会游上滩涂觅食，傍晚到夜间咬口更好（旧金山湾内夜间只能岸钓或码头钓）。
+    热门地点：旧金山湾（含 San Pablo Bay）、Tomales Bay、Bodega Bay、Elkhorn Slough、Morro Bay、Newport Bay、Mission Bay、San Diego Bay 的码头和岸边。部分湾区包船在春夏有鲨鱼/鹞鲼特别航次（以船家公告为准）。
+  tips: 不打算留的鱼尽量在水里解钩放生；拉上岸先用脚或毛巾压住尾巴根部、远离毒刺，再用钳子摘钩。
+eating:
+  taste: 翅膀肉白到粉色，纤维呈条状，口感有嚼劲，味道清淡。
+  prep: 钓上马上剪尾放血（剪尾时小心毒刺），去内脏冰镇；只取两侧翅膀，剥皮切块，用牛奶或淡盐水浸泡 1–2 小时去氨味。
+  recipes: [ 红烧魔鬼鱼, 椒盐魔鬼鱼, 咖喱魔鬼鱼, 香煎鹞鲼翅配黄油酸豆 ]
+safety:
+  level: caution
+  notes:
+    - 尾部毒刺可造成剧痛和深伤口，刺还可能断在伤口里引发感染：被刺后用能耐受的热水（不烫伤）浸泡伤口缓解疼痛，并尽快就医。在浅湾涉水时拖着脚走（stingray shuffle），把魟赶走。
+    - 汞：OEHHA 对 Tomales Bay 的鹞鲼、Elkhorn Slough 盘宽 24 英寸以上的鹞鲼建议：18–49 岁女性和 1–17 岁儿童不要吃（0 份），50 岁以上女性和 18 岁以上男性每周最多 1 份；Elkhorn Slough 盘宽不到 24 英寸的分别为每周 1 份和 4 份（1 份≈烹饪前 8 盎司/227 g 鱼肉）。其他地点 OEHHA 没有针对鹞鲼的单独建议。
+regulations:
+  ca:
+    status: open
+    status_note: 加州法规没有鹞鲼（bat ray）专门条款：全年开放、无最小尺寸，适用一般限额（14 CCR §27.56、§27.60(a)）；它也不属于联邦 groundfish，不受石斑类季节和水深限制。截至 2026-12-14，CDFW 临时变更（In-Season）页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无最小尺寸
+    bag_limit: 适用一般限额：每日 10 条，计入普通鱼类每日 20 条总量。
+    methods: 钓竿或手线钓（hook and line）；鱼叉、标枪（harpoon）和弓箭渔具可用于捕魟类，但不得在 Ventura County 以北的溪流河口 100 码内使用（§28.95）；水中游泳/潜水时也可用鱼枪（§28.90）。旧金山湾内一根线最多 3 个钩。Pigeon Point 以南岸钓或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。公共码头上每人最多 2 根竿。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge 之间，及 I-80、17、101、37 号公路围起的湾内咸水支流）：日落后 1 小时到日出前 1 小时只能从岸边或码头钓鱼，船上不能钓（§27.56）。
+      - 船上切片：每片须保留一块 1 英寸见方的鱼皮（§27.65(b)(13)）。
+      - 鹞鲼不属于 MPA 规则里的 pelagic finfish。不少海湾里有海洋保护区，规定各不相同：如 Elkhorn Slough 东段的 SMR 全面禁捕，Highway 1 桥以东的 Elkhorn Slough SMCA 只允许钩钓鱼类；Morro Bay 的 SMRMA 在北纬 35°19.7′ 以北允许捕鱼，湾东侧的 Morro Bay SMR 全面禁捕。下竿前查清边界。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.56、§27.60、§27.65、§28.65、§28.90、§28.95、§1.91）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov，2026-12-07 更新）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/222344158/medium.jpeg
+  credit: (c) Mary Robinson, some rights reserved (CC BY-NC), uploaded by Mary Robinson
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/222344158

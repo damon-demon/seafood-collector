@@ -1,0 +1,110 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: Emeryville 出海码头（东湾）
+name_en: Emeryville Sportfishing / Emeryville Marina
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 37.8387, lng: -122.3146 }
+summary: 东湾最方便的 party boat 码头（Fish Emeryville，十几条船），湾内钓条纹鲈、比目鱼，出金门跑石斑/Lingcod 和珍宝蟹组合；停车免费，旁边 Emeryville Marina 码头可免执照岸钓。
+species:
+  - id: striped-bass
+    activities: [ boat, shore ]
+    note: 湾内主力，每日 2 条、最小 18 英寸。
+  - id: california-halibut
+    activities: [ boat, shore ]
+    note: 夏秋湾内漂钓活饵。
+  - id: leopard-shark
+    activities: [ boat, shore ]
+  - id: black-rockfish
+    activities: [ boat ]
+    note: 出金门后外海钓；船钓 1/1–3/31 关闭。
+  - id: lingcod
+    activities: [ boat ]
+  - id: dungeness-crab
+    activities: [ boat ]
+    waters: []
+    note: 只能在金门大桥以外的海里捕（crab combo 船次）；湾内全年禁捕，在码头上捞到也要放回。
+  - id: pacific-sanddab
+    activities: [ boat ]
+    note: 冬季 "Crabs and Dabs" 船次在金门外沙底钓，不受石斑 1–3 月关闭限制。
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 开放年份有三文鱼包船；2026 季已结束，2027 季待定。
+  - id: jacksmelt
+    activities: [ shore ]
+best_time: 湾内鲈鱼和比目鱼 5–10 月；外海石斑 4–12 月；珍宝蟹组合 11 月开季后。
+access: Fish Emeryville（原 Emeryville Sportfishing）在 3310 Powell Street，停车免费；至少提前 30 分钟到，船准时开。登船要带有效证件和订票用的原信用卡。16 岁以上必须有钓鱼执照（一日执照 $21.09）；租竿、钓组费用以官网为准。天气不好会取消船次，出发前看订票页。Emeryville Marina Pier 列入 CDFW 免执照名单。
+mpa:
+  status: none
+  note: 码头附近没有海洋保护区。湾内较近的是北边的 Albany Mudflats SMP（只准从岸上竿钓，禁止划船、涉水）和 Alameda 的 Robert W. Crown SMCA（只准竿钓鱼类）。出金门后外海的保护区由船长避开。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+hazards:
+  - 湾内下午常起大风，晕船的提前吃药。
+tips:
+  - 旧金山湾内珍宝蟹全年禁捕；海鲫（shiner perch 除外）4/1–7/31 禁捕。
+  - NPS 等机构提醒湾内大型掠食鱼（如条纹鲈、鲨鱼）汞含量偏高，孕妇和儿童少吃。
+operators:
+  - name: Fish Emeryville
+    url: https://www.fishemeryville.com/
+    booking_url: https://emeryville.fishingreservations.net/sales/
+    phone: "(510) 652-3403"
+    landing: 3310 Powell St, Emeryville
+    boats: [ New Huck Finn, Sea Wolf, C-Gull II, Pacific Pearl, Oakland Anglers II, TigerFish, KingFish, Lady K ]
+    trips:
+      - type: specialty
+        name: Crab Combo / Deep Water Crab Combo
+        depart: "05:30"
+        duration: 约 10.5 小时
+        targets: [ dungeness-crab, black-rockfish, blue-rockfish, vermilion-rockfish, lingcod ]
+        season: 11 月开季–12 月 31 日
+        note: 出金门在外海钓石斑再收蟹网；"Deep Water" 版跑较深的礁区。2026–27 季休闲蟹笼至少禁用到 2027-01-01，船上用 hoop net 等合规工具。
+      - type: specialty
+        name: Dungeness Crab
+        depart: "06:00"
+        duration: 约 8 小时
+        targets: [ dungeness-crab ]
+        season: 蟹季内（主要 11 月–次年初）
+        note: 只捕蟹不钓鱼。
+      - type: specialty
+        name: Crabs and Dabs
+        depart: "06:00"
+        duration: 约 9 小时
+        targets: [ dungeness-crab, pacific-sanddab ]
+        season: 1 月–2 月
+        note: 石斑 1/1–3/31 船钓关闭期间改钓沙比目鱼（sanddab）配螃蟹。
+      - type: full-day
+        name: Rockfish/Lingcod
+        depart: "05:30"
+        duration: 约 10.5 小时
+        targets: [ black-rockfish, blue-rockfish, vermilion-rockfish, canary-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 旧金山管理区石斑船钓 1/1–3/31 关闭；另有 Deepwater Rockfish/Lingcod 深水船次。
+      - type: specialty
+        name: Sturgeon
+        depart: "06:30"
+        duration: 约 8.5 小时
+        targets: [ white-sturgeon ]
+        season: 冬季
+        note: 从 Pittsburg Marina（51 E Marina Blvd）出发，不在 Emeryville；目前白鲟一律钓后放流，须带 Sturgeon Report Card。
+    note: 夏秋另有湾内比目鱼/条纹鲈（Potluck）和三文鱼船次，多为包船，以时刻表为准。
+sources:
+  - title: Emeryville Sportfishing（Fish Emeryville）
+    url: https://www.fishemeryville.com/
+  - title: Fish Emeryville 船次时刻表（FishingReservations）
+    url: https://emeryville.fishingreservations.net/sales/?mode=table
+  - title: Fish Emeryville 各船航次类型（Charter Rates）
+    url: https://www.fishemeryville.com/charterfishing.php
+  - title: CDFW Whale Safe Fisheries（2026–27 休闲蟹笼禁用）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+  - title: CDFW 旧金山湾 MPA（Albany Mudflats SMP、Robert W. Crown SMCA）
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（珍宝蟹 §29.85）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: NPS Golden Gate - Fishing（鱼类食用提醒）
+    url: https://www.nps.gov/goga/planyourvisit/fishing.htm
+verified: 2026-12-14
+tide_station: { id: "9414816", name: Berkeley, distance_km: 3 }

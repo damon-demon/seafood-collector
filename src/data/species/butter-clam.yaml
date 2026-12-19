@@ -1,0 +1,70 @@
+name_zh: 奶油蛤
+name_en: Washington Clam / Butter Clam
+scientific: Saxidomus nuttalli, Saxidomus gigantea
+aliases: [ Washington 蛤, 华盛顿蛤, 加州奶油蛤, butter clam, Washington clam ]
+category: clam
+edibility: 4
+edibility_note: 中小个的肉甜嫩、适合蒸煮；大个的偏韧，剁碎做汤更好。以容易蓄积贝毒著称，务必先查警告。
+activities: [ tidepool ]
+summary: 海湾泥沙里的厚壳大蛤，常和马蛤同一片滩，挖得比马蛤浅、个个肉满，北加挖蛤的常见收获。
+identification: |
+  壳厚重，近椭圆形，长可达约 13 cm（5 英寸），颜色灰白到暗灰（泥里久了发黑），表面有一圈圈明显的同心环纹（生长纹），没有放射肋。
+  虹管较短、末端常带深色，不像马蛤那样露出粗长脖子。一般埋在泥沙下 45 cm（18 英寸）以内。
+  加州常见的是 Washington 蛤（S. nuttalli，壳纹较粗）；北方的 butter clam（S. gigantea）壳纹较细、壳面较光滑。
+lookalikes:
+  - name: 马蛤（Gaper Clam）
+    species: gaper-clam
+    note: 个头更大、壳一端合不拢、虹管粗长、埋得更深；与奶油蛤共用 §29.25 的限额规则。
+  - name: 小颈蛤（Pacific Littleneck）
+    species: pacific-littleneck-clam
+    note: 个头小（约 7 cm 内），壳面有放射肋和同心纹交织成的格子纹；按 littleneck 类法规（合计 50 个、1.5 英寸）。
+habitat: 有遮蔽的海湾和河口里的泥沙或砂砾滩，潮间带低位到潮下浅水；Humboldt Bay、Tomales Bay、Bodega Harbor、Elkhorn Slough、Morro Bay 等海湾常见。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 负潮时在海湾泥滩找小拇指粗的虹管孔（踩一下会喷水），用铲或耙在孔旁往下挖 20–45 cm。挖到的都要留下计入限额，不论大小、是否挖破。
+  gear: 铲或短柄挖蛤叉、耙、水桶（每人一个）、长筒胶靴、手套。
+  best_time: 秋冬到春季的大潮负潮；只能在日出前半小时至日落后半小时之间挖。
+  tips: 常和马蛤、小颈蛤混在同一片滩，三种限额规则不同，分开装、分开数。挖完把坑填回。
+eating:
+  taste: 肉色奶黄、味甜，"butter"之名就来自它的颜色和口感；大个的闭壳肌和足部较韧。
+  prep: 海水吐沙数小时（泥里的蛤沙多，可换两次水）；开壳后去掉深色虹管尖、胃和内脏，冲净。
+  recipes: [ 清酒蒸奶油蛤, 蛤蜊蒸蛋, 蛤肉巧达浓汤, 豉汁炒蛤 ]
+safety:
+  level: caution
+  notes:
+    - 奶油蛤属（Saxidomus）以蓄积麻痹性贝毒（PSP）著称——saxitoxin（石房蛤毒素）这个名字就来自 Saxidomus。一般认为它排毒比其他蛤慢、毒素多集中在虹管和内脏；去掉虹管尖和内脏能降低一点风险，但不能保证安全。
+    - 年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。截至 2026-12-11，北海峡群岛的蛤类食用警告仍有效。
+    - 吃后嘴唇、舌头、指尖发麻，立即就医或打 911。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放。Humboldt Bay 和 Elkhorn Slough 有特别限额。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）
+    min_size: 无尺寸限制（但挖到的都必须留下）
+    bag_limit: 一般地区：Washington 蛤每日 10 个（与马蛤各自 10 个分开算）；Humboldt Bay：与马蛤合计 50 个（其中马蛤不超过 25 个）；Elkhorn Slough：两者合计 12 个。挖到的 Washington 蛤和马蛤不论大小、是否破损，都必须留下计入限额，直到满额为止。
+    methods: 只能用手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、clam gun/slurp gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置。只能在日出前半小时至日落后半小时挖；夜间（日落后半小时至日出前半小时）在加州任何海滩上都不能携带挖蛤工具。
+    other:
+      - 未能核实：法规 §29.25 只写 "Washington clams"，没有单列北方的 butter clam（S. gigantea）；本站按同一种 Washington 蛤限额处理，如有疑问请问 CDFW。
+      - 每人必须用自己单独的容器装蛤，不得与他人的混装。
+      - 蛤要保持完整、可测量的状态，直到准备马上吃为止。
+      - 不能在州立海洋保护区（SMR）内采集；Elkhorn Slough、Morro Bay 等地有保护区，挖前查 MPA 边界。
+    sources:
+      - title: 14 CCR §29.25 Gaper Clams and Washington Clams（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.25
+      - title: 14 CCR §29.20 Clams General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.20、§29.25，蛤类识别页）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW Ask Marine FAQ：Can I keep my whole group's clams in one cooler?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-clams-can-i-keep-my-whole-groups-clams-in-one-cooler
+      - title: CDPH 2026-10-28 通告（北海峡群岛贝类警告保留）
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
+      - title: CDPH 贝类警告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/2734656/medium.JPG
+  credit: (c) R.J. Adams, some rights reserved (CC BY-NC), uploaded by R.J. Adams
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/2734656

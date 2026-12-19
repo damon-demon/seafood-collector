@@ -1,0 +1,68 @@
+name_zh: 紫海胆
+name_en: Purple Sea Urchin
+scientific: Strongylocentrotus purpuratus
+aliases: [ 海胆, 紫色海胆, uni, purple urchin ]
+category: urchin-cucumber
+edibility: 3
+edibility_note: 籽（海胆黄）味道鲜甜，但个头小、籽少；海藻多的地方籽满，"海胆荒漠"里的多半是空的。
+activities: [ tidepool, dive ]
+summary: 加州礁石区到处都是的紫色小海胆，北加泛滥成灾、啃光了海藻林，多抓几个既能吃 uni 又是帮海藻林"除害"。
+identification: |
+  壳（不含刺）直径一般 5–8 cm，刺短而密、粗硬，通体鲜紫色；小个体刺常带绿色调。
+  潮间带礁石上常把自己"钻"进岩石凹坑里，成片聚集；潮下礁石上可以铺满一大片。
+lookalikes:
+  - name: 红海胆（Red Sea Urchin）
+    species: red-sea-urchin
+    note: 个头大得多（壳可达 15 cm 以上）、刺长，颜色从红到暗紫红；小红海胆颜色偏深时容易和紫海胆混淆。红海胆按每日 35 个，没有紫海胆的加仑限额。
+  - name: 白海胆（White Sea Urchin，Lytechinus 属）
+    scientific: Lytechinus pictus
+    note: 南加常见，小、刺短、白到浅粉色，籽很少，不值得采。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/250594623/medium.jpg
+      credit: (c) uwkwaj, some rights reserved (CC BY-NC), uploaded by uwkwaj
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/250594623
+habitat: 外海礁石区，从潮间带中低位的岩石凹坑到潮下几十米的礁石和海藻林；北加（Sonoma、Mendocino、Humboldt）海藻林消失后形成大片"海胆荒漠"。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 赶海：负潮时戴厚手套从岩缝里撬出或捡起。潜水：浮潜或水肺徒手捡、或用海胆耙/手持工具撬，装进网袋。北加三县潜水可按加仑装。
+  gear: 厚手套（防刺）、潜水网袋或桶、厨房剪刀或海胆开壳器、小勺；潜水需防寒衣、配重、潜水刀。
+  best_time: 全年开放；北加冬季浪大，夏秋浪小、能见度好时潜水最合适。
+  tips: 挑靠近海藻、有食物的地方的个体，籽会饱满得多；开一个看看再决定抓多少。海胆刺断在手里会发炎，多戴一层手套。
+eating:
+  taste: 籽（生殖腺）橙黄到金黄色，入口即化、鲜甜带海水味；不新鲜或籽色深的会发苦。
+  prep: 用剪刀从口器（底部中心）剪一圈打开，倒掉内脏和黑色消化物，用小勺挑出 5 瓣籽，放进冰盐水里轻轻漂洗干净。最好当天吃。
+  recipes: [ 海胆刺身, 海胆蒸蛋, 海胆奶油意面, 海胆炒饭 ]
+safety:
+  level: caution
+  notes:
+    - 刺很硬，扎进皮肤容易断在里面并引起发炎；处理时戴厚手套，扎伤后清理干净，红肿不退就医。
+    - 生吃要确保新鲜、冷藏；赤潮期间先看 CDPH 警告。
+    - 北加海胆荒漠多在外海浪大的礁石区，潜水注意涌浪和冷水，结伴下水。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放。北加三县潜水有 40 加仑大限额；Mendocino 县 Caspar Cove 为恢复海藻林不限数量（至 2029-04-01）。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）
+    min_size: 无尺寸限制
+    bag_limit: 全州每日 35 个（每种海胆各自 35 个，与红海胆分开算）。在 Humboldt、Mendocino、Sonoma 三县海域浮潜或水肺潜水采集时，每日 40 加仑。紫海胆没有持有量上限。
+    methods: 法规未限定一般采集工具（Caspar Cove 特区只能徒手或手持手动工具）。海胆在潮间带可采名单内。Yankee Point（Monterey 县）以北用水肺潜水只能采海胆、岩扇贝和 Cancer 属螃蟹——海胆是其中之一，可以用水肺。
+    other:
+      - Caspar Cove（Mendocino 县 Caspar Headlands State Beach 外，39°22.045′N 123°49.462′W 与 39°21.695′N 123°49.423′W 连线以东的海域）：2029-04-01 前紫海胆不限数量，只能徒手或用手持手动工具，目的是恢复海藻林。
+      - 不能在州立海洋保护区（SMR）内采集；SMCA 按各自规定（部分南加 SMCA 允许采海胆，以具体规定为准）。
+    sources:
+      - title: 14 CCR §29.06 Purple Sea Urchin（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.06
+      - title: 14 CCR §29.05 无脊椎动物通则（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.06，无脊椎动物汇总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/338665145/medium.jpeg
+  credit: (c) Dave, some rights reserved (CC BY-NC), uploaded by Dave
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/338665145

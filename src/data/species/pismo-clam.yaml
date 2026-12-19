@@ -1,0 +1,103 @@
+name_zh: 皮斯莫蛤
+name_en: Pismo Clam
+scientific: Tivela stultorum
+aliases: [ Pismo 蛤, 皮斯莫文蛤, 大文蛤 ]
+category: clam
+edibility: 4
+edibility_note: 个头大、肉厚、鲜甜，是加州最有名的沙滩蛤；限尺寸大，能挖到合法的不容易。
+activities: [ tidepool ]
+summary: 中加、南加开阔沙滩浪区里的大型厚壳蛤，Pismo Beach 因它得名，退潮踩沙就能找。
+identification: |
+  壳厚重、光滑有光泽，左右对称，侧面看呈圆三角形；颜色从灰白、米黄到紫褐都有，常有棕色放射状条纹。
+  离水时虹管缩在壳内（不像马蛤、竹蛏那样露出长"脖子"）。合法个体壳宽 4.5–5 英寸以上，手掌大小，非常沉。
+  埋得不深，一般在沙面下 7–12 英寸（约 18–30 cm）以内。
+lookalikes:
+  - name: Chione 类（波纹帘蛤等）
+    scientific: Chione undatella
+    note: 多在海湾泥沙里，壳面有明显的同心肋或放射肋、比 Pismo 蛤粗糙得多，个头小；归 littleneck 类法规（合计 50 个、1.5 英寸）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/2576354/medium.jpg
+      credit: (c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/2576354
+  - name: 豆蛤（Bean Clam，Donax 属）
+    scientific: Donax gouldii
+    note: 同样生活在浪区沙滩，但只有 2–3 cm，壳薄带光泽，一看就小很多。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6011265/medium.jpg
+      credit: (c) dlbowls, some rights reserved (CC BY-NC), uploaded by dlbowls
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/6011265
+habitat: 开阔沙滩的浪区（surf zone）到潮下浅水，喜欢平缓、沙质较粗的海滩，退潮时在潮线附近的湿沙里。
+distribution:
+  ca: [ central, socal ]
+how_to:
+  methods: 负潮退潮时在浪退后的湿沙里用叉子或"clam fork"一步一戳地探，碰到硬物再挖出来；也有人赤脚在沙里"踩"找。挖到后立刻用量规量，不够尺寸立即原地埋回。
+  gear: 法规允许的手动工具（clam fork、铲、耙）、Pismo 蛤量规或刻度尺（必须随身带）、每人一个单独的容器、防寒的潮袜或防水裤。
+  best_time: 秋冬到春季的负潮；日出前半小时至日落后半小时才可以挖。Santa Cruz、Monterey 两县只在 9/1–4/30 开放。
+  tips: CDFW 称 Half Moon Bay 以北基本找不到 Pismo 蛤，重点在 Pismo Beach 一带和南加 Santa Barbara 至 San Diego 的沙滩。不够尺寸的蛤要尽快埋回原处，埋法可看 CDFW 的 "How to Rebury a Pismo Clam" 视频。
+eating:
+  taste: 肉质厚实，鲜甜带脆，闭壳肌（"瑶柱"部分）尤其好吃。
+  prep: 在海水里吐沙数小时；用小刀从缝隙切断闭壳肌开壳，去掉深色内脏，肉块冲洗干净。大个的肉偏韧，切片或剁碎做汤。
+  recipes: [ 蛤蜊巧达浓汤（clam chowder）, 蒜蓉粉丝蒸 Pismo 蛤, 姜葱炒蛤肉, 蛤肉炒饭 ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类在赤潮期间可能富集麻痹性贝毒（PSP）和软骨藻酸，加热不能可靠破坏；年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。
+    - 自 2020 年 8 月以来 Pismo State Beach 多次出现大量 Pismo 蛤在退潮时自己露出沙面的现象，原因未明（可能与软骨藻酸、感染、环境压力有关）；不要捡沙面上自己露出来的蛤吃。
+    - 冬季浪区作业注意疯狗浪和离岸流，不要背对大海。
+regulations:
+  ca:
+    status: open
+    status_note: Santa Cruz、Monterey 两县为季节性开放（9/1–4/30），其他各县全年开放（禁止采蛤的海洋保护区除外）。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）
+    min_size: Monterey 县及以北：5 英寸（约 12.7 cm）；San Luis Obispo 县及以南：4.5 英寸（约 11.4 cm）。按壳的最大直径（greatest shell diameter）量。
+    bag_limit: 每人每日 10 个；持有量不得超过一天的限额
+    seasons:
+      - zones: [ central ]
+        waters: [ monterey-bay-counties ]
+        area: Santa Cruz、Monterey 两县
+        open:
+          - { from: "09-01", to: "04-30" }
+        note: 5/1–8/31 禁挖。季节图上「蒙特雷湾两县」一行即此规定。
+      - zones: [ central, southern ]
+        area: San Luis Obispo 县（含 Pismo Beach）及以南各县
+        open:
+          - { from: "01-01", to: "12-31" }
+      - zones: [ northern, mendocino, san-francisco ]
+        area: Santa Cruz 县以北各县
+        open:
+          - { from: "01-01", to: "12-31" }
+        note: 法规上全年开放，但 CDFW 称 Half Moon Bay 以北基本找不到 Pismo 蛤。
+    methods: 只能用手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、clam gun/slurp gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置。只能在日出前半小时至日落后半小时挖；夜间（日落后半小时至日出前半小时）在加州任何海滩上都不能携带挖蛤工具。
+    other:
+      - 有尺寸限制的蛤挖出后要立即测量，不够尺寸或不想留的必须立即在原处埋回。
+      - 留下的蛤要保持完整、可测量的状态，直到准备马上吃为止（提前去壳带走属违规）。
+      - 每人必须用自己单独的容器装蛤，不得与他人的混装（一家人共用一个桶也会被开罚单）。
+      - 采集时必须随身带能准确测量最小尺寸的量具。
+      - 不能在州立海洋保护区（SMR）或其他禁止采蛤的海洋保护区内采集。
+    sources:
+      - title: 14 CCR §29.40 Pismo Clams（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.40
+      - title: 14 CCR §29.20 Clams General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10、§29.20、§29.40）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 海洋休闲钓鱼法规主页（含 How to Rebury a Pismo Clam 视频链接）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing
+      - title: CDFW Ask Marine FAQ：Where can I go clamming for Pismo clams?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-clams-where-can-i-go-clamming-for-pismo-clams
+      - title: CDFW Ask Marine FAQ：Why am I finding unburied Pismo clams?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-clams-why-am-i-finding-unburied-pismo-clams
+      - title: CDFW Ask Marine FAQ：Can I keep my whole group's clams in one cooler?
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-clams-can-i-keep-my-whole-groups-clams-in-one-cooler
+      - title: CDPH 贝类警告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/342025023/medium.jpeg
+  credit: (c) Cricket Raspet, some rights reserved (CC BY), uploaded by Cricket Raspet
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/342025023

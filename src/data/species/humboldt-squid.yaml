@@ -1,0 +1,61 @@
+name_zh: 美洲大赤鱿
+name_en: Humboldt Squid
+scientific: Dosidicus gigas
+aliases: [ 大鱿鱼, 巨型鱿鱼, 大王鱿鱼, Jumbo Squid, Diablo Rojo ]
+category: cephalopod
+edibility: 3
+edibility_note: 肉很厚、出肉率高，处理得当做铁板、椒盐、炒鱿鱼花都好吃；但肉质偏韧、略带酸涩（氨味），要去皮、浸泡、拍打嫩化。
+activities: [ boat ]
+summary: 东太平洋的大型鱿鱼，身体可超过 1 m、重几十磅；有些年份大群北上加州外海，夜里船钓一晚能钓满几大桶，力量大、会喷墨，非常刺激；不限量，但哪一年会来完全说不准。
+identification: |
+  外套膜（身体）粗壮呈长圆锥形，常见 50–100 cm，大的超过 1.2 m（不含腕），尾端有一对大的菱形鳍。
+  体色红褐到紫红，会在红色和白色之间快速闪烁变色；8 条腕加 2 条较长的触腕，吸盘里有带锯齿的角质环，嘴中央是黑色的硬喙。
+lookalikes:
+  - name: 市场鱿鱼（Market Squid）
+    species: market-squid
+    note: 小得多（身体通常不到 30 cm），半透明带细小色斑，多在近岸浅水夜里灯光下成群；同样全年开放、不限量。
+habitat: 白天多在 200–700 m 的中深层，夜里上浮到表层觅食鱼类和其他鱿鱼；正常分布在墨西哥到南美外海，暖水或特殊海况年份会大量北上到加州甚至更北。
+distribution:
+  ca: [ bayarea, central, socal ]
+how_to:
+  methods: 夜间船钓：船家开灯诱集，用大号发光鱿鱼钩（glow squid jig）放到 100–300 英尺或更深上下抽动，鱼群上浮时中上层也能钓；中钩后匀速收线，别停。
+  gear: 6–7 英尺中重型竿、配强力卷线器，40–65 磅 PE 线加粗前导线，6–16 盎司发光鱿鱼钩（视水深水流）；厚手套、旧衣服或雨衣、大冰桶或大号袋子。
+  best_time: 出现年份极不规律，多年都可能见不到；鱼群到来时通常在夏末到冬季，夜里咬口最好。留意南加、Monterey、湾区船家的渔获报告，有鱼才会开专门航次。
+  tips: 拉到水面先让它在船边把墨喷完再提上船，头朝外、别对着人；戴手套、别把手伸到腕中间（喙会咬人、吸盘锯齿会割伤皮肤）。钓上后马上放进冰里，肉质会好很多。
+eating:
+  taste: 肉厚、有嚼劲，鲜味比小鱿鱼淡，带一点酸涩的氨味。
+  prep: 去头、去喙和软骨，撕掉外套膜内外两层薄膜；切成大片后用清水或淡盐水浸泡几小时（也有人用牛奶）去氨味，再切花刀或用肉锤拍打嫩化；快炒或腌后铁板烤。生吃需先冷冻。
+  recipes: [ 铁板鱿鱼, 椒盐鱿鱼, 爆炒鱿鱼花, 自制鱿鱼干 ]
+safety:
+  level: caution
+  notes:
+    - 大鱿鱼力气大，喙能咬伤人，吸盘里的锯齿环会割破皮肤；处理时戴手套。
+    - 可能有异尖线虫等寄生虫，不要生吃未经冷冻的。
+    - OEHHA 鱼类食用建议数据集中没有找到美洲大赤鱿的单独建议。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，不限量、无尺寸限制（14 CCR §29.70 "Squid, Market and Jumbo"：There is no limit）。是否有鱼完全看当年海况。
+    license: 需要加州钓鱼执照（16 岁以上）。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 不限量（§29.70）。
+    methods: 可用钓钩（hook and line，如鱿鱼钩）或徒手（§29.10(a)）；也可用手持抄网（hand-held dip net，§29.70）。
+    other:
+      - 旧金山湾和 San Pablo 湾（Golden Gate Bridge 以东）及其咸水支流，夜间禁止采集无脊椎动物（包括鱿鱼），从岸上采除外（§29.05(a)）。
+      - 不限量也不能浪费：只带吃得完的量，钓上后要冰镇保存（§1.87 禁止让渔获变质浪费）。
+      - 不能在州立海洋保护区（SMR）内捕捞；SMCA、SMP 按各自规定。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§29.70、§29.10、§29.05、§1.87 及无脊椎动物法规汇总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: Title 14 CCR §29.70 鱿鱼（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.70
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/202302/medium.jpg
+  credit: (c) Chris Brown, some rights reserved (CC BY-NC), uploaded by Chris Brown
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/202302

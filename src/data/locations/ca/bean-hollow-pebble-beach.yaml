@@ -1,0 +1,52 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Bean Hollow 州立海滩与 Pebble Beach（Pescadero 以南）
+name_en: Bean Hollow State Beach & Pebble Beach, San Mateo Coast
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 37.2258, lng: -122.4089 }
+summary: San Mateo 南海岸人少的一段礁石海岸，北边 Pebble Beach 以彩色卵石出名，两处之间有沿崖步道。退潮礁石上采青口、帽贝，石缝 poke poling 钓猴脸鳚，小沙湾冲浪钓海鲫。这一段不在任何海洋保护区内。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 外侧礁石；5/1–10/31 CDPH 隔离期不能吃，每日 10 磅（带壳）。
+  - id: owl-limpet
+    activities: [ tidepool ]
+  - id: rock-crab
+    activities: [ tidepool ]
+    note: 退潮翻石缝徒手抓，最小 4 英寸。
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: 礁石缝 poke poling，冬季负潮最好。
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 岸钓不受石斑船钓季节和水深限制。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: Bean Hollow 小沙湾，冬春。
+best_time: 冬季傍晚、春季清晨的大潮负潮；夏季常有雾，钓鱼选涌浪小的日子。
+access: 两处停车场都在 1 号公路西侧，Pescadero 镇以南约 3 英里；Bean Hollow 停车场在南，Pebble Beach 停车场在北约 1 英里，中间有 Arroyo de los Frijoles 沿崖步道。州立海滩规定不能带走贝壳、卵石、浮木等自然物（Pebble Beach 的卵石也不能捡）；按 CDFW 法规钓鱼、采集可采名单内的贝类需要执照。
+mpa:
+  status: none
+  note: Bean Hollow 和 Pebble Beach 不在海洋保护区内。北边最近的是约 17 英里外的 Pillar Point SMCA / Montara SMR，南边是约 4 英里外 Pigeon Point 以南的 Año Nuevo SMR（北纬 37°10′ 以南，全禁）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Ano-Nuevo-Greyhound-Rock
+hazards:
+  - 礁石外缘直接面对涌浪，疯狗浪常见；礁面长满海藻很滑。
+  - 1 号公路车速快，进出停车场注意。
+tips:
+  - 这里在 Pigeon Point（北纬 37°11′）以北，属于旧金山管理区。
+  - 再往南的 Año Nuevo 州立公园整段海岸属于 Año Nuevo SMR，公园也写明贝壳、岩石、动植物一律不能采集。
+sources:
+  - title: CDFW Año Nuevo SMR / Greyhound Rock SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Ano-Nuevo-Greyhound-Rock
+  - title: California State Parks - Pescadero SB（同一管理区的州立海滩规定）
+    url: https://www.parks.ca.gov/?page_id=522
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+verified: 2026-12-14
+tide_station: { id: "9413878", name: Ano Nuevo Island, distance_km: 14.5 }

@@ -1,0 +1,48 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Shelter Island 码头（圣地亚哥湾）
+name_en: Shelter Island Fishing Pier, San Diego Bay
+kind: pier
+activities: [ shore ]
+coords: { lat: 32.7118, lng: -117.2282 }
+summary: 圣地亚哥湾口内侧 Shelter Island 上的公共钓鱼码头，免执照、湾内风浪小，冬天风暴季也比外海码头稳。钓鲭鱼、比目鱼、沙鲈、鲣鱼（bonito），龙虾季夜里可以放 hoop net 碰运气，蝙蝠鳐也多。
+species:
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: 不限量，做活饵也好用。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏活饵底钓；Point Sur 以南每日 5 条、最小 22 英寸。
+  - id: barred-sand-bass
+    activities: [ shore ]
+  - id: pacific-bonito
+    activities: [ shore ]
+    note: 暖水年份夏秋进湾。
+  - id: spiny-lobster
+    activities: [ shore ]
+    note: 龙虾季（2026–27 季 10/2–3/17）夜间 hoop net，公共码头每人最多 2 个网；必须带龙虾报告卡（码头免执照也要），最小 3¼ 英寸背甲长、每日 7 只。
+  - id: bat-ray
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+best_time: 比目鱼春夏；鲭鱼和 bonito 夏秋；龙虾 10 月–次年 3 月夜间。
+access: 在 Shelter Island Drive 上、Shelter Island 岛中段的湾内一侧，Port of San Diego 管理的海滨公园内，旁边有停车场。列入 CDFW 免执照名单。截至 2026-12-14 未查到关闭公告，以现场为准。
+mpa:
+  status: none
+  note: 码头在圣地亚哥湾内，不在海洋保护区内。Point Loma 半岛南端外侧的 Cabrillo SMR（北纬 32°39.7′–32°40.6′）全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+hazards:
+  - 晚上码头上人多、竿多，抛竿注意身后；龙虾网绳别缠到别人的线。
+tips:
+  - 免执照码头上也要遵守龙虾报告卡规定；不够尺寸的龙虾必须马上放回。
+  - 圣地亚哥湾内鱼类有 OEHHA 食用建议，底层鱼和大型鱼少吃。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 加州龙虾（报告卡、季节、hoop net）
+    url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Lobster
+  - title: CDFW Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+verified: 2026-12-14
+tide_station: { id: "9410166", name: "San Diego, Quarantine Station", distance_km: 1.1 }

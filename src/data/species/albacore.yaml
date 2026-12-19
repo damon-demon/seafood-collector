@@ -1,0 +1,95 @@
+name_zh: 长鳍金枪鱼
+name_en: Albacore Tuna
+scientific: Thunnus alalunga
+aliases: [ Albacore, 长鳍鲔, 白金枪鱼, Longfin Tuna, Tombo, Binnaga（日料 Bincho） ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 肉色浅粉近白、油脂适中，做半熟炙烤、刺身或自制油浸罐头都很好；"白肉金枪鱼罐头"就是它。
+activities: [ boat ]
+summary: 跟着暖水"蓝水"洄游到加州外海的中型金枪鱼，咬口积极、常整群上钩；北加和中加在暖水年份也能出船钓，北边每日限额 25 条。
+identification: |
+  纺锤形，背部深蓝、腹部银白，体侧没有明显黄色纵带。
+  胸鳍特别长，像一对长刀，向后延伸超过第二背鳍起点；尾鳍后缘有一道细白边。加州常见 15–40 磅。
+lookalikes:
+  - name: 太平洋蓝鳍金枪鱼（Pacific Bluefin Tuna）
+    species: pacific-bluefin-tuna
+    note: 胸鳍很短、到不了第二背鳍；限额只有每日 2 条，认错可能超限。
+  - name: 大眼金枪鱼（Bigeye Tuna）
+    scientific: Thunnus obesus
+    note: 小个体胸鳍也较长，但尾鳍没有白边、眼睛更大、体更胖；按"其他金枪鱼"每日 10 条并计入 20 条总量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/313027551/medium.jpeg
+      credit: (c) manjos, some rights reserved (CC BY-NC), uploaded by manjos
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/313027551
+  - name: 鲣鱼（Skipjack Tuna）
+    scientific: Katsuwonus pelamis
+    note: 腹部有 3–5 条深色纵纹、个头小（常见 3–10 磅），胸鳍短；无限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/31259311/medium.jpeg
+      credit: (c) Clinton Duffy, some rights reserved (CC BY-NC), uploaded by Clinton Duffy
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/31259311
+habitat: 外海表层洄游鱼，追随水温约 60–66°F（约 15–19°C）、清澈的"蓝水"和温度锋面（temperature break），通常离岸 20–100 英里以上；北太平洋洄游路线每年变化很大。
+distribution:
+  ca: [ socal, central, bayarea, norcal ]
+how_to:
+  methods: |
+    只能出船：外海慢速拖钓（trolling）羽毛钩、小型 cedar plug、软胶拖饵，有鱼上钩后船停下用活 anchovy/sardine 打窝、飘钓（bait stop），或抛铁板。
+    北加/中加多是私人船或六人包船（six-pack charter），南加有过夜和多日 CPFV 船。
+  gear: 拖钓用 30–50 磅线配中型船竿；飘钓活饵用 20–30 磅线、1/0–2/0 小钩配氟碳前导。准备充足冰块和大冰箱。
+  best_time: |
+    北加、中加：暖水年份大约 8–10 月最集中，海况平静的"窗口"出海；需看海表温度图（SST chart）找暖水离岸距离。
+    南加：传统上夏秋（约 7–10 月），但近二十年时有时无，很多年几乎没有。
+    出发港口：北加 Eureka、Shelter Cove、Fort Bragg、Bodega Bay；湾区 Half Moon Bay（Pillar Point）、旧金山湾各码头；中加 Santa Cruz、Monterey、Morro Bay、Port San Luis；南加 San Diego、Dana Point、Newport Beach 等。
+  tips: 北加出外海往返常要 100 英里以上，务必看好海况、带足燃油和安全设备（EPIRB、VHF）。上鱼后整群会跟着船，保持有鱼在水里能留住鱼群。
+eating:
+  taste: 熟了以后肉色变白、口感细致；生吃清甜，油脂比黄鳍多、比蓝鳍少。
+  prep: |
+    钓上立刻放血、泡冰+海水降温；切成 4 条 loin 后去掉暗红色血合肉。
+    Point Conception 以南带鱼片上岸须按法规切成 6 块并分袋标注（见法规）。自制罐头要按正规高压罐装方法操作，避免肉毒杆菌风险。
+  recipes: [ 炙烤半熟长鳍（Tataki）, 自制油浸金枪鱼（家庭压力罐装）, 长鳍刺身, 香煎金枪鱼排 ]
+safety:
+  level: caution
+  notes:
+    - 金枪鱼会累积汞，长鳍比鲣鱼（light tuna）高，孕妇和儿童注意每周食用量。
+    - 保存不当会产生组胺，引起鲭鱼毒素中毒（scombroid poisoning），钓上必须马上冰鲜。
+    - 外海作业离岸很远，海况变化快，小船务必注意安全。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放、无尺寸限制。州（14 CCR §28.38(a)）和联邦（50 CFR 660.721(a)）限额一致，以 Point Conception（北纬 34°27′）为界。
+    license: 需要加州钓鱼执照（16 岁以上）；出船时船家一般可代售执照。
+    min_size: 无最小尺寸
+    bag_limit: Point Conception（北纬 34°27′）以南每日 10 条；以北每日 25 条。均在普通鱼类每日 20 条总量之外另计。
+    seasons:
+      - zones: [ southern ]
+        area: Point Conception 以南
+        open:
+          - { from: "01-01", to: "12-31" }
+        note: 全年开放，每日 10 条。
+      - zones: [ northern, mendocino, san-francisco, central ]
+        area: Point Conception 以北
+        open:
+          - { from: "01-01", to: "12-31" }
+        note: 全年开放，每日 25 条。
+    methods: 钓竿或手线钓（hook and line）、鱼枪、弓箭渔具均可。
+    other:
+      - 联邦规定（50 CFR 660.721）：只要该次出海有任何时段在 Point Conception 以南的美国专属经济区钓鱼，就适用 10 条限额；限额按每 24 小时海上时间计算。
+      - 多日船：报备 Declaration for Multi-Day Fishing Trip 后，每人最多可持有 3 天份的每日限额，但每个日历日仍不能超过 1 份每日限额。
+      - Point Conception 以南，金枪鱼在船上切片或以鱼片带上岸，每条鱼须单独装袋、袋上写明物种名，并切成带皮的 6 块：4 条主肉（loin）、带两侧胸鳍的鱼颈整块、含肛门和两侧腹鳍的腹肉。
+      - 船上多人可以合计"船限额"（boat limit），但从加州出发、在其他司法管辖区（如墨西哥）钓的鱼不适用船限额。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§28.38、§27.60、§27.65、§27.15）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: 14 CCR §28.38 Tunas（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.38
+      - title: 50 CFR §660.721 联邦休闲钓 HMS 限额（Cornell LII 条文）
+        url: https://www.law.cornell.edu/cfr/text/50/660.721
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/636947875/medium.jpg
+  credit: (c) Alison Kock, some rights reserved (CC BY-NC), uploaded by Alison Kock
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/636947875

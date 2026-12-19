@@ -1,0 +1,64 @@
+name_zh: 竹荚鱼
+name_en: Pacific Jack Mackerel
+scientific: Trachurus symmetricus
+aliases: [ 竹筴鱼, Jack Mackerel, Spanish Mackerel, Horse Mackerel ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 肉质比鲭鱼细、油脂中等，新鲜的盐烤、油炸都很香，小的可以整条炸；同样要钓上就冰镇。
+activities: [ shore, boat ]
+summary: 南加、中加码头和船上常见的群游鱼，常和太平洋鲭鱼一起上钩；不限量、好钓，自己吃或当活饵钓黄尾、比目鱼都合适。
+identification: |
+  纺锤形、稍侧扁，背部蓝绿到灰绿色，腹部银白，鳃盖后上方有一个小黑斑。
+  最大特征是侧线：从头后到尾柄整条侧线上都覆盖着一排硬骨质棱鳞（scutes），侧线在胸鳍上方明显向下弯；尾柄摸起来很硬、扎手。
+  背部没有鲭鱼那种波浪纹，背鳍、臀鳍后面也没有一排小鳍（finlets）。码头上常见 20–35 cm，外海大的可超过 60 cm。
+lookalikes:
+  - name: 太平洋鲭鱼（Pacific Chub Mackerel）
+    species: pacific-mackerel
+    note: 背上有约 30 条深色波浪纹，背鳍和臀鳍后各有一排小鳍，侧线上没有硬棱鳞；同样不限量。
+  - name: 黄尾鰤（Yellowtail）幼鱼
+    species: yellowtail
+    note: 同为鲹科，但体侧有一条明显的黄色纵带、尾鳍黄色，侧线上没有硬棱鳞。黄尾每日限 10 条、最小 24 英寸叉长（其中最多 5 条可以不足尺寸），不像竹荚鱼那样不限量。
+habitat: 近岸到外海的表中层群游鱼；小鱼常在码头、港口、海藻林边缘、礁石区成群出现，大鱼多在离岸较远的外海和岛屿附近。
+distribution:
+  ca: [ bayarea, central, socal ]
+how_to:
+  methods: 码头或船上用串钩（sabiki）、小金属片在中上层抽动；也可小钩挂鱿鱼条、鳀鱼块。鱼群来时一串能上好几条。
+  gear: 7–9 英尺轻中型竿、8–15 磅线、sabiki 串钩或 #6–#2 小钩、小铅坠；冰桶必备。
+  best_time: 南加全年都有，夏秋水温高时最多；清晨、黄昏和鱼群追饵时咬口最好。
+  tips: 鱼群常在码头灯下、海鸟扎堆处出现；旧金山湾内一根线最多 3 个钩，长串钩在湾内不能用。抓鱼时小心尾柄的硬棱鳞割手。
+eating:
+  taste: 肉色偏浅、细嫩，鲜味足，比鲭鱼腥味轻。
+  prep: 钓上立即放血冰镇；去鳞、去内脏，用刀把尾柄两侧的硬棱鳞片掉；小鱼可整条油炸。生吃需先冷冻（可能有寄生虫）。
+  recipes: [ 盐烤竹荚鱼, 日式炸竹荚鱼（アジフライ）, 南蛮渍竹荚鱼, 红烧竹荚鱼 ]
+safety:
+  level: caution
+  notes:
+    - 和鲭鱼类似，保存不当（常温放几个小时）会产生组胺，引起"鲭鱼中毒"（脸红、头痛、心悸），加热也去不掉；一定要全程冰镇。
+    - 可能有异尖线虫等寄生虫，不要生吃未经冷冻的鱼。
+    - OEHHA 鱼类食用建议数据集中没有找到竹荚鱼的单独建议。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，不限量、无最小尺寸（14 CCR §27.60(b) 列为不限量物种）。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头（public pier）钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 不限量（§27.60(b)），jack mackerel 和 Pacific mackerel 都是；不限量物种也不计入船上合计限额（boat limit）。
+    methods: 只能钩钓或徒手（§28.65）；竹荚鱼不在可用手抄网或手抛网的物种名单里（§28.80），不能用网捞。潜水者可用鱼枪（§28.90）。旧金山湾内一根线最多 3 个钩；公共码头每人最多同时用 2 根竿。
+    other:
+      - Pigeon Point 以南岸钓（含码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+      - 不限量不等于随便浪费：只拿吃得完或当饵用得完的量（§1.87 禁止浪费渔获）。
+      - 不能在海洋保护区（MPA）内钓；部分 SMCA 允许钓"pelagic finfish"（竹荚鱼在其列），以各保护区规定为准。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.60、§28.65、§28.80、§632(a)(3)、公共码头执照规定）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/63763335/medium.jpeg
+  credit: (c) T Miller, some rights reserved (CC BY-NC), uploaded by T Miller
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/63763335

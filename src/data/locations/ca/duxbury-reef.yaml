@@ -1,0 +1,44 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Duxbury Reef（Bolinas）
+name_en: Duxbury Reef, Bolinas
+kind: rocky-intertidal
+activities: [ shore ]
+coords: { lat: 37.8974, lng: -122.7105 }
+summary: 湾区最大的页岩礁潮间带，退潮看生物非常好；但整片礁都在 Duxbury Reef SMCA 内——赶海采集（青口、海胆、螃蟹、螺、海藻）全部违法，只允许从岸上钓鱼。
+species:
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+    note: 退潮在礁石缝 poke poling 属于"从岸上捕鱼"，SMCA 允许。
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 岸钓不受石斑季节和水深限制。
+  - id: grass-rockfish
+    activities: [ shore ]
+    note: 退潮礁石缝里钓，属于从岸上捕鱼，SMCA 允许。
+  - id: striped-seaperch
+    activities: [ shore ]
+    note: 礁石边用虫饵或虾，SMCA 允许岸钓。
+best_time: 冬季傍晚和春季清晨的大潮负潮。
+access: 从 Bolinas 镇 Agate Beach County Park 下到礁区，停车位很少，周末早到。
+mpa:
+  status: inside
+  note: Duxbury Reef SMCA 范围从平均高潮线到平均低低潮线外 1,000 英尺，覆盖整片礁和部分 Bolinas 湾。只允许"休闲捕鲍鱼（已全州禁采）和从岸上捕鱼"，所以实际上只有岸钓合法；采集任何无脊椎动物、海藻、贝壳，以及从船上钓鱼、潜水叉鱼都不允许。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Duxbury-Reef
+hazards:
+  - 礁面湿滑、长满海藻，涨潮会把外侧礁区和岸隔开。
+  - 疯狗浪，永远面向大海。
+tips:
+  - 想采青口请去保护区外的礁石，这里有执法人员巡查，罚款不低。
+sources:
+  - title: CDFW Duxbury Reef SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Duxbury-Reef
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-11
+tide_station: { id: "9414958", name: Bolinas Lagoon, distance_km: 3 }

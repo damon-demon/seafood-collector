@@ -1,0 +1,50 @@
+---
+import type { Segment } from '../lib/data';
+import { MONTH_START_DAYS } from '../lib/data';
+
+interface Props {
+  segments: Segment[];
+  size?: 'mini' | 'full';
+  label?: string;
+  showMonths?: boolean;
+}
+const { segments, size = 'mini', label, showMonths = false } = Astro.props;
+
+const STATUS_ZH: Record<string, string> = {
+  open: '开放',
+  partial: '部分区域开放',
+  closed: '关闭',
+  noeat: '可捕但禁食',
+  unknown: '未知',
+};
+function dayLabel(i: number) {
+  const d = new Date(2025, 0, 1 + i);
+  return `${d.getMonth() + 1}月${d.getDate()}日`;
+}
+const summary = segments.map((s) => `${dayLabel(s.start)}–${dayLabel(s.end)} ${STATUS_ZH[s.status]}`).join('；');
+---
+
+<div class:list={['strip', `strip--${size}`]}>
+  {label && <span class="strip-label">{label}</span>}
+  <div class="strip-track" role="img" aria-label={`${label ?? '全年季节'}：${summary}`}>
+    {
+      segments.map((s) => (
+        <span
+          class={`seg seg--${s.status}`}
+          style={`width:${(((s.end - s.start + 1) / 365) * 100).toFixed(3)}%`}
+          title={`${dayLabel(s.start)}–${dayLabel(s.end)} ${STATUS_ZH[s.status]}`}
+        />
+      ))
+    }
+    <span class="strip-today" hidden />
+  </div>
+  {
+    showMonths && (
+      <div class="strip-months" aria-hidden="true">
+        {MONTH_START_DAYS.map((d, i) => (
+          <span style={`left:${((d / 365) * 100).toFixed(2)}%`}>{i + 1}<i>月</i></span>
+        ))}
+      </div>
+    )
+  }
+</div>

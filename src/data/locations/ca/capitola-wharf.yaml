@@ -1,0 +1,50 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Capitola 码头（Capitola Wharf）
+name_en: Capitola Wharf
+kind: pier
+activities: [ shore ]
+coords: { lat: 36.9715, lng: -121.9525 }
+summary: Monterey 湾北岸小镇 Capitola 的老木码头，2023 年风暴冲断中段后重建，2024 年重新开放，免执照。码头下是沙底，钓银汉鱼、鲭鱼、白姑鱼、海鲫、比目鱼，hoop net 捞石蟹，偶有豹纹鲨、蝙蝠鳐。
+species:
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: 夏秋成群，不限量。
+  - id: white-croaker
+    activities: [ shore ]
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏活饵底钓；Point Sur 以北每日 2 条、最小 22 英寸。
+  - id: rock-crab
+    activities: [ shore ]
+    note: Hoop net，公共码头每人最多 2 个；最小 4 英寸。
+  - id: bat-ray
+    activities: [ shore ]
+  - id: leopard-shark
+    activities: [ shore ]
+best_time: 鲭鱼、银汉鱼夏秋；比目鱼 4–9 月；海鲫冬春。早晚和涨潮前后。
+access: 在 Capitola Village 海滩东侧，列入 CDFW 免执照公共码头名单（尺寸、限额照样适用）。村里是收费停车，夏季和周末很难找车位，可停 Capitola Beach 停车场或坐区间车。2026–27 强厄尔尼诺冬季风暴多，大浪时码头可能临时封闭，以现场为准。
+mpa:
+  status: none
+  note: 码头一带不在海洋保护区内。外海深水的 Soquel Canyon SMCA 离岸很远，与码头钓鱼无关。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Soquel-Canyon
+hazards:
+  - 冬季风暴大浪会打上码头，2023 年就是这样被冲断的；风浪大时不要上去。
+tips:
+  - Pigeon Point 以南在码头上钓鱼禁止钢丝前导，钩子最宽内径不超过 1.5 英寸。
+  - 码头每人最多同时用 2 根竿或 2 个捕蟹网。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: City of Capitola
+    url: https://www.cityofcapitola.gov/
+  - title: CDFW Soquel Canyon SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Soquel-Canyon
+verified: 2026-12-14
+tide_station: { id: "9413745", name: "Santa Cruz, Monterey Bay", distance_km: 5.9 }

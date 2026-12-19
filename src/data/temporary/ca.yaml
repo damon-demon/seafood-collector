@@ -1,0 +1,119 @@
+# 加州临时法规变更（紧急关闭、开季推迟、禁用某种工具、临时食用警告）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: ca
+rules:
+  - id: crab-trap-ban-2026-27
+    title: 休闲蟹笼暂停使用（防鲸鱼缠绕）
+    species: [dungeness-crab, rock-crab]
+    effect: restricted
+    from: 2026-10-30
+    zones: [northern, mendocino, san-francisco, central]
+    activities: [boat, shore]
+    area: Fishing Zones 1–5：加州/俄勒冈州界至 Point Conception（北纬 34°27′），船上、码头、岸上放笼都包括
+    note: CDFW 局长 2026-10-30 声明：Fishing Zones 1–5 内任何休闲渔业都暂停投放和使用蟹笼（crab trap），所以石蟹等其他螃蟹也不能用蟹笼抓。声明写"直到另行修改"，Whale Safe Fisheries 页写至少持续到 2027-01-01。hoop net、crab snare（loop trap）、徒手、潜水徒手抓不受影响，hoop net 至少每 2 小时要起网检查一次。下一次鲸鱼缠绕风险评估：声明写"12 月 17 日或之前"，Whale Safe Fisheries 页写"12 月 18 日前后"，结果会决定新年前后是否解除，出发前先查 Whale Safe Fisheries 页。
+    sources:
+      - title: CDFW 局长声明 2026-10-30：商业珍宝蟹推迟开季及 Fishing Zones 1–5 休闲蟹笼暂禁
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247860&inline"
+      - title: CDFW 2026-10-30 新闻：休闲珍宝蟹 11/7 在多数地区开季，蟹笼受限
+        url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishing-begins-in-most-areas-nov-7-with-trap-restrictions-commercial-season-delayed
+      - title: CDFW Whale Safe Fisheries（蟹笼禁令现状与下次评估日期）
+        url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+      - title: CDFW 年内法规变更（In-Season Ocean Fishing Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+    verified: 2026-12-14
+
+  - id: dungeness-domoic-delay-humboldt-2026
+    title: Humboldt 县部分海域珍宝蟹推迟开季（软骨藻酸）
+    species: [dungeness-crab]
+    effect: closed
+    from: 2026-11-07
+    zones: [northern]
+    locations: [ca/trinidad, ca/humboldt-bay]
+    area: Reading Rock 州立海洋保护区南界（北纬 41°17.6′，Orick 附近）至 Cape Mendocino（北纬 40°10′）之间的州水域，包括 Trinidad、Humboldt Bay；Del Norte 县和 Cape Mendocino 以南已经开放
+    note: 休闲珍宝蟹原定 2026-11-07 开季。CDFW 10/30 先推迟 Cape Mendocino 至 Ten Mile SMR 一段，11/5 又把推迟范围往北扩大到 Reading Rock 南界。12/14 起 Cape Mendocino 至 Ten Mile SMR 南界（北纬 39°33.3′）一段已经重开；Reading Rock 至 Cape Mendocino 一段仍然禁止捕捞和持有珍宝蟹，什么时候重开由 OEHHA 会同 CDPH 根据检测结果决定，没有固定日期。CDPH 也警告这一段的珍宝蟹蟹肉和内脏都不要吃。其他开放海域 CDPH 建议先去掉内脏再煮，煮蟹水、汤底不要用；开放海域同样受蟹笼禁令限制（见上一条）。
+    sources:
+      - title: CDFW 2026-12-14 新闻：Humboldt、Mendocino 县部分海域休闲珍宝蟹开放
+        url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishery-opens-in-portions-of-humboldt-and-mendocino-counties
+      - title: CDFW 2026-11-05 新闻：Humboldt 县部分海域休闲珍宝蟹进一步推迟
+        url: https://wildlife.ca.gov/News/Archive/additional-recreational-dungeness-crab-area-delay-in-portions-of-humboldt-county-due-to-public-health-hazard
+      - title: CDPH 2026-12-14 通告 SN26-026：更新北加休闲珍宝蟹食用警告
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-026.aspx
+      - title: CDFW 年内法规变更（In-Season Ocean Fishing Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+    verified: 2026-12-14
+
+  - id: razor-clam-closure-humboldt-2024
+    title: Humboldt 县竹蛏休闲渔业关闭（软骨藻酸）
+    species: [pacific-razor-clam]
+    effect: closed
+    from: 2024-05-02
+    zones: [northern]
+    locations: [ca/clam-beach, ca/trinidad, ca/humboldt-bay]
+    area: Humboldt 县全县海滩，包括 Clam Beach（Little River Beach）、Moonstone Beach 等主要竹蛏海滩
+    note: 竹蛏会在体内长时间积累软骨藻酸（domoic acid）。CDPH 2024-05-02 起警告不要吃 Humboldt 县的竹蛏，CDFW 的关闭也从这一天开始生效，至今没有重开；什么时候重开由卫生部门根据检测决定。CDPH 2025-10-06 解除该县其他双壳贝类警告时说明竹蛏警告继续有效。只针对竹蛏，其他蛤类不受影响。最新消息可打 CDFW 软骨藻酸渔业关闭热线 (831) 649-2883 或 CDPH 贝毒热线 (800) 553-4133。
+    sources:
+      - title: CDFW 健康警告与渔业关闭（Health Advisories and Closures）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+      - title: CDFW 海洋休闲钓鱼法规主页（注明 Humboldt 县竹蛏渔业关闭）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing
+      - title: CDPH 2024-05-02 通告 SN24-003：不要食用 Humboldt 县竹蛏
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN24-003.aspx
+      - title: CDPH 2025-10-06 通告 SN25-024：解除 Humboldt 县部分贝类警告（竹蛏除外）
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-024.aspx
+    verified: 2026-12-14
+
+  - id: razor-clam-closure-del-norte-2026
+    title: Del Norte 县竹蛏休闲渔业关闭（软骨藻酸）
+    species: [pacific-razor-clam]
+    effect: closed
+    from: 2026-10-09
+    zones: [northern]
+    locations: [ca/crescent-city]
+    area: Del Norte 县全县海滩，包括 Crescent Beach 等
+    note: 9 月下旬 Crescent Beach 的竹蛏样本软骨藻酸超过联邦标准 20 ppm，CDFW 2026-10-09 关闭该县休闲竹蛏渔业，没有公布重开日期，由 CDFW 和卫生部门商定。2026 年该县已经关过一次（7/31 关闭、8/31 重开）。CDPH 同一天发布警告，不要吃该县的竹蛏。只针对竹蛏，其他蛤类不受影响。
+    sources:
+      - title: CDFW 2026-10-09 新闻：Del Norte 县休闲竹蛏渔业因公共卫生风险关闭
+        url: https://wildlife.ca.gov/News/Archive/del-norte-county-recreational-razor-clam-fishery-closes-due-to-public-health-hazard
+      - title: CDPH 2026-10-09 通告 SN26-020：不要食用 Del Norte 县竹蛏
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-020.aspx
+      - title: CDFW 健康警告与渔业关闭（Health Advisories and Closures）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+    verified: 2026-12-14
+
+  - id: rock-crab-viscera-advisory-north-2025
+    title: 北加石蟹内脏食用警告（软骨藻酸）
+    species: [rock-crab]
+    effect: restricted
+    from: 2025-12-12
+    zones: [northern, mendocino]
+    area: 加州/俄勒冈州界（北纬 42°）至 Sonoma/Mendocino 县界（北纬 38°46.125′，Gualala 一带，比门多西诺管理区南界 Point Arena 再往南一点）的州水域
+    note: 这是食用警告，不是关闭：石蟹照常可以抓（季节、限额不变，但要遵守蟹笼禁令）。同一区域珍宝蟹内脏的软骨藻酸超标，CDPH 2025-12-12 起建议不要吃这一段石蟹的内脏（蟹黄、crab butter）。截至 2026-12-14，CDFW 健康警告页仍把它列为有效，也没找到解除通告。处理时先去掉内脏、冲净体腔再煮，煮蟹水和汤不要再用。
+    sources:
+      - title: CDPH 2025-12-12 通告 SN25-030：不要食用北加石蟹内脏
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-030.aspx
+      - title: CDFW 健康警告与渔业关闭（含石蟹内脏警告现状）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+      - title: CDPH 贝类与海产警告通告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+    verified: 2026-12-14
+
+  - id: nci-shellfish-advisory-2025
+    title: 北海峡群岛贝类及石蟹内脏食用警告（软骨藻酸）
+    species: [california-mussel, pismo-clam, gaper-clam, butter-clam, pacific-littleneck-clam, jackknife-clam, geoduck, rock-scallop, oyster, rock-crab]
+    effect: restricted
+    from: 2025-03-28
+    zones: [southern]
+    # 站内没有北海峡群岛的地点：空列表 = 只在南部管理区/全州视图提示，不影响 Catalina 等具体地点
+    locations: []
+    area: 北海峡群岛（Anacapa、Santa Cruz、Santa Rosa、San Miguel 四岛）周边水域；不包括 Catalina 等南海峡群岛和大陆海岸
+    note: 这是食用警告：CDPH 建议不要吃在北海峡群岛休闲采集的贻贝、蛤、扇贝、牡蛎（软骨藻酸超标）。2025 年 3 月 CDPH 对南加多个县发布双壳贝类警告（2025-03-28 起包括软骨藻酸），2025-07-10 其他地区解除时北海峡群岛保留，CDPH 说要有更多样本才能解除；截至 2026-12-14，CDPH 贝类警告地图仍显示这一警告有效。CDFW 健康警告页还注明，CDPH 建议不要吃 Santa Rosa 岛及北海峡群岛水域石蟹的内脏（这一项从哪天开始未能核实）。合格商业来源的贝类不受影响。
+    sources:
+      - title: CDPH 2025-07-10 通告 SN25-016：解除南加多县贝类警告（北海峡群岛除外）
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-016.aspx
+      - title: CDPH 2025-03-28 通告 SN25-003：不要食用 Los Angeles、Santa Barbara 县休闲采集的双壳贝类
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-003.aspx
+      - title: CDPH 休闲双壳贝类警告互动地图（Special Advisory Area - Northern Channel Islands）
+        url: https://experience.arcgis.com/experience/394836318cfe4f7494e1c09097a43559/
+      - title: CDFW 健康警告与渔业关闭（含北海峡群岛石蟹内脏警告）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+    verified: 2026-12-14

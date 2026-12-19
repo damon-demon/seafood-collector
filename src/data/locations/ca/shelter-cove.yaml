@@ -1,0 +1,56 @@
+state: ca
+region: norcal
+zone: mendocino
+name_zh: Shelter Cove（失落海岸）
+name_en: Shelter Cove (Mal Coombs Park & Black Sands Beach)
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 40.0226, lng: -124.0694 }
+summary: Humboldt 县南端"失落海岸"上唯一通公路的小渔村。Mal Coombs Park（老灯塔）下面的礁石退潮面积大，青口、紫海胆、石蟹都多；北边 Black Sands Beach 冲浪钓红尾海鲫，礁石边钓石斑和六线鱼。周边几英里内没有保护区。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 5/1–10/31 CDPH 隔离期不能吃；每日 10 磅（带壳）。
+  - id: purple-sea-urchin
+    activities: [ tidepool ]
+  - id: rock-crab
+    activities: [ tidepool, shore ]
+    note: 最小 4 英寸；CDPH 建议不要吃北加石蟹内脏。
+  - id: octopus
+    activities: [ tidepool ]
+    note: 大潮退潮时石缝偶有，只能徒手或钓钩。
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: Black Sands Beach（黑沙滩），冬春。
+  - id: black-rockfish
+    activities: [ shore ]
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: lingcod
+    activities: [ shore ]
+    note: 冬季靠近礁石产卵期偶有岸钓上来的。
+best_time: 冬季大潮负潮（傍晚到夜间）和春季清晨负潮；夏秋风小时钓鱼。
+access: 从 101 公路 Redway/Garberville 往西走约 20 英里的县道山路（弯多坡陡，冬季注意落石）。Mal Coombs Park（Cape Mendocino 老灯塔所在的小公园）有停车位，礁石就在灯塔下面。Black Sands Beach 在镇北 Beach Rd 尽头，属于 BLM King Range 国家保护区。采集和钓鱼需要执照。
+mpa:
+  status: none
+  note: Shelter Cove 一带不在保护区内。最近的是北边约 10 英里的 Big Flat SMCA 和南边 Sinkyone 海岸的 Double Cone Rock SMCA，这两个都只准拖钓三文鱼和用蟹笼、hoop net 或徒手抓珍宝蟹，其余禁捕。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Big-Flat
+hazards:
+  - 失落海岸涌浪大，疯狗浪常见；礁石外侧涨潮被截断。
+  - Black Sands Beach 坡陡、回浪强，不要下水。
+tips:
+  - Shelter Cove 在北纬 40°10′ 以南，属于 Mendocino 管理区（北纬 40°10′–38°57.5′），季节按这个区查。
+  - 镇上补给有限，提前加油、带够食物和冰。
+sources:
+  - title: CDFW Big Flat SMCA（含距 Shelter Cove 距离）
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Big-Flat
+  - title: CDFW Double Cone Rock SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Double-Cone-Rock
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+verified: 2026-12-14
+tide_station: { id: "9418024", name: Shelter Cove, distance_km: 1 }

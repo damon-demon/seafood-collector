@@ -1,0 +1,78 @@
+name_zh: 太平洋带鱼
+name_en: Pacific Cutlassfish
+scientific: Trichiurus nitens
+aliases: [ 带鱼, 白带鱼, 牙带, Cutlassfish, Ribbonfish, Hairtail ]
+category: fish
+fish_group: pelagic
+edibility: 4
+edibility_note: 和中国超市卖的带鱼同属，肉白细嫩、刺好剔，煎、红烧都好吃；但在加州极少能钓到，别为了吃它专门出门。
+activities: [ shore, boat ]
+summary: 中餐桌上熟悉的带鱼在东太平洋的近亲，主要分布在墨西哥到秘鲁的热带海域；在加州属罕见鱼，只有暖水（El Niño）年份南加偶有零星钓获，碰上算运气，不适合专门规划。
+identification: |
+  身体极度侧扁延长，像一条亮银色的带子，表面无鳞；没有尾鳍，身体后段越来越细、末端呈鞭状；背鳍从头后一直延伸到身体末端，没有腹鳍。
+  嘴大、下颌突出，有几颗獠牙状的尖牙。常见 50–100 cm。
+  分类上有争议：Catalog of Fishes 把东太平洋的带鱼列为独立种 Trichiurus nitens，FishBase 则把它并入 largehead hairtail（T. lepturus）。
+lookalikes:
+  - name: 太平洋梭鱼（Pacific Barracuda）
+    species: pacific-barracuda
+    note: 同样细长、银色、满口利齿，但身体是圆筒形，有深叉形尾鳍和两个分开的背鳍；有 28 英寸最小尺寸。
+  - name: 蛇鲭（Snake Mackerel）
+    scientific: Gempylus serpens
+    note: 也细长带獠牙，但体色偏深褐，有叉形尾鳍，背鳍和臀鳍后方有小离鳍（finlet）；外海深水鱼，偶尔夜里被灯光吸引到水面。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/151983512/medium.jpg
+      credit: (c) lyleporter, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/151983512
+  - name: 皇带鱼（Oarfish）
+    scientific: Regalecus russelii
+    note: 体长可达数米，背鳍红色、头顶有红色长鳍条；几乎只在搁浅或濒死漂浮时见到，不是钓获对象。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/599309499/medium.jpg
+      credit: (c) denper, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/599309499
+habitat: 热带、亚热带大陆架近海的沙泥底上方，东太平洋记录水深约 55–385 m；白天多在中下层，夜间上浮到表层追食小鱼、鱿鱼和虾，也会进入海湾。北限在南加州，加州境内只有零星记录。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: 不建议专门去钓。如果当年南加水温异常偏高、有钓友报告带鱼，可以在码头或近岸船上夜间开灯，用鱼条、小鱼或鱿鱼条挂钩在中层慢慢收线，或用小型银色铁板、亮片抽动。多数时候是钓其他鱼时的意外收获。
+  gear: 轻中型竿配 10–15 磅线，前面接一段较粗的氟碳前导防止被牙咬断；Pigeon Point 以南岸钓不能用钢丝前导，钩子内宽不能超过 1.5 英寸。
+  best_time: |
+    只在暖水年份（如强 El Niño 年）南加可能出现，而且多是零星个体；正常年份基本见不到，没有固定季节可言。
+    出发：南加 San Diego、Mission Bay、Long Beach 等地的码头和近岸船次，在钓其他夏季鱼时碰运气即可，不值得为它单独安排行程。
+  tips: 带鱼牙齿锋利，摘钩用长钳，别用手指掏嘴。钓到了值得拍照记录（例如上传 iNaturalist）——截至 2026 年 12 月，iNaturalist 上加州只有 3 条带鱼记录，都是未经鉴定确认的 casual 级别，其中两条地点在内陆城市，基本可以确定不是野外钓获。
+eating:
+  taste: 肉白、细嫩，脂肪适中，刺少而规则（主要是背鳍基部的细刺和中骨）。
+  prep: 不需要刮鳞，表面银粉用软刷或温水轻轻刷掉即可；剪掉背鳍、去头尾和内脏，切段。肉嫩容易软，钓上就要冰鲜，尽快吃。
+  recipes: [ 干煎带鱼, 红烧带鱼, 糖醋带鱼, 清蒸带鱼 ]
+safety:
+  level: caution
+  notes:
+    - 牙齿锋利，摘钩时容易划伤手。
+    - 带鱼类常有异尖线虫（Anisakis）等寄生虫，要彻底煮熟；不建议生吃，若要生吃须先冷冻（-20°C / -4°F 以下至少 7 天）。
+    - OEHHA（加州环境健康危害评估办公室）没有针对带鱼的食用建议。
+regulations:
+  ca:
+    status: open
+    status_note: 加州法规没有带鱼专门条款：全年开放、无最小尺寸，适用一般鱼类限额（14 CCR §27.56、§27.60(a)）。截至 2026-12-14，CDFW 临时变更（In-Season）页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无最小尺寸
+    bag_limit: 适用一般限额：每日 10 条，计入普通鱼类每日 20 条总量；任何时候持有量不超过 1 份日限额。
+    methods: 钓竿或手线钓（hook and line）或徒手；自由潜/水肺鱼枪、弓箭渔具也可用于一般鱼类。Pigeon Point 以南岸钓（含沙滩、码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。公共码头上每人最多 2 根竿。
+    other:
+      - 带鱼不属于 MPA 规则里的 pelagic finfish；海洋保护区内一般禁止捕捞（少数 SMCA 允许岸边钩钓等，以各保护区规定为准），下竿前查清边界。
+      - 船上切片：每片须保留一块 1 英寸见方的鱼皮，长度不限（§27.65(b)(13)）。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.56、§27.60、§27.65、§28.65、§28.90、§28.95、§632）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/346927309/medium.jpeg
+  credit: (c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/346927309

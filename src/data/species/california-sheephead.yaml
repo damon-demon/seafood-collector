@@ -1,0 +1,76 @@
+name_zh: 加州羊头鱼
+name_en: California Sheephead
+scientific: Bodianus pulcher
+aliases: [ 羊头鱼, 加州隆头鱼, Sheephead, Goat（俗称） ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 白肉紧实、片状，常被形容有点像龙虾肉；做炸鱼、鱼块很好，但个体大、成长慢，每天只能留 2 条。
+activities: [ shore, boat, dive ]
+summary: 南加海藻林的标志性隆头鱼，雄鱼黑头红身、额头隆起，靠一口大板牙吃海胆和龙虾；船钓、岸钓、潜水都能抓，肉好吃。
+identification: |
+  隆头鱼科，牙齿外露、像犬齿一样突出，能咬碎贝壳海胆。
+  雄鱼：头部和尾部黑色，中段粉红到红色，下巴白色，成年后额头隆起。雌鱼：全身偏粉红到暗红，下巴白色。
+  先雌后雄（雌鱼长大后会变性成雄鱼）。幼鱼橙红色，身上有黑色斑点和一条白色纵纹。常见 30–50 cm，最大约 90 cm。
+lookalikes:
+  - name: 加州宝石鱼（Garibaldi）
+    scientific: Hypsypops rubicundus
+    note: 全身鲜亮橙色的雀鲷，没有羊头鱼的黑白配色；加州禁止捕捞 garibaldi，误钓必须放生。小羊头鱼橙红有黑斑，别搞混。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/88584450/medium.jpeg
+      credit: (c) Sara Thiebaud, some rights reserved (CC BY-NC), uploaded by Sara Thiebaud
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/88584450
+  - name: 加州鲈（Kelp Bass）
+    species: kelp-bass
+    note: 同在南加海藻林，体色褐绿带浅色斑块、嘴大无外露板牙，形态完全不同，只是常一起钓上来；法规另行规定。
+habitat: 南加海藻林和岩礁，从浅水到约 90 m，常见于 30 m 以内；海峡群岛很多。Point Conception 以北少见，Monterey 以南偶有记录。
+distribution:
+  ca: [ central, socal ]
+how_to:
+  methods: 船钓在海藻林边缘和礁石贴底，用活饵（虾、螃蟹、鱿鱼、沙丁鱼）；岸钓从礁石岸、防波堤钓底；潜水用鱼枪是南加最受欢迎的目标之一。
+  gear: 中重型竿、20–40 磅线（礁石和海藻多，线要粗），2/0–4/0 钩配滑动铅；喜欢硬壳饵，鱿鱼加虾很有效。
+  best_time: 船钓 3 月到 12 月；夏秋水温高时海藻林里最活跃，白天咬口好（夜间它们会钻进礁缝休息）。
+  tips: 中鱼后会往礁缝和海藻里钻，要果断把鱼头拉离礁石；鱼刺和牙都硬，取钩用长钳。
+eating:
+  taste: 白肉、紧实、略带弹性，鲜甜，有人说口感像龙虾肉。
+  prep: 皮厚鳞大，切片后去皮更方便；在船上切片需至少 6¾ 英寸长并保留整块鱼皮，回家再去皮。头大可以煲汤。
+  recipes: [ 椒盐炸羊头鱼块, 鱼块豆腐煲, 鱼柳 taco, 清蒸鱼片 ]
+safety:
+  level: caution
+  notes:
+    - 外露的犬齿非常有力，能咬伤手指，取钩用钳子，不要把手放进嘴边。
+    - 大个体是长寿的掠食性鱼，体内汞可能偏高，孕妇和儿童适量食用，以小一点的个体为宜。
+regulations:
+  ca:
+    status: open
+    status_note: 羊头鱼不属于 groundfish/RCG 复合体，按 14 CCR §28.26 单独管理，全州统一（不按 5 个 groundfish 管理区划分，也没有水深限制条文）。以上为 2026 年现行规定；截至 2026-12-11 未见 2027 年针对羊头鱼的拟议变更（FGC 2026/2027 年拟议法规列表未列 §28.26）。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但季节、尺寸、限额规定照常适用。
+    min_size: 12 英寸（约 30.5 cm）全长
+    bag_limit: 每人每日 2 条（单独计算，不计入 RCG 的 10 条；同时受每人 20 条鱼类总限额约束）
+    seasons:
+      - open:
+          - { from: "03-01", to: "12-31" }
+        note: 船钓：1 月 1 日至 2 月最后一天关闭，3/1–12/31 开放。岸钓（沙滩、礁石、码头、防波堤等与岸相连的地方）和潜水/鱼枪全年可捕。
+        activities: [ boat ]
+    methods: 可钓、可用鱼枪。1–2 月船钓关闭期间从船上下水打羊头鱼时，船上只能带鱼枪类装备，不能有任何钓具；岸钓不能用任何船只辅助。
+    other:
+      - 鱼片：在船上切片或带鱼片上岸时，每片至少 6¾ 英寸（约 17 cm）长，并保留整块鱼皮。
+      - 海洋保护区（MPA）内按各 MPA 规定；南加很多海藻林潜点在 MPA 内，下水前先查。
+      - CDFW 可依 §52.10 在年中调整羊头鱼规定，出发前确认。
+      - 2027-01-01 起"全长"量法微调：从吻端或下颌（取更靠前者）量到尾鳍最长处，鱼自然平放，可捏拢尾鳍。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.26、27.65 及鱼类法规总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.26 California Sheephead（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.26
+      - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
+        url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
+      - title: FGC Sport Fishing 2026 通过条文（§1.62 全长定义，2027-01-01 生效，PDF）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247915&inline
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/106228676/medium.jpg
+  credit: (c) victorbach, some rights reserved (CC BY-NC), uploaded by victorbach
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/106228676

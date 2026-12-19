@@ -1,0 +1,46 @@
+state: ca
+region: central
+zone: central
+name_zh: Jalama Beach 县立公园（Point Conception 以北）
+name_en: Jalama Beach County Park
+kind: beach
+activities: [ shore, tidepool ]
+coords: { lat: 34.5068, lng: -120.5002 }
+summary: Point Conception 西北侧、要开 14 英里小路才到的偏远海滩，中加最好的斑纹海鲫冲浪钓点之一，也钓比目鱼；南端礁石退潮能采青口、帽贝。南北两边各有一个全禁的 SMR，海滩本身不在保护区内。
+species:
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春主力，沙蟹或 Gulp 软虫。
+  - id: redtail-surfperch
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏；Point Sur 以南每日 5 条、最小 22 英寸。
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 南端礁石；5/1–10/31 CDPH 隔离期不能吃。
+  - id: owl-limpet
+    activities: [ tidepool ]
+  - id: sand-crab
+    activities: [ tidepool ]
+    note: 做海鲫饵。
+best_time: 海鲫 11 月–次年 4 月；涨潮前后；冬季负潮看礁石。
+access: Santa Barbara 县立公园，从 1 号公路（Lompoc 以南）转 Jalama Rd 开约 14 英里到底，日间使用收费，有营地和小店。紧邻 Vandenberg 太空军基地，火箭发射时可能临时清场（县公园网站 Jalama Beach Launch & Evacuation 栏公布）。16 岁以上需要执照。
+mpa:
+  status: nearby
+  note: 海滩不在保护区内。南边约 4 英里起（北纬 34°27′ 以南、Point Conception 一带）是 Point Conception SMR，北边约 3 英里起（北纬 34°33.25′ 以北）是 Vandenberg SMR，两个都禁止伤害、采集、持有任何生物、地质或文化资源。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Conception
+hazards:
+  - 风大浪大，离岸流强；礁石区涨潮会被截断。
+  - Jalama Rd 弯多，夜间注意牛和鹿。
+tips:
+  - Jalama 在 Point Conception（北纬 34°27′）以北，属于中部管理区；但已在 Point Arguello 以南，持年度执照钓鱼还需要 Ocean Enhancement Validation，也不能用蟹笼。
+sources:
+  - title: CDFW Point Conception SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Conception
+  - title: CDFW Vandenberg SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Vandenberg
+  - title: Santa Barbara County Parks（Park Closures & Status、Jalama 发射清场）
+    url: https://www.santabarbaracounty.gov/cd-parks
+verified: 2026-12-14
+tide_station: { id: TWC0473, name: Point Arguello, distance_km: 16.1 }

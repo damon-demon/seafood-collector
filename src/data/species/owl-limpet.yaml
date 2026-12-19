@@ -1,0 +1,67 @@
+name_zh: 猫头鹰帽贝
+name_en: Owl Limpet
+scientific: Lottia gigantea
+aliases: [ 大帽贝, 笠贝, 帽贝, 穷人鲍鱼, limpet ]
+category: snail
+edibility: 3
+edibility_note: 足部肉像小鲍鱼，拍松后煎或蒸都不错；个头不大，大个的又多是雌性，建议少拿。
+activities: [ tidepool ]
+summary: 太平洋沿岸最大的帽贝，贴在潮间带岩壁上像个扁斗笠，口感像小鲍鱼，有"穷人鲍鱼"之称。
+identification: |
+  壳低平呈椭圆形，长一般 5–9 cm，壳顶偏向前端；外壳棕褐色带白色斑点，常被藤壶、藻类覆盖或被浪磨得斑驳。
+  翻过来看，壳内侧中央有一块深褐色、轮廓像猫头鹰的"脸"印，外圈是一圈蓝黑色边，得名 owl limpet。
+  每只守着一块光滑的"领地"（岩面上刮出的藻膜区），退潮时紧紧吸在岩壁上。
+lookalikes:
+  - name: 鲍鱼（幼鲍，Abalone）
+    species: red-abalone
+    note: 壳上有一排呼吸孔、壳更厚更拱、肉边缘有触须；加州所有鲍鱼全面禁止采集和持有，看到有孔的千万别拿。
+  - name: 钥孔帽贝（Keyhole Limpet / Giant Keyhole Limpet）
+    scientific: Diodora aspera
+    note: 壳顶有一个小孔；同样算帽贝（每日 35 个合计）。巨型钥孔帽贝在南加常见，外套膜包住大部分壳。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/580816575/medium.jpg
+      credit: (c) Elora, some rights reserved (CC BY-NC), uploaded by Elora
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/580816575
+habitat: 外海开阔礁岩海岸潮间带中高位的岩壁和大石头上，常和加州贻贝、鹅颈藤壶在同一带；喜欢垂直、受浪冲刷的岩面。
+distribution:
+  ca: [ bayarea, central, socal ]
+how_to:
+  methods: 退潮时趁它不注意、还没吸紧的一瞬间迅速推下来；一旦吸紧就很难取下。
+  gear: 防滑潮靴、手套、网袋或桶（法规原文写的是徒手采，见法规"方法限制"）。
+  best_time: 冬季和春季的大潮退潮；帽贝在潮湿、阴天时活动多、吸得没那么紧。
+  tips: 只挑中等个体、少量拿。帽贝雄先雌后（小时候是雄性，长大变雌性），专拿大个会把繁殖的雌贝拿光——南加人多的海岸帽贝已经明显变小了。
+eating:
+  taste: 足部肉紧实有嚼劲，味道像鲍鱼但略淡。
+  prep: 用拇指或勺子把肉从壳上推下，去掉深色内脏团，只留白色的足部肌肉；用刀背或肉锤拍松，否则很韧。
+  recipes: [ 黄油蒜蓉煎帽贝, 蒜蓉蒸帽贝, 帽贝肉切丝炒韭菜 ]
+safety:
+  level: low
+  notes:
+    - 吃藻类的螺类，一般贝毒风险低于滤食的双壳贝类；赤潮期间仍建议先看 CDPH 警告。
+    - 栖息在受浪冲刷的岩壁上，采集时始终面向大海，注意疯狗浪，礁石湿滑。
+regulations:
+  ca:
+    status: open
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 个（所有帽贝合计）；持有量不得超过一天的限额
+    methods: 按 §29.10，软体动物（含帽贝）除另有规定外只能用钓线或徒手（with the hands）采集；法规没有明文允许用刀撬（未能核实：用刀或撬棍辅助是否合法，建议先问 CDFW askmarine@wildlife.ca.gov）。帽贝在潮间带可采名单内。Yankee Point（Monterey 县）以北不能用水肺潜水采帽贝，只能浮潜/自由潜。
+    other:
+      - 不能在州立海洋保护区（SMR）内采集；SMCA 按各自规定，很多潮间带热门礁石区就在保护区内，出发前查 MPA 地图。
+      - 注意别把幼鲍当帽贝拿：加州所有鲍鱼目前禁止采集和持有。
+    sources:
+      - title: 14 CCR §29.05 无脊椎动物通则（潮间带可采名单、通用限额 35）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.10 Mollusks General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10、§29.15，无脊椎动物汇总表 Limpets 35）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/22047590/medium.jpg
+  credit: (c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/22047590

@@ -1,0 +1,70 @@
+name_zh: 大海螺
+name_en: Wavy Turban Snail
+scientific: Megastraea undosa
+aliases: [ 波纹蝾螺, 大蝾螺, 南加海螺, wavy top snail, Lithopoma undosum, Astraea undosa ]
+category: snail
+edibility: 3
+edibility_note: 腹足肉大块、口感像小鲍鱼但更韧，拍松切片爆炒或煮汤都不错；需要处理得当，否则嚼不动。
+activities: [ dive, tidepool ]
+summary: 南加海藻林里拳头大的圆锥形海螺，法规上属于 turban snail，全年开放、每日 35 个，潜水很容易捡到。
+identification: |
+  壳呈高圆锥形，像个大陀螺，大的直径可达 10–15 cm；表面有一层褐色壳皮，每一圈螺层下缘有一道起伏的波浪状棱（"wavy"的由来）。
+  口盖是厚实的石灰质"石头盖"，外面有几道弧形隆脊，很好认；壳口里面有珍珠光泽。
+  活体壳上常长满藻类和小生物。
+lookalikes:
+  - name: 红蝾螺（Red Turban Snail）
+    scientific: Pomaulax gibberosus
+    note: 个头较小（多在 8 cm 以下），壳偏红褐、扁一些，中加到南加礁石区；同属 turban snail，规定相同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/330918498/medium.jpeg
+      credit: (c) Cricket Raspet, some rights reserved (CC BY), uploaded by Cricket Raspet
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/330918498
+  - name: 凯氏蛾螺（Kellet's Whelk）
+    species: kelletts-whelk
+    note: 纺锤形、带长水管沟和角质口盖；有 3 月中旬至 6 月底的禁采期，潮间带不能采。别把它当海螺一起捡。
+habitat: 南加的海藻林和礁石区，从低潮带（少见）到水深数十米，最常见在水深 3–25 m 左右的礁石和海藻林底部。分布从 Point Conception 到墨西哥下加州。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: 主要是潜水（自由潜或水肺）在礁石和海藻林底部用手捡；大负潮时南加礁石区的最低潮位偶尔也能看到小个的。只能徒手采，不能用刀撬。
+  gear: 潜水装备、网袋、手套、潜水旗/浮标。
+  best_time: 全年开放；秋季到初冬南加水温、能见度较好。
+  tips: 只拿大的，小的留下；潜水时注意涌浪和船只。拿回家前就用海水养着，尽快处理。
+eating:
+  taste: 腹足肉厚，脆中带韧，鲜味足；内脏和"螺尾"部分有苦味。
+  prep: 冷水下锅煮 10–15 分钟后取肉，或者生的用刀从壳口挑出；去掉石灰质口盖、内脏团和黑色外膜，用盐搓去黏液。整块用肉锤拍松后切片，或切薄片快炒。
+  recipes: [ 白灼螺片, 姜葱爆螺片, 海螺炖汤, 香煎螺排（拍松后像鲍鱼排那样煎） ]
+safety:
+  level: low
+  notes:
+    - 吃藻类为生，没有特别的毒素记录；但仍建议彻底煮熟，CDPH 对该海域发布贝类毒素警告时谨慎食用。
+    - 潜水注意涌浪、船只和海藻缠绕，结伴下水、使用潜水旗。
+regulations:
+  ca:
+    status: open
+    status_note: 法规以"turban snails"统称蝾螺类（没有列学名），大海螺按 turban snail 管理：全年开放、无尺寸限制，可以在潮间带采集。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）；潜水时执照可放在船上，或岸潜时放在离下水点 500 码内
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 个（手册汇总表 Snail, Turban：35 snails）；持有量不得超过一天的限额。未能核实：不同种类的 turban snail 是否分开计算，保守按所有蝾螺合计 35 个。
+    methods: 按 §29.10(a)，海洋软体动物只能用钓线（hook and line）或徒手（with the hands）采集，法规没有允许用刀撬（岩扇贝才允许潜水刀）。Yankee Point 以南（含整个南加）潜水可用水肺。
+    other:
+      - Turban snails 在潮间带可采名单内。
+      - 州立海洋保护区（SMR）内禁止采集任何无脊椎动物；海峡群岛和南加沿岸 MPA 很多，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10，无脊椎动物汇总表 Snail, Turban）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.05 General（潮间带可采名单）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.10 Mollusks General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/359908282/medium.jpg
+  credit: (c) Shellnut, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/359908282

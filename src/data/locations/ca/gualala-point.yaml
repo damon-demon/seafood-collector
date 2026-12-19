@@ -1,0 +1,52 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Gualala Point 区域公园（Sonoma 最北端）
+name_en: Gualala Point Regional Park
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 38.7622, lng: -123.5286 }
+summary: Sonoma 县最北端、Gualala 河口南岸的县立公园。岬角礁石退潮能采青口、帽贝，礁石边钓石斑、六线鱼、cabezon，河口外沙滩冲浪钓海鲫。南边紧挨 Sea Ranch 的 Del Mar Landing SMR 是全禁区，往南走别越界。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 岬角外侧礁石；5/1–10/31 隔离期不能吃。
+  - id: owl-limpet
+    activities: [ tidepool ]
+  - id: purple-sea-urchin
+    activities: [ tidepool ]
+  - id: rock-crab
+    activities: [ tidepool ]
+    note: 最小 4 英寸。
+  - id: monkeyface-prickleback
+    activities: [ shore ]
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 岸钓不受石斑船钓季节和水深限制。
+  - id: cabezon
+    activities: [ shore ]
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: redtail-surfperch
+    activities: [ shore ]
+    note: 河口南侧沙滩，冬春。
+best_time: 冬季傍晚、春季清晨的大潮负潮；钓鱼看涌浪小的日子。
+access: Sonoma County Regional Parks 管理，7:00 到日落开放，停车 $8（会员免费）。从游客中心停车场有铺装步道通到海滩和岬角崖顶。采集和钓鱼需要执照。护林员站 (707) 785-2377。
+mpa:
+  status: nearby
+  note: 公园海岸不在保护区内。南边 Sea Ranch 的 Del Mar Landing SMR（北纬 38°44.20′–38°44.71′）禁止伤害、采集、持有任何生物、地质或文化资源；从公园沿海岸往南不到 1 英里就到边界。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Del-Mar-Landing
+hazards:
+  - 岬角外侧涌浪大，疯狗浪常见；冬季河口沙洲变化，不要涉水过河口。
+tips:
+  - Gualala 河口一带冬季有 steelhead 洄游，河里钓鱼另有内陆法规，不在本站范围。
+  - 再往南的 Salt Point、Stewarts Point 一带保护区密集，见 Salt Point 页。
+sources:
+  - title: Sonoma County Regional Parks - Gualala Point Regional Park
+    url: https://parks.sonomacounty.gov/visit/find-a-park/gualala-point-regional-park
+  - title: CDFW Del Mar Landing SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Del-Mar-Landing
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+verified: 2026-12-14
+tide_station: { id: "9416409", name: Green Cove, distance_km: 9.4 }

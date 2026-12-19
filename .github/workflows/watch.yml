@@ -1,0 +1,43 @@
+# 每天检查官方公告页面是否变化，有变化就开 issue 提醒。
+# 默认不运行：部署后在仓库 Settings → Secrets and variables → Actions → Variables 新建 WATCH_ENABLED=true 开启。
+name: Watch official pages
+
+on:
+  schedule:
+    - cron: '0 15 * * *' # 太平洋时间早上 7 点（夏令时 8 点）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    if: vars.WATCH_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check pages
+        run: node scripts/watch-sources.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # 某个页面开 issue 失败时上一步会报错，但其他页面已更新的快照仍要保存，避免重复提醒
+      - name: Commit snapshots
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -n "$(git status --porcelain .github/watch)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add .github/watch
+            git commit -m "chore: update watch snapshots"
+            git pull --rebase
+            git push
+          fi

@@ -1,0 +1,84 @@
+name_zh: 斑纹海鲫
+name_en: Barred Surfperch
+scientific: Amphistichus argenteus
+aliases: [ 海鲫, 条纹海鲫, Barred Perch ]
+category: fish
+fish_group: surfperch
+edibility: 3
+edibility_note: 肉白细嫩、带点甜味，清蒸香煎都好吃；个体不大、细刺多，适合整条做。
+activities: [ shore ]
+summary: 中加、南加沙滩冲浪区最常见的岸钓鱼，一根轻竿、一包软饵就能上手，是新手入门沙滩钓的首选。
+identification: |
+  身体侧扁呈椭圆形，银白底色，体侧有 8–10 道黄铜色/橄榄色竖斑，竖斑之间还夹着小圆斑。
+  常见 20–30 cm，最大可达约 43 cm（17 英寸）。尾鳍和其他鳍无明显红色（有红尾的是红尾海鲫）。
+lookalikes:
+  - name: 红尾海鲫（Redtail Surfperch）
+    species: redtail-surfperch
+    note: 尾鳍、腹鳍粉红到红色，竖斑偏红铜色；多在 Monterey 以北。红尾海鲫有 10½ 英寸最小尺寸，认错会违规。
+  - name: 花斑海鲫（Calico Surfperch）
+    scientific: Amphistichus koelzi
+    note: 花纹相似但斑块偏红褐色、个头更小；同属海鲫类，合计限额相同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/4603204/medium.jpg
+      credit: (c) joe_cutler, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/4603204
+  - name: Walleye Surfperch
+    species: walleye-surfperch
+    note: 眼睛很大、体色银亮无竖斑，腹鳍尖端黑色；常在码头成群出现。
+habitat: 开阔沙滩的冲浪区，喜欢沙洲边缘的深槽、离岸流旁的"鱼道"和沙蟹（sand crab）聚集的地方；多在 10 m 以内浅水。
+distribution:
+  ca: [ bayarea, central, socal ]
+how_to:
+  methods: 沙滩抛投：Carolina rig 或 drop-shot 挂 1–2 英寸软饵（仿沙虫、小 grub），或用活沙蟹、蛤肉、贻贝肉，抛到浪后深槽里慢慢拖回。
+  gear: 7–9 英尺轻中型竿、6–12 磅线，½–1 盎司子弹铅（CDFW 建议）；防水裤、偏光镜、卷尺。
+  best_time: CDFW 南加指南列 9 月–次年 5 月为旺季（中加 10 月–次年 6 月）；涨潮初期、清晨或傍晚前 1 小时，浪不大不小时最好。
+  tips: 退潮时先在沙滩上找沙洲缺口和深槽，涨潮时就往那里打；在湿沙里挖沙蟹当饵，比买的饵好用。
+eating:
+  taste: 肉白、细嫩微甜，腥味轻。
+  prep: 刮鳞去内脏，抹掉腹腔黑膜；鱼小刺多，适合整条清蒸或煎。
+  recipes: [ 清蒸海鲫, 香煎海鲫, 海鲫豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - OEHHA 全州沿海（无单独建议地点）：斑纹等海鲫 18–49 岁女性及 1–17 岁儿童每周最多 2 份，50 岁以上女性及 18 岁以上男性每周最多 6 份（1 份≈烹饪前 8 盎司/227 g 鱼片，且当周不再吃别的鱼）。
+    - 旧金山湾内钓的斑纹海鲫更严：18–49 岁女性及儿童每周 1 份，其他成人每周 3 份（OEHHA 2023）。
+    - 只吃鱼肉，不吃内脏和鱼卵。
+regulations:
+  ca:
+    status: restricted
+    status_note: 开放海岸全年可钓；旧金山湾和 San Pablo 湾每年 4 月 1 日–7 月 31 日禁捕所有海鲫（shiner perch 除外），湾内限额也更低。斑纹海鲫本身没有最小尺寸。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 海鲫类（海鲫科 Embiotocidae 所有种，shiner perch 除外）合计每日 20 条，其中任何一种不超过 10 条（即斑纹海鲫最多 10 条），并计入每日 20 条鱼的一般总限额；旧金山湾和 San Pablo 湾内海鲫类合计每日 5 条。持有上限同每日限额。
+    seasons:
+      - area: 全州开放海岸及其他海湾（旧金山湾、San Pablo 湾除外）
+        open:
+          - { from: "01-01", to: "12-31" }
+      - zones: [ san-francisco ]
+        waters: [ sf-bay ]
+        area: 旧金山湾及 San Pablo 湾（Golden Gate Bridge 至 west Carquinez Bridge 之间的湾内水域）
+        open:
+          - { from: "08-01", to: "03-31" }
+        note: 4 月 1 日–7 月 31 日（含）禁止捕捞和持有海鲫（shiner perch 除外）。
+    methods: 鱼类只能用钩钓或徒手（§28.65），海鲫不在可用网具的物种名单里；潜水者可用鱼枪（§28.90）。旧金山湾内一根线最多 3 个钩。
+    other:
+      - Pigeon Point 以南岸钓（含码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.59 Surfperch（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.59
+      - title: CDFW 旧金山湾区法规（San Francisco Bay District）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/SF-Bay
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/469166181/medium.jpg
+  credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/469166181

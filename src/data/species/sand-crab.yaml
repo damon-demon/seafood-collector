@@ -1,0 +1,71 @@
+name_zh: 沙蟹
+name_en: Pacific Mole Crab (Sand Crab)
+scientific: Emerita analoga
+aliases: [ 沙虱, 鼹蟹, 沙跳, sand crab, mole crab, sand flea ]
+category: crab
+edibility: 2
+edibility_note: 主要当鱼饵用；小只的可以整只油炸当零食，肉很少。
+activities: [ tidepool, shore ]
+summary: 沙滩浪退处成群钻沙的小蛋形蟹，是钓海鲫（surfperch）、加州黄花（corbina）等冲浪区鱼类的头号天然饵。
+identification: |
+  蛋形或桶形，灰褐到米黄色，与沙子同色；体长一般 1–3.5 cm，雌性比雄性大很多。没有大钳，有一对羽毛状触角。
+  浪退时会成片冒出、背朝下飞快钻回沙里，在湿沙上留下 V 字形的小水纹。抱卵的雌蟹腹下有一团橙色卵（钓鱼人最爱的"软壳带籽"饵）。
+lookalikes:
+  - name: 沙滩跳虾（Beach Hopper / 沙蚤，端足类）
+    scientific: Megalorchestia californiana
+    note: 在干沙和海藻堆里乱跳的小虾状生物，不是蟹，不能当沙蟹饵用。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/18559/medium.jpg
+      credit: (c) Ingrid Taylar, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/18559
+  - name: 刺沙蟹（Spiny Sand Crab，Blepharipoda occidentalis）
+    scientific: Blepharipoda occidentalis
+    note: 个头大很多、背甲有刺、有小钳，较少见；按"其他螃蟹"规定（每日 35 只）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/217911/medium.jpg
+      credit: (c) Zen Faulkes, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/217911
+habitat: 开阔沙滩的冲刷带（swash zone），即浪冲上来又退下去的那一段湿沙；随潮水上下移动。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 浪退时看湿沙上冒出的 V 形水纹，用沙蟹耙（铁丝网耙）顺着退浪往下一铲、提起抖掉沙子，或者直接用手挖。
+  gear: 沙蟹耙或小铲（法规只允许手动工具）、装湿沙的桶或带孔饵盒。
+  best_time: 春夏到初秋最多，抱卵的软壳雌蟹也多在这时；退潮或平潮时容易找。
+  tips: 当天用当天抓的最好；用湿沙或湿海藻保存，别泡在水里（会缺氧死）。挂饵时从尾部穿钩，钩尖从背甲露出。
+eating:
+  taste: 炸后酥脆，有虾蟹香，但几乎没有肉。
+  prep: 清水冲洗几遍去沙，整只沥干。
+  recipes: [ 椒盐炸沙蟹, 天妇罗沙蟹 ]
+safety:
+  level: low
+  notes:
+    - 沙蟹滤食浮游生物，赤潮期间可能带软骨藻酸；当饵没问题，要吃的话避开 CDPH 发布贝毒/软骨藻酸警告的海域。
+    - 冲刷带挖沙蟹时注意突然涌上的大浪和离岸流，别让小孩独自在水边。
+regulations:
+  ca:
+    status: open
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License），在沙滩上抓也需要
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 50 只；持有量同为 50 只
+    methods: 可徒手，或只用以下手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、slurp gun/clam gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置。
+    other:
+      - 沙蟹属于螃蟹，在潮间带可采名单内。
+      - 不能在州立海洋保护区（SMR）内抓；SMCA 按各自规定。
+    sources:
+      - title: CDFW Ask Marine FAQ：Can I use sand crabs as bait…?（限额 50、可用工具）
+        url: https://wildlife.ca.gov/Regions/Marine/FAQ/select-species-of-interest-invertebrates-other-invertebrates-sand-crab-regulations
+      - title: 14 CCR §29.85 Crabs（(e) Sand crabs）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.85
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.80(h)、§29.85(e)，无脊椎动物汇总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/528525590/medium.jpg
+  credit: (c) Thorny Toad Photography, some rights reserved (CC BY-NC), uploaded by Thorny Toad Photography
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/528525590

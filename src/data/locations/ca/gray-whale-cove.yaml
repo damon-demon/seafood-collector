@@ -1,0 +1,45 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Gray Whale Cove 州立海滩（Devil's Slide 南侧）
+name_en: Gray Whale Cove State Beach
+kind: beach
+activities: [ shore ]
+coords: { lat: 37.5645, lng: -122.514 }
+summary: Devil's Slide 隧道南口下方、悬崖围着的小海湾，人少。沙滩冲浪钓海鲫、条纹鲈，两端礁石钓石斑和六线鱼。南边 Montara SMR、北边 Egg Rock 特别禁区都很近，这里正好夹在中间的非保护区段。
+species:
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春最好。
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: striped-bass
+    activities: [ shore ]
+    note: 夏秋，每日 2 条、最小 18 英寸。
+  - id: black-rockfish
+    activities: [ shore ]
+    note: 两端礁石；岸钓不受石斑船钓季节、水深限制。
+  - id: kelp-greenling
+    activities: [ shore ]
+  - id: cabezon
+    activities: [ shore ]
+best_time: 冬春海鲫；夏秋鲈鱼；选浪小的日子和涨潮前后。
+access: 州立海滩 8:00 到日落开放，不能露营（官网未列门票/停车费）。唯一的停车场在 1 号公路东侧，要横穿 1 号公路（车速快，非常危险），再走一段长而陡的楼梯/小路下到沙滩。沙滩禁止带狗、生火和无人机，现场没有饮用水。电话 (650) 726-8819。
+mpa:
+  status: nearby
+  note: 海湾本身不在保护区内。南边约 1.3 英里起是 Montara SMR（北纬 37°32.7′ 至 Pillar Point，全禁），北边约半英里是 Egg (Devil's Slide) Rock 到 Devil's Slide 特别禁区（全年禁止进入岩石周围 300 英尺范围）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+hazards:
+  - 悬崖下的小海湾，涨潮时沙滩很窄，大浪会直接拍到崖脚；楼梯陡，背重装备要小心。
+tips:
+  - 往南沿 1 号公路到 Montara State Beach，北纬 37°32.7′ 以南就进入 Montara SMR，什么都不能钓、不能采。
+  - 16 岁以上需要执照。
+sources:
+  - title: California State Parks - Gray Whale Cove SB
+    url: https://www.parks.ca.gov/?page_id=528
+  - title: CDFW Montara SMR / Pillar Point SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Montara-Pillar-Point
+  - title: CDFW Egg (Devil's Slide) Rock to Devil's Slide Special Closure
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Egg-Rock-To-Devils-Slide
+verified: 2026-12-14
+tide_station: { id: "9414131", name: "Pillar Point Harbor, Half Moon Bay", distance_km: 7.4 }

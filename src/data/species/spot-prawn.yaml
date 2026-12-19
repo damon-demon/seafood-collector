@@ -1,0 +1,72 @@
+name_zh: 斑点虾
+name_en: Spot Prawn
+scientific: Pandalus platyceros
+aliases: [ 甜虾, 加州甜虾, Spot Shrimp, Spot Prawn ]
+category: shrimp-lobster
+edibility: 5
+edibility_note: 美西最大、最好吃的虾之一，肉甜、弹嫩，虾头的虾膏也鲜；但死后头部的酶会让虾肉很快变软变糊，要么活着下锅，要么上船就去头冰镇。
+activities: [ boat ]
+summary: 美西个头最大的虾，住在几百英尺深的礁石和海底峡谷边，只能出船放深水虾笼抓；休闲全年开放、每人每天 35 只，一笼满载就是一顿顶级海鲜。
+identification: |
+  身体橘红到红褐色，头胸甲和腹部带白色细条纹；最明显的特征是腹部第 1 节和第 5 节两侧各有一对醒目的白色圆斑（"spot" 的由来）。
+  额角（头前的尖刺）长而上翘、上下缘都有锯齿；腿细长。体长常见 15–20 cm，最大可达约 30 cm（12 英寸）全长。先当雄性、长大后变成雌性，大个的多是母虾。
+lookalikes:
+  - name: 条纹虾（Coonstripe Shrimp）
+    scientific: Pandalus danae
+    note: 同属、个头较小，体侧是不规则的褐色和蓝白色斜纹、没有成对白斑，多在较浅的水域；coonstripe 的限额是每日前 20 磅（带壳带头），和斑点虾的 35 只不同。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/176228004/medium.jpeg
+      credit: (c) Em Lim, some rights reserved (CC BY-NC), uploaded by Em Lim
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/176228004
+  - name: 脊背虾（Ridgeback Prawn）
+    scientific: Sicyonia ingentis
+    note: 壳又厚又硬、背上有一道明显的脊，体色偏粉橙；多在南加。同属"其他虾类"，每日 35 只。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/13815491/medium.jpeg
+      credit: (c) Steven Kurniawidjaja, some rights reserved (CC BY-NC), uploaded by Steven Kurniawidjaja
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/13815491
+habitat: 礁石、硬底、海底峡谷和陡坡边缘，水深从几十英尺到 1,500 英尺以上，休闲虾笼多放在约 200–800 英尺（约 60–245 m）；白天躲在石缝里，夜里出来觅食。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 出船到深水硬底或峡谷边缘，放下带饵罐的虾笼（prawn trap），浸泡几小时到一整天后收笼；用鱼探和海图找陡坡、礁石边。
+  gear: 专用折叠或硬框虾笼（漏斗形入口，Point Conception 以北开口任何方向不得超过 5 英寸）、饵罐（鱼头、鱼骨、沙丁鱼、罐头猫粮等）；沉底绳长度约为水深的 1.3–1.5 倍，加铅块或配重让绳子沉底；浮标；起笼工具。
+  best_time: 休闲全年可捕；风浪小、能安全出到深水区的日子最好，夜里和清晨浸泡的笼子通常更满。
+  tips: 收笼时匀速拉起，避免虾笼在水中打翻；尽量缩短水面浮绳、别留松弛绳圈，减少鲸鱼和海龟缠绕。腹下抱满蓝绿色卵的母虾，法规不要求放生，但放回去对资源更好。
+eating:
+  taste: 肉质甜、弹、嫩，生吃有黏甜感；虾头膏味浓。
+  prep: 活虾直接下锅，或上船立即去头、冰镇（虾头另外保存煮汤）；生吃要非常新鲜并先冷冻，或买专门处理过的。
+  recipes: [ 白灼甜虾, 甜虾刺身, 椒盐甜虾, 虾头味噌汤 ]
+safety:
+  level: low
+  notes:
+    - 额角和头胸甲的尖刺很利，处理时小心扎手。
+    - 生吃有寄生虫和细菌风险，最好先冷冻再生吃；死虾放久了很容易变质。
+    - 深水出船风浪大，注意晕船和安全；起笼时别把手脚缠进绳子里。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放、无最小尺寸；属于"其他虾类（含 prawns）"，按一般无脊椎动物限额每日 35 只。未能核实：休闲虾笼的数量上限、浮标标记和检查间隔——2026 手册 §29.80 只对蟹笼（crab traps）规定了这些，没有找到针对虾笼的专门条款。
+    license: 需要加州钓鱼执照（16 岁以上）。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。Recreational Crab Trap Validation 法规只要求用蟹笼抓蟹的人持有，没有写明虾笼也需要。
+    min_size: 无
+    bag_limit: 每日 35 只（§29.05(a) 一般无脊椎动物限额；2026 手册汇总表 "Shrimp, Other (includes prawns)"）；持有上限为一个每日限额（§1.17，新鲜、冷冻都算）。
+    methods: 可用虾笼（shrimp and prawn traps，只能用来抓虾，§29.80(f)）：Point Conception 以北，笼子开口任何方向不得超过 5 英寸；Point Conception 以南不得超过 ½ 英寸（按字面规定，南加的虾笼开口非常小）。也可徒手；潜水者只能徒手，不能带任何钩状工具（§29.80(g)）。
+    other:
+      - 笼子里的螃蟹、鱼和其他生物要立即放回；不得动、移或损坏别人的虾笼，也不能从别人的笼里取虾（§29.80(a)(3)）。
+      - §28.70 规定 Point Arguello 以北不得使用超过 4 磅的铅坠或动力绞盘/起笼机（专门收放蟹网、蟹笼的除外）；该条在鱼类钓具一节，是否适用于虾笼的配重和电动起笼机未能核实，使用前请向 CDFW 确认。
+      - 不能在州立海洋保护区（SMR）内放笼；SMCA、SMP 按各自规定。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§29.05、§29.80、§29.88、§28.70、§1.17 及无脊椎动物法规汇总表）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: Title 14 CCR §29.80 休闲甲壳类渔具（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.80
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/439022245/medium.jpg
+  credit: (c) Josh Houston, some rights reserved (CC BY-NC), uploaded by Josh Houston
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/439022245

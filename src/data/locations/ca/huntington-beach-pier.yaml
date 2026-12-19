@@ -1,0 +1,52 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 亨廷顿海滩码头（Huntington Beach Pier）
+name_en: Huntington Beach Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 33.6546, lng: -118.0047 }
+summary: 橙县最有名的免执照码头，加上南北两侧长沙滩，冲浪钓 corbina、斑纹海鲫，码头上钓鲭鱼、比目鱼、豹纹鲨。
+species:
+  - id: california-corbina
+    activities: [ shore ]
+    note: 夏季浅水冲浪区，用沙蟹饵；无尺寸限制，适用一般限额每日 10 条。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春最好。
+  - id: california-halibut
+    activities: [ shore ]
+  - id: leopard-shark
+    activities: [ shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: california-grunion
+    activities: [ shore ]
+    note: 夏季夜间高潮后在码头两侧沙滩跑滩，只能徒手抓（要执照，码头免执照不适用于沙滩）；4–6 月禁捕只能看，每日 30 条。
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: jack-mackerel
+    activities: [ shore ]
+    note: 和太平洋鲭鱼一起成群，不限量。
+best_time: corbina 6–9 月；海鲫 12 月–次年 4 月；涨潮前后。
+access: Huntington Beach Pier 在 CDFW 免执照名单上（码头免执照，但从沙滩冲浪钓要执照）。市中心周边为收费停车。
+mpa:
+  status: nearby
+  note: 码头和两侧海滩不在保护区内。往北约 3 英里 PCH 旁的 Bolsa Chica 湿地有两个 MPA：Bolsa Bay SMCA 只允许在指定岸边区域竿钓鱼类、20:00–6:00 关闭、禁止划船涉水潜水；Bolsa Chica Basin SMCA（No-Take）全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Bolsa-Bay-Bolsa-Chica-Basin
+hazards:
+  - 码头两侧冲浪的人多，抛竿注意安全；离岸流常见。
+  - 浅水有魟鱼（stingray），涉水时拖着脚走。
+tips:
+  - FCEC 把 Huntington Beach 一带码头列为"黄区"，按 pvsfish.org 建议控制食用量。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Bolsa Bay SMCA / Bolsa Chica Basin SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Bolsa-Bay-Bolsa-Chica-Basin
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+verified: 2026-12-11
+tide_station: { id: "9410583", name: "Balboa Pier, Newport Beach", distance_km: 11.4 }

@@ -1,0 +1,96 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 雷东多海滩码头与 King Harbor 防波堤
+name_en: Redondo Beach Pier & King Harbor Breakwater
+kind: pier
+activities: [ shore, boat ]
+coords: { lat: 33.8397, lng: -118.3927 }
+summary: 洛杉矶南湾最热闹的免执照码头，鲭鱼、银汉鱼、加州鲈、比目鱼全年有，冬季码头上放 hoop net 捞龙虾；码头旁的 Redondo Beach Sportfishing 每天有半日船。但这里属于 DDT/PCB 污染"红区"，吃之前看食用建议。
+species:
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: kelp-bass
+    activities: [ shore, boat ]
+    note: King Harbor 防波堤石头边；出租船半日船主力。
+  - id: barred-sand-bass
+    activities: [ shore, boat ]
+  - id: california-halibut
+    activities: [ shore, boat ]
+  - id: spiny-lobster
+    activities: [ shore, boat ]
+    note: 2026–27 季 10/2–3/17；公共码头每人最多 2 个 hoop net，码头免执照但必须带本人的龙虾报告卡；也可坐出租船的龙虾 hoop net 夜班（要执照）。
+  - id: ocean-whitefish
+    activities: [ boat ]
+    note: 冬季半日船常见渔获。
+  - id: pacific-bonito
+    activities: [ boat ]
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: yellowtail
+    activities: [ boat ]
+    note: 夏秋暖水时，近岸和岛屿。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 船钓全关。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 码头两侧沙滩。
+best_time: 鲭鱼夏秋；龙虾 10 月–次年 3 月夜间；比目鱼春夏；出租船半日船全年。
+access: Redondo Beach Pier 和 Redondo Beach/King Harbor Breakwater 都在 CDFW 免执照名单上（坐出租船出海则 16 岁以上要执照，landing 可买一日执照）。Redondo Beach Sportfishing 售票处在 140 International Boardwalk，在周边标红的公共停车场停车（按小时收费，也可在报到时买停车证），周末早到。市政府公告：公共小船手推下水点自 11 月 12 日起临时关闭。
+mpa:
+  status: nearby
+  note: 码头和 King Harbor 不在保护区内。往南约 6 英里 Palos Verdes 半岛的 Point Vicente SMCA（No-Take）全禁；紧接的 Abalone Cove SMCA 只允许手抄网捞鱿鱼、潜水叉白海鲈和远洋鱼类。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+hazards:
+  - 冬季风暴浪会打上防波堤，浪大时不要上堤。
+tips:
+  - FCEC 把 Redondo Beach Pier 列为"红区"（Palos Verdes Shelf DDT/PCB 污染），不同鱼的安全食用量不同，出发前看 pvsfish.org 的建议；鲭鱼、加州鲈、比目鱼、银汉鱼在其"较健康鱼类"名单上。
+  - 南部管理区 2026 石斑类：1/1–3/31 船钓关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；码头岸钓不受季节水深限制。
+operators:
+  - name: Redondo Beach Sportfishing
+    url: https://www.redondosportfishing.com/
+    booking_url: https://redondo.fishingreservations.com/sales/
+    phone: "(310) 372-2111"
+    landing: 140 International Boardwalk, Redondo Beach（Redondo Beach Pier 旁）
+    boats: [ Redondo Special, Pescador, Navegante ]
+    trips:
+      - type: half-day
+        name: AM Half Day / PM Half Day
+        depart: "07:30 / 13:00"
+        duration: 约 5 小时
+        targets: [ kelp-bass, barred-sand-bass, ocean-whitefish, pacific-bonito, california-sheephead ]
+        season: 全年
+        note: Redondo Special 跑本地近岸钓场，最受欢迎，适合家庭和新手；当天在柜台买半日票比网上贵。羊头鱼船钓 1/1–2 月底关闭。
+      - type: full-day
+        name: Full Day
+        targets: [ yellowtail, kelp-bass, vermilion-rockfish, ocean-whitefish ]
+        note: Navegante 跑岛屿和离岸，季节性开，以班表为准；石斑季节和水深限制见上。
+      - type: specialty
+        name: Lobster
+        depart: "17:00"
+        duration: 约 5 小时
+        targets: [ spiny-lobster ]
+        season: 龙虾季（2026–27 季 10/2–3/17）
+        note: Navegante 龙虾 hoop net 夜班，限 10 人、满 7 人成行；提供 hoop net 和饵，自带 5 加仑桶；所有人须有钓鱼执照和龙虾报告卡（报到时可买）。
+    note: Navegante 也做过夜和 1.5–2.5 天包船；船上厨房只收现金。
+sources:
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Point Vicente SMCA / Abalone Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+  - title: Redondo Beach Sportfishing
+    url: https://www.redondosportfishing.com/
+  - title: Redondo Beach Sportfishing 航次与价格页
+    url: https://www.redondosportfishing.com/trips.php
+  - title: Redondo Beach Sportfishing 订票时刻表（FishingReservations）
+    url: https://redondo.fishingreservations.com/sales/
+  - title: City of Redondo Beach
+    url: https://www.redondo.org/depts/public_works/harbor/default.asp
+verified: 2026-12-14
+tide_station: { id: "9410738", name: "King Harbor, Santa Monica Bay", distance_km: 0.9 }

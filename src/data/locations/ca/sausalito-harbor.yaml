@@ -1,0 +1,97 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: 索萨利托出海码头（Clipper Yacht Harbor）
+name_en: Sausalito - Clipper Yacht Harbor Sportfishing
+kind: harbor
+activities: [ boat ]
+coords: { lat: 37.8686, lng: -122.4981 }
+summary: 金门大桥北侧的 Sausalito，离出海口最近的湾内港口之一，Salty Lady、Hog Heaven 等船以三文鱼船闻名，也跑 Farallon 群岛石斑/Lingcod 和湾内活饵比目鱼、条纹鲈；停车免费。
+species:
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 主力目标，出金门拖钓或漂钓（mooching）；2026 季已于 10 月底结束，2027 季待定。
+  - id: black-rockfish
+    activities: [ boat ]
+    note: 沿岸或 Farallon 群岛；船钓 1/1–3/31 关闭。
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: lingcod
+    activities: [ boat ]
+  - id: california-halibut
+    activities: [ boat ]
+    note: 湾内活饵漂钓，夏季最好；最小 22 英寸。
+  - id: striped-bass
+    activities: [ boat ]
+    note: 湾内全年可钓，每日 2 条、最小 18 英寸。
+best_time: 三文鱼看当年开放期（2026 季约 6 月底–10 月）；湾内比目鱼、条纹鲈夏季；石斑/Lingcod 4–12 月。12 月时两家船都没有排钓鱼船次。
+access: 船停在 Sausalito 北边 Harbor Drive 尽头的 Clipper Yacht Harbor 一带：Salty Lady 在 310 Harbor Dr 的 106 号泊位（下水坡道旁、"Clipper Yacht Harbor" 牌子处），Hog Heaven 在 350 Harbor Dr。停车免费，但主停车场闸门清晨常关着，Salty Lady 建议停闸门前 100 英尺右手边的小停车场。船上不卖钓鱼执照，16 岁以上要提前在 CDFW 网上买好。
+mpa:
+  status: none
+  note: Sausalito 和 Richardson Bay 一带没有海洋保护区（旧金山湾内的 MPA 都在 Albany、Alameda、Marin Islands、Corte Madera 等处）。出金门去 Farallon 群岛时，Southeast Farallon Island SMR 全禁，外侧 SMCA 只准拖钓三文鱼，岛周 300 英尺 Special Closure 大部分禁止进入，船长会避开。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+hazards:
+  - 出金门后涌浪大、潮流急，晕船的提前吃药；湾内下午常起大风。
+tips:
+  - 三文鱼季有配额管理，额满会提前关闭，订票前看船家公告和 CDFW 三文鱼页面。
+  - 湾内大型掠食鱼（条纹鲈、鲨鱼）汞含量偏高，孕妇和儿童少吃。
+operators:
+  - name: Salty Lady Sportfishing
+    url: https://www.saltylady.com/
+    booking_url: https://saltylady.fishingreservations.net/sales/
+    phone: "(415) 548-0150"
+    landing: Clipper Yacht Harbor，310 Harbor Dr 106 号泊位，Sausalito
+    boats: [ Salty Lady ]
+    trips:
+      - type: full-day
+        name: Salmon
+        targets: [ chinook-salmon ]
+        season: 开放年份夏秋
+        note: 拖钓三文鱼；2026 季已结束，2027 季待 PFMC/CDFW 春季决定。
+      - type: full-day
+        name: Live Bait Halibut & Striped Bass
+        targets: [ california-halibut, striped-bass ]
+        season: 夏季
+        note: 湾内漂钓活饵。
+      - type: full-day
+        name: Farallon Islands Rockfish & Lingcod
+        targets: [ black-rockfish, blue-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 旧金山管理区石斑船钓 1/1–3/31 关闭。
+    note: 56 英尺快船，船长 Jared Davis；钓组多数船次免费提供，可租竿；目前（12 月）没有排船，当季船次以订票页为准。
+  - name: Hog Heaven Sportfishing
+    url: https://www.hogheaven.net/
+    booking_url: https://hogheaven.fishingreservations.net/sales/
+    phone: "(415) 722-8121"
+    landing: 350 Harbor Dr, Sausalito
+    boats: [ Hog Heaven ]
+    trips:
+      - type: full-day
+        name: Salmon Fishing
+        targets: [ chinook-salmon ]
+        season: 开放年份夏秋
+        note: 2026 季 10/24 收官，2027 季待 PFMC/CDFW 春季决定。
+      - type: full-day
+        name: Rockfishing
+        targets: [ black-rockfish, blue-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 近岸轻装钓或去 Farallon 群岛钓大 Lingcod；石斑船钓 1/1–3/31 关闭。
+    note: 船长 Sean Hodges；也做包船和海葬。
+sources:
+  - title: Salty Lady Sportfishing
+    url: https://www.saltylady.com/
+  - title: Salty Lady 上船与停车说明（Trip Info）
+    url: https://www.saltylady.com/trip-info
+  - title: Hog Heaven Sportfishing 渔报（2026 三文鱼季）
+    url: https://www.hogheaven.net/reports.php
+  - title: Hog Heaven Rockfishing
+    url: https://www.hogheaven.net/rockfishing.php
+  - title: CDFW 旧金山湾 MPA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/San-Francisco-Bay
+  - title: CDFW Southeast Farallon Island SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Southeast-Farallon-Island
+  - title: CDFW 鲑鱼法规
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Salmon
+verified: 2026-12-14
+tide_station: { id: "9414819", name: "Sausalito, Corps of Engineers Dock", distance_km: 0.6 }

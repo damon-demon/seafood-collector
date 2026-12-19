@@ -1,0 +1,47 @@
+state: ca
+region: central
+zone: central
+name_zh: San Simeon 码头（Hearst 赫氏城堡对面）
+name_en: San Simeon Pier (William Randolph Hearst Memorial State Beach)
+kind: pier
+activities: [ shore ]
+coords: { lat: 35.6422, lng: -121.1879 }
+summary: 赫氏城堡山脚下 San Simeon 湾里的木码头，州立公园管理，列入 CDFW 免执照名单。湾被岬角挡住西北浪，码头钓海鲫、白姑鱼、银汉鱼、比目鱼，hoop net 捞石蟹。2025 年 2 月修复后重开，冬季大浪时常临时封闭。
+species:
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 码头根部和两侧沙滩，冬春。
+  - id: white-croaker
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏；Point Sur 以南每日 5 条、最小 22 英寸。
+  - id: rock-crab
+    activities: [ shore ]
+    note: Hoop net，公共码头每人最多 2 个；最小 4 英寸。
+best_time: 海鲫冬春；比目鱼 4–9 月；涨潮前后。
+access: 在 Hearst San Simeon State Park 的 William Randolph Hearst Memorial State Beach，1 号公路西侧，停车场 8:00 到日落开放。码头禁止带狗。2026-12-14 州立公园公告：因大浪，码头和 Hearst Beach 下层停车场临时关闭，全天视情况重新评估——出发前打 (805) 772-6101。
+mpa:
+  status: nearby
+  note: 码头不在保护区内。北边约 0.7 英里起（北纬 35°39.15′ 以北）是 Piedras Blancas SMR，全禁，外侧 Piedras Blancas SMCA 只准捕三文鱼和长鳍金枪鱼；南边约 1.6 英里起（北纬 35°37.1′ 以南）是 Cambria SMCA/SMP，允许按一般法规休闲捕捞。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Piedras-Blancas
+hazards:
+  - 冬季风暴浪会打上码头，大浪封闭时不要翻越围栏。
+tips:
+  - 附近 Piedras Blancas 一带有大量象海豹，远观即可；NOAA 建议离海豹、海狮至少 50 码（约 45 米）。
+  - 码头每人最多同时用 2 根竿或 2 个捕蟹网。
+sources:
+  - title: California State Parks - Hearst San Simeon SP（码头状态）
+    url: https://www.parks.ca.gov/?page_id=590
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW Piedras Blancas SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Piedras-Blancas
+  - title: CDFW Cambria SMCA/SMP / White Rock SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cambria-White-Rock
+verified: 2026-12-14
+tide_station: { id: "9412553", name: San Simeon, distance_km: 0.1 }

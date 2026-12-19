@@ -1,0 +1,53 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 卡塔利娜岛 Avalon（Casino Point 潜水公园）
+name_en: Santa Catalina Island - Avalon & Casino Point
+kind: dive-site
+activities: [ dive, boat, shore ]
+coords: { lat: 33.3489, lng: -118.3249 }
+summary: 南加潜水首选的海岛，水清、海藻林茂密，加州鲈、羊头鱼、龙虾多；但 Avalon 镇边的 Casino Point 潜水公园和 Lover's Cove 都是保护区，只能看。打猎要去岛上保护区以外的海岸（多数要坐船）。
+species:
+  - id: spiny-lobster
+    activities: [ dive, boat ]
+    note: 只能在保护区外；潜水只能徒手，下水不能带带钩工具；2026–27 季 10/2–3/17，须带报告卡。
+  - id: kelp-bass
+    activities: [ dive, boat, shore ]
+    note: 岸钓只能在 Cabrillo Mole（Lover's Cove SMCA 唯一允许竿钓的地方）或 Avalon 码头。
+  - id: california-sheephead
+    activities: [ dive, boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭；潜水全年可叉。
+  - id: yellowtail
+    activities: [ dive, boat ]
+    note: 夏秋成群进海藻林边，鱼枪或船钓。
+  - id: white-seabass
+    activities: [ dive, boat ]
+  - id: rock-scallop
+    activities: [ dive ]
+    note: 只能在保护区外；每日 10 个。
+  - id: pacific-mackerel
+    activities: [ shore ]
+best_time: 水温和能见度 7–10 月最好；龙虾 10 月–次年 3 月；黄尾夏秋。
+access: Avalon 需搭渡轮或私人船上岛。Casino Point 有台阶直接下水。Avalon Pier 和 Cabrillo Mole 在 CDFW 免执照名单上。
+mpa:
+  status: partial
+  note: Avalon 镇边——Casino Point SMCA（No-Take，潜水公园）禁止任何捕捞，只允许喂鱼观赏；Lover's Cove SMCA 只允许在 Cabrillo Mole 上竿钓，其他捕捞一律禁止。岛的西北端 Two Harbors 附近有 Blue Cavern Onshore SMCA（No-Take，含 Bird Rock）、Blue Cavern Offshore SMCA（只准捞鱿鱼、远洋鱼类和叉白海鲈）和 Long Point SMR；另有 Arrow Point to Lion Head Point SMCA、Farnsworth Onshore/Offshore SMCA、Cat Harbor SMCA，出发前查各自规定。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Casino-Point
+hazards:
+  - Avalon 港内船只往来，潜水要拉潜水旗、靠近航道时格外小心；岛背面涌浪和水流强。
+tips:
+  - Giant sea bass（巨型黑鲈）全州完全保护，不能捕；garibaldi（橙色雀鲷）也禁捕。
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭；潜水者不受季节水深限制。
+sources:
+  - title: CDFW Casino Point SMCA (No-Take)
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Casino-Point
+  - title: CDFW Lover's Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Lovers-Cove
+  - title: CDFW Blue Cavern Onshore/Offshore SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Blue-Cavern
+  - title: CDFW MPA 按县列表（洛杉矶县含 Catalina 各 MPA）
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Outreach-Materials
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+verified: 2026-12-11
+tide_station: { id: "9410079", name: "Avalon, Santa Catalina Island", distance_km: 0.4 }

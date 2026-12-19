@@ -1,0 +1,55 @@
+state: ca
+region: central
+zone: central
+name_zh: 皮斯莫海滩（Pismo State Beach 与 Pismo 码头）
+name_en: Pismo State Beach & Pismo Beach Pier
+kind: beach
+activities: [ tidepool, shore ]
+coords: { lat: 35.1383, lng: -120.6447 }
+summary: 皮斯莫蛤（Pismo clam）的故乡，退潮在浪区沙里摸蛤，够 4.5 英寸才能留，不够的要立即埋回；Pismo 码头免执照，沙滩冲浪钓海鲫、比目鱼。
+species:
+  - id: pismo-clam
+    activities: [ tidepool ]
+    note: San Luis Obispo 县最小 4.5 英寸（壳最大直径）、每日 10 个、全年开放；必须带硬质量尺，不够尺寸的立即在原处埋回约 2 英寸深。
+  - id: sand-crab
+    activities: [ tidepool ]
+    note: 浪退湿沙带挖，做海鲫饵；每日 50 只。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春冲浪钓主力。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 码头和沙滩，春夏。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: walleye-surfperch
+    activities: [ shore ]
+    note: 码头上常见。
+  - id: white-croaker
+    activities: [ shore ]
+    note: 码头上用小钩虫饵或鱿鱼条。
+best_time: 摸蛤看冬季和春季白天的大潮负潮；海鲫 11 月–次年 4 月。
+access: Pismo State Beach 车辆日间 7:00–22:00，day use $5。步行者可在 Grover Beach 的 West Grand Ave（Fin's Bar & Grill 附近）停车走木栈道；车可在 West Grand Ave 尽头开上沙滩（限速 15 mph，建议四驱）。Pismo Beach Pier 列入 CDFW 免执照名单。摸蛤需要执照，时间限日出前半小时到日落后半小时。
+mpa:
+  status: none
+  note: Pismo State Beach 和码头一带不在海洋保护区内。最近的保护区是北边 Avila 以西的 Point Buchon SMR/SMCA。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Buchon
+hazards:
+  - 离岸流常见，沙洲会移动，浪不规律；在浪区摸蛤时始终注意来浪。
+  - 车辆通行的沙滩段注意来往车辆。
+tips:
+  - 每人用自己的容器装蛤，不能混装。
+  - 采前查 CDPH 贝毒警告（打 1-800-553-4133）。
+sources:
+  - title: California State Parks - Pismo State Beach
+    url: https://www.parks.ca.gov/?page_id=595
+  - title: California State Parks - Oceano Dunes 钓鱼与挖蛤规定
+    url: https://www.parks.ca.gov/?page_id=30470
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（皮斯莫蛤 §29.40）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+verified: 2026-12-11
+tide_station: { id: "9412110", name: PORT SAN LUIS, distance_km: 10.5 }

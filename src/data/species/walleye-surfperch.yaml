@@ -1,0 +1,90 @@
+name_zh: 大眼海鲫
+name_en: Walleye Surfperch
+scientific: Hyperprosopon argenteum
+aliases: [ 海鲫, 大眼仔, Walleye Perch, Walleye ]
+category: fish
+fish_group: surfperch
+edibility: 2
+edibility_note: 肉白细嫩，但个头小、肉少刺多，适合整条炸酥；旧金山湾内钓的 PCBs 偏高，要少吃。
+activities: [ shore ]
+summary: 码头下面成群游动的银色小海鲫，眼睛特别大，黄昏和夜里咬口最好；鱼群一来很容易连竿，适合带小孩钓着玩。
+identification: |
+  身体高而侧扁，通体银亮，背部带一点蓝灰色，体侧有时有几道很淡的暗色竖斑；眼睛非常大（眼径明显比吻长）。
+  腹鳍尖端黑色，尾鳍边缘发黑、尾鳍分叉。没有斑纹海鲫那种黄铜色竖斑，也没有红色的鳍。
+  常见 15–20 cm，最大约 30 cm（12 英寸）。
+lookalikes:
+  - name: 银海鲫（Silver Surfperch）
+    scientific: Hyperprosopon ellipticum
+    note: 同属近亲，也是银色大眼，但腹鳍没有黑尖、个头更小；同属海鲫类合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/457528156/medium.jpg
+      credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/457528156
+  - name: 斑鳍海鲫（Spotfin Surfperch）
+    scientific: Hyperprosopon anale
+    note: 背鳍和臀鳍上各有一块明显的黑斑，腹鳍不黑；同属海鲫类合计限额。
+  - name: 银鲈海鲫（Shiner Perch）
+    scientific: Cymatogaster aggregata
+    note: 个头更小（多在 10 cm 左右），体侧有几道黄色竖纹、繁殖期雄鱼发黑；shiner perch 另有每日 20 条的单独限额，不计入海鲫合计，旧金山湾 4–7 月也可以钓——认错会直接影响能不能留。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/408765880/medium.jpg
+      credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/408765880
+  - name: 斑纹海鲫（Barred Surfperch）
+    species: barred-surfperch
+    note: 体侧有 8–10 道黄铜色竖斑，眼睛相对小，多在沙滩冲浪区，少在码头下成群。
+habitat: 码头、防波堤、港口和礁石边的浅水区，常在码头桩之间或海藻林边缘成群游动；也在沙滩冲浪区外缘出现。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 码头上垂直放钓或轻轻抛近，用很小的钩挂一小块虾肉、贻贝肉、沙虫或鱿鱼条，放在中层到近底；也可用小型软饵或小毛钩。
+  gear: 6–7 英尺超轻竿、4–8 磅线，#8–#4 小钩，小铅坠或小浮标；旧金山湾内一根线最多 3 个钩。
+  best_time: 黄昏到入夜、清晨光线弱时最好（大眼睛就是为了在暗处觅食）；旧金山湾内只能在 8 月 1 日–次年 3 月 31 日钓，开放海岸全年都有。
+  tips: 鱼群常在码头灯光下聚集；钩子和饵都要小，大饵只会被啃光。数量多时注意 20 条海鲫合计上限和单种 10 条上限，湾内只能 5 条。
+eating:
+  taste: 肉白细嫩，味道清淡。
+  prep: 刮鳞去内脏，抹掉腹腔黑膜；小鱼整条油炸到骨酥，或做汤。
+  recipes: [ 椒盐炸海鲫, 海鲫豆腐汤, 香煎小海鲫 ]
+safety:
+  level: low
+  notes:
+    - 旧金山湾内钓的 walleye surfperch（OEHHA 2023，PCBs）：所有人每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼片，且当周不再吃别的鱼）。
+    - OEHHA 全州沿海（无单独建议地点，PCBs）：shiner、silver、walleye 三种海鲫所有人每周最多 2 份。Humboldt 湾（OEHHA 2026）：18–49 岁女性及儿童每周 1 份，其他成人每周 3 份。
+    - PCBs 积在脂肪和皮里：去皮、去掉腹部脂肪可以减少；不吃内脏和鱼卵。
+regulations:
+  ca:
+    status: restricted
+    status_note: 开放海岸全年可钓；旧金山湾和 San Pablo 湾每年 4 月 1 日–7 月 31 日禁捕所有海鲫（shiner perch 除外），湾内限额也更低。大眼海鲫本身没有最小尺寸。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 海鲫类（海鲫科 Embiotocidae 所有种，shiner perch 除外）合计每日 20 条，其中任何一种不超过 10 条（即大眼海鲫最多 10 条），并计入每日 20 条鱼的一般总限额；旧金山湾和 San Pablo 湾内海鲫类合计每日 5 条。持有上限同每日限额。
+    seasons:
+      - area: 全州开放海岸及其他海湾（旧金山湾、San Pablo 湾除外）
+        open:
+          - { from: "01-01", to: "12-31" }
+      - zones: [ san-francisco ]
+        waters: [ sf-bay ]
+        area: 旧金山湾及 San Pablo 湾（Golden Gate Bridge 至 west Carquinez Bridge 之间的湾内水域）
+        open:
+          - { from: "08-01", to: "03-31" }
+        note: 4 月 1 日–7 月 31 日（含）禁止捕捞和持有海鲫（shiner perch 除外）。
+    methods: 鱼类只能用钩钓或徒手（§28.65），海鲫不在可用网具的物种名单里（只有 shiner perch 可以用网和小型诱捕笼）；潜水者可用鱼枪（§28.90）。旧金山湾内一根线最多 3 个钩；公共码头每人最多同时用 2 根竿。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge）内，日落后 1 小时到日出前 1 小时不能钓鱼，从岸上和码头钓除外（§27.56）——夜钓大眼海鲫请在岸上或码头。
+      - Pigeon Point 以南岸钓（含码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.59、§27.56、§28.65、§28.75、§28.80、§28.90）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/417739488/medium.jpeg
+  credit: (c) kdlafferty, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/417739488

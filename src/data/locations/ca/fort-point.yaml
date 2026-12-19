@@ -1,0 +1,58 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: Fort Point / Torpedo Wharf（金门大桥下）
+name_en: Fort Point Pier (Torpedo Wharf), Presidio
+kind: pier
+activities: [ shore ]
+coords: { lat: 37.8088, lng: -122.4704 }
+summary: 金门大桥东侧、湾内第一个免执照公共码头，24 小时开放，钓条纹鲈、比目鱼、银汉鱼，捞石蟹；注意这里已在旧金山湾内，珍宝蟹不能抓。
+species:
+  - id: rock-crab
+    activities: [ shore ]
+    note: 用 hoop net 或蟹套；Cancer 属蟹最小 4 英寸、每日 35 只。湾内夜间只能从岸上（含码头）采无脊椎动物。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 每日 2 条、最小 18 英寸。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 夏秋涨潮时活饵底钓。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: leopard-shark
+    activities: [ shore ]
+  - id: pacific-herring
+    activities: [ shore ]
+    note: 冬季鲱鱼进湾时；湾内一根线最多 3 个钩，现成的 Sabiki 要剪到 3 个钩以内。
+  - id: walleye-surfperch
+    activities: [ shore ]
+    note: 湾内海鲫（shiner perch 除外）4/1–7/31 禁捕，其余时间合计每日 5 条。
+  - id: pile-perch
+    activities: [ shore ]
+    note: 码头桩边；同上，湾内海鲫 4/1–7/31 禁捕。
+  - id: white-croaker
+    activities: [ shore ]
+  - id: bat-ray
+    activities: [ shore ]
+best_time: 鲈鱼和比目鱼 5–10 月；平潮（换潮前后）水流慢时最好钓。
+access: 金门国家游乐区（GGNRA）Presidio 内，NPS 说明 Fort Point pier（Torpedo Wharf）是公共钓鱼码头，24 小时开放，不需要执照（尺寸、限额照样适用）。旁边 Crissy Field 的前海岸警卫队码头、防波堤和海堤禁止钓鱼。
+mpa:
+  status: none
+  note: 不在任何海洋保护区内。但属于旧金山湾水域，适用湾内专门规定（见 tips）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 金门海峡水流极急，风大，码头边不要探身；冷水落水很危险。
+tips:
+  - 珍宝蟹在旧金山湾、San Pablo 湾（金门大桥到 Carquinez 大桥之间的所有湾汊）全年禁捕，捞上来必须马上放回。
+  - 旧金山湾内海鲫（shiner perch 除外）每年 4/1–7/31 禁捕。
+  - NPS 提醒湾内鱼贝类可能累积汞等污染物，大型掠食鱼尤其要控制食用量。
+sources:
+  - title: NPS Golden Gate - Fishing（Fort Point pier / Torpedo Wharf）
+    url: https://www.nps.gov/goga/planyourvisit/fishing.htm
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（珍宝蟹 §29.85、无脊椎 §29.05）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-11
+tide_station: { id: "9414290", name: SAN FRANCISCO (Golden Gate), distance_km: 0.5 }

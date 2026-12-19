@@ -1,0 +1,74 @@
+name_zh: 加州石首鱼
+name_en: California Corbina
+scientific: Menticirrhus undulatus
+aliases: [ Corbina, 科比纳, 波纹短须石首鱼 ]
+category: fish
+fish_group: nearshore
+edibility: 4
+edibility_note: 肉白细嫩、味道清甜，被很多南加钓友认为是沙滩钓里最好吃的鱼之一。
+activities: [ shore ]
+summary: 南加沙滩冲浪区的"幽灵鱼"，在脚踝深的白浪里吃沙蟹，警觉难钓，是南加沙滩钓的招牌目标。
+identification: |
+  身体细长、横截面近圆形，背部灰蓝到灰褐色，腹部银白，全身无条纹、无斑点。
+  嘴在头部下方（下位口），下巴尖端有一根短小的触须；第一背鳍短而高，第二背鳍很长。常见 35–50 cm，最大约 70 cm。
+lookalikes:
+  - name: 黄鳍石首鱼（Yellowfin Croaker）
+    scientific: Umbrina roncador
+    note: 鳍呈黄色，体侧有斜向波浪细纹，下巴也有小触须；同样适用一般限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/316616732/medium.jpg
+      credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/316616732
+  - name: 斑鳍石首鱼（Spotfin Croaker）
+    scientific: Roncador stearnsii
+    note: 胸鳍基部有一个明显的大黑斑，下巴没有触须；同样适用一般限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/206174409/medium.jpg
+      credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/206174409
+habitat: 南加开阔沙滩的冲浪区，常在只有几十厘米深的回流白浪里觅食沙蟹，也进入海湾、港口的浅沙底；夏季最靠岸。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: 沙滩钓：Carolina rig 或单钩轻铅挂沙蟹（软壳最好）、鬼虾（ghost shrimp）、蛤肉或贻贝，抛在近岸回流区；也可以看鱼抛投或用飞钓。
+  gear: 7–9 英尺轻竿、6–12 磅线（细线更容易咬），#6–#4 小钩、½–1 盎司子弹铅；偏光镜帮助看鱼（CDFW 南加沙滩指南）。
+  best_time: CDFW 南加指南列 7–9 月为旺季；涨潮初期、清晨和黄昏，浪不大时。
+  tips: corbina 很警觉，别站进水里，站在湿沙线后面往近处抛；它吃饵常常是轻轻一拖，等线拉紧再扬竿。
+eating:
+  taste: 肉白、细嫩、清甜，近似优质石首鱼。
+  prep: 刮鳞去内脏，抹掉腹腔黑膜；按 OEHHA 建议去皮去脂肪可降低 PCBs。
+  recipes: [ 清蒸 corbina, 香煎鱼排, 椒盐鱼块 ]
+safety:
+  level: caution
+  notes:
+    - OEHHA 全州沿海（无单独建议地点，2016）：corbina 主要受 PCBs 影响，18–49 岁女性及 1–17 岁儿童、其他成人都是每周最多 1 份（1 份≈烹饪前 8 盎司/227 g）。
+    - 南加 Ventura Harbor 至 San Mateo Point 沿岸有单独建议：所有人每周最多 2 份（OEHHA 2009）。
+    - PCBs 集中在脂肪和皮里：去皮、修掉脂肪、不吃内脏能降低摄入。
+regulations:
+  ca:
+    status: open
+    status_note: 没有专门规定，适用一般限额；全年开放，无最小尺寸。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域（corbina 的主要分布区）另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 无专门限额，适用一般限额（§27.60(a)）：corbina 每日最多 10 条，且所有鱼合计每日不超过 20 条。持有上限同每日限额。
+    methods: 不能用任何网具——休闲钓鱼的网只允许捕 §28.80/§28.85 列出的物种（鲱鱼、鳀鱼、topsmelt、true smelt 等），corbina 不在其中；只能钩钓或徒手（§28.65）。法规上潜水鱼枪并未禁止（§28.90）。
+    other:
+      - Pigeon Point 以南岸钓（含沙滩、码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §27.60 一般限额（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-27.60
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/226761833/medium.jpg
+  credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/226761833

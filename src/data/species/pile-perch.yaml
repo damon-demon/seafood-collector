@@ -1,0 +1,93 @@
+name_zh: 桩海鲫
+name_en: Pile Perch
+scientific: Rhacochilus vacca
+aliases: [ 码头海鲫, 海鲫, Pile Surfperch, Pile Perch ]
+category: fish
+fish_group: surfperch
+edibility: 3
+edibility_note: 海鲫里个头较大的一种，肉白细嫩、带点甜味，清蒸香煎都好；细刺多，适合整条做。
+activities: [ shore, dive ]
+summary: 码头桩、防波堤和礁石边最常见的大个海鲫，专吃桩上的贻贝和小螃蟹，咬口狠、拉力足，是湾区码头钓的主力鱼之一。
+identification: |
+  身体高而侧扁，呈椭圆形，银灰到暗灰褐色，背部较深；体侧中部（胸鳍后上方）常有一条较宽的深色竖斑，有时很淡。
+  尾鳍深叉形；背鳍后半段的软条部分明显比前面的硬棘部分高，像一面竖起的小帆。嘴小、唇不厚。
+  常见 20–35 cm，最大约 44 cm（17 英寸）。
+lookalikes:
+  - name: 厚唇海鲫（Rubberlip Surfperch）
+    scientific: Rhacochilus toxotes
+    note: 同属近亲、个头更大，最明显的是又厚又白（或粉红）的嘴唇，体侧没有深色竖斑。同属海鲫类合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/381459752/medium.jpg
+      credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/381459752
+  - name: 黑海鲫（Black Perch）
+    scientific: Embiotoca jacksoni
+    note: 体色偏深褐，嘴唇常带橙黄色（俗称 buttermouth），胸鳍和腹鳍之间有一块明显变大的鳞片；尾鳍分叉较浅。同属海鲫类合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/105583995/medium.jpg
+      credit: (c) uwkwaj, some rights reserved (CC BY-NC), uploaded by uwkwaj
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/105583995
+  - name: 白海鲫（White Seaperch）
+    scientific: Phanerodon furcatus
+    note: 尾鳍同样深叉，但体色银白、没有竖斑，背鳍基部有一条细黑线，背鳍软条不明显升高。同属海鲫类合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/436006243/medium.jpg
+      credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/436006243
+habitat: 礁石海岸、防波堤、码头桩和海藻林边缘，从潮间带到约 80 m 水深；常贴着长满贻贝、藤壶的桩子和石头觅食，海湾和外海岸都有。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 码头上贴着桩子垂直放钓（不要抛远），挂贻贝肉、ghost shrimp（沙虾）、pile worm（沙蚕）、小螃蟹或虾肉；礁石区、防波堤可在石缝边放钓。潜水者可在桩子和礁石边用鱼枪。
+  gear: 7 英尺左右轻中型竿、8–15 磅线（桩子上贝壳锋利，前导线可稍粗），#4–#1 短柄钩，¼–1 盎司铅坠或 drop-shot 钓组。
+  best_time: 旧金山湾内只能在 8 月 1 日–次年 3 月 31 日钓，秋冬最好；开放海岸全年都有。涨潮、潮水流动时咬口最好。
+  tips: 从桩上刮几块贻贝现场当饵最灵；鱼上钩后会往桩子里钻，要马上抬竿把鱼带离桩子。海鲫是胎生鱼，湾内 4–7 月禁捕就是为了保护怀孕的母鱼。
+eating:
+  taste: 肉白、细嫩微甜，腥味轻。
+  prep: 刮鳞去内脏，抹掉腹腔黑膜；细刺多，适合整条清蒸或煎。
+  recipes: [ 清蒸海鲫, 香煎海鲫, 海鲫豆腐汤 ]
+safety:
+  level: low
+  notes:
+    - OEHHA 全州沿海（无单独建议地点，汞）：pile perch 等海鲫 18–49 岁女性及 1–17 岁儿童每周最多 2 份，50 岁以上女性及 18 岁以上男性每周最多 6 份（1 份≈烹饪前 8 盎司/227 g 鱼片，且当周不再吃别的鱼）。
+    - Humboldt 湾（OEHHA 2026）：pile perch 和 walleye surfperch 18–49 岁女性及儿童每周 1 份，其他成人每周 3 份。南加 Ventura Harbor 至 San Mateo Point 沿岸海鲫类：所有人每周最多 2 份。
+    - 旧金山湾的 OEHHA 建议（2023）没有单列 pile perch；湾内其他海鲫的建议多为女性儿童每周 1 份，可作参考。
+    - 只吃鱼肉，不吃内脏和鱼卵。
+regulations:
+  ca:
+    status: restricted
+    status_note: 开放海岸全年可钓；旧金山湾和 San Pablo 湾每年 4 月 1 日–7 月 31 日禁捕所有海鲫（shiner perch 除外），湾内限额也更低。桩海鲫本身没有最小尺寸。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 海鲫类（海鲫科 Embiotocidae 所有种，shiner perch 除外）合计每日 20 条，其中任何一种不超过 10 条（即桩海鲫最多 10 条），并计入每日 20 条鱼的一般总限额；旧金山湾和 San Pablo 湾内海鲫类合计每日 5 条。持有上限同每日限额。
+    seasons:
+      - area: 全州开放海岸及其他海湾（旧金山湾、San Pablo 湾除外）
+        open:
+          - { from: "01-01", to: "12-31" }
+      - zones: [ san-francisco ]
+        waters: [ sf-bay ]
+        area: 旧金山湾及 San Pablo 湾（Golden Gate Bridge 至 west Carquinez Bridge 之间的湾内水域）
+        open:
+          - { from: "08-01", to: "03-31" }
+        note: 4 月 1 日–7 月 31 日（含）禁止捕捞和持有海鲫（shiner perch 除外）。
+    methods: 鱼类只能用钩钓或徒手（§28.65），海鲫不在可用网具的物种名单里；潜水者可用鱼枪（§28.90）。旧金山湾内一根线最多 3 个钩；公共码头每人最多同时用 2 根竿。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge）内，日落后 1 小时到日出前 1 小时不能钓鱼，从岸上和码头钓除外（§27.56）。
+      - Pigeon Point 以南岸钓（含码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.59、§27.56、§28.65、§28.90）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/318369196/medium.jpg
+  credit: (c) Josh Houston, some rights reserved (CC BY-NC), uploaded by Josh Houston
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/318369196

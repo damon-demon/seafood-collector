@@ -1,0 +1,73 @@
+name_zh: 岸蟹
+name_en: Shore Crabs (Striped, Purple & Yellow)
+scientific: Pachygrapsus crassipes, Hemigrapsus nudus, Hemigrapsus oregonensis
+aliases: [ 石缝蟹, 小方蟹, 条纹岸蟹, 紫岸蟹, 黄岸蟹, striped shore crab, lined shore crab, purple shore crab, yellow shore crab, hairy shore crab ]
+category: crab
+edibility: 2
+edibility_note: 个头只有几厘米，主要当饵（钓 cabezon、石斑、海鲫、羊头鱼）；整只油炸当下酒小菜也行，肉很少。
+activities: [ tidepool, shore ]
+summary: 加州礁石、防波堤和海湾泥滩上随处乱跑的小方蟹，按"其他螃蟹"规定全年开放、每日 35 只，翻石头就能抓，是很好的活饵。
+identification: |
+  条纹岸蟹（striped shore crab，P. crassipes）：背甲方形、宽可达约 5 cm，深绿到紫黑色，有许多横向细条纹，钳子红紫色。跑得极快，在高潮带礁石、防波堤石缝里最多，中加南加最常见。
+  紫岸蟹（purple shore crab，H. nudus）：背甲光滑，紫色、红褐或绿褐，钳子上有紫红色斑点，腿上几乎无毛；多在礁石潮间带的石头底下。
+  黄岸蟹 / 毛岸蟹（yellow / hairy shore crab，H. oregonensis）：更小（约 3 cm），灰绿到黄褐色，腿上有毛；多在海湾泥滩、河口的石块和泥洞里。
+lookalikes:
+  - name: 石蟹幼蟹（Rock Crab，Cancer 属）
+    species: rock-crab
+    note: 潮池里的小石蟹背甲是宽椭圆形、前缘一排齿、钳尖黑色。Cancer 属螃蟹有 4 英寸最小尺寸（Humboldt Bay 除外），潮池里的小个体几乎都不合法，必须放回。
+  - name: 欧洲青蟹（European Green Crab）
+    scientific: Carcinus maenas
+    note: 外来入侵种，出现在北加到中加的海湾里；背甲前缘眼睛两侧各有 5 个尖齿，颜色绿到橙红。按"其他螃蟹"规定，不要活体带去别的水域放生。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
+      credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/6015089
+habitat: 岩石海岸的高、中潮带石缝和石头底下，防波堤、码头石堆，海湾泥滩和河口的石块下、泥洞里；从开阔海岸到海湾都有。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 退潮时翻开潮间带的石头，用手快速按住螃蟹背甲后部拿起；条纹岸蟹跑得快，常在石缝里，可以用手或小网罩住。翻过的石头一定要轻轻翻回原样（下面的生物靠它遮阴）。
+  gear: 手套、小网兜、带盖的桶（放湿海藻）、防滑潮靴。
+  best_time: 全年都能抓；任何退潮都行，夜间活动更多。
+  tips: 当饵用最好是刚抓的活蟹，钩从侧面腿根穿过背甲。用湿海藻保存、放阴凉处，不要泡在不换水的桶里。
+eating:
+  taste: 炸到酥脆后连壳吃，有浓郁的蟹香，但几乎没有肉。
+  prep: 冷冻 15–30 分钟让蟹昏迷，刷洗干净，掀掉腹盖、去鳃，沥干后整只下油锅。
+  recipes: [ 椒盐炸小蟹, 日式唐扬小蟹, 小蟹熬汤底（做蟹粥、炒年糕） ]
+safety:
+  level: caution
+  notes:
+    - 一定要彻底炸透或煮熟，不要生腌、醉蟹——野生小蟹可能带细菌和寄生虫，海湾里的还可能受污染。
+    - 软骨藻酸主要积聚在螃蟹内脏，CDPH 对该海域发布螃蟹内脏警告时不要整只吃。
+    - 翻石头时小心手指被夹和礁石湿滑，面向大海、涨潮前撤离。
+regulations:
+  ca:
+    status: open
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；在公共码头（public pier）上抓不需要执照。Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 只（手册汇总表 Crab, Other：35 crabs，按 §29.05(a) 一般限额）；持有量不得超过一天的限额。Cancer 属螃蟹（石蟹等）另算，且有 4 英寸最小尺寸。
+    methods: 可徒手抓（§29.80(a)）；渔网、蟹笼等工具只能按 §29.80 规定使用（hoop net 可抓所有螃蟹）。禁止液压泵等能液化沙子的装置。潜水只能徒手。
+    other:
+      - 螃蟹在潮间带可采名单内。
+      - 旧金山湾、圣巴勃罗湾及金门大桥以东的咸水支流，夜间只能从岸上（含码头）采集无脊椎动物。
+      - 州立海洋保护区（SMR）内禁止采集；很多热门潮池在保护区内，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.80、§29.85，无脊椎动物汇总表 Crab, Other）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.05 General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.80 Gear Restrictions for Recreational Take of Saltwater Crustaceans（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.80
+      - title: 14 CCR §29.85 Crabs（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.85
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/3134201/medium.jpg
+  credit: (c) Jerry Kirkhart, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/3134201

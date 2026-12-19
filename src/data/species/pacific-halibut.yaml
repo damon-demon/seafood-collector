@@ -1,0 +1,83 @@
+name_zh: 太平洋大比目鱼
+name_en: Pacific Halibut
+scientific: Hippoglossus stenolepis
+aliases: [ 大比目鱼, 庸鲽, Halibut, Barn Door（大鱼俗称） ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 肉白、紧实、片厚、几乎无刺，味道清甜，是北太平洋最受欢迎的食用鱼之一；一条就能出很多肉。
+activities: [ boat ]
+summary: 体型巨大的右眼比目鱼，加州主要在北加 Point Arena 以北的沙泥底船钓；配额管理、每人每日 1 条、有开放季，是北加船钓的"头奖"。
+identification: |
+  右眼型（两只眼睛都在身体右侧），体型菱形偏长、较厚。有眼侧深褐、橄榄褐到灰黑，带浅色斑驳；无眼侧白色。
+  嘴中等大（上颌约到下眼中部下方），侧线在胸鳍上方有一段高拱；尾鳍后缘内凹呈新月形。最大可达约 9 英尺（2.7 m）、500 磅，加州钓到的多为十几到几十磅。
+lookalikes:
+  - name: 加州比目鱼（California Halibut）
+    species: california-halibut
+    note: 左眼型和右眼型都有，嘴更大（上颌延伸到眼睛后面）、牙尖大，尾鳍后缘较平或微凹；多在中加以南浅湾沙底。全年开放、22 英寸最小尺寸、每日 2–5 条，规定完全不同。
+  - name: 箭齿鲽（Arrowtooth Flounder）
+    scientific: Atheresthes stomias
+    note: 北加深水常一起上来，嘴很大、有箭头形尖牙，侧线几乎是直的（没有高拱），身体薄、肉软；属 groundfish，同种每日 10 条（计入 20 条总限额），不占大比目鱼的 1 条。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/415106509/medium.jpeg
+      credit: (c) Matt Muir, some rights reserved (CC BY), uploaded by Matt Muir
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/415106509
+habitat: 大陆架上的沙、泥和砾石底，常在礁石边缘附近；北太平洋从白令海到加州，加州多在北加约 30–100 m 的水域，Point Arena 以南很少见。
+distribution:
+  ca: [ norcal ]
+how_to:
+  methods: 船钓为主：在沙泥底漂流或下锚，用重铅头钩配大号软饵（swimbait）、铁板，或底钓钩组挂整条鲱鱼、鱿鱼；也可用鱼枪潜水捕捉。北加 Eureka、Trinidad、Crescent City、Shelter Cove、Fort Bragg 一带是主要渔场。
+  gear: 重型船竿、50–80 磅 PE 线配粗前导，12–32 oz 铅头钩或铅坠（Point Arguello 以北单个铅坠不超过 4 磅），大号 circle hook；准备 harpoon（鱼叉）或大号 gaff、大冷藏箱。
+  best_time: 2026 季 Point Arena 以北 4/1–11/15、以南 4/1–12/31；北加 5–9 月天气稳定、能出海的日子最好。
+  tips: 大鱼到船边先用 harpoon 或 gaff 固定，必要时在水里先放血、等它没力气再拉上船——活的大比目鱼在甲板上乱甩会伤人。每人每日只能 1 条，持有量也只有 1 条，钓到就收手转钓别的。
+eating:
+  taste: 白肉、紧实、片厚、清甜，几乎无刺，加热后也不容易散。
+  prep: 放血冰鲜；去头去内脏，沿中线切成四大片鱼排再分块；鱼皮厚，煎前去皮或带皮煎都行。
+  recipes: [ 清蒸大比目鱼（葱姜豉油）, 香煎鱼排, 炸鱼薯条, 红烧鱼块, 鱼片粥 ]
+safety:
+  level: low
+  notes:
+    - 生食有寄生虫风险，做刺身要极新鲜，稳妥起见先深度冷冻。
+    - 大鱼力气很大，起鱼时小心被鱼尾、harpoon 和 gaff 伤到。
+regulations:
+  ca:
+    status: open
+    status_note: 2026 季：Point Arena 以北 4/1–11/15（已于 11/15 结束），Point Arena 以南 4/1–12/31（该分区配额只有 500 磅，用完即关）。截至 2026-12-14，CDFW Pacific halibut 页面和 Federal Register 都没有 2026 年加州休闲渔业提前关闭的公告（CDFW 追踪的 2026 年加州渔获约 1 万磅，至 9 月）。注意：CDFW 2026 手册 §28.20 条文只写"4/1–11/15 或配额用完为止"，Cornell LII 的 §28.20 更是旧版（5/1 开季），但 CDFW 页面和 IPHC/NMFS 2026 年规则都写明 Point Arena 以南开到 12/31，州规定按联邦自动一致。未能核实：2027 年季节和配额——IPHC 一般在 1 月下旬年会定配额，NMFS 随后发布 Area 2A 规则，届时以 CDFW Pacific halibut 页面为准；出海前可打 NMFS 大比目鱼热线 (800) 662-9825 或 CDFW 热线 (831) 649-2801 确认。
+    license: 需要加州钓鱼执照（16 岁及以上）。
+    min_size: 无最小尺寸
+    bag_limit: 每人每日 1 条；船上和上岸后的持有量都不得超过 1 条（1 个日限额）。
+    seasons:
+      - zones: [ northern, mendocino ]
+        area: Point Arena 以北（Northern California Coast 分区：俄勒冈州界至 Point Arena，北纬 38°57.5′）
+        open:
+          - { from: "04-01", to: "11-15" }
+        note: 2026 季 4/1–11/15，每周 7 天；该分区 2026 年配额 39,540 磅，预计用完会提前关闭（NMFS 也可能把剩余配额转给南区）。2027 年日期待 IPHC/NMFS 公布。
+      - zones: [ san-francisco, central, southern ]
+        area: Point Arena 以南（South of Point Arena 分区）
+        open:
+          - { from: "04-01", to: "12-31" }
+        note: 2026 季 4/1–12/31，每周 7 天；该分区 2026 年配额只有 500 磅，剩余配额不够再开一天就会关闭。2027 年日期待 IPHC/NMFS 公布。
+    methods: 钓竿钓时每人只能用 1 根线、最多 2 个钩；可以用 harpoon（鱼叉）、gaff 或抄网协助捞起已合法钓上的鱼（harpoon 另见 §28.95）；允许鱼枪潜水捕捉（§28.90）。
+    other:
+      - 配额管理：加州休闲配额按 Area 2A Catch Sharing Plan 分配（非部落部分的 4%），2026 年加州合计 40,040 磅；CDFW 逐月追踪，预计用完前会发新闻稿宣布关闭。
+      - 不得以无法判断尺寸或清点数量的方式切割、毁损鱼体（IPHC 规定）；按州规定在船上切的鱼片要保留一块 1 英寸见方的鱼皮。
+      - 大比目鱼不属于 groundfish，不受石斑 1–3 月船钓关闭影响，但它有自己的季节；船上同时有石斑等 groundfish 时仍要遵守 groundfish 规定（descending device、1 线 2 钩）。
+      - 海洋保护区（MPA）内按各 MPA 规定。
+    sources:
+      - title: CDFW Pacific Halibut（2026 年季节、限额、渔获追踪）
+        url: https://wildlife.ca.gov/Conservation/Marine/Pacific-Halibut
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.20、27.65(b)(13)、28.90）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: IPHC 2026 年度管理措施（Federal Register 91 FR 14464，2026-03-25；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-03-25/html/2026-05803.htm
+      - title: NMFS 2026 Area 2A Catch Sharing Plan 与休闲渔业管理措施（Federal Register 91 FR 23369，2026-05-01；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-05-01/html/2026-08533.htm
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/11335315/medium.jpeg
+  credit: (c) Jackson W.F. Chu, some rights reserved (CC BY-NC-SA), uploaded by Jackson W.F. Chu
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/11335315

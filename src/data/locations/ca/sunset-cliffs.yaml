@@ -1,0 +1,47 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Sunset Cliffs 日落崖潮池（Point Loma / Ocean Beach）
+name_en: Sunset Cliffs Natural Park tidepools, San Diego
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 32.7177, lng: -117.2551 }
+summary: 圣地亚哥 Point Loma 西侧的砂岩崖海岸，负潮时崖下露出潮池礁台，能采青口、帽贝，石缝里找章鱼；崖边礁石钓加州鲈、羊头鱼。不在保护区内——往南的 Cabrillo 国家纪念地潮池才是 SMR。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 5/1–10/31 CDPH 隔离期不能吃。
+  - id: owl-limpet
+    activities: [ tidepool ]
+  - id: octopus
+    activities: [ tidepool ]
+    note: 只能徒手或钓钩。
+  - id: kelp-bass
+    activities: [ shore ]
+    note: 崖下礁石边，浪小时。
+  - id: california-sheephead
+    activities: [ shore ]
+best_time: 冬季下午到傍晚的大潮负潮（-0.5 ft 以下）；夏季清晨负潮。
+access: 市立 Sunset Cliffs Natural Park，沿 Sunset Cliffs Blvd 有 Ladera St、Luscomb Point（Hill St 尽头）、Osprey St 等下崖点，路边或小停车场停车，没有厕所。北端 Ocean Beach 的 Point Loma Ave 尽头也有台阶下到潮池。采集和钓鱼需要执照（Point Arguello 以南年度执照另需 Ocean Enhancement Validation）。
+mpa:
+  status: nearby
+  note: Sunset Cliffs 一带不在海洋保护区内，按一般法规。南边约 3 英里、Point Loma 半岛南端的 Cabrillo SMR（北纬 32°39.7′–32°40.6′，含国家纪念地潮池）禁止采集任何东西。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+hazards:
+  - 砂岩崖松散易塌，只走正式的下崖步道和台阶，不要在崖边或崖下停留；每年都有坠崖事故。
+  - 涨潮会封住崖下通道，注意退潮时间。
+tips:
+  - 龙虾也在潮间带可采名单内：龙虾季（2026–27 季 10/2–3/17）夜间负潮偶尔能在礁石缝徒手摸到，须带龙虾报告卡，最小 3¼ 英寸背甲长。
+  - Ocean Beach Pier 目前临时关闭（CDFW 名单），不要去码头钓。
+  - 不要翻动石头后不复原，石头下面的生物会死。
+sources:
+  - title: City of San Diego - Sunset Cliffs Natural Park
+    url: https://www.sandiego.gov/park-and-recreation/parks/regional/shoreline/sunset
+  - title: CDFW Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+  - title: CDFW 加州龙虾（报告卡、季节）
+    url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Lobster
+verified: 2026-12-14
+tide_station: { id: TWC0405, name: Point Loma, distance_km: 6 }

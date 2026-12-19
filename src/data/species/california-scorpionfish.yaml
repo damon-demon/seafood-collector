@@ -1,0 +1,77 @@
+name_zh: 加州红鲉
+name_en: California Scorpionfish
+scientific: Scorpaena guttata
+aliases: [ Sculpin（南加俗称）, 加州鲉, 红鲉 ]
+category: fish
+fish_group: groundfish
+edibility: 5
+edibility_note: 肉白、紧实、鲜甜，口感有点像龙虾和鮟鱇，被很多南加钓友认为是最好吃的礁石鱼；但鳍棘有毒，处理要小心。
+activities: [ shore, boat, dive ]
+summary: 南加钓友口中的 "sculpin"，其实是鲉科的毒刺鱼：红褐色带黑斑、头上满是棘和皮瓣，码头、防波堤、礁石船钓都常见，全年开放、每日 5 条，肉质一流。
+identification: |
+  体型粗短厚实，头大，头上布满尖棘和小皮瓣；胸鳍宽大呈扇形。体色红、橙红到褐色，全身和各鳍上散布深褐到黑色的斑点和斑块，有鳞。
+  背鳍、臀鳍、腹鳍的硬棘都带毒腺。最大约 43 cm，常见 20–30 cm。
+lookalikes:
+  - name: 大杜父鱼（Cabezon）
+    species: cabezon
+    note: cabezon 也叫 sculpin（属杜父鱼科），但身体无鳞、皮光滑，眼上有肉质须，体色多为绿褐到红褐斑驳，个头大得多；没有毒腺。cabezon 计入 RCG 10 条、受 groundfish 季节限制，加州红鲉不计入、全年开放。
+  - name: 太平洋鹿角杜父鱼（Pacific Staghorn Sculpin）
+    scientific: Leptocottus armatus
+    note: 真正的杜父鱼，常在海湾、港口泥沙底钓到；灰绿色、无鳞，鳃盖前有一根像鹿角的分叉棘，背鳍有黑斑，没有毒腺；不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/613591045/medium.jpg
+      credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/613591045
+  - name: 其他礁石石斑（Gopher Rockfish 等）
+    species: gopher-rockfish
+    note: 石斑头上棘没有这么多、没有皮瓣，体色斑块而非黑斑点；石斑计入 RCG、受季节和水深限制（南区近岸石斑 10–12 月不能留），加州红鲉不受影响，分错会违法。
+habitat: 岩礁、人工礁、沉船、码头桩和防波堤附近的礁石与沙底交界处，白天多趴在礁缝或底上不动；潮下浅水到约 180 m，多在 10–60 m；夏季繁殖期会大量聚集。Santa Cruz 以南到加利福尼亚湾都有，Point Conception 以南才常见。
+distribution:
+  ca: [ central, socal ]
+how_to:
+  methods: 南加半日/四分之三日船在礁石和人工礁上贴底钓；码头和防波堤岸钓把饵放到桩脚和石堆边；潜水用鱼枪。
+  gear: 中型竿、15–25 磅线，1/0–2/0 钩配双钩钩组（dropper loop）或 1–2 oz 铅头钩；饵用鱿鱼条、鲭鱼块或小鱼。备一把鱼嘴钳（lip gripper）和剪刀。
+  best_time: 全年可钓（不受 groundfish 季节和水深限制）；夏季聚群时最容易钓多；南区近岸石斑 10–12 月关闭期间仍可留加州红鲉。
+  tips: 拉上来后用鱼嘴钳夹下颌或用湿毛巾垫着按住，绝不要用手直接抓身体；先用剪刀把背鳍、臀鳍、腹鳍硬棘全部剪掉再摘钩、放冰箱。死鱼的刺照样有毒。
+eating:
+  taste: 白肉、紧实、鲜甜，蒸后口感接近龙虾，做汤汤色奶白、很鲜。
+  prep: 戴厚手套，先剪掉所有硬棘；整条刮鳞去内脏清蒸或煲汤，也可去头取鱼片（在船上切片必须带整块鱼皮）。
+  recipes: [ 清蒸红鲉（葱姜豉油）, 红鲉豆腐汤, 红烧鱼, 椒盐炸鱼块 ]
+safety:
+  level: caution
+  notes:
+    - 背鳍、臀鳍、腹鳍硬棘有毒，扎到会剧痛、红肿，可持续数小时；处理时戴厚手套，先剪掉硬棘。被扎后把伤处泡在自己能耐受、不烫伤的热水里（约 45 °C）30–90 分钟止痛，清除断刺、清洗伤口。
+    - 疼痛扩散、伤口严重肿胀感染、刺断在伤口里，或出现胸闷、呼吸困难、晕厥等过敏反应，立即就医（急救拨 911）。
+    - OEHHA 南加 Ventura Harbor 至 San Mateo Point 沿岸（2009，汞和 PCB）：加州红鲉不论男女老少每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼片）。
+regulations:
+  ca:
+    status: open
+    status_note: 2026 年全州全年、全水深开放（14 CCR §28.54，CDFW 2026 手册 2026-07-17 更新；截至 2026-12-14 无临时变更）。加州红鲉不属于 RCG，也不受石斑类船钓季节和南区 50 英寻水深限制（§27.20(b)(1)(B)）；很多旧资料写的南区季节、水深和最小尺寸已不适用。只在南加 8 个 Groundfish Exclusion Areas 内全年禁止。2027 年：联邦 2027–28 规则（2026-11-30 公布，2027-01-01 起适用于离岸 3 海里外的联邦水域）同样全年开放、每日 5 条、不计入石斑 10 条；州规定如有调整以 CDFW 为准。
+    license: 需要加州钓鱼执照（16 岁及以上）；在公共码头（public pier）钓鱼免执照，但限额照常适用。Point Arguello 以南钓鱼，持年度执照的还需 Ocean Enhancement Validation（1 日、2 日执照不需要）。
+    min_size: 无最小尺寸
+    bag_limit: 每人每日 5 条（单独计算，不计入石斑/cabezon/greenling 的 RCG 10 条）
+    methods: 钓鱼时每人限一根线、最多两个钩（双钩/三本钩算一个钩）——身边或船上有加州红鲉时就适用；可用鱼枪。从船上捕捞必须随身带可立即使用的 descending device（加州红鲉属联邦 groundfish）。
+    other:
+      - 岸钓、船钓、潜水规定相同，全年都能留；但同一条船上的石斑类仍按 groundfish 季节和水深规定。
+      - 鱼片：可在船上切片，无最小长度，但必须带整块鱼皮。
+      - 南加 8 个 Groundfish Exclusion Areas（cowcod 保护区）内全年不得捕捞或持有；海洋保护区（MPA）内按各 MPA 规定。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.54、27.20(b)、27.50、27.65(b)(9)、28.65(d)、1.91）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.54 California Scorpionfish（Cornell LII 条文）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.54
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: 联邦 2027–28 Pacific Coast Groundfish 规则（Federal Register 2026-24262，50 CFR 660.360(c)(3)(vii)；GovInfo 全文）
+        url: https://www.govinfo.gov/content/pkg/FR-2026-11-30/html/2026-24262.htm
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/666984449/medium.jpg
+  credit: (c) Kai, some rights reserved (CC BY-NC), uploaded by Kai
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/666984449

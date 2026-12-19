@@ -1,0 +1,76 @@
+name_zh: 条纹鲈
+name_en: Striped Bass
+scientific: Morone saxatilis
+aliases: [ Striper, 条纹鲈鱼, 斑纹鲈 ]
+category: fish
+fish_group: anadromous
+edibility: 4
+edibility_note: 肉白、蒜瓣肉、少刺，清蒸红烧都很好；但旧金山湾的条纹鲈汞和 PCBs 偏高，孕妇儿童不要吃。
+activities: [ shore, boat ]
+summary: 湾区最有代表性的游钓鱼，旧金山湾、Delta 和湾区外海沙滩都能钓到，力气大、会打拉，个头可达几十磅。
+identification: |
+  体形修长，银白色，体侧有 7–8 条清晰的黑色纵向（横躺）条纹，从鳃盖后一直延伸到尾柄。
+  两个背鳍分开（前硬棘、后软条），尾鳍微凹。常见 45–75 cm，大的可超过 1 m、30 磅以上。
+lookalikes:
+  - name: 白海鲈（White Seabass）幼鱼
+    species: white-seabass
+    note: 幼鱼体侧是竖条纹（不是纵条纹），而且最小尺寸是 28 英寸，规定完全不同。
+  - name: 杂交条纹鲈（Striped Bass × White Bass）
+    scientific: Morone chrysops × saxatilis
+    note: 多见于内陆水库，条纹常断断续续；加州法规把杂交种按条纹鲈管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/387811309/medium.jpg
+      credit: (c) Joshua Rains, some rights reserved (CC BY-NC), uploaded by Joshua Rains
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/387811309
+habitat: 洄游性鱼类，在 Sacramento/San Joaquin 河产卵，平时活动于旧金山湾、San Pablo 湾、Suisun 湾和 Delta，夏秋也沿湾区外海沙滩（Ocean Beach、Pacifica 一带）和礁石区觅食。
+distribution:
+  ca: [ bayarea, central ]
+how_to:
+  methods: 岸钓用金属勺、软胶鱼（swimbait）、水面系（popper）沿沙滩或礁石抛投；湾内可用沙丁鱼/鳀鱼、活鱼、蛤肉等底钓；船钓可拖钓或漂流活饵（鳀鱼、shiner perch）。
+  gear: 沙滩：10–12 英尺竿、20–30 磅线、1–3 盎司金属勺或 swimbait；湾内船钓：7 英尺中重竿、20–40 磅线。
+  best_time: CDFW 中加沙滩指南列 4–9 月为旺季；湾内春季（产卵洄游）和秋季较好；清晨、黄昏，涨退潮流动最强时。
+  tips: 看到海鸟扎堆、鳀鱼群被追到岸边时立刻往那里打；旧金山湾内一根线最多 3 个钩，串钩、多钩钓组不能用。
+eating:
+  taste: 肉白、紧实、蒜瓣状，味道清甜。
+  prep: 钓上后放血冰镇；剥皮、去掉皮下红肉和脂肪，可以降低 PCBs（对汞无效）。
+  recipes: [ 清蒸条纹鲈, 红烧条纹鲈, 酸菜鱼片 ]
+safety:
+  level: caution
+  notes:
+    - OEHHA（旧金山湾 2023、洄游鱼类建议 2022）：18–49 岁女性及 1–17 岁儿童不要吃条纹鲈（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼片，当周不再吃别的鱼）。
+    - 主要污染物是汞和 PCBs；去皮去脂能降低 PCBs，但去不掉汞。
+    - 背鳍和鳃盖有硬棘，抓鱼时小心扎手。
+regulations:
+  ca:
+    status: open
+    status_note: 海洋（含旧金山湾）全年开放。Point Conception 以南没有最小尺寸。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: Point Conception 以北 18 英寸（约 46 cm）全长；Point Conception 以南无尺寸限制。
+    bag_limit: 每日 2 条（持有上限同为 2 条）；多日船钓（multi-day trip）也不能多带。
+    methods: 只能钩钓（angling，鱼必须主动咬饵，禁止钩挂 snagging）、潜水鱼枪或弓箭钓具；禁止使用超过 4 磅（约 1.8 kg）的铅坠和动力绞盘。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 west Carquinez Bridge，含 San Pablo 湾）按海洋法规管理：2 条、18 英寸；一根线最多 3 个钩。
+      - 旧金山湾内船钓只能在日出前 1 小时到日落后 1 小时之间；岸钓和码头不受此限。
+      - west Carquinez Bridge 以上（Suisun 湾、Delta、河流）属内陆水域，按 14 CCR §5.75：每日 2 条、18 英寸全长，全年开放但以内陆特别规定的封闭为准；内陆用两根竿需 Second Rod Validation。
+      - 有尺寸限制的鱼不得在船上切片或以鱼片带上岸（§27.65(c)），要整条带回；船钓须备开口至少 18 英寸的抄网，不足尺寸的鱼不能用 gaff。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §27.85 Striped Bass（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-27.85
+      - title: 14 CCR §5.75 Striped Bass（内陆水域，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-5.75
+      - title: CDFW 旧金山湾区法规（San Francisco Bay District）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/SF-Bay
+      - title: CDFW 钓鱼执照与 Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/175377771/medium.jpg
+  credit: (c) Alex Shure, some rights reserved (CC BY-NC), uploaded by Alex Shure
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/175377771

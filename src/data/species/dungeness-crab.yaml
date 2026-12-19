@@ -1,0 +1,97 @@
+name_zh: 珍宝蟹
+name_en: Dungeness Crab
+scientific: Metacarcinus magister
+aliases: [ Dungeness, Dungie, 邓金斯蟹, 大肉蟹 ]
+category: crab
+edibility: 5
+edibility_note: 个大肉满、鲜甜细嫩，是加州冬季最有代表性的海鲜；蟹黄（crab butter）在软骨藻酸季节最好不吃。
+activities: [ shore, boat, dive ]
+summary: 北加和湾区冬季的头号螃蟹，11 月初开季，码头放 hoop net、出船放蟹笼都能抓，一只就够一家人吃。
+identification: |
+  背甲宽扁、呈横椭圆形，成年公蟹背甲宽可到 9–10 英寸（约 23–25 cm）。背甲紫褐到灰褐色，腹面奶白到浅黄。
+  钳子尖端是白色的（石蟹钳尖是黑色），背甲前侧缘有一排小锯齿，最后一个最大，叫侧刺（lateral spine），量尺寸时不算在内。
+  公蟹腹部的"脐"窄长、母蟹宽圆。法规（14 CCR 29.85）里的学名仍写作 Cancer magister，属于"Cancer 属螃蟹"。
+lookalikes:
+  - name: 石蟹（红石蟹、黄石蟹等 Cancer 属螃蟹）
+    species: rock-crab
+    note: 钳尖黑色、壳更厚更硬、钳子更粗壮。全年开放、每日 35 只、最小 4 英寸，跟珍宝蟹规则完全不同，别混在一起算。
+habitat: 近岸沙底和泥沙底，从海湾、港口浅水到外海约 300 英尺（约 90 m）以上都有，常在海草床、河口和沙底礁石边缘活动。旧金山湾是珍宝蟹的育幼场，湾内全年禁捕。
+distribution:
+  ca: [ norcal, bayarea, central ]
+how_to:
+  methods: |
+    码头/防波堤：放 hoop net（圆形蟹网），或用钓竿抛 crab snare（蟹套索，法规叫 crab loop trap）。
+    船上：放蟹笼（crab trap，需要 Crab Trap Validation）或 hoop net。潜水：只能徒手抓（Yankee Point 以北也可以用水肺，因为它属于 Cancer 属螃蟹）。
+    注意：用钓钩钓上来的螃蟹必须马上放回。
+  gear: Hoop net 或蟹笼、饵笼（鱼头鱼骨、鸡腿、鱿鱼都行）、标好 GO ID 的浮标、绳子、量蟹尺（5¾ 英寸）、手套、冷藏箱（盖湿毛巾保活，不要泡淡水）。
+  best_time: 11 月开季后头几周最好抓；冬春（11 月–次年 4 月）蟹肉最满。平潮（slack tide）前后放网效果最好，大流水时蟹网容易被冲走。春夏蜕壳后会出现很多"软壳蟹"，肉少水多，建议放回。
+  tips: Hoop net 法规要求至少每 2 小时拉起检查一次，实际 15–30 分钟拉一次效果最好、蟹也来不及吃完饵跑掉。拉网要快、一口气拉上来。休闲法规没有限制公母（29.85 无性别规定），很多老手习惯放回母蟹。
+eating:
+  taste: 肉质饱满、甜嫩、纤维细，身体和蟹腿都有大块肉。
+  prep: 活蟹刷洗干净后蒸或煮（按大小约 15–20 分钟）。CDPH 建议烹调前去掉内脏（蟹黄）并冲洗体腔，以减少软骨藻酸风险；去掉鳃（"蟹眉毛"）。煮蟹的水不要拿来做汤。
+  recipes: [ 姜葱炒珍宝蟹, 清蒸珍宝蟹, 避风塘炒蟹, 蒜蓉粉丝蒸蟹, 旧金山 cioppino 海鲜汤 ]
+safety:
+  level: caution
+  notes:
+    - 软骨藻酸（domoic acid）会在螃蟹内脏（蟹黄）里积累，加热和冷冻都不能破坏。CDPH 建议去掉内脏、冲洗体腔后再烹调；CDPH 发布警告的海域不要吃。
+    - 2026-27 季开季时，州卫生部门认定 Humboldt 到北 Mendocino 部分海域的螃蟹软骨藻酸超标，该区禁捕（见法规）。出发前查 CDFW Health Advisories 或拨 CDFW 软骨藻酸关闭信息热线 (831) 649-2883、CDPH 贝类毒素热线 (800) 553-4133。
+    - 蟹钳夹人很痛，从背甲后方抓。
+regulations:
+  ca:
+    status: restricted
+    status_note: |
+      2026-27 季已于 2026-11-07 开季，但目前有两项限制（截至 2026-12-14）：
+      ① 鲸鱼缠绕风险：俄勒冈州界至 Point Conception（Fishing Zones 1–5）禁止使用休闲蟹笼，至少到 2027-01-01；hoop net、蟹套索（crab loop trap）和徒手不受影响。CDFW 预计 12 月 18 日前后再做风险评估，决定是否解除。
+      ② 软骨藻酸：Reading Rock 州立海洋保护区南界（41°17.6′N）至 Cape Mendocino（40°10′N，Humboldt 县）仍延迟开季，禁止捕捞和持有珍宝蟹，直到 OEHHA 与 CDPH 认定风险解除；Cape Mendocino 至 Ten Mile SMR 一段已于 2026-12-14 开放。
+    license: 16 岁以上需要加州钓鱼执照（公共码头免执照）。用蟹笼（crab trap）的人——包括 16 岁以下、免费钓鱼日、在岸上或码头放笼——都必须持有 Recreational Crab Trap Validation（2026 年 $2.98，自购买起 365 天有效）；只用 hoop net、蟹套索或徒手不需要。CPFV 乘客不需要个人 validation，由船方持 CPFV Crab Trap Validation。
+    min_size: 5¾ 英寸（约 14.6 cm）背甲宽：在侧刺（lateral spines）正前方，从壳边到壳边量最短距离，侧刺不算。
+    bag_limit: 每日 10 只（持有上限同为 10 只）。
+    seasons:
+      - zones: [ northern, mendocino ]
+        area: Del Norte、Humboldt、Mendocino 三县海域（法规以 Mendocino/Sonoma 县界划分，县界在 Point Arena 以南的 Gualala River，所以 Point Arena 至 Gualala 这一段也按 7 月 30 日结束）
+        open:
+          - { from: "11-07", to: "07-30" }
+        note: 2026-27 季为 2026-11-07 至 2027-07-30。规则：11 月第一个周六开季，至 7 月 30 日结束。本季 41°17.6′N 至 39°33.3′N 之间因软骨藻酸延迟开季、目前禁捕；整段蟹笼至少禁用到 2027-01-01。
+      - zones: [ san-francisco, central, southern ]
+        area: Sonoma 县及以南所有县
+        open:
+          - { from: "11-07", to: "06-30" }
+        note: 2026-27 季为 2026-11-07 至 2027-06-30。规则：11 月第一个周六开季，至 6 月 30 日结束。旧金山湾内全年禁捕（见下一条）。Point Conception 以北蟹笼至少禁用到 2027-01-01。
+      - zones: [ san-francisco ]
+        waters: [ sf-bay ]
+        area: 旧金山湾及 San Pablo 湾（Golden Gate Bridge 至 Carquinez Bridge 之间，含所有潮汐支湾、沼泽和河口）
+        open: []
+        note: 全年禁止捕捞，也禁止持有在湾内抓的珍宝蟹（14 CCR 29.85(b)(1)）。湾内可以抓石蟹等其他 Cancer 属螃蟹。
+    methods: |
+      可用：徒手；hoop net（只能用 Type A 或 Type B，至少每 2 小时拉起检查；Point Arguello 以北数量不限，公共码头每人最多 2 个）；蟹笼（只限 Point Arguello 以北，每人最多操作 10 个，须有至少 2 个内径不小于 4¼ 英寸的圆形逃生口和一个未处理棉线做的 destruct device，至少每 9 天收一次，开季前 7 天内不得下笼）；crab loop trap（蟹套索，最多 6 个套环）。
+      潜水（自由潜或水肺）只能徒手，下水时不能带任何带钩工具。钓钩（hook and line）钓上的螃蟹必须马上放回。
+    other:
+      - 可以把螃蟹拉出水面量尺寸，但必须立即量，小于尺寸的立即放回水里，不能放进任何容器或留在身上。
+      - 蟹笼浮标：只能有一个主浮标（直径不小于 5 英寸、长不小于 11 英寸，标操作者 GO ID）加一个红色 marker buoy（3×5 英寸，系在主浮标 3 英尺内）。Point Arguello 以北的 hoop net 主浮标不得超过 6 英寸直径×14 英寸长，可另加一个标有"H"字母的橙色 marker buoy；从岸上或与岸相连的码头放的 hoop net 不需要浮标。
+      - 不得动、移动、损坏别人的蟹笼或 hoop net，也不能从别人的蟹笼里取蟹（除非有对方书面/电子许可）；2026-01-01 起禁止使用其他州或联邦渔业要求的专用标记绳/彩色绳。
+      - 鲸鱼保护（RAMP，14 CCR 29.80(c)(7)）：CDFW 从开季前至少 5 天起每月、以及每年 3/1–6/15 期间评估座头鲸、蓝鲸和棱皮龟的缠绕风险，可发布 advisory、延迟开季（继续禁用蟹笼）、关闭或设水深限制，至少提前 5 天在 Whale Safe Fisheries 页面公布。出发前必查。
+      - 用于休闲捕珍宝蟹的船不得用于商业捕珍宝蟹。
+      - 不能在州立海洋保护区（SMR）内捕捞；SMCA 等其他保护区按各自规定。
+    sources:
+      - title: CDFW 珍宝蟹与石蟹（Crabs）
+        url: https://wildlife.ca.gov/Conservation/Marine/Invertebrates/Crabs
+      - title: CDFW Whale Safe Fisheries（2026-27 季声明与评估）
+        url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+      - title: CDFW 新闻 2026-10-30：休闲珍宝蟹 11/7 开季（附蟹笼限制）
+        url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishing-begins-in-most-areas-nov-7-with-trap-restrictions-commercial-season-delayed
+      - title: CDFW 新闻 2026-11-05：Humboldt 部分海域因软骨藻酸再延迟开季
+        url: https://wildlife.ca.gov/News/Archive/additional-recreational-dungeness-crab-area-delay-in-portions-of-humboldt-county-due-to-public-health-hazard
+      - title: CDFW 健康警告与渔业关闭
+        url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.05、§29.80、§29.85）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§29.80、§29.85 及珍宝蟹季节日期表）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 钓鱼执照与费用（Crab Trap Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/446850127/medium.jpg
+  credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/446850127

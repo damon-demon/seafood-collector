@@ -1,0 +1,84 @@
+name_zh: 太平洋梭鱼
+name_en: Pacific Barracuda
+scientific: Sphyraena argentea
+aliases: [ 梭鱼, 加州魣, California Barracuda, Barracuda, Barry, Pencil（不足尺寸的小梭鱼）, Log（大梭鱼） ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 新鲜时肉白细嫩、味道清淡，烤、熏都不错；但肉软、水分多，不及时冰鲜容易变糊。洛杉矶/橙县部分海岸钓的梭鱼有汞和 PCB 食用建议（见安全）。
+activities: [ boat, shore, dive ]
+summary: 南加春夏的"开季鱼"，成群追逐饵鱼，半日船和 3/4 日船常钓到，码头也能钓到小梭鱼；有 28 英寸全长的最小尺寸，不足尺寸的很多，要会量。
+identification: |
+  身体细长呈圆筒形，背部蓝灰到褐灰色，体侧和腹部银白，没有横斑；头尖长、下颌突出，满口尖牙。
+  两个背鳍分得很开，尾鳍深叉形，成鱼尾鳍常带黄色调。常见 2–3 英尺，最大约 4 英尺（约 1.2 m）。
+lookalikes:
+  - name: 墨西哥梭鱼（Mexican Barracuda）
+    scientific: Sphyraena ensis
+    note: 暖水年份偶见于南加；体侧有一排深色横斑或斑块，太平洋梭鱼体侧是素银色。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/113750563/medium.jpg
+      credit: (c) Fernando Olea, some rights reserved (CC BY-NC), uploaded by Fernando Olea
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/113750563
+  - name: 加州颌针鱼（California Needlefish）
+    scientific: Strongylura exilis
+    note: 上下颌都延长成细长的"喙"，身体更细、背鳍只有一个且很靠后；常在港湾水面游动。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/526680423/medium.jpg
+      credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/526680423
+  - name: 太平洋带鱼（Pacific Cutlassfish）
+    species: pacific-cutlassfish
+    note: 身体侧扁像带子、没有尾鳍，背鳍从头一直连到尾；在加州非常罕见。
+habitat: 近岸到外海的表层至中层洄游鱼，成群活动在海藻林外缘、礁区和沙底上方、港湾口一带，追逐 anchovy、sardine 等饵鱼；喜欢暖水，水温低的年份数量明显变少。
+distribution:
+  ca: [ socal, central ]
+how_to:
+  methods: |
+    船钓为主：船家撒活 anchovy 打窝后飘钓（fly-line）活饵；或者抛投后快速收回细长铁板（candy bar 型，蓝白、铬色等），这是钓梭鱼的经典方法。
+    码头、防波堤上用小铁板、亮片或活饵也能钓到，但多数是不足尺寸的小梭鱼（pencil）。自由潜可以用鱼枪打。
+  gear: 7–8 英尺中型竿配 15–25 磅线；梭鱼牙利，常用长柄钩或较粗的氟碳前导。Pigeon Point 以南岸钓及离岸 1,000 码以内禁止钢丝/金属前导线。
+  best_time: |
+    南加大约 4–9 月，春季到初夏（约 4–6 月）鱼群最集中，常是一年里半日船最早一波好钓的鱼；暖水年份季节更长，鱼群会越过 Point Conception 北上，中加偶有钓获。
+    出发港口：San Diego（Point Loma 各码头、Mission Bay）、Oceanside、Dana Point、Newport Beach、Long Beach/San Pedro、Redondo Beach、Marina del Rey、Oxnard/Ventura、Santa Barbara。
+    航次：半日船（Point Loma/La Jolla 海藻林外缘、Huntington Flats、Santa Monica Bay 等近岸钓区）和 3/4 日船（Catalina、Channel Islands、Coronado Islands）最常见，也常是黄尾、白海鲈船次的附带渔获。
+  tips: 梭鱼常在中层快速游动，铁板要抛远、收线要快；中鱼后用抄网接鱼，量一下够不够 28 英寸再决定留不留，不够的马上放回。
+eating:
+  taste: 肉白、细嫩、水分多，味道清淡。
+  prep: 钓上马上切鳃放血、泡冰水（冰+海水），当天或隔天吃最好；肉软，切片时带皮更好处理（船上切片也必须留一块银色鱼皮）。
+  recipes: [ 盐烤梭鱼, 烟熏梭鱼, 香煎梭鱼排, 梭鱼鱼丸 ]
+safety:
+  level: caution
+  notes:
+    - OEHHA：在 Ventura Harbor 至 Santa Monica Pier、Santa Monica Pier 以南至 Seal Beach Pier、Seal Beach Pier 以南至 San Mateo Point 这三段海岸钓的梭鱼（汞、PCB），18–49 岁女性和 1–17 岁儿童不要吃（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼肉）。其他海岸 OEHHA 没有针对梭鱼的单独建议。
+    - 牙齿非常锋利，摘钩用长钳，不要把手伸进鱼嘴。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，有最小尺寸（14 CCR §28.25）；没有专门限额，按一般限额计算。截至 2026-12-14，CDFW 临时变更（In-Season）页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。出船时船家一般可代售一日执照；进入墨西哥水域须另遵守墨西哥法规。
+    min_size: 28 英寸（约 71 cm）全长，或 17 英寸（约 43 cm）交替长度（alternate length：第一背鳍最前端硬棘基部到尾鳍最长端的直线距离）。
+    bag_limit: 每日 10 条，计入普通鱼类每日 20 条总量（§27.60(a)）。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。Pigeon Point 以南岸钓（含沙滩、码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。公共码头上每人最多 2 根竿。
+    other:
+      - 船上切片：每片至少 17 英寸（约 43 cm）长，并须保留一块 1 英寸见方的银色鱼皮（§27.65(b)(2)）。
+      - 船钓必须随船备有开口直径不小于 18 英寸（约 46 cm）的抄网；不得用鱼钩（gaff）钩取小于最小尺寸的鱼；不足尺寸的鱼须立即放回原水域（§28.65(e)、§1.62）。
+      - 梭鱼属于 pelagic finfish：少数 SMCA 允许捕捞——如 South La Jolla 只限钩钓，Blue Cavern Offshore 和 Farnsworth Offshore（Catalina）可钩钓或鱼枪，Naples、Point Dume、Abalone Cove、Swami's 等只限鱼枪；其余 MPA 内禁止，下水前查清边界。
+      - 在报备过的多日船行程（Declaration for Multi-Day Fishing Trip）上，最多可持有 3 天的每日限额，但每个日历日仍不能超过 1 份每日限额（§27.15）。
+      - 船上多人可合计"船限额"（boat limit）继续钓，但从加州出发、在其他司法管辖区（如墨西哥）钓的鱼不适用船限额（§27.60(c)）。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.25、§27.60、§27.65、§28.65、§28.90、§1.62、§27.15、§632 MPA）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov，2026-12-07 更新）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/431738093/medium.jpeg
+  credit: (c) Dave Fitzgerald, some rights reserved (CC BY-NC), uploaded by Dave Fitzgerald
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/431738093

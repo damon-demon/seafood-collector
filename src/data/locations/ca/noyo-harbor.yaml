@@ -1,0 +1,116 @@
+state: ca
+region: norcal
+zone: mendocino
+name_zh: Noyo 港（Fort Bragg）
+name_en: Noyo Harbor, Fort Bragg
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 39.4238, lng: -123.803 }
+summary: 门多西诺县最主要的出海港，出租船跑石斑/Lingcod、珍宝蟹组合和季节性三文鱼、长鳍金枪鱼；2026–27 季珍宝蟹已可捕（蟹笼暂时禁用）。
+species:
+  - id: black-rockfish
+    activities: [ boat ]
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 门多西诺管理区每人 2 条（与 sunset 合计）。
+  - id: copper-rockfish
+    activities: [ boat ]
+    note: 每人 1 条。
+  - id: lingcod
+    activities: [ boat ]
+  - id: cabezon
+    activities: [ boat ]
+  - id: kelp-greenling
+    activities: [ boat, shore ]
+    note: 岸钓在 Noyo 河口防波堤和附近礁石。
+  - id: dungeness-crab
+    activities: [ boat ]
+    note: Fort Bragg（约 39°25′N）2026–27 季已开放；蟹笼至少禁用到 2027-01-01，只能 hoop net / loop trap。北边 Ten Mile SMR 到 Cape Mendocino 一段已于 2026-12-14 解除软骨藻酸暂缓，但 Cape Mendocino（40°10′N）以北仍关闭。
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 2026 季（Fort Bragg 一带 6/13–7/19）已结束；2027 季要等 PFMC 春季会议决定。
+  - id: albacore
+    activities: [ boat ]
+    note: 夏末秋初暖水靠近时才有，要跑很远。
+best_time: 石斑/Lingcod 4–12 月（1–3 月船钓关闭）；三文鱼看当年开放期；夏秋风浪相对小。
+access: Noyo Harbor District 管理，下水坡道在 Noyo 港大桥南侧，有长期停车、洗鱼台和厕所。港内 North Harbor Drive 一带有多家出租船（见下方船家）。Noyo 河口防波堤列入 CDFW 免执照名单，但与陆地相连的岩石堤段要执照。
+mpa:
+  status: nearby
+  note: 港口本身不在保护区内。南边 Caspar 附近的 Point Cabrillo SMR（约 39°20.6′–39°21.4′N）全禁；北边从 Glass Beach 往北约 4 英里的 MacKerricher SMCA 允许按一般法规休闲捕捞（只禁商业采海带），再往北的 Ten Mile SMR 全禁。出租船船长熟悉边界，自己开船要带 GPS 边界。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Cabrillo
+hazards:
+  - 港口出口（Noyo bar）在大涌浪时很危险，小船注意 Coast Guard 的 bar 警告。
+tips:
+  - quillback rockfish 全年禁止保留，钓到立即放回。
+  - Caspar Cove（Caspar Headlands State Beach 外）到 2029-04-01 前允许潜水者不限数量清除紫海胆，用于恢复海藻林。
+operators:
+  - name: All Aboard Adventures（Capt. Tim）
+    url: https://www.allaboardadventures.com/
+    phone: "(707) 964-1881"
+    landing: 32410 N. Harbor Dr, Fort Bragg（Carine's 餐厅旁）
+    boats: [ Sea Hawk, Royal Sea Hawk ]
+    trips:
+      - type: half-day
+        name: Rock Cod Fishing
+        duration: 约 5 小时
+        targets: [ black-rockfish, blue-rockfish, copper-rockfish, canary-rockfish, china-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 门多西诺管理区石斑船钓 1/1–3/31 关闭。
+      - type: half-day
+        name: Crabbing
+        duration: 约 4–5 小时
+        targets: [ dungeness-crab ]
+        season: 蟹季内（11 月起）
+        note: 蟹笼至少禁用到 2027-01-01，期间用 hoop net 等合规工具。
+      - type: specialty
+        name: Rock Cod / Crab Combo
+        duration: 约 7 小时
+        targets: [ dungeness-crab, black-rockfish, lingcod ]
+        season: 11 月–12 月
+      - type: half-day
+        name: Salmon Fishing
+        duration: 约 5 小时
+        targets: [ chinook-salmon ]
+        season: 开放年份夏季
+        note: 2026 季 6/13–7/19 已结束，2027 季待 PFMC 决定；另有 Salmon/Crab 组合。
+      - type: full-day
+        name: Albacore
+        targets: [ albacore ]
+        season: 一般 8 月底–9 月
+        note: 只在金枪鱼靠近、海况安全时才开。
+    note: 只接电话订位，没有网上订票；出发时间订位时确认。Sea Hawk 可载 30 人，冬季（12/26–4/30）主要做观鲸。
+  - name: North Bay Fishing Charters
+    url: https://northbayfishingcharters.com/
+    booking_url: https://northbayfishingcharters.com/book-now/
+    landing: Anchor Lodge, 32260 N Harbor Dr, Fort Bragg
+    trips:
+      - type: full-day
+        name: Fort Bragg Albacore/Bigeye Tuna Trip
+        duration: 约 10–12 小时
+        targets: [ albacore ]
+        season: 9 月
+        note: 6 人小船，跑 10–40 英里外海；按天气窗口临时开，常需改期。
+    note: 主基地在 Bodega Bay，只在 9 月金枪鱼季到 Fort Bragg 出船。
+sources:
+  - title: Noyo Harbor District 码头设施
+    url: https://noyoharbordistrict.org/the-marina/
+  - title: All Aboard Adventures（Fort Bragg）航次介绍
+    url: https://www.allaboardadventures.com/about.html
+  - title: North Bay Fishing Charters 航次（含 Fort Bragg 金枪鱼）
+    url: https://northbayfishingcharters.com/sportfishing-charter-rates/
+  - title: CDFW 新闻：Humboldt、Mendocino 部分海域休闲珍宝蟹开放（2026-12-14）
+    url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishery-opens-in-portions-of-humboldt-and-mendocino-counties
+  - title: CDFW Point Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Cabrillo
+  - title: CDFW MacKerricher SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/MacKerricher
+  - title: CDFW Whale Safe Fisheries（珍宝蟹暂缓区）
+    url: https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 鲑鱼法规
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Salmon
+verified: 2026-12-14
+tide_station: { id: "9417426", name: NOYO HARBOR, distance_km: 0.3 }

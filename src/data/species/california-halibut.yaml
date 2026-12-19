@@ -1,0 +1,67 @@
+name_zh: 加州比目鱼
+name_en: California Halibut
+scientific: Paralichthys californicus
+aliases: [ 比目鱼, 左口, 加州牙鲆, Halibut ]
+category: fish
+fish_group: flatfish
+edibility: 5
+edibility_note: 肉白细嫩、几乎无小刺，清蒸、香煎、炸鱼排都是顶级；新鲜的还能做刺身。
+activities: [ shore, boat, dive ]
+summary: 加州沿岸最受欢迎的食用鱼之一，湾区、中加、南加的沙底海湾和沙滩都有，岸钓、船钓、潜水都能抓。
+identification: |
+  典型比目鱼：身体扁平，两眼在同一侧（左眼型、右眼型都有），有眼一侧褐色带斑驳花纹，无眼一侧白色。
+  嘴大、上颌延伸到眼睛后方，牙齿尖利明显；侧线在胸鳍上方明显向上拱起。常见 55–80 cm，大的可超过 1.2 m、30 磅以上。
+lookalikes:
+  - name: 太平洋大比目鱼（Pacific Halibut）
+    species: pacific-halibut
+    note: 嘴较小（上颌只到眼睛中部）、尾鳍呈新月形，几乎都是右眼型；多在北加较深水，季节和限额完全不同（每日 1 条，有配额）。
+  - name: 鲽鱼 / 沙鲽（Sanddab、Starry Flounder 等）
+    species: pacific-sanddab
+    note: 体型小、嘴小，侧线平直；沙鲽类和 starry flounder 法规不同（多数不限量）。
+habitat: 海湾、港口、河口和沙滩外的沙底或泥沙底，常埋在沙里伏击小鱼；多在 3–30 m 浅水，春夏进入浅湾产卵。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 船上漂流活饵（鳀鱼、沙丁鱼、shiner perch）用滑动铅钓组拖底；岸边和码头用软胶鱼（swimbait）、米诺沿底慢拖；潜水用鱼枪在沙底找伏着的鱼。
+  gear: 船钓 7 英尺中重竿、20–30 磅线、1–4 盎司铅；岸钓 9–11 英尺竿、12–20 磅线、3–5 英寸 swimbait；一定带大抄网。
+  best_time: CDFW 指南：南加 6–10 月、中加 5–8 月为旺季；旧金山湾春末到秋初；潮流平缓转换前后、清晨。
+  tips: 比目鱼咬口常是"重一下"，别急着扬竿，等它把饵吞进去再收紧；靠岸时用抄网从鱼头方向抄，别用 gaff 钩不足尺寸的鱼。
+eating:
+  taste: 肉白、细嫩、清甜，几乎无小刺。
+  prep: 放血冰镇；四片切法（上下各两片）去皮取肉，鳍边肉（縁側）最香。
+  recipes: [ 清蒸比目鱼, 椒盐比目鱼, 比目鱼刺身 ]
+safety:
+  level: low
+  notes:
+    - OEHHA 旧金山湾（2023）：18–49 岁女性及 1–17 岁儿童每周最多 1 份，其他成人每周 2 份；Tomales Bay、Humboldt Bay：女性儿童每周 1 份、其他成人每周 3 份；南加 Ventura Harbor 至 San Mateo Point 沿岸：女性儿童每周 1 份、其他成人每周 2 份（1 份≈烹饪前 8 盎司/227 g 鱼片）。
+    - 生食有寄生虫风险，做刺身要极新鲜，稳妥起见先深度冷冻。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放；以 Point Sur（Monterey County）为界，南北每日限额不同。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 22 英寸（约 56 cm）全长
+    bag_limit: 从 Point Sur 向正西（磁方位）延伸的线以南：每日 5 条；以北（含 Monterey Bay、旧金山湾）：每日 2 条。持有上限同每日限额。
+    methods: 钩钓或潜水鱼枪（§28.90）均可；没有专门的钩数限制，但旧金山湾内一根线最多 3 个钩。
+    other:
+      - Point Arena 以南：船上可以切片，每片至少 16¾ 英寸（约 42.5 cm）且整片带皮，不能切成半片；Point Arena 以北不得在船上切片或以鱼片上岸。
+      - 船钓必须备有开口至少 18 英寸（约 46 cm）的抄网；不足尺寸的鱼不能用 gaff 钩。
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge）船钓只能在日出前 1 小时到日落后 1 小时之间；岸钓和码头不受此限。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §28.15 California Halibut（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-28.15
+      - title: CDFW 旧金山湾区法规（San Francisco Bay District）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Fishing-Map/SF-Bay
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/147660671/medium.jpg
+  credit: (c) Alexis, some rights reserved (CC BY-NC), uploaded by Alexis
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/147660671

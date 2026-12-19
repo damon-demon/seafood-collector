@@ -1,0 +1,56 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Monastery Beach（卡梅尔湾修道院海滩）
+name_en: Monastery Beach (San Jose Creek Beach), Carmel
+kind: dive-site
+activities: [ dive, shore ]
+coords: { lat: 36.5244, lng: -121.9258 }
+summary: 中加最有名的岸潜点，Carmel 海底峡谷离岸不到 100 码，海藻林和深水墙都近；北段在 Carmel Bay SMCA 内只能抓鱼，南段属于 Point Lobos SMR 全禁。海滩陡、岸边浪猛，每年都有溺亡事故。
+species:
+  - id: lingcod
+    activities: [ dive, shore ]
+    note: 只能在北段（Carmel Bay SMCA）用鱼枪或竿钓；潜水者不受石斑季节和水深限制。
+  - id: blue-rockfish
+    activities: [ dive, shore ]
+  - id: gopher-rockfish
+    activities: [ dive ]
+  - id: cabezon
+    activities: [ dive ]
+  - id: kelp-greenling
+    activities: [ dive, shore ]
+  - id: black-rockfish
+    activities: [ dive, shore ]
+    note: 只能在北段 Carmel Bay SMCA（36°31.700′N 以北）。
+  - id: kelp-rockfish
+    activities: [ dive ]
+    note: 海藻林里很常见，鱼枪；只限北段 SMCA。
+  - id: olive-rockfish
+    activities: [ dive ]
+    note: 海藻林中层；只限北段 SMCA。
+  - id: striped-seaperch
+    activities: [ dive, shore ]
+    note: 只限北段 SMCA。
+best_time: 秋季（9–11 月）涌浪最小、能见度最好；冬春大浪季不建议下水。
+access: 属于 Carmel River State Beach，8:00 到日落开放，在 1 号公路边停车下海滩。州立公园网站目前显示 Carmel River State Beach 停车场（Carmelo 街尽头）因道路封闭和杂物关闭，以现场为准。
+mpa:
+  status: partial
+  note: Carmel Bay SMCA（Pescadero Point 到 Monastery Beach）只允许休闲捕鱼类（竿钓、鱼枪均可）——海胆、扇贝、螃蟹、贝类等无脊椎动物一律不能采。SMCA 与南边 Point Lobos SMR 的分界是 36°31.700′N 纬线；按 CDFW 坐标推算这条线大约落在海滩中段，南段（San Jose Creek 河口一带的 "South Monastery"）属于 Point Lobos SMR，完全禁捕。下水前用 GPS 或 CDFW 地图确认。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Carmel-Bay
+hazards:
+  - 海滩很陡、岸边浪直接拍下（shore break），下水和上岸是最危险的时刻；州立公园警告"在这片海滩游泳、涉水甚至靠近水边都可能极其危险"。
+  - 离岸很近就是深水峡谷，注意深度和气量。
+tips:
+  - 红鲍鱼禁采；Carmel Bay SMCA 内也不能采石扇贝和海胆（Yankee Point 以北水肺只准采海胆、扇贝、Cancer 蟹，但 SMCA 内连这些也不行）。
+sources:
+  - title: CDFW Carmel Bay SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Carmel-Bay
+  - title: CDFW Point Lobos SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Lobos
+  - title: California State Parks - Carmel River State Beach
+    url: https://www.parks.ca.gov/?page_id=567
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-11
+tide_station: { id: "9413375", name: "Carmel Cove, Carmel Bay", distance_km: 1.4 }

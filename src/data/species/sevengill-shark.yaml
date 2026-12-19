@@ -1,0 +1,88 @@
+name_zh: 七鳃鲨
+name_en: Broadnose Sevengill Shark
+scientific: Notorynchus cepedianus
+aliases: [ 扁头哈那鲨, 宽吻七鳃鲨, Sevengill, Broadnose Sevengill, Cowshark ]
+category: fish
+fish_group: shark-ray
+edibility: 3
+edibility_note: 肉可以吃，但氨味较重，必须马上放血处理；大鱼汞含量高、年龄也大，很多钓友选择钓后放生。
+activities: [ boat, shore ]
+summary: 旧金山湾最有代表性的大型鲨鱼，春夏在湾内深水道活动，船钓、岸钓都可能钓到上百磅的个体；每人每日只能留 1 条，汞高，建议多放生。
+identification: |
+  七对鳃裂（大多数鲨鱼只有五对），只有一个背鳍、位置很靠后；头宽而扁、吻短圆。
+  背部灰褐到银灰色，散布许多小黑点（有时夹杂白点），腹部浅色；下颌牙呈梳子状。常见 4–8 英尺，最大约 10 英尺（约 3 m）。
+lookalikes:
+  - name: 灰六鳃鲨（Bluntnose Sixgill Shark）
+    scientific: Hexanchus griseus
+    note: 六对鳃裂，体色较暗、没有明显斑点，多在深水；同属 §28.41，每日 1 条（与七鳃鲨分别计）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/136094629/medium.jpg
+      credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/136094629
+  - name: 豹纹鲨（Leopard Shark）
+    species: leopard-shark
+    note: 两个背鳍、五对鳃裂，背上有黑色鞍状横斑；有 36 英寸最小尺寸、每日 3 条。
+  - name: 翅鲨（Soupfin Shark）
+    scientific: Galeorhinus galeus
+    note: 两个背鳍、五对鳃裂、体色单一无斑点；每日 1 条，属联邦 groundfish。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/84400443/medium.jpeg
+      credit: (c) alexburton, some rights reserved (CC BY-NC), uploaded by alexburton
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/84400443
+habitat: 温带沿海和大型海湾，从浅滩到一百多米深都有；在旧金山湾、Humboldt Bay 等海湾的深水道、桥墩和岛屿周边活动，吃鱼、其他鲨鱼、蝠鲼和海豹等。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: |
+    船钓：在湾内深水道抛锚或漂流，用整条或半条鲭鱼、鲑鱼头、jacksmelt、鱿鱼等大块鱼饵底钓。
+    岸钓/码头：在靠近深水道的码头和岸边用大块鱼饵底钓。旧金山湾内夜间只能从岸边或码头钓，船上不行。
+  gear: 重型竿配 40–65 磅线（或编织线）+ 粗前导，8/0–10/0 圆钩；准备长钳、剪线钳和结实的抄网或拖绳。Pigeon Point 以南岸钓禁止钢丝前导，旧金山湾不受这条限制。
+  best_time: |
+    旧金山湾约 3–9 月（春到夏）最好，湾中部的深水道和岛屿、大桥周边是传统钓区；涨退潮流缓时（平潮前后）底钓最好控制。
+    出发：Emeryville、Berkeley、Sausalito、San Francisco（Fisherman's Wharf）、Oyster Point 等湾内码头的私人船和包船；部分湾区包船在春夏有鲨鱼/蝠鲼特别航次（以船家公告为准）。Humboldt Bay、Monterey 湾和南加的海湾也有钓获。
+  tips: 大鱼尽量留在水里解钩或剪线放生，别把它拖上岸或吊上船。七鳃鲨咬力大、会扭身回咬，手不要靠近头部。
+eating:
+  taste: 肉白偏粉、紧实，味道比豹纹鲨重一些。
+  prep: 上船/上岸后马上放血（割断尾柄或鳃弓）、去内脏、冰镇；剥皮切块，用淡盐水、柠檬水或牛奶浸泡 1–2 小时去氨味。海上不能割下鱼鳍（见法规）。
+  recipes: [ 红烧鲨鱼块, 椒盐鲨鱼, 咖喱鲨鱼 ]
+safety:
+  level: caution
+  notes:
+    - 汞：OEHHA 对旧金山湾、圣地亚哥湾以及全州沿海（无单独建议地点）的鲨鱼类建议都是：18–49 岁女性和 1–17 岁儿童不要吃（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼肉）。
+    - FDA/EPA 把鲨鱼列为汞含量最高、应避免的鱼，适用于孕妇、哺乳期、可能怀孕的女性以及 1–11 岁儿童。
+    - 大型个体咬力很强，解钩时用长钳，必要时直接剪线。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放、无最小尺寸。州法（14 CCR §28.41）六鳃鲨和七鳃鲨各每日 1 条。七鳃鲨不属于联邦 groundfish，也不是联邦 HMS 物种，不受石斑类季节和水深限制。未能核实：加州 Fish and Game Code §2021（鱼翅持有/买卖禁令）对休闲钓获鲨鱼保留鱼鳍的例外条款（官方条文页面无法打开），想保留鱼鳍请先向 CDFW 确认。截至 2026-12-14，CDFW 临时变更页面没有涉及本物种的公告。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无最小尺寸
+    bag_limit: 每日 1 条（六鳃鲨另计 1 条），计入普通鱼类每日 20 条总量。
+    methods: 钓竿或手线钓（hook and line）；鱼叉、标枪（harpoon）和弓箭渔具可用于捕鲨鱼（大白鲨除外），但不得在 Ventura County 以北的溪流河口 100 码内使用（§28.95）。旧金山湾内一根线最多 3 个钩。Pigeon Point 以南岸钓或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。公共码头上每人最多 2 根竿。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge 之间，及 I-80、17、101、37 号公路围起的湾内咸水支流）：日落后 1 小时到日出前 1 小时只能从岸边或码头钓鱼，船上不能钓（§27.56）。
+      - 联邦 Shark Conservation Act（2010）：禁止在海上割下鲨鱼鳍（包括尾鳍），船上的鲨鱼鳍必须自然连在鱼身上。
+      - 船上切片：每片须保留一块 1 英寸见方的鱼皮（§27.65(b)(13)）。
+      - 大白鲨严禁捕捞（§28.06、FGC §5517）；看得见或已知有大白鲨时，不得在任何海岸、码头、防波堤 1 海里内投放鲨鱼饵、诱饵或窝料。
+      - 七鳃鲨不属于 MPA 规则里的 pelagic finfish，海洋保护区内一般禁止捕捞，下竿前查清边界。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§28.41、§27.56、§27.60、§27.65、§28.65、§28.95、§28.06、FGC §5517、§1.91）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: NOAA Fisheries 美国西海岸 HMS 渔业管理计划合规指南（2025-07-09，含 HMS 物种名单与 Shark Conservation Act 说明）
+        url: https://www.fisheries.noaa.gov/s3/2025-07/west-coast-hms-fmp-compliance-guide-2025.pdf
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDFW 海洋休闲钓鱼临时变更（In-Season Regulation Changes）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov，2026-12-07 更新）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+      - title: FDA/EPA Advice about Eating Fish
+        url: https://www.fda.gov/food/consumers/advice-about-eating-fish
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/93739798/medium.jpg
+  credit: (c) Erik Schlögl, some rights reserved (CC BY-NC), uploaded by Erik Schlögl
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/93739798

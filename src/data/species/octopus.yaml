@@ -1,0 +1,56 @@
+name_zh: 章鱼
+name_en: Octopus (California Two-spot, Red & Giant Pacific)
+scientific: Octopus bimaculatus, Octopus bimaculoides, Octopus rubescens, Enteroctopus dofleini
+aliases: [ 八爪鱼, 双斑章鱼, 加州双斑章鱼, 红章鱼, 北太平洋巨型章鱼, two-spot octopus, red octopus, giant Pacific octopus ]
+category: cephalopod
+edibility: 4
+edibility_note: 处理得当（去黏液、焯水或冷冻）后脆嫩鲜甜；处理不好会很韧。
+activities: [ tidepool, shore, dive ]
+summary: 礁石缝和码头桩下的聪明"八爪鱼"，南加的双斑章鱼最常见，赶海、码头钓、潜水都能遇到，限额 35 只但只能徒手或钓。
+identification: |
+  加州双斑章鱼（O. bimaculatus，南加礁石区）和 Verrill 双斑章鱼（O. bimaculoides，南加海湾泥滩）：两眼下方各有一个蓝色带环的"假眼斑"，体色多变，腕展一般 30–60 cm。
+  红章鱼（O. rubescens）：全州都有，体小（腕展常不到 50 cm）、偏红褐色，常躲在空瓶、空贝壳、码头桩缝里。
+  北太平洋巨型章鱼（E. dofleini）：主要在北加较深的礁石区，腕展可达数米，红褐色、皮肤褶皱多。
+habitat: 潮间带低位的礁石缝、潮池深处，到潮下礁石区、码头桩、防波堤乱石和海湾泥滩；白天多躲在洞里，洞口常堆着吃剩的蟹壳贝壳。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 赶海：负潮时在礁石缝、潮池里找洞口有贝壳堆的地方，徒手抓。码头/防波堤：用钓线挂虾、蟹或鱿鱼块沉底钓，章鱼抱住饵后慢慢拉。潜水：徒手从洞里引出来抓（不能用鱼枪）。
+  gear: 手套、带盖的桶或网袋（章鱼会越狱）、钓竿配底钓钩组；潜水需手电（夜潜更容易看到出洞觅食的章鱼）。
+  best_time: 全年开放；夜间和黄昏章鱼出洞觅食更活跃，南加夏秋水温高时双斑章鱼多。
+  tips: 章鱼能从很小的缝里钻出去，抓到后马上放进扎紧的网袋或盖紧的桶；抓时托住身体，别硬扯腕足。
+eating:
+  taste: 腕足脆嫩有弹性，带淡淡甜味；头部（外套膜）略软。
+  prep: 翻开头部去掉内脏、墨囊、眼睛和口器（嘴里的硬喙）；用粗盐反复搓洗去掉黏液，再冲净。下锅前提着头在沸水里"三提三放"让腕足卷曲，或先冷冻一夜再煮，肉会更嫩。
+  recipes: [ 白灼章鱼蘸芥末酱油, 韩式辣炒章鱼, 卤水章鱼, 西班牙加利西亚章鱼（Pulpo a la gallega） ]
+safety:
+  level: caution
+  notes:
+    - 章鱼会咬人，嘴里有坚硬的喙，唾液含有毒性（加州的章鱼对人一般只造成局部红肿疼痛，但对毒液敏感的人要小心）；抓时戴手套，别让它爬到脸和脖子上。
+    - 生吃有寄生虫和细菌风险，建议煮熟。
+    - 夜间赶海和夜潜注意涨潮和照明，结伴行动。
+regulations:
+  ca:
+    status: open
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；在公共码头（public pier）上钓不需要执照
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 只（所有章鱼合计）；持有量不得超过一天的限额
+    methods: 章鱼属于软体动物，按 §29.10 只能用钓线（hook and line）或徒手采集——不能用鱼枪、矛、鱼叉，也不能用陷阱或笼子。章鱼在潮间带可采名单内。潜水：Yankee Point（Monterey 县）以北不能用水肺抓章鱼，只能浮潜/自由潜；Yankee Point 以南可以用水肺，但同样只能徒手。
+    other:
+      - 不能在州立海洋保护区（SMR）内采集；SMCA 按各自规定。
+      - 旧金山湾、圣巴勃罗湾（金门大桥以东）夜间只能从岸上抓无脊椎动物（§29.05(a)）。
+    sources:
+      - title: 14 CCR §29.10 Mollusks General（含章鱼，只能钓线或徒手）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: 14 CCR §29.05 无脊椎动物通则（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10，无脊椎动物汇总表 Octopus 35，执照与公共码头规定）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/213253019/medium.jpeg
+  credit: (c) Dave Fitzgerald, some rights reserved (CC BY-NC), uploaded by Dave Fitzgerald
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/213253019

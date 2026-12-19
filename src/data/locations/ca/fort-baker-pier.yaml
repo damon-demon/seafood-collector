@@ -1,0 +1,49 @@
+state: ca
+region: bayarea
+zone: san-francisco
+waters: [ sf-bay ]
+name_zh: Fort Baker 码头（Sausalito，金门大桥北塔下）
+name_en: Fort Baker Fishing Pier (Horseshoe Cove)
+kind: pier
+activities: [ shore ]
+coords: { lat: 37.8316, lng: -122.4773 }
+summary: 金门大桥北端东侧 Horseshoe Cove 里的 NPS 公共钓鱼码头，免执照、24 小时开放，旁边防波堤也免执照。捞石蟹、钓条纹鲈、比目鱼、银汉鱼，冬季有鲱鱼；已在旧金山湾内，珍宝蟹不能抓。
+species:
+  - id: rock-crab
+    activities: [ shore ]
+    note: Hoop net 或蟹套，公共码头每人最多 2 个；最小 4 英寸。湾内夜间只能从岸上（含码头）采无脊椎动物。
+  - id: striped-bass
+    activities: [ shore ]
+    note: 每日 2 条、最小 18 英寸。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 夏秋涨潮活饵底钓。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: pacific-herring
+    activities: [ shore ]
+    note: 冬季鲱鱼进湾时；湾内一根线最多 3 个钩。
+  - id: leopard-shark
+    activities: [ shore ]
+  - id: white-croaker
+    activities: [ shore ]
+best_time: 鲈鱼和比目鱼 5–10 月；平潮前后。码头在海湾里，北风天比旧金山一侧背风。
+access: 金门国家游乐区（GGNRA）Fort Baker 内，从 101 公路 Alexander Ave 出口下到 Moore Rd 尽头（Bay Area Discovery Museum 和海岸警卫队 Golden Gate 站旁），附近有免费停车位。NPS 说明 Fort Baker 码头和防波堤免执照、24 小时开放（尺寸、限额照样适用）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。属于旧金山湾水域，适用湾内专门规定。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 码头旁是海岸警卫队救援艇码头，不要占用或在航道上抛竿；金门海峡潮流很急。
+tips:
+  - 珍宝蟹在旧金山湾内全年禁捕；湾内海鲫（shiner perch 除外）4/1–7/31 禁捕。
+  - OEHHA 对旧金山湾鱼类有食用建议，大型鱼（条纹鲈、豹纹鲨）汞含量较高。
+sources:
+  - title: NPS Golden Gate - Fishing（Fort Baker pier and jetty）
+    url: https://www.nps.gov/goga/planyourvisit/fishing.htm
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: OEHHA 旧金山湾鱼类食用建议
+    url: https://oehha.ca.gov/fish/advisories/san-francisco-bay
+verified: 2026-12-14
+tide_station: { id: "9414806", name: Sausalito, distance_km: 1.7 }

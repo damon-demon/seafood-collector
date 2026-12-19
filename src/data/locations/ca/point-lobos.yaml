@@ -1,0 +1,39 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: Point Lobos 州立自然保护区（Whalers Cove / Bluefish Cove）
+name_en: Point Lobos State Natural Reserve
+kind: kelp-forest
+activities: [ dive ]
+coords: { lat: 36.52, lng: -121.9386 }
+summary: 加州海藻林潜水的天花板，但整片海域是 Point Lobos SMR——禁止任何捕捞和采集，只能观赏。潜水需要证书和提前预约。想抓鱼请到北边 Monastery Beach 的 Carmel Bay SMCA 段。
+species:
+  - id: lingcod
+    activities: [ dive ]
+    note: 保护区内绝对禁捕。最近的合法地点是北边 36°31.700′N 以北的 Carmel Bay SMCA（Monastery Beach 北段），那里只能抓鱼类。
+    no_take: true
+  - id: blue-rockfish
+    activities: [ dive ]
+    note: 同上，只能在 Carmel Bay SMCA 内用鱼枪。
+    no_take: true
+best_time: 秋季能见度最好；早上风小。
+access: 日间 8:00–17:00 开放（16:30 后停止入场），车辆 $10。只允许在 Whalers Cove 和 Bluefish Cove 潜水，必须持潜水证书并提前预约（官网或 831-624-8413），周末/假日 $30、平日 $20 另加手续费。皮划艇/SUP 每艘 $10。保护区内贝壳、岩石、木头、植物、动物一律受法律保护不得带走。
+mpa:
+  status: inside
+  note: Point Lobos SMR（岸边到 121°58.25′W、36°28.88′–36°31.70′N）禁止伤害、采集、持有任何生物、地质或文化资源；外侧的 Point Lobos SMCA 只能乘船进入，只允许捕三文鱼和长鳍金枪鱼。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Lobos
+hazards:
+  - 外侧涌浪和水流危险，按公园安全规定只在指定海湾潜水。
+tips:
+  - 预约名额周末很抢手，提前订。
+  - 红鲍鱼全州禁采；保护区里看到也只能看，不能碰。
+sources:
+  - title: CDFW Point Lobos SMR/SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Lobos
+  - title: California State Parks - Point Lobos SNR
+    url: https://www.parks.ca.gov/?page_id=571
+  - title: CDFW Carmel Bay SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Carmel-Bay
+verified: 2026-12-11
+tide_station: { id: "9413375", name: "Carmel Cove, Carmel Bay", distance_km: 0.1 }

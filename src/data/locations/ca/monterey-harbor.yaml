@@ -1,0 +1,142 @@
+state: ca
+region: central
+zone: central
+waters: [ monterey-bay-counties ]
+name_zh: 蒙特雷港（Wharf 2、海岸警卫队防波堤、Old Fisherman's Wharf）
+name_en: Monterey Harbor (Municipal Wharf 2, Coast Guard Breakwater)
+kind: harbor
+activities: [ shore, boat ]
+coords: { lat: 36.6026, lng: -121.8896 }
+summary: 湾区南下最热门的钓鱼港：Wharf 2 和海岸警卫队防波堤都免执照，钓鲭鱼、银汉鱼、小石斑、捞石蟹；Old Fisherman's Wharf 的出租船（J&M、Chris'）4–12 月出湾钓石斑、Lingcod，冬季改钓沙鲽+螃蟹，开放年份还有三文鱼船。
+species:
+  - id: pacific-mackerel
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: rock-crab
+    activities: [ shore ]
+    note: Wharf 2 港内一侧用 hoop net；不要在 Ricketts SMCA 一侧捕蟹。
+  - id: gopher-rockfish
+    activities: [ shore, boat ]
+    note: 防波堤岸钓不受石斑季节限制；船钓 1/1–3/31 关闭。
+  - id: blue-rockfish
+    activities: [ boat ]
+  - id: vermilion-rockfish
+    activities: [ boat ]
+  - id: copper-rockfish
+    activities: [ boat ]
+    note: 每人 1 条。
+  - id: lingcod
+    activities: [ boat ]
+  - id: california-halibut
+    activities: [ shore, boat ]
+  - id: chinook-salmon
+    activities: [ boat ]
+    note: 2026 季已结束，2027 季待定。
+  - id: dungeness-crab
+    activities: [ boat ]
+    note: 出租船 11 月–次年 3 月有"石斑+蟹"及"沙鲽+蟹"组合；Point Conception 以北休闲蟹笼至少禁用到 2027-01-01。
+  - id: pacific-sanddab
+    activities: [ boat ]
+    note: 1–3 月石斑关闭期间的冬季船钓主角，不受石斑季节限制。
+  - id: pacific-bonito
+    activities: [ boat ]
+    note: 2026 年秋季暖水，出租船常顺带钓到。
+best_time: 船钓石斑 4–12 月；冬季（1–3 月）出租船改钓沙鲽+螃蟹；码头鲭鱼夏秋；三文鱼看当年开放期。
+access: Monterey Municipal Wharf 2 和 Monterey Coast Guard Breakwater 都在 CDFW 免执照名单上。港区周边为收费停车场。出租船从 Old Fisherman's Wharf（1 号码头）出发，见下方船家；码头停车在 Wharf Lot #1 等市营收费停车场。港内有公共下水坡道。
+mpa:
+  status: partial
+  note: 从海岸警卫队防波堤根部往西到 Monterey Bay Aquarium 西缘是 Edward F. Ricketts SMCA：只允许竿钓鱼类（hook-and-line），不能捕蟹、潜水叉鱼或采集任何无脊椎动物；再往西 Lovers Point 一带是 Lovers Point–Julia Platt SMR（全禁），之后 Pacific Grove Marine Gardens SMCA 只准捕鱼，Point Pinos 到 Point Joe 是 Asilomar SMR（全禁）。Wharf 2 和港内不在保护区。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Edward-F-Ricketts-Lovers-Point-Julia-Platt
+hazards:
+  - 防波堤石块湿滑，海狮多，别靠近，也别让它抢鱼。
+tips:
+  - quillback rockfish 全年禁止保留。
+  - 中部管理区休闲蟹笼另有鲸鱼保护限制，以 CDFW 公告为准。
+operators:
+  - name: J&M Sport Fishing
+    url: https://jmsportfishing.com/
+    booking_url: https://fareharbor.com/embeds/book/discoverywhalewatch/?flow=47676
+    phone: "(831) 372-7440"
+    landing: 66 Fisherman's Wharf, Monterey（Old Fisherman's Wharf）
+    trips:
+      - type: three-quarter
+        name: Rock Cod Fishing Trip
+        depart: "06:30"
+        duration: 约 7–8 小时
+        targets: [ blue-rockfish, vermilion-rockfish, copper-rockfish, lingcod ]
+        season: 4 月–12 月（周四至周日/周一）
+        note: 有活饵时会带上；11–12 月可能与螃蟹组合。
+      - type: half-day
+        name: 4 Hour Rock Cod Fishing Trip
+        duration: 约 4 小时
+        targets: [ blue-rockfish, gopher-rockfish, vermilion-rockfish ]
+        season: 4 月–12 月（周四至周日）
+        note: 中午前后出发。
+      - type: full-day
+        name: Kahuna Long Range - Lopez Point
+        depart: "06:30"
+        duration: 约 12 小时
+        targets: [ vermilion-rockfish, copper-rockfish, lingcod ]
+        season: 4 月–12 月，选定日子
+        note: 南下 Big Sur 的 Lopez Point 一带，限载 25 人。
+      - type: specialty
+        name: Crabs 'n Dabs Combo Fishing Trip
+        depart: "06:30"
+        duration: 约 8 小时
+        targets: [ pacific-sanddab, dungeness-crab ]
+        season: 1 月–3 月
+        note: 先钓沙鲽，再起船家预先布好的蟹笼，蟹平分（每人最多 10 只），每位乘客要买 Crab Trap Validation。休闲蟹笼至少禁用到 2027-01-01，蟹的部分能否进行以船家通知为准。
+      - type: specialty
+        name: Tuna Trip
+        duration: 约 12 小时
+        targets: [ pacific-bluefin-tuna, albacore ]
+        season: 夏秋暖水、鱼群靠近时
+        note: 限载 10 人。
+      - type: three-quarter
+        name: Salmon Fishing Trip
+        depart: "05:30"
+        duration: 约 8.5 小时
+        targets: [ chinook-salmon ]
+        season: 视当年三文鱼开放期
+        note: 2026 季已结束，2027 季待 PFMC 春季会议决定。
+    note: 由原 Randy's Fishing Trips 改组而来。开船前 45 分钟到店报到。中部管理区石斑船钓 1/1–3/31 关闭。
+  - name: Chris' Fishing Trips
+    url: https://www.chrissfishing.com/
+    phone: "(831) 375-5951"
+    landing: 48 Fisherman's Wharf, Monterey（Old Fisherman's Wharf）
+    boats: [ Check Mate, Caroline ]
+    trips:
+      - type: full-day
+        name: Rockfish & Lingcod
+        targets: [ blue-rockfish, vermilion-rockfish, copper-rockfish, lingcod ]
+        season: 4 月–12 月
+        note: 2026 年 9–12 月几乎天天出船，秋季常顺带钓到 bonito。
+      - type: specialty
+        name: Sanddab
+        targets: [ pacific-sanddab ]
+        season: 1 月–3 月
+    note: 官网有验证码，本站未能读取航次时刻；以上根据 SportfishingReport 2026 年逐日渔获记录整理，出发时间请电话确认。中部管理区石斑船钓 1/1–3/31 关闭。
+sources:
+  - title: CDFW Edward F. Ricketts SMCA / Lovers Point–Julia Platt SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Edward-F-Ricketts-Lovers-Point-Julia-Platt
+  - title: CDFW Pacific Grove Marine Gardens SMCA / Asilomar SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Pacific-Grove-Marine-Gardens-Asilomar
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Chris' Fishing Trips（Monterey）
+    url: https://www.chrissfishing.com/
+  - title: SportfishingReport - Chris' Fishing Trips 渔获记录（2026）
+    url: https://www.sportfishingreport.com/landings/chris-fishing-trips.php
+  - title: J&M Sport Fishing - Trips（航次、季节、螃蟹组合说明）
+    url: https://jmsportfishing.com/trips/
+  - title: J&M Sport Fishing - FAQs（地址、报到、停车）
+    url: https://jmsportfishing.com/faqs/
+  - title: J&M Sport Fishing 订票页（FareHarbor）
+    url: https://fareharbor.com/embeds/book/discoverywhalewatch/?flow=47676
+  - title: Old Fisherman's Wharf - Ocean Activities（船家电话）
+    url: https://www.montereywharf.com/ocean-activities
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9413450", name: "MONTEREY, MONTEREY BAY", distance_km: 0.7 }

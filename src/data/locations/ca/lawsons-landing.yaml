@@ -1,0 +1,58 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Lawson's Landing（Tomales 湾口）
+name_en: Lawson's Landing, Dillon Beach
+kind: mudflat
+activities: [ tidepool, shore, boat ]
+coords: { lat: 38.2454, lng: -122.966 }
+summary: Tomales 湾口的私人渔营，湾区华人挖大马蛤（horseneck/gaper）的老地方：大潮退潮坐船或沿南岸走到泥滩挖；也能钓比目鱼、豹纹鲨。
+species:
+  - id: gaper-clam
+    activities: [ tidepool ]
+    note: 营地说的 "Giant Clams" 就是马蛤；潮位 0.5 ft 以下才挖得到。每日 10 个，挖到的必须留下直到满额（不论大小破损）。
+  - id: butter-clam
+    activities: [ tidepool ]
+    note: 法规名 Washington clam，每日 10 个。
+  - id: pacific-littleneck-clam
+    activities: [ tidepool ]
+    note: 与其他小圆蛤合计 50 个，最小 1.5 英寸。
+  - id: california-halibut
+    activities: [ boat, shore ]
+    note: 夏秋湾内沙底。
+  - id: leopard-shark
+    activities: [ shore, boat ]
+  - id: dungeness-crab
+    activities: [ boat ]
+    note: Tomales 湾不属于旧金山湾禁捕范围；2026–27 季蟹笼暂时禁用，可用 hoop net。
+  - id: ghost-shrimp
+    activities: [ tidepool ]
+    note: Lawson's 这一侧（东岸）湾口泥滩有，退潮用吸泥枪抽，主要当饵；每日 50 只（与 blue mud shrimp 合计）。坐船去对岸 Tomales Point 一侧的泥滩属 Point Reyes 国家海岸，国家公园范围内禁止挖饵（私人土地除外）。
+  - id: shore-crab
+    activities: [ tidepool ]
+    note: 营地北头靠 Dillon Beach 的礁石缝和石头下有条纹岸蟹、紫岸蟹；按其他螃蟹每日 35 只。湾里也有入侵的欧洲青蟹，按其他螃蟹算，不要活着带去别处放生。
+best_time: 春秋和冬季的大潮负潮（0.5 ft 以下，且无大风大浪）；注意有些潮水离日落太近不够时间。
+access: 私人营地，日间停车 6:00–20:00，费用按日期浮动，低潮日车位紧张建议先在官网预约停车。泥滩可坐船过去或沿南岸步行。挖蛤需要钓鱼执照（营地提醒没执照的话带证件早到现场办）。有下水坡道和营地。
+mpa:
+  status: nearby
+  note: Tomales 湾内没有海洋保护区。北边 Dillon Beach 与 Bodega Bay 之间的 Estero de San Antonio SMRMA 只允许猎水禽，禁止钓鱼和挖蛤。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Estero-de-San-Antonio
+hazards:
+  - 泥滩是黑色软泥，涨潮快，留足回程时间；湾口水流急。
+tips:
+  - 每人必须用自己的容器装蛤，不能混装；违规可打 CalTIP 800-952-5400 举报。
+  - 装备：园艺铲、clam tube（挖蛤管）、桶或网袋、雨靴，穿旧衣服或雨衣。
+  - 采前查 CDPH 贝毒警告。
+sources:
+  - title: Lawson's Landing 挖蛤说明
+    url: https://www.lawsonslanding.com/clamming.html
+  - title: Lawson's Landing 日间停车
+    url: https://www.lawsonslanding.com/dayuse.html
+  - title: CDFW Estero de San Antonio SMRMA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Estero-de-San-Antonio
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（蛤类 §29.20–29.35）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: NPS Point Reyes National Seashore 钓鱼与采贝规定（公园内禁止挖饵，私人土地除外）
+    url: https://www.nps.gov/pore/planyourvisit/fishing.htm
+verified: 2026-12-14
+tide_station: { id: "9415469", name: Tomales Bay entrance, distance_km: 2.1 }

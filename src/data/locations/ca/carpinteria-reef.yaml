@@ -1,0 +1,50 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Carpinteria 州立海滩礁石潮池（Tar Pits 一带）
+name_en: Carpinteria State Beach Reef & Tar Pits tidepools
+kind: rocky-intertidal
+activities: [ tidepool, shore ]
+coords: { lat: 34.3872, lng: -119.5145 }
+summary: Santa Barbara 以南 12 英里、被称为"世界最安全海滩"的 Carpinteria，州立海滩东端 Tar Pits 下面有一片平坦礁台，退潮能采青口、帽贝，石缝里找章鱼；西边沙滩冲浪钓斑纹海鲫和比目鱼。不在保护区内，但再往东的海豹栖息地每年 12/1–5/31 封闭。
+species:
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 5/1–10/31 CDPH 隔离期不能吃；Santa Barbara 县沿海也常有贝毒警告，采前查 CDPH。
+  - id: owl-limpet
+    activities: [ tidepool ]
+  - id: octopus
+    activities: [ tidepool ]
+    note: 南加潮池常见双斑章鱼，只能徒手或钓钩。
+  - id: rock-crab
+    activities: [ tidepool ]
+    note: 最小 4 英寸。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 冬春，州立海滩西段沙滩。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏；Point Sur 以南每日 5 条、最小 22 英寸。
+best_time: 冬季下午到傍晚、春季清晨的大潮负潮；海鲫 11 月–次年 4 月。
+access: Carpinteria State Beach 日出到日落开放，vehicle day use $10（旺季、周末可能另有价格）。礁台在州立海滩东端 Tar Pits 公园下方。再往东的 Casitas Pier 一带是海豹栖息地：码头东西各约 750 英尺、向海 1,000 英尺的海滩每年 12/1–5/31 封闭（Carpinteria 市法令），只能在崖顶观看（市政府建议停 499 Linden Ave，沿 Carpinteria Coastal Vista Trail 走约 1.3 英里）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。最近的是西边约 15 英里 UCSB 附近的 Campus Point SMCA（No-Take，全禁）和 Goleta Slough SMCA（No-Take）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Campus-Point
+hazards:
+  - 礁台上有天然沥青渗出，鞋子会粘上焦油；礁面湿滑。
+  - 惊扰海豹（尤其产仔期）违反联邦法，罚款可达每次 1 万美元。
+tips:
+  - Point Arguello 以南持年度执照钓鱼需要 Ocean Enhancement Validation。
+  - 公园陆地部分的岩石、贝壳、植物受州立公园规定保护，不能带走。
+sources:
+  - title: California State Parks - Carpinteria SB
+    url: https://www.parks.ca.gov/?page_id=599
+  - title: City of Carpinteria - Harbor Seal Rookery（12/1–5/31 封闭）
+    url: https://carpinteriaca.gov/parks-and-recreation/carpinteria-harbor-seal-rookery/
+  - title: CDFW Campus Point SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Campus-Point
+  - title: CDFW 海洋无脊椎动物休闲法规（§29.05 潮间带可采名单）
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+verified: 2026-12-14
+tide_station: { id: "9411270", name: "Rincon Island, Mussel Shoals", distance_km: 7.9 }

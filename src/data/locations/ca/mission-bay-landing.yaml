@@ -1,0 +1,124 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Mission Bay 出海码头（Seaforth Sportfishing，Quivira Basin）
+name_en: Mission Bay - Seaforth Sportfishing (Quivira Basin)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 32.7645, lng: -117.237 }
+summary: 圣地亚哥 Mission Bay 的 Quivira Basin 里的 Seaforth Sportfishing，每天有上下午两班半日船去 Point Loma、La Jolla 海藻林，另有 3/4 日、远海全日和 1.5 天金枪鱼船；从 Mission Bay 出海去 La Jolla 比 Point Loma 近。湾口北防波堤和 Pacific Beach 的 Crystal Pier 免执照岸钓。
+species:
+  - id: kelp-bass
+    activities: [ boat ]
+  - id: barred-sand-bass
+    activities: [ boat, shore ]
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: yellowtail
+    activities: [ boat ]
+    note: 春夏半日船在 Point Loma、La Jolla 海藻林也能碰到。
+  - id: pacific-barracuda
+    activities: [ boat ]
+  - id: white-seabass
+    activities: [ boat ]
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: california-scorpionfish
+    activities: [ boat ]
+    note: 钓友叫 sculpin，背鳍有毒刺。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 船钓全关。
+  - id: lingcod
+    activities: [ boat ]
+    note: 冬季半日船偶有；季节水深限制同石斑。
+  - id: yellowfin-tuna
+    activities: [ boat ]
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+  - id: albacore
+    activities: [ boat ]
+    note: 夏季 1.5 天船，离港 80–120 英里。
+  - id: dorado
+    activities: [ boat ]
+  - id: pacific-mackerel
+    activities: [ shore, boat ]
+    note: Crystal Pier、Mission Bay 北防波堤。
+best_time: 半日船春夏钓黄尾、梭鱼、鲈鱼；夏秋远海金枪鱼、dorado（1.5 天船主要在夏季）；冬季半日船改钓浅水石斑、sculpin、羊头鱼，但 1–3 月船钓石斑关闭、1–2 月船钓羊头鱼关闭。
+access: Seaforth Sportfishing 在 1717 Quivira Road（Mission Bay 的 Quivira Basin）。船票以官网为准，16 岁以上须有钓鱼执照。CDFW 免执照名单包括 Mission Bay Jetty North（与陆地相连的岩石段要执照）和 Crystal Pier（Pacific Beach）。
+mpa:
+  status: nearby
+  note: Mission Bay 湾内和 Seaforth 码头不在保护区内。南边 San Diego River 河道以南的 Famosa Slough SMCA（No-Take，小块湿地）禁止任何捕捞；往北约 3 英里 La Jolla 外海是 South La Jolla SMR（岸边到约 180 英尺水深），全禁，它外侧到 3 海里的 South La Jolla SMCA 只准竿钓黄尾、金枪鱼、bonito、梭鱼、剑鱼和部分鲨鱼等远洋鱼类；南边 Point Loma 尖端的 Cabrillo SMR 也全禁。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/South-La-Jolla
+hazards:
+  - Mission Bay 航道出口浪大时有碎浪，小船注意。
+  - 夏季湾内水上摩托、帆船和游客多，进出港慢行。
+tips:
+  - 南部管理区 2026 石斑类：10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；1/1–3/31 船钓全关。岸钓不受季节水深限制。
+  - 去墨西哥海域（Coronado 群岛、远海 1.5 天及多日船）需护照/护照卡和墨西哥钓鱼许可；Seaforth 的 1.5 天船票含墨西哥许可（如需要）。
+  - Giant sea bass（巨型黑鲈）、garibaldi 全州禁捕，误钓立即放生。
+operators:
+  - name: Seaforth Sportfishing
+    url: https://www.seaforthlanding.com/
+    booking_url: https://seaforth.fishingreservations.net/sales/
+    phone: "(619) 224-3383"
+    landing: 1717 Quivira Rd, San Diego（Mission Bay）
+    boats: [ New Seaforth, Sea Watch, San Diego, Tribute, Polaris Supreme ]
+    trips:
+      - type: half-day
+        name: AM / PM Half Day（New Seaforth）
+        depart: "06:00 / 12:30"
+        duration: 约 5–5.5 小时
+        targets: [ yellowtail, pacific-barracuda, kelp-bass, barred-sand-bass ]
+        season: 全年
+        note: 春夏去 Point Loma、La Jolla 海藻林钓黄尾、梭鱼、鲈鱼；冬季钓浅水石斑、lingcod、sculpin、羊头鱼（受南部管理区石斑季节水深限制和羊头鱼 1–2 月船钓关闭限制）。
+      - type: three-quarter
+        name: 3/4 Day Local（Sea Watch）
+        depart: "07:00"
+        duration: 约 9 小时
+        targets: [ yellowtail, kelp-bass, barred-sand-bass, pacific-bonito ]
+        season: 按时刻表（2026 年 12 月每天出）
+      - type: full-day
+        name: Full Day Offshore（San Diego）
+        depart: "05:30"
+        duration: 约 11.5 小时
+        targets: [ yellowfin-tuna, pacific-bluefin-tuna, yellowtail, dorado ]
+        season: 按时刻表（2026 年 12 月每天出）
+        note: 另有去墨西哥 Coronado 群岛的全日船，钓黄尾、梭鱼、鲈鱼，偶有白海鲈，需护照/护照卡和墨西哥钓鱼许可。
+      - type: overnight
+        name: One and One Half Day
+        depart: "21:00"
+        duration: 约 1.5 天（第三天清晨约 06:00 回）
+        targets: [ albacore, pacific-bluefin-tuna, yellowfin-tuna, dorado, yellowtail ]
+        season: 主要在夏季
+        note: 夜里开船、次日全天钓；船票含铺位和墨西哥许可（如需要）。冬季偶有限载班（如 Tribute 17:00 出发）。
+      - type: multi-day
+        name: Multi-Day（Polaris Supreme 等）
+        duration: 约 5 天起
+        targets: [ yellowfin-tuna, yellowtail, pacific-bluefin-tuna ]
+        season: 按时刻表
+        note: 去墨西哥海域，需护照和墨西哥钓鱼许可。
+sources:
+  - title: Seaforth Sportfishing
+    url: https://www.seaforthlanding.com/
+  - title: Seaforth 半日船
+    url: https://www.seaforthlanding.com/halfday.php
+  - title: Seaforth Full Day - Coronado Island
+    url: https://www.seaforthlanding.com/fullday-coronado.php
+  - title: Seaforth 1.5 天船
+    url: https://www.seaforthlanding.com/oneandonehalfday.php
+  - title: Seaforth 时刻表（FishingReservations.net）
+    url: https://seaforth.fishingreservations.net/sales/?mode=table
+  - title: CDFW Famosa Slough SMCA (No-Take)
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Famosa-Slough
+  - title: CDFW South La Jolla SMR / SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/South-La-Jolla
+  - title: CDFW Cabrillo SMR
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Cabrillo
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: TWC0413, name: "Quivira Basin, Mission Bay", distance_km: 0.4 }

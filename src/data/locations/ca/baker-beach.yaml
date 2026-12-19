@@ -1,0 +1,46 @@
+state: ca
+region: bayarea
+zone: san-francisco
+name_zh: Baker Beach（金门大桥西侧沙滩）
+name_en: Baker Beach, Presidio of San Francisco
+kind: beach
+activities: [ shore ]
+coords: { lat: 37.7931, lng: -122.4838 }
+summary: 金门大桥正下方西侧的沙滩，在金门大桥以西，属于湾外海岸——条纹鲈、海鲫、比目鱼都有，冬季开季后还能从沙滩抛蟹套抓珍宝蟹（湾内不行）。北端礁石边浪大，注意安全。
+species:
+  - id: striped-bass
+    activities: [ shore ]
+    note: 春末到秋季清晨和傍晚，路亚或活饵；每日 2 条、最小 18 英寸。
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 这里在金门大桥以西，不受湾内海鲫 4/1–7/31 禁捕和每日 5 条的限制。
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: california-halibut
+    activities: [ shore ]
+    note: 夏秋偶尔有。
+  - id: dungeness-crab
+    activities: [ shore ]
+    note: 只在开季期间、用蟹套（crab snare）或 hoop net；季节和临时蟹笼禁令见物种页。
+  - id: rock-crab
+    activities: [ shore ]
+  - id: jacksmelt
+    activities: [ shore ]
+best_time: 鲈鱼 5–10 月，海鲫 12 月–次年 4 月；涨潮前后浪小的日子。
+access: 金门国家游乐区（GGNRA）Presidio 内，从 Lincoln Blvd 拐 Bowley St 到 Gibson Rd 的停车场，免费，周末早满。16 岁以上需要执照。海滩北段为天体区。
+mpa:
+  status: none
+  note: 不在海洋保护区内，也不属于旧金山湾内水域（湾内水域从金门大桥往东算）。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs
+hazards:
+  - 离岸流强、水冷，NPS 不建议在这里游泳；不要涉水抓鱼，不要背对海浪。
+  - 北端礁石附近涨潮会被截断。
+tips:
+  - 往东一过金门大桥就进入旧金山湾：珍宝蟹全年禁捕、海鲫 4/1–7/31 禁捕，别弄混。
+sources:
+  - title: NPS Golden Gate - Fishing（钓鱼规定与执照）
+    url: https://www.nps.gov/goga/planyourvisit/fishing.htm
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（珍宝蟹 §29.85、海鲫 §27.60）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+verified: 2026-12-14
+tide_station: { id: "9414290", name: SAN FRANCISCO (Golden Gate), distance_km: 2.2 }

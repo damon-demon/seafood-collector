@@ -1,0 +1,85 @@
+name_zh: 凯氏蛾螺
+name_en: Kellet's Whelk
+scientific: Kelletia kelletii
+aliases: [ 凯莱特蛾螺, 南加大海螺, 响螺, Kellett's whelk ]
+category: snail
+edibility: 4
+edibility_note: 螺肉（腹足）厚实爽脆，切片白灼或爆炒很像国内的响螺片；南加的活海鲜市场常年有卖。只能潜水在潮下采，而且有禁采期。
+activities: [ dive ]
+summary: 南加海藻林和礁石上最大的蛾螺，螺肉做螺片一流；每年 3 月中旬到 6 月底繁殖期禁采，潮间带也不能采。
+identification: |
+  壳纺锤形、厚重，螺塔尖，体螺层肩部有一圈圈粗大的瘤状突起，前端有较长的水管沟；CDFW 记录最大壳长约 6.9 英寸（17.5 cm），常见 8–12 cm。
+  壳白色到黄褐色，但活体外面常被苔藓虫、海绵、藻类覆盖，看起来灰扑扑的；有角质口盖。
+  雌螺比雄螺大。春季（3–5 月）常 15–20 对聚在一起交配产卵，在礁石或空壳上产一簇簇椭圆形的卵囊。
+lookalikes:
+  - name: 大海螺（Wavy Turban Snail）
+    species: wavy-turban-snail
+    note: 同在南加海藻林里，但壳是圆锥形（像陀螺）、没有长水管沟，口盖是厚厚的石灰质；属于 turban snail，全年开放、潮间带也能采，规定比凯氏蛾螺宽松。
+  - name: 加州蛙螺（California Frogsnail）
+    scientific: Crossata ventricosa
+    note: 也是南加潮下的大型螺，壳更胖、表面有粗瘤和两侧纵肋；按"其他软体动物"每日 35 个，同样不在潮间带可采名单内。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/215592719/medium.jpg
+      credit: (c) Shellnut, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/215592719
+habitat: 南加的海藻林、礁石区及礁石旁的沙地，有时半埋在沙或碎壳里；极少出现在潮间带，主要在水深约 3–70 m。分布从 Point Conception 到墨西哥下加州中部，1980 年前后在 Monterey 也发现了种群（数量少、补充差）。
+distribution:
+  ca: [ central, socal ]
+how_to:
+  methods: 自由潜或水肺潜水，在礁石边缘、沙石交界处和海藻林底部用手捡；它们是食腐动物，常聚在死鱼、海胆碎壳周围。必须在低潮线外 1,000 英尺以外的水域采（潮间带禁采）。
+  gear: 潜水装备（南加约 5 mm 湿衣）、网袋、手套、潜水旗/浮标。
+  best_time: 开放季 7 月 1 日至次年 3 月 15 日后的第一个周三；秋冬南加能见度和水温较好时最适合。
+  tips: 只拿大的，春季聚群繁殖的地方别去打扰（本来也在禁采期）。龙虾 hoop net 里经常顺带进来蛾螺，但软体动物法规上只能徒手或钓钩采，hoop net 里的能不能留下没有明文（见法规），建议放回。
+eating:
+  taste: 螺肉（腹足）紧实、脆、鲜甜，内脏部分有苦味一般不吃。
+  prep: 冷水下锅煮到螺肉能拉出来（约 10–15 分钟），敲壳或用钩子取肉；去掉口盖、尾部的内脏团和螺肠，从头部纵向切开，去掉里面一对淡黄白色的唾液腺，用盐搓洗去黏液，切薄片。
+  recipes: [ 白灼螺片蘸芥辣酱油, XO 酱爆螺片, 响螺炖鸡汤, 凉拌螺片 ]
+safety:
+  level: caution
+  notes:
+    - 北大西洋、日本等地部分蛾螺科（如 Neptunea 属）的唾液腺含四胺（tetramine），吃了会头晕、视物模糊；凯氏蛾螺是否含有未能核实，保险起见处理时把腺体去掉。
+    - 它以动物尸体和受伤的贝类为食；在 CDPH 对该海域发布贝类毒素警告时不建议吃。
+    - 潜水注意海况、涌浪和船只，结伴下水、使用潜水旗。
+regulations:
+  ca:
+    status: restricted
+    status_note: 有固定禁采期：只在 7 月 1 日至次年 3 月 15 日之后的第一个周三开放（§29.17），2026-27 季到 2027-03-17（周三）结束。凯氏蛾螺不在 §29.05(b)(1) 潮间带可采名单内，潮间带（高潮线至低潮线外 1,000 英尺）全年不能采，只能潜水在更远的水域采。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License）；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）；潜水时执照可放在船上，或岸潜时放在离下水点 500 码内
+    min_size: 无尺寸限制
+    bag_limit: 每人每日 35 个（手册汇总表 Whelk, Kellet's：35 whelks，按 §29.05(a) 一般限额）；持有量不得超过一天的限额
+    seasons:
+      - activities: [ dive ]
+        area: 低潮线外 1,000 英尺以外的水域
+        open:
+          - { from: "07-01", to: "03-17" }
+        note: 2026-27 季为 2026-07-01 至 2027-03-17（周三）。规则：每年 7 月 1 日开放，至 3 月 15 日之后的第一个周三结束；之后到 6 月 30 日禁采（下一季 2027-07-01 开放）。
+      - activities: [ tidepool ]
+        area: 潮间带：tidepool 及高潮线（MHHW）至低潮线（MLLW）外 1,000 英尺以内的区域
+        open: []
+        note: 凯氏蛾螺不在潮间带可采名单内，全年不能采。
+    methods: 按 §29.10(a)，海洋软体动物只能用钓线（hook and line）或徒手（with the hands）采集。未能核实：龙虾 hoop net 里顺带捕到的蛾螺能否留下（hoop net 不是软体动物的合法方式），建议放回。Yankee Point（Monterey 县）以北不能用水肺（scuba）采，只能浮潜/自由潜；以南（含整个南加）可以用水肺。
+    other:
+      - 州立海洋保护区（SMR）内禁止采集任何无脊椎动物；海峡群岛和南加沿岸 MPA 很多，出发前查 CDFW MPA 地图。
+      - CDFW 资料显示凯氏蛾螺生长很慢，有研究认为性成熟后要至少 20 年才长到约 3.5 英寸（9 cm）；3–5 月是繁殖期，这也是禁采期的由来。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10、§29.17，无脊椎动物汇总表 Whelk, Kellet's）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.17 Kellet's Whelk（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.17
+      - title: 14 CCR §29.05 General（潮间带可采名单）（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.05
+      - title: 14 CCR §29.10 Mollusks General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.10
+      - title: CDFW Status of the Fisheries Report 2008：Kellet's Whelk（生物学、分布、休闲采集说明）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=34437&inline
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/2305775/medium.jpg
+  credit: (c) Femorale, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/2305775

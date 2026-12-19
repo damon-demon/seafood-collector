@@ -1,0 +1,103 @@
+name_zh: 帝王鲑
+name_en: Chinook Salmon
+scientific: Oncorhynchus tshawytscha
+aliases: [ 国王三文鱼, King Salmon, 帝王三文鱼, 奇努克鲑, 大鳞大麻哈鱼, 三文鱼 ]
+category: fish
+fish_group: anadromous
+edibility: 5
+edibility_note: 野生帝王鲑油脂丰富、肉色橙红，是三文鱼里最好吃的品种之一；海里刚钓上的状态最好。
+activities: [ boat, shore ]
+summary: 加州海洋休闲钓的头号目标之一，北加到中加外海出船拖钓或 mooching；季节每年由 PFMC/NMFS 和 CDFW 决定，2026 年季已结束，目前（2026 年 12 月）全州关闭。
+identification: |
+  海洋期体色银亮，背部蓝绿到灰绿，背部、背鳍和尾鳍上下两叶都有黑色斑点。
+  下颌牙齿根部的牙龈是黑色（"黑嘴"），这是和银鲑（coho）最可靠的区别。加州常见 8–25 磅，大鱼可达 40 磅以上。
+lookalikes:
+  - name: 银鲑（Coho / Silver Salmon）
+    scientific: Oncorhynchus kisutch
+    note: 下颌牙龈是白色或灰白，尾鳍只有上叶有少量斑点、尾柄较粗。加州海洋全年禁止保留银鲑，钓到必须立即放回。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/728795606/medium.jpg
+      credit: (c) Samuel Taylor, some rights reserved (CC BY-NC), uploaded by Samuel Taylor
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/728795606
+  - name: 硬头鳟（Steelhead）
+    scientific: Oncorhynchus mykiss
+    note: 头较小、牙龈白色，尾鳍斑点呈放射状排列；海洋中禁止保留。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/425305836/medium.jpeg
+      credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/425305836
+habitat: 外海冷水上升流区，离岸几英里到 20 多英里、水深 30–200 英尺（约 9–60 m）的中上层，追随 anchovy、磷虾、鲱鱼群；秋季成熟鱼在河口（如旧金山湾口、Klamath 河口）外聚集准备洄游上溯。
+distribution:
+  ca: [ norcal, bayarea, central ]
+how_to:
+  methods: |
+    拖钓（trolling）：用 downrigger 或 diver 把羽毛钩/章鱼裙（hoochie）、匙形假饵、整条或切片 anchovy 配 flasher 拖到鱼所在水层。
+    Mooching（漂流饵钓）：停船漂流，用斜切 anchovy 或鲱鱼配滑动铅上下钓；在 40°10′ 至 Point Conception 之间用饵（非拖钓）时必须用无倒刺圆形钩（circle hook）。
+    岸钓：湾区 Pacifica 码头和附近海滩在鲑鱼季、饵鱼靠岸时偶有人钓上，属可遇不可求。
+  gear: 拖钓用 7–9 英尺软调拖钓竿配 20–30 磅线和 downrigger；mooching 用 8–10 英尺软竿配 15–25 磅线、2–6 oz 香蕉形 mooching 铅、2 个无倒刺钩。Point Conception 以北钓鲑鱼每人只能用一根竿。
+  best_time: |
+    开放期内，春夏（饵鱼靠近外海）和秋季（成熟鱼在河口外集结）最好；清晨最佳，跟着鸟群和饵鱼群找鱼。
+    出发港口：北加 Crescent City、Trinidad、Eureka（Humboldt Bay）、Shelter Cove、Fort Bragg（Noyo Harbor）、Bodega Bay；湾区 Sausalito、Berkeley、Emeryville、San Francisco Fisherman's Wharf、Half Moon Bay（Pillar Point）；中加 Santa Cruz、Moss Landing、Monterey。CPFV 多为半日或一日船。
+  tips: 季节、限额和开放区段每年都变，年中还可能因渔获达到 harvest guideline 提前关闭；出发前必须查 CDFW 鲑鱼页面或打鲑鱼热线。内陆河流（如 Sacramento、Klamath 河）的鲑鱼另有内陆法规，本页只讲海洋。
+eating:
+  taste: 肉色橙红，脂肪丰富、口感滑嫩，鱼腩和鱼颈最肥。
+  prep: |
+    钓上立刻切鳃放血、冰鲜。法规禁止在船上切片，必须整条带上岸再处理。
+    野生鲑鱼可能有异尖线虫（Anisakis），想做刺身必须先冷冻（-20°C / -4°F 以下至少 7 天，或按 FDA 更低温方案）。
+  recipes: [ 三文鱼刺身（先冷冻）, 香煎三文鱼, 三文鱼头豆腐味噌汤, 盐烤鱼腩, 自制烟熏三文鱼 ]
+safety:
+  level: caution
+  notes:
+    - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
+    - 北加外海浪大雾多，出海注意海况和沙洲（bar）通航警告。
+regulations:
+  ca:
+    status: closed
+    status_note: |
+      2026 年海洋休闲鲑鱼季已全部结束（CDFW 鲑鱼页面："The 2026 recreational ocean salmon fishery has concluded"），自 2026 年 11 月 1 日起全州关闭，直到 2027 年季开放。
+      14 CCR §27.80(f) 目前预设 2027 年开放日期：40°10′（Cape Mendocino 附近）以南自 2027 年 4 月 3 日起、40°10′ 以北（Klamath Management Zone）自 2027 年 5 月 1 日起；但 2027 年完整季节、限额和尺寸要等 PFMC 2027 年春季（约 4 月）会议决定、NMFS 和 CDFW 公布后才确定，可能被修改，以届时官方公告为准。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头（public pier）钓鱼免执照，但季节、尺寸、限额照样适用。
+    min_size: 2026 年季为 20 英寸（约 51 cm）全长；§27.80(f) 预设 2027 年 Point Arena 以南为 24 英寸（约 61 cm）全长、Point Arena 以北为 20 英寸全长（待 2027 年确认）。
+    bag_limit: 开放期间每日 2 条（除银鲑以外的任何鲑鱼；银鲑和硬头鳟一律不得保留）。在海上船上最多持有 1 份每日限额；上岸后最多持有 2 份每日限额。
+    seasons:
+      - zones: [ northern ]
+        area: 北纬 40°10′（Cape Mendocino 附近）以北，含 Humboldt Bay（Klamath Management Zone）
+        open: []
+        note: 目前关闭。2026 年原定 6/13–7/19、8/1–8/31，7 月 28 日 CDFW 公告提前关闭，8 月未开放；9–10 月关闭。§27.80(f) 预设 2027 年 5 月 1 日起开放（待 PFMC 2027 年确认）。
+      - zones: [ mendocino ]
+        area: 北纬 40°10′ – Point Arena（Fort Bragg 管理区）
+        open: []
+        note: 目前关闭。2026 年开放 6/13–7/19 和 8/1–8/9（8 月其余日子经 in-season 调整关闭）；9–10 月关闭。§27.80(f) 预设 2027 年 4 月 3 日起开放（待 PFMC 2027 年确认）。
+      - zones: [ san-francisco ]
+        area: Point Arena – Pigeon Point（旧金山管理区）
+        open: []
+        note: 目前关闭。2026 年开放 6/27–7/22 和 8/1–8/23（原定到 8/31，联邦提前关闭）；秋季 9/1–10/31 只开放 Point Reyes（北纬 38°02′）至 Pigeon Point 段，Point Arena 至 Point Reyes 段关闭。§27.80(f) 预设 2027 年 4 月 3 日起开放（待 PFMC 2027 年确认）。
+      - zones: [ central, southern ]
+        area: Pigeon Point – 美墨边界（Monterey 管理区）
+        open: []
+        note: 目前关闭。2026 年开放 5/16–8/31 和 9/1–9/30。§27.80(f) 预设 2027 年 4 月 3 日起开放（待 PFMC 2027 年确认）。Point Conception 以南基本没有鲑鱼渔场。
+    methods: |
+      只能用钓竿钓（angling），不能用鱼枪或弓箭。Point Conception 以北钓鲑鱼或船上有鲑鱼时：每人只能用一根竿，最多两个单尖单柄无倒刺钩（barbless）。
+      40°10′ 至 Point Conception 之间用饵且不是拖钓（如 mooching）时：最多两个单尖单柄无倒刺圆形钩（circle hook），两钩间距不超过 5 英寸（约 13 cm）且固定绑死。
+      铅坠不得超过 4 磅（约 1.8 kg），除非用独立吊线挂铅、中鱼时自动脱钩的释放装置（downrigger 等）。
+    other:
+      - 鲑鱼不能在船上切片，必须整条带上岸。
+      - 某区域不开放鲑鱼时，船上有鲑鱼就不能在该区域下任何钓具（例如带着鲑鱼去关闭区钓石斑也不行）。
+      - Smith River 河口、Klamath River 河口周边海域全年禁钓鲑鱼，8 月禁区扩大为 Klamath Control Zone；Eel River 河口周边 8–9 月禁钓。
+      - 多日船（multi-day trip）多倍持有规定不适用于鲑鱼。
+      - 季节可能随时 in-season 调整：NMFS 鲑鱼热线 (800) 662-9825，CDFW 鲑鱼热线 (707) 576-3429，网站 wildlife.ca.gov/oceansalmon。
+    sources:
+      - title: CDFW 海洋鲑鱼法规页面
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Salmon
+      - title: CDFW 海洋法规 in-season 变更（2026 年鲑鱼季调整）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§27.75、§27.80、§27.15、§28.65、§28.90）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/561290071/medium.jpg
+  credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/561290071

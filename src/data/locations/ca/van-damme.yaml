@@ -1,0 +1,66 @@
+state: ca
+region: norcal
+zone: mendocino
+name_zh: Van Damme 州立公园海湾（Little River）
+name_en: Van Damme State Park Beach
+kind: dive-site
+activities: [ dive, tidepool, shore ]
+coords: { lat: 39.2735, lng: -123.7912 }
+summary: 门多西诺最经典的岸潜点，海湾受保护、入水平缓适合新手；以前是采鲍鱼圣地（现已全面禁采），现在潜水打紫海胆、采石扇贝、叉石斑。
+species:
+  - id: purple-sea-urchin
+    activities: [ dive, tidepool ]
+    note: Mendocino 县潜水采紫海胆每日 40 加仑、无持有上限；潮间带徒手采按一般限额 35 个。清海胆有助海藻林恢复。
+  - id: red-sea-urchin
+    activities: [ dive ]
+  - id: rock-scallop
+    activities: [ dive ]
+    note: 每日 10 个，只能用手、潜水刀或 abalone iron 撬。Yankee Point 以北用水肺（scuba）只准采海胆、石扇贝和 Cancer 属蟹。
+  - id: black-rockfish
+    activities: [ dive, shore ]
+    note: 潜水者（鱼枪）和岸钓不受石斑季节、水深限制。
+  - id: blue-rockfish
+    activities: [ dive ]
+  - id: lingcod
+    activities: [ dive ]
+  - id: cabezon
+    activities: [ dive, shore ]
+  - id: kelp-greenling
+    activities: [ dive, shore ]
+  - id: california-mussel
+    activities: [ tidepool ]
+    note: 海湾两侧礁石；5/1–10/31 隔离期不能吃。
+  - id: black-turban-snail
+    activities: [ tidepool ]
+    note: 海湾两侧礁石很常见，潮间带可采，蝾螺类每日 35 个。
+  - id: china-rockfish
+    activities: [ dive ]
+    note: 礁石缝里，鱼枪；计入石斑类合计每日 10 条，潜水不受船钓季节水深限制。
+  - id: gopher-rockfish
+    activities: [ dive ]
+  - id: striped-seaperch
+    activities: [ dive, shore ]
+    note: 礁石边和海藻里，岸钓用虫饵或虾。
+best_time: 夏末到秋季（8–10 月）涌浪最小、能见度最好；赶海看冬季大潮负潮。
+access: 州立公园 vehicle day use $10；海滩停车场在 1 号公路西侧。开放时间官网同时写了 "6 AM to Sunset" 和 "8 AM to 9 PM"，以现场为准（公园电话 707-937-0851）。海湾有受保护的皮划艇下水点，夏季 Kayak Mendocino 在停车场出租。
+mpa:
+  status: partial
+  note: 整个海湾都在 Van Damme SMCA 内，但这个 SMCA 规定"按现行法规允许商业和休闲捕捞"，只禁止商业采集 bull kelp 和 giant kelp——休闲潜水、钓鱼、赶海按一般法规即可。公园陆地部分的物品（岩石、贝壳、植物等）受州法保护不能带走。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Van-Damme
+hazards:
+  - 海藻缠绕、涌浪和冷水（常年 10 ℃ 左右），需厚湿衣，结伴下水。
+  - 只在指定区域潜水，留意公园地图上的警示。
+tips:
+  - 红鲍鱼（red abalone）全州禁采至少到 2036 年 4 月 1 日，不能采、不能带，看到只能看。
+  - 北部 Mendocino/Sonoma 一带紫海胆泛滥，CDFW 放宽了限额，多采多帮海藻林。
+sources:
+  - title: CDFW Van Damme SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Van-Damme
+  - title: California State Parks - Van Damme SP
+    url: https://www.parks.ca.gov/?page_id=433
+  - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（海胆 §29.06、无脊椎 §29.05）
+    url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-11
+tide_station: { id: TWC0777, name: "Mendocino, Mendocino Bay", distance_km: 3 }

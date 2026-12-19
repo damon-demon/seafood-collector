@@ -1,0 +1,64 @@
+name_zh: 横纹沙鲈
+name_en: Barred Sand Bass
+scientific: Paralabrax nebulifer
+aliases: [ Sand Bass, Sandies, 沙鲈, 沙底鲈 ]
+category: fish
+fish_group: nearshore
+edibility: 3
+edibility_note: 白肉、味道清淡，适合炸、红烧、做鱼汤；肉质比海藻鲈略松。
+activities: [ shore, boat ]
+summary: 南加沙底和海湾里的常见鲈鱼，夏季产卵季成群聚集时最好钓；与海藻鲈合计限额，且自己另有每日最多 4 条的子限额。
+identification: |
+  体色灰绿到灰褐，体侧有数条模糊的深色竖条纹（barred），背上没有海藻鲈那种浅色方斑，腹部浅色。
+  第一背鳍第 3 根硬棘明显比其他棘长很多，这是和海藻鲈最好认的区别。常见 1–3 磅，最大约 26 英寸（约 66 cm）。
+lookalikes:
+  - name: 海藻鲈（Kelp Bass / Calico Bass）
+    species: kelp-bass
+    note: 背上有浅色方形斑块、第 3、4 背棘差不多长，多在海藻林和礁石区；两者合计每日 5 条。
+  - name: 斑点沙鲈（Spotted Sand Bass）
+    scientific: Paralabrax maculatofasciatus
+    note: 全身密布深色圆点，几乎只在海湾和潟湖（San Diego Bay、Mission Bay、Newport Bay）里；也计入 5 条合计限额。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/336062813/medium.jpg
+      credit: (c) koakinley, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/336062813
+habitat: 南加沿岸沙底与礁石、海藻交界处、人工鱼礁、防波堤和海湾，常见水深 20–100 英尺（约 6–30 m）；夏季在沙质平地上大群产卵聚集。
+distribution:
+  ca: [ socal ]
+how_to:
+  methods: 船钓在沙地与结构物交界处用软饵（swimbait、grub）贴底拖或跳底，也可用活 anchovy、鱿鱼条；岸钓在防波堤、海湾码头和港口石堤抛软饵。
+  gear: 中轻型路亚竿配 12–20 磅线，3–5 英寸软饵配 1/2–1 oz 铅头钩；用饵时 1/0–2/0 钩配滑动铅或 dropper loop。
+  best_time: 6–8 月产卵季最集中（如 Huntington Flats、Silver Strand 一带的沙地），其余月份在海湾、港口全年都能钓到。
+  tips: 产卵聚集时容易一下钓很多，注意横纹沙鲈每人每天最多 4 条，加上海藻鲈、斑点沙鲈总共不超过 5 条；小于 14 英寸的要立即放回。
+eating:
+  taste: 白肉、清淡，肉质偏松，新鲜吃最好，冷冻后容易变软。
+  prep: 钓上放血冰鲜；去鳞、去内脏，背鳍硬棘尖锐要小心。偶见肉里有寄生虫，必须煮熟。
+  recipes: [ 豆瓣鱼, 红烧沙鲈, 鱼头豆腐汤, 炸鱼块（fish and chips） ]
+safety:
+  level: caution
+  notes:
+    - 背鳍和鳃盖硬棘尖锐，处理时戴手套。
+    - 不建议生吃，要充分加热。
+    - 南加部分受污染海域（如 Palos Verdes 外海、Santa Monica Bay、San Pedro Bay 一带）可能有 OEHHA 食用量建议（DDT/PCB），常吃前查 OEHHA 鱼类食用建议。
+regulations:
+  ca:
+    status: restricted
+    status_note: 全年开放，但有横纹沙鲈专项子限额：§28.30(c) 规定每人最多 4 条横纹沙鲈，该条款有效至 2028 年 6 月 1 日（届时自动废止，除非另行修订）。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头（public pier）钓鱼免执照，但尺寸和限额照样适用。
+    min_size: 14 英寸（约 36 cm）全长，或 10 英寸（约 25 cm）alternate length（第一背鳍最前硬棘基部到尾鳍最长叶末端的直线距离）。
+    bag_limit: 与海藻鲈、斑点沙鲈合计每日 5 条，其中横纹沙鲈最多 4 条。
+    methods: 钓竿或手线钓（hook and line）、自由潜/水肺鱼枪、弓箭渔具均可。Pigeon Point 以南岸钓或离岸 1,000 码（约 914 m）以内，禁止用金属线/钢丝前导，钩子最宽内径不得超过 1.5 英寸（约 3.8 cm）。
+    other:
+      - 船上可以切鱼片，但每片至少 7.5 英寸（约 19 cm）长，并保留一块 1 英寸见方的鱼皮。
+      - 船钓必须随船备有口径不小于 18 英寸（约 46 cm）的抄网，用来捞小于尺寸的鱼；不得用鱼钩（gaff）钩取小于尺寸的鱼。
+      - 不能在海洋保护区（MPA）内捕捞。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§28.30、§27.65、§28.65、§28.90、§1.62）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/449004516/medium.jpg
+  credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/449004516

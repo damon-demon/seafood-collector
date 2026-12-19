@@ -1,0 +1,78 @@
+name_zh: 蛏子
+name_en: California Jackknife Clam
+scientific: Tagelus californianus
+aliases: [ 加州蛏, 长蛏, 刀蛏, jackknife clam, California tagelus, purplish tagelus（Tagelus subteres） ]
+category: clam
+edibility: 3
+edibility_note: 外形和口感都像国内的蛏子，肉嫩带甜，但常带泥沙、个头偏小；加州钓友更多是挖来当钓比目鱼、黄花鱼的饵。
+activities: [ tidepool ]
+summary: 南加、中加海湾泥滩里竖着住的长条蛏子，法规上属于"其他蛤类"、没有限额，挖来吃或当饵都行。
+identification: |
+  California jackknife clam（T. californianus）：壳长方形、两端圆钝，常见 6–10 cm；壳顶大约在中间，两端都开口合不严；外面一层橄榄褐色、容易剥落的壳皮，里面白色。竖直埋在沙泥里，洞深 15–50 cm，沙面上能看到两个分开的小虹管孔。
+  Purplish tagelus（T. subteres）：更小（约 5–7 cm），壳内带紫色，南加海湾常见。
+  海湾里还有 blunt jackknife clam（Solen sicarius）：壳更窄长、略弯，壳顶在一端，北到 Tomales Bay 一带也有。
+lookalikes:
+  - name: 太平洋竹蛏（Pacific Razor Clam）
+    species: pacific-razor-clam
+    note: 住在北加开阔的浪区沙滩，壳更大更薄、亮棕色；法规完全不同（每日 20 个、头 20 个必须留下，部分海滩单双年开放）。
+  - name: 钝头刀蛏（Blunt Jackknife Clam）
+    scientific: Solen sicarius
+    note: 同样在海湾泥滩，壳更细长、一头平直，挖法和法规相同（按"其他蛤类"）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/139067088/medium.jpg
+      credit: (c) Lexi Menth, some rights reserved (CC BY-NC), uploaded by Lexi Menth
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/139067088
+habitat: 海湾、潟湖、河口内平静的沙泥滩和泥滩，潮间带中低位到浅水潮下，常和鬼虾、海肠、littleneck 类蛤混在一起。开阔浪区沙滩没有。
+distribution:
+  ca: [ central, socal ]
+how_to:
+  methods: 退潮时在泥滩上找成对的小孔（或踩一下会喷水的小孔），用窄铲在孔旁快速往下挖 30 cm 左右，或用 clam gun 对准孔压下去抽出一管泥；蛏子会往下缩，动作要快。挖完把坑填平。
+  gear: 窄头铲或 clam gun、每人一个单独的桶/网袋（法规要求）、高筒潮靴、手套。
+  best_time: 秋冬到春季的负潮；只能在日出前半小时到日落后半小时之间挖。
+  tips: 当饵用的话整只冷藏保存，钓 California halibut、spotfin croaker、corbina 都好用。想吃就放海水里吐沙几小时。国内常见的"撒盐逼蛏子"在加州是否合法没有明文（见法规），不要冒险。
+eating:
+  taste: 肉嫩、带甜，比竹蛏略薄。
+  prep: 海水吐沙 2–3 小时，冲洗外壳；入沸水烫十几秒开壳，剥去黑色的外膜和沙囊，再做菜。
+  recipes: [ 葱油蛏子, 蒜蓉粉丝蒸蛏子, 椒盐炒蛏子, 蛏子豆腐汤 ]
+safety:
+  level: caution
+  notes:
+    - 双壳贝类在赤潮期间可能富集麻痹性贝毒（PSP）和软骨藻酸，加热不能可靠破坏；年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。
+    - 截至 2026-12-14，CDPH 对北海峡群岛（Northern Channel Islands）休闲采集的贻贝、蛤、扇贝、牡蛎的软骨藻酸警告仍未解除。
+    - 海湾泥滩靠近城市，雨后和排污口附近可能有细菌、病毒污染，一定煮熟再吃。
+regulations:
+  ca:
+    status: open
+    status_note: 手册把没有单列的蛤类归为"Clams, Other"：全年开放、无尺寸限制、无数量限额（§29.20(a)）。蛤类通用的时段、工具和装桶规定照样适用。
+    license: 16 岁及以上需加州钓鱼执照（Sport Fishing License），挖饵也需要；Point Arguello 以南持年度执照还需 Ocean Enhancement Validation（1 日、2 日执照不需要）
+    min_size: 无尺寸限制
+    bag_limit: 无数量限额（手册汇总表 Clams, Other：None）。请适量采集。
+    methods: 只能用手动工具：铲（spades、shovels）、锄（hoes）、叉（forks）、耙（rakes）、clam gun/slurp gun、防止塌孔的硬管；禁止液压泵或任何能液化沙子的装置（§29.20(c)）。只能在日出前半小时至日落后半小时挖；夜间在加州任何海滩上都不能携带挖蛤工具。未能核实：往洞里撒盐把蛏子逼出来是否合法——§29.20(c) 规定"除所列手动工具外不得使用其他任何东西"采蛤，建议先问 CDFW（askmarine@wildlife.ca.gov）。
+    other:
+      - 每人必须用自己单独的容器装蛤，不得与他人的混装。
+      - 蛤要保持完整、可测量的状态，直到准备马上烹调（现场去壳带走属违规，当饵也一样）。
+      - 蛤类在潮间带可采名单内。
+      - 旧金山湾、圣巴勃罗湾及金门大桥以东的咸水支流，夜间只能从岸上采集无脊椎动物。
+      - 不能在州立海洋保护区（SMR）或其他禁止采蛤的海洋保护区内采集；Morro Bay、Upper Newport Bay 等海湾内有保护区，出发前查 CDFW MPA 地图。
+    sources:
+      - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§29.05、§29.10、§29.20，无脊椎动物汇总表 Clams, Other）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §29.20 Clams General（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.20
+      - title: CDFW 海洋无脊椎动物休闲法规摘要
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: CDPH 贝类警告列表
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
+      - title: CDPH 2026-10-28 通告：年度贻贝隔离期 10/31 结束，北海峡群岛双壳贝类警告保留
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
+      - title: CDPH 年度贻贝隔离期 FAQ（隔离期不含蛤、牡蛎）
+        url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Annual-Mussel-Quarantine.aspx
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/3803246/medium.jpg
+  credit: (c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/3803246

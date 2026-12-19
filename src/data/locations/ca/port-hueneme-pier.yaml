@@ -1,0 +1,47 @@
+state: ca
+region: socal
+zone: southern
+name_zh: Port Hueneme 码头（Hueneme Beach Park）
+name_en: Port Hueneme Pier
+kind: pier
+activities: [ shore ]
+coords: { lat: 34.142, lng: -119.195 }
+summary: Oxnard 南边 Hueneme Beach Park 的长木码头，免执照，每天 6:00–22:00 开放。钓鲭鱼、银汉鱼、海鲫、corbina、比目鱼，码头两侧沙滩冲浪钓。附近 Ventura Pier 2026 年 11 月风暴受损后关闭，这里成了这一带主要的开放码头。
+species:
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: 不限量。
+  - id: jacksmelt
+    activities: [ shore ]
+  - id: walleye-surfperch
+    activities: [ shore ]
+  - id: barred-surfperch
+    activities: [ shore ]
+    note: 码头根部和两侧沙滩，冬春。
+  - id: california-corbina
+    activities: [ shore ]
+    note: 夏季浅水浪区，沙蟹饵。
+  - id: california-halibut
+    activities: [ shore ]
+    note: 春夏；Point Sur 以南每日 5 条、最小 22 英寸。
+  - id: white-croaker
+    activities: [ shore ]
+best_time: 鲭鱼、银汉鱼夏秋；海鲫冬春；corbina 6–9 月。
+access: 市政府页面写明码头每天 6:00–22:00 开放；海滩停车场（Parking Lot A，有厕所）售日票。列入 CDFW 免执照名单，码头上免执照，但从沙滩钓需要执照（Point Arguello 以南持年度执照还要 Ocean Enhancement Validation）。2026 年秋冬风暴期间码头多次因大浪临时关闭，出发前可打 805-986-6500。
+mpa:
+  status: none
+  note: 码头一带不在海洋保护区内。Ventura 县大陆沿岸没有海洋保护区，最近的是外海 Anacapa 岛的 SMR/SMCA。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Anacapa-Island
+hazards:
+  - 冬季大浪会冲击码头，封闭时不要进入。
+tips:
+  - 公共码头每人最多同时用 2 根竿或 2 个 hoop net；Pigeon Point 以南禁止钢丝前导、钩子最宽内径不超过 1.5 英寸。
+sources:
+  - title: City of Port Hueneme - Port Hueneme Pier
+    url: https://www.ci.port-hueneme.ca.us/927/Port-Hueneme-Pier
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: Los Angeles Times（2026-12-11）超强厄尔尼诺下的加州码头（Ventura Pier 受损关闭）
+    url: https://www.latimes.com/california/story/2026-12-11/as-el-nino-intensifies-these-iconic-california-piers-are-living-on-borrowed-time
+verified: 2026-12-14
+tide_station: { id: "9411065", name: Port Hueneme, distance_km: 1 }

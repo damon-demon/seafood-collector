@@ -1,0 +1,83 @@
+name_zh: 白姑鱼
+name_en: White Croaker
+scientific: Genyonemus lineatus
+aliases: [ Kingfish, Tomcod, 白石首鱼 ]
+category: fish
+fish_group: nearshore
+edibility: 2
+edibility_note: 肉白、软嫩、刺不多，新鲜时炸、煎都还行；但肉质偏软、放久了容易烂，而且南加洛杉矶一带的白姑鱼 DDT、PCBs 严重超标，那里钓的一口都不要吃。
+activities: [ shore, boat ]
+summary: 码头和沙底海湾最常见的"杂鱼"之一，几乎全年都咬、新手很容易钓到；在湾区可以少量吃，在南加 Santa Monica–Seal Beach 一带因为 DDT/PCB 污染，官方建议完全不要吃。
+identification: |
+  体形偏长、侧扁，背部浅灰褐到带金属光泽的银灰色，腹部银白，常带一点淡黄；体侧有隐约的细斜纹（波浪状斜线），不明显。
+  吻钝圆、嘴偏下方，下巴底下有一小簇很细小的须；胸鳍基部上方有一个小黑点。两个背鳍几乎相连，第一背鳍有 12–15 根硬棘。
+  常见 20–30 cm，最大约 41 cm（16 英寸）。
+lookalikes:
+  - name: 皇后鱼（Queenfish）
+    scientific: Seriphus politus
+    note: 南加码头常和白姑鱼混在一起；嘴大、在吻端（不在下方），下巴没有小须，两个背鳍分得很开。不限量。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/402904408/medium.jpg
+      credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/402904408
+  - name: 黄鳍石首鱼（Yellowfin Croaker）
+    scientific: Umbrina roncador
+    note: 体侧有明显的深色斜纹，腹鳍、臀鳍黄色，下巴只有一根短须；多在南加沙滩冲浪区。按一般限额管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/316616732/medium.jpg
+      credit: (c) Jacob Avelar, some rights reserved (CC BY-NC), uploaded by Jacob Avelar
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/316616732
+  - name: 白海鲈（White Seabass）幼鱼
+    species: white-seabass
+    note: 同为石首鱼科，幼鱼体侧有几道深色竖斑，嘴大、在吻端；最小尺寸 28 英寸，钓到小的必须放，千万别当白姑鱼留下。
+habitat: 沙底和泥底的浅水区，海湾、港口、码头下面最多，也在近岸沙滩外几米到 30 多米水深成群活动；喜欢有排污口、河口等营养丰富的地方。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 码头或船上底钓，小钩挂鱿鱼条、虾肉、贻贝肉、沙丁鱼块，放到底慢慢等；鱼群大时一放下去就咬。
+  gear: 6–8 英尺轻型竿、6–12 磅线，#4–#1 小钩，Carolina rig 或高低钩（high-low rig），½–2 盎司铅坠。
+  best_time: 全年都有，夏秋最多；涨潮和清晨、黄昏咬口好。
+  tips: 鱼钩选小号，白姑鱼嘴小、喜欢啃饵；旧金山湾内一根线最多 3 个钩。南加 Santa Monica 到 Seal Beach 之间钓到的白姑鱼请直接放生，别带回家也别送人。
+eating:
+  taste: 肉白、软嫩，味道清淡，新鲜时微甜；放久了肉质变烂、发腥。
+  prep: 钓上立即放血冰镇，当天处理；去鳞、去内脏、去头，剥皮并切掉腹部和背部的脂肪（能降低 PCBs、DDT，但去不掉汞）。
+  recipes: [ 椒盐炸白姑鱼, 香煎白姑鱼, 白姑鱼豆腐汤 ]
+safety:
+  level: caution
+  notes:
+    - 南加重污染区：OEHHA 建议 Santa Monica Pier 以南的 Santa Monica Beach 至 Seal Beach Pier 一带（含 Palos Verdes Shelf 海域）钓的白姑鱼所有人都不要吃（0 份），主要污染物是 DDT 和 PCBs；这一带正是 EPA 的 Palos Verdes Shelf Superfund 污染区，FCEC（pvsfish.org）把白姑鱼列为该区码头"DO NOT EAT"鱼种。
+    - 南加其他区段（OEHHA）：Ventura Harbor 至 Santa Monica Pier、Seal Beach Pier 以南至 San Mateo Point，18–49 岁女性及 1–17 岁儿童每周最多 1 份，50 岁以上女性和 18 岁以上男性每周最多 2 份。
+    - 旧金山湾（OEHHA 2023，PCBs）：所有人每周最多 1 份。
+    - 没有单独建议的其他沿海地点（OEHHA 全州沿海建议，汞）：18–49 岁女性及儿童每周最多 2 份，其他成人每周最多 4 份。（1 份≈烹饪前 8 盎司/227 g 鱼片，且当周不再吃别的鱼。）
+    - 不要吃内脏、鱼卵和鱼皮；DDT、PCBs 主要积在脂肪里。
+regulations:
+  ca:
+    status: open
+    status_note: 白姑鱼没有专门的法规条文，按一般鱼类限额管理；全年开放、无最小尺寸。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头（public pier）钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 按一般限额（§27.60(a)）：每日每种不超过 10 条，且所有鱼类合计不超过 20 条；持有上限同每日限额。
+    methods: 只能钩钓或徒手（§28.65），白姑鱼不在可用手抄网的物种名单里（§28.80）；潜水者可用鱼枪（§28.90）。旧金山湾内一根线最多 3 个钩；公共码头每人最多同时用 2 根竿。
+    other:
+      - 旧金山湾（Golden Gate Bridge 至 Carquinez Bridge）内，日落后 1 小时到日出前 1 小时不能钓鱼，从岸上和码头钓除外（§27.56）——也就是夜里不能在湾内船钓。
+      - Pigeon Point 以南岸钓（含码头、防波堤）或离岸 1,000 码以内：禁止钢丝/金属前导线，钩子内宽不得超过 1.5 英寸（约 3.8 cm）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.56、§27.60、§28.65、§28.80、公共码头执照规定）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+      - title: FCEC（EPA Palos Verdes Shelf 鱼类污染宣导）：哪些鱼能吃
+        url: https://pvsfish.org/fishing/what-fish-are-safe-eat
+      - title: FCEC 码头鱼类建议地图（红区 DO NOT EAT 名单）
+        url: https://pvsfish.org/fishing/fcec-map
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/440510526/medium.jpeg
+  credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/440510526

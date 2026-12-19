@@ -1,0 +1,9 @@
+---
+import { MPA_LABEL } from '../lib/labels';
+interface Props {
+  status: string;
+}
+const { status } = Astro.props;
+---
+
+<span class={`mpa mpa--${status}`}>{MPA_LABEL[status]}</span>

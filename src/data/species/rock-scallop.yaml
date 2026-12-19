@@ -1,0 +1,71 @@
+name_zh: 岩扇贝
+name_en: Rock Scallop
+scientific: Crassadoma gigantea
+aliases: [ 紫铰岩扇贝, Purple-hinge Rock Scallop, Giant Rock Scallop, 石扇贝 ]
+category: clam
+edibility: 5
+edibility_note: 闭壳肌（瑶柱）又大又甜，比市售扇贝鲜得多；但要潜水去撬，而且有贝毒风险，只吃白色闭壳肌最稳妥。
+activities: [ dive ]
+summary: 牢牢粘在礁石上的大型扇贝，伪装得像一块石头，闭壳肌可以有杯口那么大，是加州潜水最好吃的猎物之一。
+identification: |
+  幼贝像普通扇贝一样能游动，长大后右壳牢牢粘在岩石上，壳形变得不规则、厚重，表面长满藤壶、海绵、海藻，看起来像一块石头；壳可达约 10 英寸（约 25 cm）。
+  张开时能看到鲜橙或金黄色的外套膜边缘和一排小眼点，很显眼；壳内铰合部有一块紫色斑（"purple-hinge"名字的由来）。受惊会猛地合壳、喷出水流。
+lookalikes:
+  - name: 斑点海湾扇贝（Speckled / Bay Scallop）
+    scientific: Argopecten ventricosus
+    note: 个头小、壳形规则有放射肋、不粘石头，多在南加海湾的沙泥底和海草床；加州禁止捕捞和持有（14 CCR 29.65）。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/13720191/medium.jpeg
+      credit: (c) BJ Stacey, some rights reserved (CC BY-NC), uploaded by BJ Stacey
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/13720191
+  - name: 野生牡蛎（Native / Olympia Oyster）
+    species: oyster
+    note: 也粘在岩石上，但壳没有放射肋、开口处没有橙色外套膜和眼点，多在海湾里；潮间带可采，默认每日 35 个。
+habitat: 外海礁石区的岩缝、岩壁、大石底下和码头桩上，从极低潮线到约 150 英尺（约 45 m）都有，常见于 10–80 英尺（约 3–25 m）。
+distribution:
+  ca: [ norcal, bayarea, central, socal ]
+how_to:
+  methods: 潜水（自由潜或水肺，Yankee Point 以北也可以用水肺）在礁石缝、岩壁和石头底部找张开的橙色外套膜，用潜水刀或 abalone iron 插进壳底与岩石的粘合处撬下来。
+  gear: 潜水刀或合规的 abalone iron（法规只允许手、潜水刀和 abalone iron）、厚手套、网袋、潜水灯（照岩缝）、潜水服和配重。
+  best_time: 全年开放；选浪小、能见度好的日子。出发前查 CDPH 贝类毒素警告，赤潮期间不要采来吃。
+  tips: 虽然没有尺寸限制，小个的瑶柱只有指甲大，不值得撬；大个的往往藏在岩缝深处或大石底下。刀要贴着岩面插，别把壳撬碎。
+eating:
+  taste: 闭壳肌厚实、甜度高、口感弹嫩，比超市扇贝更鲜更有嚼劲。
+  prep: 用刀贴着上壳切断闭壳肌，打开后只留白色的闭壳肌（瑶柱），内脏、性腺和外套膜（裙边）全部丢掉——贝毒主要积累在这些部位。
+  recipes: [ 黄油蒜蓉香煎瑶柱, 柠檬汁腌扇贝（ceviche）, XO 酱炒带子, 蒜蓉粉丝蒸扇贝 ]
+safety:
+  level: danger
+  notes:
+    - 扇贝是滤食性双壳贝，赤潮时会累积麻痹性贝毒（PSP）和软骨藻酸，加热不能破坏毒素；PSP 严重时可致命。
+    - CDPH 每年 5/1–10/31 的年度隔离期只针对休闲采集的贻贝，不包括扇贝——但这不代表扇贝安全。采前查 CDPH 贝类警告地图或拨 (800) 553-4133。
+    - 只吃白色闭壳肌、丢掉内脏可以降低风险，但不能完全排除。
+    - 礁石区潜水注意涌浪，不要单独下水。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，无尺寸限制。
+    license: 需要加州钓鱼执照（16 岁以上）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 10 个（持有上限同为 10 个；船方申报了 Multi-Day Fishing Trip 的多日航次，最多可持有 3 个日限额，但每天仍只能采 10 个）。
+    methods: 只能用手、潜水刀（dive knife）或 abalone iron 采集；abalone iron 须符合 14 CCR 29.15(e)：长度小于 36 英寸、宽不小于 3/4 英寸、厚不小于 1/16 英寸、所有边缘圆钝无锋口。可自由潜或水肺：岩扇贝是 Yankee Point（Monterey 县）以北少数允许用水肺采集的无脊椎动物之一。潮间带也允许采集。
+    other:
+      - 斑点海湾扇贝（Speckled / Bay scallop）禁止捕捞和持有，别混淆。
+      - 不能在州立海洋保护区（SMR）内采集；SMCA、SMP 按各自规定，出发前查 CDFW 互动地图。
+    sources:
+      - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§29.60、§29.65、§29.05、§27.15 及无脊椎动物法规汇总表）
+        url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
+      - title: CDFW 海洋无脊椎动物休闲法规（§29.05）
+        url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
+      - title: Title 14 CCR §29.60 岩扇贝（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.60
+      - title: Title 14 CCR §29.15 鲍鱼（含 (e) abalone iron 规格，Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-29.15
+      - title: CDPH 年度贻贝隔离期（说明隔离期只针对贻贝）
+        url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Annual-Mussel-Quarantine.aspx
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/255234829/medium.jpg
+  credit: (c) relentlessratking, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/255234829

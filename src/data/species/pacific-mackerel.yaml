@@ -1,0 +1,65 @@
+name_zh: 太平洋鲭鱼
+name_en: Pacific Chub Mackerel
+scientific: Scomber japonicus
+aliases: [ 鲐鱼, 青花鱼, 鲭鱼, Pacific Mackerel, Chub Mackerel ]
+category: fish
+fish_group: pelagic
+edibility: 3
+edibility_note: 油脂丰富、味道浓，盐烤红烧都香；但必须钓上就冰镇，放久了腥味重、还可能组胺中毒。
+activities: [ shore, boat ]
+summary: 中加、南加码头和船钓最常见的群游鱼，咬口凶、拉力足，用串钩一次能上好几条；不限量，也是钓大鱼的好活饵。
+identification: |
+  纺锤形，背部蓝绿色，上半身有约 30 条深色波浪状斜纹，腹部银白（有时带灰色小斑点）。
+  两个背鳍相隔很远，背鳍和臀鳍后方各有一排小鳍（finlets）。常见 25–40 cm，最大约 60 cm。
+lookalikes:
+  - name: 竹筴鱼（Jack Mackerel）
+    species: jack-mackerel
+    note: 侧线上有一整排硬棱鳞（scutes），背部没有波浪纹；同样不限量。
+  - name: 狐鲣（Pacific Bonito）
+    species: pacific-bonito
+    note: 背部是深色斜直条纹而不是波浪纹，个头更大；每日限 10 条，最小 24 英寸叉长或 5 磅（其中可留 5 条不足尺寸的），别弄混。
+habitat: 近岸表中层群游鱼，喜欢较暖的水；常出现在码头、港口、防波堤、海藻林边缘，暖水年份会北上到湾区。
+distribution:
+  ca: [ bayarea, central, socal ]
+how_to:
+  methods: 码头或船上用串钩（sabiki）、小金属片，或小钩挂鱿鱼条、鳀鱼块钓中上层；鱼群来时上钩很快。
+  gear: 7–9 英尺轻中型竿、8–15 磅线、#6–#2 小钩或 sabiki 串钩、小铅坠；冰桶必备。
+  best_time: 夏秋水温高时最多，南加全年都有；清晨、黄昏和鱼群追饵时。
+  tips: 钓上马上放血丢进冰水；旧金山湾内一根线最多 3 个钩，长串钩在湾内不能用；拿来当活饵钓黄尾、比目鱼也很好用。
+eating:
+  taste: 肉色偏深、油脂多，鲜味浓，新鲜时不腥。
+  prep: 钓上立即放血冰镇，回家当天去内脏、去血线；不新鲜的不要吃。生吃需先冷冻（常有异尖线虫）。
+  recipes: [ 盐烤鲭鱼, 红烧鲐鱼, 味噌煮鲭鱼 ]
+safety:
+  level: caution
+  notes:
+    - 鲭鱼类保存不当（常温放几个小时）会产生组胺，引起"鲭鱼中毒"（脸红、头痛、心悸），加热也去不掉；一定要全程冰镇。
+    - 常有异尖线虫等寄生虫，不要生吃未经冷冻的鱼。
+    - OEHHA 南加 Ventura Harbor 至 San Mateo Point 沿岸：18–49 岁女性及 1–17 岁儿童每周最多 2 份、其他成人每周 4 份；圣地亚哥湾（San Diego Bay）内：女性儿童不要吃、其他成人每周 1 份（1 份≈烹饪前 8 盎司/227 g）。
+regulations:
+  ca:
+    status: open
+    status_note: 全年开放，不限量、无最小尺寸（14 CCR §27.60(b) 列为不限量物种）。
+    license: 需要加州钓鱼执照（16 岁以上）；在公共码头钓免执照。Point Arguello 以南海域另需 Ocean Enhancement Validation（1–2 日执照除外）。
+    min_size: 无
+    bag_limit: 不限量（§27.60(b)），Pacific mackerel 和 jack mackerel 都是。
+    methods: 只能钩钓或徒手（§28.65）；鲭鱼不在可用手抄网或手抛网的物种名单里（§28.80），不能用网捞。旧金山湾内一根线最多 3 个钩。
+    other:
+      - 公共码头上每人最多同时用 2 根竿（或 2 根手线）。
+      - 不限量不等于随便浪费：只拿吃得完或当饵用得完的量。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: 14 CCR §27.60 一般限额与不限量物种（Cornell LII）
+        url: https://www.law.cornell.edu/regulations/california/14-CCR-27.60
+      - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-11
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/188918/medium.jpg
+  credit: (c) BJ Stacey, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/188918

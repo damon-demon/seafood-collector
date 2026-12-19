@@ -1,0 +1,157 @@
+state: ca
+region: socal
+zone: southern
+name_zh: 长滩出海码头（Pierpoint Landing、Long Beach Sportfishing）
+name_en: Long Beach Sportfishing Landings (Pierpoint Landing & Long Beach Sportfishing)
+kind: harbor
+activities: [ boat, shore ]
+coords: { lat: 33.7629, lng: -118.196 }
+summary: 洛杉矶港东边的两个 party boat 码头——Rainbow Harbor 的 Pierpoint Landing 和长滩港 Berth 55 的 Long Beach Sportfishing。半日、3/4 日船钓 Horseshoe Kelp、沉船和石油平台周边的加州鲈、沙鲈，全日和过夜船去 Catalina 钓黄尾和石斑，冬季还有深水 sanddab 船；附近 Belmont、Shoreline Village 等码头免执照岸钓。
+species:
+  - id: kelp-bass
+    activities: [ boat ]
+    note: 本地钓场和 Catalina 海藻林边。
+  - id: barred-sand-bass
+    activities: [ boat ]
+    note: Horseshoe Kelp 和本地沙底，夏季最好。
+  - id: yellowtail
+    activities: [ boat ]
+    note: 夏秋为主，暖水年份 12 月初过夜船仍有。
+  - id: pacific-bonito
+    activities: [ boat ]
+    note: 沉船、石油平台周边。
+  - id: ocean-whitefish
+    activities: [ boat ]
+  - id: california-scorpionfish
+    activities: [ boat ]
+    note: 俗称 sculpin，鳍刺有毒，抓时戴手套。
+  - id: california-sheephead
+    activities: [ boat ]
+    note: 船钓 1 月 1 日到 2 月底关闭。
+  - id: vermilion-rockfish
+    activities: [ boat ]
+    note: 南部管理区 10/1–12/31 只能在 50 英寻以外；1/1–3/31 船钓全关。
+  - id: bocaccio
+    activities: [ boat ]
+    note: 冬季过夜船 300 英尺以深的深水石斑，季节水深限制同上。
+  - id: lingcod
+    activities: [ boat ]
+    note: 过夜船深水石斑时兼钓；季节水深限制同石斑。
+  - id: pacific-barracuda
+    activities: [ boat ]
+    note: 夏秋暖水时。
+  - id: pacific-sanddab
+    activities: [ boat ]
+    note: 冬季 Ahra-Ahn 专门的 sanddab 船，约 300 英尺深。
+  - id: pacific-bluefin-tuna
+    activities: [ boat ]
+    note: 夏秋多日船、离岸船，看水温。
+  - id: california-halibut
+    activities: [ boat, shore ]
+  - id: pacific-mackerel
+    activities: [ shore ]
+    note: Belmont Pier、Shoreline Village 码头。
+best_time: 加州鲈、沙鲈、黄尾 5–10 月；离岸金枪鱼夏秋看水温；10–12 月深水石斑（50 英寻以外）和 sanddab；1–3 月船钓石斑关闭，只剩 sanddab、whitefish 等。
+access: Pierpoint Landing 在 Rainbow Harbor（200 Aquarium Way，Aquarium of the Pacific 旁），旁边停车场按时长收费；Long Beach Sportfishing 在长滩港 Berth 55（555 Pico Ave，710 高速尽头附近，Berth 55 Seafoods 旁），免费停车。都要开船前 1 小时报到；船票只含饵，执照（16 岁以上，不论是否下竿）、租竿和钓组在 landing 现场买/租。Long Beach Sportfishing 船上不准自带冰箱和外食，船上厨房只收现金。免执照岸钓：Belmont Pier、Shoreline Village Pier 1–3、Shoreline Aquatic Park Pier 1–2、Pier J 南北钓鱼码头、Alamitos Bay（72nd Street）东西防波堤（与陆地相连的石堤段要执照）。
+mpa:
+  status: nearby
+  note: 长滩港、Rainbow Harbor 和沿岸码头不在保护区内。东南边 Huntington Beach 湿地有 Bolsa Bay SMCA（只准在指定岸边竿钓鱼类，禁止划船、涉水、潜水，20:00–6:00 关闭）和 Bolsa Chica Basin SMCA（No-Take）；西边 Palos Verdes 半岛的 Point Vicente SMCA（No-Take）全禁，紧接的 Abalone Cove SMCA 只准手抄网捞鱿鱼、潜水叉白海鲈和远洋鱼类。出租船常去的 Catalina 岛有 Casino Point、Lover's Cove、Blue Cavern、Long Point 等多个保护区，由船长避开。
+  url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+hazards:
+  - 长滩港是集装箱大港，航道里大船和拖轮多。
+  - 去 Catalina 要过 San Pedro Channel，午后风浪大，晕船的提前吃药。
+tips:
+  - FCEC（DDT/PCB 污染鱼类教育计划）把 Rainbow Harbor、Belmont Pier、Pier J、Seal Beach Pier 等长滩一带码头列为"红区"，码头上钓的鱼按 pvsfish.org 的建议控制食用量；加州鲈、比目鱼、鲭鱼、bonito、石斑类、sculpin 在其"较健康鱼类"名单上。
+  - 南部管理区 2026 石斑类：1/1–3/31 船钓关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；羊头鱼船钓 1/1–2 月底关闭。岸钓不受季节水深限制。
+  - Giant sea bass（巨型黑鲈）、garibaldi 全州禁捕，误钓立即放生。
+operators:
+  - name: Pierpoint Landing
+    url: https://www.pierpoint.net/
+    booking_url: https://pierpoint.fishingreservations.com/sales/
+    phone: "(562) 983-9300"
+    landing: 200 Aquarium Way, Long Beach（Rainbow Harbor）
+    boats: [ City of Long Beach, Enterprise, Toronado ]
+    trips:
+      - type: half-day
+        name: AM Half Day
+        depart: "10:00"
+        targets: [ barred-sand-bass, kelp-bass, california-scorpionfish, pacific-bonito ]
+        season: 全年
+        note: City of Long Beach 跑 Horseshoe Kelp 和本地沉船、石油平台；10:00 是 12 月班表，其他季节以班表为准。
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "06:00"
+        duration: 约 10 小时
+        targets: [ kelp-bass, barred-sand-bass, yellowtail, california-sheephead, vermilion-rockfish ]
+        season: 全年
+        note: Enterprise，本地或 Catalina。南部管理区 1/1–3/31 船钓石斑关闭，10/1–12/31 近岸石斑关闭、陆架石斑/Lingcod 只能在 50 英寻以外；羊头鱼船钓 1/1–2 月底关闭。
+      - type: overnight
+        name: Overnight
+        depart: "21:00"
+        duration: 约 22 小时（次日傍晚回港）
+        targets: [ yellowtail, vermilion-rockfish, ocean-whitefish, california-sheephead ]
+        note: Toronado 跑 Catalina 和外海，季节性开（12 月中旬后班次很少），以班表为准；石斑季节和水深限制同上。
+    note: 官网另列全日和多日船（夏秋离岸金枪鱼、dorado、黄尾），季节性开。
+  - name: Long Beach Sportfishing
+    url: https://www.longbeachsportfishing.org/
+    booking_url: https://longbeach.fishingreservations.net/sales/
+    phone: "(562) 432-8993"
+    landing: 555 Pico Ave, Long Beach（长滩港 Berth 55）
+    boats: [ Victory, El Patron, Eldorado, Ahra-Ahn ]
+    trips:
+      - type: three-quarter
+        name: 3/4 Day
+        depart: "06:00"
+        duration: 约 10 小时
+        targets: [ yellowtail, kelp-bass, barred-sand-bass, pacific-barracuda, ocean-whitefish, california-sheephead ]
+        season: 全年
+        note: Victory，本地或 Catalina 由船长决定。石斑季节和水深限制见 Pierpoint 一栏。
+      - type: full-day
+        name: Full Day Catalina Island Freelance
+        depart: "07:00"
+        duration: 约 11 小时
+        targets: [ yellowtail, kelp-bass, vermilion-rockfish ]
+        season: 全年
+        note: El Patron，限载约 21 人；水面鱼和 300 英尺以深的底层石斑都钓，带 8–16 盎司铅。
+      - type: overnight
+        name: Overnight
+        depart: "20:00"
+        duration: 约 23 小时（次日傍晚回港）
+        targets: [ vermilion-rockfish, bocaccio, lingcod, ocean-whitefish ]
+        note: Eldorado 冬季主打 300 英尺以深的石斑（10/1–12/31 只能在 50 英寻以外，1/1–3/31 关闭）；自带睡袋和枕头，船票须预付，燃油附加费另收。
+      - type: specialty
+        name: Sandab
+        depart: "09:00"
+        duration: 约 8 小时
+        targets: [ pacific-sanddab ]
+        season: 冬季
+        note: Ahra-Ahn 专钓 sanddab，水深约 300 英尺，用 1–2 磅铅和 sanddab 串钩；满 10 人成行，须网上订。
+      - type: multi-day
+        name: 2 Day / 2.5 Day
+        targets: [ yellowtail, pacific-bluefin-tuna ]
+        season: 季节性（夏秋）
+        note: 离岸多日船，以班表为准。
+    note: 另有 1/2 日船（季节性）和 6 人小船包船；船上厨房只收现金。
+sources:
+  - title: Pierpoint Landing
+    url: https://www.pierpoint.net/
+  - title: Pierpoint Landing 交通与停车
+    url: https://www.pierpoint.net/directions.php
+  - title: Pierpoint Landing 订票时刻表（FishingReservations）
+    url: https://pierpoint.fishingreservations.com/sales/
+  - title: Long Beach Sportfishing
+    url: https://www.longbeachsportfishing.org/
+  - title: Long Beach Sportfishing 订票时刻表（FishingReservations）
+    url: https://longbeach.fishingreservations.net/sales/
+  - title: CDFW Point Vicente SMCA / Abalone Cove SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Point-Vicente-Abalone-Cove
+  - title: CDFW Bolsa Bay SMCA / Bolsa Chica Basin SMCA
+    url: https://wildlife.ca.gov/Conservation/Marine/MPAs/Bolsa-Bay-Bolsa-Chica-Basin
+  - title: CDFW 免执照公共码头/防波堤名单
+    url: https://wildlife.ca.gov/Fishing/Ocean/Beach-Fishing
+  - title: FCEC - Which Fish are Safe to Eat
+    url: http://pvsfish.org/fishing/what-fish-are-safe-eat
+  - title: CDFW 石斑类（Groundfish）2026 季节总表
+    url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Groundfish-Summary
+verified: 2026-12-14
+tide_station: { id: "9410686", name: "Long Beach, Inner Harbor", distance_km: 1.6 }

@@ -1,0 +1,84 @@
+name_zh: 白鲟
+name_en: White Sturgeon
+scientific: Acipenser transmontanus
+aliases: [ 鲟鱼, 鲟龙鱼, 白色鲟鱼, Sturgeon ]
+category: fish
+fish_group: anadromous
+edibility: 4
+edibility_note: 以前是湾区钓友心中的顶级食用鱼，肉厚无细刺；但目前加州只能钓放，任何白鲟都不能带走，想吃只能买养殖的。
+activities: [ shore, boat ]
+summary: 北美最大的淡水/河口鱼，旧金山湾、San Pablo 湾、Suisun 湾和 Delta 的"巨物"，能长到 2 m 以上、活上百年；2024 年起禁止留鱼，现在只能在季内钓放（catch-and-release）。
+identification: |
+  身体长、无鳞，体表有 5 行骨板（scutes）：背部 1 行、两侧各 1 行、腹部两侧各 1 行；体侧那行骨板 38–48 块。
+  吻部尖长，嘴在头下方、可伸缩、没有牙齿，嘴前有 4 根须，须长在吻尖和嘴之间、更靠近吻尖。背部灰褐到灰色，腹部白色，体侧没有绿色纵纹。
+  湾区钓到的多为 1–1.8 m，最大纪录超过 6 m。
+lookalikes:
+  - name: 绿鲟（Green Sturgeon）
+    scientific: Acipenser medirostris
+    note: 联邦受威胁物种，加州全面禁捕、不得拉出水面；体色偏橄榄绿、体侧有绿色纵纹，体侧骨板只有 23–30 块（白鲟 38–48 块），须更靠近嘴。分不清时一律按绿鲟处理、留在水里放掉，并记在报告卡上。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/507846284/medium.jpg
+      credit: (c) Sage Ono, some rights reserved (CC BY-NC), uploaded by Sage Ono
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/507846284
+habitat: 洄游性鱼类，平时在旧金山湾、San Pablo 湾、Suisun 湾和 Delta 的深水河道、泥底浅滩觅食（虾、蛤、鱼卵、小鱼），春季上溯 Sacramento 和 San Joaquin 河产卵；偶尔沿海岸游到别的河口。
+distribution:
+  ca: [ bayarea ]
+how_to:
+  methods: 船上锚定或从岸边、码头底钓：滑动铅坠钓组挂 ghost shrimp（沙虾）、grass shrimp、mud shrimp、蛤肉、七鳃鳗段等，冬季鲱鱼产卵时也用鲱鱼卵，放到河道边缘的深槽里等。咬口轻、要耐心看竿尖。
+  gear: 7–8 英尺重型竿、50–80 磅 PE 线配粗前导线、8–16 盎司滑动铅坠（视水流）；钩子只能用单个单尖无倒刺钩；大抄网或软质放流垫（release cradle），卷尺。
+  best_time: 季节只有 10 月 1 日–6 月 30 日；冬季下雨后水流变大、春季洄游前后较好，大潮的涨退潮流动时段咬口多。旧金山湾中湾 1 月 1 日–3 月 15 日禁钓。
+  tips: 出发前在报告卡上先写好日期和地点代码；鱼上来后尽量留在水里解钩、拍照，超过 60 英寸叉长的绝对不能拉出水面；不要用鱼嘴钳（lip gripper），不要提鳃、提尾、在甲板或码头上拖。
+eating:
+  taste: 以前合法留鱼时：肉白、紧实、像鸡肉，几乎没有细刺，烟熏、烧烤都很好。
+  prep: 野生白鲟目前不能带走；加州有养殖白鲟（鱼肉、鱼子酱），可以在市场买到养殖的。
+  recipes: [ 烟熏鲟鱼（养殖鱼）, 红烧鲟鱼（养殖鱼）, 鲟鱼火锅（养殖鱼） ]
+safety:
+  level: caution
+  notes:
+    - 大鱼力气极大、身上骨板锋利，解钩时小心手被划伤或被鱼尾甩到；船小时别硬拉大鱼上船。
+    - OEHHA（旧金山湾 2023、洄游鱼类建议 2022）：18–49 岁女性及 1–17 岁儿童不要吃白鲟（0 份），其他成人每周最多 1 份（汞、PCBs）——目前本来也不能留鱼，仅供吃养殖鱼以外的参考。
+regulations:
+  ca:
+    status: restricted
+    status_note: 只能钓放（catch-and-release only）：每日、每年限额都是 0 条，任何白鲟都不能带走。季节为 10 月 1 日–6 月 30 日（2026-12-14 在季内）；旧金山湾中湾每年 1 月 1 日–3 月 15 日禁钓。2024 年 7 月渔猎委员会受理将白鲟列入加州濒危物种法（CESA）的请愿后，休闲留鱼渔业关闭，随后以紧急规定开放季节性钓放，2025 年 8 月 13 日转为常规规定并修改报告卡；季外钓白鲟按 CESA 禁止。
+    license: 需要加州钓鱼执照（16 岁以上）加 Sturgeon Fishing Report Card（2026–27 季 $8.13，有效期 10 月 1 日–次年 6 月 30 日）；在公共码头钓免执照，但报告卡照样必须有。内陆水域（Carquinez Bridge 以东）用两根竿还需 Second Rod Validation。
+    min_size: 不适用（不能留鱼）。超过 60 英寸（约 152 cm）叉长的白鲟不得拉出水面，必须立即在水中放生。
+    bag_limit: 每日 0 条、每年 0 条（全州），只能钓放。
+    seasons:
+      - area: 全州海洋水域（§27.90；旧金山湾另见下条）
+        open:
+          - { from: "10-01", to: "06-30" }
+        note: 只能钓放。7 月 1 日–9 月 30 日禁钓白鲟。
+      - zones: [ san-francisco ]
+        waters: [ sf-bay ]
+        area: 旧金山湾及 San Pablo 湾（Golden Gate Bridge 至 west Carquinez Bridge）
+        open:
+          - { from: "10-01", to: "06-30" }
+        note: 只能钓放。另有中湾特别关闭：每年 1 月 1 日–3 月 15 日，在 Pt. Chauncy（Tiburon）至 Pt. Richmond 连线、San Francisco–Oakland Bay Bridge、Pt. Lobos 至 Pt. Bonita 连线所围的中湾水域（含 Berkeley、Emeryville、旧金山北岸一带），不得钓白鲟和绿鲟；San Pablo 湾、南湾不受此限。
+    methods: 每根线只能用 1 个单尖、单柄、无倒刺钩，鱼必须主动咬饵；禁止拖钓（trolling）、钩挂（snagging）、枪械、gaff 和套索。任何尺寸的鲟鱼都不能提鳃、提鳃盖、提嘴或只提尾巴悬空，不能在地上、甲板或码头上拖，不能用 lip gripper；不得用绳拴住或放进活水舱（CDFW）。
+    other:
+      - 报告卡填法：开钓前先在第一个空行写月、日和地点代码；每放一条立即按长度和种类记录；换地点要另起一行；当天结束记下钓鱼小时数。季末（6 月 30 日）后须在 7 月 31 日前网上或邮寄回报，否则下一年可能被限制购买。
+      - 绿鲟禁止捕捞和持有，不得拉出水面；钓白鲟时误钓并放掉的绿鲟也要记在报告卡上。
+      - 旧金山湾内日落后 1 小时到日出前 1 小时不能钓鱼，从岸上和码头钓除外（§27.56）。
+      - 内陆水域（Suisun 湾、Delta、河流，§5.80）：大部分水域同样 10 月 1 日–6 月 30 日钓放；Sacramento 河 Feather River 汇口以上至 Highway 162 桥、San Joaquin 河 I-5 桥以上只开 10 月 1 日–12 月 31 日；所有支流全年关闭；Keswick Dam 至 Highway 162 桥、Yolo Bypass/Toe Drain/Tule Canal、North Coast District 全年关闭。I-680 Benicia-Martinez Bridge 以东禁用钩口宽超过 1 英寸的钩（部分海钓用的鲟鱼钩会超标）。
+      - 不能在海洋保护区（MPA）内钓。
+    sources:
+      - title: CDFW 2026 海洋休闲钓鱼法规手册（PDF，2026-07-17 更新；§27.90、§27.91、§27.56、§28.65 及白鲟报告卡说明）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
+      - title: CDFW Fishing for White Sturgeon（季节、钓放、钓具、内陆关闭区）
+        url: https://wildlife.ca.gov/Fishing/Inland/White-Sturgeon
+      - title: CDFW White Sturgeon（CESA 请愿与法规沿革）
+        url: https://wildlife.ca.gov/Conservation/Fishes/Sturgeon/White-Sturgeon
+      - title: CDFW 白鲟季节与关闭区地图（PDF）
+        url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247160&inline
+      - title: CDFW 钓鱼执照与报告卡（Sturgeon Fishing Report Card 费用、码头规定）
+        url: https://wildlife.ca.gov/Licensing/Fishing
+      - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
+        url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
+    verified: 2026-12-14
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/110158308/medium.jpg
+  credit: (c) Oregon Department of Fish & Wildlife, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/110158308
