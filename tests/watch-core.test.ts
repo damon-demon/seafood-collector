@@ -26,6 +26,13 @@ describe('extract', () => {
     expect(r.ok).toBe(true);
     expect(r.lines).toEqual(['Title Here', 'First para & more', 'Item A', 'Item B']);
   });
+  it('去掉 ODA、ODFW 页面里只改日期的行（起始标记行本身也可以是易变行）', () => {
+    const html = `<nav>Regulation Updates</nav><h2>Regulation updates as of December 16, 2026</h2>
+<p>Mussels: OPEN coastwide</p><p>This webpage last updated: 12/16/2026</p><p>Razor clams: CLOSED</p><footer>Sign up</footer>`;
+    const r = extract(html, 'Regulation updates as of', 'Sign up');
+    expect(r.ok).toBe(true);
+    expect(r.lines).toEqual(['Mussels: OPEN coastwide', 'Razor clams: CLOSED']);
+  });
   it('找不到标记时返回整页并标记 ok=false', () => {
     const r = extract(page, 'Nope', 'About CDFW');
     expect(r.ok).toBe(false);

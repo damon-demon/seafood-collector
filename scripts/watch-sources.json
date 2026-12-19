@@ -1,6 +1,7 @@
 [
   {
     "id": "cdfw-inseason",
+    "state": "ca",
     "name": "CDFW 年内临时法规变更（In-Season）",
     "url": "https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason",
     "start": "In-Season Ocean Fishing Regulation Changes",
@@ -8,6 +9,7 @@
   },
   {
     "id": "cdfw-health",
+    "state": "ca",
     "name": "CDFW 健康警告与渔业关闭",
     "url": "https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories",
     "start": "Health Advisories and Closures for California",
@@ -15,6 +17,7 @@
   },
   {
     "id": "cdfw-whale-safe",
+    "state": "ca",
     "name": "CDFW 鲸鱼安全渔业（蟹笼限制）",
     "url": "https://wildlife.ca.gov/Conservation/Marine/Whale-Safe-Fisheries",
     "start": "Whale Safe Fisheries",
@@ -22,9 +25,58 @@
   },
   {
     "id": "cdph-shellfish",
+    "state": "ca",
     "name": "CDPH 贝类与海产警告",
     "url": "https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx",
     "start": "Please see below for recent news announcing seafood",
     "end": "Page Last Updated"
+  },
+  {
+    "id": "oda-shellfish",
+    "state": "or",
+    "name": "ODA 俄勒冈休闲贝类毒素开放与关闭",
+    "url": "https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx",
+    "start": "Sport shellfish harvesting biotoxin status",
+    "end": "Resources"
+  },
+  {
+    "id": "odfw-crab-clam",
+    "state": "or",
+    "name": "ODFW 海洋区螃蟹与挖蛤法规更新（Marine Zone Regulation Updates）",
+    "url": "https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone",
+    "start": "Regulation updates as of",
+    "end": "Sign up for ODFW email updates"
+  },
+  {
+    "id": "odfw-bottomfish",
+    "state": "or",
+    "name": "ODFW 休闲底栖鱼（石斑、lingcod 等）季节与法规",
+    "url": "https://myodfw.com/sport-bottomfish-seasons",
+    "start": "Sport bottomfish seasons",
+    "end": "Other resources"
+  },
+  {
+    "id": "wdfw-er-saltwater",
+    "state": "wa",
+    "name": "WDFW 海水钓鱼紧急法规（Emergency Rules: Saltwater）",
+    "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules?type=26729",
+    "start": "Reset",
+    "end": "Also in this section"
+  },
+  {
+    "id": "wdfw-er-shellfish",
+    "state": "wa",
+    "name": "WDFW 贝类与螃蟹紧急法规（Emergency Rules: Shellfishing）",
+    "url": "https://wdfw.wa.gov/fishing/regulations/emergency-rules?type=26738",
+    "start": "Reset",
+    "end": "Also in this section"
+  },
+  {
+    "id": "wdfw-razor-clams",
+    "state": "wa",
+    "name": "WDFW 竹蛏开挖日期与海滩（Razor Clams）",
+    "url": "https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams",
+    "start": "Razor clam seasons and beaches",
+    "end": "Razor clam beaches"
   }
 ]

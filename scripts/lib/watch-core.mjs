@@ -12,7 +12,9 @@ const NAMED = {
   aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', uuml: 'ü',
 };
 const ZERO_WIDTH = /[\u200b-\u200d\ufeff]/g;
-const VOLATILE = [/^page last updated/i, /^last updated/i, /^back to top$/i, /^-->$/];
+// 只改日期、不代表内容变化的行：「Page Last Updated」（CDPH）、「This webpage last updated: 12/16/2026」（ODA）、
+// 「Regulation updates as of December 16, 2026」（ODFW，每周报告时常只改日期）
+const VOLATILE = [/^page last updated/i, /^last updated/i, /^this webpage last updated/i, /^regulation updates as of /i, /^back to top$/i, /^-->$/];
 
 export function decodeEntities(s) {
   return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {

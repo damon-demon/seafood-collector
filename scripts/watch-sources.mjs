@@ -98,7 +98,7 @@ for (const src of sources) {
     '',
     fence(text),
     '',
-    '请对照官方页面确认是否需要更新 `src/data/temporary/`、物种法规或地点数据。',
+    `请对照官方页面确认是否需要更新 \`src/data/temporary/${src.state || 'ca'}.yaml\`、物种法规或地点数据。`,
   ].join('\n');
   if (process.env.GITHUB_TOKEN && process.env.GITHUB_REPOSITORY) {
     try {
