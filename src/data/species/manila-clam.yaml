@@ -22,7 +22,8 @@ lookalikes:
     species: butter-clam
     note: 个头大、壳厚，只有同心环纹、没有放射纹，壳内白色；埋得深得多。
 habitat: 有遮蔽的海湾、潟湖和河口里的砂砾、碎石混泥沙滩，潮间带中上部最多（比本地小颈蛤位置高），贝壳碎屑多的滩常是好滩。原产日本、朝鲜半岛和中国沿海，20 世纪 20–30 年代随日本牡蛎苗传入；现在从加拿大 BC 到加州 Elkhorn Slough 都有，华盛顿州 Puget Sound、Hood Canal 一带最多。
-distribution: {}
+distribution:
+  {}
 how_to:
   methods: 退潮时在砂砾滩用小耙或挖蛤叉翻开表层 5–15 cm 的砂石，捡出蛤，当场用量规量（各州最小尺寸不同，见法规），太小的轻轻埋回。挖完把坑填平、翻起的石头放回原位，给小蛤留活路。
   gear: 短柄耙或四齿园艺叉、量规、每人一个网袋或桶、手套、潮靴。
@@ -39,7 +40,8 @@ safety:
     - 吃后几分钟到一两小时内嘴唇、舌头、指尖发麻、恶心、头晕，立即就医或打 911；PSP 严重时 30 分钟内可致命，没有解药。
     - 弧菌（Vibrio）：夏季水温高，生吃或半生吃贝类容易感染副溶血性弧菌，引起腹泻、呕吐、发烧。采后尽快冷藏，退潮后在太阳下晒了一小时以上的别采；夏天采的一定要煮到中心 145°F（63°C）以上。肝病、糖尿病、免疫力低下或 65 岁以上的人不要生吃。
     - 靠近城市、排污口、码头和船坞的海滩可能因细菌污染长期关闭；大雨后几天也别去。
-regulations: {}
+regulations:
+  {}
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/186722213/medium.jpeg
   credit: (c) Max Willems, some rights reserved (CC BY-NC), uploaded by Max Willems

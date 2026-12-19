@@ -23,7 +23,8 @@ lookalikes:
       license: CC-BY
       source_url: https://www.inaturalist.org/photos/4029244
 habitat: 海湾、港湾、河口里水流平缓的地方：潮间带中高位的岩石、防波堤石头、码头桩、浮码头、绳索和船坞上，常成片成串；能耐一定的低盐。外海浪大的礁石上多是加州贻贝。
-distribution: {}
+distribution:
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 退潮时在海湾礁石或防波堤上找成串的贻贝，戴手套握住后来回拧动扯断足丝取下，马上拔掉"胡子"（足丝）。挑大的、分散着采，别把一块石头刮光。
   gear: 厚手套、网袋或桶、潮靴；限额按重量算的地方带个秤。
@@ -42,7 +43,34 @@ safety:
     - 吃后嘴唇、舌头、指尖发麻、恶心、头晕、意识混乱，立即就医或打 911，把剩下的贻贝冷藏留样。
     - 弧菌（Vibrio）：夏季生吃或半生吃贝类容易感染副溶血性弧菌。采后尽快冷藏，煮到中心 145°F（63°C）以上。
     - 港口、码头、船坞附近的贻贝可能受污水、船只排放和重金属污染，不要采来吃。
-regulations: {}
+regulations:
+  or:
+    status: open
+    status_note: 全年开放；截至 2026-12-16 ODA 公布贻贝全线开放（10/2 南海岸重开后全线开放）。俄勒冈没有加州那样每年固定的贻贝禁食期，开放与否完全看 ODA 检测。2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 每人每日 72 个（法规表只列一行 Mussels，加州贻贝和紫贻贝合计）。
+    methods: 徒手或手动工具。戴手套握住拧下来，马上拔掉足丝。
+    other:
+      - Marine Garden 内禁采无脊椎动物，但可以单个采贻贝作饵；Marine Reserve 内禁采；部分 Marine Research Area（如 Cape Arago B 区、Brookings MRA）允许采贻贝。
+      - ODA 定期在 Cape Meares、Lincoln City、Seal Rock、Whiskey Run、Gold Beach 等处采贻贝样本检测麻痹性贝毒和软骨藻酸；出发前打 ODA 热线 1-800-448-2474。
+      - ODFW 建议分散采、不要把一片礁石采光。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 第 80–87 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODFW Mussels
+        url: https://myodfw.com/crabbing-clamming/species/mussels
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODA 贻贝与蛤类贝毒检测数据（Current Biotoxin Data）
+        url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+      - title: ODFW/ODA 2026-10-02 新闻：竹蛏全州关闭
+        url: https://myodfw.com/news/razor-clam-harvest-coastwide-closure
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/143251641/medium.jpg
   credit: (c) Janson Jones, some rights reserved (CC BY-NC), uploaded by Janson Jones

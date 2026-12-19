@@ -1,0 +1,52 @@
+state: or
+region: south-coast
+zone: south-of-humbug
+name_zh: Harris Beach（哈里斯海滩）
+name_en: Harris Beach State Park
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 42.064968
+  lng: -124.303407
+summary: Brookings 北边的州立公园，沙滩、礁石和潮池，对面的 Bird Island（Goat Island）是俄勒冈海岸最大的岛、国家野生动物保护区，有善知鸟（tufted puffin）繁殖。日间区海滩一段是 Marine Garden 只能看；范围以外属 Brookings Marine Research Area，可以采贻贝、挖蛤。
+species:
+  - id: california-mussel
+    activities:
+      - tidepool
+    note: Harris Beach Marine Garden 内禁采（只准单个作饵）；Marine Garden 以外的 Brookings MRA（州立公园以北半英里至 Chetco 河口）可以采，每日 72 个。ODA 在 Gold Beach 采样代表这一段。
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+    note: Marine Garden 和 Brookings MRA 都禁采海胆。
+    no_take: true
+  - id: red-abalone
+    activities:
+      - tidepool
+    note: 俄勒冈全州禁采鲍鱼。
+    no_take: true
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 沙滩浪区，要 Ocean Endorsement。
+best_time: 负潮低潮；冬春可以看灰鲸迁徙。
+access: 全年开放（日间和露营），需要 day-use 停车许可（居民 $10/天、非居民 $12/天；12 个月 $60/$75）。
+mpa:
+  status: partial
+  note: Harris Beach Marine Garden：从州立公园海滩停车区入口的垂线到 101 号公路公园入口的垂线之间，禁采贝类和其他无脊椎动物（只准单个采贻贝作饵）。其余潮间带属 Brookings Marine Research Area（禁采无脊椎动物，但蛤、珍宝蟹、红石蟹、贻贝、piddock、扇贝、虾可以采）。Bird Island 属国家野生动物保护区，不能上岛。
+hazards:
+  - 礁石湿滑、疯狗浪；涨潮时礁石之间的沙滩会被切断。
+tips:
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: Oregon State Parks - Harris Beach State Park
+    url: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=58
+  - title: Oregon State Parks 停车许可（Day-use Parking Permits）
+    url: https://stateparks.oregon.gov/index.cfm?do=visit.parking
+  - title: ODA 贻贝与蛤类贝毒检测数据
+    url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9430104", name: "Brookings, Chetco Cove", distance_km: 2.8 }

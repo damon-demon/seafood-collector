@@ -1,0 +1,178 @@
+state: or
+region: north-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Garibaldi 与 Tillamook 湾
+name_en: Garibaldi & Tillamook Bay
+kind: harbor
+activities:
+  - boat
+  - shore
+  - tidepool
+coords:
+  lat: 45.55611
+  lng: -123.91321
+summary: 北海岸的出海港，也是捕蟹挖蛤的大湾。Garibaldi Boat Basin 南端的公共码头和 12th St 尽头可以岸上捕蟹；Tillamook 湾泥滩 gaper、butter、cockle、softshell 很多；出租船钓黑石斑、lingcod，夏季跑大比目鱼、金枪鱼。
+species:
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: ODFW：全年都能捕，冬季收获最好。Boat Basin 南端公共码头、12th St 尽头停车场可以岸上捕；船上（ODFW 地图 Area 9、10）避开航道。湾内全年开放；出租船出海放笼时海里 10/16–11/30 关闭。
+  - id: rock-crab
+    activities:
+      - shore
+      - boat
+    note: Tillamook 湾是红石蟹最多的三个湾之一（ODFW），每日 24 只不论大小公母。
+  - id: gaper-clam
+    activities:
+      - tidepool
+    note: Area 2（12th St 尽头或经 Boat Basin 走过去）石底，butter、cockle、gaper 混合，用粗齿园艺叉；Area 3 大沙洲 softshell、gaper、cockle 都有，用铲或 clam gun。gaper 不论大小都要留下，湾蛤合计 20 个其中 gaper ≤12。
+  - id: butter-clam
+    activities:
+      - tidepool
+    note: Area 5 Hobsonville Point（Garibaldi 以南约 1.5 英里，101 号公路边停车）石底，以 butter 为主。
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: Area 1（Bayocean 半岛 / Cape Meares Lake 停车场，沿湾内碎石路走或骑车 1 英里多）以 cockle 为主，耙或直接在沙面捡。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: Area 3 沙洲可以走到；Area 8 大泥滩要坐船、很难走。其他蛤合计每日 36 个，挖到必须留下。
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+    note: ODFW 列出的 littleneck 产地之一，多在石底、砾石里。
+  - id: purple-varnish-clam
+    activities:
+      - tidepool
+    note: 每日 72 个，另计。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 出租船主钓目标。
+  - id: lingcod
+    activities:
+      - boat
+  - id: canary-rockfish
+    activities:
+      - boat
+    note: 夏季 long-leader 航次（40 英寻线以外）。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: Garibaldi 在 Cape Falcon 以南，按 Central Oregon Coast 分区管理（2026 年 5/1–10/31，每日 2 条），2027 年日期待公布。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 海洋鲑鱼目前关闭；2026-12-01 至 12-31 Tillamook Bay 湾内也禁钓 Chinook（年内变更）。
+  - id: albacore
+    activities:
+      - boat
+    note: 船家写一般 8 月到 9 月中，看暖水离岸距离。
+best_time: 捕蟹全年，冬季最好；挖蛤看负潮；出租船底钓船家写 3–9 月，大比目鱼 5–6 月，金枪鱼 8–9 月。
+access: Garibaldi Boat Basin 和下水坡道在市中心，101 号公路转 7th St 往西；港务局有下水年票（Annual Launch Pass）。Bayocean 半岛 / Cape Meares Lake 停车场在 Bayocean Rd 上、离 131 号公路 7.3 英里。
+mpa:
+  status: nearby
+  note: Tillamook 湾内没有海洋保护区。北边 Cape Falcon 是 Marine Reserve（全禁）；南边 Netarts 湾有 Shellfish Preserve（禁挖蛤），Cape Lookout 是 Marine Conservation Area。
+hazards:
+  - ODFW 提醒在下湾一带（近湾口）行船、捕蟹要格外小心：湾口 bar 水流急、浪大，出入前看海况和小船警报。
+  - 泥滩涨潮快，软泥里容易陷住；记住来路。
+tips:
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+  - 海里每年 10/16–11/30 禁止捕蟹，湾内、码头、jetty、海滩全年开放；珍宝蟹每日 12 只、只限公蟹、≥5¾ 英寸（约 14.6 cm），红石蟹 24 只不论大小公母。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+operators:
+  - name: Garibaldi Charters
+    url: https://garibaldicharters.com/
+    booking_url: https://book.peek.com/s/e04b255c-76f9-4eed-a1e5-51532a4115b9/yOrz
+    phone: "(503) 812-8224"
+    landing: 7th St & Hwy 101, Garibaldi（办公室，开船前 15–20 分钟开门）
+    boats:
+      - Norwester
+      - Alaska Sunrise
+      - D&D
+    trips:
+      - type: half-day
+        name: Light-Tackle Bottom Fishing with Crabbing
+        duration: 约 4–6 小时
+        targets:
+          - black-rockfish
+          - lingcod
+          - dungeness-crab
+        season: 官网写 3 月–9 月
+        note: 最受欢迎的入门航次，主钓黑石斑，顺带 lingcod，出港时放 6 个蟹笼、回程收（看海况）。报到时间 5–8 月约 5:30、9–10 月约 6:30，以订位确认为准。官网文字仍写 lingcod 每人 2 条，2026 年起法规为每日 3 条（≥22 英寸）；普通海鱼（石斑等）每日 4 条，其中 canary ≤2 条、cabezon ≤1 条且只在 7/1–12/31 可留。海里捕蟹每年 10/16–11/30 关闭。
+      - type: half-day
+        name: Afternoon Light Tackle Bottom Fishing and Crabbing
+        duration: 约 4 小时
+        targets:
+          - black-rockfish
+          - lingcod
+          - dungeness-crab
+        season: 6 月–8 月
+        note: 下午班，报到一般约 11:30。
+      - type: three-quarter
+        name: Deep Reef Lingcod and Rockfish with Crabbing
+        duration: 约 6–8 小时
+        targets:
+          - lingcod
+        season: 2027 年排期 4/30–6/30、9/10–10/15
+        note: 跑到离岸约 20 英里、300–400 英尺深的礁区，主打大 lingcod，另有多种深水石斑；适用普通海鱼和 lingcod 限额。
+      - type: three-quarter
+        name: Long Leader Offshore Rockfish with Crabbing（no lingcod）
+        duration: 约 6 小时
+        targets:
+          - canary-rockfish
+        season: 7 月–8 月，一般每周 3 天
+        note: Long-leader（长子线）渔法只能在 40 英寻线以外，每人每日 10 条，只限指定的中层石斑（yellowtail、widow、canary ≤2、bocaccio 等），不能留 lingcod，也不能和普通底钓同一趟。
+      - type: full-day
+        name: Halibut
+        duration: 约 12 小时
+        targets:
+          - pacific-halibut
+        season: 5 月–6 月
+        note: 限载 10 人，跑离岸 20–30 英里、800 英尺以上深水。Garibaldi 属 Central Oregon Coast 分区：2026 年春季全水深 5/1–7/31、夏季 8/1–10/31（配额用完即关），每日 2 条；2027 年日期待 IPHC/NMFS 年初公布。钓大比目鱼不论年龄都要 Combined Angling Tag。
+      - type: full-day
+        name: Tuna Fishing
+        duration: 约 12 小时
+        targets:
+          - albacore
+        season: 一般 8 月–9 月中，看金枪鱼离岸距离
+        note: 跑离岸 20–50 英里；可包船，拼船名额有限需电话问。
+      - type: specialty
+        name: Combo Bottom/Salmon/Crabbing（包船）
+        duration: 约 10 小时
+        targets:
+          - coho-salmon
+          - chinook-salmon
+          - black-rockfish
+          - lingcod
+          - dungeness-crab
+        season: 鲑鱼开放期间；2027 年日期 4 月才由 PFMC/ODFW 决定，往年 7–8 月剪鳍银鲑、9 月非选择性银鲑
+        note: 只接整船包船（最多 10 人）。目前海洋鲑鱼全部关闭；2027 年 Cape Falcon 至加州州界的 Chinook（银鲑除外）预定 3/15 重开，除非 3 月再调整。船上有鲑鱼后每人只能 1 条线、最多 2 个单钩无倒刺钩。
+    note: 不写价格。另有 2 小时 Tillamook 湾挖蛤步行导览（看潮水，6–7 月最好，12 岁以上需贝类执照）、生态观光+捕蟹和 Astoria 出发的航次。
+sources:
+  - title: ODFW Where to crab & clam in Tillamook Bay
+    url: https://myodfw.com/articles/where-crab-clam-tillamook-bay
+  - title: ODFW Where to bay clam in Oregon
+    url: https://myodfw.com/articles/where-bay-clam-oregon
+  - title: ODFW Clams（各种蛤的产地与挖法）
+    url: https://myodfw.com/crabbing-clamming/species/clams
+  - title: Port of Garibaldi
+    url: https://www.portofgaribaldi.org/
+  - title: ODFW 钓鱼法规年内变更（2026-11-03）
+    url: https://myodfw.com/articles/regulation-updates
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: Garibaldi Charters 首页（2026 年渔获报告）
+    url: https://garibaldicharters.com/
+  - title: Garibaldi Charters 航次与说明（Garibaldi Trips）
+    url: https://garibaldicharters.com/rates-info/
+  - title: Garibaldi Charters 联系方式
+    url: https://garibaldicharters.com/contact/
+  - title: Garibaldi Charters 船队与船员
+    url: https://garibaldicharters.com/boats-crew/
+verified: 2026-12-19
+tide_station: { id: "9437540", name: Garibaldi, distance_km: 0.5 }

@@ -1,0 +1,144 @@
+state: or
+region: south-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Charleston 与 Coos 湾下游
+name_en: Charleston & Lower Coos Bay
+kind: harbor
+activities:
+  - tidepool
+  - shore
+  - boat
+coords:
+  lat: 43.34576
+  lng: -124.32691
+summary: 俄勒冈最大海湾 Coos Bay 湾口的渔港。ODFW 说 Charleston 一带挖蛤到处都好、交通方便，gaper、butter 很多；商业码头、Charleston Visitor Center 和桥南的 T-docks 都能岸上捕蟹；Betty Kay 出租船跑近岸石斑、大比目鱼、金枪鱼。
+species:
+  - id: gaper-clam
+    activities:
+      - tidepool
+    note: Charleston Triangle（码头以南停车区）gaper、butter 很多；Charleston Flat（South Slough 桥以南，从 Charleston Visitor Center 下）也到处能挖。沿 Cape Arago Highway 的 Pigeon Point、Empire 泥滩也很好。
+  - id: butter-clam
+    activities:
+      - tidepool
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: Point Adams 沙滩（Boat Basin Rd 尽头）可以耙到大个 cockle；Charleston Flat 南端也有。
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+    note: Coos 湾是 ODFW 列出的 littleneck 产地之一。
+  - id: softshell-clam
+    activities:
+      - tidepool
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: Charleston 商业码头各处、Charleston Visitor Center、桥南 T-docks 都能岸上捕蟹。湾内全年开放；出海放笼时海里 10/16–11/30 关闭。
+  - id: rock-crab
+    activities:
+      - shore
+      - boat
+    note: Coos 湾是红石蟹最多的湾，喜欢码头桩基、石堤。
+  - id: black-rockfish
+    activities:
+      - boat
+  - id: blue-rockfish
+    activities:
+      - boat
+  - id: lingcod
+    activities:
+      - boat
+  - id: vermilion-rockfish
+    activities:
+      - boat
+  - id: china-rockfish
+    activities:
+      - boat
+  - id: copper-rockfish
+    activities:
+      - boat
+  - id: cabezon
+    activities:
+      - boat
+    note: 只在 7/1–12/31 可留 1 条（≥16 英寸）。
+  - id: kelp-greenling
+    activities:
+      - boat
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: Charleston 在 Humbug Mountain 以北，属 Central Oregon Coast 分区；2027 年日期待公布。
+  - id: albacore
+    activities:
+      - boat
+best_time: 负潮低潮挖蛤；码头捕蟹全年。
+access: Charleston Marina（Port of Coos Bay 经营）有 400 多个泊位、6 道下水坡道、厕所淋浴和杀鱼台；Betty Kay Charters 在 90389 Albacore Ln。港务局网站有 Coos Bay bar 与天气信息页。
+mpa:
+  status: nearby
+  note: 湾内不在保护区。湾口西南的 Gregory Point MRA 潮下带禁采无脊椎动物；再往南 Cape Arago 一带是 Marine Research Area（分区规定见 Cape Arago 地点）。
+hazards:
+  - Coos Bay 湾口 bar 风浪大时很危险，出海前看港务局 bar 信息和小船警报。
+  - Empire 等处泥软，gaper 坑容易塌；涨潮前撤回。
+tips:
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+  - OHA 对 softshell 和 gaper 有无机砷食用建议：Coos 湾在 Umpqua 河口以南，属南海岸段，带虹管外皮每月 4 份，剥皮后 33 份（成人一份约 8 盎司）。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+operators:
+  - name: Betty Kay Charters
+    url: https://bettykaycharters.com/
+    booking_url: https://fareharbor.com/embeds/book/bettykaycharters/?full-items=yes
+    phone: "(800) 752-6303"
+    landing: 90389 Albacore Ln., Charleston（Charleston Harbor 内，Boat Basin Rd；在 Coos Bay 市以西约 9 英里）
+    trips:
+      - type: half-day
+        name: Half Day Rock Fishing Trip
+        duration: 约 5 小时
+        targets:
+          - black-rockfish
+          - blue-rockfish
+          - lingcod
+          - vermilion-rockfish
+          - china-rockfish
+          - copper-rockfish
+          - cabezon
+          - kelp-greenling
+        season: 每天开船（看天气和沙洲状况）
+        note: 近岸 60–130 英尺水深的海藻床、礁石。官网渔获列表里有 quillback，2026 年 quillback 和 yelloweye 一律不能留。普通海鱼每日 4 条（canary ≤2、cabezon ≤1 且只在 7/1–12/31）、lingcod 3 条（≥22 英寸）。5 岁以上可钓，12 岁以上要自备执照和 Ocean Endorsement。
+      - type: full-day
+        name: 12-Hour Halibut Fishing
+        duration: 约 12 小时
+        targets:
+          - pacific-halibut
+        season: 指定日期，电话订
+        note: 在约 600 英尺深水钓。Charleston 属 Central Oregon Coast 分区：2026 年春季全水深 5/1–7/31、夏季 8/1–10/31，每日 2 条；2027 年日期待 IPHC/NMFS 公布。需 Combined Angling Tag。
+      - type: full-day
+        name: 12 Hour Tuna Fishing
+        duration: 约 12 小时
+        targets:
+          - albacore
+        season: 夏季，看洋流
+        note: 电话订。
+    note: 官网和 FareHarbor 订位系统仍在使用（半日底钓航次可在线订），但官网没写具体年份的日程，出发前电话确认。不写价格。
+sources:
+  - title: ODFW Where to crab & clam in Coos Bay
+    url: https://myodfw.com/articles/where-crab-clam-coos-bay
+  - title: ODFW Where to bay clam in Oregon
+    url: https://myodfw.com/articles/where-bay-clam-oregon
+  - title: Port of Coos Bay - Charleston Marina
+    url: https://www.portofcoosbay.com/charleston-marina
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+  - title: Betty Kay Charters 首页
+    url: https://bettykaycharters.com/
+  - title: Betty Kay Charters - Half Day Rock Fishing Trip
+    url: https://bettykaycharters.com/deepsea-fishing-charters/half-day-rock-fishing-trip/
+  - title: Betty Kay Charters 全部航次
+    url: https://bettykaycharters.com/deepsea-fishing-charters/
+verified: 2026-12-19
+tide_station: { id: "9432780", name: CHARLESTON, distance_km: 0.4 }

@@ -1,0 +1,51 @@
+state: or
+region: south-coast
+zone: cape-falcon-humbug
+name_zh: Port Orford（吊车码头）
+name_en: Port of Port Orford
+kind: pier
+activities:
+  - shore
+  - boat
+coords:
+  lat: 42.74191
+  lng: -124.49797
+summary: 西海岸唯一的"dolly dock"：港口没有沙洲（bar），渔船用两台黄色大吊车吊上吊下、平时停在拖车上。ODFW 说港口码头全年都能捕蟹，船出海捕蟹也近；南边就是 Redfish Rocks Marine Reserve。
+species:
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: ODFW：港口码头全年可以捕蟹。码头在开放海岸上、不算湾内——坐船出海放笼时海里 10/16–11/30 关闭，码头上不受影响。
+  - id: rock-crab
+    activities:
+      - shore
+      - boat
+  - id: black-rockfish
+    activities:
+      - boat
+  - id: lingcod
+    activities:
+      - boat
+best_time: 码头捕蟹全年；船钓看天气（没有 bar，可出海的日子比较多）。
+access: Port of Port Orford 在 300 Dock Rd。港务局欢迎参观，但这是作业港，注意叉车和正在移动的船。
+mpa:
+  status: nearby
+  note: Port Orford 以南的 Redfish Rocks：Marine Reserve 禁捕任何鱼和无脊椎动物；West MPA 只准拖钓鲑鱼和捕蟹；潮间带在低潮线以上可以合法采集（如挖蛤）。北边 Cape Blanco 是 Marine Research Area（禁采无脊椎动物，但蛤、螃蟹、贻贝等可以采）。
+  url: https://oregonmarinereserves.com/rules/
+hazards:
+  - 码头是作业区，吊车起落船时远离。
+tips:
+  - 码头在海洋上：12 岁以上在码头钓鱼要 Ocean Endorsement，只捕蟹不需要。
+  - 海里每年 10/16–11/30 禁止捕蟹，湾内、码头、jetty、海滩全年开放；珍宝蟹每日 12 只、只限公蟹、≥5¾ 英寸（约 14.6 cm），红石蟹 24 只不论大小公母。
+sources:
+  - title: Port of Port Orford
+    url: https://portofportorford.org/
+  - title: ODFW Where to crab in Oregon
+    url: https://myodfw.com/articles/where-crab-oregon
+  - title: Oregon Marine Reserves 规则与地图
+    url: https://oregonmarinereserves.com/rules/
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9431647", name: Port Orford, distance_km: 0.3 }

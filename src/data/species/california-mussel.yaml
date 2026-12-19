@@ -27,6 +27,7 @@ lookalikes:
 habitat: 外海开阔海岸潮间带中低位的岩石上，浪越大的地方长得越好；港湾里少见（港湾里多是紫贻贝）。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 大潮退潮（最好是负潮 −0.5 ft 以下）时到礁石区，戴手套抓住贻贝来回拧动，把足丝扯断取下，挑大的拿。
   gear: 防滑潮靴/溯溪鞋、厚手套（加州法规原文写的是徒手采，见法规"方法限制"）、网袋、可测重的秤（加州限额按带壳重量算）。
@@ -73,6 +74,33 @@ regulations:
       - title: CDPH 贝类警告列表
         url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 全年开放；截至 2026-12-16 ODA 公布贻贝全线开放（10/2 南海岸重开后全线开放）。俄勒冈没有加州那样每年固定的贻贝禁食期，开放与否完全看 ODA 检测。2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 每人每日 72 个（法规表只列一行 Mussels，加州贻贝和紫贻贝合计）。
+    methods: 徒手或手动工具。戴手套握住拧下来，马上拔掉足丝。
+    other:
+      - Marine Garden 内禁采无脊椎动物，但可以单个采贻贝作饵；Marine Reserve 内禁采；部分 Marine Research Area（如 Cape Arago B 区、Brookings MRA）允许采贻贝。
+      - ODA 定期在 Cape Meares、Lincoln City、Seal Rock、Whiskey Run、Gold Beach 等处采贻贝样本检测麻痹性贝毒和软骨藻酸；出发前打 ODA 热线 1-800-448-2474。
+      - ODFW 建议分散采、不要把一片礁石采光。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 第 80–87 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODFW Mussels
+        url: https://myodfw.com/crabbing-clamming/species/mussels
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODA 贻贝与蛤类贝毒检测数据（Current Biotoxin Data）
+        url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+      - title: ODFW/ODA 2026-10-02 新闻：竹蛏全州关闭
+        url: https://myodfw.com/news/razor-clam-harvest-coastwide-closure
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/18266/medium.jpg
   credit: (c) kqedquest, some rights reserved (CC BY-NC)

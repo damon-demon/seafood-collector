@@ -30,6 +30,7 @@ lookalikes:
 habitat: 开阔沙滩的冲刷带（swash zone），即浪冲上来又退下去的那一段湿沙；随潮水上下移动。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 浪退时看湿沙上冒出的 V 形水纹，用沙蟹耙（铁丝网耙）顺着退浪往下一铲、提起抖掉沙子，或者直接用手挖。
   gear: 沙蟹耙或小铲（加州法规只允许手动工具）、装湿沙的桶或带孔饵盒。
@@ -64,6 +65,20 @@ regulations:
       - title: CDFW 海洋无脊椎动物休闲法规摘要
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
     verified: 2026-12-11
+  or:
+    status: open
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 不限量（法规名 sand and mole crabs）。
+    methods: 徒手或手动工具。
+    other:
+      - Marine Garden、Marine Reserve 等管理区内按手册。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/528525590/medium.jpg
   credit: (c) Thorny Toad Photography, some rights reserved (CC BY-NC), uploaded by Thorny Toad Photography

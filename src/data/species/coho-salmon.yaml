@@ -29,7 +29,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/425305836
 habitat: 北太平洋两岸都有，美西从阿拉斯加到加州中部都有洄游。幼鱼在小溪和大河支流里住一年多，下海后在近岸到外海的中上层追饵鱼（鲱鱼、鳀鱼、玉筋鱼）；成鱼约 3 岁回到出生的溪流产卵，夏秋在河口和海湾外集结，秋雨后河水上涨才上溯。
-distribution: {}
+distribution:
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: |
     船钓：拖钓（trolling）用 flasher 配章鱼裙（hoochie）、小号匙形假饵或切片/整条鲱鱼，银鲑多在中上层（水面下几十英尺内），拖速可以比钓帝王鲑快一点；也可以 mooching（停船漂流饵钓）。
@@ -49,7 +50,43 @@ safety:
   notes:
     - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
     - 外海出船注意海况、雾和河口沙洲（bar）通航警告；河口和码头岸钓注意湿滑和人多时的钩子。
-regulations: {}
+regulations:
+  or:
+    status: closed
+    status_note: 2026 年海洋银鲑季已全部结束，2027 年海洋银鲑季由 PFMC 和 ODFW 委员会 2027 年 4 月决定，目前没有任何开放日。2026 年参考：Cape Falcon 至加州州界的剪鳍银鲑（mark-selective）6/6–8/18；Cape Falcon 至 Humbug Mountain 的非选择性银鲑 9/1–9/12，另加开 9/20、9/26；Cape Falcon 以北 6/20 起开放剪鳍银鲑（未能核实：结束日期，ODFW 地图 PDF 上有删改痕迹，约在 8 月下旬）。湾内和河口按各河流规定（本站未收）。
+    license: 不论年龄都要 Combined Angling Tag；12 岁及以上还要 Angling License。只钓并保留鲑鱼不需要 Ocean Endorsement。
+    min_size: 16 英寸（约 41 cm）全长。
+    bag_limit: 开放时每人每日 2 条鲑鱼（剪鳍季保留的银鲑必须有已愈合的脂鳍剪痕）。
+    seasons:
+      - zones:
+          - north-of-cape-falcon
+        area: Leadbetter Point（华盛顿）至 Cape Falcon
+        open:
+          []
+        note: 目前关闭。2026 年 6/20 起开放剪鳍银鲑；2027 年 4 月定。
+      - zones:
+          - cape-falcon-humbug
+        area: Cape Falcon 至 Humbug Mountain
+        open:
+          []
+        note: 目前关闭。2026 年剪鳍银鲑 6/6–8/18，非选择性银鲑 9/1–9/12、9/20、9/26；2027 年 4 月定。
+      - zones:
+          - south-of-humbug
+        area: Humbug Mountain 至加州州界
+        open:
+          []
+        note: 目前关闭。2026 年剪鳍银鲑 6/6–8/18；2027 年 4 月定。
+    methods: 只能钓（angling）；每人 1 条线、最多 2 个单尖无倒刺钩。
+    other:
+      - 多物种规则同 Chinook；鲑鱼热线 (800) 662-9825。
+    sources:
+      - title: ODFW 2026 俄勒冈海洋鲑鱼季节（2026-09-17 更新）
+        url: https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf
+      - title: ODFW Oregon ocean salmon sport regulations
+        url: https://myodfw.com/oregon-ocean-salmon-sport-regulations
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/728795606/medium.jpg
   credit: (c) Samuel Taylor, some rights reserved (CC BY-NC), uploaded by Samuel Taylor

@@ -21,6 +21,7 @@ lookalikes:
 habitat: 岩礁、礁石边缘和海藻林，从潮下浅水到 100 多米深都有；冬季繁殖期雄鱼在浅水礁石缝守卵，大鱼常靠岸。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 船钓（铅头钩/swimbait、铁板、活饵）在礁石上方贴底钓；岸钓在防波堤、礁石岸用铅头钩软饵或整条小鱼；潜水用鱼枪。
   gear: 中重型海竿、30–50 磅 PE 线配 40–60 磅碳线前导；4–12 oz 铅头钩 + 6–9 英寸软饵或铁板；抄网或下巴钳（牙很利）。
@@ -99,6 +100,29 @@ regulations:
       - title: FGC Sport Fishing 2026 通过条文（§1.62 全长定义，2027-01-01 生效，PDF）
         url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247915&inline
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 2026 年全年、全水深开放，每日 3 条（2026 年手册印的是 2 条，ODFW 底鱼页写明 2026-01-01 起为 3 条；2027 年手册也印 3 条）。2027 年：委员会 2026-12-11 通过，除 yelloweye 外与 2026 相同。offshore long-leader 航次不能留 lingcod。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    min_size: 22 英寸（约 56 cm）全长（吻端到尾端直线）。
+    bag_limit: 每人每日 3 条，不计入普通海鱼 4 条。
+    methods: 可钓（angling）、徒手、弓箭、鱼枪（spear）、gaff、snag hook、herring jig。
+    other:
+      - 任何在海洋钓或持有底鱼、大比目鱼、比目鱼的船上都必须带可用的 descending device；在 30 英寻线以外放生石斑必须用它。
+      - Stonewall Bank 黄眼石斑保护区（Newport 以西约 15 英里）禁钓底鱼。Marine Reserve 内禁钓；周边 MPA 按手册（如 Cascade Head North MPA 只允许私人非包船钓底鱼）。
+      - 船钓的鱼上岸前不能切到无法判断大小或种类；岸钓的鱼在回到车上并结束当天垂钓前也不能。
+    sources:
+      - title: ODFW Sport bottomfish seasons（2026）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW 2026 What can I keep and how many?（底鱼限额图）
+        url: https://www.dfw.state.or.us/MRP/finfish/docs/2026_what_can_I_keep.pdf
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 第 80–87 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/4705/medium.jpg
   credit: (c) Dan Hershman, some rights reserved (CC BY)

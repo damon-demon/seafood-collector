@@ -25,6 +25,7 @@ lookalikes:
 habitat: 只在海湾、潟湖、河口等平静的半咸水到海水里，潮间带中低位到浅水潮下；原生牡蛎喜欢粘在石块、旧贝壳和人工构筑物上。开阔外海礁石基本没有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 退潮时在海湾的石堆、贝壳滩、码头桩附近找，徒手把松动的、或长在小石块/旧壳上的牡蛎拿起来；牢牢粘死在大石头上的，加州法规没有明文允许用刀撬（见法规）。只拿个头大的，小的留着繁殖。
   gear: 厚手套（壳边像刀片）、防割潮靴、网袋或桶。
@@ -74,6 +75,17 @@ regulations:
       - title: CDPH 年度贻贝隔离期 FAQ（隔离期不含牡蛎、蛤）
         url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Annual-Mussel-Quarantine.aspx
     verified: 2026-12-14
+  or:
+    status: closed
+    status_note: 俄勒冈禁止休闲采集本地牡蛎（Olympia oyster）；所有养殖牡蛎都是私人财产，未经业主同意不能采。湾里看到的牡蛎大多属于养殖场或保护对象，一律不要拿。
+    license: 不适用（禁采）。
+    bag_limit: 0（禁采）。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/514899505/medium.jpg
   credit: (c) Evan Hessels, some rights reserved (CC BY-NC), uploaded by Evan Hessels

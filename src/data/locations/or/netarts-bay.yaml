@@ -1,0 +1,71 @@
+state: or
+region: north-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Netarts 湾
+name_en: Netarts Bay
+kind: mudflat
+activities:
+  - tidepool
+  - shore
+  - boat
+coords:
+  lat: 45.4254
+  lng: -123.9388
+summary: 以挖蛤为主的小海湾，gaper、butter、cockle、littleneck、softshell、purple varnish 都有，Netarts Bay Drive 沿线多处能直接走下泥滩；ODFW 说它也是俄勒冈五大捕蟹湾之一，珍宝蟹和红石蟹都多。注意南段的 Shellfish Preserve 禁挖蛤。
+species:
+  - id: gaper-clam
+    activities:
+      - tidepool
+    note: Area 1（Netarts 镇 Crab Ave 尽头）石底以 gaper 为主；Area 6（Whiskey Creek Rd 与 Netarts Bay Dr 路口南北两侧）沙洲泥滩面积最大、种类最多，以 gaper、butter 为主——往南挖时别进 Shellfish Preserve。
+  - id: butter-clam
+    activities:
+      - tidepool
+    note: Area 4（Netarts Bay Dr，Rice Creek 口附近）gaper、butter 各半；Area 2 要坐船，以 butter 为主。
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+    note: Area 8（Whiskey Creek 孵化场以北的路边小停车位）泥滩 littleneck 不少，用铲或耙。
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: Area 3 大沙洲（要船）gaper、cockle 最多；cockle 可以耙或直接捡。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: Area 7（要船）以 softshell 为主。
+  - id: purple-varnish-clam
+    activities:
+      - tidepool
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: Area 10：沿 Netarts Bay Drive（Boat Basin 到 Rice Creek 口）可以岸上用钓竿式蟹具抛；Boat Basin 周围的 jetty 也行。Area 9 要船，避开航道。湾内全年开放。
+  - id: rock-crab
+    activities:
+      - shore
+      - boat
+best_time: 负潮低潮挖蛤；捕蟹全年。
+access: Netarts Boat Basin（下水坡道）在 Netarts Bay Drive 北端；沿 Netarts Bay Drive 有多个路边停车点可以下泥滩。
+mpa:
+  status: partial
+  note: Netarts Bay Shellfish Preserve：从 Whiskey Creek 河口画东西线、往南 900 码之间禁止挖任何蛤（现场有标牌）。湾口西南的 Cape Lookout 是 Marine Conservation Area：潮间带禁采贝类和其他无脊椎动物，但蛤、珍宝蟹、红石蟹、贻贝、piddock、扇贝、虾可以采。
+hazards:
+  - 泥滩软、涨潮快，坐船去的沙洲要算好回程潮水。
+tips:
+  - 湾蛤（butter、littleneck、gaper、cockle）合计每日 20 个，其中 gaper ≤12；gaper、softshell 挖到不论大小都要留下。
+  - OHA 对 softshell 和 gaper 有无机砷食用建议：北海岸带虹管外皮每月 1 份，剥皮后 11 份（成人一份约 8 盎司）。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: ODFW Where to crab & clam in Netarts Bay
+    url: https://myodfw.com/articles/where-crab-clam-netarts-bay
+  - title: ODFW Where to bay clam in Oregon
+    url: https://myodfw.com/articles/where-bay-clam-oregon
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+verified: 2026-12-19
+tide_station: { id: "9437262", name: "Netarts, Netarts Bay", distance_km: 0.7 }

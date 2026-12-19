@@ -26,6 +26,7 @@ lookalikes:
 habitat: 岩石海岸的高、中潮带石缝和石头底下，防波堤、码头石堆，海湾泥滩和河口的石块下、泥洞里；从开阔海岸到海湾都有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 退潮时翻开潮间带的石头，用手快速按住螃蟹背甲后部拿起；条纹岸蟹跑得快，常在石缝里，可以用手或小网罩住。翻过的石头一定要轻轻翻回原样（下面的生物靠它遮阴）。
   gear: 手套、小网兜、带盖的桶（放湿海藻）、防滑潮靴。
@@ -66,6 +67,23 @@ regulations:
       - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
         url: https://wildlife.ca.gov/Licensing/Fishing
     verified: 2026-12-14
+  or:
+    status: open
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 与红海胆、螺类及其他未列出的海洋无脊椎动物合计每人每日 10 个。入侵的欧洲青蟹（European green crab）另算，每日 35 只、不论大小公母，ODFW 鼓励多抓——但要认准：两眼之间 3 个突起、每只眼睛外侧 5 个刺，颜色不可靠。
+    methods: 徒手或手动工具；不要的要立即无伤放回。
+    other:
+      - Marine Garden、Marine Reserve 等管理区内禁采。
+      - 青蟹和本地岸蟹很像，很多珍宝蟹（尤其蜕壳期偏绿的）也被误认，不确定就放回。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODFW Crabs（珍宝蟹、红石蟹、欧洲青蟹）
+        url: https://myodfw.com/crabbing-clamming/species/crabs
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/3134201/medium.jpg
   credit: (c) Jerry Kirkhart, some rights reserved (CC BY)

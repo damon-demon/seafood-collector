@@ -1,0 +1,187 @@
+name_zh: 俄勒冈
+name_en: Oregon
+timezone: America/Los_Angeles
+agency:
+  name: 俄勒冈鱼类与野生动物局（ODFW）
+  url: https://myodfw.com/
+license_summary: 12 岁及以上钓鱼需要俄勒冈钓鱼执照（Angling License），采任何贝类、螃蟹或其他海洋无脊椎动物需要贝类执照（Shellfish License），两样都做就两样都买（或买一日 Angling and Shellfish Combo）。2026 年起在海洋（海滩、jetty 末端以外、船上，含鱼枪）钓鱼还要加买 Ocean Endorsement；只捕贝类螃蟹、或只钓并保留鲑鱼的不需要。钓鲑鱼、大比目鱼不论年龄都要 Combined Angling Tag。俄勒冈没有加州那种"公共码头免执照"；ODFW 每年公布的免费钓鱼日（Free Fishing Days）不需要执照和标签。贝类全年开放，但州农业部（ODA）随时会因贝毒关闭某些海岸，出发前打 1-800-448-2474。
+zones:
+  - id: north-of-cape-falcon
+    name_zh: Cape Falcon 以北
+    name_en: North of Cape Falcon (Columbia River Subarea)
+    range: 哥伦比亚河口至 Cape Falcon（北纬 45°46′，Manzanita 以北）：Astoria、Seaside、Cannon Beach。大比目鱼和海洋鲑鱼按 Columbia River 分区管理（北到华盛顿州 Leadbetter Point，北纬 46°38′10″）。
+  - id: cape-falcon-humbug
+    name_zh: Cape Falcon – Humbug Mountain
+    name_en: Cape Falcon to Humbug Mountain (Central Oregon Coast Subarea)
+    range: 北纬 45°46′（Cape Falcon）至 42°40′30″（Port Orford 以南的 Humbug Mountain）：Tillamook、Lincoln City、Newport、Florence、Coos Bay、Bandon、Port Orford。
+  - id: south-of-humbug
+    name_zh: Humbug Mountain 以南
+    name_en: Humbug Mountain to OR/CA Border (Southern Oregon Subarea)
+    range: 北纬 42°40′30″ 至俄勒冈/加州州界（北纬 42°）：Gold Beach、Brookings。
+regions:
+  - id: north-coast
+    name_zh: 北海岸
+    description: 哥伦比亚河口（Astoria）到 Tillamook、Pacific City。Clatsop 海滩出产全州约九成竹蛏；Tillamook、Netarts 两湾挖蛤捕蟹；Garibaldi 出船钓石斑、大比目鱼。
+    zones: [ north-of-cape-falcon, cape-falcon-humbug ]
+    tide_station: { id: "9437540", name: "Garibaldi", lat: 45.5545, lng: -123.9189 }
+  - id: central-coast
+    name_zh: 中海岸
+    description: Lincoln City 到 Florence（Siuslaw 河）。Depoe Bay、Newport 是出海大港；Yaquina、Alsea 湾挖蛤捕蟹；Yaquina Head、Cape Perpetua 潮池在保护区内只能看，Seal Rock 可以合法采贻贝。
+    zones: [ cape-falcon-humbug ]
+    tide_station: { id: "9435380", name: "Southbeach", lat: 44.6254, lng: -124.0449 }
+  - id: south-coast
+    name_zh: 南海岸
+    description: Reedsport 到 Brookings（加州州界）。Coos Bay 是全州最大海湾，Charleston 码头捕蟹、泥滩挖 gaper；Bandon、Port Orford 码头捕蟹；Brookings 出船，春季 Chinook 有名。
+    zones: [ cape-falcon-humbug, south-of-humbug ]
+    tide_station: { id: "9432780", name: "CHARLESTON", lat: 43.345, lng: -124.322 }
+waters:
+  - id: bays
+    name_zh: 沿海海湾与河口
+    short_zh: 海湾/河口
+    zone: cape-falcon-humbug
+    description: 全州各沿海海湾、河口（含哥伦比亚河 Buoy 10 以内）。海洋与湾/河的分界：有 jetty 的以 jetty 可见末端为界，没有 jetty 的以海滩平均高潮线为界，哥伦比亚河以通过 Buoy 10 的南北线为界。湾内全年可以捕蟹；海洋每年 10/16–11/30 禁止捕蟹。
+  - id: clatsop-beaches
+    name_zh: Clatsop 海滩（Tillamook Head 以北）
+    short_zh: Clatsop 海滩
+    zone: north-of-cape-falcon
+    description: 哥伦比亚河南 jetty 至 Tillamook Head 约 18 英里的海滩（Fort Stevens、Sunset Beach、Gearhart、Seaside），全州约 90% 的竹蛏在这里挖。竹蛏每年 7/15–9/30 保育关闭。
+alerts:
+  - title: ODFW 钓鱼法规与年内变更（Regulation updates）
+    url: https://myodfw.com/articles/regulation-updates
+    note: 法规手册印好后的临时变更都在这里，海洋鲑鱼、大比目鱼、底鱼和捕蟹挖蛤的最新规定都要先看。底鱼热线 (541) 867-4741，鲑鱼/大比目鱼热线 (800) 662-9825。
+  - title: ODA 休闲贝类毒素关闭（热线 1-800-448-2474）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+    note: 竹蛏、贻贝、湾蛤、螃蟹因软骨藻酸或麻痹性贝毒关闭时，这里和热线最先更新。截至 2026-12-16：竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+  - title: 俄勒冈海洋保护区（Oregon Marine Reserves）
+    url: https://oregonmarinereserves.com/rules/
+    note: Cape Falcon、Cascade Head、Otter Rock、Cape Perpetua、Redfish Rocks 五个 Marine Reserve 禁止一切捕捞；另有多处 Marine Garden 等管理区禁采无脊椎动物，范围见法规手册第 83–87 页。
+activities:
+  tidepool:
+    intro: 俄勒冈的"赶海"主要有三种：海湾泥滩挖蛤（gaper、butter、cockle、littleneck、purple varnish、softshell）、外海沙滩挖竹蛏（以 Clatsop 海滩为主）、礁石上采贻贝。秋冬适合挖蛤的负潮多在傍晚到夜间，春夏多在清晨。很多有名的潮池（Haystack Rock、Yaquina Head、Cape Perpetua、Harris Beach 等）是 Marine Garden 或海洋保护区，无脊椎动物一律不能采，只能看。竹蛏和贻贝常因贝毒关闭，出发前一定打 ODA 热线。
+    rules:
+      - 12 岁及以上采任何贝类、螃蟹或其他海洋无脊椎动物都需要贝类执照（Shellfish License；2026 年年度执照居民 $13、非居民 $37，非居民另有 3 日执照 $25），有日执照也有年度执照。只采贝类不需要 Ocean Endorsement。执照（纸本或电子）要随身，执法人员要求时马上出示。
+      - 全年、全天开放（竹蛏在 Clatsop 海滩每年 7/15–9/30 关闭），但 ODA 发布贝毒公告的区域立即关闭，直到公告解除。截至 2026-12-16：竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+      - 每人每日限额：竹蛏为挖到的前 15 个；湾蛤（butter、littleneck、gaper、cockle）合计 20 个、其中 gaper 最多 12 个；purple varnish 72 个；softshell、piddock 等其他蛤合计 36 个；贻贝 72 个；紫海胆 35 个；红海胆、螺、岸蟹和其他未列出的无脊椎动物合计 10 个；章鱼 1 只；沙蟹（mole crab）、沙蚕、泥虾/鬼虾不限量。
+      - 竹蛏、gaper、piddock、softshell 不论大小、是否破损都必须留下并计入限额；其他蛤完整无损的可以放回原挖掘区。离开挖蛤区之前不能把蛤肉取出。每人用自己的容器、自己挖，在挖蛤区内持有不能超过一个日限额；不能帮别人挖（持 Oregon Disabilities Hunting and Fishing Permit 者除外）。
+      - 工具：竹蛏可用手、铲、clam gun，或开口不小于 4 英寸（圆管）/ 4×3 英寸（椭圆管）的管子；其他蛤、贻贝、海胆、螺只能徒手或用手动工具。禁止用化学品。不要的无脊椎动物要立即无伤放回。
+      - 保护区：Marine Reserve 禁止采任何鱼和无脊椎动物；Marine Garden（如 Haystack Rock、Cape Kiwanda、Otter Rock、Yaquina Head、Yachats、Cape Perpetua、Coquille Point、Harris Beach）禁采贝类和其他无脊椎动物，只准单个采贻贝作饵，多数可以钓鱼；Marine Research Area、Marine Conservation Area、Shellfish Preserve（Netarts 湾、Yaquina 湾）按各自规定，部分只允许采蛤、珍宝蟹、红石蟹、贻贝、piddock、扇贝和虾。现场有标牌，边界见法规手册"Management Designations for Marine Areas"。
+      - 任何时候都不能采：海星、鲍鱼、本地牡蛎（养殖牡蛎属私人财产）。离岸礁石属 Oregon Islands National Wildlife Refuge，高潮线以上禁止上去。
+      - 海藻：多数海洋管理区禁采；潮间带采海藻归 Oregon State Parks 管、潮下带归州土地局（Department of State Lands）管，本站未核实具体限量。
+      - 食品安全：贝毒加热、冷冻都去不掉。俄勒冈卫生局（OHA）对 softshell 和 gaper 有无机砷食用建议，按海岸段和是否剥掉虹管外皮给出每月建议份数，剥皮后可吃的量多很多。ODA 建议所有螃蟹先去内脏再煮。
+    gear:
+      - 潮汐表（找负潮，低潮前约 2 小时到场）
+      - 防水靴或涉水裤
+      - 竹蛏：clam gun（开口至少 4 英寸）或窄头竹蛏铲
+      - 湾蛤：铲子、粗齿园艺叉、四齿耙（耙 cockle）
+      - 每人一个桶或网袋（法规要求各装各的）
+      - 手套（采贻贝时拧下来）
+      - 可靠的头灯——秋冬负潮多在天黑后，ODFW 提醒不要独自去、不要去不熟的泥滩
+      - 贝类执照（纸本或 MyODFW App）
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（执照第 6–7 页；贝类食用建议第 23 页；Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODFW 捕蟹挖蛤报告与法规更新（Marine Zone）
+        url: https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone
+      - title: ODFW How to razor clam
+        url: https://myodfw.com/articles/how-razor-clam
+      - title: ODFW Ocean Endorsement（只采贝类不需要）
+        url: https://myodfw.com/articles/ocean-endorsement
+      - title: Oregon Marine Reserves 规则与地图
+        url: https://oregonmarinereserves.com/rules/
+  shore:
+    intro: 俄勒冈岸上的玩法主要是码头/港口捕蟹、jetty 钓石斑和六线鱼、沙滩冲浪钓红尾海鲫。湾、河口、海滩、码头、jetty 全年 24 小时都能捕蟹，Tillamook、Yaquina、Coos 三个大湾全年最稳；下大雨后河水冲进来，蟹会往外海退，湾里就不好抓。没有船也能用可抛投的折叠蟹笼在码头上抓。
+    rules:
+      - 12 岁及以上钓鱼需 Angling License，捕蟹挖蛤需 Shellfish License。2026 年起从海滩（无 jetty 处平均高潮线以外）或在 jetty 可见末端以外的海洋钓鱼，还要 Ocean Endorsement（2026 年年度 $9、单日 $4；2027 年与执照一起买 $7、单买 $9、单日 $2）；只捕贝类螃蟹、只钓并保留鲑鱼/硬头鳟、12 岁以下、免费钓鱼日都不需要。湾内（jetty 末端连线以内）钓鱼不需要。
+      - 珍宝蟹每日 12 只、只限公蟹、背甲宽至少 5¾ 英寸（约 14.6 cm，侧刺正前方直线量，侧刺不算）；红石蟹每日 24 只、不论大小公母；欧洲青蟹（European green crab，入侵种）35 只。每人合计最多用 3 个蟹圈（crab ring）、蟹笼或带饵钓线，也可以徒手、抄网、耙。
+      - 蟹在上岸前不能弄残到无法判断大小、性别、种类。暂养笼（holding pot、live box）只能在湾/河口里用，最多放两个日限额。从海滩、jetty、码头放的蟹圈不用标浮标；禁用其他西岸渔业要求的标记绳。
+      - 普通海鱼（general marine species：所有石斑、六线鱼、cabezon、skate 等）2026 年每人每日合计 4 条，其中 canary 最多 2 条、cabezon 最多 1 条（至少 16 英寸，只在 7/1–12/31 可留）；lingcod 每日 3 条、至少 22 英寸（约 56 cm）；quillback 和 yelloweye 任何时候都不能留（2027 年只在 5 月可留 1 条 yelloweye）。海鲫合计 15 条；比目鱼（不含太平洋大比目鱼）合计 25 条；鲱鱼、凤尾鱼、沙丁鱼、胡瓜鱼等饵鱼合计 25 磅。
+      - 每人只能用一根竿或一条线（远洋鱼在 3 英里外例外），竿要有人看着。岸钓的鱼在你回到车上并结束当天垂钓之前，不能切到无法判断大小或种类（鲱鱼、凤尾鱼、胡瓜鱼、沙丁鱼除外）。
+      - 尺寸不够或不要的鱼、贝类不要拿出水，立即无伤放回；不能浪费渔获；不能把鱼的残骸丢进捕获地以外的水域。
+      - 鲑鱼、硬头鳟在湾内和河口按各河流（Northwest / Southwest Zone）规定，季节限额常有临时变更，本站只收海洋部分。
+    gear:
+      - 蟹圈（crab ring）或可抛投折叠蟹笼、饵（鸡肉、鱼骨、鱼头）、量蟹尺
+      - jetty 用中重型竿、jig 头配软饵、防挂底的铅坠
+      - 冲浪钓竿、沙虫或蛤肉饵（钓红尾海鲫）
+      - 防滑钉鞋、救生衣（jetty 上）
+      - 头灯、冷藏箱
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（第 15–16 页一般规定；Marine Zone 第 80–82 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Ocean Endorsement 常见问题（2026-03-12）
+        url: https://myodfw.com/sites/default/files/2026-03/Ocean_Endorsement_FAQ%20Update%20Mar%2012%202026.pdf
+      - title: ODFW Sport bottomfish seasons（2026 年底鱼限额）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规（yelloweye 5 月可留 1 条）
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（执照费用第 7 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW Where to crab in Oregon
+        url: https://myodfw.com/articles/where-crab-oregon
+  boat:
+    intro: 俄勒冈出海主要从 Garibaldi、Depoe Bay、Newport、Charleston、Brookings 等港口出发：近岸底钓黑石斑、lingcod 全年开放、不限水深，春夏有大比目鱼，夏季有鲑鱼和远海长鳍金枪鱼，出租船常在出港时放蟹笼、回程收。几乎每个港口都要过河口沙洲（bar），浪大时非常危险，新手建议坐出租船。
+    rules:
+      - 船上每个 12 岁及以上钓鱼的人都要 Angling License 和 Ocean Endorsement（只钓并保留鲑鱼的不需要 endorsement）；钓鲑鱼、大比目鱼不论年龄都要 Combined Angling Tag，钓到后立即记录。持有效华盛顿执照的人在 Cape Falcon 以北从船上钓可以不买俄勒冈执照，但非华盛顿居民必须在华盛顿上岸。
+      - 底鱼（bottomfish）2026 年全年全水深开放：普通海鱼每日合计 4 条（canary ≤2、cabezon ≤1 且只在 7/1–12/31）、lingcod 3 条（≥22 英寸）、sablefish 10 条；quillback、yelloweye 禁留。Offshore long-leader 渔法只能在 40 英寻线以外、用规定的长子线渔具，每日 10 条指定石斑，不能留 lingcod，也不能和普通底钓同一趟。2027 年规定基本不变，另外 5 月可留 1 条 yelloweye。季中可能因配额调整，出发前查 ODFW。
+      - 任何在海洋钓或持有底鱼、大比目鱼、比目鱼的船上都必须带可用的 descending device（下沉放流器）；在 30 英寻线以外放生石斑必须用它送回深处。
+      - Stonewall Bank 黄眼石斑保护区（Newport 以西约 15 英里）禁钓底鱼和大比目鱼；船上有大比目鱼时连其他鱼也不能在里面钓。
+      - 船限（boat limit）：船上所有持证钓鱼者可以一起钓到"人数 × 个人限额"为止，但每人不能超过自己的日限额，自己限额满了的人中鱼前要把竿交给还没满的人。
+      - 多物种规则：船上有在该区该时段不准捕的鱼时，不能再钓任何鲑鱼、大比目鱼或海鱼。钓鲑鱼时、或船上已有鲑鱼时，每人 1 条线、最多 2 个单尖无倒刺钩。
+      - 船钓的鱼上岸前不能切到无法判断大小或种类；长鳍金枪鱼可以在海上去头去内脏，但要保留锁骨（collar）和尾巴。大比目鱼按上岸港口管理，只能在当时开放的分区港口上岸；Humbug Mountain 以南钓到的鲑鱼必须在俄勒冈上岸。
+      - 海里捕蟹每年 10/16–11/30 关闭（湾内全年开放）。每人最多 3 个蟹笼/蟹圈；浮标要清楚永久地写上姓名和一项联系方式（地址、电话、ODFW ID 或船号），禁用 pop-up 浮标和其他渔业的标记绳。
+      - 金枪鱼等远洋鱼每日合计 25 条；在离岸 3 英里以外、船上只有远洋鱼时可以打窝，竿数不限。
+      - Marine Reserve 内禁止一切捕捞；周边 MPA 多数只允许拖钓鲑鱼和捕蟹（Cascade Head North MPA 另允许私人非包船钓底鱼），见法规手册。
+    gear:
+      - 救生衣、VHF 无线电
+      - Descending device（船上有底鱼或大比目鱼时必备）
+      - 抄网、量鱼尺、ODFW 鱼类识别图（黑石斑和 yelloweye 要分清）
+      - 蟹笼、浮标（写好姓名和联系方式）、饵
+      - 冷藏箱和冰、晕船药
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Sport bottomfish seasons（2026）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW Pacific halibut sport regulations（2026-10-30 更新）
+        url: https://myodfw.com/pacific-halibut-sport-regulations
+      - title: ODFW 2026 俄勒冈海洋鲑鱼季节（2026-09-17 更新）
+        url: https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf
+      - title: ODFW Ocean Endorsement
+        url: https://myodfw.com/articles/ocean-endorsement
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+  dive:
+    intro: 俄勒冈水冷、浪大、能见度变化大，潜水多在夏末秋初风平浪静的日子，选 jetty 内侧或礁石区，平潮（slack water）下水。可以用鱼枪打石斑、lingcod、cabezon，手采岩扇贝（要免费许可证）、紫海胆和红海胆，徒手抓螃蟹。
+    rules:
+      - 12 岁及以上打鱼需 Angling License，采无脊椎动物需 Shellfish License；在海洋用鱼枪打鱼也要 Ocean Endorsement。
+      - 普通海鱼、lingcod 可以用鱼枪（spear）、弓箭、徒手捕，大比目鱼也可以用鱼枪；鲑鱼只能钓（angling）。限额与钓鱼相同（普通海鱼 4 条、lingcod 3 条、cabezon 7/1–12/31 才能留）。
+      - 岩扇贝每日 24 个，除贝类执照外还要免费的 Scallop Harvest Permit（ODFW Astoria、Newport、Charleston 办公室领，或发邮件申请后邮寄），上岸时当场填渔获记录，交回记录卡才能领下一年的许可证；只能用手或手动工具，带上岸时要整只带壳。
+      - 紫海胆每日 35 个；红海胆与螺、岸蟹等其他无脊椎动物合计 10 个；章鱼 1 只；鲍鱼禁采。
+      - 潜水抓珍宝蟹、红石蟹按螃蟹规定（只留公珍宝蟹、5¾ 英寸），海洋每年 10/16–11/30 禁止捕蟹，湾内全年可以。
+      - Marine Reserve 内禁止采任何生物；Marine Garden、Marine Research Area 等多数禁采无脊椎动物，下水前查清边界。
+    gear:
+      - 7 mm 湿衣或干衣、头套、手套、潜水靴
+      - 潜水旗和浮标
+      - 潜水刀、网袋、量蟹尺
+      - 鱼枪（打鱼用）
+      - Scallop Harvest Permit 和渔获记录卡（采岩扇贝时）
+      - 潜伴——俄勒冈水冷浪大，不要单独下水
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Clams 页（含 Rock scallops 与 Scallop Harvest Permit）
+        url: https://myodfw.com/crabbing-clamming/species/clams
+      - title: ODFW Ocean Endorsement（含 spearfishing）
+        url: https://myodfw.com/articles/ocean-endorsement
+      - title: ODFW Where to crab & clam in Yaquina Bay（South Jetty 平潮潜水）
+        url: https://myodfw.com/articles/where-crab-clam-yaquina-bay
+      - title: Oregon Marine Reserves 规则与地图
+        url: https://oregonmarinereserves.com/rules/
+mpa:
+  file: mpa-or.geojson
+  source: ODFW
+  url: https://www.dfw.state.or.us/MRP/TSP/
+verified: 2026-12-19

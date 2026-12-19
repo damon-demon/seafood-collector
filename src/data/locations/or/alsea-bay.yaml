@@ -1,0 +1,60 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Alsea 湾（Waldport）
+name_en: Alsea Bay, Waldport
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+  - boat
+coords:
+  lat: 44.43437
+  lng: -124.05952
+summary: Waldport 旁的海湾，cockle、gaper、softshell 都有，大桥以东 purple varnish 密度很高，很容易挖满。湾口没有 jetty，退潮急流加涌浪，船在湾口附近很危险。
+species:
+  - id: purple-varnish-clam
+    activities:
+      - tidepool
+    note: 大桥以东（PV 区，Alsea Bay Interpretive Center 停车）密度很高，每日 72 个。
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: Seawall 区（SW Maple St 与 101 号公路交口停车）在沙里和旁边小水道里耙；大桥以西（WB 区）也有。
+  - id: gaper-clam
+    activities:
+      - tidepool
+    note: Bayshore 区有 gaper 和 cockle，但底质软、不好挖。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: Eckman Lake 一带盐沼下面的泥地（34 号公路边、Eckman Lake 对面停车），很软、难走。
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: Seawall 一带能抛到深水的地方可以岸上抛蟹具。湾内全年开放。
+best_time: 负潮低潮挖蛤。
+access: Port of Alsea 下水坡道（Port St，Broadway 与 Mill St 北端，收费）、McKinley's Marina（850 NE Alsea Hwy，收费）。Alsea Bay Interpretive Center 停车场离大桥两侧蛤床最近。
+mpa:
+  status: none
+  note: 湾内不在保护区。往南有 Yachats Marine Garden 和 Cape Perpetua 保护区。
+hazards:
+  - ODFW 提醒：Alsea 湾口没有 jetty，强退潮流和涌浪让湾口一带行船更危险，在这一带捕蟹要格外小心。
+  - Bayshore、Eckman Lake 泥地很软。
+tips:
+  - OHA 对 softshell 和 gaper 有无机砷食用建议：中海岸带虹管外皮每月 2 份，剥皮后 26 份（成人一份约 8 盎司）。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: ODFW Where to crab & clam in Alsea Bay
+    url: https://myodfw.com/articles/where-crab-clam-alsea-bay
+  - title: ODFW Where to bay clam in Oregon
+    url: https://myodfw.com/articles/where-bay-clam-oregon
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+verified: 2026-12-19
+tide_station: { id: "9434939", name: "Waldport, Alsea Bay", distance_km: 0.1 }

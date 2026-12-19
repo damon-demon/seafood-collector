@@ -27,6 +27,7 @@ lookalikes:
 habitat: 从潮间带礁石缝、海湾码头桩脚到 100 多米深的礁石和沙底都有；红石蟹偏好海湾和河口，黄石蟹偏好沙底，棕石蟹偏好礁石。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（加州蟹笼暂禁到 2027-01-02 上午 8:01，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：加州只能徒手。
   gear: hoop net 和绳子（加州公共码头每人最多 2 个）、诱饵袋、石蟹量规（加州 4 英寸）、厚手套、冰箱；船上放网需标有身份信息的浮标（加州是 GO ID）。
@@ -81,6 +82,51 @@ regulations:
         url: https://wildlife.ca.gov/Fishing/Ocean/Health-Advisories
       - title: CDPH 2025-12-12 通告：不要食用北加石蟹内脏
         url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN25-030.aspx
+    verified: 2026-12-19
+  or:
+    status: open
+    status_note: 俄勒冈只有红石蟹（red rock crab，Cancer productus）单列限额。截至 2026-12-16 ODA 公布螃蟹全线开放。季节和工具规定同珍宝蟹（海洋 10/16–11/30 禁捕，湾内全年）。2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制，公母都可以留。
+    bag_limit: 红石蟹每人每日 24 只。未能核实：其他 Cancer 属螃蟹（如 graceful crab）法规表没有单列，看起来应按“其他未列出的海洋无脊椎动物”合计 10 个，不确定时问 ODFW (541) 867-4741。
+    seasons:
+      - activities:
+          - boat
+          - dive
+        area: 海洋（jetty 可见末端连线以外、海滩平均高潮线以外）
+        open:
+          - from: 12-01
+            to: 10-15
+        note: 海洋每年 10/16–11/30 禁止捕蟹（船上放笼、潜水都算）。海滩、潮池、码头、jetty 上全年 24 小时开放。
+      - activities:
+          - boat
+          - dive
+        waters:
+          - bays
+        area: 各沿海海湾、河口（含哥伦比亚河 Buoy 10 以内）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 湾内全年、全天开放。
+    methods: 可用蟹圈（crab ring）、带饵钓线或蟹笼（pot），每人合计最多 3 个；也可以徒手、抄网（dip net）或耙。蟹笼可以过夜。
+    other:
+      - 上岸前不能把蟹弄残到无法判断大小、性别或种类；弄残的蟹不能运过州水域。暂养笼（holding pot、live box）只能在湾/河口里用，最多放两个日限额。
+      - 浮标要清楚、永久地标明姓名（或商号）加一项：永久地址、电话、ODFW ID 或船号（2027 年手册要求直接标在浮标表面）；从海滩、jetty、码头放的不用。禁用 pop-up 式浮标；禁用其他西岸渔业要求的标记绳（见 ODFW Line Marking 页面）。
+      - ODA 建议一律先去掉内脏（蟹黄 crab butter）、内部器官和鳃再煮；整只水煮时毒素会渗进汤里，煮蟹水不要再用来做汤、酱汁。
+      - 红石蟹喜欢礁石、桩基等硬底，盐度要求比珍宝蟹高，Coos、Yaquina、Tillamook 湾最多（ODFW）。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODFW Crabs（珍宝蟹、红石蟹、欧洲青蟹）
+        url: https://myodfw.com/crabbing-clamming/species/crabs
+      - title: ODFW Where to crab in Oregon
+        url: https://myodfw.com/articles/where-crab-oregon
+      - title: ODFW/ODA 2026-12-16 新闻：休闲捕蟹全线重开
+        url: https://myodfw.com/news/recreational-crabbing-reopens-coastwide
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/100280808/medium.jpeg

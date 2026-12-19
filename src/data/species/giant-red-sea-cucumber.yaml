@@ -24,7 +24,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/1971923
 habitat: 从低潮带到约 250 m 深都有，水流中等的卵石、巨石和礁石底最多，也出现在有遮蔽海湾的泥沙底和码头桩附近；靠吃海底的有机碎屑为生。分布从阿拉斯加湾到墨西哥下加州，美西北的峡湾和海峡里数量多。夏季产卵，有季节性迁移到不同水深的习性。
-distribution: {}
+distribution:
+  {}
 how_to:
   methods: 自由潜或水肺潜水，在礁石旁的碎石、沙地和泥底上直接用手捡起，放进网袋。动作轻一点，受惊的海参会收缩、甚至吐出内脏。
   gear: 潜水装备（美西北水温低，建议厚湿衣或干衣）、网袋、手套、潜水旗/浮标、装冷海水的冷藏箱。
@@ -39,7 +40,8 @@ safety:
   notes:
     - 卫生部门（如华盛顿州 DOH）提醒海参也可能受麻痹性贝毒影响；贝类安全地图显示因贝毒关闭的海域，最好不要采海参来吃。彻底加热后再吃。
     - 美西北水冷、流急，潜水注意潮流、能见度和船只，结伴下水、使用潜水旗。
-regulations: {}
+regulations:
+  {}
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/69280081/medium.jpg
   credit: (c) Karolle Wall, some rights reserved (CC BY-NC), uploaded by Karolle Wall

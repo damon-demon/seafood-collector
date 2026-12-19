@@ -1,0 +1,53 @@
+state: or
+region: north-coast
+zone: north-of-cape-falcon
+name_zh: Haystack Rock（Cannon Beach 草堆岩）
+name_en: Haystack Rock, Cannon Beach
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 45.88445
+  lng: -123.96874
+summary: 俄勒冈最出名的海蚀柱，退潮时岩基周围露出大片潮池。岩基周围 300 码是 Marine Garden，无脊椎动物只能看；想挖竹蛏要到 Marine Garden 范围以外的 Cannon Beach 沙滩（目前全州关闭）。
+species:
+  - id: california-mussel
+    activities:
+      - tidepool
+    note: Marine Garden 内禁采贝类和其他无脊椎动物，只准单个采贻贝作饵。
+    no_take: true
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+    note: Marine Garden 内禁采。
+    no_take: true
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: ODFW 列出 Cannon Beach、Indian Beach 有竹蛏；要在 Haystack Rock 300 码范围以外挖。这里在 Tillamook Head 以南，不受 Clatsop 海滩 7/15–9/30 关闭限制。目前全州贝毒关闭。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: Marine Garden 一般允许钓鱼；沙滩浪区可钓海鲫，要 Ocean Endorsement。
+best_time: 负潮低潮时看潮池（低潮前后 1–2 小时）。
+access: 从 Cannon Beach 市区各沙滩入口沿沙滩步行到岩基。未能核实：市区停车收费情况。
+mpa:
+  status: partial
+  note: Haystack Rock Marine Garden：以岩基为中心半径 300 码，包括极高潮到极低潮之间的全部潮池和沙滩，禁采贝类和其他无脊椎动物（只准单个采贻贝作饵）。北边的 Chapman Point Marine Garden、Ecola Point Marine Conservation Area 同样禁采。Haystack Rock 本身和其他离岸礁石属 Oregon Islands National Wildlife Refuge，高潮线以上禁止攀爬。
+hazards:
+  - 涨潮时岩基周围很快被淹，留意退路；冬季疯狗浪多。
+tips:
+  - 不要翻动、带走潮池里的海星和其他生物；海星全州禁采。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: ODFW Clams（各种蛤的产地与挖法）
+    url: https://myodfw.com/crabbing-clamming/species/clams
+  - title: ODFW How to razor clam（Clatsop 海滩与其他竹蛏海滩）
+    url: https://myodfw.com/articles/how-razor-clam
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+verified: 2026-12-19
+tide_station: { id: "9437815", name: Brighton, distance_km: 24.1 }

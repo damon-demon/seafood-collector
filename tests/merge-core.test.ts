@@ -39,3 +39,14 @@ describe('mergeSpeciesText', () => {
     expect(parse(bare)).toMatchObject({ distribution: { wa: ['coast'] }, regulations: { wa: { status: 'open' } } });
   });
 });
+
+describe('mergeSpeciesText 写法', () => {
+  it('空的 {} 换成多行；分布区域写成一行', () => {
+    const out = mergeSpeciesText('name_zh: x\ndistribution: {}\nregulations: {}\n', 'or', {
+      distribution: ['north-coast', 'south-coast'],
+      regulations: { status: 'open', sources: [{ title: 't', url: 'https://x' }] },
+    });
+    expect(out).toContain('distribution:\n  or: [ north-coast, south-coast ]\n');
+    expect(out).toContain('regulations:\n  or:\n    status: open\n');
+  });
+});

@@ -1,0 +1,53 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+name_zh: Seal Rock（海豹岩）
+name_en: Seal Rock State Recreation Site
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 44.49619
+  lng: -124.08427
+summary: Newport 以南的州立游憩区，离岸巨岩上有海豹海狮，岸边有潮池和沙滩。这里不在 Marine Garden 或保护区内，按全州规定可以采贻贝、紫海胆；ODA 定期在这里采贻贝样本检测贝毒。
+species:
+  - id: california-mussel
+    activities:
+      - tidepool
+    note: 每人每日 72 个（两种贻贝合计）；ODA 12/11 在这里的贻贝样本两种贝毒都低于检出限。戴手套拧下来，分散采、不要采光一片。
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+    note: 每日 35 个。
+  - id: kelp-greenling
+    activities:
+      - shore
+    note: 礁石边岸钓，要 Ocean Endorsement。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 沙滩浪区。
+best_time: 负潮低潮。
+access: 全年日间开放，州立公园页面没有列停车许可要求。下到沙滩的短步道部分路段很陡，中途有无障碍观景点。
+mpa:
+  status: none
+  note: 不在海洋保护区或 Marine Garden 内。离岸礁石属 Oregon Islands National Wildlife Refuge，高潮线以上禁止上去；离上岸的海豹海狮远一点。
+hazards:
+  - 礁石湿滑、疯狗浪；涨潮时别被困在礁石外侧。
+tips:
+  - 红海胆、螺、岸蟹等其他无脊椎动物合计每日 10 个；海星、鲍鱼禁采。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: Oregon State Parks - Seal Rock State Recreation Site
+    url: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=147
+  - title: ODA 贻贝与蛤类贝毒检测数据
+    url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+  - title: ODFW Mussels
+    url: https://myodfw.com/crabbing-clamming/species/mussels
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9434939", name: "Waldport, Alsea Bay", distance_km: 7.2 }

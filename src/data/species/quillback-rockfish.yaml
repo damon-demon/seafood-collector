@@ -33,6 +33,7 @@ lookalikes:
 habitat: 岩礁、礁石缝和海藻林底部，潮下浅水到约 270 m，常见于 40 m 以内；加州主要在北加和湾区以北，中加偶见。
 distribution:
   ca: [ norcal, bayarea, central ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 加州禁捕——在加州不要以它为目标，钓其他近岸石斑时可能误钓到，尤其北加浅礁。其他州能否留见当地法规，钓法和铜石斑等近岸石斑一样。
   gear: 船上一定要备好 descending device（放流减压器）；准备去倒刺的钩或单钩，方便快速放生。
@@ -76,6 +77,21 @@ regulations:
       - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
         url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
     verified: 2026-12-11
+  or:
+    status: closed
+    status_note: quillback 和 yelloweye 在俄勒冈任何时候、任何水域都禁止保留（2026 年；2027 年 quillback 仍然禁留，yelloweye 改为 5 月可留 1 条）。钓上来要用 descending device 尽快送回深处。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    bag_limit: 0（禁止保留）。
+    other:
+      - 任何在海洋钓底鱼或大比目鱼的船上都必须带 descending device，在 30 英寻线以外放生石斑必须用。
+    sources:
+      - title: ODFW Sport bottomfish seasons（2026）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW 2026 What can I keep and how many?（底鱼限额图）
+        url: https://www.dfw.state.or.us/MRP/finfish/docs/2026_what_can_I_keep.pdf
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/565607886/medium.jpg
   credit: (c) hewittdoesit, some rights reserved (CC BY-NC)

@@ -1,0 +1,182 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Newport 与 Yaquina 湾码头
+name_en: Newport Bayfront & South Beach Marina (Yaquina Bay)
+kind: harbor
+activities:
+  - shore
+  - boat
+coords:
+  lat: 44.62842
+  lng: -124.05476
+summary: 俄勒冈中海岸最大的渔港。北岸 Bayfront 的 Bay St、Abbey St 码头可以岸上捕珍宝蟹、红石蟹；南岸 South Beach Marina 是出租船码头，跑石斑、lingcod、大比目鱼、金枪鱼，也能租小艇在湾里捕蟹。
+species:
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: Bayfront 的 Bay St Pier、Abbey St Pier，以及 Rogue Brewery 附近的公共码头（夏秋珍宝蟹最好，码头末端收获多）。船上多在上游 gas plant 附近、主航道两侧放，涨潮时北 jetty 附近也好。湾内全年开放；出租船出海放笼时海里 10/16–11/30 关闭。
+  - id: rock-crab
+    activities:
+      - shore
+      - boat
+    note: Yaquina 是红石蟹最多的湾之一；珍宝蟹淡季时码头上多是红石蟹。
+  - id: pacific-herring
+    activities:
+      - shore
+    note: ODFW 专门提醒 Yaquina 湾鲱鱼：与凤尾鱼等饵鱼合计每人每日 25 磅；可用抄网、手抛网、钓或 herring jig。
+  - id: striped-seaperch
+    activities:
+      - shore
+    note: 码头、桩基旁。海鲫合计每日 15 条。
+  - id: pile-perch
+    activities:
+      - shore
+  - id: black-rockfish
+    activities:
+      - boat
+  - id: lingcod
+    activities:
+      - boat
+  - id: canary-rockfish
+    activities:
+      - boat
+  - id: bocaccio
+    activities:
+      - boat
+    note: long-leader 航次可留。
+  - id: pacific-sanddab
+    activities:
+      - boat
+    note: 比目鱼航次，比目鱼合计每日 25 条。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: Central Oregon Coast 分区；Stonewall Bank 保护区禁钓。2027 年日期待公布。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 2026 季已结束，2027 年 4 月才定。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 海洋 Chinook 2027-03-15 按现行规定重开（除非 3 月调整）。
+  - id: albacore
+    activities:
+      - boat
+    note: 船家写一般 7–9 月。
+best_time: 码头捕蟹全年，珍宝蟹夏秋最好；出租船底钓全年看天气，大比目鱼、银鲑夏季，金枪鱼 7–9 月。
+access: Bayfront 在 Yaquina 湾北岸，Bay St Pier、Abbey St Pier 都在这里。South Beach Marina 在南岸（2128 SE Marine Science Dr，过 Yaquina Bay Bridge 往南），有下水坡道；Newport Marina Store 出租 14–15 英尺小铝船（含 3 个蟹圈）在湾内捕蟹，需 18 岁以上并有驾照。
+mpa:
+  status: nearby
+  note: 湾内码头不在保护区。Yaquina Bay Shellfish Preserve（商业码头防波堤北侧泥滩）禁挖蛤。外海 Stonewall Bank 黄眼石斑保护区（离 Newport 约 15 英里）禁钓底鱼和大比目鱼；北边 Yaquina Head 是 Marine Garden。
+hazards:
+  - ODFW 提醒：夏季起风后北 jetty 附近对很小的船来说浪很大；Yaquina 湾口 bar 出入前看海况和小船警报。
+  - 码头边缘湿滑，带小孩要看紧。
+tips:
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+  - 海里每年 10/16–11/30 禁止捕蟹，湾内、码头、jetty、海滩全年开放；珍宝蟹每日 12 只、只限公蟹、≥5¾ 英寸（约 14.6 cm），红石蟹 24 只不论大小公母。
+  - 湾内码头钓鱼、捕蟹不需要 Ocean Endorsement；出海钓鱼需要。
+operators:
+  - name: Yaquina Bay Charters（Newport Marina Store）
+    url: https://yaquinabaycharters.com/
+    booking_url: https://fareharbor.com/embeds/book/yaquinabaycharters/?full-items=yes
+    phone: "(541) 265-6800"
+    landing: South Beach Marina，2128 SE Marine Science Dr, Newport（Yaquina 湾南岸，过 Yaquina Bay Bridge 往南）
+    boats:
+      - Crackerjack
+      - Gracie K
+      - Miss Raven
+      - Spindrift
+    trips:
+      - type: half-day
+        name: Half Day Nearshore Rockfish & Lingcod
+        duration: 约 5 小时
+        targets:
+          - black-rockfish
+          - lingcod
+        season: 全年
+        note: 近岸轻装底钓，6 岁以上，最多 16 人；可加捕蟹（海里捕蟹每年 10/16–11/30 关闭）。2026 年普通海鱼每日 4 条、lingcod 3 条（≥22 英寸）。
+      - type: full-day
+        name: Full Day Offshore Rockfish & Lingcod
+        duration: 约 8 小时
+        targets:
+          - lingcod
+        season: 夏秋最受欢迎
+        note: 离岸约 10–15 英里深水礁，主打大 lingcod，限额同上。
+      - type: full-day
+        name: Full Day Long Leader Rockfish
+        duration: 约 8 小时
+        targets:
+          - canary-rockfish
+          - bocaccio
+        note: 40 英寻线以外用 30 英尺长子线加浮子，钓 yellowtail、widow、canary、bocaccio、silvergray 等中层石斑，每人每日 10 条，不能留 lingcod。
+      - type: half-day
+        name: Half Day Coho Salmon
+        duration: 约 6–7 小时
+        targets:
+          - coho-salmon
+        season: 银鲑开放期间（2026 年剪鳍银鲑 6/6–8/18）
+        note: 目前海洋鲑鱼全部关闭，2027 年银鲑季 4 月由 PFMC/ODFW 决定。
+      - type: specialty
+        name: Full Day Coho Salmon, Rockfish & Lingcod
+        duration: 约 10 小时
+        targets:
+          - coho-salmon
+          - black-rockfish
+          - lingcod
+        season: 银鲑开放期间
+        note: 半天钓鲑、半天底钓。船上有鲑鱼后每人只能 1 条线、最多 2 个单钩无倒刺钩。
+      - type: full-day
+        name: Full Day Offshore Pacific Halibut
+        duration: 约 12 小时
+        targets:
+          - pacific-halibut
+          - dungeness-crab
+        season: 大比目鱼开放期间（2026 年 Central Coast 分区春季 5/1–7/31、夏季 8/1–10/31）
+        note: 离岸 20–30 英里深水，含捕蟹（海里蟹季内）。Stonewall Bank 黄眼石斑保护区禁钓大比目鱼。2027 年日期待 IPHC/NMFS 公布。
+      - type: full-day
+        name: Full Day Albacore Tuna
+        depart: "06:00"
+        duration: 约 12 小时（6:00–18:00）
+        targets:
+          - albacore
+        season: 一般 7 月–9 月
+        note: 限载 10 人，最远跑 50 英里。
+      - type: half-day
+        name: Half Day or Full Day Flat Fish
+        targets:
+          - pacific-sanddab
+        note: 钓 sanddab、petrale sole、arrowtooth flounder 等比目鱼，每人每日 25 条（比目鱼合计，不含太平洋大比目鱼），适合新手和小孩。
+      - type: specialty
+        name: Ocean Crabbing Trip
+        duration: 约 1.5 小时
+        targets:
+          - dungeness-crab
+        season: 海里捕蟹开放期间（每年 12/1–10/15）
+        note: 去收白天放好的蟹笼，回码头可付费煮蟹。珍宝蟹每日 12 只、只限公蟹、≥5¾ 英寸。
+    note: 不写价格。另有 12 小时 black cod（sablefish，每日 10 条）航次。商店（541-867-4470）出租 14–15 英尺小铝船（含 3 个蟹圈）在湾内捕蟹——湾内全年可捕蟹，需 18 岁以上并有驾照。
+sources:
+  - title: ODFW Where to crab & clam in Yaquina Bay
+    url: https://myodfw.com/articles/where-crab-clam-yaquina-bay
+  - title: ODFW Where to crab in Oregon
+    url: https://myodfw.com/articles/where-crab-oregon
+  - title: ODFW Marine Zone（Yaquina Bay Herring 提醒）
+    url: https://myodfw.com/fishing/marine-zone
+  - title: Port of Newport
+    url: https://www.portofnewport.com/
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: Yaquina Bay Charters 首页（航次列表、2026 年更新）
+    url: https://yaquinabaycharters.com/
+  - title: Yaquina Bay Charters - Half Day Nearshore Rockfish & Lingcod
+    url: https://yaquinabaycharters.com/fishing-charters/half-day-rockfish-lingcod-fishing/
+  - title: Yaquina Bay Charters 联系方式
+    url: https://yaquinabaycharters.com/contact-us/
+  - title: Newport Marina Store & Yaquina Bay Charters（船队、租船）
+    url: https://nmscharters.com/
+verified: 2026-12-19
+tide_station: { id: "9435385", name: "YAQUINA USCG STA, NEWPORT", distance_km: 0.2 }

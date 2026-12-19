@@ -1,0 +1,50 @@
+state: or
+region: south-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Bandon 与 Coquille 河口
+name_en: Bandon & Coquille River Estuary
+kind: bay-shore
+activities:
+  - tidepool
+  - shore
+  - boat
+coords:
+  lat: 43.12061
+  lng: -124.41778
+summary: Coquille 河口的 Bandon 小港。河口以珍宝蟹为主，港口码头和河边可以捕蟹；Bandon Marsh 国家野生动物保护区一带 softshell 很多。城南 Coquille Point 是 Marine Garden，只能看。
+species:
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: ODFW 列 Coquille 河以珍宝蟹为主。港务局：航道（河口到大桥那条白色虚线带）禁止放蟹笼，发现会被拉走。湾内全年开放。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: Bandon Marsh 国家野生动物保护区附近最热门；其他湾蛤多在 jetty 附近的潮下带。
+best_time: 负潮挖 softshell；捕蟹全年。
+access: Port of Bandon 有下水坡道；本地捕蟹情况可以问 boardwalk 上的 Port O'Call。
+mpa:
+  status: nearby
+  note: Coquille Point Marine Garden：8th St 海滩入口到 Coquille Point 海滩台阶之间的潮间带，禁采贝类和其他无脊椎动物（只准单个采贻贝作饵）。Bandon 海边的离岸礁石属 Oregon Islands National Wildlife Refuge，高潮线以上禁止上去。
+hazards:
+  - Coquille 河口 bar 风浪大时很危险，小船出入前看海况。
+tips:
+  - OHA 对 softshell 和 gaper 有无机砷食用建议：南海岸（Umpqua 河口至加州州界）带虹管外皮每月 4 份，剥皮后 33 份（成人一份约 8 盎司）。
+  - 海里每年 10/16–11/30 禁止捕蟹，湾内、码头、jetty、海滩全年开放；珍宝蟹每日 12 只、只限公蟹、≥5¾ 英寸（约 14.6 cm），红石蟹 24 只不论大小公母。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: Port of Bandon - Crabbing in the Coquille River Info
+    url: https://www.portofbandon.com/crabbing-in-the-coquille-river-info
+  - title: Port of Bandon - Bandon Fishing Information
+    url: https://www.portofbandon.com/bandon-fishing-information
+  - title: ODFW Where to crab in Oregon
+    url: https://myodfw.com/articles/where-crab-oregon
+  - title: ODFW Where to bay clam in Oregon
+    url: https://myodfw.com/articles/where-bay-clam-oregon
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9432373", name: "Bandon, Coquille River", distance_km: 0.4 }

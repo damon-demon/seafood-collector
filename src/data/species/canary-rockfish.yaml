@@ -26,6 +26,7 @@ lookalikes:
 habitat: 成鱼多在约 50–250 m 的岩礁、碎石底和礁石边缘上方，常成群离底活动；小鱼在较浅的礁石区。阿拉斯加到下加州都有，加州主要在 Point Conception 以北，北加最多。
 distribution:
   ca: [ norcal, bayarea, central ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 船钓在中深水礁石上方用 shrimp fly 串钩、鱿鱼条、铁板（jig）或软饵；常和黄尾石斑、寡妇石斑（widow）等陆架石斑一起上来。
   gear: 中重型船竿、30–50 磅线；4–16 oz 铅坠（加州 Point Arguello 以北单个铅坠不超过 4 磅）或 6–10 oz 铁板，双钩钩组。
@@ -102,6 +103,31 @@ regulations:
       - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
         url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
     verified: 2026-12-14
+  or:
+    status: open
+    status_note: 2026 年现行规定（ODFW 底鱼页 2025-12-31 更新；截至 2026-12-19 年内变更页没有底鱼变更）：全年、全水深开放。2027 年：ODFW 委员会 2026-12-11 通过，除 5 月可留 1 条 yelloweye 外与 2026 相同；季中可能因配额调整，出发前查 ODFW 或打 (541) 867-4741。 canary 在普通海鱼 4 条里最多 2 条；long-leader 10 条里也最多 2 条。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    min_size: 无最小尺寸。
+    bag_limit: 计入"普通海鱼"（general marine species：所有石斑、六线鱼、cabezon、skate、狗鲨等）每人每日合计 4 条；其中 canary 最多 2 条、cabezon 最多 1 条（7/1–12/31）；yelloweye、quillback 禁留。 canary 子限额每日 2 条。
+    methods: 可钓（angling）、徒手、弓箭、鱼枪（spear）、gaff、snag hook、herring jig。
+    other:
+      - Offshore long-leader 渔法（只在 40 英寻线以外、用规定的长子线渔具：最多 3 个钩、不能用天然饵、最上面的钩上方有浮子、最下面的钩到铅坠至少 30 英尺）：每日 10 条，只限 yellowtail、widow、canary（≤2）、redstripe、greenstriped、silvergray、chilipepper、blue、deacon、bocaccio；不能留 lingcod，也不能和普通底钓同一趟。
+      - 任何在海洋钓或持有底鱼、大比目鱼、比目鱼的船上都必须带可用的 descending device；在 30 英寻线以外放生石斑必须用它。
+      - Stonewall Bank 黄眼石斑保护区（Newport 以西约 15 英里）禁钓底鱼。Marine Reserve 内禁钓；周边 MPA 按手册（如 Cascade Head North MPA 只允许私人非包船钓底鱼）。
+      - 船钓的鱼上岸前不能切到无法判断大小或种类；岸钓的鱼在回到车上并结束当天垂钓前也不能。
+      - offshore long-leader 航次不能和普通底钓航次合并；可以和鲑鱼、金枪鱼等非底鱼航次合并，但要遵守多物种规则和各自的渔具规定。
+    sources:
+      - title: ODFW Sport bottomfish seasons（2026）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW 2026 What can I keep and how many?（底鱼限额图）
+        url: https://www.dfw.state.or.us/MRP/finfish/docs/2026_what_can_I_keep.pdf
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+      - title: ODFW Ocean Endorsement
+        url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/149875693/medium.jpg
   credit: (c) Andrew Harmer, some rights reserved (CC BY-NC), uploaded by Andrew Harmer

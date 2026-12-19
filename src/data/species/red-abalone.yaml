@@ -25,6 +25,7 @@ lookalikes:
 habitat: 北加和中加外海（往北到俄勒冈南部）的礁石区与海藻林，从低潮线（潮池最低处）到约 60 英尺（约 18 m）的岩缝、岩壁下和大石底下，靠吃海藻（kelp）为生。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ south-coast ]
 how_to:
   methods: 加州目前禁捕：不能采集、不能持有，只能在潜水或赶海时观赏、拍照。不要撬动或翻动它们。
   gear: 不适用（加州禁捕）。
@@ -61,6 +62,17 @@ regulations:
       - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§29.15）
         url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
     verified: 2026-12-11
+  or:
+    status: closed
+    status_note: 俄勒冈禁止采集任何鲍鱼。
+    license: 不适用（禁采）。
+    bag_limit: 0（禁采）。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/3647914/medium.JPG
   credit: (c) Robin Gwen Agarwal, some rights reserved (CC BY-NC), uploaded by Robin Gwen Agarwal

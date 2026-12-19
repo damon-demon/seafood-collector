@@ -25,6 +25,7 @@ lookalikes:
 habitat: 外海礁石区的岩缝、岩壁、大石底下和码头桩上，从极低潮线到约 150 英尺（约 45 m）都有，常见于 10–80 英尺（约 3–25 m）。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 潜水（自由潜或水肺；加州 Yankee Point 以北也可以用水肺）在礁石缝、岩壁和石头底部找张开的橙色外套膜，用潜水刀或 abalone iron 插进壳底与岩石的粘合处撬下来。
   gear: 潜水刀或合规的 abalone iron（加州法规只允许手、潜水刀和 abalone iron）、厚手套、网袋、潜水灯（照岩缝）、潜水服和配重。
@@ -64,6 +65,25 @@ regulations:
       - title: CDPH 年度贻贝隔离期（说明隔离期只针对贻贝）
         url: https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Annual-Mussel-Quarantine.aspx
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 全年开放。2027 年手册条文不变。
+    license: 12 岁及以上需贝类执照，另需免费的 Scallop Harvest Permit：到 ODFW Astoria、Newport、Charleston 办公室领，或把姓名、地址、ODFW 号码发到 odfw.scallops@odfw.oregon.gov 申请（只能邮寄，没有电子版）。上岸时（岸潜在沙滩上、船潜在船上）当场填渔获记录，交回记录卡才能领下一年的许可证。
+    min_size: 无尺寸限制。
+    bag_limit: 每人每日 24 个。
+    methods: 徒手或手动工具（主要靠潜水采）。
+    other:
+      - 带上岸要整只带壳、能量出大小；除准备马上吃以外，不能在野外去壳。
+      - ODA 目前没有检测扇贝的贝毒：不要吃整只扇贝，只吃闭壳肌（扇贝柱）——闭壳肌不积累贝毒。
+      - ODFW 建议优先采单独生长的扇贝，少动密集的群落（繁殖要靠群聚）。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Clams（各种蛤与 Rock scallops 介绍）
+        url: https://myodfw.com/crabbing-clamming/species/clams
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/255234829/medium.jpg
   credit: (c) relentlessratking, some rights reserved (CC BY-NC)

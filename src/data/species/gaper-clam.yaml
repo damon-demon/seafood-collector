@@ -21,6 +21,7 @@ lookalikes:
 habitat: 有遮蔽的海湾和河口的泥沙滩，从潮间带低位到潮下浅水；加州的 Humboldt Bay、Tomales Bay、Bodega Harbor、Elkhorn Slough、Morro Bay，俄勒冈的 Tillamook Bay、Coos Bay 等都是传统挖蛤点。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 负潮时在海湾泥滩找碗口大的虹管孔（踩一下会喷水），确认后用长铲在孔旁快速挖深坑，或插入一段硬管防塌孔，一路挖到 2–3 英尺深摸到蛤为止。加州规定挖到的都要留下计入限额，不论大小、是否挖破（各州规定不同）。
   gear: 长柄窄铲（clamming shovel）、防塌孔硬管（可选）、水桶（每人一个）、长筒胶靴或连体防水裤、手套。
@@ -63,6 +64,35 @@ regulations:
       - title: CDPH 2026-10-28 通告（北海峡群岛贝类警告保留）
         url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 全年开放；截至 2026-12-16 ODA 公布湾蛤全线开放。2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 湾蛤（butter、littleneck、gaper、cockle）合计每人每日 20 个，其中 gaper 最多 12 个。挖到的 gaper 不论大小、是否破损都必须留下。
+    methods: 徒手或手动工具（铲、叉、耙、clam gun 等）。
+    other:
+      - 挖到的不论大小、是否破损都必须留下并计入限额。
+      - 离开挖蛤区之前不能把蛤肉取出；每人用自己的容器、自己挖，在挖蛤区内持有不能超过一个日限额（持 Oregon Disabilities Hunting and Fishing Permit 者除外）。
+      - 禁挖蛤的地方：Netarts Bay Shellfish Preserve（Whiskey Creek 河口东西线向南 900 码）、Yaquina Bay Shellfish Preserve（商业码头防波堤北侧泥滩）；Marine Garden、Marine Reserve 等管理区按手册（部分 MRA/MCA 允许挖蛤）。
+      - 全年全天开放，但 ODA 发布贝毒公告的区域立即关闭；出发前打 ODA 热线 1-800-448-2474。截至 2026-12-16 湾蛤全线开放。
+      - OHA 无机砷食用建议（2026 手册第 23 页，softshell 与 gaper）：每月建议份数——北海岸（哥伦比亚河口至 Neskowin）带虹管外皮 1 份 / 剥皮 11 份；中海岸（Cascade Head 至 Umpqua 河口）2 / 26 份；南海岸（Umpqua 河口至加州州界）4 / 33 份。成人一份约 8 盎司（去壳），儿童按年龄减少。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 第 80–87 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODFW 捕蟹挖蛤报告与法规更新（2026-12-16）
+        url: https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone
+      - title: ODFW Clams（各种蛤与 Rock scallops 介绍）
+        url: https://myodfw.com/crabbing-clamming/species/clams
+      - title: ODFW Where to bay clam in Oregon
+        url: https://myodfw.com/articles/where-bay-clam-oregon
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/983435/medium.jpg
   credit: (c) Ken-ichi Ueda, some rights reserved (CC BY), uploaded by Ken-ichi Ueda

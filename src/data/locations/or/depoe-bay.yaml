@@ -1,0 +1,196 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+name_zh: Depoe Bay
+name_en: Depoe Bay
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 44.80972
+  lng: -124.06103
+summary: 中海岸的小港，出港就是外海，出租船出港半英里就开始钓近岸黑石斑、lingcod；夏季跑银鲑、大比目鱼、金枪鱼，也有短途捕蟹观鲸船，适合不想坐太久船的家庭。
+species:
+  - id: black-rockfish
+    activities:
+      - boat
+  - id: blue-rockfish
+    activities:
+      - boat
+  - id: lingcod
+    activities:
+      - boat
+  - id: cabezon
+    activities:
+      - boat
+    note: 只在 7/1–12/31 可留 1 条（≥16 英寸）。
+  - id: canary-rockfish
+    activities:
+      - boat
+  - id: bocaccio
+    activities:
+      - boat
+    note: long-leader 航次（40 英寻线以外）可留。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 船上出海放笼，海里每年 10/16–11/30 关闭。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: Central Oregon Coast 分区；2026 季已结束，2027 年日期待公布。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 2026 季已结束，2027 年 4 月才定。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 海洋 Chinook 2027-03-15 按现行规定重开（除非 3 月调整）。
+  - id: albacore
+    activities:
+      - boat
+best_time: 底钓全年看天气；银鲑、大比目鱼夏季；金枪鱼一般 7 月中起（船家）。
+access: Dockside Charters 在 270 Coast Guard Dr；Tradewinds Charters 在 118 S Hwy 101（大桥北端）。执照和 Ocean Endorsement 要提前买好（Dockside 船上不卖）。
+mpa:
+  status: nearby
+  note: 港口周围一串管理区：北边 Fogarty Creek MCA（禁采贝类和无脊椎动物，禁止从船上钓鱼）、Boiler Bay MRA；港口南侧 Pirate Cove MRA（湾口连线以东、极高潮线以下禁采贝类和无脊椎动物）、Whale Cove MCA（极高潮线以下禁捕任何鱼、贝类和无脊椎动物）；再往南 Otter Rock 是 Marine Reserve，全禁。
+hazards:
+  - 出海前看海况和小船警报；外海涌浪大，容易晕船。
+tips:
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+  - 在海洋钓鱼（海滩平均高潮线以外、jetty 可见末端以外、船上）要 Ocean Endorsement；湾内和只采贝类、螃蟹不需要。
+operators:
+  - name: Dockside Charters
+    url: https://www.docksidedepoebay.com/
+    booking_url: https://www.docksidedepoebay.com/CS/Dockside/requestTrip.php
+    phone: "(541) 765-2545"
+    landing: 270 Coast Guard Dr, Depoe Bay
+    trips:
+      - type: half-day
+        name: 5 hr Inshore Rockfish & Ling Cod
+        duration: 约 5 小时
+        targets:
+          - black-rockfish
+          - lingcod
+        season: 全年（看天气）
+        note: 轻装底钓，水深约 30–240 英尺；可加捕蟹（海里捕蟹每年 10/16–11/30 关闭）。2026 年普通海鱼每日 4 条、lingcod 3 条（≥22 英寸），cabezon 只在 7/1–12/31 可留 1 条。
+      - type: full-day
+        name: 8 hr Deep Water Rockfish, Ling Cod
+        duration: 约 8 小时
+        targets:
+          - lingcod
+        season: 官网写 9 月–次年 5 月
+        note: 重装钓 80–100 英寻（480–600 英尺）深水。官网说深水季只在 9–5 月开放 40 英寻以外，这是旧规定；2026、2027 年底钓全年不限水深，开船月份以船家为准。
+      - type: full-day
+        name: 8 hr Long Leader Rockfish
+        duration: 约 8 小时
+        targets:
+          - canary-rockfish
+          - bocaccio
+        season: 问船家
+        note: 只能在 40 英寻线以外用 long-leader 渔具，每人每日 10 条指定中层石斑，不能留 lingcod。
+      - type: half-day
+        name: 5 hr Coho Salmon Fishing
+        duration: 约 5 小时
+        targets:
+          - coho-salmon
+        season: 银鲑开放期间（2026 年剪鳍银鲑 6/6–8/18）
+        note: 目前海洋鲑鱼全部关闭，2027 年银鲑季 4 月由 PFMC/ODFW 决定。
+      - type: specialty
+        name: Coho/Bottom/Crab Trips（8 hr triple combo）
+        depart: "06:00"
+        duration: 约 8 小时
+        targets:
+          - coho-salmon
+          - black-rockfish
+          - lingcod
+          - dungeness-crab
+        season: 银鲑开放期间
+        note: 最多 6 人的小船；出港放蟹笼，半天钓鲑、半天底钓，回程收笼。
+      - type: full-day
+        name: Offshore Halibut fishing
+        targets:
+          - pacific-halibut
+        season: 大比目鱼开放期间（2026 年 Central Coast 分区春季 5/1–7/31、夏季 8/1–10/31）
+        note: 每日 2 条、每年 6 条；2027 年日期待 IPHC/NMFS 公布。需 Combined Angling Tag。
+      - type: full-day
+        name: Albacore Tuna trips
+        targets:
+          - albacore
+        season: 夏秋，看水温
+    note: 2026 年航次表 2026 年 1 月生效；所有航次都要俄勒冈钓鱼执照（及 Ocean Endorsement），船上不卖，需事先买好。另有观鲸。
+  - name: Tradewinds Charters
+    url: https://www.tradewindscharters.com/
+    booking_url: https://tradewinds.fishingreservations.net/sales/
+    phone: "(541) 765-2345"
+    landing: 118 S Hwy 101（Depoe Bay 大桥北端，有私人码头）
+    trips:
+      - type: half-day
+        name: 5 Hour Bottom Fishing（可选 With Crabbing）
+        duration: 约 5 小时
+        targets:
+          - black-rockfish
+          - lingcod
+          - dungeness-crab
+        season: 全年
+        note: 港口外半英里就开始钓。官网渔获里提到 quillback，2026 年 quillback 和 yelloweye 一律不能留。2026 年起普通海鱼每日 4 条、lingcod 3 条，cabezon 7/1 起每日 1 条。海里捕蟹每年 10/16–11/30 关闭。
+      - type: full-day
+        name: 8 Hour Deepwater Lingcod Trip
+        duration: 约 8 小时
+        targets:
+          - lingcod
+        season: 电话问
+        note: 另有 6 小时 "Target" Lingcod 航次。
+      - type: half-day
+        name: 5 Hour Coho Salmon
+        duration: 约 5 小时
+        targets:
+          - coho-salmon
+          - chinook-salmon
+        season: 6 月起的银鲑季（2026 年剪鳍银鲑 6/6–8/18）
+        note: 目前海洋鲑鱼全部关闭；另有 10 小时银鲑+底钓组合。
+      - type: specialty
+        name: 9 Hour Trifecta Rockfish, Crabbing, Salmon
+        duration: 约 9 小时
+        targets:
+          - coho-salmon
+          - black-rockfish
+          - dungeness-crab
+        season: 鲑鱼开放期间
+      - type: full-day
+        name: Offshore Halibut（Limited Load）
+        targets:
+          - pacific-halibut
+        season: 5 月起（2026 年 Central Coast 分区春季 5/1–7/31、夏季 8/1–10/31）
+        note: 在 600–1,200 英尺深水钓；2027 年日期待 IPHC/NMFS 公布。
+      - type: full-day
+        name: All Day Tuna（Limited Load，最多 10 人）
+        targets:
+          - albacore
+        season: 一般 7 月中起
+      - type: specialty
+        name: 3 Hour Crabbing and Scenic Whale Watching
+        duration: 约 3 小时
+        targets:
+          - dungeness-crab
+        season: 海里捕蟹开放期间（每年 12/1–10/15）
+        note: 适合不想钓鱼的家人。
+    note: 2026 年价格 3/16 起生效；12 岁以上要自备相应执照/标签，办公室可代办执照并提供杀鱼、煮蟹、真空包装。不要和 Newport 的 Newport Tradewinds 搞混（两家无关）。
+sources:
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: ODFW Sport bottomfish seasons
+    url: https://myodfw.com/sport-bottomfish-seasons
+  - title: Dockside Charters 首页
+    url: https://www.docksidedepoebay.com/
+  - title: Dockside Charters 2026 年航次与价格
+    url: https://www.docksidedepoebay.com/rates.php
+  - title: Tradewinds Charters 首页（2026 渔获季节说明）
+    url: https://www.tradewindscharters.com/
+  - title: Tradewinds Charters 航次价格（2026-03-16 生效）
+    url: https://www.tradewindscharters.com/charter-rates
+  - title: Tradewinds Charters 钓鱼航次介绍
+    url: https://www.tradewindscharters.com/fishing
+verified: 2026-12-19
+tide_station: { id: "9435827", name: Depoe Bay, distance_km: 0.2 }

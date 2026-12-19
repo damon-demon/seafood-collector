@@ -1,0 +1,131 @@
+state: or
+region: south-coast
+zone: south-of-humbug
+name_zh: Brookings 港（Chetco 河口）
+name_en: Port of Brookings Harbor
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 42.05126
+  lng: -124.26678
+summary: 加州州界以北几英里、Chetco 河口的渔港。出租船跑近岸石斑、lingcod，春季海洋 Chinook 很有名（船家）；港内海岸警卫队站附近有公共钓鱼码头，可以钓鱼、捕蟹。
+species:
+  - id: black-rockfish
+    activities:
+      - boat
+  - id: blue-rockfish
+    activities:
+      - boat
+  - id: canary-rockfish
+    activities:
+      - boat
+  - id: vermilion-rockfish
+    activities:
+      - boat
+  - id: china-rockfish
+    activities:
+      - boat
+  - id: copper-rockfish
+    activities:
+      - boat
+  - id: lingcod
+    activities:
+      - boat
+    note: 船家：3–5 月 lingcod 进浅水产卵时最好。
+  - id: cabezon
+    activities:
+      - boat
+    note: 只在 7/1–12/31 可留 1 条（≥16 英寸）。
+  - id: kelp-greenling
+    activities:
+      - boat
+  - id: dungeness-crab
+    activities:
+      - boat
+      - shore
+    note: ODFW：Chetco 河口淡水影响大，只有夏季最干的时候湾里捕蟹才有收获；船出海捕蟹很方便，海里 10/16–11/30 关闭。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: Humbug Mountain 以南属 Southern Oregon 分区（2026 年 5/1–10/31，配额 8,000 磅）；2027 年日期待公布。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 海洋 Chinook 2027-03-15 按现行规定重开（除非 3 月调整）；Humbug Mountain 以南钓到的鲑鱼必须在俄勒冈上岸。
+best_time: 春季 Chinook（开放时）；底钓全年看天气；lingcod 3–5 月。
+access: Port of Brookings Harbor 在 Chetco 河口南岸 Lower Harbor Rd 一带；Brookings Fishing Charters 在 16399 Lower Harbor Rd Unit B。公共钓鱼码头在海岸警卫队站附近。
+mpa:
+  status: nearby
+  note: Brookings Marine Research Area：Harris Beach State Park 以北半英里至 Chetco 河口之间的潮间带，禁采贝类和其他无脊椎动物，但蛤、珍宝蟹、红石蟹、贻贝、piddock、扇贝、虾可以采（Harris Beach Marine Garden 内除外）。
+hazards:
+  - Chetco 河口 bar 出入前看海况和小船警报。
+tips:
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+  - 往南几英里就是加州：过了北纬 42° 进入加州水域要守加州法规和执照。
+operators:
+  - name: Brookings Fishing Charters（Capt. Andy Martin / Wild Rivers Fishing）
+    url: https://brookingsfishing.com/
+    phone: "(541) 813-1082"
+    landing: 16399 Lower Harbor Rd, Unit B, Brookings（Port of Brookings Harbor，Chetco 河口）
+    boats:
+      - Umatilla II
+      - Miss Brooke
+      - Nauti-Lady
+      - Kraken
+      - The Dash
+      - Papa B
+    trips:
+      - type: half-day
+        name: Half-Day Ocean Bottom Fishing
+        duration: 约 4–5 小时
+        targets:
+          - black-rockfish
+          - blue-rockfish
+          - canary-rockfish
+          - lingcod
+          - vermilion-rockfish
+          - cabezon
+          - kelp-greenling
+          - china-rockfish
+          - copper-rockfish
+        season: 全年（看天气）
+        note: 近岸轻装钓，常顺带捕蟹（海里捕蟹每年 10/16–11/30 关闭）。官网页面的限额文字是旧的（写 lingcod 2 条、石斑 5 或 7 条），以 ODFW 为准：2026 年普通海鱼每日 4 条（canary ≤2、cabezon ≤1 且只在 7/1–12/31）、lingcod 3 条（≥22 英寸）；渔获列表里的 quillback 不能留。
+      - type: three-quarter
+        name: 6-Hour Targeted Lingcod and Rockfish Trip
+        duration: 约 6 小时
+        targets:
+          - lingcod
+          - black-rockfish
+        season: 全年；lingcod 3–5 月进浅水产卵时最好
+      - type: full-day
+        name: Halibut
+        targets:
+          - pacific-halibut
+        season: 大比目鱼开放期间（2026 年 Southern Oregon 分区 5/1–10/31）
+        note: Brookings 属 Humbug Mountain 以南的 Southern Oregon 分区，每日 2 条、每年 6 条；这里大比目鱼不如北边稳定。2027 年日期待 IPHC/NMFS 公布。需 Combined Angling Tag。
+      - type: full-day
+        name: Ocean Salmon
+        targets:
+          - chinook-salmon
+        season: 海洋 Chinook 开放期间（2026 年 3/15–8/31；2027 年预定 3/15 重开，除非 3 月调整）
+        note: 官网 2026 年渔获报告称 Brookings 春季 Chinook 是全州最好。Humbug Mountain 以南钓到的鲑鱼必须在俄勒冈上岸；剪鳍银鲑季 2026 年 6/6–8/18。目前海洋鲑鱼关闭。
+    note: 电话或邮件订位，不写价格。官网另有长鳍金枪鱼和 Chetco 河鲑鱼/硬头鳟航次（河里另有河流法规，本站未收）。
+sources:
+  - title: Port of Brookings Harbor - Visiting the Port（含公共钓鱼码头）
+    url: https://www.portofbrookingsharbor.com/visiting-the-port.html
+  - title: ODFW Where to crab in Oregon
+    url: https://myodfw.com/articles/where-crab-oregon
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: Brookings Fishing Charters 首页（©2026）
+    url: https://brookingsfishing.com/
+  - title: Brookings Fishing Charters - Lingcod & Rockfish 航次
+    url: https://brookingsfishing.com/lingcod.html
+  - title: Brookings Fishing Charters 船队
+    url: https://brookingsfishing.com/fishing-boats.html
+  - title: Brookings Fishing Charters 渔获报告（2026 年）
+    url: https://brookingsfishing.com/reports/
+verified: 2026-12-19
+tide_station: { id: "9430104", name: "Brookings, Chetco Cove", distance_km: 1.7 }

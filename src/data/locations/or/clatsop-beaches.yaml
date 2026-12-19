@@ -1,0 +1,61 @@
+state: or
+region: north-coast
+zone: north-of-cape-falcon
+waters:
+  - clatsop-beaches
+name_zh: Clatsop 海滩（Sunset Beach 至 Seaside）
+name_en: Clatsop Beaches (Columbia River South Jetty to Tillamook Head)
+kind: beach
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 46.0991
+  lng: -123.9391
+summary: 俄勒冈竹蛏第一海滩：哥伦比亚河南 jetty 到 Tillamook Head 约 18 英里的平直沙滩，全州约九成竹蛏在这里挖（ODFW）。目前竹蛏因软骨藻酸全州关闭（2026-10-02 起），重开前只能来钓海鲫、看海。
+species:
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: 每人每日为挖到的前 15 个，不能挑、不能放回；这一段每年 7/15–9/30 保育关闭。目前全州贝毒关闭：ODA 12/11 在 Sunset Beach 的样本 93 ppm（关闭线 20 ppm），重开要同一海滩连续两次、相隔至少一周低于关闭线。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 沙滩浪区钓红尾海鲫；海鲫合计每日 15 条。海滩平均高潮线以外算海洋，12 岁以上要 Ocean Endorsement。
+  - id: sand-crab
+    activities:
+      - tidepool
+    note: 沙蟹（mole crab）不限量，常拿来作饵。
+best_time: 竹蛏开放时找负潮，低潮前约 2 小时到场，浪小的日子竹蛏离沙面更近；秋冬负潮多在傍晚到夜间，春夏多在清晨。每年 7/15–9/30 关闭。
+access: Sunset Beach State Recreation Site（Warrenton 以南）全年日间开放，州立公园页面没有列停车许可要求。北端 Fort Stevens State Park 需要 day-use 停车许可（居民 $10/天、非居民 $12/天；12 个月 $60/$75）；Fort Stevens 以南 Camp Rilea 军事训练区的一段海滩会不定期封闭，公告见 Camp Rilea 网站。
+mpa:
+  status: none
+  note: 这段海滩没有 Marine Reserve 或 Marine Garden。南端 Tillamook Head 以南的 Ecola Point（MCA）和 Cannon Beach 一带（Chapman Point、Haystack Rock 两个 Marine Garden）禁采无脊椎动物。
+hazards:
+  - 疯狗浪（sneaker wave）和快速涨潮：挖竹蛏时人在浪区边缘，永远面朝大海。
+  - 冬季负潮多在天黑后，风大浪大，带头灯、不要独自去。
+tips:
+  - 竹蛏体内的软骨藻酸加热、冷冻都去不掉，也切不掉；贝毒关闭期间千万不要挖来吃。
+  - 每人用自己的容器、自己挖；clam gun 开口至少 4 英寸（圆管）或 4×3 英寸（椭圆管）。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: ODFW How to razor clam（Clatsop 海滩与其他竹蛏海滩）
+    url: https://myodfw.com/articles/how-razor-clam
+  - title: ODFW Clams（各种蛤的产地与挖法）
+    url: https://myodfw.com/crabbing-clamming/species/clams
+  - title: ODFW/ODA 2026-10-02 新闻：竹蛏全州关闭
+    url: https://myodfw.com/news/razor-clam-harvest-coastwide-closure
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+  - title: ODA 贻贝与蛤类贝毒检测数据
+    url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+  - title: Oregon State Parks - Sunset Beach State Recreation Site
+    url: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=182
+  - title: Oregon State Parks - Fort Stevens State Park
+    url: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=129
+  - title: Oregon State Parks 停车许可（Day-use Parking Permits）
+    url: https://stateparks.oregon.gov/index.cfm?do=visit.parking
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: TWC0883, name: "Warrenton, Skipanon River, Oreg.", distance_km: 7.7 }

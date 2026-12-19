@@ -1,0 +1,68 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Yaquina 湾南 Jetty（South Jetty）
+name_en: Yaquina Bay South Jetty (South Beach State Park)
+kind: jetty
+activities:
+  - shore
+  - dive
+coords:
+  lat: 44.616559
+  lng: -124.058118
+summary: South Beach State Park 的 South Jetty 日间区，可以在 jetty 上钓鱼、捕蟹，也是 Newport 的岸潜点：jetty 上一排导沙结构（当地叫 the fingers）可以岸潜或船潜，但只能在平潮时下水。
+species:
+  - id: black-rockfish
+    activities:
+      - shore
+    note: jetty 石缝钓石斑、六线鱼。
+  - id: kelp-greenling
+    activities:
+      - shore
+  - id: lingcod
+    activities:
+      - shore
+  - id: cabezon
+    activities:
+      - shore
+      - dive
+    note: 只在 7/1–12/31 可留 1 条（≥16 英寸）；鱼枪也算。
+  - id: striped-seaperch
+    activities:
+      - shore
+  - id: pile-perch
+    activities:
+      - shore
+  - id: dungeness-crab
+    activities:
+      - shore
+      - dive
+    note: jetty 上捕蟹全年开放；浮标标记规定不适用于从 jetty 放的蟹具。
+  - id: rock-crab
+    activities:
+      - shore
+      - dive
+best_time: 潜水只在平潮（slack water）；钓鱼看潮水和浪况。
+access: South Jetty 是 South Beach State Park 的日间区，全年开放，需要 day-use 停车许可（现场可买 1 日：居民 $10、非居民 $12；12 个月 $60/$75）。
+mpa:
+  status: none
+  note: 不在海洋保护区。北岸商业码头防波堤北侧泥滩是 Yaquina Bay Shellfish Preserve（禁挖蛤）。
+hazards:
+  - jetty 石头湿滑、缝隙大，浪大时会越过 jetty，不要在外侧礁石上冒险。
+  - 湾口潮流很急，ODFW 提醒 fingers 只能在平潮时潜。
+tips:
+  - 海洋与湾的分界是 jetty 可见末端（海滩一侧以平均高潮线为界）；在海洋一侧钓鱼或打鱼枪要 Ocean Endorsement。
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+sources:
+  - title: Oregon State Parks - South Jetty (South Beach State Park)
+    url: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=171
+  - title: ODFW Where to crab & clam in Yaquina Bay
+    url: https://myodfw.com/articles/where-crab-clam-yaquina-bay
+  - title: Oregon State Parks 停车许可（Day-use Parking Permits）
+    url: https://stateparks.oregon.gov/index.cfm?do=visit.parking
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9435385", name: "YAQUINA USCG STA, NEWPORT", distance_km: 1.2 }

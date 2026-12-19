@@ -1,0 +1,46 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+name_zh: Cape Perpetua（佩尔佩图阿角）
+name_en: Cape Perpetua Scenic Area
+kind: rocky-intertidal
+activities:
+  - tidepool
+coords:
+  lat: 44.28098
+  lng: -124.1087
+summary: Yachats 以南的国家森林风景区，熔岩海岸上有 Spouting Horn、Devils Churn 等喷潮景观和潮池。海岸大部分在 Cape Perpetua Marine Reserve 和 Marine Garden 内，基本只能看，是认识潮间带生物的好地方。
+species:
+  - id: california-mussel
+    activities:
+      - tidepool
+    note: Marine Garden / Marine Reserve 内禁采；南边 Gwynn Creek 至 Cummins Creek 一段潮间带例外，可采贻贝、蛤、螃蟹。
+    no_take: true
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+    note: 禁采。
+    no_take: true
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: Cape Perpetua Marine Garden 内不与 Marine Reserve 重叠的沙滩允许挖竹蛏；目前全州贝毒关闭。
+best_time: 负潮低潮；涨潮、大浪时看喷潮。
+access: Cape Perpetua 游客中心多数时候每天开放，冬季缩短时间（USFS）；从游客中心有步道穿过 101 号公路下的隧道通往海边。未能核实：停车/通行证收费。
+mpa:
+  status: inside
+  note: Cape Perpetua Marine Garden（Devils Churn 北侧至 Neptune State Park 北界）禁采贝类和其他无脊椎动物。Marine Reserve 内禁捕任何鱼和无脊椎动物。潮间带分段：Devils Churn 至 Gwynn Creek 全禁（Marine Garden 内的竹蛏除外）；Gwynn Creek 至 Cummins Creek 禁捕鱼和无脊椎动物，但蛤、珍宝蟹、红石蟹、贻贝、piddock、扇贝、虾可以采；Cummins Creek 至 Bob Creek 全禁；Bob Creek 至 Tenmile Creek 禁止岸钓、可以采无脊椎动物。North MPA 只准岸钓、捕蟹和拖钓鲑鱼。
+  url: https://oregonmarinereserves.com/reserves/cape-perpetua/
+hazards:
+  - Spouting Horn、Devils Churn 一带浪涌猛烈，不要越过护栏或靠近水道边缘；疯狗浪随时会来。
+tips:
+  - 想合法采贻贝可以去北边的 Seal Rock；Cape Perpetua 以看为主。
+sources:
+  - title: USFS Siuslaw National Forest - Cape Perpetua Scenic Area
+    url: https://www.fs.usda.gov/r06/siuslaw/recreation/cape-perpetua-scenic-area
+  - title: Oregon Marine Reserves - Cape Perpetua
+    url: https://oregonmarinereserves.com/reserves/cape-perpetua/
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9434939", name: "Waldport, Alsea Bay", distance_km: 17.5 }

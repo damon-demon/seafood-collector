@@ -1,0 +1,36 @@
+# 俄勒冈临时法规变更（贝毒关闭、年内变更）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: or
+rules:
+  - id: razor-clam-coastwide-closure-2026
+    title: 竹蛏全州关闭（软骨藻酸）
+    species: [pacific-razor-clam]
+    effect: closed
+    from: 2026-10-02
+    area: 华盛顿州界至加州州界的全部俄勒冈海岸，包括 Clatsop 海滩（哥伦比亚河南 jetty 至 Tillamook Head）和其他所有竹蛏海滩
+    note: ODA 与 ODFW 2026-10-02 宣布，竹蛏样本的软骨藻酸（domoic acid）超过安全线，全州禁止一切竹蛏采集（休闲和商业）。截至 ODA 2026-12-16 更新仍然关闭；ODA 12/11 在 Clatsop 海滩 Sunset Beach 的样本为 93 ppm，关闭线是 20 ppm。重开要同一海滩连续两次、相隔至少一周的样本都低于关闭线，没有固定日期。软骨藻酸加热、冷冻都去不掉。贻贝、湾蛤、螃蟹不受影响（目前全线开放）。最新消息打 ODA 贝毒热线 1-800-448-2474。
+    sources:
+      - title: ODFW/ODA 2026-10-02 新闻：竹蛏全州关闭
+        url: https://myodfw.com/news/razor-clam-harvest-coastwide-closure
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODA 贻贝与蛤类贝毒检测数据（含 12/11 Clatsop 竹蛏样本）
+        url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+      - title: ODFW 捕蟹挖蛤报告与法规更新
+        url: https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone
+    verified: 2026-12-19
+
+  - id: chinook-northwest-bays-december-2026
+    title: 北海岸河湾 12 月禁钓 Chinook（年内变更）
+    species: [chinook-salmon]
+    effect: closed
+    from: 2026-12-01
+    to: 2026-12-31
+    zones: [north-of-cape-falcon, cape-falcon-humbug]
+    locations: [or/garibaldi]
+    area: Tillamook 湾（jetty 末端向上游到 Kilchis、Miami、Wilson、Trask 河的 101 号公路桥和 Tillamook 河 Burton Bridge）及其支流指定河段；Nehalem 河、湾和 North Fork（至 Foss Rd 桥 / 53 号公路桥）；Necanicum 河（河口至 Necanicum Jct 的 53 号公路桥，含 Neawanna Creek 感潮段）；Three Rivers（河口至孵化场界线）
+    note: ODFW 年内变更：2026-12-01 至 12-31 在上述河湾禁止钓和保留任何 Chinook。海洋鲑鱼季本来就已结束；Yaquina、Alsea、Siletz 等中海岸河湾没有关闭，但 8/1–12/31 野生成年 Chinook 合计最多留 10 条（这三处）。本站不收河流鲑鱼规定，到河里钓鲑鱼之前看 ODFW Northwest Zone 规定和年内变更页。
+    sources:
+      - title: ODFW 钓鱼法规年内变更（Fishing regulation updates，2026-11-03）
+        url: https://myodfw.com/articles/regulation-updates
+    verified: 2026-12-19

@@ -32,6 +32,7 @@ lookalikes:
 habitat: 外海冷水上升流区，离岸几英里到 20 多英里、水深 30–200 英尺（约 9–60 m）的中上层，追随 anchovy、磷虾、鲱鱼群；秋季成熟鱼在河口（如旧金山湾口、Klamath 河口、哥伦比亚河口）外聚集准备洄游上溯。
 distribution:
   ca: [ norcal, bayarea, central ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: |
     拖钓（trolling）：用 downrigger 或 diver 把羽毛钩/章鱼裙（hoochie）、匙形假饵、整条或切片 anchovy 配 flasher 拖到鱼所在水层。
@@ -97,6 +98,58 @@ regulations:
       - title: CDFW 2026 加州海洋休闲钓鱼法规手册（§27.75、§27.80、§27.15、§28.65、§28.90）
         url: "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline"
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 截至 2026-12-19 俄勒冈海洋鲑鱼全部关闭。按现行规定，Cape Falcon 至加州州界的 Chinook 季（银鲑除外）2027-03-15 重开，除非 2027 年 3 月 in-season 调整；2027 年其余季节和限额由 PFMC 和 ODFW 每年 4 月决定，下面的结束日期是 2026 年的，仅供参考。湾内、河口的鲑鱼按各河流规定（本站未收）；2026-12-01 至 12-31 Tillamook Bay、Nehalem、Necanicum 等北海岸河湾禁钓 Chinook（见临时规定）。
+    license: 不论年龄都要 Combined Angling Tag（钓到成鱼立即记录）；12 岁及以上还要 Angling License。只钓并保留鲑鱼不需要 Ocean Endorsement，同一趟留了其他海鱼就需要。
+    min_size: Chinook：Cape Falcon 以北 22 英寸（约 56 cm）、以南 24 英寸（约 61 cm）全长。
+    bag_limit: 每人每日 2 条鲑鱼（2026 年 Cape Falcon 以北为 2 条中最多 1 条 Chinook）。
+    seasons:
+      - zones:
+          - north-of-cape-falcon
+        area: Leadbetter Point（华盛顿）至 Cape Falcon
+        activities:
+          - boat
+        open:
+          - from: 06-20
+            to: 08-17
+        note: 2026 年：6/20 开放，8/18 起禁止保留 Chinook。Columbia Control Zone 内关闭。2027 年 4 月才定。
+      - zones:
+          - cape-falcon-humbug
+        area: Cape Falcon 至 Humbug Mountain
+        activities:
+          - boat
+        open:
+          - from: 03-15
+            to: 10-31
+        note: 3/15–8/31 开放（银鲑除外，每日 2 条）；2026 年秋季 9/1–10/31 再开（银鲑除外）。2027 年 3/15 按现行规定开，之后的季节 4 月定。
+      - zones:
+          - south-of-humbug
+        area: Humbug Mountain 至加州州界
+        activities:
+          - boat
+        open:
+          - from: 03-15
+            to: 08-31
+        note: 3/15–8/31 开放（银鲑除外，每日 2 条）。在这一段钓到的鲑鱼必须在俄勒冈上岸。2027 年 3/15 按现行规定开，之后的季节 4 月定。
+    methods: 只能钓（angling）。钓鲑鱼时、或船上已有鲑鱼时，每人 1 条线、最多 2 个单尖无倒刺钩。
+    other:
+      - 多物种规则：船上有在该区该时段不准捕的鱼时，不能再钓任何鲑鱼、大比目鱼或海鱼。
+      - Columbia Control Zone 禁止从船或任何漂浮物上钓鲑鱼。
+      - 全水深大比目鱼日在 Stonewall Bank 黄眼石斑保护区内只能拖钓鲑鱼。
+      - 季节可能随时调整：鲑鱼热线 (800) 662-9825。
+    sources:
+      - title: ODFW 2026 俄勒冈海洋鲑鱼季节（2026-09-17 更新）
+        url: https://www.dfw.state.or.us/mrp/salmon/Regulations/docs/2026_Ocean_Sport_Salmon_Map.pdf
+      - title: ODFW Oregon ocean salmon sport regulations
+        url: https://myodfw.com/oregon-ocean-salmon-sport-regulations
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Ocean Endorsement
+        url: https://myodfw.com/articles/ocean-endorsement
+      - title: ODFW 钓鱼法规年内变更（Regulation updates，2026-11-03）
+        url: https://myodfw.com/articles/regulation-updates
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/561290071/medium.jpg
   credit: (c) hewittdoesit, some rights reserved (CC BY-NC)

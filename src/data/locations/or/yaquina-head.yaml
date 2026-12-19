@@ -1,0 +1,39 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+name_zh: Yaquina Head（Cobble Beach 潮池）
+name_en: Yaquina Head Outstanding Natural Area (Cobble Beach)
+kind: rocky-intertidal
+activities:
+  - tidepool
+coords:
+  lat: 44.67556
+  lng: -124.07753
+summary: Newport 北边 BLM 管理的 Yaquina Head 杰出自然区，有灯塔、海豹，Cobble Beach 卵石滩和 Quarry Cove 有很好的潮池（海星、海葵）。整个岬角潮间带是 Marine Garden，只能看不能采，适合带小孩认物种。
+species:
+  - id: california-mussel
+    activities:
+      - tidepool
+    note: Marine Garden 内禁采（只准单个采贻贝作饵）。要合法采贻贝可以去南边的 Seal Rock。
+    no_take: true
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+    note: Marine Garden 内禁采。
+    no_take: true
+best_time: 负潮低潮；BLM 网站有专门的潮池时间表。
+access: BLM：全年开放，8:00 至日落；解说中心 10:00–16:00（感恩节、圣诞节关闭）。私家车 $7（3 天）、Yaquina Head 年票 $15、摩托车 $3，步行和骑车免费；接受 America the Beautiful 系列通行证和 Oregon Pacific Coast Passport。宠物不能进 Cobble Beach 潮池，步道上要拴 6 英尺牵绳。
+mpa:
+  status: inside
+  note: Yaquina Head Marine Garden：岬角南北两侧潮间带（含紧挨沙滩的礁石），禁采贝类和其他无脊椎动物，只准单个采贻贝作饵；钓鱼一般允许。
+hazards:
+  - BLM 提醒：冬季大风大浪、疯狗浪随时会来；潮池里穿防滑、包头的鞋。
+tips:
+  - 离海豹、海鸟远一点，不要翻动石头下的生物后不复原。
+sources:
+  - title: BLM Yaquina Head Outstanding Natural Area
+    url: https://www.blm.gov/visit/yaquina-head-outstanding-natural-area
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9435385", name: "YAQUINA USCG STA, NEWPORT", distance_km: 5.7 }

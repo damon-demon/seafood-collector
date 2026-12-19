@@ -26,6 +26,7 @@ lookalikes:
 habitat: 大陆架上的沙、泥和砾石底，常在礁石边缘附近；北太平洋从白令海到加州，加州多在北加约 30–100 m 的水域，Point Arena 以南很少见。
 distribution:
   ca: [ norcal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 船钓为主：在沙泥底漂流或下锚，用重铅头钩配大号软饵（swimbait）、铁板，或底钓钩组挂整条鲱鱼、鱿鱼；也可用鱼枪潜水捕捉。加州以北加 Eureka、Trinidad、Crescent City、Shelter Cove、Fort Bragg 一带为主要渔场。
   gear: 重型船竿、50–80 磅 PE 线配粗前导，12–32 oz 铅头钩或铅坠（加州 Point Arguello 以北单个铅坠不超过 4 磅），大号 circle hook；准备 harpoon（鱼叉）或大号 gaff、大冷藏箱。
@@ -76,6 +77,58 @@ regulations:
       - title: CDFW 海洋钓鱼临时法规变更（In-Season Changes）
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
     verified: 2026-12-14
+  or:
+    status: open
+    status_note: 2026 季已全部结束（Columbia River 分区 2026 年剩余时间关闭；Central Oregon Coast、Southern Oregon 分区开到 10/31）。下面是 2026 年日期。未能核实：2027 年季节和配额——IPHC 一般 1 月下旬定配额、NMFS 随后发布 Area 2A 规则，ODFW 一般 4 月公布俄勒冈季节；出海前查 ODFW 或打 NMFS 热线 (800) 662-9825。
+    license: 不论年龄都要 Combined Angling Tag（钓到后立即记录）；12 岁及以上还要 Angling License 和 Ocean Endorsement。
+    min_size: 无尺寸限制（记录在 tag 上时要量长度，单位英寸）。
+    bag_limit: Central Oregon Coast、Southern Oregon 分区每人每日 2 条；Columbia River 分区每日 1 条。海上持有不超过 1 个日限额、陆上 3 个日限额；每人每年最多 6 条。
+    seasons:
+      - zones:
+          - north-of-cape-falcon
+        area: Columbia River 分区（华盛顿州 Leadbetter Point 至 Cape Falcon）
+        activities:
+          - boat
+        open:
+          - from: 04-30
+            to: 06-28
+          - from: 08-08
+            to: 09-30
+        note: 2026 年：4/30–6/28 只在每周四、五、日开（6/8、9、15、16、22、23 加开）；8/8–9/30 为有剩余配额时的追加日（每周 7 天）。配额 19,299 磅，2026 年剩余时间已关闭。
+      - zones:
+          - cape-falcon-humbug
+        area: Central Oregon Coast 分区（Cape Falcon 至 Humbug Mountain）
+        activities:
+          - boat
+        open:
+          - from: 05-01
+            to: 10-31
+        note: 2026 年：全水深春季 5/1–7/31、夏季 8/1–10/31，每周 7 天（合计配额 268,835 磅）；近岸季（40 英寻线以内）5/1–10/31（配额 10,000 磅）；配额用完即关。
+      - zones:
+          - south-of-humbug
+        area: Southern Oregon 分区（Humbug Mountain 至加州州界）
+        activities:
+          - boat
+        open:
+          - from: 05-01
+            to: 10-31
+        note: 2026 年 5/1–10/31，每周 7 天，配额 8,000 磅，用完即关。
+    methods: 钓鱼时每人 1 条线、最多 2 个钩；也可以用鱼枪（spear）。
+    other:
+      - 按上岸港口管理：只能在当时开放的分区港口上岸，不管鱼是在哪钓的。
+      - Stonewall Bank 黄眼石斑保护区禁钓大比目鱼；船上有大比目鱼时，连其他合法鱼种也不能在里面钓。
+      - 全水深大比目鱼日可以和普通底钓（lingcod、黑石斑）或 offshore long-leader 二选一组合，两者不能同一趟；sablefish、Pacific cod、其他比目鱼都可以一起留（Pacific cod 计入底鱼限额）。
+      - 船上必须带 descending device，在 30 英寻线以外放生石斑必须用。
+    sources:
+      - title: ODFW Pacific halibut sport regulations（2026-10-30 更新）
+        url: https://myodfw.com/pacific-halibut-sport-regulations
+      - title: ODFW 2026 Pacific Halibut Sport Regulations 地图（2026-08-03）
+        url: https://www.dfw.state.or.us/MRP/finfish/halibut/seasonmaps/2026_Halibut_Map.pdf
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Ocean Endorsement
+        url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11335315/medium.jpeg
   credit: (c) Jackson W.F. Chu, some rights reserved (CC BY-NC-SA), uploaded by Jackson W.F. Chu

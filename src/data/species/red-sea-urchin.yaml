@@ -17,6 +17,7 @@ lookalikes:
 habitat: 低潮线以下的礁石区和海藻林，从极低潮时的潮池最低处到约 300 英尺（约 90 m）都有，常见于 10–80 英尺（约 3–25 m）的礁石缝和岩石平台上，靠吃漂流的海藻为生。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 自由潜或水肺潜水在礁石区找，戴厚手套用潜水刀或海胆耙从底部撬起放进网袋；极低负潮时偶尔能在潮间带最低处捡到小个的。
   gear: 厚手套（能防刺）、潜水刀或海胆耙（urchin rake）、网袋、厚潜水服和配重；处理用厨房剪刀或海胆开壳器、小勺、冰盐水。
@@ -51,6 +52,20 @@ regulations:
       - title: Title 14 CCR §29.06 海胆（Cornell LII）
         url: https://www.law.cornell.edu/regulations/california/14-CCR-29.06
     verified: 2026-12-11
+  or:
+    status: open
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 与螺类、岸蟹及其他未列出的海洋无脊椎动物合计每人每日 10 个。
+    methods: 徒手或手动工具；不要的要立即无伤放回。
+    other:
+      - Marine Garden、Marine Reserve 和多数 Marine Research Area 内禁采。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/484400937/medium.jpeg
   credit: (c) Paul Norwood, some rights reserved (CC BY-NC), uploaded by Paul Norwood

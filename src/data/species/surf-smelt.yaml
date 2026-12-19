@@ -28,7 +28,8 @@ lookalikes:
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/505043378
 habitat: 近岸浅水的群游鱼，平时在海湾、海峡和沙滩外的中上层活动，吃小型浮游甲壳类；从阿拉斯加 Prince William Sound 到南加都有，旧金山以南渐少。在潮间带上部的砂砾海滩（细沙混小石子）产卵，卵黏在砂砾上，靠浪和潮水保持湿润；外海沙滩多在夏季产卵，Puget Sound 一带不同海滩一年四季都可能有产卵群。
-distribution: {}
+distribution:
+  {}
 how_to:
   methods: |
     海滩捞网：鱼群靠岸产卵时，站在浪退处等浪把鱼带上来，用 A 字形的 jump net（跳网）或长柄抄网（dip net）往浪里一兜，提起来倒进桶里。
@@ -45,7 +46,8 @@ safety:
   notes:
     - 野生小鱼可能有寄生虫，不要生吃未经冷冻的鱼，熟食要炸透煮透。
     - 站在浪里捞鱼时注意突然涌上的大浪和离岸流，水很冷，别走太深，小孩不要单独下水。
-regulations: {}
+regulations:
+  {}
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/314680432/medium.jpeg
   credit: (c) Cindy Elston, some rights reserved (CC BY-NC), uploaded by Cindy Elston

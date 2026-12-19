@@ -29,6 +29,7 @@ lookalikes:
 habitat: 海湾、潟湖、河口里的沙泥滩，从潮间带中低位到浅水潮下；不在受浪冲刷的开阔海岸沙滩（那里是沙蟹）。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 退潮时到泥滩找密集的小洞，把吸泥枪（slurp gun / yabby pump / shrimp gun）口对准洞口，一边往下压一边往上抽，拉起来把泥喷在旁边，挑出里面的鬼虾；连抽 2–3 下效果更好。也可以用铲子挖，但鬼虾跑得快、洞深，效率低。
   gear: 鬼虾吸泥枪（加州法规允许的 slurp gun）、带孔的桶或饵盒、湿海藻或湿报纸（保活）、高筒潮靴、手套。
@@ -69,6 +70,20 @@ regulations:
       - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
         url: https://wildlife.ca.gov/Licensing/Fishing
     verified: 2026-12-14
+  or:
+    status: open
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 不限量（泥虾 mud shrimp、鬼虾 ghost shrimp）。
+    methods: 徒手或手动工具。用机械方法（mechanical methods）采泥虾/鬼虾要另持许可证（ODFW Newport 办公室发）。未能核实：常用的手动 shrimp gun（吸泥枪）是否算机械方法，用之前建议问 ODFW (541) 867-4741。
+    other:
+      - 主要拿来做饵；Shellfish Preserve、Marine Garden 等管理区内按手册。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/92878063/medium.jpeg
   credit: (c) ChrisMcV, some rights reserved (CC BY-NC), uploaded by ChrisMcV

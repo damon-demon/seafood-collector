@@ -1,0 +1,53 @@
+state: or
+region: south-coast
+zone: cape-falcon-humbug
+name_zh: Cape Arago（阿拉戈角）
+name_en: Cape Arago State Park
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - shore
+coords:
+  lat: 43.30548
+  lng: -124.39366
+summary: Charleston 西南的岬角州立公园：南湾（South Cove）步道下到沙滩和很好的潮池，北湾（North Cove）步道可以钓鱼、看 Shell Island 上的海豹海狮。公园潮池属 Cape Arago Marine Research Area，无脊椎动物只能看；北边一段（B 区）可以采贻贝、蛤、螃蟹。
+species:
+  - id: california-mussel
+    activities:
+      - tidepool
+    note: A、C 区（含州立公园南北两湾）禁采；B 区（Norton Gulch 南端至 Simpson Reef 观景台）可以采，每日 72 个。
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+    note: 整个 Cape Arago MRA 禁采海胆。
+    no_take: true
+  - id: black-rockfish
+    activities:
+      - shore
+    note: North Cove 步道可以下去钓鱼（每年 3/1–6/30 关闭）；要 Ocean Endorsement。
+  - id: kelp-greenling
+    activities:
+      - shore
+  - id: cabezon
+    activities:
+      - shore
+    note: 只在 7/1–12/31 可留 1 条（≥16 英寸）。
+best_time: 负潮低潮看潮池；North Cove 步道 7/1 至次年 2 月底开放。
+access: 2025-10-01 起需要 day-use 停车许可（现场买 1 日：居民 $10、非居民 $12；或 12 个月 $60/$75）。North Cove 步道每年 3/1–6/30 关闭保护海豹幼崽。公园厕所因排水故障关闭，用 Sunset Bay 日间区或 Shore Acres State Park 的。
+mpa:
+  status: partial
+  note: Cape Arago Marine Research Area 分三区：A 区（Cape Arago 灯塔正西线至 Norton Gulch 南端）和 C 区（Simpson Reef 观景台至 Cape Arago State Park 以南 ¾ 英里）禁采贝类和其他无脊椎动物；B 区（Norton Gulch 南端至 Simpson Reef 观景台）禁采无脊椎动物，但蛤、珍宝蟹、红石蟹、贻贝、piddock、扇贝、虾可以采。钓鱼一般允许。Shell Island 属国家野生动物保护区。
+hazards:
+  - 礁石湿滑、疯狗浪；涨潮时南湾沙滩会变窄。
+tips:
+  - 2026 年底鱼：普通海鱼（石斑、六线鱼、cabezon 等）每人每日合计 4 条，其中 canary ≤2、cabezon ≤1（只在 7/1–12/31，≥16 英寸）；lingcod 另计 3 条（≥22 英寸）；quillback、yelloweye 禁留。船上必须带 descending device。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: Oregon State Parks - Cape Arago State Park
+    url: https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=66
+  - title: Oregon State Parks 停车许可（Day-use Parking Permits）
+    url: https://stateparks.oregon.gov/index.cfm?do=visit.parking
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+verified: 2026-12-19
+tide_station: { id: "9432780", name: CHARLESTON, distance_km: 7.3 }

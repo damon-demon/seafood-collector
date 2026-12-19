@@ -40,6 +40,7 @@ lookalikes:
 habitat: 礁石海岸、防波堤、码头桩和海藻林边缘，从潮间带到约 80 m 水深；常贴着长满贻贝、藤壶的桩子和石头觅食，海湾和外海岸都有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 码头上贴着桩子垂直放钓（不要抛远），挂贻贝肉、ghost shrimp（沙虾）、pile worm（沙蚕）、小螃蟹或虾肉；礁石区、防波堤可在石缝边放钓。潜水者可在桩子和礁石边用鱼枪。
   gear: 7 英尺左右轻中型竿、8–15 磅线（桩子上贝壳锋利，前导线可稍粗），#4–#1 短柄钩，¼–1 盎司铅坠或 drop-shot 钓组。
@@ -86,6 +87,21 @@ regulations:
       - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
         url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
     verified: 2026-12-14
+  or:
+    status: open
+    status_note: 全年开放。2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    min_size: 无最小尺寸。
+    bag_limit: 所有海鲫（surfperch，含所有海洋 perch）合计每人每日 15 条。
+    methods: 可钓、徒手、弓箭、鱼枪、gaff、snag hook、herring jig。
+    other:
+      - 红尾海鲫、银海鲫多在沙滩浪区；纵纹海鲫、桩海鲫多在湾里的礁石、jetty、码头和桩基旁（ODFW）。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Marine Zone（各类海鱼限额摘要）
+        url: https://myodfw.com/fishing/marine-zone
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/318369196/medium.jpg
   credit: (c) Josh Houston, some rights reserved (CC BY-NC), uploaded by Josh Houston

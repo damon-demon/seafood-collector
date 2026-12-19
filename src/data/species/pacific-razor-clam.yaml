@@ -17,6 +17,7 @@ lookalikes:
 habitat: 外海开阔、平缓的细沙海滩，潮间带低位到潮下浅水，浪大的沙滩反而多。加州主要在 Del Norte、Humboldt 两县（如 Clam Beach、Crescent City 一带）；俄勒冈北部 Clatsop 一带和华盛顿外海沙滩（如 Long Beach、Twin Harbors）是美西最主要的产区。
 distribution:
   ca: [ norcal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 负潮时沿着浪退后的湿沙找"show"（小坑、凹痕），在靠海一侧快速下铲或用 clam gun 套住小坑往下抽，几秒内把蛏挖出——慢了它就钻深了。挖到的不论大小、挖破与否都要留下计入限额（加州是前 20 个，各州规定不同）。
   gear: 窄刃竹蛏铲（clam shovel）或 clam gun、每人一个网袋、防水裤或潮靴。
@@ -80,6 +81,49 @@ regulations:
       - title: CDFW 海洋休闲钓鱼法规主页（注明竹蛏渔业 Humboldt 县关闭）
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing
     verified: 2026-12-11
+  or:
+    status: restricted
+    status_note: 截至 2026-12-19 竹蛏全州关闭（华盛顿州界至加州州界）：ODA 与 ODFW 2026-10-02 宣布因软骨藻酸（domoic acid）超标禁止一切采集，至今未重开（见临时规定）。ODA 12/11 在 Clatsop 海滩 Sunset Beach 的样本仍为 93 ppm（关闭线 20 ppm）。重开需要同一海滩连续两次、相隔至少一周的样本都低于关闭线。常态法规全年开放，Clatsop 海滩每年 7/15–9/30 保育关闭；2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 每人每日为挖到的前 15 个，不能挑拣、不能放回（小的、破的都算）；挖蛤区内持有不能超过一个日限额。
+    seasons:
+      - open:
+          - from: 01-01
+            to: 12-31
+        note: 常态规定全年、全天开放；受 ODA 贝毒关闭约束（目前全州关闭）。
+      - zones:
+          - north-of-cape-falcon
+        waters:
+          - clatsop-beaches
+        area: Clatsop 海滩：哥伦比亚河南 jetty 至 Tillamook Head 约 18 英里（Clatsop County）
+        open:
+          - from: 10-01
+            to: 07-14
+        note: 每年 7/15–9/30 关闭，保护幼蛤。
+    methods: 可用手、铲、clam gun，或开口不小于 4 英寸（圆管）/ 4×3 英寸（椭圆管）的管子。
+    other:
+      - 每人用自己的容器、自己挖；离开挖蛤区之前不能把蛤肉取出。
+      - Marine Garden、Marine Reserve 等管理区一般禁采；例外：Cape Perpetua MG 不与保护区重叠的沙滩可挖竹蛏，Cape Falcon 保护区内 Short Sand Beach 沙地和 Neahkahnie Mountain 以南海岸可挖蛤（见手册）。
+      - 竹蛏积累软骨藻酸的时间很长，加热、冷冻都去不掉，也切不掉；出发前打 ODA 热线 1-800-448-2474。
+    sources:
+      - title: ODFW/ODA 2026-10-02 新闻：竹蛏全州关闭
+        url: https://myodfw.com/news/razor-clam-harvest-coastwide-closure
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODA 贻贝与蛤类贝毒检测数据（Current Biotoxin Data）
+        url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
+      - title: ODFW 捕蟹挖蛤报告与法规更新（2026-12-16）
+        url: https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 第 80–87 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODFW How to razor clam
+        url: https://myodfw.com/articles/how-razor-clam
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/1976160/medium.JPG
   credit: (c) Rebecca Johnson, some rights reserved (CC BY-NC), uploaded by Rebecca Johnson

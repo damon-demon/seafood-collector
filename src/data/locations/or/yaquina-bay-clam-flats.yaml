@@ -1,0 +1,59 @@
+state: or
+region: central-coast
+zone: cape-falcon-humbug
+waters:
+  - bays
+name_zh: Yaquina 湾挖蛤泥滩（Idaho Flat、Bridge Bed）
+name_en: Yaquina Bay Clam Flats (Idaho Flat, Bridge Bed, Sally's Bend)
+kind: mudflat
+activities:
+  - tidepool
+coords:
+  lat: 44.62208
+  lng: -124.04446
+summary: Yaquina 湾下游以海水为主，湾蛤种类齐全。大桥下的 Bridge Bed 是最热门的 gaper 床（要 -1.0 英尺以下的大负潮），Hatfield 海洋科学中心旁的 Idaho Flat 走路就到，适合第一次挖蛤。
+species:
+  - id: gaper-clam
+    activities:
+      - tidepool
+    note: Bridge Bed：gaper 很多，潮位低于 -1.0 英尺才去；Idaho Flat：在中间那条小水道附近找；Marina Bed 也有。挖到不论大小都要留下。
+  - id: butter-clam
+    activities:
+      - tidepool
+    note: Marina Bed 有 gaper 和 butter；Breakwater 岛南侧（只能坐船）gaper、butter 很多。
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: Bridge Bed 桥下偏沙的地方用耙；Idaho Flat 也多，但个头偏小。
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+    note: Sally's Bend 偶尔有。
+  - id: softshell-clam
+    activities:
+      - tidepool
+  - id: purple-varnish-clam
+    activities:
+      - tidepool
+best_time: 大负潮（Bridge Bed 要 -1.0 英尺以下）；秋冬负潮多在傍晚到夜间，春夏在清晨。
+access: Idaho Flat 从 Hatfield Marine Science Center 游客中心停车场东端的步道口下去。Bridge Bed 和 Marina Bed 在南岸 South Beach Marina 一带（Marina Bed 告示亭在厕所旁）。Sally's Bend 在北岸，西边 gas plant、东边 Coquille Point 两个入口，非常泥泞。
+mpa:
+  status: partial
+  note: Yaquina Bay Shellfish Preserve：Breakwater 岛北侧（商业码头防波堤北侧泥滩）禁挖蛤，现场有标牌。Marina Bed 东段是鳗草补偿区，禁止进入。
+hazards:
+  - Sally's Bend 泥很深，容易陷脚；涨潮前一定撤回。
+tips:
+  - 湾蛤合计每日 20 个（gaper ≤12），purple varnish 另计 72 个，softshell 等其他蛤 36 个；每人自己的容器，离开挖蛤区之前不能取肉。
+  - OHA 对 softshell 和 gaper 有无机砷食用建议：中海岸带虹管外皮每月 2 份，剥皮后 26 份（成人一份约 8 盎司）。
+  - 出发前打 ODA 贝毒热线 1-800-448-2474；截至 2026-12-16 竹蛏全州关闭，贻贝、湾蛤、螃蟹全线开放。
+sources:
+  - title: ODFW Where to crab & clam in Yaquina Bay
+    url: https://myodfw.com/articles/where-crab-clam-yaquina-bay
+  - title: ODFW Where to bay clam in Oregon
+    url: https://myodfw.com/articles/where-bay-clam-oregon
+  - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 与海洋管理区第 80–87 页）
+    url: https://www.eregulations.com/oregon/fishing/pdf
+  - title: ODA 休闲贝类毒素关闭（2026-12-16 更新）
+    url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+verified: 2026-12-19
+tide_station: { id: "9435380", name: Southbeach, distance_km: 0.4 }

@@ -29,6 +29,7 @@ lookalikes:
 habitat: 岩礁潮间带到约 100 m 深的礁石、海藻林底部，常趴在礁石上或缝隙口不动；浪大的外海礁石岸很多。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 岸钓在礁石缝、浪花区底部钓（螃蟹、虾、鱿鱼、贻贝做饵）；poke-poling 也常钓到；船钓贴底；潜水用鱼枪（它常趴着不动，很好打）。
   gear: 中型岸竿或船竿、20–30 磅线，1/0–3/0 钩配滑动铅或铅头钩；岸钓准备耐磨前导，礁石区容易挂底。
@@ -99,6 +100,35 @@ regulations:
       - title: 加州鱼类与狩猎委员会（FGC）2027 年拟议法规
         url: https://fgc.ca.gov/Regulations/2027-New-and-Proposed
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 2026 年 1/1–6/30 禁止保留，7/1 起每日可留 1 条（计入普通海鱼 4 条）。按 ODFW 2026-12-11 新闻，2027 年除 yelloweye 外与 2026 相同，即 2027 年 1/1–6/30 仍不能留；正式条文以 ODFW 2027 底鱼页面为准。季中可能因配额调整。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    min_size: 16 英寸（约 41 cm）全长（吻端到尾端直线）。
+    bag_limit: 计入普通海鱼每人每日 4 条，其中 cabezon 最多 1 条。
+    methods: 可钓（angling）、徒手、弓箭、鱼枪（spear）、gaff、snag hook、herring jig。
+    other:
+      - 任何在海洋钓或持有底鱼、大比目鱼、比目鱼的船上都必须带可用的 descending device；在 30 英寻线以外放生石斑必须用它。
+      - Stonewall Bank 黄眼石斑保护区（Newport 以西约 15 英里）禁钓底鱼。Marine Reserve 内禁钓；周边 MPA 按手册（如 Cascade Head North MPA 只允许私人非包船钓底鱼）。
+      - 船钓的鱼上岸前不能切到无法判断大小或种类；岸钓的鱼在回到车上并结束当天垂钓前也不能。
+      - offshore long-leader 航次不能和普通底钓航次合并；可以和鲑鱼、金枪鱼等非底鱼航次合并，但要遵守多物种规则和各自的渔具规定。
+    sources:
+      - title: ODFW Sport bottomfish seasons（2026）
+        url: https://myodfw.com/sport-bottomfish-seasons
+      - title: ODFW 2026 What can I keep and how many?（底鱼限额图）
+        url: https://www.dfw.state.or.us/MRP/finfish/docs/2026_what_can_I_keep.pdf
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
+        url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+      - title: ODFW Ocean Endorsement
+        url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
+    seasons:
+      - open:
+          - from: 07-01
+            to: 12-31
+        note: 1/1–6/30 不能保留（2026 年规定；2027 年按 ODFW 新闻相同）。岸钓、船钓、鱼枪都适用。
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/112504004/medium.jpeg
   credit: (c) Sara Thiebaud, some rights reserved (CC BY-NC), uploaded by Sara Thiebaud

@@ -34,6 +34,7 @@ lookalikes:
 habitat: 外海表层洄游鱼，追随水温约 60–66°F（约 15–19°C）、清澈的"蓝水"和温度锋面（temperature break），通常离岸 20–100 英里以上；北太平洋洄游路线每年变化很大。
 distribution:
   ca: [ socal, central, bayarea, norcal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: |
     只能出船：外海慢速拖钓（trolling）羽毛钩、小型 cedar plug、软胶拖饵，有鱼上钩后船停下用活 anchovy/sardine 打窝、飘钓（bait stop），或抛铁板。
@@ -89,6 +90,24 @@ regulations:
       - title: 50 CFR §660.721 联邦休闲钓 HMS 限额（Cornell LII 条文）
         url: https://www.law.cornell.edu/cfr/text/50/660.721
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 法规全年开放，没有季节限制。2027 年手册条文不变。
+    license: 12 岁及以上需俄勒冈钓鱼执照（Angling License）；在海洋钓（海滩平均高潮线以外、jetty 可见末端以外、船上、鱼枪）还需 Ocean Endorsement（2026 年年度 $9 / 单日 $4），湾内（jetty 末端以内）钓不需要。
+    min_size: 无最小尺寸。
+    bag_limit: 金枪鱼、鲭鱼、鲯鳅、多数鲨鱼等远洋鱼（offshore pelagic species）合计每人每日 25 条。
+    methods: 可钓、徒手、弓箭、鱼枪、gaff 等。离岸 3 英里以外、船上只有远洋鱼时可以打窝（活或死的鱿鱼、鲱鱼、沙丁鱼、凤尾鱼、胡瓜鱼、太平洋鲭鱼），竿数不限；这时钓到的其他鱼必须马上放回。
+    other:
+      - 长鳍金枪鱼可以在海上部分清理：只能去头和内脏，锁骨（collar）和尾巴要留着。
+      - 大白鲨、姥鲨、巨口鲨、长鳍真鲨（oceanic whitetip）禁止保留。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Marine Zone（各类海鱼限额摘要）
+        url: https://myodfw.com/fishing/marine-zone
+      - title: ODFW Ocean Endorsement
+        url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/636947875/medium.jpg
   credit: (c) Alison Kock, some rights reserved (CC BY-NC), uploaded by Alison Kock

@@ -35,6 +35,7 @@ lookalikes:
 habitat: 平时在外海成群活动；冬春游进内湾浅水区产卵（加州如旧金山湾、Tomales 湾、Humboldt 湾，美西北如 Yaquina 湾、Puget Sound），卵黏在 eelgrass、海藻、礁石和码头桩上。
 distribution:
   ca: [ norcal, bayarea ]
+  or: [ central-coast ]
 how_to:
   methods: 鱼群进湾时，从码头和岸边用 sabiki 串钩上下抽动，或用抛网（Hawaiian type throw net）、手抄网（dip net）直接捞；船上可以找海鸟、海狮聚集处或用鱼探找鱼群。
   gear: 7–9 英尺轻型竿、6–10 磅线，sabiki 串钩（旧金山湾内要剪到只剩 3 个钩）配 ½–1 盎司铅坠；6–8 英尺抛网或长柄手抄网；带刻度的桶（加州按 10 加仑算）和冰。
@@ -68,6 +69,21 @@ regulations:
       - title: OEHHA 鱼类食用建议份数数据集（data.ca.gov）
         url: https://data.ca.gov/dataset/fish-consumption-advisory-serving-recommendations
     verified: 2026-12-14
+  or:
+    status: open
+    status_note: 全年开放。ODFW Marine Zone 页专门提醒 Yaquina 湾鲱鱼的限额。
+    license: 12 岁及以上需 Angling License；在海洋钓需 Ocean Endorsement，湾内不需要。
+    min_size: 无最小尺寸。
+    bag_limit: 鲱鱼、凤尾鱼、沙丁鱼、topsmelt、jacksmelt 和胡瓜鱼类（true smelts）合计每人每日 25 磅。
+    methods: 可用抄网（dip net）、手抛网（cast net）、钓、herring jig（任意数量、钩口不超过 3/8 英寸的单尖钩串钩）。
+    other:
+      - 除紧急规定授权外，禁止在湾、河口、河流里捕 eulachon（蜡烛鱼）。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW Marine Zone（各类海鱼限额摘要）
+        url: https://myodfw.com/fishing/marine-zone
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/44485075/medium.jpg
   credit: (c) Karolle Wall, some rights reserved (CC BY-NC), uploaded by Karolle Wall

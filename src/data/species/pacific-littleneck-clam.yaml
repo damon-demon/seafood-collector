@@ -36,6 +36,7 @@ lookalikes:
 habitat: 有遮蔽的海湾、河口和礁石区之间的泥沙或砂砾滩，潮间带中低位；也出现在礁石脚下的粗砂砾里。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 负潮时在海湾砂砾滩用短耙或小叉翻开表层 5–20 cm 的沙石，捡出蛤，当场用量规量，不够尺寸（加州 1.5 英寸）的立即埋回。
   gear: 短柄耙或挖蛤叉、量规（加州 1.5 英寸，必须随身带）、每人一个网袋或桶、手套、潮靴。
@@ -77,6 +78,34 @@ regulations:
       - title: CDPH 2026-10-28 通告（北海峡群岛贝类警告保留）
         url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
     verified: 2026-12-11
+  or:
+    status: open
+    status_note: 全年开放；截至 2026-12-16 ODA 公布湾蛤全线开放。2027 年手册条文不变。法规写作 littleneck，ODFW 所指为本地 native littleneck，主要在 Tillamook、Netarts、Yaquina、Coos 湾。
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 湾蛤（butter、littleneck、gaper、cockle）合计每人每日 20 个，其中 gaper 最多 12 个。
+    methods: 徒手或手动工具（铲、叉、耙、clam gun 等）。
+    other:
+      - 完整无破损的可以放回原挖掘区（gaper、softshell、竹蛏、piddock 除外，必须留下）。
+      - 离开挖蛤区之前不能把蛤肉取出；每人用自己的容器、自己挖，在挖蛤区内持有不能超过一个日限额（持 Oregon Disabilities Hunting and Fishing Permit 者除外）。
+      - 禁挖蛤的地方：Netarts Bay Shellfish Preserve（Whiskey Creek 河口东西线向南 900 码）、Yaquina Bay Shellfish Preserve（商业码头防波堤北侧泥滩）；Marine Garden、Marine Reserve 等管理区按手册（部分 MRA/MCA 允许挖蛤）。
+      - 全年全天开放，但 ODA 发布贝毒公告的区域立即关闭；出发前打 ODA 热线 1-800-448-2474。截至 2026-12-16 湾蛤全线开放。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 2027 俄勒冈休闲钓鱼法规手册（PDF，Marine Zone 第 80–87 页）
+        url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
+        url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+      - title: ODFW 捕蟹挖蛤报告与法规更新（2026-12-16）
+        url: https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone
+      - title: ODFW Clams（各种蛤与 Rock scallops 介绍）
+        url: https://myodfw.com/crabbing-clamming/species/clams
+      - title: ODFW Where to bay clam in Oregon
+        url: https://myodfw.com/articles/where-bay-clam-oregon
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/6532782/medium.jpg
   credit: (c) C. Mallory, some rights reserved (CC BY-NC), uploaded by C. Mallory

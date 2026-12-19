@@ -25,6 +25,7 @@ lookalikes:
 habitat: 外海礁石区，从潮间带中低位的岩石凹坑到潮下几十米的礁石和海藻林；北加（Sonoma、Mendocino、Humboldt）海藻林消失后形成大片"海胆荒漠"。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  or: [ north-coast, central-coast, south-coast ]
 how_to:
   methods: 赶海：负潮时戴厚手套从岩缝里撬出或捡起。潜水：浮潜或水肺徒手捡、或用海胆耙/手持工具撬，装进网袋。加州北部三县潜水可按加仑装。
   gear: 厚手套（防刺）、潜水网袋或桶、厨房剪刀或海胆开壳器、小勺；潜水需防寒衣、配重、潜水刀。
@@ -61,6 +62,22 @@ regulations:
       - title: CDFW 海洋无脊椎动物休闲法规摘要
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
     verified: 2026-12-11
+  or:
+    status: open
+    license: 12 岁及以上需俄勒冈贝类执照（Shellfish License）；只采贝类不需要 Ocean Endorsement。
+    min_size: 无尺寸限制。
+    bag_limit: 每人每日 35 个。
+    methods: 徒手或手动工具；不要的要立即无伤放回。
+    other:
+      - Marine Garden、Marine Reserve 和多数 Marine Research Area 内禁采。
+    sources:
+      - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
+        url: https://www.eregulations.com/oregon/fishing/pdf
+      - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
+        url: https://myodfw.com/articles/oregon-shellfish-regulations
+      - title: ODFW Marine Zone（各类海鱼限额摘要）
+        url: https://myodfw.com/fishing/marine-zone
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/338665145/medium.jpeg
   credit: (c) Dave, some rights reserved (CC BY-NC), uploaded by Dave
