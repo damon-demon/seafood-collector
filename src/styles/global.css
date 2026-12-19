@@ -2004,3 +2004,8 @@ p {
   border-radius: 6px;
   font-size: 0.9rem;
 }
+.state-table td:first-child,
+.state-table td:nth-child(2),
+.state-table td:last-child {
+  white-space: nowrap;
+}
