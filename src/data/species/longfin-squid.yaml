@@ -51,7 +51,7 @@ regulations:
   ma:
     status: open
     status_note: 州和联邦都没有休闲尺寸、数量限制。春季（州水域商业小网目鱿鱼拖网季是 4/23–6/9）鱿鱼大批进入近岸。
-    license: MA 海水钓鱼许可是给捕海鱼（finfish）的；只钓鱿鱼要不要许可未能核实，建议照样持证（16 岁以上 ）。
+    license: MA 海水钓鱼许可是给捕海鱼（finfish）的；只钓鱿鱼要不要许可未能核实，建议照样持证（16 岁以上，$10）。
     min_size: 不限。
     bag_limit: 不限。
     methods: 鱿鱼钩（squid jig），夜里码头灯下效果好。
