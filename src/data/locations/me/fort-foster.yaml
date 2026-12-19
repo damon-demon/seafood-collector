@@ -52,7 +52,7 @@ tips:
 sources:
   - title: DMR Angler's Guide：Kittery to Cape Elizabeth（Fort Foster、Fort McClary、Seapoint Beach）
     url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/kittery-to-cape-elizabeth
-  - title: DMR General Town Shellfish Information（Kittery 镇条例）
-    url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+  - title: DMR 贝类（Shellfish）总页：各镇条例和许可入口（Kittery 镇条例以镇政府为准）
+    url: https://www.maine.gov/dmr/fisheries/shellfish
 verified: 2026-12-19
 tide_station: { id: "8419688", name: Gerrish Island, distance_km: 0.7 }

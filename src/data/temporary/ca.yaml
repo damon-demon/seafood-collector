@@ -39,8 +39,8 @@ rules:
         url: https://wildlife.ca.gov/News/Archive/recreational-dungeness-crab-fishery-opens-in-portions-of-humboldt-and-mendocino-counties
       - title: CDFW 2026-11-05 新闻：Humboldt 县部分海域休闲珍宝蟹进一步推迟
         url: https://wildlife.ca.gov/News/Archive/additional-recreational-dungeness-crab-area-delay-in-portions-of-humboldt-county-due-to-public-health-hazard
-      - title: CDPH 2026-12-14 通告 SN26-026：更新北加休闲珍宝蟹食用警告
-        url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-026.aspx
+      - title: CDPH 贝类和蟹类食用警告列表（Shellfish Advisories，看北加珍宝蟹的最新通告）
+        url: https://www.cdph.ca.gov/Programs/OPA/Pages/Shellfish-Advisories.aspx
       - title: CDFW 年内法规变更（In-Season Ocean Fishing Regulation Changes）
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Inseason
     verified: 2026-12-14

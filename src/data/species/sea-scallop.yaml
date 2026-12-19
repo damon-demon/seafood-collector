@@ -47,7 +47,7 @@ safety:
 regulations:
   me:
     status: restricted
-    status_note: 只有持非商业扇贝执照的缅因居民能采，冬季按区、按 DMR 日历的开放日，潜水徒手或用小拖网。2026–27 季的开放日历本站未能核实（下面的季节是 2025–26 季的实际日期，新季通常相近），出发前看 DMR 扇贝页和紧急封区公告。联邦水域禁止休闲捕扇贝。
+    status_note: 只有持非商业扇贝执照的缅因居民能采，冬季按区、按 DMR 日历的开放日，潜水徒手或用小拖网。下面是 DMR 2026–27 季最终日历的首末开放日，中间只有日历上标灰的日子能采（各区每周只开几天，圣诞、元旦不开），出发前再看 DMR 扇贝页的紧急封区公告。联邦水域禁止休闲捕扇贝。
     license: 非商业扇贝执照（Noncommercial Scallop License）只发给缅因居民，$58（含附加费）。用水肺潜水采的要有潜水证书。
     min_size: 壳最长直径 4 英寸（约 10.2 cm）。
     bag_limit: 每人每日最多 1½ 蒲式耳带壳扇贝，或 1 加仑去壳扇贝肉。
@@ -57,56 +57,62 @@ regulations:
         activities:
           - dive
         open:
-          - from: 12-03
-            to: 04-29
-        note: 2025–26 季 1 区潜水：2025-12-03 至 2026-04-29，期间只有日历上的开放日可以采（12 月周五至周日等不开放）；Casco 湾诸岛等处另有紧急封区。
+          - from: 12-02
+            to: 12-26
+          - from: 02-11
+            to: 04-30
+        note: 2026–27 季 1 区潜水：2026-12-02 至 12-26、2027-02-11 至 04-30（1 月整月不开），共 60 天，其中 11 天是限制进入区（Outer Casco Bay、Lower Sheepscot、Damariscotta River、Muscle Ridge）的开放日。
       - zones:
           - zone-1
         activities:
           - boat
         open:
-          - from: 12-08
-            to: 03-31
-        note: 2025–26 季 1 区拖网：2025-12-08 至 2026-03-31，只在日历开放日。
+          - from: 12-07
+            to: 03-18
+        note: 2026–27 季 1 区拖网：2026-12-07 至 2027-03-18，每周一到周四为主，共 60 天（含 11 个限制进入区开放日）。
       - zones:
           - zone-2
         activities:
           - dive
         open:
           - from: 11-18
-            to: 04-18
-        note: 2025–26 季 2 区潜水：2025-11-18 至 2026-04-18，只在日历开放日、只在指定的潜水轮作区（Rotation A）；Lower Blue Hill Bay、Upper Narraguagus、Chandler Bay、Pickering Island 等处有紧急封区。
+            to: 04-24
+        note: 2026–27 季 2 区潜水：2026-11-18 至 2027-04-24，每周三到周六为主，共 70 天；只在第三轮轮作开放区（Machias、Gouldsboro & Dyers Bay、Upper Blue Hill Bay、Lower Penobscot Bay 等），4 月有几天是限制进入区。
       - zones:
           - zone-2
         activities:
           - boat
         open:
           - from: 12-01
-            to: 03-26
-        note: 2025–26 季 2 区拖网：2025-12-01 至 2026-03-26，只在日历开放日、只在指定的拖网轮作区（Rotation B）。
+            to: 03-30
+        note: 2026–27 季 2 区拖网：2026-12-01 至 2027-03-30，每周一到周四为主，共 70 天。
       - zones:
           - zone-3
         activities:
           - dive
         open:
-          - from: 12-04
-            to: 03-28
-        note: 2025–26 季 3 区潜水：2025-12-04 至 2026-03-28，只在日历开放日；Cobscook、Whiting、Dennys 湾有紧急封区。
+          - from: 12-02
+            to: 02-26
+        note: 2026–27 季 3 区潜水：2026-12-02 至 2027-02-26，每周三到周六为主，共 50 天；Cobscook、Whiting、Dennys 湾常有紧急封区。
       - zones:
           - zone-3
         activities:
           - boat
         open:
           - from: 12-01
-            to: 03-25
-        note: 2025–26 季 3 区拖网：2025-12-01 至 2026-03-25，只在日历开放日。
+            to: 02-28
+        note: 2026–27 季 3 区拖网：2026-12-01 至 2027-02-28，每周日到周三为主，共 50 天。
     methods: 潜水徒手采，或从船上用小型扇贝拖网（drag）；用水肺潜水采的不能同时用拖网。日落到日出之间不能采。法定上限：每年 4/16–11/30 禁止拖网、4/30–11/14 禁止潜水采。
     other:
       - 只能自用，不能卖；一趟出海要么是商业采捕、要么是自用，不能混在一起。非商业采捕跟随商业日历和各渔具的开放区域。
       - 全州贝毒公告（Area 1000，2025-10-24 起）：野生扇贝只能保留和带上岸闭壳肌和壳，不能带整只或带卵（roe-on）的扇贝。
     sources:
-      - title: DMR 2025–26 Maine Scallop Season Overview（含非商业执照规定）
-        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/scallops/2025-26-maine-scallop-season-overview
+      - title: DMR 2026–27 Maine Scallop Season Overview（含非商业执照规定）
+        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/scallops/2026-27-maine-scallop-season-overview
+      - title: DMR 2026–27 扇贝潜水日历（最终版，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Scallop%202026-2027%20DIVE%20Calendar%20plus%20Sunrise.pdf
+      - title: DMR 2026–27 扇贝拖网日历（最终版，PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Scallop%202026-2027%20DRAG%20Calendar%20plus%20Sunrise.pdf
       - title: DMR 扇贝页（每季日历和封区公告）
         url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/scallops
       - title: DMR Chapter 11 Scallop Regulations（2026-02-01 紧急修订，PDF）

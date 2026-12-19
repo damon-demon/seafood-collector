@@ -62,8 +62,10 @@ regulations:
     sources:
       - title: 12 MRSA §6803 海藻许可（缅因州法典）
         url: https://legislature.maine.gov/statutes/12/title12sec6803.html
-      - title: DMR Maine Rockweed（海藻法规与 Cobscook 湾管理区）
-        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/rockweed
+      - title: DMR Maine Seaweed（海藻法规）
+        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/seaweed
+      - title: DMR Cobscook Bay Rockweed Management Area（Cobscook 湾岩藻管理区）
+        url: https://www.maine.gov/dmr/fisheries/commercial/fisheries-by-species/rockweed-cobscook-bay/cobscook-bay-rockweed-management-area
     verified: 2026-12-19
   nh:
     status: restricted

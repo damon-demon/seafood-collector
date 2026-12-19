@@ -107,8 +107,8 @@ activities:
         url: https://legislature.maine.gov/statutes/12/title12sec6803.html
       - title: DMR 贝类关闭（Shellfish Closures，2026-06 存档）
         url: https://www.maine.gov/dmr/fisheries/shellfish/closures
-      - title: DMR General Town Shellfish Information（各镇条例、配额、保育关闭）
-        url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+      - title: DMR 贝类（Shellfish）总页：各镇条例、关闭和许可入口
+        url: https://www.maine.gov/dmr/fisheries/shellfish
       - title: DMR 公告 Area 1001（肉食性螺全州关闭）
         url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/closures/1001.pdf
       - title: 阿卡迪亚国家公园：Tidepooling
@@ -130,8 +130,8 @@ activities:
       - 量尺（条纹鲈 28–31 英寸的窗口要量准）
       - 头灯、防滑鞋（防波堤花岗岩块缝隙大、长海藻很滑）
     sources:
-      - title: DMR 2025 Maine Striped Bass Regulations（PDF）
-        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+      - title: DMR 2026 Maine Striped Bass Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2026_striped_bass_regs%20-%20ADA%20compliant.pdf
       - title: DMR 2025 Maine Saltwater Recreational Fishing Regulations（PDF）
         url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_sportfish_regs.pdf
       - title: DMR 休闲钓鱼法规与提示（列有 2026 年各单页 PDF）
@@ -162,8 +162,8 @@ activities:
       - 保暖防水衣（外海夏天也冷）、晕船药
       - 冰箱或冰袋（鲭鱼要马上冰）
     sources:
-      - title: DMR Chapter 34 Groundfish Regulations（2026-04 紧急修订版，PDF）
-        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter34.pdf
+      - title: DMR Chapter 34 Groundfish Regulations（现行版，Word）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/CURRENT_Chapter%2034_Groundfish%20Regulations_Ame.docx
       - title: NOAA Fisheries GARFO：Recreational Fishing Regulations by Species（2026-10-02 更新）
         url: https://www.fisheries.noaa.gov/new-england-mid-atlantic/recreational-fishing/recreational-fishing-regulations-species
       - title: Federal Register 2026-08134：鲭鱼 Framework Adjustment 17（休闲限额，2026-04-27 生效）
@@ -192,8 +192,8 @@ activities:
     sources:
       - title: DMR Spearfishing FAQ（2026-08 存档）
         url: https://www.maine.gov/dmr/fisheries/recreational/fishing-regulations-tips/spearfishing-FAQ
-      - title: DMR Chapter 25 Lobster and Crab Regulations（25.45 约拿蟹、25.65 Penobscot 河关闭，PDF）
-        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter25_11052023_1.pdf
+      - title: DMR Chapter 25 Lobster and Crab Regulations（25.45 约拿蟹、25.65 Penobscot 河关闭，现行版 Word）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/CURRENT_Chapter%2025_Lobster%20and%20Crab%20Regulations_Amended11052023.docx
       - title: 12 MRSA §6421 龙虾和螃蟹执照（徒手或钓线抓螃蟹免执照）
         url: https://legislature.maine.gov/statutes/12/title12sec6421.html
       - title: 12 MRSA §6703 扇贝执照（含非商业扇贝执照）

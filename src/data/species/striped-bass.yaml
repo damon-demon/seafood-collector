@@ -104,7 +104,7 @@ regulations:
     verified: 2026-12-11
   me:
     status: open
-    status_note: 州水域全年可钓（Kennebec 流域除外），每人每日 1 条，只能留 28–31 英寸；离岸 3 英里外的联邦水域禁钓。ASMFC 2026 年维持现行休闲规定；DMR 2026 年单页本站未能下载，以下按 2025 年单页。
+    status_note: 州水域全年可钓（Kennebec 流域除外），每人每日 1 条，只能留 28–31 英寸；离岸 3 英里外的联邦水域禁钓。ASMFC 2026 年维持现行休闲规定，以下按 DMR 2026 年单页（2026-03-25 现行）。
     license: 16 岁及以上要有缅因海水休闲钓鱼登记（免费）；坐持证出租船的乘客免登记。
     min_size: 只能留全长 28–31 英寸（约 71–79 cm，两端都算），全长是把尾鳍捏拢后从下颌尖量到尾鳍末端的直线长度。
     bag_limit: 每人每日 1 条。
@@ -126,8 +126,8 @@ regulations:
       - 有鱼道的水坝周围 150 英尺内、鱼道 150 英尺内禁止钓任何鱼。
       - 离岸 3 英里外的联邦水域禁止钓、持有条纹鲈。
     sources:
-      - title: DMR 2025 Maine Striped Bass Regulations（PDF）
-        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2025_striped_bass_regs.pdf
+      - title: DMR 2026 Maine Striped Bass Regulations（PDF）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2026_striped_bass_regs%20-%20ADA%20compliant.pdf
       - title: DMR 2026 Maine Striped Bass Regulations（PDF，DMR 页面列出，本站未能下载）
         url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2026_striped_bass_regs%20-%20ADA%20compliant.pdf
       - title: ASMFC Atlantic Striped Bass（2026 年维持现行休闲规定）
@@ -445,7 +445,7 @@ regulations:
       - title: NCDMF 休闲尺寸和限额表（注释 A）
         url: https://www.deq.nc.gov/about/divisions/marine-fisheries/rules-proclamations-and-size-and-bag-limits/recreational-size-and-bag-limits
       - title: NCDMF 公告 FF-25-2023（修订，大西洋条纹鲈）
-        url: https://files.nc.gov/deq/documents/2023-06/FF-25-2023(REVISED)%20Striped%20Bass%20Recreational%20Atlantic%20Ocean%20Amendment%207%20Emergency%20Action%20New%20Slot%20FINAL.pdf?VersionId=rv2GyWhXBwoHDVzGz2vou0XNsgGQOPco
+        url: https://files.nc.gov/deq/documents/2023-06/FF-25-2023%28REVISED%29%20Striped%20Bass%20Recreational%20Atlantic%20Ocean%20Amendment%207%20Emergency%20Action%20New%20Slot%20FINAL.pdf?VersionId=rv2GyWhXBwoHDVzGz2vou0XNsgGQOPco
       - title: NCDMF 公告 FF-19-2026（中南部管理区 2026 年 4 月短季）
         url: https://files.nc.gov/deq/documents/2026-03/FF-19-2026%20CSMA%20STB_Rec%20Open%20Proc%20FINAL-bb_0.pdf?VersionId=_Sq8buGjDYg6K7Z02J5ioSDTzHIch0h4
       - title: NCDHHS：建议限制食用 Cape Fear 河中下游鱼类（PFAS，2023）

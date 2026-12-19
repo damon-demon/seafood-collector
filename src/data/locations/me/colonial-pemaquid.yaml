@@ -32,7 +32,7 @@ tips:
 sources:
   - title: DMR Angler's Guide：South Portland to Blue Hill（Fort William Henry、Colonial Pemaquid）
     url: https://www.maine.gov/dmr/fisheries/recreational/anglers-guide/south-portland-to-blue-hill
-  - title: DMR General Town Shellfish Information（Bristol 镇条例）
-    url: https://www.maine.gov/dmr/fisheries/shellfish/nearshore-marine-resources-program/general-shellfish-ordinance-information/general-town-shellfish-information
+  - title: DMR 贝类（Shellfish）总页：各镇条例和许可入口（Bristol 镇条例以镇政府为准）
+    url: https://www.maine.gov/dmr/fisheries/shellfish
 verified: 2026-12-19
 tide_station: { id: "8416581", name: "Pemaquid Harbor, Johns Bay", distance_km: 0.1 }

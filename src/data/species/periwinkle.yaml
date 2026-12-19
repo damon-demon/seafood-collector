@@ -29,7 +29,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/169484909
   - name: 大西洋荔枝螺（Atlantic Dogwinkle）
     scientific: Nucella lapillus
-    note: 肉食性，壳口前端有一个短的缺口（前沟），壳更厚、有粗螺肋，白、黄、橙到褐色带条纹。缅因州因肉食性螺会从吃下的贝类里累积麻痹性贝毒（PSP），全州禁止采集（DMR Area 1001，波纹峨螺、Stimpson 峨螺和北方玉螺除外），不要和玉黍螺混采。
+    note: 肉食性，壳口前端有一个短的缺口（前沟），壳更厚、有粗螺肋，白、黄、橙到褐色带条纹。缅因州因肉食性螺天然含四胺（tetramine）毒素，全州禁止采集（DMR Area 1001，波纹峨螺、Stimpson 峨螺和北方玉螺除外），不要和玉黍螺混采。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/42804358/medium.jpeg
       credit: (c) Leonid Rasran, some rights reserved (CC BY-NC), uploaded by Leonid Rasran
@@ -62,7 +62,7 @@ regulations:
     methods: 徒手拾。
     other:
       - 不在 DMR 污染关闭区（Prohibited/Restricted）和排污口、港口附近拾来吃。
-      - 不要混进荔枝螺、峨螺等肉食性螺：缅因全州禁止采集（Area 1001，因麻痹性贝毒风险；波纹峨螺、Stimpson 峨螺和北方玉螺除外）。
+      - 不要混进荔枝螺、峨螺等肉食性螺：缅因全州禁止采集（Area 1001，因天然四胺毒素；波纹峨螺、Stimpson 峨螺和北方玉螺除外）。
       - 阿卡迪亚国家公园潮池禁止采集；私人岸段先取得地主同意。
     sources:
       - title: 12 MRSA §6001 定义（"fish""shellfish""marine organism"）

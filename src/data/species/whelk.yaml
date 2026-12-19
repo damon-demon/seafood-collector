@@ -28,7 +28,7 @@ lookalikes:
       credit: (c) Matthew Salkiewicz, some rights reserved (CC BY-NC), uploaded by Matthew Salkiewicz
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/44818533
-  - name: 北方玉螺（Atlantic Moon Snail / Shark Eye）
+  - name: 鲨眼玉螺（Atlantic Moon Snail / Shark Eye）
     scientific: Neverita duplicata
     note: 圆球形、光滑，没有长水管沟，脐孔处有一块深色胼胝；同样在沙滩上找蛤蜊吃，常一起出现。
     image:
@@ -36,9 +36,9 @@ lookalikes:
       credit: (c) Jon McIntyre, some rights reserved (CC BY-NC), uploaded by Jon McIntyre
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/12851688
-  - name: 北方峨螺（Waved Whelk / Neptunea）
+  - name: 波纹峨螺（Waved Whelk）
     scientific: Buccinum undatum
-    note: 缅因、加拿大冷水里的小型峨螺（多不到 4 英寸），壳面有波浪状纵肋，没有长水管沟；同科的 Neptunea 属唾液腺含四胺毒素（tetramine），处理要去掉唾液腺。
+    note: 缅因、加拿大冷水里的小型峨螺（多不到 4 英寸），壳面有波浪状纵肋，没有长水管沟；缅因全州关闭肉食螺时它是少数例外之一。近亲 Neptunea 属唾液腺含四胺毒素（tetramine），处理要去掉唾液腺。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/4405193/medium.jpg
       credit: (c) licensed media from BioImages DwCA without owner, some rights reserved (CC BY-NC-SA)
@@ -72,7 +72,7 @@ safety:
   level: caution
   notes:
     - 峨螺是吃贝类的肉食螺，会从蛤、贻贝身上累积麻痹性贝毒（PSP），毒素主要在内脏里；赤潮关闭期间有的州也禁采峨螺。处理时把内脏、唾液腺全部去掉、只吃足部肌肉更稳妥。
-    - 缅因等北方州：缅因湾春夏常有赤潮，肉食性螺从贝类身上累积的麻痹性贝毒（PSP，一种天然海洋毒素）可能很高。缅因海洋资源局（DMR）对肉食性螺设有因贝毒而起的关闭，并发过全州性的肉食性螺关闭公告（Area 1001），只有少数种类按规定可以采：如波纹峨螺（Buccinum undatum）只准用笼捕、壳长至少 2½ 英寸，赤潮关闭期间可以向 DMR 贝毒监测项目申请检测、设立例外区。在缅因湾一带看到的峨螺、荔枝螺（dogwinkle）、玉螺，采之前一定先查 DMR 的贝类关闭公告，拿不准就不要采来吃；其他北方州也可能因赤潮关闭峨螺，以各州公告为准。
+    - 缅因等北方州：缅因海洋资源局（DMR）因峨螺和肉食性螺天然含四胺（tetramine）毒素，全州（含联邦水域）禁止采集或持有任何峨螺和肉食性螺（Area 1001，2017-12-06 公告）；只有波纹峨螺（Buccinum undatum）、Stimpson 峨螺（Colus stimpsoni）和北方玉螺（Euspira heros）例外，但这几种遇到地区性的贝毒关闭（Area 100-A、100-B、64-A、64-B）时也不能采。在缅因看到的荔枝螺（dogwinkle）等其他肉食螺都不能带走；其他北方州也可能因赤潮关闭峨螺，以各州公告为准。
     - 本条的三种峨螺和北方冷水的 Neptunea 属不同，一般不认为有四胺毒素问题；但市面上进口的"响螺"、"海螺"有的属于 Neptunea，吃后头痛、头晕、视力模糊、手脚发麻，多半是四胺中毒，及时就医。
     - 生吃有寄生虫和细菌风险，一定煮熟再吃。
     - 有的州允许在污染水域捕峨螺（因为只吃足部），这样的螺更要彻底去内脏、煮熟。

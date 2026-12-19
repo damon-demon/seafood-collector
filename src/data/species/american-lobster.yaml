@@ -66,8 +66,8 @@ regulations:
       - 收笼禁止时间：6/1–8/31 日落后半小时到日出前半小时，以及周六下午 4 点到周一日出前半小时（发布飓风警报时可收笼）；9/1–10/31 日落后半小时到凌晨 4 点。放笼不受此限。
       - York 河（Rock's Nose 到 Stage Neck 一线以内）禁止捕龙虾；Penobscot 河（Castine 的 Perkins Point 到 Cape Jellison 的 Squaw Point 一线以北）禁止用任何方式捕龙虾和螃蟹；Monhegan 岛龙虾保护区另有登记要求。
     sources:
-      - title: DMR 2026 非商业龙虾/蟹执照申请表（PDF，含费用、笔试和申报要求）
-        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/2026%20Non-Commercial%20Lobster%2C%20Demonstration%2C%20S.pdf
+      - title: DMR 执照页（申请非商业龙虾/蟹执照，申请表含费用、笔试和申报要求）
+        url: https://www.maine.gov/dmr/fisheries/commercial/licenses
       - title: 12 MRSA §6421 龙虾和螃蟹执照（缅因州法典）
         url: https://legislature.maine.gov/statutes/12/title12sec6421.html
       - title: 12 MRSA §6431 龙虾尺寸与量法
@@ -76,8 +76,8 @@ regulations:
         url: https://legislature.maine.gov/statutes/12/title12sec6436.html
       - title: 12 MRSA §6440 收笼禁止时间
         url: https://legislature.maine.gov/statutes/12/title12sec6440.html
-      - title: DMR Chapter 25 Lobster and Crab Regulations（PDF）
-        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/Chapter25_11052023_1.pdf
+      - title: DMR Chapter 25 Lobster and Crab Regulations（现行版，Word）
+        url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/CURRENT_Chapter%2025_Lobster%20and%20Crab%20Regulations_Amended11052023.docx
       - title: DMR Guide to Lobstering in Maine（PDF）
         url: https://www.maine.gov/dmr/sites/maine.gov.dmr/files/docs/GuideToLobstering2019.pdf
       - title: ASMFC American Lobster（Addendum XXXII，2025）
