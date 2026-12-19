@@ -45,6 +45,6 @@ describe('groupByCategory', () => {
     expect(groups[1].subgroups).toEqual([]);
   });
   it('flatBlocks 把鱼展开成"鱼 · 小类"', () => {
-    expect(flatBlocks(groups).map((b) => b.label)).toEqual(['鱼 · 石斑/底栖鱼', '鱼 · 金枪鱼/远洋鱼', '蟹', '蛤/牡蛎']);
+    expect(flatBlocks(groups).map((b) => b.label)).toEqual(['鱼 · 石斑/鳕鱼/底栖鱼', '鱼 · 金枪鱼/远洋鱼', '蟹', '蛤/牡蛎']);
   });
 });
