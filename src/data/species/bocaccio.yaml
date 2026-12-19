@@ -7,14 +7,14 @@ fish_group: groundfish
 edibility: 4
 edibility_note: 白肉、片大，口感比贴底石斑软嫩一些；个头大、出肉多，切片油炸或做酸菜鱼都好。
 activities: [ boat ]
-summary: 中深水礁石上方成群活动的大型陆架石斑（shelf rockfish），嘴巨大、下巴突出，中加和南加深水船钓的常见大货，计入 RCG 10 条、没有单独子限额。
+summary: 中深水礁石上方成群活动的大型陆架石斑（shelf rockfish），嘴巨大、下巴突出，中加和南加深水船钓的常见大货；加州法规计入 RCG 10 条、没有单独子限额。
 identification: |
   体型修长、略侧扁，头部几乎没有硬棘。嘴非常大，下颌明显前突（闭嘴时下颌尖比上颌长出一截），上颌延伸到眼睛后缘以后。
   成鱼背部橄榄褐到暗红褐，体侧红褐、橙红到粉红，腹部浅粉白；小鱼体色偏铜褐，身上有许多褐色小斑点。最大约 90 cm，常见 40–70 cm。
 lookalikes:
   - name: 辣椒石斑（Chilipepper Rockfish）
     scientific: Sebastes goodei
-    note: 同样修长、粉红到橙红，但侧线本身是一条清楚的粉红/红线，下颌只稍微突出，个头较小（多在 40 cm 以下）。同属陆架石斑，计入 RCG。
+    note: 同样修长、粉红到橙红，但侧线本身是一条清楚的粉红/红线，下颌只稍微突出，个头较小（多在 40 cm 以下）。同属陆架石斑，加州计入 RCG。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/168292638/medium.jpg
       credit: (c) Lauren Martin, some rights reserved (CC BY-NC), uploaded by Lauren Martin
@@ -22,7 +22,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/168292638
   - name: 银灰石斑（Silvergray Rockfish）
     scientific: Sebastes brevispinis
-    note: 下颌也明显突出，但背部灰黑、体侧银灰到白，没有红褐色调；多在北加以北。可留，计入 RCG。
+    note: 下颌也明显突出，但背部灰黑、体侧银灰到白，没有红褐色调；多在北加以北。加州可留，计入 RCG。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/242710266/medium.jpg
       credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
@@ -33,12 +33,12 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 船钓为主：在中深水礁石、陡坡上方用 shrimp fly 串钩、鱿鱼条、铁板（jig）或大号软饵，离底一点钓，鱼群常浮在礁石上方。
-  gear: 中重型船竿、30–50 磅线；4–16 oz 铅坠（Point Arguello 以北单个铅坠不超过 4 磅），双钩钩组或 6–10 oz 铁板；运动钓用的电动渔轮可以用。
-  best_time: 船钓开季期间（4–12 月）。南区 10–12 月只能在 50 英寻（300 英尺）以外钓陆架石斑，这时深水的大嘴石斑反而是主要渔获之一。
-  tips: 深水上来的鱼气压伤明显（眼睛凸出、胃从嘴里翻出），不留的鱼用 descending device 送回原深度；嘴大，常一口吞下整串 shrimp fly，注意每人最多 2 个钩。
+  gear: 中重型船竿、30–50 磅线；4–16 oz 铅坠（加州 Point Arguello 以北单个铅坠不超过 4 磅），双钩钩组或 6–10 oz 铁板；运动钓用的电动渔轮可以用。
+  best_time: 船钓开放期内（加州 4–12 月，各州不同）。加州南区 10–12 月只能在 50 英寻（300 英尺）以外钓陆架石斑，这时深水的大嘴石斑反而是主要渔获之一。
+  tips: 深水上来的鱼气压伤明显（眼睛凸出、胃从嘴里翻出），不留的鱼用 descending device 送回原深度；嘴大，常一口吞下整串 shrimp fly，注意加州规定每人最多 2 个钩。
 eating:
   taste: 白肉、鲜甜、片大，肉质偏软嫩、含水略多，炸和炖比清蒸更出彩。
-  prep: 上船放血冰鲜；大的切片（规定必须带整块鱼皮），回家再去皮；小的整条刮鳞清蒸。剪掉背鳍硬棘再处理。
+  prep: 上船放血冰鲜；大的切片（加州规定必须带整块鱼皮），回家再去皮；小的整条刮鳞清蒸。剪掉背鳍硬棘再处理。
   recipes: [ 椒盐炸鱼块, 酸菜鱼, 红烧石斑, 清蒸石斑（葱姜豉油）, 鱼片粥 ]
 safety:
   level: caution

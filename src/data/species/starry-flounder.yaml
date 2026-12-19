@@ -7,14 +7,14 @@ fish_group: flatfish
 edibility: 3
 edibility_note: 肉白、细嫩、偏软，新鲜时清蒸香煎都不错；河口里的个体偶尔带一点泥味。
 activities: [ shore, boat ]
-summary: 鳍上有黑橙相间条纹、身上摸着像砂纸的比目鱼，住在海湾、河口和港口的泥沙底，旧金山湾和北加海湾码头岸钓常见；不限量、全年开放。
+summary: 鳍上有黑橙相间条纹、身上摸着像砂纸的比目鱼，住在海湾、河口和港口的泥沙底，旧金山湾、北加到美西北的海湾和河口码头岸钓常见；加州不限量、全年开放。
 identification: |
   有眼侧深褐、橄榄褐到近黑色，无眼侧白色；背鳍、臀鳍和尾鳍上有明显的黑色与橙黄/白色相间的条纹，这是最好认的特征。
   有眼侧皮肤上散布星状粗糙小骨板，摸起来像砂纸（名字由来）。两只眼睛在左侧或右侧的都有。常见 30–50 cm，最大约 90 cm。
 lookalikes:
   - name: 加州比目鱼（California Halibut）
     species: california-halibut
-    note: 嘴大、满口尖牙，侧线在胸鳍上方有一段高拱，鳍上没有黑橙条纹，皮肤光滑；最小 22 英寸、有每日限额。星斑川鲽嘴小、鳍有条纹、皮粗糙，不限量。
+    note: 嘴大、满口尖牙，侧线在胸鳍上方有一段高拱，鳍上没有黑橙条纹，皮肤光滑；加州规定最小 22 英寸、有每日限额。星斑川鲽嘴小、鳍有条纹、皮粗糙，加州不限量。
   - name: 钻石鲽（Diamond Turbot）
     scientific: Pleuronichthys guttulatus
     note: 体型呈菱形，嘴很小，无眼侧靠近嘴的地方是黄色，鳍上没有黑橙条纹；也常在海湾泥底钓到。
@@ -28,8 +28,8 @@ distribution:
   ca: [ norcal, bayarea, central ]
 how_to:
   methods: 码头、海湾岸边和港口岸钓为主，饵沉底慢慢等；小船在海湾和河口泥底慢漂也行。
-  gear: 中轻型竿、10–15 磅线，滑动铅（Carolina rig）配 #2–#4 小钩；饵用沙虫（pile worm）、ghost shrimp、草虾、蛤肉。
-  best_time: 全年可钓（不受 groundfish 季节限制）；冬春季鱼进浅滩和河口时最好，涨潮初期到平潮咬口较好。
+  gear: "中轻型竿、10–15 磅线，滑动铅（Carolina rig）配 #2–#4 小钩；饵用沙虫（pile worm）、ghost shrimp、草虾、蛤肉。"
+  best_time: 加州全年可钓（不受 groundfish 季节限制）；冬春季鱼进浅滩和河口时最好，涨潮初期到平潮咬口较好。
   tips: 嘴小，咬口轻，看到竿尖轻点先别急着扬竿，等竿尖被往下拉再提；泥底容易藏鱼，饵贴底不要动。
 eating:
   taste: 白肉、细嫩、偏软，味道清淡。
@@ -39,7 +39,7 @@ safety:
   level: low
   notes:
     - 不建议生吃（可能有寄生虫），要充分加热。
-    - 旧金山湾、三角洲等水域对部分鱼种有 OEHHA 食用量建议，常吃湾内鱼之前查 OEHHA 鱼类食用建议。
+    - 加州：旧金山湾、三角洲等水域对部分鱼种有 OEHHA 食用量建议，常吃湾内鱼之前查 OEHHA 鱼类食用建议；其他州查当地卫生部门的鱼类食用建议。
 regulations:
   ca:
     status: open

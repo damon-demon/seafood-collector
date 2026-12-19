@@ -7,14 +7,14 @@ fish_group: shark-ray
 edibility: 3
 edibility_note: 肉可以吃，但氨味较重，必须马上放血处理；大鱼汞含量高、年龄也大，很多钓友选择钓后放生。
 activities: [ boat, shore ]
-summary: 旧金山湾最有代表性的大型鲨鱼，春夏在湾内深水道活动，船钓、岸钓都可能钓到上百磅的个体；每人每日只能留 1 条，汞高，建议多放生。
+summary: 旧金山湾最有代表性的大型鲨鱼，春夏在湾内深水道活动，船钓、岸钓都可能钓到上百磅的个体；加州每人每日只能留 1 条；汞高，建议多放生。
 identification: |
   七对鳃裂（大多数鲨鱼只有五对），只有一个背鳍、位置很靠后；头宽而扁、吻短圆。
   背部灰褐到银灰色，散布许多小黑点（有时夹杂白点），腹部浅色；下颌牙呈梳子状。常见 4–8 英尺，最大约 10 英尺（约 3 m）。
 lookalikes:
   - name: 灰六鳃鲨（Bluntnose Sixgill Shark）
     scientific: Hexanchus griseus
-    note: 六对鳃裂，体色较暗、没有明显斑点，多在深水；同属 §28.41，每日 1 条（与七鳃鲨分别计）。
+    note: 六对鳃裂，体色较暗、没有明显斑点，多在深水；加州同属 §28.41，每日 1 条（与七鳃鲨分别计）。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/136094629/medium.jpg
       credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
@@ -22,10 +22,10 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/136094629
   - name: 豹纹鲨（Leopard Shark）
     species: leopard-shark
-    note: 两个背鳍、五对鳃裂，背上有黑色鞍状横斑；有 36 英寸最小尺寸、每日 3 条。
+    note: 两个背鳍、五对鳃裂，背上有黑色鞍状横斑；加州有 36 英寸最小尺寸、每日 3 条。
   - name: 翅鲨（Soupfin Shark）
     scientific: Galeorhinus galeus
-    note: 两个背鳍、五对鳃裂、体色单一无斑点；每日 1 条，属联邦 groundfish。
+    note: 两个背鳍、五对鳃裂、体色单一无斑点；加州每日 1 条，属联邦 groundfish。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/84400443/medium.jpeg
       credit: (c) alexburton, some rights reserved (CC BY-NC), uploaded by alexburton
@@ -38,19 +38,19 @@ how_to:
   methods: |
     船钓：在湾内深水道抛锚或漂流，用整条或半条鲭鱼、鲑鱼头、jacksmelt、鱿鱼等大块鱼饵底钓。
     岸钓/码头：在靠近深水道的码头和岸边用大块鱼饵底钓。旧金山湾内夜间只能从岸边或码头钓，船上不行。
-  gear: 重型竿配 40–65 磅线（或编织线）+ 粗前导，8/0–10/0 圆钩；准备长钳、剪线钳和结实的抄网或拖绳。Pigeon Point 以南岸钓禁止钢丝前导，旧金山湾不受这条限制。
+  gear: 重型竿配 40–65 磅线（或编织线）+ 粗前导，8/0–10/0 圆钩；准备长钳、剪线钳和结实的抄网或拖绳。加州 Pigeon Point 以南岸钓禁止钢丝前导，旧金山湾不受这条限制。
   best_time: |
     旧金山湾约 3–9 月（春到夏）最好，湾中部的深水道和岛屿、大桥周边是传统钓区；涨退潮流缓时（平潮前后）底钓最好控制。
     出发：Emeryville、Berkeley、Sausalito、San Francisco（Fisherman's Wharf）、Oyster Point 等湾内码头的私人船和包船；部分湾区包船在春夏有鲨鱼/蝠鲼特别航次（以船家公告为准）。Humboldt Bay、Monterey 湾和南加的海湾也有钓获。
   tips: 大鱼尽量留在水里解钩或剪线放生，别把它拖上岸或吊上船。七鳃鲨咬力大、会扭身回咬，手不要靠近头部。
 eating:
   taste: 肉白偏粉、紧实，味道比豹纹鲨重一些。
-  prep: 上船/上岸后马上放血（割断尾柄或鳃弓）、去内脏、冰镇；剥皮切块，用淡盐水、柠檬水或牛奶浸泡 1–2 小时去氨味。海上不能割下鱼鳍（见法规）。
+  prep: 上船/上岸后马上放血（割断尾柄或鳃弓）、去内脏、冰镇；剥皮切块，用淡盐水、柠檬水或牛奶浸泡 1–2 小时去氨味。加州规定海上不能割下鱼鳍（见法规）。
   recipes: [ 红烧鲨鱼块, 椒盐鲨鱼, 咖喱鲨鱼 ]
 safety:
   level: caution
   notes:
-    - 汞：OEHHA 对旧金山湾、圣地亚哥湾以及全州沿海（无单独建议地点）的鲨鱼类建议都是：18–49 岁女性和 1–17 岁儿童不要吃（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼肉）。
+    - 汞：加州 OEHHA 对旧金山湾、圣地亚哥湾以及加州全州沿海（无单独建议地点）的鲨鱼类建议都是：18–49 岁女性和 1–17 岁儿童不要吃（0 份）；50 岁以上女性和 18 岁以上男性每周最多 1 份（1 份≈烹饪前 8 盎司/227 g 鱼肉）。
     - FDA/EPA 把鲨鱼列为汞含量最高、应避免的鱼，适用于孕妇、哺乳期、可能怀孕的女性以及 1–11 岁儿童。
     - 大型个体咬力很强，解钩时用长钳，必要时直接剪线。
 regulations:

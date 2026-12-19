@@ -7,33 +7,33 @@ fish_group: groundfish
 edibility: 4
 edibility_note: 白肉、片状、鲜嫩，清蒸红烧都好；北加船钓最主要的渔获之一。
 activities: [ shore, boat, dive ]
-summary: 北加最常见的石斑（rockfish），成群在礁石上方中上层游动，船钓和防波堤岸钓都容易上鱼，肉质好。
+summary: 北加到俄勒冈、华盛顿沿岸最常见的石斑（rockfish），成群在礁石上方中上层游动，船钓和防波堤岸钓都容易上鱼，肉质好。
 identification: |
   体色蓝黑到灰黑，腹部灰白，体侧常有浅灰斑驳；背鳍硬棘之间的鳍膜上有黑色小斑点。
   上颌长，嘴角延伸到眼睛后缘下方；臀鳍下缘圆。常见 30–45 cm，最大约 60 cm 以上。
 lookalikes:
   - name: 蓝石斑（Blue Rockfish）/ Deacon Rockfish
     species: blue-rockfish
-    note: 蓝石斑嘴小，上颌只到眼睛中部下方，头前部有 2–4 条暗色斜带，臀鳍下缘斜直；黑石斑上颌到眼后缘、臀鳍圆、背鳍鳍膜有黑点。两者都算普通 RCG 限额。
+    note: 蓝石斑嘴小，上颌只到眼睛中部下方，头前部有 2–4 条暗色斜带，臀鳍下缘斜直；黑石斑上颌到眼后缘、臀鳍圆、背鳍鳍膜有黑点。加州法规里两者都算普通 RCG 限额。
   - name: 黑黄石斑（Black-and-yellow Rockfish）
     scientific: Sebastes chrysomelas
-    note: 黑褐底色上有不规则的黄色大斑，体型更粗短，贴底住在浅礁缝里；可留，计入 RCG。
+    note: 黑褐底色上有不规则的黄色大斑，体型更粗短，贴底住在浅礁缝里；加州可留，计入 RCG。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/2255664/medium.JPG
       credit: (c) Richard Olin Wasson, some rights reserved (CC BY-NC), uploaded by Richard Olin Wasson
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/2255664
-habitat: 岩礁、海藻林和防波堤附近，从水面到约 50 m 最多，常成群在礁石上方中层甚至水面觅食；北加最多，中加以南渐少。
+habitat: 岩礁、海藻林和防波堤附近，从水面到约 50 m 最多，常成群在礁石上方中层甚至水面觅食；北加到美西北最多，中加以南渐少。
 distribution:
   ca: [ norcal, bayarea, central ]
 how_to:
   methods: 船钓在浅礁上方用 shrimp fly（假饵串钩）、小铅头钩软饵、小铁板，鱼群上浮时可以水面附近钓；防波堤和礁石岸钓用软饵或鱿鱼条；潜水用鱼枪。
-  gear: 中型海竿、15–30 磅线；1–4 oz 铅头钩配 3–5 英寸软饵，或双钩 shrimp fly + 底部铅坠（注意每人最多两个钩）。
-  best_time: 船钓 4 月开季后到年底；夏秋天气稳定时北加出船最好。清晨和涨潮时鱼群更活跃。
+  gear: 中型海竿、15–30 磅线；1–4 oz 铅头钩配 3–5 英寸软饵，或双钩 shrimp fly + 底部铅坠（加州规定每人最多两个钩）。
+  best_time: 船钓在开放期内（加州 4 月开季后到年底，各州不同）；夏秋天气稳定时出船最好。清晨和涨潮时鱼群更活跃。
   tips: 鱼群浮到半水层时不要一味沉底，减少挂底、也少钓到深水的禁捕种类；从深处拉上来鱼肚子胀了要放生的，用 descending device 送回原深度。
 eating:
   taste: 白肉、细嫩鲜甜，片状，标准的"石斑"口感，无腥味。
-  prep: 上船放血冰鲜；小的整条刮鳞去内脏清蒸，大的切片（规定必须带整块鱼皮）。鳍棘扎手，处理时剪掉背鳍。
+  prep: 上船放血冰鲜；小的整条刮鳞去内脏清蒸，大的切片（加州规定必须带整块鱼皮）。鳍棘扎手，处理时剪掉背鳍。
   recipes: [ 清蒸石斑（葱姜豉油）, 红烧石斑, 酸菜鱼, 椒盐炸鱼块, 鱼片粥 ]
 safety:
   level: caution

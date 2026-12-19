@@ -5,9 +5,9 @@ aliases: [ 六线鱼, 十线六线鱼, Greenling, 黄鱼（部分钓友叫法）
 category: fish
 fish_group: groundfish
 edibility: 4
-edibility_note: 肉细嫩洁白、味鲜，个头不大但很好吃；北加岸钓的常客。
+edibility_note: 肉细嫩洁白、味鲜，个头不大但很好吃；北加到美西北岸钓的常客。
 activities: [ shore, boat, dive ]
-summary: 北加和中加礁石岸、海藻林里最常见的岸钓鱼之一，雌雄花色完全不同，肉质细嫩，清蒸很好吃。
+summary: 北加、中加到美西北礁石岸、海藻林里最常见的岸钓鱼之一，雌雄花色完全不同，肉质细嫩，清蒸很好吃。
 identification: |
   身体修长侧扁，头小嘴小，背鳍长且中间有浅缺刻，体侧有多条侧线（六线鱼科特征）。常见 25–40 cm，最大约 50 cm。
   雄鱼灰褐到橄榄色，头和身体前部有不规则的亮蓝色斑点（斑点周围一圈深色）；雌鱼浅褐到灰色，全身布满红褐或金黄色小斑点，鳍偏黄橙。
@@ -15,7 +15,7 @@ identification: |
 lookalikes:
   - name: 岩六线鱼（Rock Greenling）
     scientific: Hexagrammos lagocephalus
-    note: 同属近亲，体色偏红、带红色斑块、鳞片粗糙，主要在北加；法规相同，一起计入 greenling 和 RCG 限额。
+    note: 同属近亲，体色偏红、带红色斑块、鳞片粗糙，主要在北加及以北；加州法规相同，一起计入 greenling 和 RCG 限额。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/242567491/medium.jpg
       credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
@@ -23,7 +23,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/242567491
   - name: 灵鳕（Lingcod）幼鱼
     species: lingcod
-    note: 同科，小灵鳕嘴大、满口尖牙；灵鳕必须 22 英寸以上才能留，别把小灵鳕当 greenling 带走。
+    note: 同科，小灵鳕嘴大、满口尖牙；灵鳕有最小尺寸（加州 22 英寸），别把小灵鳕当 greenling 带走。
   - name: 彩绘六线鱼（Painted Greenling）
     scientific: Oxylebius pictus
     note: 小型鱼（一般不到 25 cm），体侧有红褐色竖条纹，不同属，很少作为食用目标。
@@ -38,11 +38,11 @@ distribution:
 how_to:
   methods: 岸钓在礁石岸、防波堤用小钩挂虾、蛤肉、鱿鱼条或贻贝钓底；小铅头钩配 2–3 英寸软饵也很有效；船钓在浅礁上方；潜水用鱼枪。
   gear: 中轻型海竿或岸竿、10–20 磅线，2–1/0 钩，滑动铅或小铅头钩；礁石区多备钩和铅。
-  best_time: 北加全年都有，岸钓不受季节限制；涨潮初段和低平潮浪小时最好，海藻林边缘清晨咬口积极。
+  best_time: 全年都有，加州岸钓不受季节限制；涨潮初段和低平潮浪小时最好，海藻林边缘清晨咬口积极。
   tips: 嘴小，用小钩和小块饵命中率高；咬口快，有动静稍等一下再扬竿。
 eating:
   taste: 白肉、细嫩、微甜，比石斑更软嫩；蓝绿色的肉煮熟后变白，味道一样。
-  prep: 刮鳞去内脏，整条清蒸最好；切片的话规定必须带整块鱼皮。
+  prep: 刮鳞去内脏，整条清蒸最好；切片的话加州规定必须带整块鱼皮。
   recipes: [ 清蒸六线鱼, 香煎六线鱼, 豆腐鱼汤 ]
 safety:
   level: low

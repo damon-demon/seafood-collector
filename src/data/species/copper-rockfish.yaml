@@ -5,36 +5,36 @@ aliases: [ 铜鲉, Copper, Whitebelly Rockfish ]
 category: fish
 fish_group: groundfish
 edibility: 4
-edibility_note: 肉白紧实、鲜甜，和其他近岸石斑一样好吃；但每人每天只能留 1 条。
+edibility_note: 肉白紧实、鲜甜，和其他近岸石斑一样好吃；但加州每人每天只能留 1 条。
 activities: [ shore, boat, dive ]
-summary: 体色多变的礁石石斑，加州全海岸都有；资源偏紧，每人每日只能留 1 条，而且最容易和禁捕的 quillback 搞混。
+summary: 体色多变的礁石石斑，加州全海岸都有；加州资源偏紧、每人每日只能留 1 条，而且最容易和加州禁捕的 quillback 搞混。
 identification: |
   体色变化很大：深褐、铜褐、橄榄到橙红、铜粉色都有，常带铜色或粉色斑驳。
   关键特征：侧线后 2/3 有一条较规则的浅色（白到粉）带；腹部白色；背鳍相对身体很大；下巴光滑；臀鳍下缘圆。常见 25–40 cm，最大约 57 cm。
 lookalikes:
   - name: 羽背石斑（Quillback Rockfish）
     species: quillback-rockfish
-    note: 禁捕！quillback 背鳍硬棘特别高、棘间缺刻深，背上有黄色或浅色鞍状斑（不延伸到尾鳍），身体后 1/3 发黑，头和喉部有深色雀斑；铜石斑后段不发黑、侧线后段有浅色带、腹部白。拿不准就当 quillback 放生。
+    note: 加州禁捕！quillback 背鳍硬棘特别高、棘间缺刻深，背上有黄色或浅色鞍状斑（不延伸到尾鳍），身体后 1/3 发黑，头和喉部有深色雀斑；铜石斑后段不发黑、侧线后段有浅色带、腹部白。拿不准就当 quillback 放生。
   - name: 地鼠石斑（Gopher Rockfish）
     species: gopher-rockfish
     note: 地鼠石斑身上是粉灰色斑块、侧线浅带不规则断续；铜石斑侧线后 2/3 浅色带较整齐、腹部白。
   - name: 金丝雀石斑（Canary Rockfish）
     species: canary-rockfish
-    note: 鲜橙色，侧线上一条从头到尾的粗灰白带（铜石斑只有后 2/3），臀鳍斜，尾鳍微分叉；每人限 2 条。
+    note: 鲜橙色，侧线上一条从头到尾的粗灰白带（铜石斑只有后 2/3），臀鳍斜，尾鳍微分叉；加州每人限 2 条。
   - name: 棕石斑（Brown Rockfish）
     species: brown-rockfish
-    note: 鳃盖边缘有一块深色斑，喉部和颌下偏粉红；可留，计入 RCG。
-habitat: 岩礁、碎石底和海藻林底部，从潮下浅水到约 180 m，常见于 10–60 m；也常在码头桩和防波堤附近。全加州海岸都有。
+    note: 鳃盖边缘有一块深色斑，喉部和颌下偏粉红；加州可留，计入 RCG。
+habitat: 岩礁、碎石底和海藻林底部，从潮下浅水到约 180 m，常见于 10–60 m；也常在码头桩和防波堤附近。阿拉斯加到下加州都有，全加州海岸常见。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 船钓贴底钓（鱿鱼条、虾、软饵、小铁板）；防波堤和礁石岸钓；潜水用鱼枪。一般是钓其他石斑时一起上来，不建议专门针对。
   gear: 中型海竿、15–30 磅线，1/0–3/0 钩或 1–4 oz 铅头钩软饵。
-  best_time: 船钓 4 月开季后到年底；岸钓不受季节限制。
-  tips: 已经留了 1 条后，再钓到要尽快放生；深处上来有气压伤的用 descending device 送回原深度。把关键特征记熟，留鱼前先排除 quillback。
+  best_time: 加州船钓 4 月开季后到年底、岸钓不受季节限制（各州不同）。
+  tips: 在加州已经留了 1 条后，再钓到要尽快放生；深处上来有气压伤的用 descending device 送回原深度。把关键特征记熟，留鱼前先排除 quillback。
 eating:
   taste: 白肉紧实、鲜甜，典型石斑口感。
-  prep: 上船放血冰鲜；整条清蒸或切片（规定必须带整块鱼皮，方便执法辨认）。剪掉背鳍硬棘再处理。
+  prep: 上船放血冰鲜；整条清蒸或切片（加州规定必须带整块鱼皮，方便执法辨认）。剪掉背鳍硬棘再处理。
   recipes: [ 清蒸石斑（葱姜豉油）, 红烧石斑, 炸鱼块, 鱼片粥 ]
 safety:
   level: caution

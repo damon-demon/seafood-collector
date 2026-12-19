@@ -5,35 +5,35 @@ aliases: [ China, China Cod（俗称） ]
 category: fish
 fish_group: groundfish
 edibility: 4
-edibility_note: 肉白、紧实、鲜甜，整条清蒸很好；但汞含量偏高，OEHHA 建议孕龄女性和儿童不要吃。
+edibility_note: 肉白、紧实、鲜甜，整条清蒸很好；但汞含量偏高，加州 OEHHA 建议孕龄女性和儿童不要吃。
 activities: [ shore, boat, dive ]
-summary: 黑底黄斑、一条黄带从背鳍斜到尾巴的近岸石斑（nearshore rockfish），独居在礁石缝里，北加和中加礁石区船钓、岸钓、潜水都能遇到，颜值高、好认。
+summary: 黑底黄斑、一条黄带从背鳍斜到尾巴的近岸石斑（nearshore rockfish），独居在礁石缝里，北加、中加到美西北礁石区船钓、岸钓、潜水都能遇到，颜值高、好认。
 identification: |
   体色蓝黑到黑色，全身散布白色到黄色的雀斑和斑块；最醒目的是一条黄色宽带，从背鳍中段（约第 3–4 根硬棘）斜向下，沿侧线一直延伸到尾鳍。
   体型粗壮、头大，头上棘较强，背鳍硬棘高。最大约 45 cm，常见 25–35 cm。
 lookalikes:
   - name: 羽背石斑（Quillback Rockfish）
     species: quillback-rockfish
-    note: 禁捕。quillback 背鳍硬棘特别高、棘间缺刻很深，黄色/浅色鞍状斑不延伸到尾部、身体后 1/3 发黑，头和喉部有深褐色雀斑；中国石斑是一条连到尾鳍的黄带加白黄雀斑。拿不准就放生。
+    note: 加州禁捕。quillback 背鳍硬棘特别高、棘间缺刻很深，黄色/浅色鞍状斑不延伸到尾部、身体后 1/3 发黑，头和喉部有深褐色雀斑；中国石斑是一条连到尾鳍的黄带加白黄雀斑。拿不准就放生。
   - name: 黑黄石斑（Black-and-yellow Rockfish）
     scientific: Sebastes chrysomelas
-    note: 黑褐底色上是不规则的黄色大斑块，没有白黄色雀斑，也没有沿侧线的黄带；可留，计入 RCG。
+    note: 黑褐底色上是不规则的黄色大斑块，没有白黄色雀斑，也没有沿侧线的黄带；加州可留，计入 RCG。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/2255664/medium.JPG
       credit: (c) Richard Olin Wasson, some rights reserved (CC BY-NC), uploaded by Richard Olin Wasson
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/2255664
-habitat: 岩礁高起伏区的礁缝、洞穴和巨石间，约 3–130 m，多在 10–40 m；独居、领地性强，常年守在同一块礁。阿拉斯加到南加都有，但 Point Conception 以南很少，北加和中加最多。
+habitat: 岩礁高起伏区的礁缝、洞穴和巨石间，约 3–130 m，多在 10–40 m；独居、领地性强，常年守在同一块礁。阿拉斯加到南加都有，但 Point Conception 以南很少，北加、中加到美西北外海礁石都常见。
 distribution:
   ca: [ norcal, bayarea, central ]
 how_to:
   methods: 船钓在高起伏礁石上贴底钓（鱿鱼条、虾、小铅头钩软饵）；北加礁石岸 rock fishing 和防波堤缝也能钓到；潜水用鱼枪。
   gear: 中型竿、15–25 磅线，1/0–3/0 钩配鱿鱼条，或 1–3 oz 铅头钩小软饵；礁石区多带备用钩铅。
-  best_time: 船钓 4 月开季后到年底；岸钓、潜水不受季节限制。北加浪小、能见度好的夏秋最好。
-  tips: 住在礁缝深处，中鱼后要马上抬竿把它拉离礁石，否则一钻进缝就挂底。和禁捕的 quillback 长得像，上鱼先看有没有那条连到尾巴的黄带。
+  best_time: 加州船钓 4 月开季后到年底，岸钓、潜水不受季节限制（各州不同）；浪小、能见度好的夏秋最好。
+  tips: 住在礁缝深处，中鱼后要马上抬竿把它拉离礁石，否则一钻进缝就挂底。和加州禁捕的 quillback 长得像，上鱼先看有没有那条连到尾巴的黄带。
 eating:
   taste: 白肉、紧实、鲜甜，典型石斑口感。
-  prep: 整条刮鳞去内脏清蒸最合适；切片的话规定必须带整块鱼皮。剪掉背鳍硬棘再处理。
+  prep: 整条刮鳞去内脏清蒸最合适；切片的话加州规定必须带整块鱼皮。剪掉背鳍硬棘再处理。
   recipes: [ 清蒸石斑（葱姜豉油）, 豆豉蒸鱼, 红烧石斑, 石斑鱼汤 ]
 safety:
   level: caution

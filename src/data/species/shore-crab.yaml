@@ -6,7 +6,7 @@ category: crab
 edibility: 2
 edibility_note: 个头只有几厘米，主要当饵（钓 cabezon、石斑、海鲫、羊头鱼）；整只油炸当下酒小菜也行，肉很少。
 activities: [ tidepool, shore ]
-summary: 加州礁石、防波堤和海湾泥滩上随处乱跑的小方蟹，按"其他螃蟹"规定全年开放、每日 35 只，翻石头就能抓，是很好的活饵。
+summary: 美西礁石、防波堤和海湾泥滩上随处乱跑的小方蟹，翻石头就能抓，是很好的活饵；加州按"其他螃蟹"规定全年开放、每日 35 只。
 identification: |
   条纹岸蟹（striped shore crab，P. crassipes）：背甲方形、宽可达约 5 cm，深绿到紫黑色，有许多横向细条纹，钳子红紫色。跑得极快，在高潮带礁石、防波堤石缝里最多，中加南加最常见。
   紫岸蟹（purple shore crab，H. nudus）：背甲光滑，紫色、红褐或绿褐，钳子上有紫红色斑点，腿上几乎无毛；多在礁石潮间带的石头底下。
@@ -14,10 +14,10 @@ identification: |
 lookalikes:
   - name: 石蟹幼蟹（Rock Crab，Cancer 属）
     species: rock-crab
-    note: 潮池里的小石蟹背甲是宽椭圆形、前缘一排齿、钳尖黑色。Cancer 属螃蟹有 4 英寸最小尺寸（Humboldt Bay 除外），潮池里的小个体几乎都不合法，必须放回。
+    note: 潮池里的小石蟹背甲是宽椭圆形、前缘一排齿、钳尖黑色。加州 Cancer 属螃蟹有 4 英寸最小尺寸（Humboldt Bay 除外），潮池里的小个体几乎都不合法，必须放回。
   - name: 欧洲青蟹（European Green Crab）
     scientific: Carcinus maenas
-    note: 外来入侵种，出现在北加到中加的海湾里；背甲前缘眼睛两侧各有 5 个尖齿，颜色绿到橙红。按"其他螃蟹"规定，不要活体带去别的水域放生。
+    note: 外来入侵种，出现在中加到华盛顿州的海湾里；背甲前缘眼睛两侧各有 5 个尖齿，颜色绿到橙红。加州按"其他螃蟹"规定；华盛顿州等地把它当重点入侵物种管理，发现了拍照上报。无论在哪里都不要活体带去别的水域放生。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/6015089/medium.jpg
       credit: (c) Ondřej Radosta, some rights reserved (CC BY-NC), uploaded by Ondřej Radosta
@@ -39,7 +39,7 @@ safety:
   level: caution
   notes:
     - 一定要彻底炸透或煮熟，不要生腌、醉蟹——野生小蟹可能带细菌和寄生虫，海湾里的还可能受污染。
-    - 软骨藻酸主要积聚在螃蟹内脏，CDPH 对该海域发布螃蟹内脏警告时不要整只吃。
+    - 软骨藻酸主要积聚在螃蟹内脏，当地卫生部门（加州是 CDPH）对该海域发布螃蟹内脏警告时不要整只吃。
     - 翻石头时小心手指被夹和礁石湿滑，面向大海、涨潮前撤离。
 regulations:
   ca:

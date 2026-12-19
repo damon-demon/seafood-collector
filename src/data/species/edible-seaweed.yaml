@@ -6,7 +6,7 @@ category: seaweed
 edibility: 4
 edibility_note: 野生紫菜晒干后香气远胜超市海苔；翅藻焯水后像裙带菜；海莴苣适合煮汤和做海苔酥。
 activities: [ tidepool, dive ]
-summary: 春天退潮时礁石上满是紫菜、海莴苣和翅藻，每天可采 10 磅湿重，是最轻松、最安全的赶海收获——但 sea palm（海棕榈）绝对不能碰。
+summary: 春天退潮时礁石上满是紫菜、海莴苣和翅藻，是最轻松、最安全的赶海收获（加州每天可采 10 磅湿重）——但在加州 sea palm（海棕榈）绝对不能碰。
 identification: |
   紫菜（Pyropia/Porphyra，nori、laver）：薄如塑料纸的片状藻，紫褐、橄榄绿到近黑色，湿时滑亮、干时发脆，贴在潮间带中高位的岩石上，常一大片。
   海莴苣（Ulva，sea lettuce）：鲜绿色、半透明的薄片，像生菜叶，潮间带到潮池里都有，港湾里也多。
@@ -23,7 +23,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/11250501
   - name: 冲浪草 / 大叶藻（Surfgrass Phyllospadix、Eelgrass Zostera）
     scientific: Phyllospadix scouleri
-    note: 鲜绿色细长草带，是开花的海草而不是海藻；冲浪草在礁石潮间带，大叶藻在海湾泥滩。两者都禁止采集或扰动，别和海莴苣、翅藻搞混。
+    note: 鲜绿色细长草带，是开花的海草而不是海藻；冲浪草在礁石潮间带，大叶藻在海湾泥滩。加州两者都禁止采集或扰动，别和海莴苣、翅藻搞混。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/126592018/medium.jpeg
       credit: (c) LSchare (she/her), some rights reserved (CC BY-NC), uploaded by LSchare (she/her)
@@ -42,7 +42,7 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 退潮时用剪刀或小刀在叶片上部剪取，留下基部和固着器（holdfast）让它继续生长；每丛只剪一部分，分散采。只采固着在岩石上、颜色鲜亮的，不捡腐烂的漂流藻。
-  gear: 剪刀或小刀、网袋（方便沥水）、防滑潮靴、手套、秤（限额按湿重算）。
+  gear: 剪刀或小刀、网袋（方便沥水）、防滑潮靴、手套、秤（加州限额按湿重算）。
   best_time: 春季到初夏（约 3–6 月）海藻最嫩、最多，这时负潮多在清晨；紫菜早春到初夏最好，翅藻春夏最好。
   tips: 采后在海水里涮掉沙子和小虾，回家用淡水再洗；紫菜摊在网上或晾衣架上晒干，干透密封保存可放一年。别顺手拿海藻上附着的藤壶、海星等无脊椎动物——很多在潮间带不能采。
 eating:

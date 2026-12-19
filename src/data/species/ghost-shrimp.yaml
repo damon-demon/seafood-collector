@@ -6,15 +6,15 @@ category: shrimp-lobster
 edibility: 2
 edibility_note: 主要当鱼饵用——钓海鲫、条纹鲈、白鲟、黄花鱼都很好使；能吃但个小壳软、肉少，很少有人专门挖来吃。
 activities: [ tidepool ]
-summary: 海湾泥滩里挖洞住的半透明粉色小虾，退潮时用吸泥枪抽出来，是加州海湾和沙滩钓鱼的经典活饵。
+summary: 海湾泥滩里挖洞住的半透明粉色小虾，退潮时用吸泥枪抽出来，是美西海湾和沙滩钓鱼的经典活饵。
 identification: |
   身体软、半透明，粉白到橙粉色，常见 5–10 cm；腹部宽扁柔软。雄虾一只大螯特别大（几乎占身体一半），雌虾两螯较小。
   泥滩表面有大量密集的小洞口，洞口常有小火山状的土堆——那就是鬼虾的洞，洞可深达半米以上。
-  同属的 giant ghost shrimp（N. gigas）更大，也在加州海湾里；法规上同样按 ghost shrimp 算。
+  同属的 giant ghost shrimp（N. gigas）更大，也在加州海湾里；加州法规上同样按 ghost shrimp 算。
 lookalikes:
   - name: 蓝泥虾（Blue Mud Shrimp）
     scientific: Upogebia pugettensis
-    note: 灰蓝色、两只钳子差不多大、壳较硬，住在更黏更硬的泥里；法规上与鬼虾合计每日 50 只。
+    note: 灰蓝色、两只钳子差不多大、壳较硬，住在更黏更硬的泥里；加州法规上与鬼虾合计每日 50 只。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/557732742/medium.jpg
       credit: (c) André Giraldi, some rights reserved (CC BY-NC), uploaded by André Giraldi
@@ -22,16 +22,16 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/557732742
   - name: 沙蟹（Pacific Mole Crab）
     species: sand-crab
-    note: 另一种热门活饵，但住在开阔沙滩冲刷带，蛋形、没有大钳；限额单独 50 只。
+    note: 另一种热门活饵，但住在开阔沙滩冲刷带，蛋形、没有大钳；加州限额单独 50 只。
   - name: 海肠（Fat Innkeeper Worm）
     species: fat-innkeeper-worm
-    note: 同一片泥滩的另一种挖掘目标，成对的大洞口，挖出来是粉色"肉肠"；按虫类每日 35 条。
+    note: 同一片泥滩的另一种挖掘目标，成对的大洞口，挖出来是粉色"肉肠"；加州按虫类每日 35 条。
 habitat: 海湾、潟湖、河口里的沙泥滩，从潮间带中低位到浅水潮下；不在受浪冲刷的开阔海岸沙滩（那里是沙蟹）。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 退潮时到泥滩找密集的小洞，把吸泥枪（slurp gun / yabby pump / shrimp gun）口对准洞口，一边往下压一边往上抽，拉起来把泥喷在旁边，挑出里面的鬼虾；连抽 2–3 下效果更好。也可以用铲子挖，但鬼虾跑得快、洞深，效率低。
-  gear: 鬼虾吸泥枪（法规允许的 slurp gun）、带孔的桶或饵盒、湿海藻或湿报纸（保活）、高筒潮靴、手套。
+  gear: 鬼虾吸泥枪（加州法规允许的 slurp gun）、带孔的桶或饵盒、湿海藻或湿报纸（保活）、高筒潮靴、手套。
   best_time: 全年都能挖，退潮到低潮附近最方便；大负潮能走到更低位、虾更多。
   tips: 鬼虾离水很快就死，用湿海藻包着放在阴凉处，别泡在不换水的桶里（会缺氧）；钓鱼时从尾部穿钩，或用细线绑在钩上防止甩掉。泥滩会陷脚，结伴去、涨潮前撤。
 eating:

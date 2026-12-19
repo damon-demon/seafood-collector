@@ -6,14 +6,15 @@ category: shrimp-lobster
 edibility: 5
 edibility_note: 美西最大、最好吃的虾之一，肉甜、弹嫩，虾头的虾膏也鲜；但死后头部的酶会让虾肉很快变软变糊，要么活着下锅，要么上船就去头冰镇。
 activities: [ boat ]
-summary: 美西个头最大的虾，住在几百英尺深的礁石和海底峡谷边，只能出船放深水虾笼抓；休闲全年开放、每人每天 35 只，一笼满载就是一顿顶级海鲜。
+summary: 美西个头最大的虾，住在几百英尺深的礁石和海底峡谷边，只能出船放深水虾笼抓；加州休闲全年开放、每人每天 35 只，一笼满载就是一顿顶级海鲜。
 identification: |
   身体橘红到红褐色，头胸甲和腹部带白色细条纹；最明显的特征是腹部第 1 节和第 5 节两侧各有一对醒目的白色圆斑（"spot" 的由来）。
   额角（头前的尖刺）长而上翘、上下缘都有锯齿；腿细长。体长常见 15–20 cm，最大可达约 30 cm（12 英寸）全长。先当雄性、长大后变成雌性，大个的多是母虾。
 lookalikes:
   - name: 条纹虾（Coonstripe Shrimp）
+    species: coonstripe-shrimp
     scientific: Pandalus danae
-    note: 同属、个头较小，体侧是不规则的褐色和蓝白色斜纹、没有成对白斑，多在较浅的水域；coonstripe 的限额是每日前 20 磅（带壳带头），和斑点虾的 35 只不同。
+    note: 同属、个头较小，体侧是不规则的褐色和蓝白色斜纹、没有成对白斑，多在较浅的水域；加州 coonstripe 的限额是每日前 20 磅（带壳带头），和斑点虾的 35 只不同。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/176228004/medium.jpeg
       credit: (c) Em Lim, some rights reserved (CC BY-NC), uploaded by Em Lim
@@ -21,7 +22,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/176228004
   - name: 脊背虾（Ridgeback Prawn）
     scientific: Sicyonia ingentis
-    note: 壳又厚又硬、背上有一道明显的脊，体色偏粉橙；多在南加。同属"其他虾类"，每日 35 只。
+    note: 壳又厚又硬、背上有一道明显的脊，体色偏粉橙；多在南加。加州同属"其他虾类"，每日 35 只。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/13815491/medium.jpeg
       credit: (c) Steven Kurniawidjaja, some rights reserved (CC BY-NC), uploaded by Steven Kurniawidjaja
@@ -32,9 +33,9 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 出船到深水硬底或峡谷边缘，放下带饵罐的虾笼（prawn trap），浸泡几小时到一整天后收笼；用鱼探和海图找陡坡、礁石边。
-  gear: 专用折叠或硬框虾笼（漏斗形入口，Point Conception 以北开口任何方向不得超过 5 英寸）、饵罐（鱼头、鱼骨、沙丁鱼、罐头猫粮等）；沉底绳长度约为水深的 1.3–1.5 倍，加铅块或配重让绳子沉底；浮标；起笼工具。
-  best_time: 休闲全年可捕；风浪小、能安全出到深水区的日子最好，夜里和清晨浸泡的笼子通常更满。
-  tips: 收笼时匀速拉起，避免虾笼在水中打翻；尽量缩短水面浮绳、别留松弛绳圈，减少鲸鱼和海龟缠绕。腹下抱满蓝绿色卵的母虾，法规不要求放生，但放回去对资源更好。
+  gear: 专用折叠或硬框虾笼（漏斗形入口；加州 Point Conception 以北开口任何方向不得超过 5 英寸）、饵罐（鱼头、鱼骨、沙丁鱼、罐头猫粮等）；沉底绳长度约为水深的 1.3–1.5 倍，加铅块或配重让绳子沉底；浮标；起笼工具。
+  best_time: 加州休闲全年可捕（华盛顿州等地每年只开放少数日子，见各州法规）；风浪小、能安全出到深水区的日子最好，夜里和清晨浸泡的笼子通常更满。
+  tips: 收笼时匀速拉起，避免虾笼在水中打翻；尽量缩短水面浮绳、别留松弛绳圈，减少鲸鱼和海龟缠绕。腹下抱满蓝绿色卵的母虾，加州法规不要求放生，但放回去对资源更好。
 eating:
   taste: 肉质甜、弹、嫩，生吃有黏甜感；虾头膏味浓。
   prep: 活虾直接下锅，或上船立即去头、冰镇（虾头另外保存煮汤）；生吃要非常新鲜并先冷冻，或买专门处理过的。

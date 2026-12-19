@@ -5,17 +5,17 @@ aliases: [ 朱红石斑, Vermilion, Red Snapper（俗称，并非真鲷）, Suns
 category: fish
 fish_group: groundfish
 edibility: 5
-edibility_note: 石斑里的上品：个头大、肉厚、白嫩紧实，整条清蒸卖相和味道都极好；限额少，物以稀为贵。
+edibility_note: 石斑里的上品：个头大、肉厚、白嫩紧实，整条清蒸卖相和味道都极好；加州限额少，物以稀为贵。
 activities: [ boat, dive ]
-summary: 深一点的礁石上才有的大红石斑，加州钓友眼中的"red snapper"，肉质一流；有单独子限额（北区 4 条、其他区 2 条）。
+summary: 深一点的礁石上才有的大红石斑，加州钓友眼中的"red snapper"，肉质一流；加州有单独子限额（北区 4 条、其他区 2 条）。
 identification: |
   全身橙红到深红色，体侧和背部有深色（灰黑）斑驳；鳍红色，常带黑色边缘。下巴（下颌）和上颌表面粗糙（有鳞）——这是关键特征。
   尾鳍不分叉（截形），臀鳍下缘圆。常见 40–60 cm，最大约 76 cm。
-  Sunset rockfish（S. crocotulus）2005 年起被认定为独立物种，外观与 vermilion 几乎无法区分，多在更深、更南的水域；法规上两者合并管理，合计计算子限额。
+  Sunset rockfish（S. crocotulus）2005 年起被认定为独立物种，外观与 vermilion 几乎无法区分，多在更深、更南的水域；加州法规上两者合并管理，合计计算子限额。
 lookalikes:
   - name: 金丝雀石斑（Canary Rockfish）
     species: canary-rockfish
-    note: 鲜橙色带灰色斑驳，侧线上有一条从头到尾的粗灰白带，下巴光滑，臀鳍斜，尾鳍微分叉，小鱼背鳍有黑斑；每人限 2 条，计入 RCG。
+    note: 鲜橙色带灰色斑驳，侧线上有一条从头到尾的粗灰白带，下巴光滑，臀鳍斜，尾鳍微分叉，小鱼背鳍有黑斑；加州每人限 2 条，计入 RCG。
   - name: 黄眼石斑（Yelloweye Rockfish）
     scientific: Sebastes ruberrimus
     note: 橙红色、眼睛亮黄，眼上方有锉刀状粗糙区，下巴光滑，鳍尖黑色，幼鱼体侧有两条白纹。加州禁止持有，钓到必须放生。
@@ -26,18 +26,18 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/616141651
   - name: 铜石斑（Copper Rockfish）
     species: copper-rockfish
-    note: 偏橙红的铜石斑容易被当成红石斑；铜石斑侧线后 2/3 有浅色带、腹部白、背鳍很大、下巴光滑。铜石斑每人只能 1 条。
+    note: 偏橙红的铜石斑容易被当成红石斑；铜石斑侧线后 2/3 有浅色带、腹部白、背鳍很大、下巴光滑。加州铜石斑每人只能 1 条。
 habitat: 岩礁、礁脊和深水礁区，大多在 50–150 m，幼鱼在较浅的海藻林；sunset rockfish 偏深。全加州海岸都有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 船钓在较深礁区贴底，用鱿鱼条、整条沙丁鱼/凤尾鱼或铁板、大软饵；深处的大红石斑也会在中层追饵。深水礁潜水用鱼枪偶尔能打到。
-  gear: 中重型海竿、30–50 磅线，4–16 oz 铅坠配双钩 dropper loop（每人最多两个钩），或 4–8 oz 铁板/铅头钩。
-  best_time: 船钓开季期间（北中加 4–12 月）；需要较平稳的海况出到深一点的礁区。
-  tips: 从深处上来的鱼普遍有气压伤（眼睛突出、胃翻出），超限额或禁捕种类要立刻用 descending device 送回原深度；钓到第 2 条（北区第 4 条）红石斑后就换钓层或换点，避免反复钓上来放生。
+  gear: 中重型海竿、30–50 磅线，4–16 oz 铅坠配双钩 dropper loop（加州规定每人最多两个钩），或 4–8 oz 铁板/铅头钩。
+  best_time: 船钓开放期内（加州北部和中部 4–12 月，各州不同）；需要较平稳的海况出到深一点的礁区。
+  tips: 从深处上来的鱼普遍有气压伤（眼睛突出、胃翻出），超限额或禁捕种类要立刻用 descending device 送回原深度；在加州钓到第 2 条（北区第 4 条）红石斑后就换钓层或换点，避免反复钓上来放生。
 eating:
   taste: 白肉厚实紧致、鲜甜，没有腥味，是加州石斑里最受推崇的食用鱼之一。
-  prep: 上船放血冰鲜；整条刮鳞清蒸最能体现肉质，大的切片（规定必须带整块鱼皮）。剪掉背鳍硬棘再处理。
+  prep: 上船放血冰鲜；整条刮鳞清蒸最能体现肉质，大的切片（加州规定必须带整块鱼皮）。剪掉背鳍硬棘再处理。
   recipes: [ 清蒸红石斑（葱姜豉油）, 红烧石斑, 石斑鱼片粥, 石斑鱼头汤 ]
 safety:
   level: caution

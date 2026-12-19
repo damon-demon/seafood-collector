@@ -6,19 +6,19 @@ category: crab
 edibility: 4
 edibility_note: 蟹钳又大又满、肉质鲜甜不输珍宝蟹；身体肉少、壳硬，主要吃钳子。
 activities: [ tidepool, shore, boat, dive ]
-summary: 加州沿岸最常见的大螃蟹，全年开放、限额 35 只，码头放网、礁石翻找、潜水都能抓，是珍宝蟹季外的好替代。
+summary: 美西沿岸常见的大螃蟹（在加州全年开放、限额 35 只），码头放网、礁石翻找、潜水都能抓，是珍宝蟹季外的好替代。
 identification: |
-  三种都属于 Cancer 类螃蟹（法规仍统称 Cancer 属），共同特征：背甲呈宽椭圆形、前缘有一排齿，两只大钳的钳尖是黑色的（珍宝蟹钳尖是白色）。
-  红石蟹（red rock crab，C. productus）：背甲砖红到暗红，壳厚重，海湾和北加多见。
+  三种都属于 Cancer 类螃蟹（加州法规仍统称 Cancer 属），共同特征：背甲呈宽椭圆形、前缘有一排齿，两只大钳的钳尖是黑色的（珍宝蟹钳尖是白色）。
+  红石蟹（red rock crab，C. productus）：背甲砖红到暗红，壳厚重，海湾和北加多见，也是俄勒冈、华盛顿最常见的石蟹。
   黄石蟹（yellow rock crab，M. anthonyi）：背甲黄褐色、密布细小颗粒，个头最大（背甲可达约 18 cm），中加南加沙底多见。
   棕石蟹（brown rock crab，R. antennarium）：背甲棕红、较光滑，腹面和腿根有红色斑点，礁石区常见。
 lookalikes:
   - name: 珍宝蟹（Dungeness Crab）
     species: dungeness-crab
-    note: 钳尖白色、背甲紫褐色、钳子较细；季节、尺寸（5¾ 英寸）、限额（10 只）都不同，而且旧金山湾内不能抓。与石蟹的限额分开算。
+    note: 钳尖白色、背甲紫褐色、钳子较细；在加州季节、尺寸（5¾ 英寸）、限额（10 只）都不同，而且旧金山湾内不能抓。与石蟹的限额分开算。
   - name: 海藻蟹 / 羊蟹（Kelp Crab、Sheep Crab 等非 Cancer 属螃蟹）
     scientific: Pugettia producta
-    note: 腿长、背甲呈盾形或梨形；不属于 Cancer 属，按"其他螃蟹"规定（每日 35 只、无尺寸限制）。
+    note: 腿长、背甲呈盾形或梨形；不属于 Cancer 属，加州按"其他螃蟹"规定（每日 35 只、无尺寸限制）。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/109877730/medium.jpg
       credit: (c) Kristi Monahan, some rights reserved (CC BY-NC), uploaded by Kristi Monahan
@@ -28,18 +28,18 @@ habitat: 从潮间带礁石缝、海湾码头桩脚到 100 多米深的礁石和
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
-  methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（蟹笼暂禁到 2027-01-02 上午 8:01，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：只能徒手。
-  gear: hoop net 和绳子（码头最多 2 个）、诱饵袋、石蟹量规（4 英寸）、厚手套、冰箱；船上放网需标有 GO ID 的浮标。
-  best_time: 全年开放，夜间和涨潮时进食更积极；冬季常与珍宝蟹同时抓（限额分开算）。
-  tips: 抓住蟹的后背或从后方压住，避开大钳——石蟹钳力很大，能夹伤手指。量好尺寸再放进桶，不够 4 英寸的立刻放回水里。
+  methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（加州蟹笼暂禁到 2027-01-02 上午 8:01，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：加州只能徒手。
+  gear: hoop net 和绳子（加州公共码头每人最多 2 个）、诱饵袋、石蟹量规（加州 4 英寸）、厚手套、冰箱；船上放网需标有身份信息的浮标（加州是 GO ID）。
+  best_time: 加州全年开放；夜间和涨潮时进食更积极；冬季常与珍宝蟹同时抓（限额分开算）。
+  tips: 抓住蟹的后背或从后方压住，避开大钳——石蟹钳力很大，能夹伤手指。量好尺寸再放进桶，不够尺寸（加州 4 英寸）的立刻放回水里。
 eating:
   taste: 钳肉紧实鲜甜，蟹黄浓郁；但建议不吃内脏（蟹黄、蟹膏）。
-  prep: 冰镇或冷冻 15–30 分钟让蟹昏迷，刷洗；按 CDPH 建议先掀壳去掉内脏和鳃、冲洗体腔再煮，煮蟹的水不要拿来做汤或酱汁。钳子用刀背敲裂再下锅。
+  prep: 冰镇或冷冻 15–30 分钟让蟹昏迷，刷洗；按卫生部门建议先掀壳去掉内脏和鳃、冲洗体腔再煮，煮蟹的水不要拿来做汤或酱汁。钳子用刀背敲裂再下锅。
   recipes: [ 清蒸石蟹蘸姜醋, 姜葱炒蟹, 避风塘炒蟹, 蟹肉蟹钳粥 ]
 safety:
   level: caution
   notes:
-    - 螃蟹内脏（蟹黄、蟹膏）可能富集软骨藻酸。CDPH 2025-12-12 起建议不要吃从加俄州界到 Sonoma/Mendocino 县界之间捕获的石蟹内脏；CDFW 健康警告页（2026-11-17 更新）还列出 Santa Rosa Island 及北海峡群岛海域的石蟹内脏警告。
+    - 螃蟹内脏（蟹黄、蟹膏）可能富集软骨藻酸。加州：CDPH 2025-12-12 起建议不要吃从加俄州界到 Sonoma/Mendocino 县界之间捕获的石蟹内脏；CDFW 健康警告页（2026-11-17 更新）还列出 Santa Rosa Island 及北海峡群岛海域的石蟹内脏警告。
     - 任何地方抓的螃蟹都建议去掉内脏再煮、倒掉煮蟹水；软骨藻酸加热不能破坏。
     - 钳力很大，处理时戴厚手套。
 regulations:

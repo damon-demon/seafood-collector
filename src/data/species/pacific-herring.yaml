@@ -7,7 +7,7 @@ fish_group: baitfish
 edibility: 3
 edibility_note: 油脂多、味道浓，细刺多，适合炸到骨酥或腌制；也是钓条纹鲈、比目鱼的上等饵。
 activities: [ shore, boat ]
-summary: 每年冬天成群涌进旧金山湾产卵的小型群游鱼，鱼群一来码头上用串钩、抛网都能大量捞；限额按体积算，每人每天 10 加仑。
+summary: 每年冬春成群涌进内湾产卵的小型群游鱼（加州最有名的是旧金山湾），鱼群一来码头上用串钩、抛网都能大量捞；加州限额按体积算，每人每天 10 加仑。
 identification: |
   身体细长侧扁，背部蓝绿到墨绿色，体侧和腹部银白，鳞片很容易掉。
   体侧没有黑点、没有明显侧线；只有一个背鳍，位于身体正中；腹部中线有一排不太尖的小棱鳞，摸起来略粗糙。下颌略突出。
@@ -15,7 +15,7 @@ identification: |
 lookalikes:
   - name: 太平洋沙丁鱼（Pacific Sardine）
     scientific: Sardinops sagax
-    note: 体侧有一到几排明显的黑色小圆点，鳃盖上有放射状细纹；鲱鱼没有黑点。沙丁鱼不限量。
+    note: 体侧有一到几排明显的黑色小圆点，鳃盖上有放射状细纹；鲱鱼没有黑点。加州沙丁鱼不限量。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/1339276/medium.jpg
       credit: (c) harum.koh, some rights reserved (CC BY-SA), uploaded by harum.koh
@@ -23,7 +23,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/1339276
   - name: 北方鳀（Northern Anchovy）
     scientific: Engraulis mordax
-    note: 个头更小，吻尖突出、嘴裂极大一直延伸到眼睛后方；鳀鱼不限量。
+    note: 个头更小，吻尖突出、嘴裂极大一直延伸到眼睛后方；加州鳀鱼不限量。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/19101/medium.jpg
       credit: (c) Beth Hoffman, some rights reserved (CC BY-NC-SA)
@@ -31,15 +31,15 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/19101
   - name: 加州银汉鱼（Jacksmelt）
     species: jacksmelt
-    note: 体侧有一条明亮的银色纵带，有两个分开的背鳍；鲱鱼只有一个背鳍、没有纵带。银汉鱼不限量。
-habitat: 平时在外海成群活动；冬季游进旧金山湾、Tomales 湾、Humboldt 湾等内湾的浅水区产卵，卵黏在 eelgrass、海藻、礁石和码头桩上。
+    note: 体侧有一条明亮的银色纵带，有两个分开的背鳍；鲱鱼只有一个背鳍、没有纵带。加州银汉鱼不限量。
+habitat: 平时在外海成群活动；冬春游进内湾浅水区产卵（加州如旧金山湾、Tomales 湾、Humboldt 湾，美西北如 Yaquina 湾、Puget Sound），卵黏在 eelgrass、海藻、礁石和码头桩上。
 distribution:
   ca: [ norcal, bayarea ]
 how_to:
   methods: 鱼群进湾时，从码头和岸边用 sabiki 串钩上下抽动，或用抛网（Hawaiian type throw net）、手抄网（dip net）直接捞；船上可以找海鸟、海狮聚集处或用鱼探找鱼群。
-  gear: 7–9 英尺轻型竿、6–10 磅线，sabiki 串钩（旧金山湾内要剪到只剩 3 个钩）配 ½–1 盎司铅坠；6–8 英尺抛网或长柄手抄网；带刻度的桶（量 10 加仑）和冰。
+  gear: 7–9 英尺轻型竿、6–10 磅线，sabiki 串钩（旧金山湾内要剪到只剩 3 个钩）配 ½–1 盎司铅坠；6–8 英尺抛网或长柄手抄网；带刻度的桶（加州按 10 加仑算）和冰。
   best_time: 旧金山湾大约 12 月–次年 3 月，1–2 月最旺；产卵多在夜里到清晨，大潮前后、下雨后水变淡时常有大群进湾。
-  tips: 看到海鸥、鹈鹕、海狮一下子扎堆，近岸海水发白（雄鱼排精），就是鲱鱼在产卵；常见于 Sausalito、Tiburon、Richmond 和旧金山、Oakland 沿岸码头。湾内夜间只能从岸上和码头捞，船上不行。
+  tips: 看到海鸥、鹈鹕、海狮一下子扎堆，近岸海水发白（雄鱼排精），就是鲱鱼在产卵；常见于 Sausalito、Tiburon、Richmond 和旧金山、Oakland 沿岸码头。旧金山湾内夜间只能从岸上和码头捞，船上不行。
 eating:
   taste: 油脂丰富、味道浓郁，新鲜时不腥；细刺很多。
   prep: 去鳞、去头和内脏，冷水洗净；小鱼整条炸到骨头酥脆，大鱼可盐腌或醋渍。生吃需先冷冻（可能有异尖线虫）。鱼子可单独腌制。
@@ -48,7 +48,7 @@ safety:
   level: low
   notes:
     - 可能有异尖线虫等寄生虫，不要生吃未经冷冻的鱼。
-    - OEHHA 鱼类食用建议数据集中没有找到太平洋鲱的单独建议。
+    - 加州 OEHHA 鱼类食用建议数据集中没有找到太平洋鲱的单独建议。
     - 冬季夜里在码头和湿滑礁石上捞鱼，注意落水和低温。
 regulations:
   ca:

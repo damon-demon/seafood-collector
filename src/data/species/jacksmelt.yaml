@@ -7,14 +7,14 @@ fish_group: baitfish
 edibility: 3
 edibility_note: 肉软味淡、细刺多，但新鲜炸酥连刺吃很香，是码头钓最容易"装满桶"的鱼。
 activities: [ shore ]
-summary: 全加州码头和海湾最常见的小型群游鱼，一根轻竿、小钩小饵就能连竿，带小孩钓鱼的首选，而且不限量。
+summary: 全加州码头和海湾最常见的小型群游鱼，一根轻竿、小钩小饵就能连竿，带小孩钓鱼的首选，而且加州不限量。
 identification: |
   身体细长呈圆筒形，背部蓝绿色，腹部银白，体侧有一条明显的银色纵带。
   有两个分得很开的背鳍（前小后大），没有脂鳍。常见 20–35 cm，大的可达 40 多 cm，是银汉鱼里最大的一种。
 lookalikes:
   - name: Topsmelt（小银汉鱼）
     scientific: Atherinops affinis
-    note: 外形很像但个头小，多在 25 cm 以下；法规上同样不限量。
+    note: 外形很像但个头小，多在 25 cm 以下；加州法规上同样不限量。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/265679018/medium.jpg
       credit: (c) Thomas Menut, some rights reserved (CC BY-NC), uploaded by Thomas Menut
@@ -22,7 +22,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/265679018
   - name: 真胡瓜鱼（Night Smelt、Surf Smelt 等 true smelt）
     scientific: Spirinchus starksi
-    note: 背上只有一个背鳍、尾柄前有一个小脂鳍；true smelt 有每日 25 磅的合计限额，规定不同。
+    note: 背上只有一个背鳍、尾柄前有一个小脂鳍；加州 true smelt 有每日 25 磅的合计限额，规定不同。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/236460321/medium.jpg
       credit: (c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow

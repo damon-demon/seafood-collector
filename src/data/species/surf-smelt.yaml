@@ -1,0 +1,43 @@
+name_zh: 冲浪胡瓜鱼
+name_en: Surf Smelt
+scientific: Hypomesus pretiosus
+aliases: [ 胡瓜鱼, 公鱼, 小银鱼, surf smelt, silver smelt, smelt ]
+category: fish
+fish_group: baitfish
+edibility: 3
+edibility_note: 小鱼整条炸酥连骨吃，香脆带甜，有点像超市的"多春鱼"；也是钓鲑鱼、石斑的好饵。
+activities: [ shore ]
+summary: 成群涌到砂砾海滩浪花里产卵的小银鱼，鱼群一来，站在浪里用抄网一兜就是一网；Puget Sound 码头上也能用小串钩钓，是美西北很有特色的"捞鱼"玩法。
+identification: |
+  身体细长、银亮，常见 6–8 英寸（约 15–20 cm），最大约 10 英寸（约 25 cm）。背部橄榄绿到蓝绿色，体侧有一条亮银色纵带，腹部银白；嘴小。
+  背上只有一个背鳍，尾柄前面还有一个没有鳍条的小脂鳍（adipose fin）——这是胡瓜鱼（true smelt）的特征，银汉鱼（jacksmelt、topsmelt）没有脂鳍、有两个背鳍。
+  和 night smelt、longfin smelt 等其他胡瓜鱼外观很像，分辨要看嘴的大小、鳍的位置等细节；限额规定常把几种"小饵鱼"合并计算，见各州法规。
+lookalikes:
+  - name: 太平洋鲱（Pacific Herring）
+    species: pacific-herring
+    note: 只有一个背鳍、没有脂鳍，鳞片大而易掉，腹部中线有一排小棱鳞；个头和胡瓜鱼差不多，常在同一片海湾出现。
+  - name: 大银汉鱼（Jacksmelt）
+    species: jacksmelt
+    note: 有两个分得很开的背鳍、没有脂鳍，体侧银带更宽更亮；个头更大（可到 40 cm 以上）。
+  - name: 哥伦比亚河胡瓜鱼（Eulachon / Columbia River Smelt）
+    scientific: Thaleichthys pacificus
+    note: 冬末春初成群上溯哥伦比亚河等大河产卵（不在海滩产卵），鳃盖上有一圈圈同心细纹、嘴较大；南部种群是联邦 ESA 受威胁物种，大多数年份禁捕，只在州渔业部门宣布的少数日子开放。
+habitat: 近岸浅水的群游鱼，平时在海湾、海峡和沙滩外的中上层活动，吃小型浮游甲壳类；从阿拉斯加 Prince William Sound 到南加都有，旧金山以南渐少。在潮间带上部的砂砾海滩（细沙混小石子）产卵，卵黏在砂砾上，靠浪和潮水保持湿润；外海沙滩多在夏季产卵，Puget Sound 一带不同海滩一年四季都可能有产卵群。
+distribution: {}
+how_to:
+  methods: |
+    海滩捞网：鱼群靠岸产卵时，站在浪退处等浪把鱼带上来，用 A 字形的 jump net（跳网）或长柄抄网（dip net）往浪里一兜，提起来倒进桶里。
+    码头和岸边：用小号串钩（smelt jig / sabiki）挂一点小虾肉或不挂饵，在鱼群经过时上下抖动。
+  gear: Jump net 或长柄抄网（网目、网口大小要符合当地法规）、带盖的桶或网兜、冰、涉水裤或防水靴；码头钓用 7–9 英尺轻竿、4–8 磅线、小号串钩和小铅坠。
+  best_time: 外海沙滩一般夏季（约 5–9 月）大潮涨潮前后，鱼群在浪里翻滚、海鸟扎堆时就是来了；Puget Sound 不同海滩季节不同，留意当地渔获报告。
+  tips: 看到浪里一闪一闪的银光和成群扎下来的海鸥，就赶快下网。很多州把胡瓜鱼、鲱鱼、鳀鱼等"饵鱼"合并计算限额（常按重量或体积），而且可用网具、季节有严格规定，出发前查当地州法规；Eulachon 和它很像但几乎全年禁捕，分不清就放回。产卵滩高潮线一带的砂砾上有看不见的鱼卵，别在上面乱挖乱翻。
+eating:
+  taste: 肉细嫩、微甜，油脂适中，炸透后骨头酥脆，可以整条吃。
+  prep: 冷水冲洗，小鱼不用去鳞，可以整条下锅或剪掉头、挤掉内脏；沥干、裹薄粉油炸。吃不完的可以冷冻或腌制。生吃前必须先冷冻（可能有寄生虫）。
+  recipes: [ 椒盐炸胡瓜鱼, 日式南蛮渍, 干煎小银鱼, 酥炸小鱼配柠檬 ]
+safety:
+  level: low
+  notes:
+    - 野生小鱼可能有寄生虫，不要生吃未经冷冻的鱼，熟食要炸透煮透。
+    - 站在浪里捞鱼时注意突然涌上的大浪和离岸流，水很冷，别走太深，小孩不要单独下水。
+regulations: {}

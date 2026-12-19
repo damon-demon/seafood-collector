@@ -4,7 +4,7 @@ scientific: Pollicipes polymerus
 aliases: [ 佛手, 龟足, 狗爪螺, percebes, goose barnacle ]
 category: other
 edibility: 5
-edibility_note: 西班牙、葡萄牙的顶级海鲜 percebes，柄部肉质鲜甜像龙虾；但加州潮间带全面禁采，这里只作识别了解。
+edibility_note: 西班牙、葡萄牙的顶级海鲜 percebes，柄部肉质鲜甜像龙虾；但加州潮间带全面禁采（其他州能否采见当地法规），这里只作识别了解。
 activities: [ tidepool ]
 summary: 长在浪最大的礁石上的"佛手"，欧洲名贵海鲜——但在加州潮间带一律不能采，看到了别动手。
 identification: |
@@ -13,10 +13,10 @@ identification: |
 lookalikes:
   - name: 加州贻贝（California Mussel）
     species: california-mussel
-    note: 和藤壶长在同一片礁石上；贻贝可以按规定采，藤壶不行，采贻贝时别顺手掰藤壶。
+    note: 和藤壶长在同一片礁石上；在加州贻贝可以按规定采，藤壶不行，采贻贝时别顺手掰藤壶。
   - name: 远洋鹅颈藤壶（Pelagic Gooseneck Barnacle，Lepas 属）
     scientific: Lepas anatifera
-    note: 柄短、半透明，挂在漂流木、浮标上随浪冲上岸；同样属于藤壶，潮间带同样不能拿。
+    note: 柄短、半透明，挂在漂流木、浮标上随浪冲上岸；同样属于藤壶，加州潮间带同样不能拿。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/2756169/medium.JPG
       credit: (c) tangatawhenua, some rights reserved (CC BY-NC), uploaded by tangatawhenua

@@ -6,7 +6,7 @@ category: clam
 edibility: 4
 edibility_note: 中小个的肉甜嫩、适合蒸煮；大个的偏韧，剁碎做汤更好。以容易蓄积贝毒著称，务必先查警告。
 activities: [ tidepool ]
-summary: 海湾泥沙里的厚壳大蛤，常和马蛤同一片滩，挖得比马蛤浅、个个肉满，北加挖蛤的常见收获。
+summary: 海湾泥沙里的厚壳大蛤，常和马蛤同一片滩，挖得比马蛤浅、个个肉满，北加到美西北挖蛤的常见收获。
 identification: |
   壳厚重，近椭圆形，长可达约 13 cm（5 英寸），颜色灰白到暗灰（泥里久了发黑），表面有一圈圈明显的同心环纹（生长纹），没有放射肋。
   虹管较短、末端常带深色，不像马蛤那样露出粗长脖子。一般埋在泥沙下 45 cm（18 英寸）以内。
@@ -14,18 +14,18 @@ identification: |
 lookalikes:
   - name: 马蛤（Gaper Clam）
     species: gaper-clam
-    note: 个头更大、壳一端合不拢、虹管粗长、埋得更深；与奶油蛤共用 §29.25 的限额规则。
+    note: 个头更大、壳一端合不拢、虹管粗长、埋得更深；加州与奶油蛤共用 §29.25 的限额规则。
   - name: 小颈蛤（Pacific Littleneck）
     species: pacific-littleneck-clam
-    note: 个头小（约 7 cm 内），壳面有放射肋和同心纹交织成的格子纹；按 littleneck 类法规（合计 50 个、1.5 英寸）。
-habitat: 有遮蔽的海湾和河口里的泥沙或砂砾滩，潮间带低位到潮下浅水；Humboldt Bay、Tomales Bay、Bodega Harbor、Elkhorn Slough、Morro Bay 等海湾常见。
+    note: 个头小（约 7 cm 内），壳面有放射肋和同心纹交织成的格子纹；加州按 littleneck 类法规（合计 50 个、1.5 英寸）。
+habitat: 有遮蔽的海湾和河口里的泥沙或砂砾滩，潮间带低位到潮下浅水；Humboldt Bay、Tomales Bay、Bodega Harbor、Elkhorn Slough、Morro Bay 等海湾常见；美西北的海湾（如 Puget Sound）里北方的 butter clam 更多。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
-  methods: 负潮时在海湾泥滩找小拇指粗的虹管孔（踩一下会喷水），用铲或耙在孔旁往下挖 20–45 cm。挖到的都要留下计入限额，不论大小、是否挖破。
+  methods: 负潮时在海湾泥滩找小拇指粗的虹管孔（踩一下会喷水），用铲或耙在孔旁往下挖 20–45 cm。加州规定挖到的都要留下计入限额，不论大小、是否挖破（各州规定不同）。
   gear: 铲或短柄挖蛤叉、耙、水桶（每人一个）、长筒胶靴、手套。
-  best_time: 秋冬到春季的大潮负潮；只能在日出前半小时至日落后半小时之间挖。
-  tips: 常和马蛤、小颈蛤混在同一片滩，三种限额规则不同，分开装、分开数。挖完把坑填回。
+  best_time: 秋冬到春季的大潮负潮；加州只能在日出前半小时至日落后半小时之间挖。
+  tips: 常和马蛤、小颈蛤混在同一片滩，在加州三种限额规则不同，分开装、分开数。挖完把坑填回。
 eating:
   taste: 肉色奶黄、味甜，"butter"之名就来自它的颜色和口感；大个的闭壳肌和足部较韧。
   prep: 海水吐沙数小时（泥里的蛤沙多，可换两次水）；开壳后去掉深色虹管尖、胃和内脏，冲净。
@@ -34,7 +34,7 @@ safety:
   level: caution
   notes:
     - 奶油蛤属（Saxidomus）以蓄积麻痹性贝毒（PSP）著称——saxitoxin（石房蛤毒素）这个名字就来自 Saxidomus。一般认为它排毒比其他蛤慢、毒素多集中在虹管和内脏；去掉虹管尖和内脏能降低一点风险，但不能保证安全。
-    - 年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，采前先查 CDPH 贝类警告或打 (800) 553-4133。截至 2026-12-11，北海峡群岛的蛤类食用警告仍有效。
+    - 采前查当地州的贝类安全地图或热线（加州 CDPH、俄勒冈 ODA、华盛顿 DOH）。加州：年度贻贝隔离期不包括蛤，但 CDPH 会针对某个县发布蛤类警告，可打 (800) 553-4133；截至 2026-12-11，北海峡群岛的蛤类食用警告仍有效。
     - 吃后嘴唇、舌头、指尖发麻，立即就医或打 911。
 regulations:
   ca:

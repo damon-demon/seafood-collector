@@ -6,14 +6,14 @@ category: urchin-cucumber
 edibility: 5
 edibility_note: 海胆黄（性腺）就是日料里的 uni，加州红海胆是世界有名的 uni 产地之一；饱满程度看季节和当地海藻多少，空的也常见。
 activities: [ dive, tidepool ]
-summary: 加州海藻林里个头最大的海胆，金黄的海胆黄现开现吃，全年开放、无尺寸限制，北加也允许用水肺采。
+summary: 美西海藻林里个头最大的海胆，金黄的海胆黄现开现吃；加州全年开放、无尺寸限制，北加也允许用水肺采。
 identification: |
   壳（test）直径可达约 7 英寸（约 18 cm），是加州最大的海胆；棘又粗又长，可达约 3 英寸（约 7–8 cm）。
   颜色从鲜红、橙红到深酒红甚至紫黑色都有，深色个体容易被当成紫海胆。紫海胆个头小得多（壳径一般不超过 4 英寸 / 约 10 cm），棘短而密、颜色是鲜艳的紫色。
 lookalikes:
   - name: 紫海胆（Purple Sea Urchin）
     species: purple-sea-urchin
-    note: 个头小、棘短、通体鲜紫。两种海胆分别各算限额；紫海胆在 Humboldt、Mendocino、Sonoma 三县潜水采集时每日 40 加仑且无持有上限，红海胆不适用这个特例。
+    note: 个头小、棘短、通体鲜紫。加州两种海胆分别各算限额；紫海胆在 Humboldt、Mendocino、Sonoma 三县潜水采集时每日 40 加仑且无持有上限，红海胆不适用这个特例。
 habitat: 低潮线以下的礁石区和海藻林，从极低潮时的潮池最低处到约 300 英尺（约 90 m）都有，常见于 10–80 英尺（约 3–25 m）的礁石缝和岩石平台上，靠吃漂流的海藻为生。
 distribution:
   ca: [ norcal, bayarea, central, socal ]

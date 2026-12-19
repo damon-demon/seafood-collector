@@ -7,18 +7,18 @@ fish_group: pelagic
 edibility: 3
 edibility_note: 油脂丰富、味道浓，盐烤红烧都香；但必须钓上就冰镇，放久了腥味重、还可能组胺中毒。
 activities: [ shore, boat ]
-summary: 中加、南加码头和船钓最常见的群游鱼，咬口凶、拉力足，用串钩一次能上好几条；不限量，也是钓大鱼的好活饵。
+summary: 中加、南加码头和船钓最常见的群游鱼，咬口凶、拉力足，用串钩一次能上好几条；加州不限量，也是钓大鱼的好活饵。
 identification: |
   纺锤形，背部蓝绿色，上半身有约 30 条深色波浪状斜纹，腹部银白（有时带灰色小斑点）。
   两个背鳍相隔很远，背鳍和臀鳍后方各有一排小鳍（finlets）。常见 25–40 cm，最大约 60 cm。
 lookalikes:
   - name: 竹筴鱼（Jack Mackerel）
     species: jack-mackerel
-    note: 侧线上有一整排硬棱鳞（scutes），背部没有波浪纹；同样不限量。
+    note: 侧线上有一整排硬棱鳞（scutes），背部没有波浪纹；加州同样不限量。
   - name: 狐鲣（Pacific Bonito）
     species: pacific-bonito
-    note: 背部是深色斜直条纹而不是波浪纹，个头更大；每日限 10 条，最小 24 英寸叉长或 5 磅（其中可留 5 条不足尺寸的），别弄混。
-habitat: 近岸表中层群游鱼，喜欢较暖的水；常出现在码头、港口、防波堤、海藻林边缘，暖水年份会北上到湾区。
+    note: 背部是深色斜直条纹而不是波浪纹，个头更大；加州每日限 10 条，最小 24 英寸叉长或 5 磅（其中可留 5 条不足尺寸的），别弄混。
+habitat: 近岸表中层群游鱼，喜欢较暖的水；常出现在码头、港口、防波堤、海藻林边缘，暖水年份会北上到湾区，甚至俄勒冈、华盛顿外海。
 distribution:
   ca: [ bayarea, central, socal ]
 how_to:

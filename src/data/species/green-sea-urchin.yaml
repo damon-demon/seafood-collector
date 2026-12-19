@@ -1,0 +1,37 @@
+name_zh: 绿海胆
+name_en: Green Sea Urchin
+scientific: Strongylocentrotus droebachiensis
+aliases: [ 绿胆, 北方海胆, green urchin, Uni, 海胆 ]
+category: urchin-cucumber
+edibility: 4
+edibility_note: 海胆黄（性腺）橙黄、味甜浓，北大西洋的绿海胆是日本 uni 市场的重要来源之一；个头比红海胆小，一个出黄不多。
+activities: [ dive, tidepool ]
+summary: 北方冷水里的绿色小海胆，美西主要在华盛顿州的海峡、群岛和 Puget Sound 一带，潜水或极低潮时在礁石上能找到，海胆黄鲜甜。
+identification: |
+  壳（test，不含刺）略扁的圆球形，一般直径约 2 英寸（5 cm），最大约 3½ 英寸（约 9 cm）。棘短、细而密，绿色到黄绿色，有时带一点褐色或紫色调。
+  比紫海胆的棘更细更短、排得更密，整体颜色是绿而不是鲜紫；比红海胆小得多。
+lookalikes:
+  - name: 紫海胆（Purple Sea Urchin）
+    species: purple-sea-urchin
+    note: 棘更粗硬、通体鲜紫色（小个体的棘有时带绿色调，容易混），多在外海浪大的礁石区。
+  - name: 红海胆（Red Sea Urchin）
+    species: red-sea-urchin
+    note: 个头大得多（壳可达 15 cm 以上），棘又粗又长，颜色从红到暗紫红；常和绿海胆在同一片礁石。
+habitat: 礁石底、碎石底和海藻（kelp）床，从潮间带低位一直到很深的水里都有，常聚在水流强的海峡和岬角附近；能耐较低的盐度，所以在海湾深处也能生活。北大西洋和北太平洋的冷水里都有，美西主要分布在阿拉斯加到华盛顿州（Puget Sound、San Juan 群岛、Juan de Fuca 海峡），更南很少。
+distribution: {}
+how_to:
+  methods: 潜水（自由潜或水肺）在礁石和海藻床里用手或海胆耙捡起、放进网袋；极低负潮时在潮间带最低处的石头底下偶尔能捡到。
+  gear: 厚手套（防刺）、网袋、潜水刀或海胆耙；潜水需厚湿衣或干衣、配重、潜水旗。处理用厨房剪刀、小勺、冰盐水。
+  best_time: 选浪小、能见度好的日子下水；海胆黄一般在冬季到早春（产卵前）最饱满。各州的开放海域和季节见法规。
+  tips: 挑海藻多的地方、个大、棘挺立的；先开一个看看黄满不满再决定拿多少。带回后尽快处理，放久了海胆黄会化、变苦。
+eating:
+  taste: 海胆黄橙黄色，口感绵密，鲜甜带海水味；新鲜的不苦不腥。
+  prep: 用剪刀从底面中央的口部剪开一圈，倒掉内脏和海水，用小勺把 5 瓣海胆黄完整挖出，在冰盐水里轻轻洗掉黑色杂质，沥干后尽快吃。
+  recipes: [ 海胆刺身（uni）, 海胆丼, 海胆蒸蛋, 海胆奶油意面, 海胆炒饭 ]
+safety:
+  level: caution
+  notes:
+    - 棘能扎穿薄手套，断在皮肤里容易发炎；一定戴厚手套、穿潜水靴，扎伤后清理干净，红肿不退就医。
+    - 生吃要非常新鲜并全程冷藏，肠胃弱或免疫力低的人谨慎。
+    - 美西北水冷、流急，潜水注意潮流和低温，不要单独下水。
+regulations: {}

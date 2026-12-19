@@ -7,17 +7,17 @@ fish_group: flatfish
 edibility: 5
 edibility_note: 肉白、紧实、片厚、几乎无刺，味道清甜，是北太平洋最受欢迎的食用鱼之一；一条就能出很多肉。
 activities: [ boat ]
-summary: 体型巨大的右眼比目鱼，加州主要在北加 Point Arena 以北的沙泥底船钓；配额管理、每人每日 1 条、有开放季，是北加船钓的"头奖"。
+summary: 体型巨大的右眼比目鱼，北太平洋从阿拉斯加到北加都有（加州主要在 Point Arena 以北的沙泥底）；配额管理、每人每日 1 条、有开放季，是船钓的"头奖"。
 identification: |
   右眼型（两只眼睛都在身体右侧），体型菱形偏长、较厚。有眼侧深褐、橄榄褐到灰黑，带浅色斑驳；无眼侧白色。
   嘴中等大（上颌约到下眼中部下方），侧线在胸鳍上方有一段高拱；尾鳍后缘内凹呈新月形。最大可达约 9 英尺（2.7 m）、500 磅，加州钓到的多为十几到几十磅。
 lookalikes:
   - name: 加州比目鱼（California Halibut）
     species: california-halibut
-    note: 左眼型和右眼型都有，嘴更大（上颌延伸到眼睛后面）、牙尖大，尾鳍后缘较平或微凹；多在中加以南浅湾沙底。全年开放、22 英寸最小尺寸、每日 2–5 条，规定完全不同。
+    note: 左眼型和右眼型都有，嘴更大（上颌延伸到眼睛后面）、牙尖大，尾鳍后缘较平或微凹；多在中加以南浅湾沙底。加州全年开放、22 英寸最小尺寸、每日 2–5 条，规定完全不同。
   - name: 箭齿鲽（Arrowtooth Flounder）
     scientific: Atheresthes stomias
-    note: 北加深水常一起上来，嘴很大、有箭头形尖牙，侧线几乎是直的（没有高拱），身体薄、肉软；属 groundfish，同种每日 10 条（计入 20 条总限额），不占大比目鱼的 1 条。
+    note: 北加深水常一起上来，嘴很大、有箭头形尖牙，侧线几乎是直的（没有高拱），身体薄、肉软；加州属 groundfish，同种每日 10 条（计入 20 条总限额），不占大比目鱼的 1 条。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/415106509/medium.jpeg
       credit: (c) Matt Muir, some rights reserved (CC BY), uploaded by Matt Muir
@@ -27,10 +27,10 @@ habitat: 大陆架上的沙、泥和砾石底，常在礁石边缘附近；北�
 distribution:
   ca: [ norcal ]
 how_to:
-  methods: 船钓为主：在沙泥底漂流或下锚，用重铅头钩配大号软饵（swimbait）、铁板，或底钓钩组挂整条鲱鱼、鱿鱼；也可用鱼枪潜水捕捉。北加 Eureka、Trinidad、Crescent City、Shelter Cove、Fort Bragg 一带是主要渔场。
-  gear: 重型船竿、50–80 磅 PE 线配粗前导，12–32 oz 铅头钩或铅坠（Point Arguello 以北单个铅坠不超过 4 磅），大号 circle hook；准备 harpoon（鱼叉）或大号 gaff、大冷藏箱。
-  best_time: 2026 季 Point Arena 以北 4/1–11/15、以南 4/1–12/31；北加 5–9 月天气稳定、能出海的日子最好。
-  tips: 大鱼到船边先用 harpoon 或 gaff 固定，必要时在水里先放血、等它没力气再拉上船——活的大比目鱼在甲板上乱甩会伤人。每人每日只能 1 条，持有量也只有 1 条，钓到就收手转钓别的。
+  methods: 船钓为主：在沙泥底漂流或下锚，用重铅头钩配大号软饵（swimbait）、铁板，或底钓钩组挂整条鲱鱼、鱿鱼；也可用鱼枪潜水捕捉。加州以北加 Eureka、Trinidad、Crescent City、Shelter Cove、Fort Bragg 一带为主要渔场。
+  gear: 重型船竿、50–80 磅 PE 线配粗前导，12–32 oz 铅头钩或铅坠（加州 Point Arguello 以北单个铅坠不超过 4 磅），大号 circle hook；准备 harpoon（鱼叉）或大号 gaff、大冷藏箱。
+  best_time: 加州 2026 季 Point Arena 以北 4/1–11/15、以南 4/1–12/31；北加 5–9 月天气稳定、能出海的日子最好。
+  tips: 大鱼到船边先用 harpoon 或 gaff 固定，必要时在水里先放血、等它没力气再拉上船——活的大比目鱼在甲板上乱甩会伤人。每人每日只能 1 条（加州持有量也只有 1 条），钓到就收手转钓别的。
 eating:
   taste: 白肉、紧实、片厚、清甜，几乎无刺，加热后也不容易散。
   prep: 放血冰鲜；去头去内脏，沿中线切成四大片鱼排再分块；鱼皮厚，煎前去皮或带皮煎都行。

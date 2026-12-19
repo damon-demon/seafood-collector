@@ -6,14 +6,14 @@ fish_group: groundfish
 edibility: 4
 edibility_note: 肉白、紧实、鲜甜，是活鱼市场上很受欢迎的石斑，整条清蒸一流。
 activities: [ shore, boat, dive ]
-summary: 住在极浅礁石缝和潮池里的墨绿色近岸石斑（nearshore rockfish），体粗头大，是礁石岸钓和 poke pole 探洞的头号目标，岸钓全年可抓。
+summary: 住在极浅礁石缝和潮池里的墨绿色近岸石斑（nearshore rockfish），体粗头大，是礁石岸钓和 poke pole 探洞的头号目标，加州岸钓全年可抓。
 identification: |
   体型粗壮厚实，头大而宽、头顶较扁平。体色深绿、橄榄绿、灰到黑色，满身像青苔一样的斑驳，鳍色也偏暗绿。
   第一鳃弓上的鳃耙短而粗（掀开鳃盖可见），这是和 kelp rockfish（鳃耙长）区分的关键。最大约 56 cm，常见 25–40 cm。
 lookalikes:
   - name: 海藻石斑（Kelp Rockfish）
     species: kelp-rockfish
-    note: 也是绿褐斑驳，但额头倾斜、体型较侧扁，第一鳃弓鳃耙又长又细；多悬停在海藻林里，而草石斑贴在浅礁缝里。两者都算普通 RCG。
+    note: 也是绿褐斑驳，但额头倾斜、体型较侧扁，第一鳃弓鳃耙又长又细；多悬停在海藻林里，而草石斑贴在浅礁缝里。加州两者都算普通 RCG。
   - name: 棕石斑（Brown Rockfish）
     species: brown-rockfish
     note: 底色浅褐、鳃盖边缘有一块深色斑，喉部偏粉红，鳃耙中等长；草石斑偏墨绿、头更宽扁、鳃耙短。
@@ -23,11 +23,11 @@ distribution:
 how_to:
   methods: 岸钓为主：礁石岸边把饵直接放进礁缝和浪区巨石之间，或低潮时用 poke pole 探洞；防波堤石缝里也很多；也可从小船、皮划艇在浅礁钓，潜水用鱼枪。
   gear: 短硬竿或 poke pole、20–30 磅线，1/0–3/0 短柄钩直接配小铅；饵用鱿鱼条、虾、sand crab、贻贝肉或小活鱼。
-  best_time: 岸钓不受季节限制，全年可钓；冬季负潮、浪小的日子低潮时最好下礁石；傍晚和夜里更活跃。
+  best_time: 加州岸钓不受季节限制、全年可钓；冬季负潮、浪小的日子低潮时最好下礁石；傍晚和夜里更活跃。
   tips: 一咬钩就要硬拉出洞，慢一秒就钻进石缝挂死。下礁石钓要盯着浪，别背对大海，涨潮前撤离。
 eating:
   taste: 白肉、紧实、鲜甜，鲜度好时有淡淡的甜味，是石斑里口感最好的之一。
-  prep: 整条刮鳞去内脏清蒸最合适；切片的话规定必须带整块鱼皮。剪掉背鳍硬棘再处理。
+  prep: 整条刮鳞去内脏清蒸最合适；切片的话加州规定必须带整块鱼皮。剪掉背鳍硬棘再处理。
   recipes: [ 清蒸石斑（葱姜豉油）, 豆豉蒸鱼, 红烧石斑, 石斑鱼汤 ]
 safety:
   level: caution

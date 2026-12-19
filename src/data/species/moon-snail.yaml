@@ -4,9 +4,9 @@ scientific: Neverita lewisii
 aliases: [ 大玉螺, 香螺, 月螺, moon snail, Euspira lewisii, Polinices lewisii ]
 category: snail
 edibility: 3
-edibility_note: 巨大的腹足切片后脆韧鲜甜，做法和海螺片一样；但每天只能拿 5 个，而且 Golden Gate Bridge 以北不能采。
+edibility_note: 巨大的腹足切片后脆韧鲜甜，做法和海螺片一样；但加州每天只能拿 5 个，而且加州 Golden Gate Bridge 以北不能采。
 activities: [ tidepool, dive ]
-summary: 海湾沙泥滩上拳头大的圆球形螺，伸出的肉足比壳还大，专吃蛤蜊；全年开放但每日限 5 个，金门大桥以北禁采。
+summary: 海湾沙泥滩上拳头大的圆球形螺，伸出的肉足比壳还大，专吃蛤蜊；加州全年开放但每日限 5 个，金门大桥以北的加州海岸禁采。
 identification: |
   壳圆球形、光滑，奶白到浅褐色，大的直径可达 12–14 cm；壳口大，脐孔部分被一块褐色的胼胝遮住。
   活动时伸出巨大的肉足，把整个壳都包住，看起来像一大团肉；受惊时要先挤出大量水才能缩回壳里。
@@ -15,7 +15,7 @@ identification: |
 lookalikes:
   - name: 雷氏玉螺（Recluz's Moon Snail）
     scientific: Neverita reclusiana
-    note: 南加海湾较常见，个头较小、壳偏褐色、脐部胼胝更厚；同样按 moon snail 规定（每日 5 个）。
+    note: 南加海湾较常见，个头较小、壳偏褐色、脐部胼胝更厚；加州同样按 moon snail 规定（每日 5 个）。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/19726849/medium.jpeg
       credit: (c) Alex Bairstow, some rights reserved (CC BY-NC), uploaded by Alex Bairstow
@@ -25,10 +25,10 @@ habitat: 海湾、潟湖和较平静海岸的沙滩、沙泥滩，从潮间带�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
-  methods: 负潮时在海湾的沙泥滩上找沙面上隆起的"小土包"或爬行留下的沟痕，用手扒开沙子拿出来；潜水时在沙底直接捡。只能徒手采。
-  gear: 潮靴、手套、桶；不需要工具（法规也只允许徒手）。
-  best_time: 全年开放；秋冬到春季的负潮，夏季清晨的负潮也行。
-  tips: 每天只能拿 5 个，挑大的；沙领卵块和小玉螺留下。在 Golden Gate Bridge 以北（Marin、Sonoma 及更北的海岸和海湾）任何时候都不能采。
+  methods: 负潮时在海湾的沙泥滩上找沙面上隆起的"小土包"或爬行留下的沟痕，用手扒开沙子拿出来；潜水时在沙底直接捡。加州只能徒手采。
+  gear: 潮靴、手套、桶；不需要工具（加州法规也只允许徒手）。
+  best_time: 加州全年开放；秋冬到春季的负潮，夏季清晨的负潮也行。
+  tips: 挑大的拿，沙领卵块和小玉螺留下。加州每天只能拿 5 个，Golden Gate Bridge 以北（Marin、Sonoma 及更北的加州海岸和海湾）任何时候都不能采。
 eating:
   taste: 腹足肉厚，口感介于鲍鱼和响螺之间，脆而有嚼劲。
   prep: 冷水下锅煮 10 分钟左右取肉，去掉口盖、内脏和黑色外膜，用盐搓掉黏液，切薄片；也可生取肉后拍松煎。
@@ -36,7 +36,7 @@ eating:
 safety:
   level: low
   notes:
-    - 没有特别的毒素记录，但它以蛤类为食，在 CDPH 对该县发布双壳贝类毒素警告时谨慎食用；彻底煮熟。
+    - 它以蛤类为食，也会积累麻痹性贝毒（PSP）（华盛顿州卫生部提醒）；当地卫生部门（加州是 CDPH）发布贝毒警告的海域不要吃，彻底煮熟。
     - 泥滩会陷脚、涨潮快，冬季夜间负潮带头灯、结伴。
 regulations:
   ca:

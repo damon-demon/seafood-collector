@@ -7,28 +7,28 @@ fish_group: groundfish
 edibility: 4
 edibility_note: 白肉细嫩，略软，新鲜清蒸味道很好；个头中等，中加船钓和潜水最常见的石斑之一。
 activities: [ shore, boat, dive ]
-summary: 中加和湾区最常见的石斑，成群在海藻林和礁石上方游动；2015 年起北方的一部分被分出来叫 deacon rockfish，钓法和法规一样。
+summary: 中加和湾区最常见的石斑，成群在海藻林和礁石上方游动；2015 年起北方的一部分被分出来叫 deacon rockfish，钓法一样，加州法规也合并管理。
 identification: |
   体色蓝灰到蓝黑，带深色不规则斑驳；头前部有 2–4 条暗色斜带。嘴小，上颌只到眼睛中部下方；臀鳍下缘斜直。常见 25–40 cm，最大约 53 cm。
   Deacon rockfish（S. diaconus）：2015 年才从蓝石斑中分出的新种，外形几乎一样，但体色更均匀、斑驳少（多为细小斑点），下颌略突出（地包天），主要分布在北加和更北的海域。
 lookalikes:
   - name: 黑石斑（Black Rockfish）
     species: black-rockfish
-    note: 黑石斑嘴大，上颌延伸到眼后缘，臀鳍下缘圆，背鳍鳍膜有黑点；蓝石斑嘴小、头前有暗带、臀鳍斜。两者都算普通 RCG 限额。
+    note: 黑石斑嘴大，上颌延伸到眼后缘，臀鳍下缘圆，背鳍鳍膜有黑点；蓝石斑嘴小、头前有暗带、臀鳍斜。加州法规里两者都算普通 RCG 限额。
   - name: 橄榄石斑（Olive Rockfish）/ 黄尾石斑（Yellowtail Rockfish）
     species: olive-rockfish
-    note: 同样成群在海藻林中层活动，体色偏橄榄绿、鳍带黄色；都可留，计入 RCG。
+    note: 同样成群在海藻林中层活动，体色偏橄榄绿、鳍带黄色；加州都可留，计入 RCG。
 habitat: 海藻林、岩礁上方的中上层水域，0–90 m，常见于 30 m 以内；中加（Monterey、Morro Bay）和湾区最多，南加海峡群岛也有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 船钓在海藻林边缘和浅礁上方用 shrimp fly、小软饵、小块鱿鱼钓中层；防波堤岸钓也能钓到；潜水用鱼枪很常见。
   gear: 中轻型海竿、12–20 磅线；1/0 左右小钩或 shrimp fly 双钩串 + 底铅，或 1/2–2 oz 小铅头钩。
-  best_time: 船钓 4 月开季后到年底；海况平静、水清时海藻林边鱼群明显。清晨和涨潮更活跃。
+  best_time: 船钓在开放期内（加州 4 月开季后到年底，各州不同）；海况平静、水清时海藻林边鱼群明显。清晨和涨潮更活跃。
   tips: 嘴小，钩和饵都要小；鱼群在中层时把饵停在鱼群深度，不必贴底。
 eating:
   taste: 白肉、细嫩、偏软，鲜甜；放久了容易变软，越新鲜越好。
-  prep: 上船放血冰鲜；整条清蒸或切片（规定必须带整块鱼皮）。剪掉背鳍硬棘再处理。
+  prep: 上船放血冰鲜；整条清蒸或切片（加州规定必须带整块鱼皮）。剪掉背鳍硬棘再处理。
   recipes: [ 清蒸石斑（葱姜豉油）, 豆豉蒸鱼, 炸鱼块, 鱼片粥 ]
 safety:
   level: caution

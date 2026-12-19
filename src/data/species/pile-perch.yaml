@@ -15,7 +15,7 @@ identification: |
 lookalikes:
   - name: 厚唇海鲫（Rubberlip Surfperch）
     scientific: Rhacochilus toxotes
-    note: 同属近亲、个头更大，最明显的是又厚又白（或粉红）的嘴唇，体侧没有深色竖斑。同属海鲫类合计限额。
+    note: 同属近亲、个头更大，最明显的是又厚又白（或粉红）的嘴唇，体侧没有深色竖斑。加州同属海鲫类合计限额。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/381459752/medium.jpg
       credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
@@ -23,7 +23,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/381459752
   - name: 黑海鲫（Black Perch）
     scientific: Embiotoca jacksoni
-    note: 体色偏深褐，嘴唇常带橙黄色（俗称 buttermouth），胸鳍和腹鳍之间有一块明显变大的鳞片；尾鳍分叉较浅。同属海鲫类合计限额。
+    note: 体色偏深褐，嘴唇常带橙黄色（俗称 buttermouth），胸鳍和腹鳍之间有一块明显变大的鳞片；尾鳍分叉较浅。加州同属海鲫类合计限额。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/105583995/medium.jpg
       credit: (c) uwkwaj, some rights reserved (CC BY-NC), uploaded by uwkwaj
@@ -31,7 +31,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/105583995
   - name: 白海鲫（White Seaperch）
     scientific: Phanerodon furcatus
-    note: 尾鳍同样深叉，但体色银白、没有竖斑，背鳍基部有一条细黑线，背鳍软条不明显升高。同属海鲫类合计限额。
+    note: 尾鳍同样深叉，但体色银白、没有竖斑，背鳍基部有一条细黑线，背鳍软条不明显升高。加州同属海鲫类合计限额。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/436006243/medium.jpg
       credit: (c) Jeremy_Jodoin, some rights reserved (CC BY-NC), uploaded by Jeremy_Jodoin
@@ -44,7 +44,7 @@ how_to:
   methods: 码头上贴着桩子垂直放钓（不要抛远），挂贻贝肉、ghost shrimp（沙虾）、pile worm（沙蚕）、小螃蟹或虾肉；礁石区、防波堤可在石缝边放钓。潜水者可在桩子和礁石边用鱼枪。
   gear: 7 英尺左右轻中型竿、8–15 磅线（桩子上贝壳锋利，前导线可稍粗），#4–#1 短柄钩，¼–1 盎司铅坠或 drop-shot 钓组。
   best_time: 旧金山湾内只能在 8 月 1 日–次年 3 月 31 日钓，秋冬最好；开放海岸全年都有。涨潮、潮水流动时咬口最好。
-  tips: 从桩上刮几块贻贝现场当饵最灵；鱼上钩后会往桩子里钻，要马上抬竿把鱼带离桩子。海鲫是胎生鱼，湾内 4–7 月禁捕就是为了保护怀孕的母鱼。
+  tips: 从桩上刮几块贻贝现场当饵最灵；鱼上钩后会往桩子里钻，要马上抬竿把鱼带离桩子。海鲫是胎生鱼，旧金山湾内 4–7 月禁捕就是为了保护怀孕的母鱼。
 eating:
   taste: 肉白、细嫩微甜，腥味轻。
   prep: 刮鳞去内脏，抹掉腹腔黑膜；细刺多，适合整条清蒸或煎。
@@ -52,7 +52,7 @@ eating:
 safety:
   level: low
   notes:
-    - OEHHA 全州沿海（无单独建议地点，汞）：pile perch 等海鲫 18–49 岁女性及 1–17 岁儿童每周最多 2 份，50 岁以上女性及 18 岁以上男性每周最多 6 份（1 份≈烹饪前 8 盎司/227 g 鱼片，且当周不再吃别的鱼）。
+    - 加州 OEHHA 全州沿海（无单独建议地点，汞）：pile perch 等海鲫 18–49 岁女性及 1–17 岁儿童每周最多 2 份，50 岁以上女性及 18 岁以上男性每周最多 6 份（1 份≈烹饪前 8 盎司/227 g 鱼片，且当周不再吃别的鱼）。
     - Humboldt 湾（OEHHA 2026）：pile perch 和 walleye surfperch 18–49 岁女性及儿童每周 1 份，其他成人每周 3 份。南加 Ventura Harbor 至 San Mateo Point 沿岸海鲫类：所有人每周最多 2 份。
     - 旧金山湾的 OEHHA 建议（2023）没有单列 pile perch；湾内其他海鲫的建议多为女性儿童每周 1 份，可作参考。
     - 只吃鱼肉，不吃内脏和鱼卵。

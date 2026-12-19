@@ -12,8 +12,9 @@ identification: |
   受惊时会收缩变硬，压力大时可能把内脏吐出来（之后能再生）。
 lookalikes:
   - name: 加州海参 / 大红海参（California Sea Cucumber）
+    species: giant-red-sea-cucumber
     scientific: Apostichopus californicus
-    note: 更大（可达 40 cm 以上），红褐色、肉刺更大更尖、刺尖不是黑色；从阿拉斯加到下加州都有，加州多在较深的水里（南加主要是拖网捕）。休闲规定同样按一般限额。
+    note: 更大（可达 40 cm 以上），红褐色、肉刺更大更尖、刺尖不是黑色；从阿拉斯加到下加州都有，加州多在较深的水里（南加主要是拖网捕）。加州休闲规定同样按一般限额。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/69280081/medium.jpg
       credit: (c) Karolle Wall, some rights reserved (CC BY-NC), uploaded by Karolle Wall

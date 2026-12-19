@@ -21,7 +21,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/18559
   - name: 刺沙蟹（Spiny Sand Crab，Blepharipoda occidentalis）
     scientific: Blepharipoda occidentalis
-    note: 个头大很多、背甲有刺、有小钳，较少见；按"其他螃蟹"规定（每日 35 只）。
+    note: 个头大很多、背甲有刺、有小钳，较少见；加州按"其他螃蟹"规定（每日 35 只）。
     image:
       url: https://inaturalist-open-data.s3.amazonaws.com/photos/217911/medium.jpg
       credit: (c) Zen Faulkes, some rights reserved (CC BY-NC)
@@ -32,7 +32,7 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
 how_to:
   methods: 浪退时看湿沙上冒出的 V 形水纹，用沙蟹耙（铁丝网耙）顺着退浪往下一铲、提起抖掉沙子，或者直接用手挖。
-  gear: 沙蟹耙或小铲（法规只允许手动工具）、装湿沙的桶或带孔饵盒。
+  gear: 沙蟹耙或小铲（加州法规只允许手动工具）、装湿沙的桶或带孔饵盒。
   best_time: 春夏到初秋最多，抱卵的软壳雌蟹也多在这时；退潮或平潮时容易找。
   tips: 当天用当天抓的最好；用湿沙或湿海藻保存，别泡在水里（会缺氧死）。挂饵时从尾部穿钩，钩尖从背甲露出。
 eating:
@@ -42,7 +42,7 @@ eating:
 safety:
   level: low
   notes:
-    - 沙蟹滤食浮游生物，赤潮期间可能带软骨藻酸；当饵没问题，要吃的话避开 CDPH 发布贝毒/软骨藻酸警告的海域。
+    - 沙蟹滤食浮游生物，赤潮期间可能带软骨藻酸；当饵没问题，要吃的话避开卫生部门（加州是 CDPH）发布贝毒/软骨藻酸警告的海域。
     - 冲刷带挖沙蟹时注意突然涌上的大浪和离岸流，别让小孩独自在水边。
 regulations:
   ca:
