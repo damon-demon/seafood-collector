@@ -54,7 +54,11 @@ npm run watch    # 检查官方公告页面有没有变化（加 -- --dry-run �
 
 `.github/workflows/watch.yml` 每天早上检查 CDFW 临时变更、CDFW 健康警告、CDFW 蟹笼限制、CDPH 贝类警告 4 个页面（列表在 `scripts/watch-sources.json`）。内容一变就在仓库开 issue（同一页面已有未关闭的 issue 时追加评论），附上新增/删除的段落。它只提醒，不会自动改数据。
 
-开启：仓库 **Settings → Secrets and variables → Actions → Variables → New repository variable**，名字 `WATCH_ENABLED`，值 `true`。也可以在 **Actions → Watch official pages → Run workflow** 手动跑一次。收到 issue 后对照官方页面更新 `src/data/`，处理完关掉 issue。
+开启（`WATCH_ENABLED` 不是现成的开关，要自己新建一个变量）：
+1. 打开仓库 **Settings → Secrets and variables → Actions**（直达：`https://github.com/<用户名>/<仓库名>/settings/variables/actions`）。
+2. 页面上方有 **Secrets** 和 **Variables** 两个标签，选 **Variables**（不是 Secrets）。
+3. 点 **New repository variable**，Name 填 `WATCH_ENABLED`，Value 填 `true`，保存。
+也可以在 **Actions → Watch official pages → Run workflow** 手动跑一次。收到 issue 后对照官方页面更新 `src/data/`，处理完关掉 issue。
 
 快照存在 `.github/watch/`，由工作流自动提交。如果官方网站改版导致截取不到正文，issue 里会有 ⚠ 提示，这时改 `watch-sources.json` 里的 `start` / `end` 标记（页面文字里正文开头、结尾的那一行）。
 
