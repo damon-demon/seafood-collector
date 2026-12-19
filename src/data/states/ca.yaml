@@ -1,5 +1,7 @@
 name_zh: 加州
 name_en: California
+coast: pacific
+order: 4
 timezone: America/Los_Angeles
 agency:
   name: 加州鱼类与野生动物局（CDFW）

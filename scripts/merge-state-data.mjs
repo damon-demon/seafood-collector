@@ -5,6 +5,7 @@
 // staging/species-edits/<id>.yaml  已有物种的修改版（完整文件；不得改动 distribution.ca / regulations.ca）
 // staging/<州>/state.yaml          -> src/data/states/<州>.yaml
 // staging/<州>/temporary.yaml      -> src/data/temporary/<州>.yaml（可选）
+// staging/<州>/watch.json          -> 追加到 scripts/watch-sources.json（可选；[{ id, name, url, start, end }]，先用 watch-sources.mjs --dry-run --sources 核对）
 // staging/<州>/locations/*.yaml    -> src/data/locations/<州>/
 // staging/<州>/species/<id>.yaml   该州的 { distribution: [...], regulations: {...} }，合并进物种文件
 //
@@ -21,6 +22,7 @@ import { mergeSpeciesText } from './lib/merge-core.mjs';
 const ROOT = join(import.meta.dirname, '..');
 const DATA = join(ROOT, 'src', 'data');
 const STAGING = join(ROOT, 'staging');
+const WATCH = join(ROOT, 'scripts', 'watch-sources.json');
 const args = process.argv.slice(2);
 const check = args.includes('--check');
 const target = args.find((a) => !a.startsWith('--'));
@@ -139,6 +141,22 @@ function checkState(st) {
       for (const loc of r.locations ?? []) if (!locIds.has(loc)) err(`staging/${st}/temporary.yaml`, `${r.id}：地点 ${loc} 不存在`);
     }
   }
+  const watchFile = join(dir, 'watch.json');
+  if (existsSync(watchFile)) {
+    let list = [];
+    try {
+      list = JSON.parse(readFileSync(watchFile, 'utf8'));
+    } catch (e) {
+      err(`staging/${st}/watch.json`, `JSON 格式错误：${e.message}`);
+    }
+    const have = new Set(JSON.parse(readFileSync(WATCH, 'utf8')).map((x) => x.id));
+    for (const w of Array.isArray(list) ? list : []) {
+      for (const k of ['id', 'name', 'url']) if (typeof w[k] !== 'string' || !w[k]) err(`staging/${st}/watch.json`, `缺少 ${k}`);
+      if (w.state && w.state !== st) err(`staging/${st}/watch.json`, `${w.id}：state 应为 ${st}`);
+      if (have.has(w.id)) err(`staging/${st}/watch.json`, `${w.id}：id 已存在`);
+      if (!/^https:\/\//.test(w.url ?? '')) err(`staging/${st}/watch.json`, `${w.id}：网址应为 https`);
+    }
+  }
   return { dir };
 }
 
@@ -161,7 +179,15 @@ function mergeState(st, dir) {
     if (!existsSync(target)) throw new Error(`${f}：物种文件还不存在，先合并 species`);
     writeFileSync(target, mergeSpeciesText(readFileSync(target, 'utf8'), st, load(join(dir, 'species', f))));
   }
-  console.log(`✓ ${st}：州文件、${locs.length} 个地点、${sp.length} 个物种法规${existsSync(join(dir, 'temporary.yaml')) ? '、临时规定' : ''}`);
+  const watchFile = join(dir, 'watch.json');
+  let watchN = 0;
+  if (existsSync(watchFile)) {
+    const all = JSON.parse(readFileSync(WATCH, 'utf8'));
+    const add = JSON.parse(readFileSync(watchFile, 'utf8')).map((w) => ({ id: w.id, state: st, name: w.name, url: w.url, start: w.start, end: w.end }));
+    writeFileSync(WATCH, JSON.stringify([...all, ...add], null, 2) + '\n');
+    watchN = add.length;
+  }
+  console.log(`✓ ${st}：州文件、${locs.length} 个地点、${sp.length} 个物种法规${existsSync(join(dir, 'temporary.yaml')) ? '、临时规定' : ''}${watchN ? `、${watchN} 个公告页` : ''}`);
 }
 
 let ctx = null;

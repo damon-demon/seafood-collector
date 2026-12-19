@@ -1,5 +1,7 @@
 name_zh: 华盛顿
 name_en: Washington
+coast: pacific
+order: 2
 timezone: America/Los_Angeles
 agency:
   name: 华盛顿州鱼类与野生动物局（WDFW）

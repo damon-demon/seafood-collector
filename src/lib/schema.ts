@@ -4,7 +4,9 @@ import { z } from 'astro/zod';
 export const ACTIVITIES = ['tidepool', 'shore', 'boat', 'dive'] as const;
 export const activity = z.enum(ACTIVITIES);
 export const CATEGORIES = ['fish', 'crab', 'shrimp-lobster', 'clam', 'snail', 'cephalopod', 'urchin-cucumber', 'seaweed', 'other'] as const;
-export const FISH_GROUPS = ['groundfish', 'nearshore', 'pelagic', 'flatfish', 'surfperch', 'shark-ray', 'anadromous', 'baitfish'] as const;
+export const FISH_GROUPS = ['groundfish', 'nearshore', 'drum', 'reef', 'pelagic', 'flatfish', 'surfperch', 'shark-ray', 'anadromous', 'baitfish'] as const;
+/** 海岸分组（切换菜单、全美页按它分组） */
+export const COASTS = ['pacific', 'atlantic', 'gulf'] as const;
 export type Category = (typeof CATEGORIES)[number];
 export type FishGroup = (typeof FISH_GROUPS)[number];
 
@@ -189,6 +191,10 @@ const activityGuide = z.object({
 export const stateSchema = z.object({
   name_zh: z.string(),
   name_en: z.string(),
+  /** 所在海岸；佛罗里达两边都有，归 atlantic */
+  coast: z.enum(COASTS),
+  /** 排序：同一海岸内由北到南（太平洋：阿拉斯加 → 加州 → 夏威夷） */
+  order: z.number(),
   agency: z.object({ name: z.string(), url: z.url() }),
   license_summary: z.string(),
   zones: z

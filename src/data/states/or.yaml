@@ -1,5 +1,7 @@
 name_zh: 俄勒冈
 name_en: Oregon
+coast: pacific
+order: 3
 timezone: America/Los_Angeles
 agency:
   name: 俄勒冈鱼类与野生动物局（ODFW）

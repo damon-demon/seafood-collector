@@ -12,9 +12,12 @@ export function href(path = ''): string {
   return `${base}/${path.replace(/^\//, '')}`;
 }
 
-/** 所有州 id（按文件名排序：ca、or、wa…） */
+const COAST_ORDER = ['pacific', 'atlantic', 'gulf'];
+/** 所有州 id：按海岸分组，组内由北到南（州文件的 coast、order） */
 export async function getStateIds(): Promise<string[]> {
-  return (await getCollection('states')).map((s) => s.id).sort();
+  return (await getCollection('states'))
+    .sort((a, b) => COAST_ORDER.indexOf(a.data.coast) - COAST_ORDER.indexOf(b.data.coast) || a.data.order - b.data.order)
+    .map((s) => s.id);
 }
 
 export async function getState(id: string) {

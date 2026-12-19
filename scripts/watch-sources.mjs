@@ -3,6 +3,7 @@
 // 用法：
 //   node scripts/watch-sources.mjs            正式运行：更新 .github/watch/ 快照；有 GITHUB_TOKEN 时开/更新 issue
 //   node scripts/watch-sources.mjs --dry-run  只打印变化，不写快照、不开 issue
+//   node scripts/watch-sources.mjs --dry-run --sources staging/<州>/watch.json  试跑另一份清单（加新州时核对截取标记）
 // GitHub Actions 中需要环境变量 GITHUB_TOKEN、GITHUB_REPOSITORY（Actions 自动提供后者）。
 import { execFile } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -13,8 +14,10 @@ import { diffLines, extract, fence, formatDiff } from './lib/watch-core.mjs';
 const ROOT = join(import.meta.dirname, '..');
 const SNAP = join(ROOT, '.github', 'watch');
 const UA = 'seafood-collector-static-site/1.0';
-const sources = JSON.parse(readFileSync(join(import.meta.dirname, 'watch-sources.json'), 'utf8'));
 const dry = process.argv.includes('--dry-run');
+const alt = process.argv.indexOf('--sources');
+if (alt !== -1 && !dry) throw new Error('--sources 只能和 --dry-run 一起用');
+const sources = JSON.parse(readFileSync(alt !== -1 ? process.argv[alt + 1] : join(import.meta.dirname, 'watch-sources.json'), 'utf8'));
 const run = promisify(execFile);
 
 async function getHtml(url) {
