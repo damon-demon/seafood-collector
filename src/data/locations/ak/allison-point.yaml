@@ -1,0 +1,50 @@
+state: ak
+region: prince-william-sound
+zone: pws
+name_zh: Allison Point（Valdez 岸钓）
+name_en: Allison Point, Valdez
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 61.0842
+  lng: -146.3370
+summary: Port Valdez 南岸、Dayville Rd 边的一长段岸线，靠近 Solomon Gulch 孵化场，放流的粉鲑和银鲑回来时就在岸边聚集，是 ADF&G 点名的 PWS 热门公路边粉鲑钓点。8 月上中旬粉鲑最多，8 月下旬到 9 月银鲑；不用坐船，路边就能钓。
+species:
+  - id: pink-salmon
+    activities:
+      - shore
+    note: ADF&G：8 月上中旬是 Allison Point 岸钓粉鲑的旺季。属 Valdez Terminal Harvest Area，其他鲑鱼每日 6 条、持有 12 条。PWS 海水允许 snagging，也可以抛粉色、橙色亮片。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 8 月下旬起银鲑最好，粉鲑开始死去后更好钓；2026 年 9 月中 ADF&G 报告岸钓银鲑不错，有人 snagging、有人抛大号橙色旋转亮片。Terminal Harvest Area 内每日 6 条可以全是 coho。
+  - id: dolly-varden
+    activities:
+      - shore
+    note: PWS 每日 10 条、不限大小，常跟着鲑鱼群活动。
+best_time: 粉鲑 8 月上中旬，银鲑 8 月下旬到 9 月；ADF&G 周报会写当周鱼况。
+access: 从 Valdez 镇沿 Richardson Highway 出镇，转 Dayville Rd 往 Port Valdez 南岸开，Allison Point 一带路边有停车区和露营地，岸线就在路旁。
+mpa:
+  status: none
+  note: 不在保护区内，属 Valdez Terminal Harvest Area。Solomon Gulch Creek 只有孵化场拦鱼堰（VFDA weir）下游 300 英尺处 ADF&G 标志以下开放钓鲑鱼，其他流进 Port Valdez 的溪流（Allison Point 到 Mineral Creek 之间，Robe River 指定河段除外）全年禁钓鲑鱼。
+hazards:
+  - 旺季岸边人很多，snagging 时注意甩钩方向和旁边的人。
+  - 鲑鱼多的地方常有熊，鱼和鱼内脏不要随手丢在岸边，带走或按现场规定处理。
+  - 礁石和碎石岸湿滑，涨潮时注意退路。
+tips:
+  - 钓鱼要阿拉斯加运动钓鱼执照（18 岁及以上居民、16 岁及以上非居民）；钓 king 还要 King Salmon Stamp。
+  - 7 月可以在 Valdez City Dock 钓鲱鱼（ADF&G），也可以去小船港码头钓银鲑。
+sources:
+  - title: ADF&G Prince William Sound Management Area（Allison Point 公路边粉鲑钓场）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.main
+  - title: ADF&G Prince William Sound 8 月钓况季节概要（Allison Point 粉鲑、银鲑时间）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.summary&Area_key=11&RecordID=37
+  - title: ADF&G Prince William Sound 每周钓况（2026 年各期）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.ReportDetail&area_key=11
+  - title: ADF&G 2026 Southcentral 法规手册：Prince William Sound（第 74–76 页，Valdez Terminal Harvest Area 与 Solomon Gulch Creek）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf
+  - title: 5 AAC 55.022（Prince William Sound 一般规定）
+    url: https://www.akleg.gov/basis/aac.asp#5.55.022
+verified: 2026-12-19
+tide_station: { id: "9454240", name: "VALDEZ, Port Valdez", distance_km: 4.7 }

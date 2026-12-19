@@ -7,7 +7,7 @@ fish_group: anadromous
 edibility: 5
 edibility_note: 野生帝王鲑油脂丰富、肉色橙红，是三文鱼里最好吃的品种之一；海里刚钓上的状态最好。
 activities: [ boat, shore ]
-summary: 美西海洋休闲钓的头号目标之一，外海出船拖钓或 mooching；季节每年由 PFMC/NMFS 和各州渔业部门决定。加州 2026 年季已结束，目前（2026 年 12 月）全州关闭。
+summary: 美西海洋休闲钓的头号目标之一，外海出船拖钓或 mooching；季节每年由 PFMC/NMFS 和各州渔业部门决定（阿拉斯加由 ADF&G 和 Board of Fisheries 管理，东南阿拉斯加的帝王鲑捕捞总量还受美加《太平洋鲑鱼条约》约束）。加州 2026 年季已结束，目前（2026 年 12 月）全州关闭。
 identification: |
   海洋期体色银亮，背部蓝绿到灰绿，背部、背鳍和尾鳍上下两叶都有黑色斑点。
   下颌牙齿根部的牙龈是黑色（"黑嘴"），这是和银鲑（coho）最可靠的区别。加州常见 8–25 磅，大鱼可达 40 磅以上。
@@ -34,6 +34,7 @@ distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: |
     拖钓（trolling）：用 downrigger 或 diver 把羽毛钩/章鱼裙（hoochie）、匙形假饵、整条或切片 anchovy 配 flasher 拖到鱼所在水层。
@@ -344,6 +345,82 @@ regulations:
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
       - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: 阿拉斯加叫 king salmon。阿拉斯加湾和 Cook Inlet 的野生 king 多年低于产卵目标，限额几乎每年都靠紧急令（EO）收紧；东南的限额由东南 king 管理计划每年用 EO 定。下面是截至 2026-12-19 的规定，2027 年夏季规定通常 2–4 月公布。本站只收海水，河里钓 king 规定另看 ADF&G 各区淡水规定（很多河流关闭）。
+    license: 运动钓鱼执照，加 King Salmon Stamp（居民 18 岁以上、非居民 16 岁以上；只钓不留也要买）。东南非居民和 Cook Inlet 夏季留下的 king 要立即记在执照背面或 harvest record 上。
+    min_size: 东南（含 Yakutat）海水只能留 ≥28 英寸（约 71 cm）的，小于 28 英寸不能留；中南、Kodiak 海水不限大小。
+    bag_limit: 东南（2026-04-01 至 2027-04-30 的 EO）居民每日 2 条、非居民每日 1 条；Cook Inlet 冬季 9/16–3/31 每日 2 条，Bluff Point 以南夏季每日 1 条；Resurrection 湾 5/1–8/31 每日 2 条、其他时间 1 条，湾外 1 条；威廉王子湾 9/16–3/31 每日 2 条、持有 4 条；Kodiak 每日 2 条。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        area: 东南阿拉斯加和 Yakutat 海水
+        open:
+          - from: 01-01
+            to: 12-31
+        note: EO 01-KS-R-07-26（2026-04-01 至 2027-04-30）：居民每日 2 条（10/1–3/31 可以用 2 根竿，但只能留鲑鱼）；非居民每日 1 条，年度限额 1/1–6/30 为 3 条、7/1–12/31 为 1 条（上半年留的也算进这 1 条）。所有人在 3–200 海里的联邦水域（EEZ）都按非居民规定。每年 4 月起 Haines、Skagway、Juneau、Petersburg、Wrangell、Ketchikan 附近有禁留区（Juneau 一带 2026 年 4/1–6/14、Seymour Canal 4/1–7/31、Ketchikan 1 区 4/1–6/14 禁留后 6/15–8/14 每日 1 条，West/SE Behm Canal 4/1–8/14 禁留），孵化场放流区（Juneau Macaulay 一带、Ketchikan Herring Bay/Herring Cove）另有放宽。
+      - zones:
+          - cook-inlet-north
+        area: Bluff Point（北纬 59°40′）以北的 Cook Inlet 海水
+        open:
+          - from: 01-01
+            to: 04-30
+          - from: 08-16
+            to: 12-31
+        note: 这是 2026 年的做法：5/1–8/15 关闭（包括只钓不留），4 月和 8/16–9/15 每日 1 条，9/16–3/31 冬季每日 2 条。Kenai 晚期 king 恢复计划规定每年 6/20–8/15 都关闭；早期 king 预测偏低时 5/1–7/15 也关闭。4/1–7/15 Ninilchik/Deep Creek、Stariski、Anchor River 河口外 1 英里内是保育区，禁止从船上钓任何鱼。4/1–8/31 在这一区留了 ≥20 英寸的 king 当天就不能再钓 king，导游在客人在场时不能自己钓。
+      - zones:
+          - cook-inlet-south
+        area: Bluff Point 以南的 Cook Inlet 下游与 Kachemak 湾
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 2026 年 4/1–9/15 每日 1 条（EO，已在 9/15 到期），9/16–3/31 冬季每日 2 条、不限大小、不用记录。Homer Spit 的 Nick Dudiak 潟湖和 Seldovia 潟湖每日 2 条。
+      - zones:
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Resurrection 湾内 5/1–8/31 每日 2 条、9/1–4/30 每日 1 条；湾外全年每日 1 条，都不限大小、没有年度限额（要 king stamp）。2026 年 4/1–9/15 阿拉斯加湾海水 EO 为每日 1 条（已到期）。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 9/16–3/31 每日 2 条、持有 4 条；4/1–9/15 2026 年 EO 为每日 1 条（已到期），2027 年看 EO。Whittier、Cordova、Valdez、Chenega 孵化场终端区（Terminal Harvest Area）全年每日 2 条、持有 4 条。包船船长和船员在客人在船上时不能留 king。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 海水每日 2 条、持有 2 条、不限大小；2026 年 4/1–9/15 EO 为每日 1 条（已到期）。2026 年 5/1–6/30 Kodiak 岛西侧海水禁钓 king（EO）。
+    other:
+      - Cook Inlet 夏季（4/1–8/31）≥20 英寸的 king 与 Kenai 半岛、Susitna、Knik Arm、Anchorage 等淡水合计年度限额 5 条；从水里拿出来的 ≥20 英寸 king 必须留下算进限额，要放生就不能离水。
+      - 东南和威廉王子湾的包船船长、船员在客人在船上时不能留 king。东南 2026 年 4–9 月在规定港口不能在海上把 king 切片去头（EO，已到期）；全州新规定 king 鱼片要带皮、骨架要完整留到靠岸。
+      - 禁止钩挂（snagging）的海域里钩在嘴外的鱼必须放回。
+    sources:
+      - title: ADF&G EO 01-KS-R-07-26：东南阿拉斯加 2026 年 king 规定（至 2027-04-30）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4005
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G：Juneau/Glacier Bay 2026 年 king 规定（NRID 4010）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4010
+      - title: ADF&G：Ketchikan 2026 年 king 规定（NRID 4013）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4013
+      - title: ADF&G：Cook Inlet 海水 2026 年 king 限制（NRID 3976）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3976
+      - title: ADF&G：阿拉斯加湾海水 2026 年 king 限制（NRID 3986）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3986
+      - title: ADF&G：Kodiak 西侧海水 2026 年禁钓 king（NRID 3985）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3985
+      - title: ADF&G 2026 中南区运动钓鱼法规手册（Cook Inlet 第 67–69 页；North Gulf Coast；威廉王子湾）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/561290071/medium.jpg

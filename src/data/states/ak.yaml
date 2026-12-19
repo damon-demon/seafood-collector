@@ -1,0 +1,237 @@
+name_zh: 阿拉斯加
+name_en: Alaska
+coast: pacific
+order: 1
+timezone: America/Anchorage
+agency:
+  name: 阿拉斯加渔猎局（ADF&G）
+  url: https://www.adfg.alaska.gov/
+license_summary: 居民 18 岁及以上、非居民 16 岁及以上钓鱼或采贝类都要阿拉斯加运动钓鱼执照（Sport Fishing License，一张执照同时管鱼和贝类，纸本或电子版都行，按自然年有效）。2026 年居民年度执照 $20，60 岁以上居民可领免费的 PID 卡，伤残退伍军人有免费 DV 卡，低收入居民 $5；非居民 1 日 $15、3 日 $30、7 日 $45、14 日 $75、年度 $100。钓帝王鲑（king/Chinook）还要另买 King Salmon Stamp（居民年度 $10；非居民 1 日 $15 至年度 $100），只钓不留也要；未满龄、持 PID/DV 卡的不用。居民指在阿拉斯加连续住满 12 个月并打算长住的人。阿拉斯加没有免执照的公共码头，也没有找到官方免费钓鱼日。有年度限额的鱼（如东南非居民的 king、lingcod、底层石斑，Cook Inlet 夏季的 king，全州的鲨鱼），留下后要立即填在执照背面或单独的 Harvest Record 上。dipnet 捞鲑鱼、居民蟹虾这类 personal use（个人自用）渔业仅限阿拉斯加居民，非居民连渔具和鱼都不能碰。2026 年起包船（charter）客想留大比目鱼，每人每天还要一张 $20 的联邦 Charter Halibut Stamp（由船家买）。
+zones:
+  - id: ssei
+    name_zh: 东南南部内水
+    short_zh: 东南南部内水
+    name_en: Southern Southeast Inside Waters Area
+    range: 东南阿拉斯加南半部的内水：Ketchikan、Wrangell、Prince of Wales 岛东侧、Clarence Strait、Behm Canal 一带（与北部、外海各区的界线见 ADF&G 东南区法规手册第 11 页地图）。lingcod、石斑按这个分区定季节。IPHC 大比目鱼 2C 区。
+  - id: sseo
+    name_zh: 东南南部外海
+    short_zh: 东南南部外海
+    name_en: Southern Southeast Outer Coast Area
+    range: Prince of Wales 岛西侧外海（Craig、Klawock、Noyes 岛、Dixon Entrance 外侧），北到 Cape Decision 附近。IPHC 2C 区。
+  - id: nse
+    name_zh: 东南北部
+    short_zh: 东南北部
+    name_en: Northern Southeast Area
+    range: 东南阿拉斯加北部内水：Juneau、Haines、Skagway、Glacier Bay、Gustavus、Icy Strait、Chatham Strait 与 Frederick Sound 一带，往南到手册地图上的 Wood Point–Salt Point 一线。IPHC 2C 区（Cape Spencer 以西北到 Cape Fairweather 的外海一小段属 3A）。
+  - id: cseo
+    name_zh: 东南中部外海（Sitka）
+    short_zh: Sitka 外海
+    name_en: Central Southeast Outside Area (CSEO)
+    range: Baranof、Chichagof 两岛西侧外海，以 Sitka 为中心，南到 Cape Decision 附近。ADF&G 法规里说的"Sitka Area"石斑限额就是这一区。IPHC 2C 区。
+  - id: yakutat
+    name_zh: Yakutat 区
+    short_zh: Yakutat
+    name_en: Yakutat Area
+    range: Cape Suckling 至 Cape Fairweather 之间的海水（Yakutat 湾）。归 ADF&G 东南区法规管，但大比目鱼属 IPHC 3A 区（2C/3A 以 Cape Spencer 为界）。
+  - id: cook-inlet-north
+    name_zh: 库克湾（Bluff Point 以北）
+    short_zh: Bluff Pt 以北
+    name_en: Cook Inlet salt waters north of the latitude of Bluff Point
+    range: 北纬 59°40′（Bluff Point，Homer 西北）以北的 Cook Inlet 海水：Anchor Point、Stariski、Deep Creek、Ninilchik、Clam Gulch、Kasilof、Kenai 河口，以及西岸 Polly Creek、Crescent River 一带。King 鲑鱼、禁止钩挂（snagging）等规定与南段不同。IPHC 3A 区。
+  - id: cook-inlet-south
+    name_zh: 库克湾下游与 Kachemak 湾
+    short_zh: Kachemak 湾
+    name_en: Cook Inlet salt waters south of Bluff Point (incl. Kachemak Bay)
+    range: Bluff Point 以南的 Cook Inlet 下游：Homer、Kachemak 湾、Seldovia、Port Graham，东到 Gore Point、南到 Cape Douglas（北纬 58°51.10′）。IPHC 3A 区。
+  - id: north-gulf-coast
+    name_zh: 北海湾沿岸（Seward）
+    short_zh: Seward 沿岸
+    name_en: North Gulf Coast
+    range: Kenai 半岛东南外海，Gore Point 至 Cape Fairfield：Seward、Resurrection 湾、Kenai Fjords 一带。IPHC 3A 区。
+  - id: pws
+    name_zh: 威廉王子湾
+    short_zh: 威廉王子湾
+    name_en: Prince William Sound
+    range: Cape Fairfield 至 Cape Suckling 的海水：Whittier、Valdez、Cordova 和整个威廉王子湾。IPHC 3A 区。
+  - id: kodiak
+    name_zh: 科迪亚克
+    short_zh: 科迪亚克
+    name_en: Kodiak Area (salt waters)
+    range: Kodiak 岛、Afognak 岛、Shuyak 岛周围海水，归 ADF&G 西南区法规管。IPHC 3A 区（3A/3B 以 Cape Aklek–Cape Ikolik 一线为界，Kodiak 岛西南端以外属 3B）。
+regions:
+  - id: southern-southeast
+    name_zh: 东南南部（Ketchikan）
+    description: Ketchikan、Prince of Wales 岛（Craig、Klawock）、Wrangell 一带。Ketchikan 是邮轮大港，夏季出船拖钓 king、银鲑、粉鲑，底钓大比目鱼、石斑、lingcod；城外 Mountain Point、Herring Cove 一带岸上钓粉鲑和孵化场 king。居民可以下笼抓珍宝蟹、帝王蟹和虾。
+    zones: [ ssei, sseo ]
+    tide_station: { id: "9450460", name: "Ketchikan", lat: 55.3319444, lng: -131.6261111 }
+  - id: northern-southeast
+    name_zh: 东南北部（Juneau、Sitka）
+    description: 首府 Juneau（Auke Bay 出船）、Sitka、Haines、Gustavus、Yakutat。Juneau 岸边夏季钓孵化场狗鲑、粉鲑、银鲑，Auke Bay 和 Sitka 出船钓 king、大比目鱼、石斑；Sitka 外海是东南最有名的鲑鱼、底鱼钓场之一。
+    zones: [ nse, cseo, yakutat ]
+    tide_station: { id: "9452210", name: "Juneau", lat: 58.2988, lng: -134.4106 }
+  - id: cook-inlet
+    name_zh: 库克湾与 Kenai 半岛西岸（Homer）
+    description: Homer 与 Homer Spit、Kachemak 湾、Anchor Point、Deep Creek、Ninilchik、Kenai 河口。Homer 号称"世界大比目鱼之都"，Anchor Point 和 Deep Creek 用拖拉机从沙滩放船；Homer Spit 的 Nick Dudiak 潟湖岸钓放流 king 和银鲑；Kenai 河口 7 月有只限居民的 dipnet 捞红鲑。东岸竹蛏多年关闭，挖竹蛏要坐船或飞机去西岸 Polly Creek。
+    zones: [ cook-inlet-north, cook-inlet-south ]
+    tide_station: { id: "9455558", name: "Homer, Coal Point, Kachemak Bay", lat: 59.6014, lng: -151.4106 }
+  - id: seward
+    name_zh: Seward 与 Resurrection 湾
+    description: 从安克雷奇开车约 2.5 小时。Seward 港出船钓大比目鱼、石斑、lingcod（湾外）和鲑鱼，夏季银鲑季很热闹；湾边 waterfront、Lowell Point 岸上能钓粉鲑、银鲑。Resurrection 湾内有单独的鲑鱼和 lingcod 规定。
+    zones: [ north-gulf-coast ]
+    tide_station: { id: "9455090", name: "Seward, Resurrection Bay", lat: 60.1193, lng: -149.4281 }
+  - id: prince-william-sound
+    name_zh: 威廉王子湾（Whittier、Valdez）
+    description: Whittier（安克雷奇开车约 1.5 小时，要过单线隧道）和 Valdez 出船钓大比目鱼、石斑、鲑鱼，春季下笼抓虾；Valdez 的 Allison Point 在孵化场旁，夏季岸上粉鲑、银鲑非常多。
+    zones: [ pws ]
+    tide_station: { id: "9454240", name: "VALDEZ, Port Valdez", lat: 61.125, lng: -146.362 }
+  - id: kodiak
+    name_zh: 科迪亚克（Kodiak）
+    description: Kodiak 岛要坐飞机或渡轮去。Kodiak 市出船钓大比目鱼、黑石斑、lingcod、鲑鱼；公路沿线（road zone）的 Mill Bay、Monashka Bay、Mission Beach 岸上钓粉鲑、银鲑和花羔红点鲑。这里还能合法自己捕珍宝蟹和 Tanner 蟹（帝王蟹关闭）。
+    zones: [ kodiak ]
+    tide_station: { id: "9457292", name: "KODIAK, Womens Bay", lat: 57.7317, lng: -152.512 }
+waters:
+  - id: resurrection-bay
+    name_zh: Resurrection 湾（Seward）
+    short_zh: Resurrection 湾
+    zone: north-gulf-coast
+    description: Cape Resurrection 与 Aialik Cape 连线以北的 Resurrection 湾。湾内 king 5/1–8/31 每日 2 条、其他时间 1 条；其他鲑鱼每日 6 条可以全是银鲑（湾外只能 3 条银鲑）；湾内全年禁钓 lingcod，船上有 lingcod 时也不能在湾内钓鱼。Seward Lagoon 和出水口只在规定日期开放给 15 岁以下的青少年钓 king、银鲑，其余时间禁钓。
+  - id: kodiak-road-zone
+    name_zh: Kodiak 公路沿线海水
+    short_zh: Kodiak 公路沿线
+    zone: kodiak
+    description: Kodiak 岛公路能到的沿岸海水（Kodiak 市、Chiniak、Pasagshak 一带，范围见 ADF&G 西南区法规手册第 23 页地图）。银鲑、粉鲑、红鲑、狗鲑合计每日 5 条、持有 5 条，其中红鲑最多 2 条；1/1–9/15 银鲑最多 2 条，9/16–12/31 最多 1 条。远离公路的区域（remote zone）合计每日 5 条、持有 10 条。
+alerts:
+  - title: ADF&G 紧急规定与新闻（Emergency Orders & News Releases）
+    url: https://www.adfg.alaska.gov/sf/EONR/
+    note: 阿拉斯加大量规定靠紧急令（EO）年年调整：king 限额和禁留区、石斑限额、Cook Inlet 竹蛏关闭、东南虾区关闭等都在这里公布，按地区筛选。出发前一定看所在地区当年的 EO，法规手册印好后的变化只在这里。
+  - title: 阿拉斯加卫生部：贝类中毒（Shellfish Poisoning）
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+    note: 阿拉斯加没有像加州、俄勒冈那样给休闲海滩做常规贝毒检测。州卫生部的说法是：唯一的保护办法是不吃自己在阿拉斯加海滩采的贝类；只有商业贝类有定期检测。麻痹性贝毒（PSP）没有特效治疗，严重时两小时内可致命。报告中毒打 907-269-8000（下班后 1-800-478-0084）。东南部部分社区可以看部落组织 SEATOR 的检测结果。
+  - title: NOAA 阿拉斯加运动钓大比目鱼规定（2C / 3A 包船与自驾）
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+    note: 大比目鱼归联邦（NMFS/IPHC）管，包船规定每年 3 月公布。2026 年：自驾每日 2 条不限大小；东南 2C 区包船每日 1 条、须 ≤34 或 ≥80 英寸，6/18–9/10 周四不能留；中南 3A 区包船每日 2 条、其中 1 条 ≤27 英寸，所有周三和 6/2–8/25 的周二不能留。2027 年规定 IPHC 1 月开会后才定。
+  - title: ADF&G 运动钓鱼法规手册（东南、中南、西南三本）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.sport
+    note: 阿拉斯加按地区分成东南（Southeast）、中南（Southcentral，含 Cook Inlet、Seward、威廉王子湾）、西南（Southwest，含 Kodiak）三本手册，每本有海水、贝类、personal use 章节，规定差别很大，要看你去的那一本。
+activities:
+  tidepool:
+    intro: 阿拉斯加的"赶海"主要是低潮挖蛤（西 Cook Inlet、Cordova 的竹蛏，东南、Kodiak、威廉王子湾的 butter clam 和 littleneck）、采贻贝，以及 Kachemak 湾等地的潮池观察。潮差非常大（Cook Inlet 可达 9 米），春夏负潮多在清晨或白天。最要紧的是：阿拉斯加卫生部不检测休闲海滩，建议不要吃自己在海滩采的贝类，麻痹性贝毒每年都有人中毒，严重时会致命。
+    rules:
+      - 采贝类要运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上），没有单独的贝类执照。居民在东南还可以按 personal use 规定采，有些限额比非居民宽（如东南竹蛏居民不限量、非居民每日 10 个；鲍鱼、象拔蚌只准居民采）。
+      - 东 Cook Inlet 海滩（Kenai 河口到 Homer Spit 尖端，含 Clam Gulch、Ninilchik、Deep Creek）竹蛏和所有挖蛤 2026 年全年关闭，要等 2027 年春季调查后才可能重开。2026 年起 Cook Inlet 和 North Gulf Coast 挖竹蛏每户都要先领免费的家庭许可证（household permit），12/31 前回报；西岸 Polly Creek、Crescent River 每人每日 10 加仑、挖到的都要留。
+      - Cook Inlet 和 North Gulf Coast（Seward）butter clam、littleneck 关闭；威廉王子湾全年开放、不限量（Cordova 附近竹蛏有尺寸限制和许可）；Kodiak 蛤、贻贝不限量；东南"其他贝类"不限量。Kachemak 湾的 China Poot（Shipwreck Cove）和 Peterson Bay（Otter Rock）禁采一切贝类。
+      - 贻贝、鸟蛤、章鱼等"其他贝类"在中南、Kodiak、东南多数不限量，但不限量不代表能吃——见上面的贝毒提醒。
+      - 只为观察、教学或养在水族箱而采不吃的潮间带动物，要 ADF&G 免费的 Aquatic Resource Permit；采回去的动物不能再放回海滩。挖完的洞要填平。
+      - 海藻：东南和 Yakutat 多数社区周围不限量；Ketchikan nonsubsistence 区公路沿线海岸每日 10 加仑，Juneau nonsubsistence 区每日 5 加仑、公路沿线海岸禁采，这两个区只能徒手采、要居民执照。中南和 Kodiak 的海藻规定本站未能核实。
+    gear:
+      - 潮汐表（找负潮，低潮前 1–2 小时到场；潮水涨得非常快）
+      - 胶靴或涉水裤、保暖防水外衣
+      - 竹蛏铲或 clam gun；硬壳蛤用铲子、耙子
+      - 每人一个桶或袋（10 加仑限额要能量出来）
+      - 运动钓鱼执照，Cook Inlet 挖竹蛏另带家庭许可证
+      - 熊喷雾——海滩上常有熊
+    sources:
+      - title: ADF&G 2026 中南区运动钓鱼法规手册（执照第 4–7 页；贝类第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 东南区运动钓鱼法规手册：贝类（第 40–45 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 西南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_shellfish.pdf
+      - title: ADF&G 新闻：东 Cook Inlet 竹蛏 2026 年继续关闭（NRID 4036）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+      - title: ADF&G 新闻：Cook Inlet 与 North Gulf Coast 挖竹蛏需许可证（NRID 4003）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4003
+      - title: 阿拉斯加卫生部：贝类中毒
+        url: https://health.alaska.gov/en/education/shellfish-poisoning/
+      - title: ADF&G Tidepooling - Collecting and Harvesting（Aquatic Resource Permit）
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=viewing.tidepoolcollecting
+      - title: ADF&G 东南 personal use 海藻规定
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreaSoutheastAquaticPlants.regs
+  shore:
+    intro: 阿拉斯加岸钓几乎都围绕鲑鱼：夏季粉鲑、狗鲑、银鲑洄游时，孵化场附近的海滩和港口（Juneau、Ketchikan、Seward、Valdez Allison Point、Homer Spit 潟湖、Kodiak 公路沿线）岸上就能钓，6–9 月最热闹。其次是港口码头和礁石上钓花羔红点鲑、黑石斑、真鳕。河里钓鲑鱼规定另成体系，本站不收，要去河里钓先看 ADF&G 各地区淡水规定。
+    rules:
+      - 要运动钓鱼执照；钓 king 要 King Salmon Stamp（只钓不留也要）。king、lingcod 等有年度限额的鱼，留下后立即填 harvest record。
+      - 海水里鲑鱼限额按地区不同：东南银鲑、粉鲑、狗鲑、红鲑各自每日 6 条（16 英寸以上），Cook Inlet、威廉王子湾其他鲑鱼合计 6 条、其中银鲑最多 3 条，Kodiak 公路沿线合计 5 条。king 年年由紧急令调整，东南部分地方春夏禁留，看当年 EO。
+      - 钩挂（snagging，故意钩鱼身）在多数淡水违法；海水里各区不同：Seward、威廉王子湾海水一般允许（Whittier 港、Cordova 部分区域除外），Bluff Point 以北的 Cook Inlet 海水禁止，Kodiak Mill Bay、Mission Beach 8/1–9/15 禁止。钩在嘴以外的鱼在禁止钩挂的地方必须放回。
+      - 东南区 2026 年 4–9 月在规定港口不能在海上把 lingcod、king、银鲑和底层石斑切片去头；全州新规定要求石斑、lingcod、king 的鱼片带皮。
+      - Personal use 的 dipnet（抄网捞红鲑，如 Kenai、Kasilof 河口）仅限阿拉斯加居民，需要居民执照加家庭许可证；非居民不能拿网、不能帮忙、也不能持有渔获。
+      - 东南孵化场 king 放流区（如 Ketchikan 的 Herring Cove、Thomas Basin，Juneau 的 Macaulay 一带）有单独的季节和限额，看当地 EO。
+    gear:
+      - 中重型旋转竿或路亚竿、Pixie 或 spinner（粉鲑、银鲑），浮漂配鲑鱼卵或鲱鱼
+      - 防滑胶靴、偏光镜、抄网
+      - 熊喷雾——鲑鱼季海滩和河口熊很多，鱼要及时处理，残骸按当地规定丢弃
+      - 运动钓鱼执照、King Salmon Stamp、harvest record
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak、阿拉斯加半岛、阿留申海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+      - title: ADF&G 东南区：禁止海上切片去头（NRID 4023）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4023
+      - title: ADF&G Kenai 河 personal use 渔业（仅限居民）
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreaSouthcentralkenaiSalmon.main
+      - title: ADF&G 执照常见问题（居民定义、谁需要执照）
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=license.general
+  boat:
+    intro: 出船是阿拉斯加海钓的主角：从 Homer、Seward、Whittier、Valdez、Kodiak、Ketchikan、Juneau、Sitka 等港口坐包船（charter）钓太平洋大比目鱼、黑石斑、黄眼石斑、lingcod，夏季拖钓 king 和银鲑，居民还能下笼抓蟹和虾。大比目鱼的包船规定比自驾严很多，而且东南（IPHC 2C 区）和中南、Kodiak（3A 区）不一样。水温常年很低，落水几分钟就有生命危险。
+    rules:
+      - 大比目鱼 2/1–12/31 开放。自驾（unguided）每日 2 条不限大小、持有 4 条。包船 2026 年：2C 区（东南，Yakutat 除外）每日 1 条、须 ≤34 英寸或 ≥80 英寸，6/18–9/10 每周四不能留；3A 区（Yakutat、Cook Inlet、Seward、威廉王子湾、Kodiak）每日 2 条、其中 1 条 ≤27 英寸，所有周三和 6/2–8/25 的周二不能留，每条船/每张包船许可每天只能跑一趟留大比目鱼的航次。船长和船员在包船时不能留大比目鱼；同一趟不能在 2C 和 3A 都留。
+      - 2026 年起包船客（18 岁以上）想留大比目鱼，每天要一张 $20 的联邦 Charter Halibut Stamp，由包船许可持有人买、船长验证；只钓不留或自驾不需要。大比目鱼船上最多切成 2 片腹肉、2 片背肉、2 块面颊肉，每块要带皮。不能替别人钓（no proxy）。
+      - 石斑：东南和 Cook Inlet、Seward、威廉王子湾的钓鱼船（不管钓什么）都必须带可用的深水放流器（descending device），不留的石斑要送回捕获深度或 100 英尺（东南取两者较浅）；Kodiak 手册里没有找到这条强制规定，但同样建议用。东南中层石斑每日 3 条，底层石斑（黄眼、copper、quillback 等）居民每日 1 条，非居民 2026 年只在 7/1–8/25 每日 1 条、全年 1 条；Cook Inlet、Seward、威廉王子湾每日 3 条、其中底层最多 1 条；Kodiak 每日 5 条（2026 年 EO 同种最多 2 条、黑石斑 1 条）。
+      - lingcod：东南 5/16–11/30（非居民有分区季节和年度 2 条、尺寸槽限制）；Cook Inlet、Seward 湾外、威廉王子湾 7/1–12/31 每日 1 条、须 ≥35 英寸（去头后 28 英寸）；Resurrection 湾内全年禁钓；Kodiak 7/1–12/31 每日 2 条。
+      - 包船船长和船员在客人在船上时不能留 king（东南、威廉王子湾）、lingcod（东南）和石斑（威廉王子湾）。
+      - 蟹虾：只能留公蟹。东南居民可按 personal use 下笼抓珍宝蟹、Tanner 蟹、帝王蟹和虾（帝王蟹仅限居民）；非居民珍宝蟹、Tanner 合计每日 3 只、虾每日 3 磅、帝王蟹禁捕。Cook Inlet 珍宝蟹、帝王蟹、虾关闭；威廉王子湾珍宝蟹、帝王蟹关闭；Kodiak 珍宝蟹 12 只、Tanner 6 只。捕虾、捕蟹多数要免费许可证并回报。浮标要写名字首字母和姓、住址、船号或船名。
+    gear:
+      - 救生衣（阿拉斯加水温常年在 4–12°C）、保暖防水衣、VHF
+      - 深水放流器（法定必备）
+      - 重型船竿、大圆钩、重铅（大比目鱼常在 100–300 英尺水深）
+      - 晕船药——外海、湾口常有涌浪
+      - 冷藏箱或请船家联系当地加工厂代为分切、冷冻、托运
+      - 运动钓鱼执照、King Salmon Stamp、harvest record
+    sources:
+      - title: NOAA Sport Halibut Fishing in Alaska（2026-03-25 更新）
+        url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+      - title: NOAA 2026 Regulations for Charter Halibut Anglers（2C / 3A 包船规定摘要）
+        url: https://www.fisheries.noaa.gov/s3/2026-03/2026-charter-halibut-reg-faqs-akro.pdf
+      - title: Federal Register 2026-05803：2026 年大比目鱼 Catch Sharing Plan 年度管理措施
+        url: https://www.federalregister.gov/documents/2026/03/25/2026-05803/pacific-halibut-fisheries-catch-sharing-plan-2026-annual-management-measures
+      - title: NOAA 2026-06-08：阿拉斯加包船钓大比目鱼新要求（Charter Halibut Stamp）
+        url: https://www.fisheries.noaa.gov/feature-story/new-requirements-halibut-charter-fishing-alaska
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak、阿拉斯加半岛、阿留申海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+  dive:
+    intro: 阿拉斯加潜水水冷（夏季表层一般也只有十摄氏度上下），要干衣，适合有冷水经验的人。东南（Ketchikan、Sitka、Juneau）和 Kachemak 湾、Resurrection 湾能潜，可以手抓蟹、采海参、海胆、扇贝，居民还能采鲍鱼和象拔蚌；海水里允许用鱼枪打鱼。夏季浮游生物多、冰川融水多时能见度常常很差，下水前问当地潜水店。
+    rules:
+      - 要运动钓鱼执照。海水里完全潜入水中或在水面游泳时可以用鱼枪（spear、speargun，不能带爆炸头）打鱼，季节、限额同钓鱼；淡水里不能用鱼枪。联邦规定大比目鱼也可以用鱼枪。
+      - 东南"其他贝类"（海参、海胆、章鱼等）不限量；岩扇贝每日 5 个、weathervane 扇贝 10 个。鲍鱼（pinto abalone）只准居民按 personal use 采，每日 5 个、≥3½ 英寸，不能用水肺或 hookah；象拔蚌居民每日 6 个；非居民鲍鱼、象拔蚌都禁采。
+      - 潜水抓蟹按螃蟹规定：只留公蟹、量好尺寸；在关闭的地方（Cook Inlet 珍宝蟹、帝王蟹，威廉王子湾珍宝蟹）潜水也不能抓。
+      - 中南（Cook Inlet、Seward、威廉王子湾）、Kodiak 的章鱼、海参、海胆等"其他贝类"一般不限量，但 Cook Inlet、Seward 的 butter clam、littleneck 关闭，Kachemak 湾 China Poot、Peterson Bay 禁采一切贝类。
+      - 港口、航道里船多，建议挂潜水旗、带浮标；Glacier Bay、Kenai Fjords 等国家公园水域另有公园规定。
+    gear:
+      - 干衣、厚头套、手套、潜水靴
+      - 潜水旗和浮标
+      - 潜水刀、网袋、量蟹尺
+      - 鱼枪（打鱼用）
+      - 潜伴——水冷流急，不要单独下水
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定（鱼枪、渔具）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册（贝类第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_shellfish.pdf
+mpa:
+  file: mpa-ak.geojson
+  source: NOAA / ADF&G
+  url: https://www.fisheries.noaa.gov/species/steller-sea-lion
+verified: 2026-12-19

@@ -1,0 +1,56 @@
+state: ak
+region: southern-southeast
+zone: ssei
+name_zh: Ketchikan 南公路岸钓（Mountain Point、Herring Cove、Thomas Basin）
+name_en: Ketchikan Roadside Shore Fishing (Mountain Point, Herring Cove, Thomas Basin)
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 55.29417
+  lng: -131.53863
+summary: Ketchikan 市区以南 South Tongass Highway 沿线的海水岸钓点。ADF&G 列出的热门点：Mountain Point（粉鲑）、Herring Cove（Whitman Lake 孵化场 king 回游区）、市中心的 Thomas Basin（Ketchikan Creek 出口，Deer Mountain 孵化场 king 回游）。6 月中到 7 月钓孵化场 king，7 月到 8 月初粉鲑最多。
+species:
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: ADF&G：孵化场 king 约 6 月中回到 Herring Cove 和 Thomas Basin，岸钓和船钓可以一直钓到 7 月；岸上常用大号旋转亮片、勺形亮片、鲱鱼、腌鱼卵和毛钩。只能留 28 英寸以上（终端区例外）。2026 年做法：Herring Bay 终端区（Hole-in-the-Wall 港南口到 Whitman Creek 以北半英里彩绘礁石标记一线以西，到 Herring Cove Creek 口）6/1–7/31 每日 3 条、不限尺寸、不计入非居民年度限额；Thomas Basin（Stedman St 桥到防波堤）6/1–6/14、Mountain Point 区（George、Carroll Inlet）6/8–6/14 提前开放，每日 1 条 ≥28 英寸；6/15–8/14 District 1 每日 1 条；4/1–6/14 其他海水禁留。2027 年孵化场区规定一般在 4 月底由 EO 公布。钓 king（放流也算）要买 King Salmon Stamp。
+  - id: pink-salmon
+    activities:
+      - shore
+    note: ADF&G：7 月大批回游，7 月到 8 月初岸上钓获率高，Mountain Point 和 Thomas Basin 最热门；用中号旋转亮片、勺形亮片或毛钩，亮粉色效果最好。≥16 英寸每日 6 条，小于 16 英寸另可留 10 条。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 夏末到秋季沿岸也能钓到，东南海水每日 6 条（≥16 英寸）。Herring Cove Creek 公路以下到 ADF&G 标记是淡水，8/10–12/31 才开放、鲑鱼合计每日 2 条，公路以上禁钓；本站不细写淡水规定。
+best_time: 孵化场 king 6 月中到 7 月；粉鲑 7 月到 8 月初；银鲑夏末到秋季。
+access: Thomas Basin 在市中心 Stedman Street 旁，紧挨邮轮码头。沿 South Tongass Highway 往南约 5 英里到 Mountain Point，再往南几英里到 Herring Cove（Whitman Lake 孵化场）。公路边找安全的地方停车，不要挡路。
+mpa:
+  status: none
+  note: 不在海洋保护区内。注意 Herring Cove Creek 公路以上禁钓，Thomas Basin 有单独的钓法限制（见 tips）。
+hazards:
+  - 鲑鱼回游时溪口一带常有熊出没。ADF&G 建议：钓到鱼时熊靠近就松线或剪线，不要和熊抢鱼；鱼不要丢在岸边，杀鱼后的鱼骨切小块丢进水流。
+  - 礁石湿滑、长满海藻，涨潮时退路可能被淹，注意潮水时间。
+tips:
+  - Thomas Basin（Stedman St 桥到防波堤）禁止 snagging（钩到嘴以外部位的鱼要立即放回），全年最多用两个单钩，可以用饵。
+  - 孵化场区的鲑鱼限额比外面宽：不要带着超过所在水域限额的鱼换地方钓。
+  - 阿拉斯加钓鱼执照：居民 18 岁以上、非居民 16 岁以上要买。
+sources:
+  - title: ADF&G Ketchikan Area – Chinook salmon marine fisheries（含 Ketchikan 终端区说明）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastKetchikan.fishingOpps&fishery=Chinook+salmon+marine+fisheries
+  - title: ADF&G Ketchikan Area – Pink Salmon
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastKetchikan.fishingOpps&fishery=Pink+Salmon
+  - title: ADF&G EO 1-KS-A-14-26：2026 年 Herring Bay 孵化场 king 限额放宽
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4028
+  - title: ADF&G EO 1-KS-A-14-26：2026 年 Ketchikan 孵化场区（Thomas Basin、Mountain Point、Carroll Inlet）开放 king
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4029
+  - title: ADF&G EO 01-KS-R-08-26：2026 年东南阿拉斯加与 Ketchikan 地区 king 规定（到 2027-04-30）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4013
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：Ketchikan 特别规定（Herring Cove Creek、Thomas Basin）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_ketchikan.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：海水一般规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+  - title: ADF&G Fishing in the Kodiak Area（熊出没时的钓鱼建议）
+    url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+verified: 2026-12-19
+tide_station: { id: "9450460", name: Ketchikan, distance_km: 6.9 }

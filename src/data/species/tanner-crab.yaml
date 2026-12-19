@@ -1,0 +1,115 @@
+name_zh: 雪蟹（Tanner 蟹）
+name_en: Tanner Crab
+scientific: Chionoecetes bairdi
+aliases: [ Tanner 蟹, 雪蟹, Tanner crab, bairdi, bairdi crab, snow crab（市场叫法） ]
+category: crab
+edibility: 5
+edibility_note: 腿肉细长、甜嫩多汁，比帝王蟹的肉更细、味道更鲜甜，是市场上 snow crab 里个头大、价格高的一种。
+activities: [ boat ]
+summary: 阿拉斯加湾和白令海的长腿蟹，市场上和近亲 opilio 雪蟹一起叫 snow crab（雪蟹），Tanner 蟹（bairdi）个头更大。只能出船放蟹笼到较深的泥沙底抓；阿拉斯加一些海区有休闲或自用捕捞，开放与否和规定每年看资源状况（见各州法规）。
+identification: |
+  背甲圆形略带三角、比较平，表面有小颗粒，背甲边缘有一些短刺；腿又长又扁，看得见 4 对步足加 1 对螯，两只螯差不多大。
+  活体背甲灰褐到红褐色，腹面白到奶黄，煮熟后橙红。大公蟹背甲宽可到约 7 英寸（约 18 cm），母蟹小得多。
+  和 opilio 雪蟹（C. opilio）很像：Tanner 蟹个头更大、分布更靠南（阿拉斯加湾、阿留申群岛、白令海东南部），opilio 多在白令海北部等更冷的水域；两种在白令海东南部会杂交，外形只能靠专业特征细分。
+lookalikes:
+  - name: opilio 雪蟹（Snow Crab）
+    scientific: Chionoecetes opilio
+    note: 外形几乎一样但个头较小，主要在白令海北部、楚科奇海等更冷的水域；市场上的 snow crab 多指它。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/89346030/medium.jpg
+      credit: (c) Totti, some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/89346030
+  - name: 红帝王蟹（Red King Crab）
+    species: red-king-crab
+    note: 全身尖刺、腿粗，从外面看只有 3 对步足，右螯明显比左螯大。
+  - name: 珍宝蟹（Dungeness Crab）
+    species: dungeness-crab
+    note: 背甲宽扁、横椭圆形，腿短粗，钳尖白色；多在较浅的沙底和海湾里。
+habitat: 北太平洋较深的泥沙底，水深从几十米到几百米都有：白令海东南部、阿留申群岛、阿拉斯加湾往南到不列颠哥伦比亚和美西北外海，亚洲一侧到堪察加和日本北部；阿拉斯加东南部、威廉王子湾、库克湾和 Kodiak 一带的峡湾和海湾里也常见。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: 出船放蟹笼（锥形或方形的 Tanner 蟹笼、虾蟹笼）到泥沙底，浸泡几小时到一夜再拉起；常和其他蟹一起上笼。
+  gear: 蟹笼、足够长的浮标绳（常要几十到上百米）和标好身份信息的浮标、绞盘、饵笼（鲱鱼、鳕鱼头、鱿鱼）、量蟹尺、手套、冰或活水箱。
+  best_time: 只能在当年公布的开放期内捕，开放时间和地区每年按资源状况决定（见各州法规）。
+  tips: 一般只准留达到最小尺寸的公蟹，母蟹和小蟹马上放回；阿拉斯加量 Tanner 蟹背甲宽时包括侧刺（和珍宝蟹不同），具体量法和尺寸以当地法规为准。
+eating:
+  taste: 腿肉细长成条、雪白，口感嫩、汁多，味道清甜；蟹身里的肉也很鲜。
+  prep: |
+    活蟹整只蒸或煮约 10–15 分钟；也可以先掀掉背甲、去掉内脏和鳃，把蟹身连腿分成两半再煮。
+    市售雪蟹腿多是煮熟冷冻的，解冻后蒸热几分钟就行。
+  recipes: [ 清蒸雪蟹腿, 蒜蓉黄油雪蟹腿, 雪蟹火锅, 雪蟹肉蒸蛋, 雪蟹肉炒饭, 雪蟹味噌汤 ]
+safety:
+  level: caution
+  notes:
+    - 螃蟹内脏（蟹黄）可能积累麻痹性贝毒或软骨藻酸，加热不能破坏；一般建议只吃蟹肉、去掉内脏再烹调。
+    - 背甲边缘和腿上有小刺，拆蟹戴手套。
+    - 冷水深水出船风浪大，拉笼时别让脚踩进绳圈；穿救生衣，注意失温。
+regulations:
+  ak:
+    status: restricted
+    status_note: Tanner 蟹（Chionoecetes bairdi）在东南全年大部分时间开放（居民限额宽、非居民很少），Kodiak 全年开放；Cook Inlet、Seward 和威廉王子湾只在秋冬按许可证开放，开放区域和限额每季由 ADF&G 公布。只能留公蟹，量背甲宽要连侧刺一起量（与珍宝蟹不同）。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。Cook Inlet、North Gulf Coast、威廉王子湾抓蟹另需免费的蟹类许可证并按期回报。
+    min_size: 东南、Kodiak ≥5½ 英寸；Cook Inlet、North Gulf Coast ≥4½ 英寸；威廉王子湾 ≥5 英寸。都是背甲直线宽、含侧刺。
+    bag_limit: 东南居民每日 30 只公蟹；东南非居民与珍宝蟹合计每日 3 只公蟹；Kodiak 每日 6 只公蟹；威廉王子湾法定每日 12 只公蟹；Cook Inlet、North Gulf Coast 按当季许可证。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+        open:
+          - from: 07-01
+            to: 06-15
+        note: 东南每年 6/16–6/30 关闭，其余时间开放。居民每船最多 4 个笼或 10 个蟹圈；非居民每船 4 笼或 10 圈。Tanner 蟹笼要有两个 ≥4¾ 英寸的逃生环。
+      - zones:
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Yakutat 区居民按 personal use 规定没有禁捕期（每船可用 20 个蟹圈）；非居民按东南规定 6/16–6/30 关闭。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open:
+          - from: 10-01
+            to: 02-28
+        note: 需许可证，3/15 前回报。开放区域、每日和年度限额、笼数写在当季许可证上。2025/26 季 Cook Inlet 为每日 3 只、年度 20 只、每船 1 笼；2026/27 季细节未能核实，出海前看 ADF&G 许可证和 EO。
+      - zones:
+          - pws
+        open:
+          - from: 10-01
+            to: 03-31
+        note: 需许可证。法定每日 12 只公蟹、≥5 英寸；开放区域、只能用蟹笼，法定每人、每船最多 2 笼，具体看当季许可证。2026/27 季是否有开放区域未能核实。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，每日 6 只公蟹、≥5½ 英寸；商业 Tanner 季开始前 14 天，有商业季的区段 25 英寻以深禁捕。
+    methods: 蟹笼、蟹圈、潜水、抄网、手线。所有蟹笼都要有会降解的棉线逃生口。
+    other:
+      - 母蟹和不够尺寸的公蟹要立即无伤放回；只能整只蟹（生或熟）带下船。
+      - Cook Inlet（含 North Gulf Coast）连接浮标和蟹笼的绳子不能浮在水面上。
+      - 东南包船的船长和船员在船被包期间不能放收自己的贝类渔具。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（第 40–45 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 东南 personal use Tanner 蟹规定
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreasoutheasttannerCrab.regs
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–84 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: 5 AAC 64.022 Kodiak 区限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: ADF&G 2026 西南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_shellfish.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/128946252/medium.jpg
+  credit: (c) smithsonian_marinegeo, some rights reserved (CC BY-NC-SA), uploaded by smithsonian_marinegeo
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/128946252

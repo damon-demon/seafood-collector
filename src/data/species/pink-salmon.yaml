@@ -7,11 +7,11 @@ fish_group: anadromous
 edibility: 3
 edibility_note: 肉色浅粉、脂肪少、肉质偏软，味道清淡；海里刚钓上的银亮鱼放血冰鲜后煎、烤、烟熏都不错，进河变色的就差很多。
 activities: [ shore, boat ]
-summary: 太平洋鲑鱼里个头最小、数量最多的一种，在华盛顿州主要只在奇数年洄游（Puget Sound 的粉鲑大年），鱼群一到，海滩、码头、小船上人人都能钓到，是新手入门鲑鱼钓的最好机会。
+summary: 太平洋鲑鱼里个头最小、数量最多的一种，在华盛顿州主要只在奇数年洄游（Puget Sound 的粉鲑大年），阿拉斯加则年年都有大量洄游；鱼群一到，海滩、码头、小船上人人都能钓到，是新手入门鲑鱼钓的最好机会。
 identification: |
   海洋期体色银亮，背部蓝绿；背上和尾鳍上下两叶都有大块椭圆形黑斑，这是最好认的特征。鳞片非常细小（比其他鲑鱼小得多），口腔白色、牙龈和舌头黑色，牙很少。
   个头小，常见 3–5 磅，最大约 12 磅（纪录可到 15 磅左右）。进河产卵时体色变暗、褐绿，公鱼背部隆起成明显的驼峰（humpy 之名由来），上颌弯钩。
-  生活史固定为 2 年，所以同一条河的粉鲑只在奇数年或偶数年出现；华盛顿州的粉鲑几乎都在奇数年洄游。
+  生活史固定为 2 年，所以同一条河的粉鲑只在奇数年或偶数年出现；华盛顿州的粉鲑几乎都在奇数年洄游；阿拉斯加奇数年和偶数年两个世代都很大，年年都有。
 lookalikes:
   - name: 银鲑（Coho / Silver Salmon）
     species: coho-salmon
@@ -27,15 +27,16 @@ lookalikes:
       credit: (c) Livan, some rights reserved (CC BY-NC), uploaded by Livan
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/264986338
-habitat: 北太平洋两岸都有，美西主要在华盛顿州和更北的河流产卵，俄勒冈以南很少。幼鱼孵出后几乎马上游到河口和近岸，在那里长几个月再出海；成鱼在海里待约一年半，夏末成群回到近岸、海湾，产卵多在大河干流和离海很近的支流下游，有的甚至在潮间带产卵。
+habitat: 北太平洋两岸都有，北美以阿拉斯加数量最多，其次是加拿大不列颠哥伦比亚和华盛顿州，俄勒冈以南很少。幼鱼孵出后几乎马上游到河口和近岸，在那里长几个月再出海；成鱼在海里待约一年半，夏末成群回到近岸、海湾，产卵多在大河干流和离海很近的支流下游，有的甚至在潮间带产卵。
 distribution:
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: |
     岸钓：鱼群沿海滩和岬角洄游时，从海滩、码头抛投粉色系的小型金属亮片、小铁板、小号 Buzz Bomb、粉色飞蝇或粉色章鱼裙配小浮漂，慢慢收线；粉鲑对粉色饵特别敏感。
     船钓：低速拖钓小号粉色章鱼裙或亮片配 flasher，鱼常在较浅的水层；也可以在鱼群前方停船抛投。
   gear: 岸钓用 8–9 英尺中轻型竿、8–12 磅线、⅓–¾ oz 粉色亮片或小铁板；船钓用中轻型拖钓竿、downrigger 或 diver、小号 flasher 和粉色饵。抄网、放血刀、冰。
-  best_time: 洄游年份（华盛顿州为奇数年）大约 7 月底到 9 月在海里和海湾，8 月中下旬最旺；9–10 月进河。清晨和涨潮前后鱼群最靠岸。
+  best_time: 洄游年份（华盛顿州为奇数年，阿拉斯加年年都有）大约 7 月底到 9 月在海里和海湾，8 月中下旬最旺；9–10 月进河。清晨和涨潮前后鱼群最靠岸。
   tips: 收线要慢、别用太大太快的饵；看到水面一群群跳出水的鱼就往那里打。鱼群大时海滩上人很多，注意甩竿间距。季节、限额、哪些水域开放各州每年不同，出发前查当地州渔业部门的鲑鱼规定。
 eating:
   taste: 肉色浅粉、脂肪少、纤维细，味道清淡；新鲜时不腥，放久了很快变软。
@@ -201,6 +202,53 @@ regulations:
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
       - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 阿拉斯加叫 pink 或 humpy，是全州数量最多的鲑鱼，7 月到 8 月中洄游，偶数年和奇数年数量差别很大（各地大小年不同）。孵化场附近海滩和港口岸上就能钓，适合新手。海水全年开放。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    min_size: 东南海水 ≥16 英寸算进粉鲑限额，小于 16 英寸的鲑鱼合计每日 10 条；中南、Kodiak 不限大小。
+    bag_limit: 东南每日 6 条、持有 12 条（与其他鲑鱼分开算）；Cook Inlet、Seward、威廉王子湾与银鲑、狗鲑、红鲑合计每日 6 条（威廉王子湾持有 12 条）；Kodiak 合计每日 5 条（公路沿线持有 5 条，远离公路持有 10 条）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南：≥16 英寸每日 6 条、持有 12 条。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 与其他鲑鱼（king 除外）合计每日 6 条、持有 6 条。运动钓到的粉鲑可以当饵，但计入限额（Seward 当饵的不能是活鱼）。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 与其他鲑鱼合计每日 6 条、持有 12 条。粉鲑、狗鲑可以当饵（不能是活鱼），但计入限额。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 公路沿线合计每日 5 条、持有 5 条；远离公路合计每日 5 条、持有 10 条。
+    other:
+      - 钩挂（snagging）规定各地不同，见银鲑说明；在河里钓按淡水规定，本站不收。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/555762103/medium.jpg

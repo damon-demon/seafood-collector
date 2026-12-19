@@ -24,6 +24,7 @@ habitat: 有遮蔽的海湾和河口里的沙滩、泥沙滩，也在砂砾、�
 distribution:
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 退潮时在靠近水线的湿沙上用四齿耙轻轻耙表层几厘米，碰到硬东西"咯噔"一下就是；软泥里有时用脚踩就能感觉到。也可以穿涉水裤在浅水潭和水道里耙。负潮时常能直接从沙面上捡。
   gear: 四齿园艺耙、量规（各州最小尺寸不同，见法规）、网袋或桶、潮靴或涉水裤。
@@ -130,6 +131,40 @@ regulations:
         url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 鸟蛤（Nuttall's cockle）在阿拉斯加属于"其他贝类"，东南、中南、Kodiak 都全年开放、不限量（中南手册只单独关闭了 butter clam 和 littleneck）。阿拉斯加卫生部建议不要吃自己在海滩采的贝类（贝毒）。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上；60 岁以上居民用 PID 卡）。
+    bag_limit: 不限量、不限大小。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 按各区"其他贝类"规定，全年开放、不限量。Kachemak 湾 China Poot（Shipwreck Cove）、Peterson Bay（Otter Rock）潮间带禁采一切贝类；东 Cook Inlet 海滩（Kenai 河口至 Homer Spit 尖端）手册写"所有挖蛤关闭"，那一段不要挖。
+    methods: 只能用耙、铲、手动 clam gun 或徒手。
+    other:
+      - 阿拉斯加卫生部：海滩采的贝类可能含麻痹性贝毒（PSP）等毒素，看外表分辨不出，没有特效治疗；州卫生部的建议是不吃自己在阿拉斯加海滩采的贝类，只有商业贝类有定期检测。报告中毒打 907-269-8000（下班后 1-800-478-0084）。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（"其他贝类"不限量）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: 阿拉斯加卫生部：贝类中毒
+        url: https://health.alaska.gov/en/education/shellfish-poisoning/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/253030401/medium.jpg

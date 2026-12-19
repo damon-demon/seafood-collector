@@ -110,5 +110,37 @@
     "url": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/marine-fishes-and-vertebrates/",
     "start": "Home » Fishing » Regulations » Marine Fishes and Other Vertebrates",
     "end": "About Us"
+  },
+  {
+    "id": "adfg-eo-juneau",
+    "state": "ak",
+    "name": "ADF&G 紧急令与公告：Juneau（含东南全区 king、石斑、捕虾公告）",
+    "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=4",
+    "start": "Emergency Orders and Press Releases",
+    "end": "Facebook"
+  },
+  {
+    "id": "adfg-eo-southern-kenai",
+    "state": "ak",
+    "name": "ADF&G 紧急令与公告：Southern Kenai（Homer、Cook Inlet 海水、竹蛏）",
+    "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=8",
+    "start": "Emergency Orders and Press Releases",
+    "end": "Facebook"
+  },
+  {
+    "id": "adfg-eo-pws",
+    "state": "ak",
+    "name": "ADF&G 紧急令与公告：Prince William Sound（Whittier、Valdez、捕虾季）",
+    "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=11",
+    "start": "Emergency Orders and Press Releases",
+    "end": "Facebook"
+  },
+  {
+    "id": "adfg-eo-kodiak",
+    "state": "ak",
+    "name": "ADF&G 紧急令与公告：Kodiak（石斑、lingcod、king）",
+    "url": "https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=area.list&AreaID=7",
+    "start": "Emergency Orders and Press Releases",
+    "end": "Facebook"
   }
 ]

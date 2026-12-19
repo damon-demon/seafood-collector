@@ -1,0 +1,50 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-north
+name_zh: Polly Creek 与 Crescent River Bar（西 Cook Inlet 竹蛏）
+name_en: Polly Creek & Crescent River Bar (West Cook Inlet Razor Clams)
+kind: beach
+activities:
+  - tidepool
+coords:
+  lat: 60.2840
+  lng: -152.4500
+summary: Cook Inlet 西岸没有公路的大沙滩，现在是阿拉斯加中南部唯一开放的竹蛏主产地（东岸海滩 2026 年全年关闭）。只能坐能横渡 Cook Inlet 的船（多从 Deep Creek 下水）或小型轮式飞机去，退大潮时在沙滩上找"show"（沙面小凹坑）挖。2026 年起每户都要领竹蛏许可。
+species:
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: 西 Cook Inlet 每人每日 10 加仑、持有 10 加仑，挖到的不论大小、破损都必须留下；每个家庭成员要自己挖。2026 年起要 Cook Inlet/North Gulf Coast 竹蛏家庭许可（每户一张，所有要挖的家人都写在上面，ADF&G 网店或手机 App 领），12/31 前网上报告（没挖也要报），不报下一年领不到。只能用手、耙、铲或手动 clam gun。ADF&G 说除 Polly Creek、Crescent River Bar 外，Silver Salmon 海滩和 Chinitna Bay 的 Clam Cove 也有人挖。
+best_time: 春夏的大负潮（满月、新月前后），船家通常在落潮时把船搁在沙洲上，涨潮前约有 4 小时可挖。
+access: 没有路。ADF&G：最常见从 Deep Creek 拖拉机下水场坐船横渡，也有从 Anchor Point 拖拉机下水场、Kenai River 码头和 Homer 港出发的，只有能横渡 Cook Inlet 的船才应该去；也可以坐小型轮式飞机降落在海滩上。Deep Creek 有船家做带挖竹蛏的航次（如 Ninilchik 的 Reel 'Em Inn – Cook Inlet Charters，cookinletcharters.com，(800) 447-7335：约 8–10 小时，落潮时把船搁在沙洲上，涨潮前约 4 小时可挖，提供工具；官网写"不限数量"是错的，以 ADF&G 规定为准，日期电话问）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。
+hazards:
+  - 横渡 Cook Inlet 往返约 60 英里，开阔水域风浪和潮流都很大，天气变坏要马上撤；船搁浅在沙洲上必须等潮水回来。
+  - 涨潮很快，挖得太远会被潮水截断；带潮汐表、看好时间。
+  - 阿拉斯加卫生部：非商业海滩的贝类没有贝毒检测，看外观分辨不出有没有毒，唯一可靠的办法是不吃自己采的贝类。竹蛏还可能有软骨藻酸（ASP）。贝类中毒报告电话 907-269-8000。
+  - 西岸荒野地带，注意棕熊，不要把渔获和垃圾留在海滩上。
+tips:
+  - 要阿拉斯加运动钓鱼执照（18 岁及以上居民、16 岁及以上非居民）加竹蛏家庭许可，执照和许可都要随身。
+  - 东 Cook Inlet（Kenai 河口到 Homer Spit 尖，包括 Clam Gulch、Ninilchik）竹蛏 2026 年全年关闭，ADF&G 说至少要到 2027 年春季调查后才可能重开，而且很可能还要关好几年。
+  - 船家网站写的"州里不限数量"是旧说法，现行规定是每人每日 10 加仑、要许可证。
+sources:
+  - title: ADF&G 2026-03-19：Cook Inlet 与 North Gulf Coast 竹蛏许可开始实施（西 Cook Inlet 每日 10 加仑）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4003
+  - title: ADF&G 2026-05-28：东 Cook Inlet 竹蛏 2026 年继续关闭（建议去 Polly Creek、Crescent River Bar）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+  - title: ADF&G Lower Cook Inlet Management Area – Fishing Opportunities（Razor Clams：West Cook Inlet）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps
+  - title: ADF&G 2026 Southcentral 法规手册：贝类（第 81–84 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+  - title: 5 AAC 58.022（(a)(14) 竹蛏）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: Alaska Department of Health：Shellfish Poisoning
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+  - title: Reel 'Em Inn – Razor Clamming
+    url: https://cookinletcharters.com/clams.html
+  - title: Reel 'Em Inn（首页）
+    url: https://cookinletcharters.com/
+verified: 2026-12-19
+tide_station: { id: "9456204", name: Tuxedni Channel, distance_km: 17.8 }

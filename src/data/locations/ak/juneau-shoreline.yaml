@@ -1,0 +1,70 @@
+state: ak
+region: northern-southeast
+zone: nse
+name_zh: 朱诺公路沿岸岸钓（Macaulay 孵化场、False Outer Point、Sheep Creek）
+name_en: Juneau Road-System Shoreline (Macaulay Hatchery, False Outer Point, Sheep Creek)
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 58.33028
+  lng: -134.47113
+summary: 朱诺公路沿线的海水岸钓点：Gastineau Channel 边的 Macaulay 孵化场（DIPAC，旁边有 Wayside Park 钓鱼码头）、Sheep Creek、Fritz Cove、Auke Bay、Douglas 岛北端的 False Outer Point、Point Louisa、Amalga Harbor 等。4–6 月钓海鳟（Dolly Varden）和野生 king，6–8 月孵化场 king，7 月中到 8 月中孵化场狗鲑最多，秋季银鲑。
+species:
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: ADF&G：4–6 月在 False Outer Point（Douglas 岛）、Point Louisa、The Breadline、Gastineau Channel 岸钓 king，岸上常用小香蕉铅抛鲱鱼，或大号亮色旋转亮片、勺形亮片、毛钩；但 2026 年朱诺附近海水 4/1–6/14 禁留，只能放流。孵化场 king 约 6 月第一周回到 Auke Bay、Fritz Cove、Macaulay 孵化场一带，季节后段以岸钓为主；2026 年孵化场指定区 6/1–8/31 每日 4 条、不限尺寸、不计入非居民年度限额。2026 年 7/1–8/31 Wayside Park 钓鱼码头 300 码内禁钓 king（保证孵化场亲鱼）。2027 年规定春季公布。钓 king（放流也算）要买 King Salmon Stamp。
+  - id: chum-salmon
+    activities:
+      - shore
+    note: ADF&G：孵化场狗鲑沿公路一带密度很高，7 月中到 8 月中最好，Sheep Creek、Macaulay 孵化场、Amalga Harbor 放流点附近；岸上用中号亮色旋转亮片、勺形亮片和毛钩。每日 6 条（≥16 英寸）、持有 12 条。
+  - id: pink-salmon
+    activities:
+      - shore
+    note: ADF&G：7 月大批粉鲑聚在 Echo Cove（朱诺以北约 40 英里、公路尽头），岸上船上都能钓，用中号旋转亮片、勺形亮片、毛钩，亮粉色最好。每日 6 条（≥16 英寸），小于 16 英寸另可 10 条。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 秋季沿岸和孵化场附近都能钓到。2026 年 North Gastineau Channel（Macaulay 孵化场附近）8 月底为保证亲鱼临时禁钓，9/19–12/31 重开，银鲑每日 6 条、不限尺寸。
+  - id: dolly-varden
+    activities:
+      - shore
+    note: ADF&G：4–6 月 Dolly Varden 从湖里出海，进 Gastineau Channel 截吃鲑鱼苗；入口有 Sheep Creek、Juneau–Douglas 大桥下、Salmon Creek、Lemon Creek、North Douglas 的 5 英里和 9 英里步道口；用小号旋转亮片、勺形亮片或仿鲑鱼苗毛钩。朱诺公路沿岸 ¼ 英里内的海水每日只能留 2 条（不是东南通用的 10 条）；Auke Bay 4/1–5/31 禁钓 Dolly Varden。
+best_time: Dolly Varden 4–6 月；野生 king 4–6 月（2026 年 6/14 前只能放流），孵化场 king 6–8 月；狗鲑 7 月中到 8 月中；银鲑秋季。
+access: Macaulay 孵化场在市区西北、Salmon Creek 口的 Gastineau Channel 边；Sheep Creek 在市区东南的 Thane Road 一带；False Outer Point 在 Douglas 岛北端（North Douglas Highway）；Fritz Cove、Auke Bay、Point Louisa 在往 Auke Bay 的 Glacier Highway 一带；Amalga Harbor 在 Glacier Highway 更北段。
+mpa:
+  status: none
+  note: 不在海洋保护区内，但有多处特别规定：Auke Bay（Waydelich Creek 到 Auke Creek 口以南 ¼ 英里标记一线以东）禁钓红鲑、禁止 snagging；Auke Creek 口 200 码内禁 snagging、禁钓红鲑；Wayside Park 钓鱼码头 150 英尺内禁 snagging。
+hazards:
+  - 鲑鱼回游期溪口常有熊，鱼不要放在岸边；ADF&G 建议熊靠近时松线或剪线，不要和熊抢鱼。
+  - 潮差大，退潮时 Gastineau Channel 一带露出大片滩地，涨潮回得快，不要走太远。
+tips:
+  - 朱诺公路沿岸 ¼ 英里内的海水：cutthroat/rainbow 合计每日 2 条（14–22 英寸），Dolly Varden 每日 2 条。
+  - 孵化场区的 king 限额比外面宽，不要带着超过所在水域限额的鱼换地方钓。
+  - 阿拉斯加钓鱼执照：居民 18 岁以上、非居民 16 岁以上要买；钓 king 另买 King Salmon Stamp。
+sources:
+  - title: ADF&G Juneau Area – Chinook Salmon Marine Fisheries
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastJuneau.fishingOpps&fishery=Chinook+Salmon+Marine+Fisheries
+  - title: ADF&G Juneau Area – Chum salmon
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastJuneau.fishingOpps&fishery=Chum+salmon
+  - title: ADF&G Juneau Area – Gastineau Channel Dolly Varden
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastJuneau.fishingOpps&fishery=Gastineau+Channel+Dolly+Varden
+  - title: ADF&G Juneau Area – Echo Cove pink salmon
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastJuneau.fishingOpps&fishery=Echo+Cove+pink+salmon
+  - title: ADF&G EO 01-KS-R-08-26：2026 年东南阿拉斯加与朱诺/Glacier Bay 地区 king 规定（到 2027-04-30）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4010
+  - title: ADF&G EO 1-KS-E-12-26：2026 年朱诺孵化场指定区 king 开放
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4025
+  - title: ADF&G EO 1-KS-E-18-26：2026 年 Macaulay 孵化场（Wayside Park 码头）禁钓 king
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4064
+  - title: ADF&G EO 1-CO-E-30-26：North Gastineau Channel 9/19 重开
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4115
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：Juneau–Glacier Bay 特别规定（第 22–23 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_juneau_glacierbay.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：海水一般规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+  - title: ADF&G Fishing in the Kodiak Area（熊出没时的钓鱼建议）
+    url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+verified: 2026-12-19
+tide_station: { id: "9452210", name: Juneau, distance_km: 5 }

@@ -1,0 +1,110 @@
+name_zh: 红鲑
+name_en: Sockeye Salmon
+scientific: Oncorhynchus nerka
+aliases: [ 红鲑鱼, 红大马哈鱼, 红三文鱼, Sockeye, Red Salmon, reds, 三文鱼 ]
+category: fish
+fish_group: anadromous
+edibility: 5
+edibility_note: 肉色最红、油脂丰富、味道浓郁，是"三文鱼味"最重的一种；海里和刚进河的银亮鱼最好吃。
+activities: [ shore, boat ]
+summary: 肉色最红、风味最浓的太平洋鲑鱼之一，主要吃浮游动物，在海里很少咬假饵，休闲钓多在河里成群上溯时进行；阿拉斯加是全世界最大的红鲑产地，有的地方还有限居民参加的抄网自用渔业（见各州法规）。
+identification: |
+  海洋期体色银亮，背部钢蓝到蓝绿色，背上和尾鳍上没有明显的黑点（最多只有极细小的斑点），这是和帝王鲑、银鲑、粉鲑最直观的区别。
+  鳃耙（第一鳃弓内侧的梳状骨刺）又多又长又细密，约 30–40 根，适合滤食浮游动物；其他太平洋鲑鱼的鳃耙少而粗短。常见 5–8 磅，体长约 18–24 英寸（约 45–60 cm）。
+  进河产卵时身体变成鲜红色、头部橄榄绿，公鱼背部隆起、上颌长出弯钩（kype），非常醒目。
+  一辈子住在湖里、不下海的陆封型叫 kokanee，个头小得多。
+lookalikes:
+  - name: 狗鲑（Chum Salmon）
+    species: chum-salmon
+    note: 同样没有明显黑点，但个头通常更大、尾柄更细，海洋期尾鳍上有银色放射状条纹；鳃耙少而粗短。进河后体侧是紫红和墨绿相间的竖斑，公鱼长出大犬牙，不是红鲑那样整体鲜红。
+  - name: 银鲑（Coho Salmon）
+    species: coho-salmon
+    note: 背上和尾鳍上叶有小黑点，牙龈白色；进河后体侧暗红、头背墨绿，但没有红鲑那么鲜红。
+  - name: 粉鲑（Pink Salmon）
+    species: pink-salmon
+    note: 个头小，鳞片极细，尾鳍上下两叶都有大块椭圆形黑斑，一眼就能和没有黑点的红鲑分开。
+habitat: 北太平洋两岸都有，北美从阿拉斯加到哥伦比亚河水系都有洄游，阿拉斯加布里斯托湾（Bristol Bay）是全世界最大的红鲑产区。和其他鲑鱼不同，大多数红鲑要在有湖泊的水系里产卵，幼鱼在湖里长 1–2 年再下海；成鱼在海里待 1–3 年，夏季成群回到出生的水系，常沿着岸边浅水和河里急流上溯。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: |
+    河里：红鲑在河里几乎不主动咬饵，常用的方法是在齐膝深的急流里，用较重的铅和较长的子线挂一只简单的飞蝇或裸钩，顺着水流贴底漂过鱼群，让子线从鱼嘴里"滑过"钩住嘴边（俗称 flossing，阿拉斯加 Kenai 一带叫 Kenai flip）。很多地方规定淡水里必须钩在嘴部，钩到身体其他部位（snagging）的鱼要马上放回，以当地法规为准。
+    海里：很少咬饵，少数地方会在鱼群洄游路线上用 dodger 配粉红色小章鱼裙慢速拖钓。
+    抄网：阿拉斯加有只限居民参加的 personal use 抄网渔业（如 Kenai、Kasilof 河口和 Copper River 的 Chitina 一带），需要居民执照和许可证，规则见阿拉斯加法规。
+  gear: 河里用 8–9 英尺中重型竿、15–25 磅主线、6–10 英尺子线，按水流配 ¼–1 oz 铅，挂简单的鲑鱼飞蝇（如 Russian River fly）或裸钩；涉水裤、抄网、放血刀和冰。
+  best_time: 各水系时间不同；阿拉斯加多数红鲑在 6 月中到 8 月进河，Kenai、Russian River 等地常分早晚两波，7 月中下旬前后最旺。
+  tips: 鱼群密集时岸边人很多，并排站好、顺着同一方向漂，甩竿前看清身后别伤人。钓上马上放血冰鲜。熊多的河（如 Russian River）按当地规定处理鱼和内脏（通常要剁碎扔进急流），不要把鱼留在岸边。
+eating:
+  taste: 肉色深红、油脂丰富、风味浓，肉质比帝王鲑紧实，煎、烤、烟熏都香。
+  prep: |
+    钓上马上切鳃放血、冰鲜；进河久、颜色变红变暗的鱼肉质变软变淡。
+    野生鲑鱼可能有异尖线虫（Anisakis），想做刺身必须先冷冻（-20°C / -4°F 以下至少 7 天）。
+  recipes: [ 香煎红鲑, 盐烤三文鱼, 三文鱼刺身（先冷冻）, 自制烟熏三文鱼, 三文鱼炒饭, 三文鱼头味噌汤 ]
+safety:
+  level: caution
+  notes:
+    - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
+    - 河里涉水注意急流和冷水，水深过膝就别往前走；红鲑河道常有棕熊，结伴出行、发出声音、带防熊喷雾。
+regulations:
+  ak:
+    status: open
+    status_note: 红鲑（sockeye、red salmon）在海里很少咬钩，运动钓多在河里；海边最有名的是 Kenai、Kasilof 河口 7 月的 personal use dipnet（抄网捞），仅限阿拉斯加居民。海水运动钓全年开放，限额与其他鲑鱼合计。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。Personal use dipnet 另需阿拉斯加居民执照（60 岁以上居民用 PID 卡、伤残退伍军人用 DV 卡）加 Upper Cook Inlet Personal Use 家庭许可证（每户一张），非居民不能参加。
+    min_size: 东南海水 ≥16 英寸算进红鲑限额；中南、Kodiak 不限大小。
+    bag_limit: 运动钓：东南每日 6 条、持有 12 条；Cook Inlet、Seward、威廉王子湾与其他鲑鱼合计 6 条；Kodiak 公路沿线合计 5 条、其中红鲑最多 2 条。Personal use（仅限居民）：Upper Cook Inlet 每户每年 25 条（户主）加每位家庭成员 10 条，是运动钓限额以外另算的。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南：≥16 英寸每日 6 条、持有 12 条。东南的 personal use 红鲑渔业按各河流许可证，本站不收。
+      - zones:
+          - cook-inlet-north
+        area: Kenai 河口与 Kasilof 河口 personal use dipnet（仅限阿拉斯加居民）
+        activities:
+          - shore
+        open:
+          - from: 06-25
+            to: 08-07
+        note: 仅限阿拉斯加居民。Kenai 河口 dipnet 7/10–7/31、每天 6:00–23:00，从岸上（河口南北两侧海滩）或船上（Kenai City Dock 至 Warren Ames 桥，禁用非直喷二冲程马达）；Kasilof 河口 dipnet 6/25–8/7 全天，岸上或船上。抓到 king 不能拿出水、立即放回。每条鱼要立即剪掉尾鳍上下两尖并记在许可证上，8/31 前网上回报（没去也要报）。网框任意两点距离不超过 5 英尺。每年开放时间可能被 EO 调整。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+        area: 海水运动钓
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 与其他鲑鱼（king 除外）合计每日 6 条（威廉王子湾持有 12 条）。Kachemak 湾 China Poot Creek 有居民 personal use dipnet（6/15–8/15，每日 6 条红鲑，不需要许可证但要居民执照）。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 公路沿线合计每日 5 条、持有 5 条，其中红鲑最多 2 条；远离公路合计每日 5 条、持有 10 条。
+    other:
+      - 非居民不能拿 personal use 的网、不能帮忙清理这类渔获，也不能驾驶用于 personal use 的船。
+      - Personal use 的鱼只能自用，不能卖或交换。
+    sources:
+      - title: ADF&G 2026 中南区法规手册：Personal Use 鱼类渔业（第 77–80 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_personaluse_finfish.pdf
+      - title: ADF&G Kenai 河 personal use 渔业
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreaSouthcentralkenaiSalmon.main
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/588206658/medium.jpg
+  credit: (c) TunaSimp, some rights reserved (CC BY-NC), uploaded by TunaSimp
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/588206658

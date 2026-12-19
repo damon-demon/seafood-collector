@@ -1,0 +1,67 @@
+state: ak
+region: seward
+zone: north-gulf-coast
+waters:
+  - resurrection-bay
+name_zh: Seward 海滨与 Lowell Point 岸钓
+name_en: Seward Waterfront & Lowell Point Shore Fishing
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 60.1040
+  lng: -149.4395
+summary: Seward 镇前沿 Resurrection Bay 西岸从小船港、海滨公园到 Sea Life Center，再往南到 Lowell Point，都可以从岸上钓。夏季银鲑、粉鲑贴岸，Seward 潟湖出水口（当地叫"culvert"）外的海水是热门点；真鳕夏天在 Sea Life Center 和 Lowell 瀑布溪口附近很多。不用坐船。
+species:
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 8 月到 9 月最好，ADF&G 周报说潟湖出水口（culvert）外、小船港外、镇前和 Sea Life Center 一带都有，涨潮最好。湾内每日 6 条、可以全是 coho。North Gulf Coast 海水允许 snagging，也可以抛大号亮片和旋转亮片。
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: 回 Seward 潟湖的放流 king，初夏在潟湖出水口外的海水能钓到，涨落潮时抛旋转亮片或亮片。湾内 5/1–8/31 每日 2 条、9/1–4/30 每日 1 条，不计年限额，但要 King Salmon Stamp。
+  - id: pink-salmon
+    activities:
+      - shore
+    note: 夏季贴岸，计入其他鲑鱼每日 6 条。
+  - id: sockeye-salmon
+    activities:
+      - shore
+    note: ADF&G 2026 年周报：初夏湾顶 Resurrection River 河口红鲑很好钓，Spring Creek 一带也有。数量每天变化大，孵化场成本回收船也在捕。
+  - id: pacific-cod
+    activities:
+      - shore
+    note: ADF&G 周报：夏天湾内真鳕和狭鳕很多，在 Sea Life Center、Lowell（瀑布）溪口、Lowell Point 或 Tonsina Creek 附近用小块鲱鱼贴底钓。不限量。
+  - id: dolly-varden
+    activities:
+      - shore
+    note: North Gulf Coast 每日 5 条、不限大小；多在溪口附近。
+best_time: king 初夏；红鲑 6–7 月；粉鲑、银鲑 7 月底到 9 月（8 月 Seward 银鲑大赛）；真鳕整个夏天。看潮水，涨潮前后最好。
+access: 海滨步道沿 Ballaine Blvd 从小船港往南到 Sea Life Center，路边有停车场和海滨公园露营地。Lowell Point 在镇南，沿 Lowell Point Rd 开约 2 英里。
+mpa:
+  status: none
+  note: 不在保护区内。但 Seward 潟湖和出水溪本身只开放给 15 岁及以下的青少年，成人只能在出水口外的海水里钓。
+hazards:
+  - 岸边礁石湿滑，涨潮快，不要走到会被潮水截断的礁石上。
+  - 旺季 culvert 一带人多，snagging 时注意旁边的人。
+tips:
+  - 湾内全年禁钓 lingcod，误钓要立即放回。
+  - Seward 潟湖和出水溪青少年专场：king 6/17 起、银鲑 8/25 起（2026 年都用紧急令延长过），只准 15 岁及以下，每条线只准一个钩（单钩或三本钩）、可以用饵，不能 snagging。
+  - 河里（Resurrection River、Spring Creek 等淡水）钓鲑鱼按淡水规定（king 全年禁钓、只准无饵单钩假饵、淡水不准 snagging），本站不收，去之前看 ADF&G North Gulf Coast 规定。
+  - 硬壳蛤在 North Gulf Coast 关闭；采贻贝、其他贝类不限量，但阿拉斯加卫生部提醒非商业海滩的贝类没有贝毒检测。
+sources:
+  - title: ADF&G North Gulf Coast 每周钓况（2026 年各期：culvert、Sea Life Center、Lowell Point 等岸钓点）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.ReportDetail&area_key=22
+  - title: ADF&G North Gulf Coast (Seward) Management Area
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralNorthGulfCoast.main
+  - title: ADF&G 2026 Southcentral 法规手册：North Gulf Coast（第 70–73 页，含 Seward 潟湖青少年专场）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_north_gulf_coast.pdf
+  - title: 5 AAC 58.022（(b)(3) Resurrection Bay 湾内规定）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: Kenai Fjords National Park – Fishing（Seward 一带可以岸钓，要州执照）
+    url: https://www.nps.gov/kefj/planyourvisit/fishing.htm
+  - title: Alaska Department of Health：Shellfish Poisoning
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+verified: 2026-12-19
+tide_station: { id: "9455090", name: "Seward, Resurrection Bay", distance_km: 1.8 }

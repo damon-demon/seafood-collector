@@ -6,7 +6,7 @@ category: urchin-cucumber
 edibility: 4
 edibility_note: 海胆黄（性腺）橙黄、味甜浓，北大西洋的绿海胆是日本 uni 市场的重要来源之一；个头比红海胆小，一个出黄不多。
 activities: [ dive, tidepool ]
-summary: 北方冷水里的绿色小海胆，美西主要在华盛顿州的海峡、群岛和 Puget Sound 一带，潜水或极低潮时在礁石上能找到，海胆黄鲜甜。
+summary: 北方冷水里的绿色小海胆，美西主要在阿拉斯加和华盛顿州的海峡、群岛和 Puget Sound 一带，潜水或极低潮时在礁石上能找到，海胆黄鲜甜。
 identification: |
   壳（test，不含刺）略扁的圆球形，一般直径约 2 英寸（5 cm），最大约 3½ 英寸（约 9 cm）。棘短、细而密，绿色到黄绿色，有时带一点褐色或紫色调。
   比紫海胆的棘更细更短、排得更密，整体颜色是绿而不是鲜紫；比红海胆小得多。
@@ -20,6 +20,7 @@ lookalikes:
 habitat: 礁石底、碎石底和海藻（kelp）床，从潮间带低位一直到很深的水里都有，常聚在水流强的海峡和岬角附近；能耐较低的盐度，所以在海湾深处也能生活。北大西洋和北太平洋的冷水里都有，美西主要分布在阿拉斯加到华盛顿州（Puget Sound、San Juan 群岛、Juan de Fuca 海峡），更南很少。
 distribution:
   wa: [ strait-islands, north-sound, south-sound ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 潜水（自由潜或水肺）在礁石和海藻床里用手或海胆耙捡起、放进网袋；极低负潮时在潮间带最低处的石头底下偶尔能捡到。
   gear: 厚手套（防刺）、网袋、潜水刀或海胆耙；潜水需厚湿衣或干衣、配重、潜水旗。处理用厨房剪刀、小勺、冰盐水。
@@ -72,6 +73,37 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
       - title: eRegulations：Marine Preserves, Conservation and Shellfish Protection
         url: https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 绿海胆在阿拉斯加休闲规定里没有单列，按"其他贝类"处理：东南、中南、Kodiak 都全年开放、不限量。多靠潜水采，极低潮时偶尔能在潮间带最低处找到。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 不限量、不限大小（东南"未列出的其他贝类"、中南"其他贝类"、Kodiak 5 AAC 64.022(a)(13)）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放、不限量。Kachemak 湾 China Poot（Shipwreck Cove）、Peterson Bay（Otter Rock）潮间带禁采一切贝类。
+    other:
+      - 商业潜水渔业的季节和区域与休闲无关；休闲采的不能卖、不能交换。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/60003/medium.jpg

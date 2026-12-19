@@ -1,0 +1,102 @@
+name_zh: 花羔红点鲑（海鳟）
+name_en: Dolly Varden
+scientific: Salvelinus malma
+aliases: [ 海鳟, 红点鲑, 花羔, Dolly, Dolly Varden char, sea-run Dolly Varden, char ]
+category: fish
+fish_group: anadromous
+edibility: 3
+edibility_note: 肉色白到橙粉、细嫩，味道清淡，有一点鳟鱼的清香；个头小，适合整条煎或烤。
+activities: [ shore ]
+summary: 鲑科红点鲑属的小型鱼，海洋洄游型（sea-run）春夏在河口、海滩和码头边追食鲑鱼幼鱼，岸钓容易上钩，适合新手和带孩子。北美从阿拉斯加北极海岸到华盛顿州都有，阿拉斯加最常见。
+identification: |
+  身体细长、鳞片极细，背部橄榄绿到褐色，体侧散布浅色（乳白、粉红到红色）的圆点，身上没有黑色斑点——这是红点鲑（char）和鳟鱼、鲑鱼（浅色底上带黑点）最大的区别。
+  海洋洄游型在海里时体色银亮，粉红斑点很淡；进河产卵时公鱼腹部变成鲜橙红色，下颌长出弯钩，胸鳍、腹鳍、臀鳍前缘有醒目的白边。常见 1–3 磅，体长约 12–20 英寸（约 30–50 cm）。
+  和北极红点鲑（Arctic char）外形、体色几乎一样，野外很难分，要数鳃耙、幽门盲囊等才能可靠区分。
+lookalikes:
+  - name: 北极红点鲑（Arctic Char）
+    scientific: Salvelinus alpinus
+    note: 外形和体色几乎一样，野外很难分；多住在湖泊里，阿拉斯加西部和北部较多。很多地方的规定把两种放在一起管理。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/570698345/medium.jpg
+      credit: (c) oblio1953, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/570698345
+  - name: 牛鳟（Bull Trout）
+    scientific: Salvelinus confluentus
+    note: 头更大更扁、嘴更大，多在内陆河湖，华盛顿等地和花羔红点鲑同域、很难分；美国本土 48 州的牛鳟被联邦《濒危物种法》列为受威胁物种。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/68426389/medium.jpg
+      credit: (c) Ernest Keeley, some rights reserved (CC BY-NC), uploaded by Ernest Keeley
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/68426389
+  - name: 割喉鳟（Coastal Cutthroat Trout）
+    scientific: Oncorhynchus clarkii clarkii
+    note: 浅色身体上有很多黑点，下颌下方有红色或橙色条纹；常和海鳟在同一片河口出现。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/81804399/medium.jpg
+      credit: (c) dmtptp, some rights reserved (CC BY-NC)
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/81804399
+habitat: 北太平洋两岸的冷水河流和沿岸：北美从阿拉斯加北极海岸、阿留申群岛到不列颠哥伦比亚和华盛顿州。海洋洄游型春季冰融后下海，夏季在河口、海滩和海湾近岸觅食，不太往外海去；夏末秋初回到河里产卵，冬季多在湖泊或大河里过冬。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: |
+    岸钓：春夏在河口、海滩、码头边抛投小号亮片、旋转亮片（spinner）或小铁板；也可以用模仿鲑鱼幼鱼的飞蝇。
+    河里：夏末秋初跟着洄游的鲑鱼进河，在鲑鱼产卵场下游吃散落的鱼卵，这时用鱼卵色的珠子（bead）或鱼卵飞蝇最有效；淡水规定另算。
+  gear: 6–7 英尺轻型或超轻型竿、4–8 磅线、1/8–1/3 oz 亮片或小铁板；飞钓用 5–6 号竿；用无倒刺钩方便放生。
+  best_time: 春季（阿拉斯加约 4–6 月）鲑鱼幼鱼下海时在河口和海滩最好钓；夏季在近岸觅食；夏末秋初鲑鱼洄游进河时跟进河里。涨潮前后、清晨最好。
+  tips: 鱼小好钓，适合新手；要放生的鱼尽量不出水、快速摘钩。季节、限额和能用的钓具以当地州法规为准。
+eating:
+  taste: 肉质细嫩、味道清淡带一点鳟鱼香，脂肪不多。
+  prep: |
+    去内脏，刮干净腹腔里的血线；个头小，整条煎、烤或包锡纸烤都方便。
+    野生鲑鳟鱼可能带异尖线虫、裂头绦虫等寄生虫，一定要煮熟；想生吃必须先冷冻（-20°C / -4°F 以下至少 7 天）。
+  recipes: [ 香煎海鳟, 盐烤红点鲑, 锡纸柠檬黄油烤鳟鱼, 豆豉蒸鳟鱼, 自制烟熏鳟鱼 ]
+safety:
+  level: caution
+  notes:
+    - 野生鲑鳟鱼可能带寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
+    - 阿拉斯加的河口和河边常有棕熊，结伴出行、发出声音、带防熊喷雾；涉水注意急流和冷水。
+regulations:
+  ak:
+    status: open
+    status_note: 花羔红点鲑（Dolly Varden，海鳟）春夏在河口、海滩附近觅食，常跟着鲑鱼群吃鱼卵，岸钓时经常钓到。海水全年开放。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 东南、威廉王子湾、Kodiak 每日 10 条、持有 10 条；Cook Inlet 和 North Gulf Coast（Seward）每日 5 条、持有 5 条。都不限大小。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 每日 10 条、持有 10 条，不限大小（威廉王子湾与北极红点鲑 Arctic char 合计）。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 每日 5 条、持有 5 条，不限大小（North Gulf Coast 与 Arctic char 合计）。
+    other:
+      - 进河里钓按各河流淡水规定（很多河流春季只准用无饵假饵，部分河段有尺寸或季节限制），本站不收。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册（Cook Inlet、North Gulf Coast、威廉王子湾）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/3448799/medium.jpg
+  credit: (c) Bering Land Bridge National Preserve, some rights reserved (CC BY-SA)
+  license: CC-BY-SA
+  source_url: https://www.inaturalist.org/photos/3448799

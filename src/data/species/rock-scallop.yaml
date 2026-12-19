@@ -27,6 +27,7 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast ]
 how_to:
   methods: 潜水（自由潜或水肺；加州 Yankee Point 以北也可以用水肺）在礁石缝、岩壁和石头底部找张开的橙色外套膜，用潜水刀或 abalone iron 插进壳底与岩石的粘合处撬下来。
   gear: 潜水刀或合规的 abalone iron（加州法规只允许手、潜水刀和 abalone iron）、厚手套、网袋、潜水灯（照岩缝）、潜水服和配重。
@@ -100,6 +101,31 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
       - title: WA DOH 贝类安全地图（Shellfish Safety Map）
         url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 岩扇贝（rock scallop，手册写作 Hinnites sp.）在阿拉斯加主要见于东南，多靠潜水在礁石上采。东南居民、非居民每日都是 5 个。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 东南每人每日 5 个岩扇贝（持有限额等于日限额）；另外 weathervane 扇贝每日 10 个（Yakutat 区居民 50 个），其他扇贝不限量。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，居民、非居民都是每日 5 个。
+    methods: 潜水、抄网或徒手。
+    other:
+      - 阿拉斯加卫生部建议不要吃自己采的贝类（贝毒）。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: 阿拉斯加卫生部：贝类中毒
+        url: https://health.alaska.gov/en/education/shellfish-poisoning/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/255234829/medium.jpg

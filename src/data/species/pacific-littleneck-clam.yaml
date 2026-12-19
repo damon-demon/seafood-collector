@@ -38,6 +38,7 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 负潮时在海湾砂砾滩用短耙或小叉翻开表层 5–20 cm 的沙石，捡出蛤，当场用量规量，不够尺寸（加州 1.5 英寸）的立即埋回。
   gear: 短柄耙或挖蛤叉、量规（加州 1.5 英寸，必须随身带）、每人一个网袋或桶、手套、潮靴。
@@ -168,6 +169,54 @@ regulations:
         url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: littleneck（小颈蛤）在东南、威廉王子湾、Kodiak 全年开放、不限量；Cook Inlet（含 Kachemak 湾）和 North Gulf Coast（Seward）休闲关闭。注意阿拉斯加卫生部建议不要吃自己在海滩采的贝类（贝毒）。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上；60 岁以上居民用 PID 卡）。
+    bag_limit: 东南、威廉王子湾、Kodiak 不限量、不限大小。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南属"未列出的其他贝类"，居民、非居民都不限量、不限大小。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open: []
+        note: Cook Inlet、Kachemak 湾和 North Gulf Coast 的 butter clam、littleneck 休闲关闭。Kachemak 湾 China Poot（Shipwreck Cove）、Peterson Bay（Otter Rock）潮间带禁采一切贝类。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放、不需要许可证、不限量。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 属"其他贝类"，全年开放、不限量、不限大小。
+    methods: 只能用耙、铲、手动 clam gun 或徒手。
+    other:
+      - 阿拉斯加卫生部：海滩采的贝类可能含麻痹性贝毒（PSP）等毒素，看外表分辨不出，没有特效治疗；州卫生部的建议是不吃自己在阿拉斯加海滩采的贝类，只有商业贝类有定期检测。报告中毒打 907-269-8000（下班后 1-800-478-0084）。
+      - 挖完把洞填回去。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（"其他贝类"不限量）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: 阿拉斯加卫生部：贝类中毒
+        url: https://health.alaska.gov/en/education/shellfish-poisoning/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/6532782/medium.jpg

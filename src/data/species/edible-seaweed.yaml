@@ -41,6 +41,7 @@ habitat: 礁石海岸潮间带到潮下浅水。紫菜在潮间带中高位的�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 退潮时用剪刀或小刀在叶片上部剪取，留下基部和固着器（holdfast）让它继续生长；每丛只剪一部分，分散采。只采固着在岩石上、颜色鲜亮的，不捡腐烂的漂流藻。
   gear: 剪刀或小刀、网袋（方便沥水）、防滑潮靴、手套、秤（加州限额按湿重算）。
@@ -100,6 +101,29 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 东南阿拉斯加和 Yakutat 大部分社区周围非商业采海藻不限量；Ketchikan 和 Juneau 两个 nonsubsistence 区有限制。中南和 Kodiak 的休闲采海藻规定本站未能核实，去之前问当地 ADF&G 办公室。
+    license: 东南多数地方不需要许可证；在 Ketchikan、Juneau nonsubsistence 区采要有居民运动钓鱼执照（或免执照的居民）。中南、Kodiak 未能核实。
+    bag_limit: Ketchikan nonsubsistence 区公路沿线海岸每日 10 加仑、其他地方不限；Juneau nonsubsistence 区每日 5 加仑、公路沿线海岸禁采；高潮线以上自然冲上岸的海藻不限量。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南全年可采。Ketchikan、Juneau 两个 nonsubsistence 区只能徒手采；巨藻（Macrocystis）只能割水面下 1 英尺以内的上部，不能整株拔起、不能潜水采，鲱鱼产卵用的海藻另有规定。非居民在这两个区能否采，ADF&G 页面没有写明（未能核实）。
+    other:
+      - 采的海藻只能自用，不能卖或交换。
+      - 中南（Cook Inlet、Seward、威廉王子湾）和 Kodiak：未能核实休闲规定，问当地 ADF&G 办公室；国家公园、州立公园内另有公园规定。
+    sources:
+      - title: ADF&G 东南 personal use 海藻（aquatic plants）规定
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreaSoutheastAquaticPlants.regs
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/49101370/medium.jpg

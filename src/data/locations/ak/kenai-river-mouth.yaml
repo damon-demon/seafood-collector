@@ -1,0 +1,56 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-north
+name_zh: Kenai 河口 dipnet（仅限阿拉斯加居民）
+name_en: Kenai River Mouth Personal Use Dipnet (Alaska Residents Only)
+kind: beach
+activities:
+  - shore
+  - boat
+coords:
+  lat: 60.5440
+  lng: -151.2770
+summary: 每年 7/10–7/31 在 Kenai 河口南北两侧海滩和河口下段用大抄网（dipnet）捞红鲑，是阿拉斯加最大的 personal use 渔业，每年捞上十几万到五十多万条。只限阿拉斯加居民：非居民不能参加，连网、鱼和船都不能碰。在河里用竿钓鲑鱼按淡水规定，本站不收，见 ADF&G Kenai River 页面。
+species:
+  - id: sockeye-salmon
+    activities:
+      - shore
+      - boat
+    note: 仅限阿拉斯加居民的 personal use 渔业：要居民运动钓鱼执照（60 岁以上用 PID 卡，残障退伍军人用 DV 卡）加 Upper Cook Inlet Personal Use 家庭许可（每户一张，ADF&G 网店或 App 领）。7/10–7/31 每天 6:00–23:00（红鲑多的年份 ADF&G 会用紧急令改成 24 小时，2026 年 7/28–7/31 就是）。家庭年限额：持证人 25 条、每多一名家庭成员加 10 条，与 Kasilof、Fish Creek 等 Upper Cook Inlet personal use 合计；ADF&G 数据显示河口捞获高峰在 7/16–7/25。
+  - id: pink-salmon
+    activities:
+      - shore
+      - boat
+    note: personal use 可以留红鲑以外的鲑鱼（king 除外），计入同一个家庭年限额，每条都要剪尾、登记。
+  - id: coho-salmon
+    activities:
+      - shore
+      - boat
+    note: 同上，计入家庭年限额。
+best_time: 7/10–7/31，ADF&G 统计河口捞获高峰在 7/16–7/25；看潮水，涨落潮时鱼群贴岸。
+access: Kenai 市（Anchorage 以南约 160 英里）。北岸：South Spruce St 尽头有市政日间停车场和有限的过夜 RV 位（收费），Alaska Ave 海滩路只供上下货；车辆只准往西开，到河口那一段禁止车辆，开上海滩要四驱。南岸：从 Royal St 经 Cannery Rd 到有人收费的入口，同样要四驱，河口附近有市政停车露营区。船上 dipnet 只能在 Kenai City Dock 附近的 ADF&G 标志到 Warren Ames Bridge 之间，从 Kenai City Dock 下水，旺季排队可达 3 小时。
+mpa:
+  status: none
+  note: 不在海洋保护区内。平均高潮线到沙丘之间是私人土地，沙丘禁止踩踏、开车、露营；只能走既有步道。
+hazards:
+  - ADF&G 提醒河口潮流非常急，在岸上 dipnet 也最好穿救生衣或把浮具放在手边；船上要按法律给每个成人备好救生衣，敞篷船上 13 岁以下儿童必须穿上。
+  - 旺季人山人海、沙滩软，开普通两驱车或房车下海滩很容易陷住，拖车费很贵。
+  - 南岸没有垃圾桶，所有垃圾要自己带走，乱扔垃圾罚款 $1,000。
+tips:
+  - king（Chinook）一律不能留，捞到不准拿出水、立即放回。
+  - 每条鱼捞上来马上剪掉尾鳍上下两个尖，并在离开海滩（或把鱼藏起来、运走）之前登记在许可证上；船上的要在开过 Warren Ames Bridge 之前做完。
+  - 不论有没有去、捞没捞到，都要在 8/31 前网上报告，不报下一年领不到许可，还可能罚 $200。
+  - 船上 dipnet 禁用两冲程化油器发动机（只准四冲程、两冲程直喷 DFI 或电动）。
+  - dipnet 网框任意两点直线距离不超过 5 英尺、网兜深度至少是网口最大宽度的一半、网目拉伸不超过 4½ 英寸，网框接一根硬柄、手持操作。
+  - 东 Cook Inlet 海滩（Kenai 河口以南到 Homer Spit 尖）竹蛏 2026 年全年关闭。
+sources:
+  - title: ADF&G Kenai River Personal Use Salmon Fishery（开放区域、海滩通道、捞获高峰）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreaSouthcentralkenaiSalmon.main
+  - title: ADF&G 2026 Southcentral 法规手册：Personal Use Finfish Fisheries（第 77–80 页，仅限居民）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_personaluse_finfish.pdf
+  - title: ADF&G 紧急令 2-RS-1-40-26：Kenai River personal use dipnet 2026-07-28 起 24 小时开放
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4088
+  - title: ADF&G 2026-05-28：东 Cook Inlet 竹蛏 2026 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+verified: 2026-12-19
+tide_station: { id: TWC1983, name: Kenai River entrance, distance_km: 0.8 }

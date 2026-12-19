@@ -1,0 +1,148 @@
+state: ak
+region: prince-william-sound
+zone: pws
+name_zh: Valdez 小船港（Port Valdez）
+name_en: Valdez Small Boat Harbor (Port Valdez)
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 61.1252
+  lng: -146.3485
+summary: Prince William Sound 东北角、Richardson Highway 尽头的港口。夏季出船钓大比目鱼、lingcod、石斑，7 月底到 9 月港湾里银鲑很多（有 Valdez 银鲑大赛）；Point Freemantle–Rocky Point 连线以北（含整个 Port Valdez）属 Valdez Terminal Harvest Area，其他鲑鱼每日 6 条都可以是 coho。港口码头上也能钓银鲑，7 月有人在 City Dock 钓鲱鱼。
+species:
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: 3A 区，2/1–12/31 开放。ADF&G：小船多在 PWS 东北部的 Jack Bay、Galena Bay、Port Fidalgo、Knowles Head、Bligh Reef，包船常跑 70–100 英里外的入口和 Gulf of Alaska 一带。自驾每日 2 条不限大小；包船 2026 年每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。
+  - id: coho-salmon
+    activities:
+      - boat
+      - shore
+    note: 7 月中先在 Bligh Island、Jack Bay 一带，8 月中孵化场放流的银鲑回到 Port Valdez，港内和城市码头外都能钓（ADF&G）。Valdez Terminal Harvest Area（Point Freemantle–Rocky Point 连线以北，不含 Jack、Galena、Sawmill 三个湾）其他鲑鱼每日 6 条、持有 12 条，可以全是 coho；区外 coho 最多 3 条。
+  - id: pink-salmon
+    activities:
+      - boat
+      - shore
+    note: 7 月中起回游，Jack Bay 和 Allison Point 是 Valdez 附近的好点（ADF&G）；计入其他鲑鱼每日 6 条、持有 12 条。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: Valdez、Cordova、Whittier 附近偶有 feeder king，用下沉器在 60 英尺以下拖钓。Valdez Terminal Harvest Area 全年每日 2 条、持有 4 条；区外 PWS 海水 2026 年 4/1–9/15 紧急令每日 1 条，现在（9/16–3/31）每日 2 条。要 King Salmon Stamp；包船船员客人在船时不能留 king。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: PWS 石斑每日 3 条、持有 6 条，其中非中层最多 1 条；船上必须带深水放流器。包船船长和船员客人在船时不能留任何石斑。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    note: PWS 每年 1/1–6/30 禁留，7/1–12/31 可留，算非中层石斑（每日最多 1 条）。
+  - id: lingcod
+    activities:
+      - boat
+    note: 7/1–12/31，每日 1 条、持有 1 条，至少 35 英寸（去头 28 英寸）；多在 PWS 入口外的礁顶。
+  - id: pacific-cod
+    activities:
+      - boat
+    note: 属"其他鱼类"不限量，夏季常和石斑、大比目鱼一起上钩。
+  - id: spot-prawn
+    activities:
+      - boat
+    note: PWS 运动/自给捕虾要许可（居民、非居民都要）；法规季节 5/1–9/15、每人每船最多 5 笼、不限量，2026 年紧急令缩到 5/1–6/8、每人每船 2 笼，6/22 前要报告。2027 年安排春季公布，本站未能核实。
+best_time: 粉鲑 7 月中到 8 月中；银鲑 8 月中到 9 月（Valdez 银鲑大赛在夏季到 9 月，具体日期看主办方）；大比目鱼 6–8 月；lingcod 7/1 起。
+access: 走 Richardson Highway 到 Valdez 镇，小船港在镇中心 N Harbor Dr，有下水坡道。镇外沿 Dayville Rd 往东南到 Allison Point 可以岸钓（另见 Allison Point）。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Port Valdez 大部分属 Valdez Terminal Harvest Area（放流鲑鱼收获区，限额更宽）。注意 Valdez 一带的淡水（Allison Point 到 Mineral Creek 之间流进 Port Valdez 的溪流，Robe River 和 Solomon Gulch Creek 指定河段除外）全年禁钓鲑鱼。
+hazards:
+  - Valdez Arm 和 PWS 风大浪急、水温很低，小船出 Valdez Narrows 前看天气；夏季也常起雾。
+  - 大比目鱼包船来回 70–100 英里以上，一天 12 小时左右，晕船的人提前准备。
+tips:
+  - 2026 年起，要留大比目鱼的 18 岁及以上包船客每人每天要一张 $20 Charter Halibut Stamp，由包船许可持有人购买；钓了放或自驾出海不需要。3A 区每张包船许可、每条包船每天只能做一趟留大比目鱼的航次。
+  - PWS 海水全年允许 snagging（Whittier 小船港、Cordova Terminal Harvest Area 除外）。
+  - ADF&G：7 月鲱鱼回到 Valdez，有人在 City Dock 用多钩鲱鱼钩钓鲱鱼。
+  - PWS 的珍宝蟹、帝王蟹关闭；Tanner 蟹要许可（10/1–3/31、只留 ≥5 英寸公蟹），2026–27 季细节本站未能核实。
+operators:
+  - name: Valdez Outfitters
+    url: https://valdezoutfitters.com/
+    booking_url: https://fareharbor.com/embeds/book/valdezoutfitters/?full-items=yes
+    phone: "(907) 255-4555"
+    landing: Valdez 小船港的船位上船；店铺 241 N Harbor Drive（夏季 6:00–20:00）
+    boats:
+      - Lena Claire
+      - Nunatak
+      - Chugach Girl
+      - NoName
+      - Coho Casa
+      - Alaskan Adventurer
+    trips:
+      - type: full-day
+        name: Daily Halibut, Lingcod & Rockfish Fishing Charter
+        depart: 06:00（05:45 到船）
+        duration: 约 12 小时（约 18:00 回港）
+        targets:
+          - pacific-halibut
+          - lingcod
+          - yelloweye-rockfish
+          - black-rockfish
+        note: 钓场多在离 Valdez 70–100 英里处，按潮水安排下锚或漂流。Valdez 属 IPHC 3A 区：2026 年包船每人每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。PWS 包船时船长和船员不能留石斑；lingcod 7/1–12/31、每日 1 条、须 ≥35 英寸；yelloweye 只在 7/1–12/31 可留、每日最多 1 条非中层石斑。
+      - type: three-quarter
+        name: 3/4 Day Halibut Fishing
+        targets:
+          - pacific-halibut
+        note: 在 NoName 号上，时长官网未写明。
+      - type: three-quarter
+        name: Silver Salmon Fishing Charter
+        depart: "07:00"
+        duration: 约 8 小时（约 15:00 回港）
+        targets:
+          - coho-salmon
+          - pink-salmon
+        season: 7 月底–8 月最好
+        note: 多在离港 10–30 英里内的避风湾拖钓，每船 5 人（NoName、Coho Casa），适合家庭。在 Valdez Terminal Harvest Area 内其他鲑鱼每日 6 条可全是 coho，出了区 coho 最多 3 条。
+      - type: multi-day
+        name: Overnight Trophy Halibut
+        depart: 周三 13:00
+        duration: 3 天 2 夜（周五晚饭前后回港）
+        targets:
+          - pacific-halibut
+        note: 70 英尺 Alaskan Adventurer 号，最多 6 人包船，含餐饮；开到约 120 英里外的钓场，午夜后（周四）开始钓，周四全天和周五部分时间作业。
+    note: 也做 Columbia Glacier 观光、水上的士和自驾租船；FareHarbor 订位已放出 2027 年 6–7 月的大比目鱼班次，银鲑页标"2026 Summer"。
+sources:
+  - title: ADF&G Prince William Sound Management Area
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.main
+  - title: ADF&G Prince William Sound 7 月钓况季节概要（Valdez 附近的大比目鱼、鲑鱼钓点，City Dock 鲱鱼）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.summary&Area_key=11&RecordID=36
+  - title: ADF&G Prince William Sound 8 月钓况季节概要（Valdez 银鲑时间与钓点）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.summary&Area_key=11&RecordID=37
+  - title: ADF&G Prince William Sound 每周钓况（2026 年各期）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.ReportDetail&area_key=11
+  - title: ADF&G 2026 Southcentral 法规手册：Prince William Sound（第 74–76 页，Valdez Terminal Harvest Area）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf
+  - title: ADF&G 2026 Southcentral 法规手册：贝类（第 81–84 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+  - title: 5 AAC 55.022（Prince William Sound 一般规定）
+    url: https://www.akleg.gov/basis/aac.asp#5.55.022
+  - title: ADF&G 紧急令 2-SHR-6-19-26：2026 年 PWS 非商业捕虾季缩短、笼数减少
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4001
+  - title: ADF&G 紧急令 2-KS-6-15-26：Gulf of Alaska 海水 king 限制（已于 2026-09-15 失效）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3986
+  - title: Federal Register 2026-05803：2026 年太平洋大比目鱼年度管理措施
+    url: https://www.federalregister.gov/documents/2026/03/25/2026-05803/pacific-halibut-fisheries-catch-sharing-plan-2026-annual-management-measures
+  - title: NOAA Fisheries：Halibut Sport Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+  - title: NOAA Fisheries 2026-06-08：New Requirements for Halibut Charter Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/feature-story/new-requirements-halibut-charter-fishing-alaska
+  - title: Valdez Outfitters（首页）
+    url: https://valdezoutfitters.com/
+  - title: Valdez Outfitters – Halibut Fishing
+    url: https://valdezoutfitters.com/halibut-fishing/
+  - title: Valdez Outfitters – Salmon Fishing
+    url: https://valdezoutfitters.com/salmon-fishing/
+  - title: Valdez Outfitters – Contact Us
+    url: https://valdezoutfitters.com/contact-us/
+  - title: Valdez Outfitters 在线订位（FareHarbor，含过夜航次说明）
+    url: https://fareharbor.com/embeds/book/valdezoutfitters/?full-items=yes
+verified: 2026-12-19
+tide_station: { id: "9454240", name: "VALDEZ, Port Valdez", distance_km: 0.7 }

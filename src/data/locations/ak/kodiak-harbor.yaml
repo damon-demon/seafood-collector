@@ -1,0 +1,124 @@
+state: ak
+region: kodiak
+zone: kodiak
+waters:
+  - kodiak-road-zone
+name_zh: Kodiak 港（St. Paul 与 St. Herman 港）
+name_en: Kodiak Harbors (St. Paul & St. Herman)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 57.80139
+  lng: -152.4028
+summary: Kodiak 岛东北角的 Kodiak 市是全岛的出海基地（IPHC 3A 区）。ADF&G：岛周围大比目鱼很多，4 月底到 9 月最好，35–40 磅很常见，150 磅以上也常有人钓到；Chiniak Bay 全年有觅食的 king，4–10 月拖钓为主；7 月起拖钓银鲑；石斑（黑、dusky、yelloweye）和 lingcod（7/1–12/31）也多。近处钓点 Cape Chiniak、Buoy 4、Woody Island 水道、Williams Reef、Kodiak Rocks 都只能坐船去。
+species:
+  - id: pacific-halibut
+    activities:
+      - boat
+    waters: []
+    note: IPHC 3A 区，2/1–12/31 开放（1 月关闭）。自驾（unguided）每日 2 条、不限尺寸、持有 4 条。2026 年包船客人每日 2 条，其中 1 条必须 ≤27 英寸（只留 1 条时不限尺寸）；所有周三、以及 6/2–8/25 的周二包船客人不能留（NOAA 2026 年包船规定摘要）；每条包船、每张包船许可证每天只能跑一趟留大比目鱼的航次。18 岁以上包船客人想留大比目鱼的每天要有 Charter Halibut Stamp（船家购买登记）。船上最多切成 2 片腹肉、2 片背肉、2 块面颊肉，每块带皮。2027 年规定待 IPHC 1 月会议和 NMFS 公布。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: ADF&G：Chiniak Bay 是 king 的觅食区，全年都有，主要在 4–10 月拖钓，常见 10–30 磅；近城热点 Cape Chiniak、Buoy 4、Inner Humpback Rock、Kalsin Reef、Woody Island 水道；常用 5 英寸绿色、蓝色勺形亮片，或 flasher 加鲱鱼。Kodiak 海水 king 平时每日 2 条、持有 2 条、不限尺寸、无年度限额；2026 年 4/1–9/15 曾由 EO 降为每日 1 条，Kodiak 西侧海水 5/1–6/30 禁钓（均已过期），2027 年可能再有类似 EO。钓 king（放流也算）要买 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: ADF&G：海水拖钓银鲑一般 7 月第一周开始成群，8 月上半月最好。Road Zone 海水（Kodiak 市周边）：chum、coho、pink、sockeye 合计每日 5 条、持有 5 条，其中 sockeye ≤2 条，coho 在 1/1–9/15 ≤2 条、9/16–12/31 ≤1 条；Road Zone 以外的偏远水域合计每日 5 条、持有 10 条。Afognak、Shuyak 岛的溪口外银鲑渔场要坐船去。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 与其他鲑鱼合计：Road Zone 海水每日 5 条、持有 5 条；偏远水域每日 5 条、持有 10 条。
+  - id: black-rockfish
+    activities:
+      - boat
+    waters: []
+    note: 2026 年 EO（Kodiak 岛北部，西侧 Cape Ikolik、东侧 Dangerous Cape 以北，含 Kodiak 市周边，到 2026-12-31）：石斑每日 5 条、持有 10 条，其中同一种不超过 2 条、black 最多 1 条、yelloweye 最多 1 条；Afognak/Shuyak 北部（Tonki Cape、Black Cape 以北）每日 3 条、同种 ≤1 条。EO 以外的基本规定（5 AAC 64.022）：Kodiak 地区每日 5 条、持有 10 条，其中 nonpelagic ≤2 条、yelloweye ≤1 条；但法典对 Kodiak 市周边的 Chiniak Bay 和 Marmot Bay 另有规定：每日 3 条、持有 6 条（nonpelagic ≤2、yelloweye ≤1），包船船长船员有客人在船上时不能留石斑。2026 年手册按 EO 印的是上面的数字，EO 2026-12-31 到期后 2027 年适用哪一套，以 ADF&G 公告为准。ADF&G：近城石斑钓点 Buoy 4、Kodiak Rocks、Williams Reef、Cape Chiniak、Long Island 背面。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    waters: []
+    note: 每日最多 1 条、持有 2 条（与其他石斑合计在每日 5 条内）。ADF&G：Kodiak 的 yelloweye 平均约 10 磅，从 65 英尺以深拉上来的石斑多数无法自己下沉，不留的要用深水放流器送回原水深或 100 英尺。
+  - id: lingcod
+    activities:
+      - boat
+    waters: []
+    note: 7/1–12/31 开放（1–6 月雄鱼护巢期关闭），每日 2 条、持有 4 条、不限尺寸；Afognak/Shuyak 北部 2026 年 EO 为每日 1 条、持有 2 条、≥35 英寸（到 12/31）。ADF&G：Kodiak 的 lingcod 平均 10 磅，有时超过 40 磅，多在面向外海的礁石和陡坡，常用大号白色 jig。
+  - id: pacific-cod
+    activities:
+      - boat
+    waters: []
+    note: Kodiak 地区未列出的鱼类和贝类不限季节、不限量、不限尺寸（5 AAC 64.022）。
+  - id: dungeness-crab
+    activities:
+      - boat
+    waters: []
+    note: 全年开放，只留公蟹，每日 12 只、持有 12 只，背甲宽 ≥6½ 英寸（不含侧刺）。每人最多 5 个笼、每船 10 个；浮标写名字首字母和姓、住址，加船名或 DMV 登记号。笼子要有会降解的逃生机制（5 AAC 39.145；Dungeness 笼可以改用一圈 60 支以下未处理纯棉线固定盖子绑带的一端）。
+  - id: tanner-crab
+    activities:
+      - boat
+    waters: []
+    note: 全年开放，只留公蟹，每日 6 只、持有 6 只，背甲宽 ≥5½ 英寸（含侧刺）；但商业 Tanner 季开放前 14 天内，相关区段 25 英寻以深禁捕。Kodiak 地区所有帝王蟹全年禁捕。
+best_time: 大比目鱼 4 月底到 9 月；king 4–10 月；银鲑 7 月初到 9 月（8 月上半月最好）；lingcod 7 月起；石斑全年。
+access: 市区的 St. Paul 港和对面 Near Island 的 St. Herman 港。Kodiak 每天有从 Anchorage 来的航班，也有 Alaska Marine Highway 渡轮。船家 Kodiak Island Charters 早上 7 点出发。
+mpa:
+  status: none
+  note: 附近没有禁捕型海洋保护区。Afognak 岛 Kitoi Bay 孵化场一带有分段关闭（Big Kitoi Creek 口到 ADF&G 标记全年禁钓，其外侧和 Little Kitoi Creek 500 码内 8/15–9/30 禁钓），见 ADF&G 西南区手册。
+hazards:
+  - ADF&G：Kodiak 全年常刮大风，天气在晴暖和冷雨大风之间变化快；带分层保暖衣物和防水外套，小船出港前看海况。
+  - 水温很低，穿救生衣；外海离港远，晕船的人提前吃药。
+tips:
+  - Kodiak 属 ADF&G 西南区（Southwest）法规手册，不是中南区（Southcentral），看规定时别拿错手册。
+  - 所有海水钓鱼的船上都必须带深水放流器（2020 年起），不留的石斑要用它放回原水深或 100 英尺。
+  - 全州规定：石斑、lingcod、king 切片要带皮，lingcod 和 king 鱼身整条保留到上岸。
+  - 包船船长、船员在包船期间不能自己放蟹笼；船家只能给客人吃客人自己放收、标着客人姓名地址的笼子里抓的蟹。
+operators:
+  - name: Kodiak Island Charters
+    url: https://www.kodiakislandcharters.com/
+    phone: "(907) 539-8430"
+    landing: 联络地址 1315 Larch St., Kodiak
+    boats:
+      - U-Rascal
+      - Moon Shadow
+      - Harvest Moon
+    trips:
+      - type: full-day
+        name: Kodiak Island Fishing Trip
+        depart: "07:00"
+        duration: 07:00 到下午三点前后
+        targets:
+          - pacific-halibut
+          - chinook-salmon
+          - coho-salmon
+          - black-rockfish
+          - lingcod
+          - pacific-cod
+        season: 官网写 5 月–10 月；银鲑 7 月初–9 月
+        note: 混合鱼种，含零食饮料、钓具和饵，渔获交给本地加工厂 Kodiak Wild Source。官网列的限额是"大比目鱼 2 条、king 2 条、其他鲑鱼 5 条、黑石斑 3 条、lingcod 2 条"，有几项已过时或不完整：Kodiak 属 IPHC 3A 区，2026 年包船每人每日 2 条大比目鱼中须有 1 条 ≤27 英寸，所有周三和 6/2–8/25 的周二不能留；2026 年 6/1–12/31 的 EO 规定 black rockfish 每日最多 1 条（石斑合计 5 条、同种 ≤2 条）；king 在 2026 年 4/1–9/15 曾限每日 1 条；lingcod 1–6 月关闭。以 ADF&G 和 NOAA 当年规定为准。
+    note: 1990 年创立，3 条船（43、35、34 英尺）。官网首页写 2027 年禁留日为全年每周三、另有周二待 2027 年 2 月公布，并说 2026 年起 NOAA 对包船钓大比目鱼按人按天收费（halibut stamp）。
+sources:
+  - title: ADF&G Fishing in the Kodiak Area（2024-05）
+    url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+  - title: ADF&G 2026 西南阿拉斯加钓鱼法规手册：Kodiak、阿拉斯加半岛、阿留申群岛海水（第 21–23 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+  - title: ADF&G 2026 西南阿拉斯加钓鱼法规手册：贝类
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_shellfish.pdf
+  - title: 5 AAC 64.022（Kodiak 地区季节与限额，阿拉斯加行政法典）
+    url: https://www.akleg.gov/basis/aac.asp#5.64.022
+  - title: ADF&G EO 2-RF-4-23-26：2026 年 Kodiak、Afognak 石斑限额调整（到 12/31）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4011
+  - title: ADF&G EO 2-LC-4-22-26：2026 年 Afognak 北部 lingcod 限额降低
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4009
+  - title: ADF&G EO 2-KS-4-17-26：2026 年阿拉斯加湾海水 king 限额（已于 9/15 到期）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3988
+  - title: NOAA Fisheries 2026 年 2C、3A 包船大比目鱼规定摘要
+    url: https://www.fisheries.noaa.gov/s3/2026-03/2026-charter-halibut-reg-faqs-akro.pdf
+  - title: NOAA Fisheries Sport Halibut Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+  - title: Kodiak Island Charters（首页）
+    url: https://www.kodiakislandcharters.com/
+  - title: Kodiak Island Charters – Kodiak Island Fishing Trip
+    url: https://www.kodiakislandcharters.com/fishing
+verified: 2026-12-19
+tide_station: { id: "9457261", name: "Kodiak, Port of Kodiak", distance_km: 2.5 }

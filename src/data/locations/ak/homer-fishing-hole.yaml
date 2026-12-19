@@ -1,0 +1,46 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-south
+name_zh: Nick Dudiak 钓鱼潟湖（Homer Spit "Fishing Hole"）
+name_en: Nick Dudiak Fishing Lagoon (The Fishing Hole), Homer Spit
+kind: bay-shore
+activities:
+  - shore
+coords:
+  lat: 59.6095
+  lng: -151.4382
+summary: Homer Spit 东侧、Homer 港北边的人工潟湖，ADF&G 每年放流 king 和银鲑，鱼回到潟湖口，从岸上就能钓，不用坐船。5 月中到 7 月钓 king，7 月中到 8 月中钓银鲑；涨潮时海水像河一样灌进潟湖，最好钓。
+species:
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: ADF&G 放流。5 月中开始、6 月中最旺、7 月结束。这片水域（从 Homer 市码头沿 Spit 东侧到潟湖以北约 200 码、离岸 300 英尺以内，含 Homer 港）每日 2 条、不限大小，2026 年 Cook Inlet 紧急令也没有改这里；4/1–8/31 留下 ≥20 英寸的要立即登记、计入年限额 5 条。要 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: ADF&G 放流，7 月中到 8 月中。这片水域其他鲑鱼每日 6 条、可以全是 coho（Cook Inlet 其他地方 coho 最多 3 条）。可以用鲱鱼或盐渍鲑鱼卵挂浮漂，或抛旋转亮片。
+best_time: king 5 月中到 7 月（6 月中最旺），银鲑 7 月中到 8 月中。ADF&G：潮高超过 12 英尺的涨潮时在潟湖里面钓最好，退潮时多在潟湖口外钓。
+access: 开 Homer Spit Rd 到 Homer 港前，潟湖在路东侧，旁边有停车场和露营地。不用坐船，适合带小孩。
+mpa:
+  status: none
+  note: 不在保护区内。附近 Spit 上的 Homer 驳船港池（barge basin）全年禁钓，不要在那里下竿。
+hazards:
+  - 潟湖口水流随潮水很急，岸边湿滑；带小孩时看紧、穿救生衣。
+  - 旺季人很多、竿挨竿，抛竿注意旁边的人。
+tips:
+  - 这里全年禁止 snagging（故意钩鱼身），只有鱼停口太久时 ADF&G 才会用紧急令开放（king 一般在 6 月底 7 月初、银鲑在 8 月上半月才可能开，不是每年都开）；不 snagging 时钩后不能挂铅坠或浮漂。
+  - 青少年专场：每年 6 月和 8 月的第一个星期六，潟湖口对面挂牌区域只准 15 岁及以下的孩子钓（2026 年是 6/6 和 8/1），潟湖其他部分照常开放。
+  - 钓鱼要阿拉斯加运动钓鱼执照（18 岁及以上居民、16 岁及以上非居民），钓 king 还要 King Salmon Stamp。
+sources:
+  - title: ADF&G Lower Cook Inlet Management Area – Fishing Opportunities（Enhanced Fisheries：Nick Dudiak Fishing Lagoon）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps
+  - title: ADF&G 2026 Southcentral 法规手册：Cook Inlet & Kachemak Bay 海水（第 67–69 页，Nick Dudiak Fishing Lagoon 特别规定）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+  - title: 5 AAC 58.022（Cook Inlet – Resurrection Bay 海水法规，(b)(2) Homer Spit）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: ADF&G 紧急令 2-KS-7-5-26：Cook Inlet 海水 king 限制（Nick Dudiak 潟湖维持每日 2 条）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3976
+  - title: ADF&G 2026-07-28：Nick Dudiak 潟湖青少年银鲑专场
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4090
+verified: 2026-12-19
+tide_station: { id: "9455558", name: "Homer, Coal Point, Kachemak Bay", distance_km: 1.8 }

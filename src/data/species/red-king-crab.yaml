@@ -1,0 +1,113 @@
+name_zh: 红帝王蟹
+name_en: Red King Crab
+scientific: Paralithodes camtschaticus
+aliases: [ 帝王蟹, 鳕场蟹, 堪察加拟石蟹, king crab, red king crab, red king ]
+category: crab
+edibility: 5
+edibility_note: 腿肉粗大饱满、鲜甜带一点海水咸味，一条腿就是一大口肉，是餐馆里"帝王蟹"的主角。
+activities: [ boat ]
+summary: 北太平洋最出名的大螃蟹，腿长肉多；严格来说它属于石蟹科（Lithodidae），和寄居蟹是近亲，不是真正的螃蟹。只能出船在深水放大蟹笼抓，休闲或自用捕捞只在少数地区、少数年份开放，规定很严（见各州法规）。
+identification: |
+  背甲呈心形、表面布满尖刺，背甲中部（心区）那块隆起上有 6 根刺；活体红褐到紫红色，腹面奶白，煮熟后鲜红。大的公蟹腿展可超过 5 英尺（约 1.5 m）、体重超过 10 kg。
+  从外面看只有 3 对步足加 1 对螯——最后一对步足很小，折在背甲下面的鳃室里，这是帝王蟹类的特征；珍宝蟹、雪蟹这些真正的螃蟹能看到 4 对步足。右螯明显比左螯大。
+  翻过来看腹部（脐）：公蟹呈三角形，母蟹宽圆、左右不对称。
+lookalikes:
+  - name: 蓝帝王蟹（Blue King Crab）
+    scientific: Paralithodes platypus
+    note: 外形和红帝王蟹很像，但活体呈蓝褐色、带蓝色光泽；分布零散，白令海 Pribilof 群岛、St. Matthew 岛一带最多。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/178342682/medium.jpg
+      credit: (c) Neil McDaniel, some rights reserved (CC BY-NC), uploaded by Neil McDaniel
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/178342682
+  - name: 金帝王蟹（Golden King Crab）
+    scientific: Lithodes aequispinus
+    note: 金橙色、个头较小，住在更深的水（常在几百米），阿留申群岛和阿拉斯加东南部的深水峡湾里都有。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/21415274/medium.jpg
+      credit: (c) Dr Cherisse Du Preez, some rights reserved (CC BY-NC), uploaded by Dr Cherisse Du Preez
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/21415274
+  - name: 雪蟹（Tanner 蟹）
+    species: tanner-crab
+    note: 背甲圆而较平滑、刺少，腿细长扁平，能看到 4 对步足，两只螯差不多大。
+habitat: 北太平洋寒冷水域：白令海（布里斯托湾是最大的产区）、阿留申群岛、阿拉斯加湾和阿拉斯加东南部的峡湾，亚洲一侧到堪察加、鄂霍次克海和日本北部；苏联时期还被引入巴伦支海。幼蟹在浅水礁石和海藻间成堆聚集（podding），成蟹多在约 20–200 m 深的泥沙底，冬末春初移到较浅的水域交配产卵。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, kodiak ]
+how_to:
+  methods: |
+    出船放大型蟹笼到泥沙底，浸泡一夜或更久再拉起；深水拉笼很重，一般要用绞盘。
+    有的地方冬季在海冰上开洞放小笼（如阿拉斯加 Norton Sound 一带的冰上捕蟹）。
+  gear: 结实的大蟹笼、足够长的浮标绳和标好身份信息的浮标、电动或手摇绞盘、饵笼（鲱鱼、鳕鱼头、鱿鱼）、量蟹尺、厚手套、冰或活水箱。
+  best_time: 只能在当年公布的开放期内捕，开放时间和地区每年按资源状况决定（见各州法规）。
+  tips: 一般只准留达到最小尺寸的公蟹，母蟹和小蟹要马上放回；尺寸怎么量（含不含刺）各地规定不同，以当地法规为准。不少地区只限居民参加、需要许可证或报告卡。
+eating:
+  taste: 腿肉纤维粗、弹牙、鲜甜，肉量多；蟹身里的肉也很好，蟹黄（内脏）一般不吃。
+  prep: |
+    活蟹可以整只蒸或煮（按大小约 15–20 分钟）；也可以先掀掉背甲、去掉内脏和鳃，把蟹身连腿分成两半再煮，好处理又省锅。
+    市售的帝王蟹腿多是已经煮熟冷冻的，解冻后蒸热几分钟就行，别再久煮。
+  recipes: [ 清蒸帝王蟹腿, 蒜蓉粉丝蒸帝王蟹, 避风塘炒蟹, 芝士焗帝王蟹, 帝王蟹肉炒饭, 帝王蟹壳味噌汤 ]
+safety:
+  level: caution
+  notes:
+    - 全身是尖刺，抓蟹、拆蟹一定戴厚手套。
+    - 螃蟹内脏（蟹黄）可能积累麻痹性贝毒或软骨藻酸，加热不能破坏；一般建议只吃蟹肉、去掉内脏再烹调。
+    - 冷水深水出船风浪大，拉笼时别让脚踩进绳圈；穿救生衣，注意失温。
+regulations:
+  ak:
+    status: restricted
+    status_note: 红帝王蟹在阿拉斯加只有东南开放，而且仅限阿拉斯加居民按 personal use 规定捕捞；非居民在全州都不能抓。Cook Inlet（含 Kachemak 湾）和 Kodiak 的帝王蟹多年关闭。
+    license: 仅限阿拉斯加居民：运动钓鱼执照（18 岁以上；60 岁以上用 PID 卡）加免费的 2026/2027 东南区 Personal Use King Crab 许可证（Juneau 11-A 区另有夏季、冬季许可证，每户一张）。许可证要签名并随身带，每次收笼都要当场填写（没抓到也要填），季末回报。
+    min_size: 背甲宽 ≥7 英寸（约 17.8 cm），只留公蟹。
+    bag_limit: 东南（11-A 以外）2026/27 季每日 3 只、持有 3 只（与 golden king crab 同时开放时合计 3 只）；Juneau 11-A 区 2026 年夏季每户每日 3 只、整个夏季 3 只。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        area: 东南阿拉斯加（Juneau 11-A 区以外），仅限阿拉斯加居民
+        open:
+          - from: 07-01
+            to: 03-31
+        note: 法定每年 4/1–6/30 关闭（脱壳交配期），7/1–3/31 可由 EO 调整。2026/27 季 Peril Strait、Lynn Sisters、Pybus Bay、Excursion Inlet 继续关闭。每船最多 4 个笼或 10 个蟹圈；帝王蟹笼要有两个 ≥6¼ 英寸的逃生环。
+      - zones:
+          - nse
+        area: Juneau 11-A 区（Gastineau Channel、Stephens Passage、Lynn Canal 南段），仅限阿拉斯加居民
+        open: []
+        note: 11-A 区单独管理：2026 年夏季只开放 8/14–8/24（每户每日 3 只、整季 3 只、每船 1 笼或 2 圈）；冬季渔业 2027 年 1 月开放，日期限额另行公告（看 ADF&G 商业渔业公告页）。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+        open: []
+        note: 中南帝王蟹休闲和 personal use 关闭（威廉王子湾的 golden king crab 只有 subsistence 渔业）。
+      - zones:
+          - kodiak
+        open: []
+        note: Kodiak 区所有帝王蟹全年禁捕、不能持有。
+    methods: 蟹笼、蟹圈、潜水（用潜水时也要填许可证）。
+    other:
+      - 非居民不能抓、不能持有帝王蟹，也不能帮居民放收笼。
+      - 东南包船的船长和船员在船被包期间不能放收自己的贝类渔具。
+    sources:
+      - title: ADF&G 2026-06-01 公告：东南红、蓝帝王蟹 personal use 渔业（2026/27 季）
+        url: https://www.adfg.alaska.gov/static/applications/dcfnewsrelease/1776014011.pdf
+      - title: ADF&G 2026-07-31 公告：Juneau 11-A 区红、蓝帝王蟹夏季渔业
+        url: https://www.adfg.alaska.gov/static/applications/dcfnewsrelease/1818035552.pdf
+      - title: ADF&G 东南 personal use 帝王蟹规定
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreasoutheastkingCrab.regs
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（帝王蟹不开放）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/158690742/medium.jpg
+  credit: (c) hannahrjp, some rights reserved (CC BY-NC), uploaded by hannahrjp
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/158690742

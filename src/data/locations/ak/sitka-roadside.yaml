@@ -1,0 +1,77 @@
+state: ak
+region: northern-southeast
+zone: cseo
+name_zh: Sitka 公路沿岸岸钓（Halibut Point、Starrigavan、Crescent Bay）
+name_en: Sitka Roadside Shore Fishing (Halibut Point, Starrigavan, Crescent Bay)
+kind: bay-shore
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 57.09945
+  lng: -135.39669
+summary: Sitka 公路沿线的海水岸钓点，ADF&G 列出 Starrigavan Bay、Crescent Bay（Sheldon Jackson 科学中心附近）、Halibut Point Recreation Area 和 Indian River 出海口。全年都能钓：春季主钓海鳟（Dolly Varden），夏季到 8 月中是粉鲑，8 月中以后银鲑靠岸；偶尔钓到 king、石斑、真鳕、比目鱼，极少数时候甚至有大比目鱼。低潮时礁石上可以采贻贝，但要注意贝毒。
+species:
+  - id: pink-salmon
+    activities:
+      - shore
+    note: ADF&G：粉鲑（humpy，3–8 磅）是到 8 月中为止的岸钓主角，成群沿岸游向出生的溪流，溪口附近的海岸最好；粉白、红白配色的亮片效果好，钓 Dolly 的装备就够用。海水每日 6 条（≥16 英寸）。Starrigavan Creek、Indian River 的淡水段对鲑鱼另有限制（如 Starrigavan Creek 只准留粉鲑和 king），本站不细写淡水。
+  - id: dolly-varden
+    activities:
+      - shore
+    note: ADF&G：春季岸钓以 Dolly Varden 为主，用 ¼–½ 盎司轻中型旋转亮片，或在浮标下挂小鲱鱼沿陡峭岸边漂；飞钓用银色仿鲑鱼苗、仿小鲱鱼的小毛钩。Starrigavan 的海鳟 7 月初入溪。东南海水每日 10 条、不限尺寸。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: ADF&G：银鲑（5–18 磅）8 月中出现在沿岸，9 月往溪里游；用中等重量的旋转钓或飞钓，带塑料裙的大号旋转亮片或浮标下挂鲱鱼，飞钓用亮色 streamer 或仿 needlefish。Starrigavan 河口外的 ADF&G 标记以外（海水）才能留银鲑。每日 6 条（≥16 英寸）。
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: 岸上偶尔能钓到。按东南区规定只能留 ≥28 英寸：居民每日 2 条，非居民每日 1 条（7–12 月全年只能 1 条）；现行 EO 到 2027-04-30。钓 king（放流也算）要买 King Salmon Stamp。
+  - id: black-rockfish
+    activities:
+      - shore
+    note: 岸上偶尔钓到。Sitka 中层石斑特别区：居民每日 3 条、非居民每日 2 条；岸钓放生的石斑尽量快放回。
+  - id: pacific-cod
+    activities:
+      - shore
+    note: ADF&G 说岸上偶尔钓到石斑、真鳕和比目鱼，虽然不是主要目标，但很好吃。东南阿拉斯加未列出的鱼种不限量。
+  - id: bay-mussel
+    activities:
+      - tidepool
+    note: 礁石潮间带常见。东南阿拉斯加未列出的贝类不限量、不限尺寸，要有钓鱼执照；但阿拉斯加卫生部提醒：只有商业贝类定期检测，避免贝毒唯一的办法是不吃自己在阿拉斯加海滩采的贝类；以前采过没事不代表这次安全，有毒的贝类外观和味道都看不出来，也没有解药。剃刀蛤在整个 Sitka 湾（Special Use Area）禁止保留。
+best_time: Dolly Varden 春季；粉鲑 7 月到 8 月中；银鲑 8 月中到 9 月；赶海挑白天的大退潮。
+access: Halibut Point Road 从市区往北：Halibut Point Recreation Area 在市区以北约 4 英里，Starrigavan（营地和河口）在 Halibut Point Road 北端；Crescent Bay 在市中心东侧（Sheldon Jackson 一带），Indian River 出海口在市区东边。
+mpa:
+  status: none
+  note: 不在海洋保护区内。整个 Sitka 湾属 Sitka Sound Special Use Area：所有人禁止保留剃刀蛤、非居民禁捕虾、6/1–8/31 包船客人禁留大比目鱼。
+hazards:
+  - Starrigavan、Indian River 等溪口在鲑鱼季常有熊，鱼不要放在岸边，熊靠近时松线或剪线，不要和熊抢鱼。
+  - 礁石湿滑，涨潮快；赶海时记住退路，不要被潮水困在礁石上。
+tips:
+  - ADF&G：采不打算吃的海洋无脊椎动物或海藻（教学、观赏、水族箱）要免费的 Aquatic Resource Permit，带走的动物不准再放回海滩。挖过的坑要填回去。
+  - 阿拉斯加钓鱼执照（居民 18 岁以上、非居民 16 岁以上）包括钓鱼和采贝类。
+  - 怀疑贝毒（嘴唇舌头发麻、手脚刺痛）立即就医，并向阿拉斯加卫生部报告：907-269-8000。
+sources:
+  - title: ADF&G Sitka Area – Saltwater roadside fishing
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastSitka.fishingOpps&fishery=Saltwater+roadside+fishing
+  - title: ADF&G Sitka Area – Starrigavan Creek and Estuary
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastSitka.fishingOpps&fishery=Starrigavan+Creek+and+Estuary
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：Sitka 特别规定（第 25–28 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_sitka.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：海水一般规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：贝类（personal use 与 sport）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+  - title: ADF&G EO 01-KS-R-07-26：2026 年东南阿拉斯加 king 规定（到 2027-04-30）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4006
+  - title: ADF&G EO 1-RF-D-05-26：2026 年 Sitka 地区中层石斑限额
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3967
+  - title: ADF&G Tidepooling in Alaska – Collecting and Harvesting
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=viewing.tidepoolcollecting
+  - title: Alaska Department of Health – Shellfish Poisoning
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+  - title: ADF&G Fishing in the Kodiak Area（熊出没时的钓鱼建议）
+    url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+verified: 2026-12-19
+tide_station: { id: "9451600", name: Sitka, distance_km: 6.2 }

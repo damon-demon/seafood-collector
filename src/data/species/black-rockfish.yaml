@@ -7,7 +7,7 @@ fish_group: groundfish
 edibility: 4
 edibility_note: 白肉、片状、鲜嫩，清蒸红烧都好；北加船钓最主要的渔获之一。
 activities: [ shore, boat, dive ]
-summary: 北加到俄勒冈、华盛顿沿岸最常见的石斑（rockfish），成群在礁石上方中上层游动，船钓和防波堤岸钓都容易上鱼，肉质好。
+summary: 北加到俄勒冈、华盛顿、阿拉斯加沿岸最常见的石斑（rockfish），成群在礁石上方中上层游动，船钓和防波堤岸钓都容易上鱼，肉质好。
 identification: |
   体色蓝黑到灰黑，腹部灰白，体侧常有浅灰斑驳；背鳍硬棘之间的鳍膜上有黑色小斑点。
   上颌长，嘴角延伸到眼睛后缘下方；臀鳍下缘圆。常见 30–45 cm，最大约 60 cm 以上。
@@ -23,11 +23,12 @@ lookalikes:
       credit: (c) Richard Olin Wasson, some rights reserved (CC BY-NC), uploaded by Richard Olin Wasson
       license: CC-BY-NC
       source_url: https://www.inaturalist.org/photos/2255664
-habitat: 岩礁、海藻林和防波堤附近，从水面到约 50 m 最多，常成群在礁石上方中层甚至水面觅食；北加到美西北最多，中加以南渐少。
+habitat: 岩礁、海藻林和防波堤附近，从水面到约 50 m 最多，常成群在礁石上方中层甚至水面觅食；北加到美西北、阿拉斯加湾最多，中加以南渐少。
 distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 船钓在浅礁上方用 shrimp fly（假饵串钩）、小铅头钩软饵、小铁板，鱼群上浮时可以水面附近钓；防波堤和礁石岸钓用软饵或鱿鱼条；潜水用鱼枪。
   gear: 中型海竿、15–30 磅线；1–4 oz 铅头钩配 3–5 英寸软饵，或双钩 shrimp fly + 底部铅坠（加州规定每人最多两个钩）。
@@ -183,6 +184,68 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/marine-area-9
       - title: WDFW Pacific halibut
         url: https://wdfw.wa.gov/fishing/regulations/halibut
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 黑石斑是阿拉斯加包船上最常见的中层石斑（pelagic rockfish），全年开放。近年 Cook Inlet、Seward、Kodiak 北部、Sitka 的黑石斑渔获偏高，ADF&G 年年用紧急令压低限额，出发前看当年 EO。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 东南中层石斑合计每日 3 条、持有 6 条（Sitka/CSEO 2026 年非居民 2 条、持有 4 条）；Cook Inlet、Seward、威廉王子湾石斑合计每日 3 条、持有 6 条；Kodiak 石斑合计每日 5 条、持有 10 条（2026 年 EO 期间黑石斑每日最多 1 条）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南中层石斑（black、dark、deacon、dusky、widow、yellowtail）合计每日 3 条、持有 6 条，不限大小。
+      - zones:
+          - cseo
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Sitka 区（北纬 57°30′ 至 Cape Ommaney 的 Baranof、Chichagof 西侧海水）2026 年 EO（1/31–12/31）：居民中层石斑每日 3 条、持有 6 条，非居民每日 2 条、持有 4 条；在联邦水域（EEZ）所有人都按 2 条、4 条。2027 年看新 EO。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 基本规定：石斑合计每日 3 条、持有 6 条，其中非中层（如黄眼）每日最多 1 条、持有 2 条。2026 年 4/1–9/15 EO 曾把中层石斑降到每日 2 条、持有 4 条（已到期），2027 年夏季可能再限，看 EO。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 石斑合计每日 3 条、持有 6 条，其中非中层每日最多 1 条、持有 1 条。包船船长和船员在客人在船上时不能留石斑。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 基本规定：石斑合计每日 5 条、持有 10 条，其中非中层最多 2 条、黄眼最多 1 条。2026 年 6/1–12/31 EO：Kodiak 西侧 Cape Ikolik 以北、东侧 Dangerous Cape 以北及 Afognak 南部，每日 5 条中同一种最多 2 条、黑石斑最多 1 条、黄眼最多 1 条；Afognak、Shuyak 北部（Tonki Cape、Black Cape 以北）每日 3 条、同一种最多 1 条。州法典 5 AAC 64.022 另对 Kodiak 市外的 Chiniak 湾、Marmot 湾规定石斑每日 3 条、持有 6 条（非中层 ≤2、黄眼 ≤1，包船船员不能留），与手册印的 EO 数字不同，2027 年以 ADF&G 当年手册和 EO 为准。
+    other:
+      - 东南和中南的船上必须带可用的深水放流器，不留的石斑要送回捕获深度或 100 英尺（东南取较浅者）。
+      - 全州规定：石斑鱼片要带皮，直到船靠岸卸鱼或岸钓当天结束。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（第 12–13 页石斑）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G：Sitka 区 2026 年中层石斑限额降低（NRID 3967）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3967
+      - title: ADF&G：North Gulf Coast 与 Cook Inlet 2026 年石斑限制（NRID 4002，9/15 到期）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4002
+      - title: 5 AAC 58.022 Cook Inlet、North Gulf Coast 海水限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.58.022
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: ADF&G：Kodiak 与 Afognak 岛石斑限额调整（NRID 4011）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4011
+      - title: 5 AAC 64.022 Kodiak 区限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/597537446/medium.jpg

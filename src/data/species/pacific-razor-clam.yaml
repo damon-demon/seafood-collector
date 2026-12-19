@@ -6,7 +6,7 @@ category: clam
 edibility: 5
 edibility_note: 肉厚鲜甜、口感脆嫩，裹粉油炸或清蒸都是极品；但极易蓄积软骨藻酸，常因此整片海滩关闭（加州产区近年常年关闭）。
 activities: [ tidepool ]
-summary: 北加到华盛顿开阔沙滩上的长条形大蛏子，挖起来刺激又好吃；华盛顿只在公布的开挖日能挖；极易蓄积软骨藻酸、常因此关闭。
+summary: 北加到华盛顿、阿拉斯加开阔沙滩上的长条形大蛏子，挖起来刺激又好吃；华盛顿只在公布的开挖日能挖；极易蓄积软骨藻酸、常因此关闭。
 identification: |
   壳细长扁平、呈长椭圆形，长可达约 15 cm（6 英寸），壳薄而脆、光滑，外覆一层有光泽的棕黄色薄皮，有一圈圈同心生长纹。
   虹管可伸出壳外。钻沙极快，埋在沙面下 6 英寸（约 15 cm）以上。退潮时沙面上留下小坑或"酒窝"状的凹陷（show）。
@@ -14,11 +14,12 @@ lookalikes:
   - name: 刀蛏 / 竹蛏类（Jackknife Clam，Tagelus、Solen 属）
     species: jackknife-clam
     note: 多在海湾泥滩，壳更窄更直、两端近平行；加州不按竹蛏法规（按一般蛤类规定）。
-habitat: 外海开阔、平缓的细沙海滩，潮间带低位到潮下浅水，浪大的沙滩反而多。加州主要在 Del Norte、Humboldt 两县（如 Clam Beach、Crescent City 一带）；俄勒冈北部 Clatsop 一带和华盛顿外海沙滩（如 Long Beach、Twin Harbors）是美西最主要的产区。
+habitat: 外海开阔、平缓的细沙海滩，潮间带低位到潮下浅水，浪大的沙滩反而多。加州主要在 Del Norte、Humboldt 两县（如 Clam Beach、Crescent City 一带）；俄勒冈北部 Clatsop 一带和华盛顿外海沙滩（如 Long Beach、Twin Harbors）是美西最主要的产区。阿拉斯加主要在库克湾（Cook Inlet）西岸和 Cordova 一带的沙滩。
 distribution:
   ca: [ norcal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast ]
+  ak: [ northern-southeast, cook-inlet, prince-william-sound, kodiak ]
 how_to:
   methods: 负潮时沿着浪退后的湿沙找"show"（小坑、凹痕），在靠海一侧快速下铲或用 clam gun 套住小坑往下抽，几秒内把蛏挖出——慢了它就钻深了。挖到的不论大小、挖破与否都要留下计入限额（加州是前 20 个，各州规定不同）。
   gear: 窄刃竹蛏铲（clam shovel）或 clam gun、每人一个网袋、防水裤或潮靴。
@@ -33,6 +34,7 @@ safety:
   notes:
     - 竹蛏会在肉和组织里富集软骨藻酸（domoic acid，又称失忆性贝毒），而且保留时间比其他双壳贝类长得多；加热不能破坏毒素，去内脏也不能保证安全。
     - 加州：截至 2026-12-11，CDPH 建议不要食用 Humboldt 县（2024-05-02 起）和 Del Norte 县（2026-10-09 起）休闲采集的竹蛏。
+    - 阿拉斯加：州政府不检测休闲采集的海滩，州卫生部门（Alaska Department of Health）建议不要吃非商业来源的贝类（只有商业贝类定期检测）；麻痹性贝毒（PSP）也是阿拉斯加的主要风险。
     - 软骨藻酸中毒症状在 30 分钟到 24 小时内出现：呕吐、腹泻、头痛、头晕；严重时呼吸困难、意识混乱、癫痫、永久性短期记忆丧失、昏迷甚至死亡。出现症状立即就医。
     - 冬季浪大水冷，挖竹蛏时一直面向大海，注意疯狗浪。
 regulations:
@@ -164,6 +166,63 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/razor-clam-rules
       - title: WA DOH 贝类安全地图（Shellfish Safety Map）
         url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: Cook Inlet 东岸（Clam Gulch、Ninilchik、Deep Creek 一带）曾是阿拉斯加最有名的竹蛏海滩，因资源崩溃多年关闭，2026 年继续全年关闭；现在挖竹蛏主要去西岸 Polly Creek、Crescent River（要坐船或小飞机），或威廉王子湾 Cordova、东南 Yakutat 一带。阿拉斯加卫生部不检测休闲海滩的贝毒，建议不要吃自己采的贝类。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。2026 年起 Cook Inlet 和 North Gulf Coast 挖竹蛏每户要先领一张免费的家庭许可证（household permit，sport 和 personal use 都要），12/31 前回报（没去也要报）。Cordova 附近要在 Cordova ADF&G 办公室领许可证。
+    bag_limit: 西 Cook Inlet 每人每日 10 加仑、持有 10 加仑，挖到的全部要留；东南居民不限量（西 Kruzof 岛海滩每日 50 个），东南非居民每日 10 个；威廉王子湾、Kodiak 不限量（Cordova 附近有尺寸限制）。
+    seasons:
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+        area: Cook Inlet 东岸海滩（Kenai 河口以南至 Homer Spit 尖端）
+        open: []
+        note: 除非 EO 开放，这一段海滩所有挖蛤关闭。ADF&G 2026 年继续全年关闭，2027 年春季调查后才决定是否重开。
+      - zones:
+          - cook-inlet-north
+        area: 西 Cook Inlet 海滩（Polly Creek、Crescent River Bar 等）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 每人每日 10 加仑、持有 10 加仑，挖到的全部要留（不论大小、是否破损）。要家庭许可证。
+      - zones:
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南居民（personal use）不限量，但 Sitka Sound 禁留竹蛏，西 Kruzof 岛 Cape Edgecumbe 至 Cape Georgiana 之间的海滩每日 50 个；非居民每日 10 个，Sitka Sound 同样禁留。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放、不限量。例外：西经 146° 以东、Point Bentinck（Hinchinbrook 岛）至 Point Whitshed 连线以南（Cordova 一带）有尺寸限制，要在 Cordova ADF&G 办公室领许可证。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Kodiak 属"其他贝类"，全年开放、不限量、不限大小；好的竹蛏海滩多在偏远的半岛侧，要坐船或飞机。
+    methods: 只能用耙、铲、手动 clam gun 或徒手（中南规定）。
+    other:
+      - 阿拉斯加卫生部：海滩采的贝类可能含麻痹性贝毒（PSP）、软骨藻酸，看外表、闻味道都分辨不出，没有特效治疗；唯一的保护办法是不吃。只有商业贝类有定期检测。报告中毒打 907-269-8000。
+      - 挖完把洞填回去，免得闷死小蛤。
+    sources:
+      - title: ADF&G：东 Cook Inlet 竹蛏 2026 年继续关闭（NRID 4036）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+      - title: ADF&G：Cook Inlet 与 North Gulf Coast 挖竹蛏需许可证（NRID 4003）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4003
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: 阿拉斯加卫生部：贝类中毒
+        url: https://health.alaska.gov/en/education/shellfish-poisoning/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/1976160/medium.JPG

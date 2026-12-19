@@ -1,0 +1,58 @@
+state: ak
+region: kodiak
+zone: kodiak
+waters:
+  - kodiak-road-zone
+name_zh: Kodiak 公路沿岸岸钓（Mill Bay、Mission Beach、Monashka Bay）
+name_en: Kodiak Road Zone Shore Fishing (Mill Bay, Mission Beach, Monashka Bay)
+kind: beach
+activities:
+  - shore
+  - tidepool
+coords:
+  lat: 57.82
+  lng: -152.349
+summary: Kodiak 市周边公路能到的海水岸钓点。Pillar Creek 孵化场 1984 年起放流银鲑，在 Mill Bay、Mission Beach、Monashka Bay 和 Pillar Creek 一带形成稳定的岸钓渔场（8 月到 10 月初）；5 月 Dolly Varden 出海觅食，春季 Mission Beach、Pillar Creek 海滩最热门；7 月中到 8 月中粉鲑聚在溪口附近的海滩。Kodiak 棕熊是世界上最大的熊，岸钓时要格外小心。
+species:
+  - id: coho-salmon
+    activities:
+      - shore
+    note: Monashka Bay、Mill Bay、Mission Beach（Shahafka Cove）的海水有专门规定：银鲑每日 2 条、持有 2 条、不限尺寸（Road Zone 其他海水 9/16 以后只能留 1 条）。ADF&G：公路沿线银鲑一般 8 月初到 10 月初。Mill Bay、Mission Beach 8/1–9/15 禁止 snagging（9/16–7/31 可以）；Monashka Bay 全年允许 snagging。与其他鲑鱼合计 Road Zone 每日 5 条、持有 5 条。
+  - id: pink-salmon
+    activities:
+      - shore
+    note: ADF&G：公路沿线粉鲑 7 月中到 8 月中，在溪口附近的海滩和溪流下游钓。Road Zone 海水 chum、coho、pink、sockeye 合计每日 5 条、持有 5 条（其中 sockeye ≤2 条）。
+  - id: dolly-varden
+    activities:
+      - shore
+    note: ADF&G：5 月 Dolly Varden 出海，成群在湖出口和溪口吃下海的粉鲑苗；春季 Mission Beach 和 Pillar Creek 海滩最热门；7–10 月回淡水产卵过冬。海水每日 10 条、持有 10 条、不限尺寸。
+  - id: bay-mussel
+    activities:
+      - tidepool
+    note: 礁石潮间带常见。Kodiak 地区贝类（帝王蟹、Dungeness、Tanner 以外）全年开放、不限量、不限尺寸（5 AAC 64.022），要有钓鱼执照；但阿拉斯加卫生部提醒：只有商业贝类定期检测，避免贝毒唯一的办法是不吃自己在阿拉斯加海滩采的贝类，有毒的贝类外观和味道都看不出来，也没有解药。
+best_time: Dolly Varden 5 月；粉鲑 7 月中到 8 月中；银鲑 8 月初到 10 月初；赶海挑白天的大退潮。
+access: Mill Bay 在市区东北（Mill Bay Road 一带的海滩）；Mission Beach 在市区附近的 Shahafka Cove（规定范围以 ADF&G 标记为界）；Monashka Bay 在市区以北、Fort Abercrombie 州立公园（Miller Point）以西，规定范围是 Termination Point–Miller Point 一线以西；Pillar Creek 口也在市区以北。Kodiak 每天有从 Anchorage 来的航班，也有 Alaska Marine Highway 渡轮。
+mpa:
+  status: none
+  note: 不在海洋保护区内。Kodiak 岛三分之二是 Kodiak National Wildlife Refuge（陆地），公路沿线以州、地方和原住民公司土地为主，上岸前注意私人土地。
+hazards:
+  - ADF&G：Kodiak 棕熊可重达 1,500 磅。穿过灌木丛时出声；钓到鱼时熊靠近就松线或剪线；串鱼绳放在水里、离自己近；杀鱼后鱼骨切小块丢进水流；绝不要把鱼让给熊，否则熊会学会找钓鱼人要吃的。
+  - 风大、多雨、天气变化快；礁石湿滑，涨潮时注意退路。
+tips:
+  - Road Zone 海水鲑鱼（chum、coho、pink、sockeye）合计每日 5 条、持有 5 条：sockeye ≤2 条；coho 1/1–9/15 ≤2 条、9/16–12/31 ≤1 条（Monashka、Mill Bay、Mission Beach 全年 2 条）。
+  - ADF&G：采不打算吃的海洋无脊椎动物或海藻（教学、观赏、水族箱）要免费的 Aquatic Resource Permit，带走的动物不准再放回海滩；挖过的坑要填回去。
+  - 怀疑贝毒（嘴唇舌头发麻、手脚刺痛）立即就医，并向阿拉斯加卫生部报告：907-269-8000。
+  - 阿拉斯加钓鱼执照：居民 18 岁以上、非居民 16 岁以上要买，包括采贝类。
+sources:
+  - title: ADF&G Fishing in the Kodiak Area（2024-05）
+    url: https://www.adfg.alaska.gov/static-sf/Region2/pdfpubs/kodiak.pdf
+  - title: ADF&G 2026 西南阿拉斯加钓鱼法规手册：Kodiak 海水（Road Zone 第 23 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+  - title: 5 AAC 64.022（Kodiak 地区季节与限额，阿拉斯加行政法典）
+    url: https://www.akleg.gov/basis/aac.asp#5.64.022
+  - title: ADF&G Tidepooling in Alaska – Collecting and Harvesting
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=viewing.tidepoolcollecting
+  - title: Alaska Department of Health – Shellfish Poisoning
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+verified: 2026-12-19
+tide_station: { id: "9457261", name: "Kodiak, Port of Kodiak", distance_km: 6.2 }

@@ -1,0 +1,169 @@
+state: ak
+region: northern-southeast
+zone: cseo
+name_zh: Sitka 港
+name_en: Sitka Harbors
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 57.0511
+  lng: -135.3441
+summary: Baranof 岛西岸、直接面对太平洋的出海港（IPHC 2C 区，ADF&G 的 CSEO 区）。ADF&G：海水船钓鲑鱼是 Sitka 最热门的玩法，五种鲑鱼都有，king 6 月初最好、银鲑 8 月底到 9 月初最好；底钓大比目鱼（8 月底高峰）、lingcod 和多种石斑。常去 Vitskari Rocks、Biorka 群岛、Cape Edgecumbe、Kruzof 岛外侧和 Salisbury Sound。
+species:
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: ADF&G：king 钓获率一般在 6 月初最高，拖钓或 mooching 鲱鱼、亮片、hoochie。东南区规定（2026 年 EO 到 2027-04-30）：只能留 ≥28 英寸；居民每日 2 条，非居民每日 1 条，非居民 1–6 月全年 3 条、7–12 月全年只能 1 条（上半年留的也算）。2026 年的春季禁留区在朱诺、Ketchikan 等地，Sitka 一带没有。包船船长船员不能留 king；钓 king（放流也算）要买 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: ADF&G：银鲑钓获率 8 月底到 9 月初最高。每日 6 条（≥16 英寸）、持有 12 条。2026 年 9/15–10/31 Bear Cove（Medvejie 孵化场）和 Deep Inlet 为保证孵化场亲鱼临时禁钓银鲑，秋季要留意类似 EO。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 每日 6 条（≥16 英寸），小于 16 英寸另可 10 条。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: ADF&G：晚春起钓获率上升，8 月底最高，9 月仍好，之后大比目鱼回深水；鲑鱼头和内脏、鲱鱼、鱿鱼、章鱼当饵很有效。IPHC 2C 区，2/1–12/31 开放。自驾每日 2 条、不限尺寸、持有 4 条；2026 年包船客人每日 1 条，须 ≤34 英寸或 ≥80 英寸，6/18–9/10 的周四禁留，还要有 Charter Halibut Stamp。Sitka Sound Special Use Area（Sitka 湾内）每年 6/1–8/31 包船客人不能留大比目鱼（自驾可以）。Cape Edgecumbe 外的 Pinnacles 禁钓大比目鱼和底鱼，船上有大比目鱼时不能在那里下锚。
+  - id: lingcod
+    activities:
+      - boat
+    note: CSEO 区：居民 5/16–11/30，每日 1 条、持有 2 条；非居民 2026 年只在 5/16–6/30 和 9/1–11/30，每日 1 条，只能留 30–35 英寸或 ≥55 英寸，全年 2 条（两种尺寸各 1 条），要登记。现在（12 月）关闭到 2027-05-15。ADF&G：lingcod 在海流强的礁石、陡坡和巨石区，牙利，用钢丝或粗尼龙前导线。包船船员不能留。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: Sitka 中层石斑特别区（整个 CSEO）：居民每日 3 条、持有 6 条，非居民每日 2 条、持有 4 条（2026 年 EO 到 12/31，手册本身也是这个数）；在 EEZ 内所有人按 2 条/4 条。ADF&G：5–8 月最好，礁石底或沿岸，用铅头软虫 jig 防挂底。船上必须带深水放流器。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    note: DSR（含 quillback、copper、canary、China、tiger、rosethorn）合计：居民全年每日 1 条、持有 2 条；非居民 2026 年只在 7/1–8/25，每日 1 条、全年 1 条（EO 到 2026-12-31，2027 年待公布）。不留的要用深水放流器送回原水深或 100 英尺。
+  - id: pacific-cod
+    activities:
+      - boat
+    note: 东南阿拉斯加未列出的鱼种不限量、不限尺寸，底钓时常钓到。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 只留 ≥6.5 英寸公蟹。居民 personal use 每日 20 只（仅限阿拉斯加居民）；非居民与 Tanner 蟹合计每日 3 只。居民每人 5 笼或 10 个蟹圈、每船 10 笼；非居民每人 4 笼、每船 10 笼。
+  - id: spot-prawn
+    activities:
+      - boat
+    note: 要免费虾许可证并回报；每年 3/1–4/30 关闭。Sitka 所在的 District 13：阿拉斯加居民 personal use 的 spot shrimp 每日 10 加仑（整只或去头，仅限阿拉斯加居民）；非居民每日 3 磅或 3 夸脱，而且在 Sitka Sound Special Use Area 内禁止非居民捕虾。West Crawfish/Crawfish Inlet 和 Hoonah Sound 一带 2027 年全年继续关闭（EO 2026-12-15）。
+  - id: red-king-crab
+    activities:
+      - boat
+    note: 仅限阿拉斯加居民（personal use），非居民禁捕。要免费 2026/2027 Southeast Regional Personal Use King Crab Permit，7/1–3/31，每日 3 只公蟹，每船 4 笼或 10 个蟹圈；Peril Strait（13-C 区 Pogibshi Point 以北一带）关闭。
+best_time: King 5–6 月（6 月初高峰）；银鲑 8 月底到 9 月初；大比目鱼夏季，8 月底高峰、9 月仍好；石斑 5–8 月；非居民 lingcod 5/16–6/30 和 9 月起。
+access: 船家在市区港口出发，邮轮客由船长到 Sitka Sound Cruise Terminal 接送（Big Blue Charters）；Cascade Creek Lodge 在 Sitka Channel 边。
+mpa:
+  status: nearby
+  note: 没有加州式海洋保护区，但 Cape Edgecumbe 的 Pinnacles（北纬 56°55.5′–56°57′、西经 135°54′–135°57′ 的方框）全年禁钓大比目鱼和所有底鱼（含 lingcod、石斑）。整个 Sitka 湾属 Sitka Sound Special Use Area：6/1–8/31 包船客人禁留大比目鱼、非居民禁捕虾、所有人禁留剃刀蛤。
+hazards:
+  - Sitka 直接面对太平洋，外海涌浪大、天气变化快；小船出 Sitka Sound 前看 NOAA 海况预报。
+  - 水温很低，穿救生衣；外海离港远，晕船的人提前吃药。
+tips:
+  - 在离岸 3–200 海里的联邦水域（EEZ），居民也要按非居民规定（king、lingcod、DSR、中层石斑）。
+  - 全州规定：石斑、lingcod、king 切片要带皮，lingcod 和 king 鱼身整条保留到上岸；大比目鱼船上最多切成 2 片腹肉、2 片背肉、2 块面颊肉并带皮。
+  - 东南阿拉斯加包船时船长、船员不能自己放蟹笼虾笼。
+operators:
+  - name: Big Blue Charters
+    url: https://bigbluecharters.com/
+    phone: "(907) 747-5161"
+    landing: Sitka 港区；邮轮客由船长在 Sitka Sound Cruise Terminal 接送
+    trips:
+      - type: full-day
+        name: Day Fishing Charter
+        duration: 约 8–10 小时（码头到码头）
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pacific-halibut
+        note: 31 英尺 North River 带暖气船舱和厕所，渔获在船上清理切片。Sitka 属 IPHC 2C 区：2026 年包船每人每日 1 条大比目鱼，须 ≤34 英寸或 ≥80 英寸，6/18–9/10 的周四不能留；6/1–8/31 在 Sitka 湾内（Special Use Area）包船不能留大比目鱼，要到湾外钓。包船时船长和船员不能留 king 和 lingcod。
+      - type: three-quarter
+        name: Sitka Cruise Ship Fishing Charter Excursion
+        duration: 最长约 6 小时（码头到码头）
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pink-salmon
+          - pacific-halibut
+        note: 专为邮轮客安排，包含钓具和渔获加工，回家后寄出；靠港前 14 天以上取消可全额退款。
+      - type: multi-day
+        name: Sport Fishing Charter / Lodging Package
+        duration: 2–4 天出海（3–5 晚住宿）
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pacific-halibut
+        season: 官网已列 2026 年套餐
+        note: 住市中心 SE Resort 或 Aspen Suites，每天全日出海 8–10 小时。
+    note: 本地经营 30 多年，官网版权 2026。
+  - name: Cascade Creek Lodge
+    url: https://www.fishsitka.com/
+    booking_url: https://book.fishsitka.com/
+    phone: "907-519-7800"
+    landing: 旅馆在 Sitka Channel 边
+    trips:
+      - type: full-day
+        name: Sitka Day Fishing Charters
+        duration: 最长约 10 小时（码头到码头）
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pacific-halibut
+          - black-rockfish
+          - lingcod
+        season: 官网写 5/14–9/6
+        note: 30 英尺船，配向导和水手，含雨衣、钓具和船上简餐；钓鱼执照和 King Salmon Stamp 另买。Sitka 外海属 CSEO 区：非居民 lingcod 2026 年 5/16–6/30、9/1–11/30 开放，每日 1 条、全年 2 条（一条 30–35 英寸、一条 ≥55 英寸）；非居民中层石斑每日 2 条，yelloweye 等深水石斑只在 7/1–8/25 可留、每日 1 条、全年 1 条。
+      - type: multi-day
+        name: Fishing Packages
+        duration: 2–5 天出海
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pacific-halibut
+        note: 住旅馆（10 间房、3 条船）加每日出海。
+    note: Kraft 家族经营，官网已贴 2026 年季末回顾，并挂出 2027 年 5 月特价。
+sources:
+  - title: ADF&G Sitka Area – Salmon Marine Fisheries
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastSitka.fishingOpps&fishery=Salmon+Marine+Fisheries
+  - title: ADF&G Sitka Area – Bottomfish
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastSitka.fishingOpps&fishery=Bottomfish
+  - title: ADF&G EO 01-KS-R-07-26：2026 年东南阿拉斯加 king 规定（到 2027-04-30）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4006
+  - title: ADF&G EO 1-LC-R-09-26：2026 年 Sitka 地区（CSEO）lingcod 规定
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4019
+  - title: ADF&G EO 1-RF-D-05-26：2026 年 Sitka 地区中层石斑限额
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3967
+  - title: ADF&G EO 1-RF-R-04-26：2026 年东南阿拉斯加非居民 DSR 季节缩短
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3966
+  - title: ADF&G 2026-12-15：13-B、13-C 区（Crawfish Inlet、Hoonah Sound）虾渔业 2027 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4121
+  - title: ADF&G EO 1-CO-D-29-26：2026 年 Bear Cove、Deep Inlet 临时禁钓银鲑
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4114
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：Sitka 特别规定（第 25–28 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_sitka.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：海水一般规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：贝类（personal use 与 sport）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+  - title: ADF&G 2026-06-01 公告：东南阿拉斯加红、蓝帝王蟹 personal use 渔业
+    url: https://www.adfg.alaska.gov/static/applications/dcfnewsrelease/1776014011.pdf
+  - title: NOAA Fisheries 2026 年 2C、3A 包船大比目鱼规定摘要
+    url: https://www.fisheries.noaa.gov/s3/2026-03/2026-charter-halibut-reg-faqs-akro.pdf
+  - title: Big Blue Charters（首页）
+    url: https://bigbluecharters.com/
+  - title: Big Blue Charters – Rates & Packages
+    url: https://bigbluecharters.com/charter-ratespackages/
+  - title: Big Blue Charters – Cruise Ship Excursions
+    url: https://bigbluecharters.com/alaska-fishing-charter-cruise-excursions/
+  - title: Cascade Creek Lodge（首页）
+    url: https://www.fishsitka.com/
+  - title: Cascade Creek Lodge – Day Fishing Charters
+    url: https://www.fishsitka.com/day-fishing-charters
+  - title: Cascade Creek Lodge – Fishing Charters
+    url: https://www.fishsitka.com/fishing-charters
+verified: 2026-12-19
+tide_station: { id: "9451600", name: Sitka, distance_km: 0 }

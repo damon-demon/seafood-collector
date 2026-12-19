@@ -1,0 +1,190 @@
+state: ak
+region: seward
+zone: north-gulf-coast
+waters:
+  - resurrection-bay
+name_zh: Seward 小船港（Resurrection Bay）
+name_en: Seward Small Boat Harbor (Resurrection Bay)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 60.1182
+  lng: -149.4345
+summary: Kenai 半岛东岸、Resurrection Bay 顶端的港口，从 Anchorage 走 Seward Highway 约 125 英里。湾内是阿拉斯加最大的海上银鲑渔场之一（8 月有 Seward 银鲑大赛），也有放流的 king；出湾到 Kenai Fjords 和 Gulf of Alaska 钓大比目鱼、黑石斑、lingcod。注意 Resurrection Bay 湾内全年禁钓 lingcod。
+species:
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 7 月下旬到 9 月，湾口 Pony Cove、Cheval Narrows、Chiswell 群岛一带先有，之后往 Caines Head、Lowell Point、Sea Life Center 和镇前靠近（ADF&G 2026 年周报）。Resurrection Bay 湾内（Cape Resurrection–Aialik Cape 连线以北）其他鲑鱼每日 6 条、可以全是 coho；湾外 coho 最多 3 条，身上带着超过 3 条 coho 时不能在湾外钓鱼。
+    waters:
+      - resurrection-bay
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 湾内多是回 Seward 潟湖的放流 king，ADF&G 建议从镇前沿岸到 Caines Head 拖钓切段鲱鱼或亮片。湾内 5/1–8/31 每日 2 条、9/1–4/30 每日 1 条；湾外全年每日 1 条；不论湾内外都不计年限额、不用登记，但要 King Salmon Stamp。2026 年 4/1–9/15 Gulf of Alaska 海水紧急令为每日 1 条（只到 9/15）。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 夏季湾内外都有野生粉鲑，计入其他鲑鱼每日 6 条；North Gulf Coast 海水全年允许 snagging。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: 3A 区。湾内多是小鱼，较大的在湾外；ADF&G 建议下锚撒诱饵袋（chum bag）、用圆钩挂大鲱鱼或鲑鱼内脏。自驾每日 2 条不限大小；包船 2026 年每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。
+  - id: black-rockfish
+    activities:
+      - boat
+    waters: []
+    note: 湾口、Chiswell 群岛和 Gulf of Alaska 沿岸礁角多黑石斑（ADF&G）。现在每日石斑合计 3 条（持有 6 条），其中非中层最多 1 条；2026 年 4/1–9/15 紧急令中层石斑每日 2 条。船上必须带深水放流器，不留的石斑要放回原深度或 100 英尺。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    waters: []
+    note: 非中层石斑，每日最多 1 条（计入 3 条总数）；2026 年 4/1–6/30 紧急令禁留 yelloweye。
+  - id: lingcod
+    activities:
+      - boat
+    waters: []
+    note: 只能在 Resurrection Bay 湾外钓：7/1–12/31，每日 1 条、持有 2 条，至少 35 英寸（去头 28 英寸）。湾内全年禁钓，误钓要立即放回；身上有湾外钓的 lingcod 时，不能在湾内钓任何鱼。
+  - id: pacific-cod
+    activities:
+      - boat
+    note: 夏季湾内外都有，常是顺带；属"其他鱼类"，不限量。
+best_time: 银鲑 7 月下旬到 9 月（8 月银鲑大赛）；湾内 king 5–8 月；大比目鱼 5–9 月，秋天大鱼往外海走、多是 8–25 磅的小鱼；lingcod 7/1 起湾外。
+access: Seward Highway 进 Seward 镇北边就是小船港，有下水坡道和停车场；包船办公室在 4th Ave 和港口栈道一带。
+mpa:
+  status: nearby
+  note: 湾西侧和外海峡湾是 Kenai Fjords 国家公园，按州法规钓鱼、要州执照。Steller 海狮繁殖地周围 3 海里内禁止任何船只进入（法规手册地图标出的有 Outer Island 等）。湾内全年禁钓 lingcod。
+  url: https://www.nps.gov/kefj/planyourvisit/fishing.htm
+hazards:
+  - 出了 Cape Resurrection 就是 Gulf of Alaska 的开阔海面，风浪变化快，小船出湾前看小船警报。
+  - Steller 海狮繁殖地 3 海里禁航区，违者违反联邦法规，详情问 NMFS (907) 587-7236。
+tips:
+  - 2026 年起，要留大比目鱼的 18 岁及以上包船客每人每天要一张 $20 Charter Halibut Stamp，由包船许可持有人购买；钓了放或自驾出海不需要。3A 区每张包船许可、每条包船每天只能做一趟留大比目鱼的航次。
+  - North Gulf Coast 的虾只开放居民 personal use（需许可），非居民不能捕；珍宝蟹、帝王蟹关闭；Tanner 蟹要 Cook Inlet/North Gulf Coast 许可，法规季节 10/1–2/28，2026–27 季细节未能核实。
+  - 硬壳蛤（butter、littleneck）在 North Gulf Coast 关闭；竹蛏每人每日 10 加仑、要家庭许可。
+  - Seward 潟湖和出水溪只开放给 15 岁及以下青少年（king 6/17 起、银鲑 8/25 起，2026 年都用紧急令延长过），成人不能在里面钓。
+operators:
+  - name: Crackerjack Charters
+    url: https://www.crackerjackcharters.com/
+    booking_url: https://fareharbor.com/embeds/book/crackerjackcharters/?full-items=yes
+    phone: "(907) 224-2606"
+    landing: 1302 4th Ave #F, Seward（办公室，旺季约 5:45–19:00）
+    boats:
+      - Crackerjack
+      - Voyager
+    trips:
+      - type: half-day
+        name: Half Day Salmon
+        duration: 5 小时
+        targets:
+          - coho-salmon
+          - chinook-salmon
+        note: 拼船，只钓三文鱼一个鱼种，含免费切片；自带饮食。要 King Salmon Stamp。
+      - type: full-day
+        name: Full Day Charter：Halibut or Salmon
+        depart: "06:00"
+        duration: 约 10–11 小时（16:00–17:00 回港）
+        targets:
+          - pacific-halibut
+          - coho-salmon
+          - chinook-salmon
+        note: 单一目标，钓大比目鱼和底层鱼或钓三文鱼二选一。Seward 属 IPHC 3A 区：2026 年包船每人每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）；每张包船许可每天只能做一趟大比目鱼航次。
+      - type: full-day
+        name: Full Day Combination
+        depart: "06:00"
+        duration: 约 10–12 小时
+        targets:
+          - pacific-halibut
+          - coho-salmon
+          - chinook-salmon
+          - black-rockfish
+          - lingcod
+        note: 组合有大比目鱼+三文鱼、大比目鱼+石斑、三文鱼+石斑三种，跑较远的钓场；官网说偶尔会钓到 lingcod。Resurrection Bay 湾内全年不能留 lingcod，湾外 7/1–12/31 开放、须 ≥35 英寸。
+    note: 也做 Kenai Fjords 观光和观光+钓鱼组合；官网上有 2026 年 7–8 月的客人评价。
+  - name: Saltwater Safari Company
+    url: https://saltwatersafari.com/
+    booking_url: https://saltwatersafari.fishingreservations.net/sales/
+    phone: "(907) 224-5232"
+    landing: Seward Boat Harbor 栈道上的 Safari Lodge
+    trips:
+      - type: full-day
+        name: Full Day Seward Halibut Fishing
+        targets:
+          - pacific-halibut
+          - lingcod
+          - black-rockfish
+        note: 主钓大比目鱼，钓场也常出 lingcod、石斑和三文鱼。官网限额文字已过时（写"其中 1 条 ≤28 英寸"、石斑每人 3 条、lingcod 7/1 起 1 条）：2026 年 3A 包船是至少 1 条 ≤27 英寸、所有周三和 6/2–8/25 的周二禁留；lingcod 只能在湾外留、须 ≥35 英寸；石斑每日合计 3 条、其中非中层最多 1 条（2026 年 4/1–9/15 紧急令中层 2 条），以 ADF&G 当年规定为准。
+      - type: full-day
+        name: Full Day Seward Salmon Fishing
+        targets:
+          - coho-salmon
+          - chinook-salmon
+        season: 银鲑 6 月下旬–9 月中；king 主要到 6 月
+        note: 官网写银鲑每日 6 条"可能变动"：湾内 6 条可全是 coho、湾外 coho 最多 3 条，以 ADF&G 当年规定为准；8 月有 Seward 银鲑大赛。
+      - type: full-day
+        name: Full Day Seward Rockfish Fishing
+        targets:
+          - black-rockfish
+          - yelloweye-rockfish
+          - pacific-cod
+          - lingcod
+        note: 官网写的限额（石斑 3 条、lingcod 1 条、真鳕不限）未按 2026 年规则细分：非中层石斑（含 yelloweye）每日最多 1 条，2026 年 4/1–6/30 禁留 yelloweye；真鳕确实不限量。出海前以 ADF&G 公告为准。
+      - type: overnight
+        name: Long-Range Gulf of Alaska Over-Nighter
+        depart: "07:00"
+        duration: 2 天（第二天约 16:00–18:00 回 Seward）
+        targets:
+          - pacific-halibut
+          - chinook-salmon
+          - coho-salmon
+          - black-rockfish
+          - lingcod
+        season: 5–6 月大比目鱼+king，7–9 月大比目鱼+silver；lingcod 7/1 起
+        note: 晚上住 Prince William Sound 的 Port Ashton Lodge（Evans Island），只接包船；要先向 Port Ashton Lodge 订房，再跟船家确认有船。过夜航次两个日历日各可留一份大比目鱼限额；进 Prince William Sound 后按 PWS 规定（包船船员不能留 king 和石斑，lingcod 每日 1 条、持有 1 条）。
+    note: 官网预订系统写"Currently Booking for May 2027"。
+sources:
+  - title: ADF&G North Gulf Coast (Seward) Management Area（Resurrection Bay 银鲑和底鱼）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralNorthGulfCoast.main
+  - title: ADF&G North Gulf Coast 每周钓况（2026 年各期，各鱼种位置与钓法）
+    url: https://www.adfg.alaska.gov/sf/FishingReports/index.cfm?ADFG=R2.ReportDetail&area_key=22
+  - title: ADF&G 2026 Southcentral 法规手册：North Gulf Coast（第 70–73 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_north_gulf_coast.pdf
+  - title: ADF&G 2026 Southcentral 法规手册：贝类（第 81–84 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+  - title: 5 AAC 58.022（(b)(3) Resurrection Bay 湾内外规定）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: ADF&G 紧急令 2-KS-6-15-26：Gulf of Alaska 海水 king 限制（已于 2026-09-15 失效）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3986
+  - title: ADF&G 紧急令 2-RF-7-20-26：North Gulf Coast 与 Cook Inlet 石斑限制（已于 2026-09-15 失效）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4002
+  - title: Federal Register 2026-05803：2026 年太平洋大比目鱼年度管理措施
+    url: https://www.federalregister.gov/documents/2026/03/25/2026-05803/pacific-halibut-fisheries-catch-sharing-plan-2026-annual-management-measures
+  - title: NOAA Fisheries：Halibut Sport Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+  - title: NOAA Fisheries 2026-06-08：New Requirements for Halibut Charter Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/feature-story/new-requirements-halibut-charter-fishing-alaska
+  - title: Kenai Fjords National Park – Fishing
+    url: https://www.nps.gov/kefj/planyourvisit/fishing.htm
+  - title: Crackerjack Charters（首页）
+    url: https://www.crackerjackcharters.com/
+  - title: Crackerjack Charters – Full Day Charter
+    url: https://www.crackerjackcharters.com/charters/full-day-charter-halibut-salmon-fishing/
+  - title: Crackerjack Charters – Full Day Combination
+    url: https://www.crackerjackcharters.com/charters/combination-fish-for-halibut-salmon/
+  - title: Crackerjack Charters 在线订位（FareHarbor）
+    url: https://fareharbor.com/embeds/book/crackerjackcharters/?full-items=yes
+  - title: Saltwater Safari Company（首页）
+    url: https://saltwatersafari.com/
+  - title: Saltwater Safari – Halibut
+    url: https://saltwatersafari.com/halibut.html
+  - title: Saltwater Safari – Salmon
+    url: https://saltwatersafari.com/salmon.html
+  - title: Saltwater Safari – Rockfish
+    url: https://saltwatersafari.com/alaska-rockfish-fishing.html
+  - title: Saltwater Safari – Overnight Fishing Charters
+    url: https://saltwatersafari.com/over-night-fishing-charters.html
+  - title: Saltwater Safari 预订系统
+    url: https://saltwatersafari.fishingreservations.net/sales/
+verified: 2026-12-19
+tide_station: { id: "9455090", name: "Seward, Resurrection Bay", distance_km: 0.4 }

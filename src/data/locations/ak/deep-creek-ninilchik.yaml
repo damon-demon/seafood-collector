@@ -1,0 +1,144 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-north
+name_zh: Deep Creek 与 Ninilchik
+name_en: Deep Creek & Ninilchik
+kind: beach
+activities:
+  - boat
+coords:
+  lat: 60.0333
+  lng: -151.7000
+summary: Ninilchik 南边 Deep Creek 河口的海滩下水场，包船和私人船都用拖拉机从沙滩推进 Cook Inlet，到大比目鱼钓场船程一般不到一小时。夏季主钓大比目鱼，7 月中以后可以加银鲑；也是坐船横渡 Cook Inlet 去西岸挖竹蛏（Polly Creek 等）最常用的出发点。属 Bluff Point 以北，king 规定很严。
+species:
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: Homer、Anchor Point、Deep Creek/Ninilchik 历来是 Southcentral 上岸运动大比目鱼最多的港口（ADF&G）。3A 区：自驾每日 2 条不限大小；包船 2026 年每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。多数船家围绕平潮钓，出发时间每天随潮水变。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: Bluff Point 以北：2026 年 5/1–8/15 禁钓 king（连钓了放也不行），按 Kenai 晚期 king 恢复计划每年 6/20–8/15 都关闭；4/1–7/15 Ninilchik River 以北约 1 英里到 Deep Creek 以南 2 英里、离岸 1 英里以内禁止任何船上钓鱼（保育区）。现在是冬季季（9/16–3/31）每日 2 条，但冬天拖拉机下水和包船一般不开。要 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 7 月中到 9 月初的大比目鱼+银鲑组合航次。Cook Inlet 其他鲑鱼每日 6 条、其中 coho 最多 3 条；Bluff Point 以北全年禁止 snagging。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 7–8 月拖钓时常见，计入其他鲑鱼每日 6 条。
+best_time: 大比目鱼 5 月中到 9 月初（船家多在劳工节前后收季）；银鲑组合 7 月中以后；king 夏季基本关闭。
+access: 走 Sterling Highway 到 Ninilchik 以南的 Deep Creek State Recreation Area，转进海滩停车场；包船报到在 Ninilchik 镇上（Kingsley Rd、Oil Well Rd 一带），再开车去海滩下水。私人船可以付费请私营拖拉机下水。
+mpa:
+  status: none
+  note: 不在海洋保护区内。4/1–7/15 河口保育区（北纬 60°03.99′ 至 60°00.68′、离岸 1 英里内）禁止船上钓鱼；岸上可以钓 king 以外的鱼，但河口 200 码内不行。
+hazards:
+  - 海滩下水上岸受潮水和浪限制，船家会在出发前几天才定时间；大浪天取消是常事。
+  - Cook Inlet 潮流急、水冷、常起雾，私人小船要带齐救生衣、VHF；横渡去西岸只适合能走开阔水域的船。
+tips:
+  - 东 Cook Inlet 的 Ninilchik、Clam Gulch 竹蛏海滩 2026 年全年关闭（ADF&G 调查成年竹蛏数量是历史最低），至少到 2027 年春季调查后才可能重开；想挖竹蛏要坐船去西岸 Polly Creek、Crescent River Bar。
+  - Ninilchik River、Deep Creek 河里钓 king、银鲑、硬头鳟按淡水规定，开放日很少、常被紧急令关闭（2026 年 Deep Creek 到 7/15 全面关闭），本站不收，去之前看 ADF&G 公告。
+  - 2026 年起，要留大比目鱼的 18 岁及以上包船客每人每天要一张 $20 Charter Halibut Stamp，由包船许可持有人购买；钓了放或自驾出海不需要。
+operators:
+  - name: Ninilchik Charters
+    url: https://ninilchik.com/
+    booking_url: https://fareharbor.com/embeds/book/ninilchik/?full-items=yes
+    phone: "907-299-9559"
+    landing: 办公室 15750 Kingsley Rd, Ninilchik；船在 Deep Creek 海滩用拖拉机下水
+    trips:
+      - type: full-day
+        name: Trophy Halibut
+        depart: 看潮水，出发前 7 天通知
+        duration: 约 6–8 小时
+        targets:
+          - pacific-halibut
+        season: 官网写 5 月到劳工节（9 月第一个周一）
+        note: 6 人小船（两条 North River、一条 Seasport），船上有厕所和不供暖的船舱；要提前 15 分钟到办公室，上船需爬一段短梯。官网写"每人每日留 2 条"，没提 2026 年 3A 包船规则：其中至少 1 条须 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。只钓大比目鱼不需要 King Salmon Stamp。
+      - type: full-day
+        name: Halibut + Silver Salmon
+        depart: 看潮水，出发前 7 天通知
+        duration: 约 6–8 小时
+        targets:
+          - pacific-halibut
+          - coho-salmon
+        season: 官网写 7 月中到劳工节
+        note: 大比目鱼加银鲑组合。官网写银鲑每日 3 条，与 Cook Inlet 规定一致（其他鲑鱼每日 6 条、其中 coho 最多 3 条），以 ADF&G 当年公告为准。
+    note: 家族经营 30 多年，官网版权 2026。也在 Homer、Seward 出船，并有多日套餐。
+  - name: Afishunt Charters
+    url: https://afishunt.com/
+    booking_url: https://fareharbor.com/embeds/book/afishunt/?full-items=yes
+    phone: "907-567-3393"
+    landing: Alaskan Angler RV Resort，15640 Kingsley Rd, Ninilchik；船从 Deep Creek Recreation Area 下水
+    trips:
+      - type: three-quarter
+        name: Cook Inlet Halibut
+        depart: 看潮水，围绕平潮安排，有时清晨、有时傍晚
+        duration: 约 6–8 小时
+        targets:
+          - pacific-halibut
+        season: 官网套餐档期 5/16–9/9
+        note: 到钓场船程一般不超过 45 分钟，钓一个平潮期，钓满或流水变急就回港。官网写 3A 包船每人每日 2 条、其中 1 条 ≤27 英寸，"整季周三禁留、6/2–8/25 周二也禁留"，与 NOAA 2026 年包船规定摘要一致。2027 年限额 IPHC 1 月才定。
+      - type: three-quarter
+        name: Homer Lingcod & Rockfish
+        duration: 约 6–8 小时
+        targets:
+          - lingcod
+          - black-rockfish
+        note: 从 Homer 出发去 Kachemak Bay 外一带，不在 Deep Creek 下水。Cook Inlet lingcod 7/1–12/31 开放、每日 1 条、须 ≥35 英寸；石斑每日合计 3 条、其中非中层最多 1 条（2026 年 4/1–9/15 紧急令中层石斑 2 条、4/1–6/30 禁留 yelloweye）。
+    note: 1992 年开业，有 4 条海船、2 条河船，也做 Kasilof/Kenai 河的鲑鱼和水上飞机 fly-in 银鲑行程；官网标"2026 AFISHUNT Charter Prices"。
+  - name: Reel 'Em Inn – Cook Inlet Charters
+    url: https://cookinletcharters.com/
+    phone: "(800) 447-7335"
+    landing: 旅馆 65910 Oil Well Rd, Ninilchik；开车到 Deep Creek 海滩，用拖拉机在浪里下水
+    trips:
+      - type: three-quarter
+        name: Ninilchik Halibut
+        duration: 约 6–8 小时
+        targets:
+          - pacific-halibut
+        season: 官网写 5 月开季、9 月中结束
+        note: 船为 28 英尺和 31 英尺双外挂机，带封闭船舱和厕所。
+      - type: full-day
+        name: Halibut / King Salmon Combo
+        duration: 约 8–10 小时
+        targets:
+          - pacific-halibut
+          - chinook-salmon
+        season: 官网写 5 月（6 月起只钓大比目鱼）
+        note: 组合航次比单钓大比目鱼多约 2 小时；要 King Salmon Stamp。Deep Creek 在 Bluff Point 以北，2026 年 5/1–8/15 禁钓 king，2027 年 5 月能不能钓 king 要看 ADF&G 年初公告，订之前问清楚。
+    note: 开业 30 多年，官网版权 2026；大潮期另有横渡 Cook Inlet 去西岸挖竹蛏的航次（见 Polly Creek）。本地电话 (907) 521-5039。
+sources:
+  - title: ADF&G Lower Cook Inlet Management Area – Fishing Opportunities（大比目鱼、king、西岸竹蛏的出发点）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps
+  - title: ADF&G 2026 Southcentral 法规手册：Cook Inlet & Kachemak Bay 海水（第 67–69 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+  - title: 5 AAC 58.022（Cook Inlet – Resurrection Bay 海水法规）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: ADF&G 紧急令 2-KS-7-5-26：Cook Inlet 海水 king 限制
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3976
+  - title: ADF&G 紧急令 2-KS-7-4-26：Anchor River 与 Deep Creek 2026 年到 7/15 全面关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3975
+  - title: ADF&G 2026-05-28：东 Cook Inlet 竹蛏 2026 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+  - title: Federal Register 2026-05803：2026 年太平洋大比目鱼年度管理措施
+    url: https://www.federalregister.gov/documents/2026/03/25/2026-05803/pacific-halibut-fisheries-catch-sharing-plan-2026-annual-management-measures
+  - title: NOAA Fisheries：Halibut Sport Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+  - title: NOAA Fisheries 2026-06-08：New Requirements for Halibut Charter Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/feature-story/new-requirements-halibut-charter-fishing-alaska
+  - title: Ninilchik Charters – Ninilchik Halibut Fishing
+    url: https://ninilchik.com/ninilchik-halibut-fishing/
+  - title: Ninilchik Charters（首页）
+    url: https://ninilchik.com/
+  - title: Afishunt Charters（首页）
+    url: https://afishunt.com/
+  - title: Afishunt Charters – Fishing Charters
+    url: https://afishunt.com/fishing-charters/
+  - title: Reel 'Em Inn（首页）
+    url: https://cookinletcharters.com/
+  - title: Reel 'Em Inn – Ninilchik Halibut Fishing
+    url: https://cookinletcharters.com/halibut.html
+  - title: Reel 'Em Inn – Ninilchik Boats
+    url: https://cookinletcharters.com/boats.html
+verified: 2026-12-19
+tide_station: { id: TWC1979, name: Cape Ninilchik, distance_km: 2.1 }

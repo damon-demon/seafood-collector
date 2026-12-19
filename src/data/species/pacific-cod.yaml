@@ -1,0 +1,73 @@
+name_zh: 太平洋鳕
+name_en: Pacific Cod
+scientific: Gadus macrocephalus
+aliases: [ 大头鳕, 真鳕, 鳕鱼, P-cod, gray cod, true cod ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 肉洁白、片大、呈蒜瓣状，水分多、味道清淡带甜，是炸鱼薯条和各种鳕鱼菜的经典用鱼；放血冰鲜后很好吃。
+activities: [ boat ]
+summary: 真正的鳕鱼（鳕科），北太平洋最重要的白肉食用鱼之一；阿拉斯加船钓大比目鱼、石斑时经常顺带钓到，美西北也有，俄勒冈以南少见。常有线虫，一定要煮熟或先冷冻。
+identification: |
+  三个分开的背鳍、两个臀鳍，尾鳍近平截——这是鳕科鱼的典型样子。下巴正中有一根明显的须（chin barbel），长度约等于眼径或更长。
+  头大、嘴大，上颌比下颌略长；体色灰褐到灰绿，带很多不规则的褐色斑点，腹部白，侧线是一条明显的浅色（白色）线。常见 5–15 磅，大的超过 1 m。
+lookalikes:
+  - name: 狭鳕（Walleye Pollock / 阿拉斯加鳕）
+    scientific: Gadus chalcogrammus
+    note: 同样三个背鳍，但下颌比上颌长（"地包天"），下巴须很小或几乎没有，身体更细长、斑点不明显、眼睛大；个头通常较小。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/86096392/medium.jpg
+      credit: (c) George Berninger Jr., some rights reserved (CC BY-SA)
+      license: CC-BY-SA
+      source_url: https://www.inaturalist.org/photos/86096392
+  - name: 灵鳕（Lingcod）
+    species: lingcod
+    note: 不是鳕科，一条长背鳍（中间有缺刻），嘴巴巨大、满口尖牙，没有下巴须；常和太平洋鳕在同一片礁区钓到。
+  - name: 太平洋无须鳕（Pacific Hake）
+    scientific: Merluccius productus
+    note: 只有两个背鳍（后一个很长），没有下巴须，口腔内是黑色的，肉质软、不耐放。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/745159818/medium.jpg
+      credit: (c) Jacob, some rights reserved (CC BY-NC), uploaded by Jacob
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/745159818
+habitat: 北太平洋大陆架和上陆坡的泥沙、砾石底，常在礁石边缘附近，水深从近岸几十米到几百米都有，冬季到较深的地方产卵。白令海、阿留申群岛和阿拉斯加湾最多，往南到美西北，俄勒冈以南少见；亚洲一侧到日本海和黄海。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: 出船在泥沙底或礁石边缘用铁板（jig）、铅头软饵上下抽动，或用沉底钓组挂鲱鱼、鱿鱼块；鳕鱼常成群，钓到一条就在同一位置多下几次。钓大比目鱼的钓组也常钓上它。
+  gear: 中重型船竿、30–65 磅 PE 线，铁板或铅头钩按水深和流速用 4–16 oz；鲱鱼、鱿鱼饵；放血刀和冰。
+  best_time: 全年都有，阿拉斯加夏季（约 5–9 月）出海钓大比目鱼和石斑时最常见；海况平稳、潮流缓的时段好钓。
+  tips: 钓上马上切鳃放血、冰鲜，鳕鱼肉嫩，不冰放久了容易变软。切鱼片时对着光看一下，把看得到的线虫挑掉。季节和限额以当地州法规为准。
+eating:
+  taste: 肉白、蒜瓣状、细嫩多汁，味道清淡带甜，不腥。
+  prep: |
+    去鳞去内脏，或直接切成去皮鱼片；鱼皮薄、刺少。肉水分多，下锅前用厨房纸吸干或稍腌一下更紧实。
+    野生鳕鱼常有异尖线虫和"鳕鱼虫"（Pseudoterranova）等线虫，一定要彻底煮熟；想生吃或半生吃，必须先冷冻（-20°C / -4°F 以下至少 7 天）。
+  recipes: [ 炸鱼薯条, 清蒸鳕鱼, 红烧鳕鱼, 鳕鱼豆腐汤, 香煎鳕鱼, 鳕鱼鱼丸 ]
+safety:
+  level: caution
+  notes:
+    - 野生鳕鱼常带线虫（异尖线虫、鳕鱼虫等），一定要煮熟，生吃前必须充分冷冻。
+    - 外海出船注意海况、冷水和失温，穿救生衣。
+regulations:
+  ak:
+    status: open
+    status_note: 太平洋鳕（Pacific cod，当地也叫 gray cod）在阿拉斯加运动钓里没有单列限额，属于"其他鱼类"，全年开放、不限量。中南、Kodiak 的包船常在大比目鱼禁留日开真鳕航次。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 东南、Cook Inlet、North Gulf Coast、威廉王子湾、Kodiak 都没有限额（"其他鱼类"不限量、不限大小）。
+    other:
+      - 不限量不等于可以浪费：阿拉斯加禁止浪费可食用的渔获。和石斑、lingcod 混钓时，那两类的季节和限额照样适用（如 Resurrection 湾内禁钓 lingcod）。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（未列出的其他鱼类不限量）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册（Cook Inlet、North Gulf Coast、威廉王子湾 Other finfish）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/340745230/medium.jpg
+  credit: (c) dpcmiller, some rights reserved (CC BY)
+  license: CC-BY
+  source_url: https://www.inaturalist.org/photos/340745230

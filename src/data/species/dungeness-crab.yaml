@@ -6,7 +6,7 @@ category: crab
 edibility: 5
 edibility_note: 个大肉满、鲜甜细嫩，是美西冬季最有代表性的海鲜；蟹黄（crab butter）在软骨藻酸季节最好不吃。
 activities: [ shore, boat, dive ]
-summary: 北加、湾区到美西北的头号螃蟹（加州 11 月初开季），码头放 hoop net、出船放蟹笼都能抓，一只就够一家人吃。
+summary: 北加、湾区到美西北、阿拉斯加的头号螃蟹（加州 11 月初开季），码头放 hoop net、出船放蟹笼都能抓，一只就够一家人吃。
 identification: |
   背甲宽扁、呈横椭圆形，成年公蟹背甲宽可到 9–10 英寸（约 23–25 cm）。背甲紫褐到灰褐色，腹面奶白到浅黄。
   钳子尖端是白色的（石蟹钳尖是黑色），背甲前侧缘有一排小锯齿，最后一个最大，叫侧刺（lateral spine），量尺寸时不算在内。
@@ -20,6 +20,7 @@ distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: |
     码头/防波堤：放 hoop net（圆形蟹网），或用钓竿抛 crab snare（蟹套索，加州法规叫 crab loop trap）。
@@ -27,7 +28,7 @@ how_to:
     注意：加州规定用钓钩钓上来的螃蟹必须马上放回。
   gear: Hoop net 或蟹笼、饵笼（鱼头鱼骨、鸡腿、鱿鱼都行）、标好身份信息的浮标（加州是 GO ID）、绳子、量蟹尺（加州 5¾ 英寸）、手套、冷藏箱（盖湿毛巾保活，不要泡淡水）。
   best_time: 开季后头几周最好抓（各州开季时间不同，加州 11 月开季）；冬春（11 月–次年 4 月）蟹肉一般最满。平潮（slack tide）前后放网效果最好，大流水时蟹网容易被冲走。春夏蜕壳后会出现很多"软壳蟹"，肉少水多，建议放回。
-  tips: 加州法规要求 hoop net 至少每 2 小时拉起检查一次，实际 15–30 分钟拉一次效果最好、蟹也来不及吃完饵跑掉。拉网要快、一口气拉上来。加州休闲法规没有限制公母（29.85 无性别规定），很多老手习惯放回母蟹；俄勒冈、华盛顿只准留公蟹（见各州法规）。
+  tips: 加州法规要求 hoop net 至少每 2 小时拉起检查一次，实际 15–30 分钟拉一次效果最好、蟹也来不及吃完饵跑掉。拉网要快、一口气拉上来。加州休闲法规没有限制公母（29.85 无性别规定），很多老手习惯放回母蟹；俄勒冈、华盛顿、阿拉斯加只准留公蟹（见各州法规）。
 eating:
   taste: 肉质饱满、甜嫩、纤维细，身体和蟹腿都有大块肉。
   prep: 活蟹刷洗干净后蒸或煮（按大小约 15–20 分钟）。卫生部门（加州 CDPH、俄勒冈 ODA 等）建议烹调前去掉内脏（蟹黄）并冲洗体腔，以减少软骨藻酸风险；去掉鳃（"蟹眉毛"）。煮蟹的水不要拿来做汤。
@@ -270,6 +271,58 @@ regulations:
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
       - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: 阿拉斯加只有东南和 Kodiak 能抓珍宝蟹；整个中南（Cook Inlet、Seward、威廉王子湾）休闲和 personal use 都关闭。东南居民按 personal use 规定限额宽很多，非居民每日只能和 Tanner 蟹合计 3 只。只能留公蟹。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上；60 岁以上居民用 PID 卡）。东南居民按 personal use 规定捕捞，非居民按 sport 规定。
+    min_size: 背甲宽 ≥6½ 英寸（约 16.5 cm），直线量、不含侧刺。
+    bag_limit: 东南居民每日 20 只公蟹（Thorne Bay 一带 5 只）；东南非居民与 Tanner 蟹合计每日 3 只公蟹；Kodiak 每日 12 只公蟹。东南贝类持有限额等于一个日限额。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南全年开放。非居民在 Prince of Wales 岛的 Klawock/Shinaku Inlet、Coffman Cove、Thorne Bay、Whale Pass 禁捕。笼数：居民每人 5 个笼或 10 个蟹圈、每船最多 10 笼或 20 圈（Juneau 一带由 EO 另定）；非居民每人 4 笼或 10 圈、每船 10 笼或 20 圈。
+      - zones:
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Yakutat 区非居民禁捕珍宝蟹；居民按东南 personal use 规定。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+        open: []
+        note: 中南全区珍宝蟹休闲和 personal use 关闭。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Kodiak 全年开放，每日 12 只公蟹、≥6½ 英寸。
+    methods: 蟹笼、蟹圈（ring net）、潜水、抄网、手线。珍宝蟹笼要在笼子上半部两侧各有一个 ≥4⅜ 英寸的逃生环，还要有会降解的棉线逃生口。
+    other:
+      - 母蟹和不够尺寸的公蟹要立即无伤放回。蟹在加工前不能弄残到无法判断性别和大小。
+      - 浮标要写名字首字母和姓、住址、所用船只的 AK 登记号或船名（建议加电话）。不能动别人的笼。
+      - 东南包船（charter）的船长和船员在船被包期间不能放收自己的贝类渔具；导游、包船不能把自己抓的贝类送给客人。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（第 40–45 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 东南 personal use 珍宝蟹规定
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=PersonalUsebyAreasoutheastdungenessCrab.regs
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–84 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: ADF&G 2026 西南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_shellfish.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/446850127/medium.jpg

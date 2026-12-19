@@ -1,0 +1,180 @@
+state: ak
+region: southern-southeast
+zone: ssei
+name_zh: Ketchikan 港（Thomas Basin 一带）
+name_en: Ketchikan Harbors (Thomas Basin & Downtown)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 55.33965
+  lng: -131.64113
+summary: 阿拉斯加东南最南端的出海港，也是邮轮大港，船家多在市中心码头或邮轮码头接人。夏季拖钓 king、银鲑、粉鲑，底钓大比目鱼（IPHC 2C 区）、lingcod、石斑和真鳕，也有放蟹笼的航次。岸钓见"Ketchikan 南公路岸钓"。
+species:
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: ADF&G：5–7 月从市区港口出发，南边 Mountain Point、Herring Cove、Dall Head、Cone Island、Alava Point、Mary Islands，北边 Survey Point、Vallenar Bay、Grant Island、Camano Point 到 Tatoosh Rocks。只能留 28 英寸以上的。2026 年 Ketchikan 一带（District 1 其余水域）4/1–6/14 禁留，6/15–8/14 每人每日 1 条，之后按东南区通用规定：居民每日 2 条，非居民每日 1 条，非居民 7–12 月全年只能留 1 条（上半年留的也算）。West/Southeast Behm Canal 4/1–8/14 禁留，North Behm Canal 全年禁钓鲑鱼。这套 EO 到 2027-04-30，2027 年的规定春季另行公布。包船船长和船员不能留 king。钓 king（放流也算）要买 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 东南海水每日 6 条（≥16 英寸）、持有 12 条；小于 16 英寸的鲑鱼另外合计 10 条。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: ADF&G：7 月大批回到 Ketchikan，7 月到 8 月初船钓、岸钓都好钓。每日 6 条（≥16 英寸），小于 16 英寸的合计可留 10 条。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: IPHC 2C 区，2/1–12/31 开放（1 月关闭）。自驾（unguided）每日 2 条、不限尺寸、持有 4 条；2026 年包船客人每日只能留 1 条，必须 ≤34 英寸或 ≥80 英寸，6/18–9/10 的每个周四禁留。2026 年起包船客人（18 岁以上）想留大比目鱼的每天要有一张 Charter Halibut Stamp，由船家购买登记。2027 年规定待 IPHC 1 月会议和 NMFS 公布。
+  - id: lingcod
+    activities:
+      - boat
+    note: Ketchikan 属南部内水区（SSEI），5/16–11/30 开放，现在（12 月）到 2027-05-15 关闭。居民每日 1 条、持有 2 条、不限尺寸；非居民每日 1 条、持有 1 条，只能留 30–35 英寸或 ≥55 英寸的，全年 2 条（两种尺寸各 1 条），留下后马上在执照或渔获记录卡上登记。包船船员不能留 lingcod。2027 年数字以 ADF&G 春季公告为准。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 中层石斑（black、dark、deacon、dusky、widow、yellowtail）合计每日 3 条、持有 6 条，全年开放。所有船上必须带深水放流器（deepwater release device），不留的石斑要送回钓到的水深或 100 英尺（取较浅者）再放。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    note: 属底栖陆架石斑（DSR，还包括 canary、China、copper、quillback、rosethorn、tiger），合计计算。居民全年每日 1 条、持有 2 条；非居民 2026 年只在 7/1–8/25 可留，每日 1 条、全年 1 条，要登记。这条 EO 到 2026-12-31，2027 年非居民季节待公布。
+  - id: quillback-rockfish
+    activities:
+      - boat
+    note: 东南阿拉斯加把 quillback 算作 DSR，与 yelloweye、copper 等合计（居民每日 1 条；非居民 2026 年只在 7/1–8/25、全年 1 条）。
+  - id: pacific-cod
+    activities:
+      - boat
+    note: 东南阿拉斯加没有列出的鱼种（真鳕、六线鱼、比目鱼等）不限量、不限尺寸。船家底钓大比目鱼和石斑时常顺带钓到。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 只能留公蟹，背甲宽 ≥6.5 英寸（不含侧刺）。阿拉斯加居民按 personal use 每日 20 只（仅限阿拉斯加居民）；非居民按 sport 与 Tanner 蟹合计每日 3 只。东南区贝类持有量等于一个日限额。蟹笼浮标要写名字首字母和姓、住址、船的 AK 登记号或船名；每个蟹笼要有 4⅜ 英寸以上的逃生环和会降解的逃生口。
+  - id: spot-prawn
+    activities:
+      - boat
+    note: 捕虾要先领免费虾许可证（居民领 Personal Use/Subsistence，非居民领 Sport），不论有没有抓到都要回报。每年 3/1–4/30 关闭。阿拉斯加居民 personal use 不限量（仅限阿拉斯加居民）；非居民每人每日 3 磅或 3 夸脱（整只或去头）。Clover Pass 一带（Indian Point–Betton 岛东北端–Survey Point 一线以东）禁止非居民 sport 捕虾，居民 personal use 开放。
+  - id: red-king-crab
+    activities:
+      - boat
+    note: 仅限阿拉斯加居民（personal use），非居民全年禁捕帝王蟹。要免费的 2026/2027 Southeast Alaska Regional Personal Use King Crab Permit，和有效钓鱼执照一起随身带；季节 7/1–3/31（4–6 月蜕壳交配期关闭），每日 3 只公蟹（红、蓝帝王蟹合计），每船最多 4 个笼或 10 个蟹圈。每次收笼都要填许可证，季末回报。Peril Strait、Lynn Sisters、Pybus Bay、Excursion Inlet 关闭（都不在 Ketchikan 附近）。
+best_time: King 5–7 月（2026 年 6/15 起才能留）；粉鲑 7 月到 8 月初；银鲑夏末到秋季；大比目鱼船家一般 5–9 月出海；lingcod 5/16 起。
+access: Thomas Basin 等小船港在市中心，紧挨邮轮码头。Baranof Fishing Excursions 在 3 Salmon Landing（离邮轮码头步行约 5 分钟）；Experience One 到邮轮停靠码头接人。邮轮客的航次按靠港时间安排。
+mpa:
+  status: nearby
+  note: Ketchikan 附近没有禁捕型海洋保护区。南边 Annette Island 周围 3,000 英尺以内是 Metlakatla Indian Community 的保留水域（ADF&G 的 king 分区就以这条界线为界，界内不按州规定管理），去那里钓鱼之前先问 Metlakatla。North Behm Canal 全年禁钓鲑鱼。
+hazards:
+  - Tongass Narrows 水道窄，邮轮、渡轮、水上飞机来往频繁，自驾船要让大船、注意水上飞机起降。
+  - 水温全年很低，落水几分钟就会失温；穿救生衣，夏季也要带防水保暖衣物。
+tips:
+  - 阿拉斯加钓鱼执照（居民 18 岁以上、非居民 16 岁以上要买）也包括捕蟹、捕虾、挖蛤；钓 king 另买 King Salmon Stamp，放流也要。
+  - 在离岸 3–200 海里的联邦水域（EEZ），居民也要按非居民规定（king、lingcod、DSR 的限额和年度限额）。
+  - 全州规定：石斑、lingcod、king 切片要带皮；lingcod 和 king 的鱼身要整条保留到上岸，方便量尺寸。大比目鱼在船上最多切成 2 片腹肉、2 片背肉、2 块面颊肉，每块带皮。
+  - 东南阿拉斯加包船时船长、船员不能自己放蟹笼虾笼；船家给客人吃的蟹虾必须是客人自己放收、标着客人姓名地址的笼子抓的。
+operators:
+  - name: Experience One Charters
+    url: https://www.ketchikancharterfishing.com/
+    phone: "907-225-2343"
+    landing: 邮轮客可在停靠码头直接上船；公司地址 3857 Fairview Avenue, Ketchikan
+    boats:
+      - M/V Experience One
+    trips:
+      - type: half-day
+        name: Half-Day Salmon / Halibut
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pink-salmon
+          - pacific-halibut
+        note: 专门配合邮轮靠港时间，船员到船边接人。Ketchikan 属 IPHC 2C 区：2026 年包船每人每日只能留 1 条大比目鱼，须 ≤34 英寸或 ≥80 英寸，6/18–9/10 的周四不能留。King 在 2026 年 6/14 以前 Ketchikan 一带禁留。
+      - type: full-day
+        name: Full Day Fishing
+        targets:
+          - chinook-salmon
+          - pacific-halibut
+          - lingcod
+        note: 可以跑更远的钓场、钓多个鱼种。东南阿拉斯加包船时船长和船员不能留 king 和 lingcod；非居民 lingcod 每日 1 条、全年 2 条（一条 30–35 英寸、一条 ≥55 英寸），Ketchikan 所在的南部内水区 5/16–11/30 开放。
+      - type: specialty
+        name: Dungeness Crab
+        targets:
+          - dungeness-crab
+        note: 至少 8 人成行，每人一个蟹笼，自己放笼收笼；只留 ≥6.5 英寸的公蟹，母蟹放回。非居民每人每日只能留 3 只（与 Tanner 蟹合计），阿拉斯加居民按 personal use 20 只。收笼后找避风湾教清理、在船上煮蟹吃。需钓鱼执照。
+    note: 36 英尺船，USCG 许可可载 7–14 人，有封闭船舱、厕所，甲板可走轮椅；每趟 2 名船员；可代送加工厂并寄回家。官网版权 2026。
+  - name: Baranof Fishing Excursions
+    url: https://exclusivealaska.com/fishing-excursions/
+    booking_url: https://fareharbor.com/embeds/book/exclusivealaska/?full-items=yes
+    phone: "1-877-732-9453"
+    landing: 3 Salmon Landing, Ketchikan（市中心私人码头，离邮轮码头步行约 5 分钟）
+    trips:
+      - type: half-day
+        name: Salmon Fishing Charter
+        duration: 约 5 或 6 小时
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pink-salmon
+        note: 24 英尺带舱小船，每船最多 4 位客人，会和同目标的客人拼船。提供雨衣裤、胶靴和简餐，钓鱼执照另买。东南阿拉斯加 king 规则每年变，以 ADF&G 当年公告为准。
+      - type: half-day
+        name: Halibut Fishing
+        targets:
+          - pacific-halibut
+          - black-rockfish
+          - pacific-cod
+        note: 时长官网未写明。底钓大比目鱼，也会钓到石斑和真鳕。2C 区 2026 年包船每人每日 1 条大比目鱼（≤34 英寸或 ≥80 英寸），6/18–9/10 周四禁留。非居民的 yelloweye 等深水石斑只在 7/1–8/25 可留、每日 1 条、全年 1 条。
+      - type: half-day
+        name: Alaska Fishing Combo
+        duration: 约 5 或 6 小时
+        targets:
+          - black-rockfish
+          - pacific-cod
+          - coho-salmon
+          - pink-salmon
+        note: 按当时渔况决定先钓真鳕、石斑还是三文鱼；官网说 6/15–8/15 鲑鱼旺季时以三文鱼为主。
+      - type: specialty
+        name: Cook Your Catch Wilderness Dining
+        duration: 约 5 或 6 小时
+        targets:
+          - black-rockfish
+          - pacific-cod
+        note: 23 英尺敞篷小艇，在 100–300 英尺水深钓 3–4 小时石斑和真鳕，再到野外营地把渔获做成午餐。从这个水深放生的石斑必须用深水放流器送回去。
+    note: 主要接邮轮客，另有包船；官网版权 2026。
+sources:
+  - title: ADF&G Ketchikan Area – Chinook salmon marine fisheries
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastKetchikan.fishingOpps&fishery=Chinook+salmon+marine+fisheries
+  - title: ADF&G Ketchikan Area – Pink Salmon
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastKetchikan.fishingOpps&fishery=Pink+Salmon
+  - title: ADF&G EO 01-KS-R-08-26：2026 年东南阿拉斯加与 Ketchikan 地区 king 规定（到 2027-04-30）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4013
+  - title: ADF&G EO 1-LC-R-09-26：2026 年 Ketchikan 地区（SSEI）lingcod 规定
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4016
+  - title: ADF&G EO 1-RF-R-04-26：2026 年东南阿拉斯加非居民 DSR 季节缩短
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3966
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：海水一般规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：Ketchikan 特别规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_ketchikan.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：贝类（personal use 与 sport）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+  - title: ADF&G 2026-06-01 公告：东南阿拉斯加红、蓝帝王蟹 personal use 渔业
+    url: https://www.adfg.alaska.gov/static/applications/dcfnewsrelease/1776014011.pdf
+  - title: NOAA Fisheries 2026 年 2C、3A 包船大比目鱼规定摘要
+    url: https://www.fisheries.noaa.gov/s3/2026-03/2026-charter-halibut-reg-faqs-akro.pdf
+  - title: NOAA Fisheries Sport Halibut Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+  - title: Experience One Charters（首页）
+    url: https://www.ketchikancharterfishing.com/
+  - title: Experience One Charters – Half Day
+    url: https://www.ketchikancharterfishing.com/half-day/
+  - title: Experience One Charters – Full Day
+    url: https://www.ketchikancharterfishing.com/full-day/
+  - title: Experience One Charters – Crabbing
+    url: https://www.ketchikancharterfishing.com/crabbing/
+  - title: Baranof Fishing Excursions – Fishing Excursions
+    url: https://exclusivealaska.com/fishing-excursions/
+  - title: Baranof Fishing Excursions – Contact Us
+    url: https://exclusivealaska.com/contact-us/
+  - title: Baranof Fishing Excursions 在线订位（FareHarbor，航次时长说明）
+    url: https://fareharbor.com/embeds/book/exclusivealaska/?full-items=yes
+verified: 2026-12-19
+tide_station: { id: "9450460", name: Ketchikan, distance_km: 1.3 }

@@ -1,0 +1,285 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-south
+name_zh: Homer 港与 Homer Spit
+name_en: Homer Harbor & Homer Spit
+kind: harbor
+activities:
+  - boat
+  - shore
+coords:
+  lat: 59.6045
+  lng: -151.4230
+summary: 自称"大比目鱼之都"，Cook Inlet 下游最大的出海港，在伸进 Kachemak Bay 的 Homer Spit 沙嘴尾端。包船夏季主钓大比目鱼，也钓 king、银鲑、石斑、lingcod 和真鳕；冬季在 Kachemak Bay 拖钓 feeder king、下 Tanner 蟹笼。Spit 尖端可以岸钓 king，港内和 Nick Dudiak 钓场一带银鲑每日可以全是 coho。
+species:
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: ADF&G：2/1–12/31 开放，多数渔获在 5 月到 9 月初。Homer 属 IPHC 3A 区。自驾（unguided）每日 2 条不限大小；包船 2026 年每日 2 条、其中至少 1 条 ≤27 英寸（只留 1 条时不限大小），所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。2027 年规定 IPHC 1 月才定。常在 50–200 英尺深的落差、礁顶附近，Spit 背后、Glacier Spit、Tutka Bay、Yukon Island 一带较避风。
+  - id: chinook-salmon
+    activities:
+      - boat
+      - shore
+    note: Kachemak Bay 全年有在海里觅食的 feeder king，主要从 Homer、Seldovia 出船拖钓，Spit 尖端也能岸钓。Bluff Point 以南：现在（9/16–3/31 冬季）每日 2 条不限大小、不计年限额；2026 年 4/1–9/15 紧急令为每日 1 条。Homer 港内和 Nick Dudiak 钓场一带每日 2 条。4/1–8/31 留下 ≥20 英寸的 king 要立即登记、计入 Cook Inlet 年限额 5 条。不论钓了放还是留，都要 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+      - shore
+    note: 7–8 月在 Kachemak Bay 顶端 Chugachik Island、Homer Spit 附近、湾口 Silver Ridge 和 Point Pogibshi 拖钓。Cook Inlet 一般规定其他鲑鱼每日 6 条、其中 coho 最多 3 条；但从 Homer 市码头（港口入口）沿 Spit 东侧到 Nick Dudiak 钓场以北约 200 码、离岸 300 英尺以内（含整个 Homer 港），6 条可以全是 coho。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 7–8 月在 Point Pogibshi、Bluff Point 和湾南岸 Tutka Bay 一带拖钓常见；Tutka Bay Lagoon 有放流的粉鲑，多数人在潟湖里 snagging。计入其他鲑鱼每日 6 条。
+  - id: sockeye-salmon
+    activities:
+      - boat
+    note: 放流的红鲑 6 月下旬到 7 月回到湾南岸 China Poot Bay 和 Tutka Bay Lagoon，多数人坐船过去在海水里 snagging（Bluff Point 以南海水全年允许 snagging，Nick Dudiak 钓场除外）。Tutka Bay Lagoon 孵化场网箱 100 码以内全年禁钓。China Poot Creek 淡水里的 dipnet 是居民专属 personal use（仅限阿拉斯加居民，6/15–8/15，每人每日 6 条红鲑，不用许可证但要居民执照）。
+  - id: chum-salmon
+    activities:
+      - boat
+    note: Cook Inlet 下游渔获最少的鲑鱼，偶尔在湾口和 Point Pogibshi 拖钓时上钩。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 多在外海 Chugach 群岛、Barren Islands 或 Seldovia 以西的海藻床。现在 Cook Inlet 每日石斑合计 3 条（持有 6 条），其中非中层石斑最多 1 条；2026 年 4/1–9/15 紧急令曾把中层石斑（黑石斑等）降到每日 2 条。船上必须带深水放流器（deepwater release device），不留的石斑要用它放回原深度或 100 英尺。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    note: 属非中层石斑，每日最多 1 条（计入 3 条总数）。2026 年 4/1–6/30 紧急令禁留 yelloweye，2027 年是否再禁以 ADF&G 公告为准。生长极慢，钓到不想留就用深水放流器放回。
+  - id: lingcod
+    activities:
+      - boat
+    note: 只在 7/1–12/31 开放，每日 1 条、持有 2 条，至少 35 英寸（去头后从尾端到背鳍前缘 28 英寸）。主要在外海 Chugach 群岛和 Barren Islands 的陡礁。
+  - id: pacific-cod
+    activities:
+      - boat
+    note: ADF&G 说在 Cook Inlet 下游不算常见目标，多是钓别的鱼时顺带；属"其他鱼类"，没有限额。包船常在不能留大比目鱼的周二、周三开真鳕航次。
+  - id: tanner-crab
+    activities:
+      - boat
+    note: Cook Inlet/North Gulf Coast 运动 Tanner 蟹要另领许可（ADF&G 网店），法规季节 10/1–2/28，只留公蟹、背甲连刺至少 4.5 英寸，用笼放在 300–500 英尺深处。季长、每日/年限额和笼数每年按 Kachemak Bay 拖网调查决定（2025–26 季：每日 3 只、年 20 只、每船 1 笼）；2026–27 季细节未能核实，出发前看 ADF&G 紧急令和许可证说明。
+best_time: 大比目鱼 5 月到 9 月初；各种鲑鱼 7 月中下旬最齐（ADF&G）；feeder king 全年，冬季（9/16–3/31）每日 2 条；Tanner 蟹看当年许可公告（法规季节 10/1–2/28）。
+access: Homer Spit Rd 开到 Spit 尾端就是 Homer Port & Harbor，有下水坡道（Load & Launch Ramp）、冰厂和鱼码头；包船办公室都在 Spit Rd 两旁。港务处 907-235-3160，值班港警用 VHF 16 频道。
+mpa:
+  status: nearby
+  note: Kachemak Bay 大部分属州 Critical Habitat Area（ADF&G 管的栖息地保护区），钓鱼赶海照一般法规进行。湾南岸 China Poot Bay 的 Shipwreck Cove 和 Peterson Bay 的 Otter Rock 两段潮间带海滩（有 ADF&G 标志）全年禁采一切贝类。Spit 上的 Homer 驳船港池（barge basin）全年禁钓。去 Barren Islands 的船注意：Sugarloaf Island 海狮繁殖地 3 海里内禁止任何船只进入。
+  url: https://www.adfg.alaska.gov/index.cfm?adfg=kachemakbay.main
+hazards:
+  - Cook Inlet 潮差大、流急，大比目鱼常要用 16–48 盎司的铅坠才能触底；很多人趁平潮钓。湾口和外海常起大风浪，小船出湾前看海况。
+  - Steller 海狮繁殖地周围 3 海里禁航区（Barren Islands 的 Sugarloaf Island 等），违者违反联邦法规，详情问 NMFS (907) 587-7236。
+  - 水温常年很低，落水几分钟就会失温，船上每人都穿好救生衣。
+tips:
+  - 18 岁及以上居民、16 岁及以上非居民钓鱼采贝都要阿拉斯加运动钓鱼执照；钓 king（包括钓了放）还要 King Salmon Stamp。
+  - 2026 年起，在 2C、3A 区包船上要留大比目鱼的 18 岁及以上钓客，每人每天要一张 $20 的 Charter Halibut Stamp，由包船许可持有人购买、船长核验；只钓了放或自驾出海不需要。
+  - 3A 区每张包船许可、每条包船每天只能做一趟留大比目鱼的航次，所以 Homer 包船多是一天一趟。
+  - Cook Inlet 珍宝蟹、帝王蟹、虾全部关闭，butter 和 littleneck 硬壳蛤也关闭；东岸 Kenai 河口到 Homer Spit 尖的竹蛏 2026 年全年关闭、至少到 2027 年春季调查。贻贝、鸟蛤、章鱼不限量，但阿拉斯加卫生部提醒非商业海滩的贝类没有贝毒检测。
+operators:
+  - name: Homer Ocean Charters
+    url: https://homerocean.com/
+    booking_url: https://book.vallypro.com/p/homer-ocean-charters
+    phone: "907-299-3800"
+    landing: 4287 Homer Spit Rd #1, Homer（Homer Spit 上的办公室）
+    boats:
+      - Bountiful
+      - Bay Explorer
+    trips:
+      - type: full-day
+        name: Full-Day Halibut
+        depart: "06:45"
+        duration: 约 6–8 小时
+        targets:
+          - pacific-halibut
+        season: 官网写最早 5 月开始，到 9 月底
+        note: 6:30 报到、6:45 开船，每船 6–16 人，8 岁以上才能上船。Homer 属 IPHC 3A 区：2026 年包船每人每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）；每张包船许可每天只能做一趟大比目鱼航次。
+      - type: three-quarter
+        name: 3/4 Day Halibut
+        duration: 约 4–6 小时
+        targets:
+          - pacific-halibut
+        note: 7:30 报到，20 人大船，在近处钓，官网说一般是 10–20 磅的小大比目鱼，只钓大比目鱼。
+      - type: full-day
+        name: Full Day Halibut/Salmon
+        duration: 约 8–10 小时
+        targets:
+          - pacific-halibut
+          - chinook-salmon
+          - coho-salmon
+        note: 每船 6–10 人，只在周四到周一开。钓三文鱼要钓鱼执照加 King Salmon Stamp；Bluff Point 以南 2026 年 4/1–9/15 king 每日 1 条（紧急令），冬季 9/16–3/31 每日 2 条。
+      - type: full-day
+        name: Long Range Halibut/Rockfish
+        duration: 约 8–10 小时
+        targets:
+          - pacific-halibut
+          - black-rockfish
+          - lingcod
+        note: 单程 45–60 英里，去 Barren Islands 或 Chugach 一带。lingcod 只在 7/1–12/31 可留、须 ≥35 英寸；石斑每日合计 3 条、其中非中层最多 1 条（2026 年 4/1–9/15 紧急令中层石斑每日 2 条、4/1–6/30 禁留 yelloweye）。
+      - type: full-day
+        name: Full-day Salmon
+        duration: 约 6–8 小时
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pink-salmon
+        note: 官网写可钓 king、silver、pink，按季节而定；要 King Salmon Stamp。
+      - type: full-day
+        name: Salmon + Rockfish
+        duration: 约 8–10 小时
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - black-rockfish
+          - lingcod
+        note: 只在周二、周三开（2026 年 3A 包船所有周三、以及 6/2–8/25 的周二不能留大比目鱼），lingcod 7/1 起才可留。
+      - type: three-quarter
+        name: Unlimited Cod
+        duration: 约 5–6 小时
+        targets:
+          - pacific-cod
+        note: 周二、周三在 Bay Explorer 上开，主钓真鳕（Cook Inlet 真鳕没有限额）。
+    note: 官网 FAQ 写：2026 年起订位里已自动加上 Charter Halibut Stamp，和 ADF&G 的钓鱼执照是两回事，执照要自己买。
+  - name: Inlet Charters
+    url: https://halibutcharters.com/
+    booking_url: https://book.vallypro.com/p/inlet-charters
+    phone: "(907) 435-1600"
+    landing: 4287 Homer Spit Rd #7, Homer（旺季办公室 6:00–21:00 开门）
+    boats:
+      - Whistler
+      - Patriot
+      - West Wind
+      - Top Teal
+      - Sweet Action
+    trips:
+      - type: half-day
+        name: Half Day Halibut
+        depart: 07:00 或 10:00
+        duration: 约 5 小时
+        targets:
+          - pacific-halibut
+        season: 官网写多数航次 5 月–9 月
+      - type: three-quarter
+        name: 3/4 Day Halibut
+        depart: "07:00"
+        duration: 约 5–7 小时
+        targets:
+          - pacific-halibut
+      - type: full-day
+        name: Full Day Halibut
+        depart: 07:00（大船）或 06:30（6 人小船）
+        duration: 最长约 8 小时
+        targets:
+          - pacific-halibut
+        note: 50 英尺的 Whistler 拼船最多 15 人、包船 20 人，其余是 6 人小船。3A 区 2026 年包船每人每日 2 条、其中至少 1 条 ≤27 英寸，所有周三、以及 6/2–8/25 的周二不能留（NOAA 2026 年包船规定摘要）。
+      - type: full-day
+        name: Halibut & Salmon Combo
+        depart: "06:30"
+        duration: 约 8–10 小时
+        targets:
+          - pacific-halibut
+          - chinook-salmon
+          - coho-salmon
+        note: 季初钓 king，7 月下旬起钓 silver。
+      - type: full-day
+        name: Halibut & Rockfish Combo
+        depart: "06:30"
+        duration: 约 8–10 小时
+        targets:
+          - pacific-halibut
+          - black-rockfish
+      - type: full-day
+        name: Salmon & Rockfish Combo
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - black-rockfish
+        note: 航次页写周二、周三开，首页又写周四到周日，以订位系统为准。
+      - type: full-day
+        name: Salmon Charter
+        depart: "06:30"
+        duration: 最长约 8 小时
+        targets:
+          - chinook-salmon
+          - coho-salmon
+        note: 季初钓在海里觅食的 king（feeder king），7 月下旬起钓 silver；要 King Salmon Stamp。
+      - type: specialty
+        name: Ultimate Multi-Species
+        targets:
+          - lingcod
+          - pacific-halibut
+          - black-rockfish
+          - coho-salmon
+        season: 7/1 起
+        note: 远程跑到 Chugach 或 Barren Islands，一趟钓 lingcod、大比目鱼、石斑和三文鱼；lingcod 须 ≥35 英寸。
+      - type: specialty
+        name: Winter King Salmon
+        targets:
+          - chinook-salmon
+        season: 冬季，日期请电话问
+        note: Cook Inlet 冬季 king 季 9/16–3/31 每日 2 条不限大小，不计年限额，但仍要 King Salmon Stamp。
+      - type: specialty
+        name: China Poot Sockeye
+        targets:
+          - sockeye-salmon
+        season: 日期请电话问（ADF&G：红鲑 6 月中下旬开始到 China Poot Bay）
+        note: 坐船到 China Poot Bay 在海水里钩红鲑（snagging）。Bluff Point 以南海水全年允许 snagging；China Poot Creek 淡水里的 dipnet 仅限阿拉斯加居民。
+    note: 1991 年开业，官网写正在接 2027 年预订。官网写"18 岁以上钓大比目鱼要买 halibut stamp"：准确地说是要留大比目鱼的 18 岁及以上包船客每天一张，由船家（包船许可持有人）购买。
+  - name: Reel 'Em Inn – Cook Inlet Charters
+    url: https://cookinletcharters.com/
+    phone: "(800) 447-7335"
+    landing: 冬季改从 Homer Harbor 出发
+    trips:
+      - type: specialty
+        name: Winter King Salmon & Tanner Crab
+        targets:
+          - chinook-salmon
+          - tanner-crab
+        season: 官网写 10 月初到 11 月底
+        note: Ninilchik 海滩下水夏季结束后，冬季改在 Homer 出海，在 Kachemak Bay 拖钓 king、同时下 Tanner 蟹笼。要带钓鱼执照、King Salmon Stamp 和 Cook Inlet Tanner 蟹许可；2026–27 季 Tanner 蟹是否开放、限额多少本站未能核实，以 ADF&G 公告为准。船上有暖气，但要穿全套冬装。
+sources:
+  - title: ADF&G Lower Cook Inlet Management Area – Fishing Opportunities（各鱼种地点与季节）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps
+  - title: ADF&G 2026 Southcentral 法规手册：Cook Inlet & Kachemak Bay 海水（第 67–69 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+  - title: ADF&G 2026 Southcentral 法规手册：贝类（第 81–84 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+  - title: ADF&G 2026 Southcentral 法规手册：Personal Use（China Poot dipnet，第 77–80 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_personaluse_finfish.pdf
+  - title: 5 AAC 58.022（Cook Inlet – Resurrection Bay 海水法规）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: ADF&G 紧急令 2-KS-7-5-26：Cook Inlet 海水 king 限制（已于 2026-09-15 失效）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3976
+  - title: ADF&G 紧急令 2-RF-7-20-26：North Gulf Coast 与 Cook Inlet 石斑限制（已于 2026-09-15 失效）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4002
+  - title: ADF&G 2025–26 Cook Inlet/North Gulf Coast Tanner 蟹许可公告（上一季参考）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3949
+  - title: ADF&G 2026-05-28：东 Cook Inlet 竹蛏 2026 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+  - title: Federal Register 2026-05803：2026 年太平洋大比目鱼年度管理措施（2C/3A 包船规定）
+    url: https://www.federalregister.gov/documents/2026/03/25/2026-05803/pacific-halibut-fisheries-catch-sharing-plan-2026-annual-management-measures
+  - title: NOAA Fisheries：Halibut Sport Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+  - title: NOAA Fisheries 2026-06-08：New Requirements for Halibut Charter Fishing in Alaska（Charter Halibut Stamp）
+    url: https://www.fisheries.noaa.gov/feature-story/new-requirements-halibut-charter-fishing-alaska
+  - title: ADF&G Kachemak Bay Critical Habitat Area
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=kachemakbay.main
+  - title: City of Homer Port & Harbor
+    url: https://www.cityofhomer-ak.gov/port
+  - title: Alaska Department of Health：Shellfish Poisoning
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+  - title: Homer Ocean Charters（首页）
+    url: https://homerocean.com/
+  - title: Homer Ocean Charters – Halibut Fishing
+    url: https://homerocean.com/alaska-fishing/halibut-fishing/
+  - title: Homer Ocean Charters – Salmon Fishing
+    url: https://homerocean.com/alaska-fishing/salmon-fishing/
+  - title: Homer Ocean Charters – Unlimited Cod Fishing
+    url: https://homerocean.com/alaska-fishing/unlimited-cod-fishing/
+  - title: Homer Ocean Charters – FAQ
+    url: https://homerocean.com/faq/
+  - title: Inlet Charters（首页）
+    url: https://halibutcharters.com/
+  - title: Inlet Charters – Fishing Trips
+    url: https://halibutcharters.com/fishing-trips/
+  - title: Reel 'Em Inn – Homer Winter King Salmon & Tanner Crab
+    url: https://cookinletcharters.com/winter-king-salmon-tanner-crab.html
+verified: 2026-12-19
+tide_station: { id: "9455558", name: "Homer, Coal Point, Kachemak Bay", distance_km: 0.8 }

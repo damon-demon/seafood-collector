@@ -1,0 +1,137 @@
+# 阿拉斯加临时法规变更（ADF&G 紧急令 EO、年内公告）。
+# 字段说明见 docs/data-guide.md「临时法规变更」。to 省略 = 直到另行通知；过了 to 自动不再显示。
+state: ak
+rules:
+  - id: east-cook-inlet-razor-clam-closure-2026
+    title: 东 Cook Inlet 竹蛏继续关闭
+    species: [pacific-razor-clam]
+    effect: closed
+    from: 2026-05-28
+    zones: [cook-inlet-north, cook-inlet-south]
+    area: Cook Inlet 东岸海滩，Kenai 河口以南至 Homer Spit 尖端（Clam Gulch、Ninilchik、Deep Creek、Anchor Point 一带）
+    note: ADF&G 2026 年 4–5 月在 Ninilchik 和 Clam Gulch 调查，成年竹蛏（≥80 mm）数量处于历史低位，东岸竹蛏 sport 和 personal use 渔业 2026 年余下时间继续关闭，至少要等 2027 年春季调查后才决定。西岸 Polly Creek、Crescent River 照常开放（每人每日 10 加仑，要家庭许可证）。
+    sources:
+      - title: ADF&G：东 Cook Inlet 竹蛏 2026 年继续关闭（NRID 4036）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+    verified: 2026-12-19
+
+  - id: se-shrimp-juneau-tenakee-closure-2027
+    title: Juneau 11-A 区与 Tenakee Inlet 捕虾关闭（至 2027 年底）
+    species: [spot-prawn]
+    effect: closed
+    from: 2026-01-01
+    to: 2027-12-31
+    zones: [nse]
+    locations: [ak/juneau-auke-bay]
+    area: Section 11-A（Juneau 周边：Point Bishop–Point Arden 连线西北、Little Island Light 纬度以南、Little Island Light–Point Retreat 连线以东的全部海水）；Tenakee Inlet 中 Corner Point 经度以西的全部海水
+    note: personal use 和 sport 虾笼渔业都关闭。11-A 区 2013 年起因 spot shrimp 资源下降关闭，ADF&G 2026-12-16 宣布 2027-01-01 至 12-31 继续关闭，2029 年秋季才恢复调查；Tenakee Inlet 2026 年调查大虾、小虾捕获率都只有历史基准的一半和三分之一左右。
+    sources:
+      - title: ADF&G 2026-12-16：Section 11-A 与 Tenakee Inlet 捕虾继续关闭（NRID 4122）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4122
+      - title: ADF&G 2025-12-17：Section 11-A 与 Tenakee Inlet 2026 年捕虾关闭（NRID 3963）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3963
+    verified: 2026-12-19
+
+  - id: se-shrimp-kasaan-skowl-closure-2027
+    title: Kasaan Bay 与 Skowl Arm 捕虾关闭（至 2027 年底）
+    species: [spot-prawn]
+    effect: closed
+    from: 2025-07-05
+    to: 2027-12-31
+    zones: [ssei]
+    area: Prince of Wales 岛东侧 Kasaan Bay 和 Skowl Arm，Kasaan Point 经度（西经 132°16.87′）以西的全部海水
+    note: personal use 和 sport 虾笼渔业 2025-07-05 起关闭，ADF&G 2026-12-16 宣布继续关闭到 2027-12-31；调查显示各尺寸虾都大幅减少、补充量极低。
+    sources:
+      - title: ADF&G 2026-12-16：Kasaan Bay 与 Skowl Arm 捕虾继续关闭（NRID 4123）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4123
+    verified: 2026-12-19
+
+  - id: se-shrimp-crawfish-hoonah-closure-2027
+    title: Crawfish Inlet 与 Hoonah Sound 捕虾关闭（至 2027 年底）
+    species: [spot-prawn]
+    effect: closed
+    from: 2026-01-01
+    to: 2027-12-31
+    zones: [cseo, nse]
+    area: Sitka 以南 Baranof 岛西侧的 West Crawfish Inlet 与 Crawfish Inlet（13-B 区，划定线以北以东），以及 Chichagof 岛的 Hoonah Sound（13-C 区，划定线以北以西）
+    note: Crawfish Inlet 一带 subsistence 和 sport 捕虾关闭；Hoonah Sound 只关闭 sport 捕虾（非居民的 sport 规定）。ADF&G 2026-12-15 宣布两处都继续关闭到 2027-12-31，原因是 spot shrimp 资源持续下降。
+    sources:
+      - title: ADF&G 2026-12-15：13-B、13-C 区 subsistence 与 sport 捕虾关闭（NRID 4121）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4121
+      - title: ADF&G 2026 东南区法规手册：贝类（2026 年 EO 关闭区）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+    verified: 2026-12-19
+
+  - id: se-king-salmon-regional-2026
+    title: 东南 king 年度规定（非居民下半年年度限额 1 条）
+    species: [chinook-salmon]
+    effect: restricted
+    from: 2026-04-01
+    to: 2027-04-30
+    zones: [ssei, sseo, nse, cseo, yakutat]
+    area: 东南阿拉斯加和 Yakutat 全部海水
+    note: EO 01-KS-R-07-26：居民每日 2 条、≥28 英寸；非居民每日 1 条、≥28 英寸，1/1–6/30 年度限额 3 条，7/1–12/31 年度限额 1 条（上半年留的也算）。所以 2026 年已经留过 king 的非居民 12 月不能再留；2027-01-01 起年度限额重新算。在 3–200 海里联邦水域所有人都按非居民规定。2026 年 8/1–9/30 曾临时放宽（已到期）。
+    sources:
+      - title: ADF&G EO 01-KS-R-07-26：东南阿拉斯加 2026 年 king 规定（NRID 4005）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4005
+      - title: ADF&G：东南 king 限额 8/1–9/30 临时放宽（NRID 4096，已到期）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4096
+    verified: 2026-12-19
+
+  - id: se-nonresident-dsr-2026
+    title: 东南非居民底层石斑只能在 7/1–8/25 留（2026）
+    species: [yelloweye-rockfish, quillback-rockfish, copper-rockfish]
+    effect: restricted
+    from: 2026-01-01
+    to: 2026-12-31
+    zones: [ssei, sseo, nse, cseo, yakutat]
+    area: 东南阿拉斯加和 Yakutat 全部海水
+    note: 非居民（以及所有人在 3–200 海里联邦水域）2026 年只在 7/1–8/25 能留底层陆架石斑（DSR：yelloweye、quillback、copper、canary、China、rosethorn、tiger），每日 1 条、年度 1 条；现在不能留。居民全年每日 1 条、持有 2 条。2027 年规定待公布。
+    sources:
+      - title: ADF&G：东南 2026 年非居民 DSR 季节缩短（NRID 3966）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3966
+    verified: 2026-12-19
+
+  - id: sitka-pelagic-rockfish-2026
+    title: Sitka 区非居民中层石斑每日 2 条（2026）
+    species: [black-rockfish]
+    effect: restricted
+    from: 2026-01-31
+    to: 2026-12-31
+    zones: [cseo]
+    locations: [ak/sitka, ak/sitka-roadside]
+    area: Baranof、Chichagof 两岛西侧，北纬 57°30′ 至 Cape Ommaney（北纬 56°9.60′）之间的海水（Sitka 区 / CSEO）
+    note: 居民中层石斑每日 3 条、持有 6 条；非居民每日 2 条、持有 4 条；在联邦水域（EEZ）所有人都按 2 条、4 条。
+    sources:
+      - title: ADF&G：Sitka 区 2026 年中层石斑限额降低（NRID 3967）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3967
+    verified: 2026-12-19
+
+  - id: kodiak-rockfish-2026
+    title: Kodiak、Afognak 石斑限额收紧（2026）
+    species: [black-rockfish, yelloweye-rockfish, quillback-rockfish]
+    effect: restricted
+    from: 2026-06-01
+    to: 2026-12-31
+    zones: [kodiak]
+    locations: [ak/kodiak-harbor]
+    area: Kodiak 岛西侧 Cape Ikolik（北纬 57°17.196′）以北、东侧 Dangerous Cape（北纬 57°16.596′）以北，以及 Afognak 南部；Afognak、Shuyak 北部（Tonki Cape、Black Cape 以北）另有更严限额
+    note: 石斑每日 5 条、持有 10 条，其中同一种最多 2 条、黄眼最多 1 条、黑石斑最多 1 条。Afognak、Shuyak 北部每日 3 条、同一种最多 1 条。
+    sources:
+      - title: ADF&G：Kodiak 与 Afognak 岛石斑限额调整（NRID 4011）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4011
+    verified: 2026-12-19
+
+  - id: afognak-lingcod-2026
+    title: Afognak、Shuyak 北部 lingcod 每日 1 条（2026）
+    species: [lingcod]
+    effect: restricted
+    from: 2026-07-01
+    to: 2026-12-31
+    zones: [kodiak]
+    area: Afognak、Shuyak 岛北部，Tonki Cape（北纬 58°21.181′）和 Black Cape（北纬 58°24.583′）以北，含 Tonki 湾和 Perenosa 湾
+    note: lingcod 每日 1 条、持有 2 条、须 ≥35 英寸（Kodiak 其他地方每日 2 条、不限大小）。
+    sources:
+      - title: ADF&G：Afognak 岛 lingcod 限额降低（NRID 4009）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4009
+    verified: 2026-12-19

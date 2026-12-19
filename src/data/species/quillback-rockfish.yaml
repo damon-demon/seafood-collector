@@ -35,6 +35,7 @@ distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 加州禁捕——在加州不要以它为目标，钓其他近岸石斑时可能误钓到，尤其北加浅礁。其他州能否留见当地法规，钓法和铜石斑等近岸石斑一样。
   gear: 船上一定要备好 descending device（放流减压器）；准备去倒刺的钩或单钩，方便快速放生。
@@ -156,6 +157,64 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/marine-area-12
       - title: eRegulations：Marine Area 13
         url: https://www.eregulations.com/washington/fishing/marine-area-13
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: 羽背石斑（quillback）在东南属"底层陆架石斑"（DSR），和黄眼石斑共用很严的限额，非居民 2026 年只在 7/1–8/25 能留；在中南、Kodiak属"非中层石斑"，每日最多 1 条。多在近岸礁石区，深处钓上来要用放流器送回。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。东南非居民留下的 DSR 要立即记在执照背面或 harvest record 上。
+    bag_limit: 东南居民 DSR 合计每日 1 条、持有 2 条；东南非居民 DSR 每日 1 条、持有 1 条、年度 1 条；Cook Inlet、Seward、威廉王子湾非中层石斑每日最多 1 条（计入石斑合计 3 条）；Kodiak 非中层石斑每日最多 2 条（计入石斑合计 5 条，2026 年 EO 期间同一种最多 2 条）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        area: 东南阿拉斯加居民
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南 DSR（canary、China、copper、quillback、rosethorn、tiger、yelloweye）居民全年开放，合计每日 1 条、持有 2 条。
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        area: 东南阿拉斯加非居民
+        open:
+          - from: 07-01
+            to: 08-25
+        note: 2026 年非居民只在 7/1–8/25 能留 DSR，每日 1 条、年度 1 条；在联邦水域（EEZ）所有人都按非居民规定。2027 年季节看新 EO。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 非中层石斑每日最多 1 条（Cook Inlet、Seward 持有 2 条，威廉王子湾持有 1 条），计入石斑合计每日 3 条。威廉王子湾包船船长和船员不能留石斑。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 非中层石斑每日最多 2 条、持有 4 条，计入石斑合计每日 5 条（2026 年 EO 和 Chiniak/Marmot 湾规定见黑石斑说明）。
+    other:
+      - 东南和中南的船上必须带可用的深水放流器；不留的石斑要送回捕获深度或 100 英尺（东南取较浅者）。
+      - 全州规定：石斑鱼片要带皮，直到船靠岸卸鱼或岸钓当天结束。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（DSR）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G：东南 2026 年非居民 DSR 季节缩短（NRID 3966）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3966
+      - title: 5 AAC 58.022 Cook Inlet、North Gulf Coast 海水限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.58.022
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/565607886/medium.jpg

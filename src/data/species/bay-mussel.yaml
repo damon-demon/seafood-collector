@@ -1,4 +1,4 @@
-name_zh: 紫贻贝
+name_zh: 紫贻贝（太平洋）
 name_en: Bay Mussel / Blue Mussel
 scientific: Mytilus trossulus, Mytilus galloprovincialis, Mytilus edulis
 aliases: [ 海虹, 青口, 蓝贻贝, 太平洋紫贻贝, 地中海贻贝, bay mussel, blue mussel, foolish mussel ]
@@ -9,7 +9,7 @@ activities: [ tidepool ]
 summary: 港湾礁石、防波堤和码头桩上成串生长的光壳小青口，海湾里到处都是，退潮时伸手就能采；但它是贝毒积累最快的贝类之一，采前必查。
 identification: |
   壳光滑、没有放射肋，蓝黑到深褐色，有时带紫色光泽；前端（壳顶）尖、后端圆宽。一般长 2–3 英寸（约 5–7.5 cm），最大约 4 英寸。用足丝成串粘在岩石、码头桩、浮码头和绳子上。
-  这是几个近缘种组成的一群：美西北的本地种主要是太平洋紫贻贝（M. trossulus），引进的地中海贻贝（M. galloprovincialis）在加州中南部占优势，两者在部分海湾会杂交；旧资料常把它们统称为 M. edulis（blue mussel）。野外靠外形几乎分不清。
+  这是几个近缘种组成的一群：美西北到阿拉斯加的本地种主要是太平洋紫贻贝（M. trossulus），引进的地中海贻贝（M. galloprovincialis）在加州中南部占优势，两者在部分海湾会杂交；旧资料常把它们统称为 M. edulis（blue mussel）。野外靠外形几乎分不清。
 lookalikes:
   - name: 加州贻贝（California Mussel）
     species: california-mussel
@@ -26,6 +26,7 @@ habitat: 海湾、港湾、河口里水流平缓的地方：潮间带中高位�
 distribution:
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 退潮时在海湾礁石或防波堤上找成串的贻贝，戴手套握住后来回拧动扯断足丝取下，马上拔掉"胡子"（足丝）。挑大的、分散着采，别把一块石头刮光。
   gear: 厚手套、网袋或桶、潮靴；限额按重量算的地方带个秤。
@@ -39,7 +40,7 @@ safety:
   level: danger
   notes:
     - 贻贝积累贝毒比其他贝类更快、更多，常被卫生部门当作贝毒监测的"哨兵"。麻痹性贝毒（PSP）严重时 30 分钟内可致命，没有解药；也可能有软骨藻酸和腹泻性贝毒（DSP）——2011 年华盛顿州 Sequim Bay 有三人吃了休闲采的贻贝后确诊 DSP 中毒。加热、冷冻都不能破坏这些毒素，外观也看不出来。
-    - 采前一定查当地州的贝类安全地图或热线（加州 CDPH、俄勒冈 ODA、华盛顿 DOH），按具体海滩确认开放；海滩上没贴警示牌不代表安全。
+    - 采前一定查当地州的贝类安全地图或热线（加州 CDPH、俄勒冈 ODA、华盛顿 DOH），按具体海滩确认开放；海滩上没贴警示牌不代表安全。阿拉斯加：州政府不检测休闲采集的海滩，州卫生部门（Alaska Department of Health）建议不要吃非商业来源的贝类（只有商业贝类定期检测）。
     - 加州：CDPH 每年 5/1–10/31 对全州休闲采集的贻贝（含紫贻贝）实施食用隔离，只能作饵、禁止食用。
     - 吃后嘴唇、舌头、指尖发麻、恶心、头晕、意识混乱，立即就医或打 911，把剩下的贻贝冷藏留样。
     - 弧菌（Vibrio）：夏季生吃或半生吃贝类容易感染副溶血性弧菌。采后尽快冷藏，煮到中心 145°F（63°C）以上。
@@ -120,6 +121,43 @@ regulations:
         url: https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 贻贝在阿拉斯加各区都属于"其他贝类"，全年开放、不限量，礁石和码头桩上到处都有。但贻贝是最容易积累麻痹性贝毒的贝类之一，阿拉斯加卫生部建议不要吃自己在海滩采的贝类。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上；60 岁以上居民用 PID 卡）。
+    bag_limit: 不限量、不限大小。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放、不限量。Kachemak 湾 China Poot（Shipwreck Cove）、Peterson Bay（Otter Rock）潮间带禁采一切贝类。
+    methods: 徒手或手动工具。
+    other:
+      - 阿拉斯加卫生部：海滩采的贝类可能含麻痹性贝毒（PSP）等毒素，看外表分辨不出，没有特效治疗；州卫生部的建议是不吃自己在阿拉斯加海滩采的贝类，只有商业贝类有定期检测。报告中毒打 907-269-8000（下班后 1-800-478-0084）。
+      - 东南部分社区的部落通过 SEATOR 网络检测贝毒，结果只代表测试的那片海滩和那一天，不能当作安全保证。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（"其他贝类"不限量）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: 阿拉斯加卫生部：贝类中毒
+        url: https://health.alaska.gov/en/education/shellfish-poisoning/
+      - title: SEATOR 东南阿拉斯加部落贝毒检测网络
+        url: https://seator.org/
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/143251641/medium.jpg

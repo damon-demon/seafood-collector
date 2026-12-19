@@ -1,0 +1,48 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-south
+name_zh: Bishop's Beach（Homer）
+name_en: Bishop's Beach, Homer
+kind: beach
+activities:
+  - tidepool
+coords:
+  lat: 59.6380
+  lng: -151.5480
+summary: Homer 市区旁边的城市海滩，面对 Kachemak Bay 和 Cook Inlet，退大潮时露出砾石、卵石和礁石。适合看潮池、捡贻贝；ADF&G 提到沿海滩往西到 Bluff Point 下面，极低潮时潮池最好。硬壳蛤（butter、littleneck）和这一带的竹蛏都关闭，不能挖。
+species:
+  - id: bay-mussel
+    activities:
+      - tidepool
+    note: Cook Inlet 的贻贝属"其他贝类"，全年开放、不限量，徒手拧下即可。ADF&G 说贻贝最多的是 Kachemak Bay 南岸的礁石潮间带（要坐水上出租船过去）。阿拉斯加卫生部提醒：非商业海滩采的贝类没有贝毒检测，吃了有中毒风险。
+best_time: 春夏的大负潮（满月、新月前后），低潮前 1–2 小时到场。
+access: 从 Homer 市区 Main St 往南到底转 Bunnell Ave，路尽头就是 Bishop's Beach 停车场。往西沿海滩走可以到 Bluff Point 方向。
+mpa:
+  status: nearby
+  note: 海滩本身不在保护区内。Kachemak Bay 大部分属州 Critical Habitat Area（栖息地保护，捕捞照一般法规）；湾南岸 China Poot Bay 的 Shipwreck Cove 和 Peterson Bay 的 Otter Rock 两段海滩（有 ADF&G 标志）全年禁采一切贝类。
+  url: https://www.adfg.alaska.gov/index.cfm?adfg=kachemakbay.main
+hazards:
+  - Cook Inlet 潮差非常大、涨潮很快，走远了容易被潮水截断退路；看好潮汐表，提早往回走。
+  - 阿拉斯加卫生部：非商业海滩采的贝类没有检测，看外观、尝味道都分辨不出有没有毒，以前吃过没事也不代表这次安全；唯一可靠的办法是不吃自己采的贝类。麻痹性贝毒（PSP）最初是嘴唇、舌头刺痛发麻，严重时手脚无力、呼吸困难，没有特效治疗。贝类中毒要报告：907-269-8000（下班后 1-800-478-0084）。
+tips:
+  - 只看不吃的潮池生物（海星、海葵、螺、石鳖等）不要带走：ADF&G 规定没有免费的 Aquatic Resource Permit 不能采集不打算吃的海洋无脊椎动物，采走的也不准再放回海滩。
+  - 采贻贝要阿拉斯加运动钓鱼执照（18 岁及以上居民、16 岁及以上非居民），执照要随身。
+  - 东 Cook Inlet（Kenai 河口到 Homer Spit 尖）竹蛏 2026 年全年关闭、至少到 2027 年春季调查；Cook Inlet 的 butter、littleneck 硬壳蛤全年关闭。
+  - 挖过的坑要填回，翻过的石头放回原样。
+sources:
+  - title: ADF&G Tidepooling（Kachemak Bay 南岸和 Bluff Point 下的海滩）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=viewing.tidepooling
+  - title: ADF&G Tidepooling – Collecting and Harvesting（Aquatic Resource Permit）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=viewing.tidepoolcollecting
+  - title: ADF&G Lower Cook Inlet Management Area – Fishing Opportunities（Shellfish：贻贝、硬壳蛤、竹蛏）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps
+  - title: ADF&G 2026 Southcentral 法规手册：贝类（第 81–84 页）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+  - title: ADF&G 2026-05-28：东 Cook Inlet 竹蛏 2026 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+  - title: ADF&G Kachemak Bay Critical Habitat Area
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=kachemakbay.main
+  - title: Alaska Department of Health：Shellfish Poisoning
+    url: https://health.alaska.gov/en/education/shellfish-poisoning/
+verified: 2026-12-19
+tide_station: { id: "9455558", name: "Homer, Coal Point, Kachemak Bay", distance_km: 8.7 }

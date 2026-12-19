@@ -7,7 +7,7 @@ fish_group: groundfish
 edibility: 5
 edibility_note: 肉白、片大、少刺、紧实，是美西底栖鱼里最受欢迎的食用鱼之一；个头大、出肉率高。
 activities: [ shore, boat, dive ]
-summary: 礁石区的大嘴猛鱼，不是真鳕鱼（属六线鱼科），体型大、肉质好，是北加、中加到美西北船钓、岸钓的头号大货。
+summary: 礁石区的大嘴猛鱼，不是真鳕鱼（属六线鱼科），体型大、肉质好，是北加、中加到美西北、阿拉斯加船钓、岸钓的头号大货。
 identification: |
   身体长而粗，头大、嘴极大，满口尖牙，下颌略突出。体色灰褐、绿褐到铜褐，背部和体侧有深色和浅色不规则斑块。
   背鳍很长、中间有一道缺刻；尾鳍截形。大的可超过 1 m，常见 50–90 cm。部分个体鱼肉是蓝绿色（无害，煮熟变白）。
@@ -23,6 +23,7 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 船钓（铅头钩/swimbait、铁板、活饵）在礁石上方贴底钓；岸钓在防波堤、礁石岸用铅头钩软饵或整条小鱼；潜水用鱼枪。
   gear: 中重型海竿、30–50 磅 PE 线配 40–60 磅碳线前导；4–12 oz 铅头钩 + 6–9 英寸软饵或铁板；抄网或下巴钳（牙很利）。
@@ -182,6 +183,82 @@ regulations:
         url: https://wdfw.wa.gov/fishing/regulations/halibut
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: 阿拉斯加 lingcod 有严格的季节和尺寸限制：东南 5/16–11/30 开放（非居民分区季节更短、有年度限额和尺寸槽），中南和 Kodiak 7/1–12/31 开放，Resurrection 湾内全年禁钓。季节外钓到要立即放回。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。东南非居民留下的 lingcod 要立即记在执照背面或 harvest record 上。
+    min_size: 东南居民不限大小；东南非居民（Yakutat 以外）年度 2 条中 1 条须 30–35 英寸、1 条须 ≥55 英寸（Yakutat 区 1 条不限、1 条 ≥55 英寸）。Cook Inlet、Seward 湾外、威廉王子湾须 ≥35 英寸（带头量）或去头后从尾尖到背鳍前端 ≥28 英寸。Kodiak 不限大小（Afognak/Shuyak 北部 2026 年 EO 须 ≥35 英寸）。
+    bag_limit: 东南居民每日 1 条、持有 2 条；东南非居民每日 1 条、持有 1 条、年度 2 条；Cook Inlet、Seward 湾外每日 1 条、持有 2 条；威廉王子湾每日 1 条、持有 1 条；Kodiak 每日 2 条、持有 4 条。
+    seasons:
+      - zones:
+          - ssei
+          - yakutat
+        open:
+          - from: 05-16
+            to: 11-30
+        note: 东南南部内水和 Yakutat：居民、非居民都是 5/16–11/30。非居民年度 2 条、harvest record 必填。包船船长和船员在客人在船上时不能留 lingcod。
+      - zones:
+          - nse
+        open:
+          - from: 05-16
+            to: 11-30
+        note: 居民 5/16–11/30；非居民只在 5/16–6/14 和 9/1–11/30。
+      - zones:
+          - cseo
+        open:
+          - from: 05-16
+            to: 11-30
+        note: 居民 5/16–11/30；非居民只在 5/16–6/30 和 9/1–11/30。
+      - zones:
+          - sseo
+        open:
+          - from: 05-16
+            to: 11-30
+        note: 居民 5/16–11/30；非居民只在 5/16–7/31 和 9/1–11/30。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+        open:
+          - from: 07-01
+            to: 12-31
+        note: 每日 1 条、须 ≥35 英寸（去头 ≥28 英寸）；Cook Inlet、Seward 湾外持有 2 条，威廉王子湾持有 1 条。
+      - zones:
+          - north-gulf-coast
+        waters:
+          - resurrection-bay
+        open: []
+        note: Resurrection 湾内（Cape Resurrection–Aialik Cape 连线以北）全年禁钓 lingcod，误钓要立即放回；持有在湾外钓到的 lingcod 时不能在湾内钓任何鱼。
+      - zones:
+          - kodiak
+        open:
+          - from: 07-01
+            to: 12-31
+        note: 每日 2 条、持有 4 条、不限大小。2026 年 7/1–12/31 Afognak、Shuyak 北部（Tonki Cape、Black Cape 以北）EO 为每日 1 条、持有 2 条、≥35 英寸（手册印的是持有 1 条，以 EO 为准）。
+    other:
+      - 东南 2026 年 4–9 月在规定港口不能在海上把 lingcod 切片去头（EO，已到期）；全州新规定 lingcod 鱼片要带皮、骨架要完整留到靠岸，方便检查尺寸。
+      - 东南居民在 3–200 海里的联邦水域（EEZ）要按非居民规定钓。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（第 11–12 页 lingcod）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G：Juneau/Glacier Bay 2026 年 lingcod 规定（NRID 4015）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4015
+      - title: ADF&G：Ketchikan 2026 年 lingcod 规定（NRID 4016）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4016
+      - title: ADF&G：Sitka 2026 年 lingcod 规定（NRID 4019）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4019
+      - title: ADF&G 2026 中南区法规手册：Cook Inlet 与 Kachemak 湾海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+      - title: ADF&G 2026 中南区法规手册：North Gulf Coast
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_north_gulf_coast.pdf
+      - title: ADF&G 2026 中南区法规手册：威廉王子湾
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+      - title: ADF&G：Afognak 岛 lingcod 限额降低（NRID 4009）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4009
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/4705/medium.jpg

@@ -1,0 +1,151 @@
+state: ak
+region: northern-southeast
+zone: nse
+name_zh: 朱诺 Auke Bay（Statter Harbor）
+name_en: Juneau – Auke Bay (Statter Harbor)
+kind: harbor
+activities:
+  - boat
+coords:
+  lat: 58.3817
+  lng: -134.645
+summary: 朱诺出海的主要港口，在市中心西北、Glacier Highway 旁的 Auke Bay。夏季包船钓孵化场 king、银鲑、粉鲑、狗鲑和大比目鱼（IPHC 2C 区），也钓真鳕和石斑。阿拉斯加居民可以参加朱诺 11-A 区的帝王蟹 personal use 季；11-A 区捕虾关闭到 2027 年底。
+species:
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: ADF&G：船钓热点北边有 The Breadline、Tee Harbor、Cordwood、Point Retreat，南边是 Gastineau Channel、Taku Inlet 两岸和 Douglas 岛背面；常用 flasher 后拖鲱鱼或 hoochie。2026 年朱诺附近海水 4/1–6/14 禁留 king（保护野生鱼）；孵化场指定区（Point Louisa–Portland Island–Outer Point 一线以东的 Stephens Passage、Auke Bay、Fritz Cove 和 Gastineau Channel）6/1–8/31 每日 4 条、不限尺寸、不计入非居民年度限额。其余时间按东南区规定：居民每日 2 条，非居民每日 1 条，都要 ≥28 英寸；非居民 7–12 月全年只能留 1 条（上半年留的也算）。Seymour Canal 北段 4/1–7/31 禁钓 king。现行 EO 到 2027-04-30，2027 年规定春季公布。包船船长船员不能留 king；钓 king（放流也算）要买 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 东南海水每日 6 条（≥16 英寸）、持有 12 条。2026 年 North Gastineau Channel（Macaulay 孵化场附近）8 月底曾临时禁钓，9/19–12/31 重开，银鲑每日 6 条、不限尺寸。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 每日 6 条（≥16 英寸），小于 16 英寸的鲑鱼另外合计 10 条。
+  - id: chum-salmon
+    activities:
+      - boat
+    note: ADF&G：朱诺一带有孵化场放流的狗鲑，7 月中到 8 月中船钓岸钓钓获率都高，Sheep Creek、Macaulay 孵化场、Amalga Harbor 放流点附近最好；船上常拖各色小号 "chum bug"（迷你 hoochie）。每日 6 条（≥16 英寸）、持有 12 条。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: IPHC 2C 区，2/1–12/31 开放。自驾每日 2 条、不限尺寸、持有 4 条；2026 年包船客人每日 1 条，须 ≤34 英寸或 ≥80 英寸，6/18–9/10 的周四禁留；18 岁以上包船客人想留大比目鱼的每天要有 Charter Halibut Stamp（船家购买登记）。2027 年规定待 IPHC/NMFS 公布。
+  - id: lingcod
+    activities:
+      - boat
+    note: 北部东南区（NSE）：居民 5/16–11/30，每日 1 条、持有 2 条；非居民 2026 年只在 5/16–6/14 和 9/1–11/30，每日 1 条，只能留 30–35 英寸或 ≥55 英寸，全年 2 条（两种尺寸各 1 条），要登记。现在（12 月）关闭到 2027-05-15。包船船员不能留。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 中层石斑合计每日 3 条、持有 6 条。船上必须带深水放流器，不留的石斑送回原水深或 100 英尺（取较浅者）再放。
+  - id: yelloweye-rockfish
+    activities:
+      - boat
+    note: DSR（含 quillback、copper、canary 等）合计：居民全年每日 1 条、持有 2 条；非居民 2026 年只在 7/1–8/25，每日 1 条、全年 1 条（EO 到 2026-12-31，2027 年待公布）。
+  - id: pacific-cod
+    activities:
+      - boat
+    note: 东南阿拉斯加未列出的鱼种不限量、不限尺寸。船家的组合航次会顺带钓真鳕。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 只留 ≥6.5 英寸公蟹。居民 personal use 每日 20 只（仅限阿拉斯加居民）；非居民与 Tanner 蟹合计每日 3 只。朱诺地区的蟹笼数量由 EO 另定（2026 年 11-A 帝王蟹开放期间 Dungeness、Tanner 笼也限每船 1 笼或 2 个蟹圈），出发前问 ADF&G Douglas 办公室。
+  - id: tanner-crab
+    activities:
+      - boat
+    note: 每年 6/16–6/30 关闭。居民 personal use 每日 30 只公蟹、背甲宽 ≥5½ 英寸（含侧刺）（仅限阿拉斯加居民）；非居民与 Dungeness 合计每日 3 只。逃生环 ≥4¾ 英寸。
+  - id: red-king-crab
+    activities:
+      - boat
+    note: 仅限阿拉斯加居民（personal use），非居民禁捕。朱诺 11-A 区（Gastineau Channel、Stephens Passage、Lynn Canal 南段）用单独的 11-A 家庭许可证：2026 年夏季只开 8/14 中午到 8/24，每户 3 只公蟹、每船 1 笼或 2 个蟹圈，10/15 前回报；冬季季在 2027 年 1 月，日期另行公布。11-A 以外用 Southeast Regional 许可证（7/1–3/31，每日 3 只），Lynn Sisters、Excursion Inlet、Peril Strait、Pybus Bay 关闭。
+best_time: 孵化场 king 6–8 月；狗鲑 7 月中到 8 月中；银鲑 8–9 月；大比目鱼船家写 5/1–9/30。
+access: Statter Harbor 在 Auke Bay，Glacier Highway 旁，离朱诺市中心约 12 英里（公路）。Juneau Charters 的码头在 11957 Glacier Hwy。邮轮客的航次配合靠港时间。
+mpa:
+  status: none
+  note: 附近没有禁捕型海洋保护区，但朱诺一带特殊规定多：孵化场指定区、春季 king 禁留期、11-A 区捕虾关闭、Auke Bay 禁钓红鲑和禁止 snagging，见 ADF&G 手册 Juneau 篇。
+hazards:
+  - Lynn Canal、Stephens Passage 起风后浪很快变大；水温很低，穿救生衣。
+  - 潮差大、潮流急，退潮时港口附近浅滩露出，自驾船注意航道。
+tips:
+  - 朱诺 11-A 区和 Tenakee Inlet 的 personal use 和 sport 虾笼渔业 2027 年全年继续关闭（EO 2026-12-16），这里不要放虾笼。
+  - 在离岸 3–200 海里的联邦水域（EEZ），居民也要按非居民规定。
+  - 全州规定：石斑、lingcod、king 切片要带皮，lingcod 和 king 鱼身整条保留到上岸。
+  - 东南阿拉斯加包船时船长、船员不能自己放蟹笼虾笼。
+operators:
+  - name: Juneau Charters
+    url: https://juneaucharters.com/
+    booking_url: https://fareharbor.com/embeds/book/moorecharters/
+    phone: "(907) 723-8472"
+    landing: 11957 Glacier Hwy, Juneau（官网注明是码头位置，不是邮寄地址）
+    trips:
+      - type: half-day
+        name: Salmon Fishing Charter
+        duration: 4 小时
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - pink-salmon
+          - chum-salmon
+        season: 官网写 6/1–9/30，5 月有只放流（catch and release）的航次
+        note: 拼船航次，也可包船；配合邮轮靠港时间。5 月只放流是因为 2026 年朱诺附近 4/1–6/14 king 禁留；6 月起孵化场指定区可以留。包船时船长和船员不能留 king。
+      - type: half-day
+        name: Pacific Halibut Charter
+        duration: 4 小时
+        targets:
+          - pacific-halibut
+        season: 官网写 5/1–9/30
+        note: 朱诺属 IPHC 2C 区：2026 年包船每人每日 1 条大比目鱼，须 ≤34 英寸或 ≥80 英寸，6/18–9/10 的周四不能留。
+      - type: three-quarter
+        name: Salmon & Halibut Combo
+        duration: 6 小时或 8 小时
+        targets:
+          - pacific-halibut
+          - coho-salmon
+          - pink-salmon
+          - pacific-cod
+          - black-rockfish
+        season: 官网写 5/1–9/30
+        note: 官网说这片水域有五种鲑鱼、大比目鱼、真鳕和石斑。非居民 yelloweye 等深水石斑只在 7/1–8/25 可留、每日 1 条、全年 1 条。
+    note: 也做观鲸、水上的士和自驾租船。官网版权仍写 2025，但它的 FareHarbor 订位系统已放出 2027 年 6–7 月的班次。
+sources:
+  - title: ADF&G Juneau Area – Chinook Salmon Marine Fisheries
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastJuneau.fishingOpps&fishery=Chinook+Salmon+Marine+Fisheries
+  - title: ADF&G Juneau Area – Chum salmon
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSoutheastJuneau.fishingOpps&fishery=Chum+salmon
+  - title: ADF&G EO 01-KS-R-08-26：2026 年东南阿拉斯加与朱诺/Glacier Bay 地区 king 规定（到 2027-04-30）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4010
+  - title: ADF&G EO 1-KS-E-12-26：2026 年朱诺孵化场指定区 king 开放
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4025
+  - title: ADF&G EO 1-CO-E-30-26：North Gastineau Channel 9/19 重开
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4115
+  - title: ADF&G EO 1-LC-R-09-26：2026 年朱诺/Glacier Bay 地区（NSE）lingcod 规定
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4015
+  - title: ADF&G EO 1-RF-R-04-26：2026 年东南阿拉斯加非居民 DSR 季节缩短
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3966
+  - title: ADF&G 2026-12-16：11-A 区和 Tenakee Inlet 虾笼渔业 2027 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4122
+  - title: ADF&G 2026-07-31 公告：11-A（朱诺）帝王蟹 personal use 夏季季
+    url: https://www.adfg.alaska.gov/static/applications/dcfnewsrelease/1818035552.pdf
+  - title: ADF&G 2026-06-01 公告：东南阿拉斯加红、蓝帝王蟹 personal use 渔业
+    url: https://www.adfg.alaska.gov/static/applications/dcfnewsrelease/1776014011.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：海水一般规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：Juneau–Glacier Bay 特别规定
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_juneau_glacierbay.pdf
+  - title: ADF&G 2026 东南阿拉斯加钓鱼法规手册：贝类（personal use 与 sport）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+  - title: NOAA Fisheries 2026 年 2C、3A 包船大比目鱼规定摘要
+    url: https://www.fisheries.noaa.gov/s3/2026-03/2026-charter-halibut-reg-faqs-akro.pdf
+  - title: Juneau Charters（首页）
+    url: https://juneaucharters.com/
+  - title: Juneau Charters – Salmon Fishing
+    url: https://juneaucharters.com/salmon-fishing
+  - title: Juneau Charters – Pacific Halibut
+    url: https://juneaucharters.com/halibut-fishing
+  - title: Juneau Charters – Salmon & Halibut Combo
+    url: https://juneaucharters.com/salmon-halibut-fishing-combo
+  - title: Juneau Charters 在线订位（FareHarbor）
+    url: https://fareharbor.com/embeds/book/moorecharters/
+verified: 2026-12-19
+tide_station: { id: "9452263", name: Auke Bay, distance_km: 0 }

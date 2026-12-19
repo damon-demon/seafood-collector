@@ -7,7 +7,7 @@ fish_group: flatfish
 edibility: 5
 edibility_note: 肉白、紧实、片厚、几乎无刺，味道清甜，是北太平洋最受欢迎的食用鱼之一；一条就能出很多肉。
 activities: [ boat ]
-summary: 体型巨大的右眼比目鱼，北太平洋从阿拉斯加到北加都有（加州主要在 Point Arena 以北的沙泥底）；配额管理、每人每日 1 条、有开放季，是船钓的"头奖"。
+summary: 体型巨大的右眼比目鱼，北太平洋从阿拉斯加到北加都有（加州主要在 Point Arena 以北的沙泥底）；阿拉斯加是最大的产区；配额由国际太平洋大比目鱼委员会（IPHC）定，季节、每日限额和尺寸限制各州、各海区不同（阿拉斯加包船和自驾船规定也不一样），是船钓的"头奖"。
 identification: |
   右眼型（两只眼睛都在身体右侧），体型菱形偏长、较厚。有眼侧深褐、橄榄褐到灰黑，带浅色斑驳；无眼侧白色。
   嘴中等大（上颌约到下眼中部下方），侧线在胸鳍上方有一段高拱；尾鳍后缘内凹呈新月形。最大可达约 9 英尺（2.7 m）、500 磅，加州钓到的多为十几到几十磅。
@@ -28,6 +28,7 @@ distribution:
   ca: [ norcal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 船钓为主：在沙泥底漂流或下锚，用重铅头钩配大号软饵（swimbait）、铁板，或底钓钩组挂整条鲱鱼、鱿鱼；也可用鱼枪潜水捕捉。加州以北加 Eureka、Trinidad、Crescent City、Shelter Cove、Fort Bragg 一带为主要渔场。
   gear: 重型船竿、50–80 磅 PE 线配粗前导，12–32 oz 铅头钩或铅坠（加州 Point Arguello 以北单个铅坠不超过 4 磅），大号 circle hook；准备 harpoon（鱼叉）或大号 gaff、大冷藏箱。
@@ -170,6 +171,53 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/marine-area-5
       - title: eRegulations：Marine Area 11
         url: https://www.eregulations.com/washington/fishing/marine-area-11
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 阿拉斯加大比目鱼归联邦管（IPHC 定总量，NMFS 定包船规定），每年 2/1–12/31 开放、1 月关闭。自驾和包船规定差别很大：东南（Yakutat 除外）属 IPHC 2C 区，Yakutat、Cook Inlet、Seward、威廉王子湾、Kodiak 属 3A 区，两区以 Cape Spencer 为界。2027 年包船规定要等 IPHC 1 月年会和 NMFS 3 月左右公布。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。2026 年起包船客（18 岁以上）每个想留大比目鱼的日子要一张 $20 的联邦 Charter Halibut Stamp，由包船许可持有人购买、船长验证；只钓不留、用 GAF 鱼、自驾的不需要。
+    min_size: 自驾不限大小。包船 2C 区留的鱼必须 ≤34 英寸或 ≥80 英寸（反向槽限）；3A 区每日 2 条中有 1 条须 ≤27 英寸（约 9 磅），另一条不限。
+    bag_limit: 自驾每日 2 条、持有 4 条。包船 2C 区每日 1 条，3A 区每日 2 条（持有都是 2 个日限额）。船长和船员在包船时不能留大比目鱼。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+        open:
+          - from: 02-01
+            to: 12-31
+        note: IPHC 2C 区（Cape Spencer 以东以南；Cape Spencer 以西北的外海按 3A 规定）。2026 年包船客 6/18–9/10 每周四不能留（GAF 除外）；自驾不受影响。
+      - zones:
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 02-01
+            to: 12-31
+        note: IPHC 3A 区。2026 年包船客所有周三、以及 6/2–8/25 的周二不能留（GAF 除外）；每条包船、每张包船许可每天只能跑一趟留大比目鱼的航次。自驾不受影响。
+    methods: 每人一条线、最多 2 个钩，或用鱼枪（spear）。
+    other:
+      - 船上的大比目鱼最多切成 2 片腹肉、2 片背肉、2 块面颊肉，每块要带能分辨黑白面的鱼皮；包船上切了有尺寸限制的鱼，要把带头带尾的完整骨架留在船上直到鱼片全部卸下。船上可以吃掉一片。
+      - 不能替别人钓（no proxy fishing）。同一条船上同时有包船和自驾钓到的大比目鱼时，全船按包船规定算。包船客在船上要在 logbook 上签名确认渔获。
+      - 包船一趟不能在 2C 和 3A 两区都留大比目鱼。GAF（Guided Angler Fish，船家从商业配额租来的鱼）每人每日最多 2 条、不限大小，可以在禁留日用。
+      - 带 IPHC 外部标签的大比目鱼不计入限额，标签和捕获信息要交给 IPHC。
+    sources:
+      - title: NOAA Sport Halibut Fishing in Alaska（2026-03-25 更新）
+        url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+      - title: NOAA 2026 Regulations for Charter Halibut Anglers（2026-03-24 包船规定摘要）
+        url: https://www.fisheries.noaa.gov/s3/2026-03/2026-charter-halibut-reg-faqs-akro.pdf
+      - title: Federal Register 2026-05803：2026 年大比目鱼 Catch Sharing Plan 年度管理措施
+        url: https://www.federalregister.gov/documents/2026/03/25/2026-05803/pacific-halibut-fisheries-catch-sharing-plan-2026-annual-management-measures
+      - title: NOAA 2026-06-08：阿拉斯加包船钓大比目鱼新要求（Charter Halibut Stamp）
+        url: https://www.fisheries.noaa.gov/feature-story/new-requirements-halibut-charter-fishing-alaska
+      - title: ADF&G 2026 中南区法规手册：Cook Inlet 与 Kachemak 湾海水（大比目鱼自驾限额）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11335315/medium.jpeg

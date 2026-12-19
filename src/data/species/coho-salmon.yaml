@@ -32,6 +32,7 @@ habitat: 北太平洋两岸都有，美西从阿拉斯加到加州中部都有�
 distribution:
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: |
     船钓：拖钓（trolling）用 flasher 配章鱼裙（hoochie）、小号匙形假饵或切片/整条鲱鱼，银鲑多在中上层（水面下几十英尺内），拖速可以比钓帝王鲑快一点；也可以 mooching（停船漂流饵钓）。
@@ -268,6 +269,88 @@ regulations:
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
       - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 阿拉斯加叫 silver salmon。海水全年开放，7 月下旬到 9 月是主要季节；Seward、Valdez、Homer Spit、Kodiak 公路沿线、Juneau、Ketchikan 都有孵化场放流的银鲑回游，岸上就能钓。河里钓银鲑按各区淡水规定，本站不收。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。不需要 King Salmon Stamp。
+    min_size: 东南海水 ≥16 英寸算进银鲑限额（小于 16 英寸的鲑鱼另算，合计每日 10 条）；中南、Kodiak 海水不限大小（Kodiak 法典按 20 英寸分大小鱼）。
+    bag_limit: 东南每日 6 条、持有 12 条（Yakutat 4 条、持有 8 条）；Cook Inlet、威廉王子湾其他鲑鱼合计每日 6 条、其中银鲑最多 3 条；Resurrection 湾内 6 条可以全是银鲑、湾外最多 3 条；Kodiak 公路沿线合计 5 条、银鲑 1/1–9/15 最多 2 条、9/16–12/31 最多 1 条。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南：≥16 英寸每日 6 条、持有 12 条，与狗鲑、粉鲑、红鲑各自分开算。2026 年 4–9 月在规定港口不能在海上把银鲑切片去头（EO，已到期）。
+      - zones:
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Yakutat 区（Cape Suckling 至 Cape Fairweather）：≥16 英寸每日 4 条、持有 8 条。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 银鲑、狗鲑、粉鲑、红鲑合计每日 6 条、持有 6 条，其中银鲑最多 3 条。Homer 市码头沿 Spit 东侧到 Nick Dudiak 潟湖以北、离岸 300 英尺内的规定水域，6 条可以全是银鲑（州法典 5 AAC 58.022）。
+      - zones:
+          - north-gulf-coast
+        waters:
+          - resurrection-bay
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Resurrection 湾内（Cape Resurrection–Aialik Cape 连线以北）：其他鲑鱼合计每日 6 条、持有 6 条，可以全是银鲑。
+      - zones:
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Resurrection 湾外：合计每日 6 条，其中银鲑最多 3 条；持有超过 3 条银鲑时不能在湾外钓任何鱼。
+      - zones:
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 合计每日 6 条、持有 12 条，其中银鲑最多 3 条（持有 3 条）。Whittier、Valdez、Cordova 等孵化场终端区（Terminal Harvest Area）6 条可以全是银鲑，范围见手册第 75 页地图。
+      - zones:
+          - kodiak
+        waters:
+          - kodiak-road-zone
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Kodiak 公路沿线海水：其他鲑鱼合计每日 5 条、持有 5 条，其中红鲑最多 2 条；银鲑 1/1–9/15 最多 2 条，9/16–12/31 最多 1 条。Monashka 湾、Mill Bay、Mission Beach 海水银鲑每日 2 条。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Kodiak 远离公路的区域（remote zone）：其他鲑鱼合计每日 5 条、持有 10 条。
+    other:
+      - 钩挂（snagging）：Seward、威廉王子湾海水一般允许（Whittier 小船港、Cordova 终端区除外），Bluff Point 以北的 Cook Inlet 海水禁止；Kodiak Mill Bay 9/16–7/31 允许，Mission Beach、Mill Bay 8/1–9/15 禁止。禁止钩挂的地方钩在嘴外的鱼必须放回。
+      - 东南 Juneau 北 Gastineau Channel 2026 年 8/27–9/18 曾因银鲑回游不足关闭，9/19 重开（银鲑每日 6 条）。这类年内关闭只看当年 EO。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区法规手册：Cook Inlet 与 Kachemak 湾海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+      - title: ADF&G 2026 中南区法规手册：North Gulf Coast
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_north_gulf_coast.pdf
+      - title: ADF&G 2026 中南区法规手册：威廉王子湾
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_prince_william_sound.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
+      - title: ADF&G：北 Gastineau Channel 2026-09-19 重开（NRID 4115）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4115
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/728795606/medium.jpg

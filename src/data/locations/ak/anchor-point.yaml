@@ -1,0 +1,57 @@
+state: ak
+region: cook-inlet
+zone: cook-inlet-north
+name_zh: Anchor Point 拖拉机下水场
+name_en: Anchor Point Beach & Tractor Launch
+kind: beach
+activities:
+  - boat
+coords:
+  lat: 59.7740
+  lng: -151.8665
+summary: Anchor River 河口南边的海滩，这里没有港口，船由私营拖拉机从沙滩推进浪里下水（tractor launch），开出去就是 Cook Inlet。适合有自己船的人钓大比目鱼和 king。Anchor Point 在 Bluff Point（北纬 59°40′）以北，属 Cook Inlet 北部，king 规定比 Homer 严得多。
+species:
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: ADF&G 列出的大比目鱼出海点之一，Homer、Anchor Point、Deep Creek/Ninilchik 三处上岸的运动大比目鱼历来比 Southcentral 其他地方加起来还多。3A 区自驾每日 2 条不限大小、2/1–12/31 开放；平潮时钓可以用轻一点的铅坠。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 4–8 月从 Bluff Point 到 Deep Creek 一带近岸（40 英尺以内浅水）拖钓回游产卵的 king。Bluff Point 以北限制很多：2026 年 5/1–8/15 禁钓 king（连钓了放也不行），4 月和 8/16–9/15 每日 1 条；按 Kenai 晚期 king 恢复计划，每年 6/20–8/15 都关闭。现在是冬季季（9/16–3/31），整个 Cook Inlet 每日 2 条不限大小、不计年限额，但仍要 King Salmon Stamp。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: Cook Inlet 其他鲑鱼每日 6 条、其中 coho 最多 3 条；Bluff Point 以北全年禁止 snagging。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 7–8 月拖钓 king 时常顺带上钩，计入其他鲑鱼每日 6 条。
+best_time: 大比目鱼 5 月到 9 月初（天气好、鱼在浅水）；产卵 king 4–8 月但多数时段关闭，冬季 feeder king 每日 2 条。拖拉机下水是季节性的，具体开放月份本站未核实。
+access: 走 Sterling Highway 到 Anchor Point 镇，顺着 Anchor River 往西开到河口海滩（Anchor River State Recreation Area 一带）。下水由私营拖拉机操作（ADF&G 称 private tractor launch），船要能承受 Cook Inlet 的开阔水域；本站没有找到能核实 2026 年营业的包船，想坐包船可以去 Homer 或 Deep Creek。
+mpa:
+  status: none
+  note: 不在海洋保护区内。但 4/1–7/15 有鲑鱼保育区：从 Anchor River 以北 2 英里的 ADF&G 标志（北纬 59°48.92′）到 Anchor Point 灯塔（北纬 59°46.14′）、离岸 1 英里以内禁止一切船上钓鱼；岸上可以钓 king 以外的鱼，但河口 200 码内不行。
+hazards:
+  - 海滩下水和上岸都看潮水和浪，风浪大时拖拉机可能停运；回来晚了退潮可能上不了岸，先跟下水场确认时间。
+  - Cook Inlet 潮流很急、水温很低，小船要带齐救生衣、VHF 和锚；起雾、起风快。
+tips:
+  - Bluff Point 以北 4/1–8/31 是 Special King Salmon Management Area：留了一条 ≥20 英寸的 king 后当天就不能再在这片水域钓 king；带客的向导在客人在场时自己不能钓。
+  - 留下 ≥20 英寸的 king 要立即登记在执照背面或 harvest record 上，计入 Cook Inlet 年限额 5 条（其中 Deep Creek 和 Anchor River 合计最多 2 条）。
+  - Anchor River 河里钓鲑鱼和硬头鳟按淡水规定，开放日子很少、常被紧急令关闭，本站不收，去之前看 ADF&G Lower Cook Inlet 公告。
+  - 东 Cook Inlet 海滩（Kenai 河口到 Homer Spit 尖）竹蛏 2026 年全年关闭，至少到 2027 年春季调查。
+sources:
+  - title: ADF&G Lower Cook Inlet Management Area – Fishing Opportunities（king、大比目鱼与拖拉机下水场）
+    url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralLowerCookInlet.fishingOpps
+  - title: ADF&G 2026 Southcentral 法规手册：Cook Inlet & Kachemak Bay 海水（第 67–69 页，Special King Salmon Management Area 与保育区）
+    url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_cookinlet_kachemakbay_saltwater.pdf
+  - title: 5 AAC 58.022（Cook Inlet – Resurrection Bay 海水法规）
+    url: https://www.akleg.gov/basis/aac.asp#5.58.022
+  - title: ADF&G 紧急令 2-KS-7-5-26：Cook Inlet 海水 king 限制（2026 年，含每年 6/20–8/15 关闭的说明）
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3976
+  - title: ADF&G 2026-05-28：东 Cook Inlet 竹蛏 2026 年继续关闭
+    url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4036
+  - title: NOAA Fisheries：Halibut Sport Fishing in Alaska
+    url: https://www.fisheries.noaa.gov/alaska/resources-fishing/sport-halibut-fishing-alaska
+verified: 2026-12-19
+tide_station: { id: "9455606", name: Anchor Point, distance_km: 0.2 }

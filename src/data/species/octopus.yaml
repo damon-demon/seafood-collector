@@ -16,6 +16,7 @@ distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 赶海：负潮时在礁石缝、潮池里找洞口有贝壳堆的地方，徒手抓。码头/防波堤：用钓线挂虾、蟹或鱿鱼块沉底钓，章鱼抱住饵后慢慢拉。潜水：徒手从洞里引出来抓（加州不能用鱼枪）。
   gear: 手套、带盖的桶或网袋（章鱼会越狱）、钓竿配底钓钩组；潜水需手电（夜潜更容易看到出洞觅食的章鱼）。
@@ -115,6 +116,40 @@ regulations:
         url: https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 阿拉斯加的章鱼主要是北太平洋巨型章鱼（Enteroctopus dofleini），常被蟹笼、底钓意外捕到。各区都属于"其他贝类"，全年开放、不限量。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 东南、中南、Kodiak 都不限量、不限大小。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放、不限量。
+    methods: 东南"其他贝类"可以用钓线和贝类渔具捕；Kodiak 及西南区章鱼只能用笼或钓线（hook and line）捕，不能潜水抓。
+    other:
+      - 用蟹笼时笼数、浮标、逃生口按螃蟹或贝类笼的规定。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: ADF&G 2026 西南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/213253019/medium.jpeg

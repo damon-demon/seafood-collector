@@ -6,7 +6,7 @@ category: shrimp-lobster
 edibility: 5
 edibility_note: 美西最大、最好吃的虾之一，肉甜、弹嫩，虾头的虾膏也鲜；但死后头部的酶会让虾肉很快变软变糊，要么活着下锅，要么上船就去头冰镇。
 activities: [ boat ]
-summary: 美西个头最大的虾，住在几百英尺深的礁石和海底峡谷边，只能出船放深水虾笼抓；加州休闲全年开放、每人每天 35 只，一笼满载就是一顿顶级海鲜。
+summary: 美西个头最大的虾，住在几百英尺深的礁石和海底峡谷边，只能出船放深水虾笼抓；季节和限额各州差别很大（加州休闲全年开放、每人每天 35 只，华盛顿每年只开少数几天），一笼满载就是一顿顶级海鲜。
 identification: |
   身体橘红到红褐色，头胸甲和腹部带白色细条纹；最明显的特征是腹部第 1 节和第 5 节两侧各有一对醒目的白色圆斑（"spot" 的由来）。
   额角（头前的尖刺）长而上翘、上下缘都有锯齿；腿细长。体长常见 15–20 cm，最大可达约 30 cm（12 英寸）全长。先当雄性、长大后变成雌性，大个的多是母虾。
@@ -32,6 +32,7 @@ habitat: 礁石、硬底、海底峡谷和陡坡边缘，水深从几十英尺�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   wa: [ strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 出船到深水硬底或峡谷边缘，放下带饵罐的虾笼（prawn trap），浸泡几小时到一整天后收笼；用鱼探和海图找陡坡、礁石边。
   gear: 专用折叠或硬框虾笼（漏斗形入口；加州 Point Conception 以北开口任何方向不得超过 5 英寸）、饵罐（鱼头、鱼骨、沙丁鱼、罐头猫粮等）；沉底绳长度约为水深的 1.3–1.5 倍，加铅块或配重让绳子沉底；浮标；起笼工具。
@@ -107,6 +108,67 @@ regulations:
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/puget-sound-shrimp-fishery-update-2026-06
       - title: WDFW 紧急规定：8-1、8-2、11 区 2026 年不开放斑点虾
         url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/recreational-shrimp-fisheries-spot-shrimp-will-not-open-marine-area-11-or-marine-areas-8-1-and-8-2-2026-05
+    verified: 2026-12-19
+  ak:
+    status: restricted
+    status_note: 阿拉斯加休闲捕虾主要是东南（居民不限量）和威廉王子湾（春季短季）。东南多处虾区因资源下降关闭到 2027 年底；Cook Inlet（含 Kachemak 湾）关闭；Seward 一带只准居民按 personal use 捕。所有捕虾都要免费许可证并回报。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上），加免费的捕虾许可证：东南居民领 Personal Use/Subsistence Shrimp 许可证，非居民领 Sport Shrimp 许可证；威廉王子湾所有人都要 noncommercial 捕虾许可证。没去或没抓到也要按期回报，不报下一年领不到。
+    bag_limit: 东南居民不限量（Sitka 第 13 区 spot shrimp 每日 10 加仑）；东南非居民每日 3 磅或 3 夸脱（整只或去头）；威廉王子湾法定不限量；Kodiak 不限量。东南贝类持有限额等于一个日限额。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 05-01
+            to: 02-28
+        note: 东南每年 3/1–4/30 关闭。虾笼：居民每人 10 个、每船 20 个（可以串笼）；非居民每人 5 个、每船 10 个（不能串笼）。非居民禁捕区：Ketchikan Clover Pass、Prince of Wales Twelve-Mile Arm、Sitka Sound Special Use Area。2027 全年关闭（personal use 和 sport）：Juneau 11-A 区、Tenakee Inlet、Kasaan Bay 与 Skowl Arm；West Crawfish Inlet 与 Crawfish Inlet（subsistence 和 sport）、Hoonah Sound（sport）也关闭到 2027-12-31。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+        open: []
+        note: Cook Inlet 和 Kachemak 湾虾类休闲、personal use 关闭。
+      - zones:
+          - north-gulf-coast
+        open: []
+        note: North Gulf Coast（Seward）不开放 sport 捕虾，只有阿拉斯加居民的 personal use 渔业（要许可证）；季节、限额看许可证，本站未能核实。
+      - zones:
+          - pws
+        open:
+          - from: 05-01
+            to: 09-15
+        note: 法定 5/1–9/15、每人每船 5 个笼、不限量。2026 年因资源低，EO 把季节缩到 5/1–6/8、每人每船 2 个笼（可多带 1 个备用笼），6/22 前回报。2027 年季节和笼数通常春季公布，看 ADF&G EO。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Kodiak 属"其他贝类"，全年开放、不限量；每人 5 个、每船 10 个笼（西南区贝类规定）。
+    methods: 东南可以用虾笼、蟹圈和拖网（拖网只限居民 personal use，要许可证）；中南只能用虾笼。虾笼最多 4 个入口、底边周长 ≤153 英寸、体积 ≤25 立方英尺，入口周长 ≤15 英寸，要有会降解的棉线逃生口。
+    other:
+      - 浮标要写名字首字母和姓、住址、船只 AK 登记号或船名。不能动别人的笼。
+      - 东南包船的船长和船员在船被包期间不能放收自己的贝类渔具。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类（第 40–45 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026-12-16：Juneau 11-A 区与 Tenakee Inlet 捕虾继续关闭（2027）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4122
+      - title: ADF&G 2026-12-16：Kasaan Bay 与 Skowl Arm 捕虾继续关闭（2027）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4123
+      - title: ADF&G 2026-12-15：Sitka 13-B、13-C 区（Crawfish Inlet、Hoonah Sound）捕虾关闭（2027）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4121
+      - title: ADF&G：2026 年威廉王子湾非商业捕虾季节和笼数缩减（NRID 4001）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4001
+      - title: ADF&G 威廉王子湾捕虾
+        url: https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralPrinceWilliamSound.shrimp
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: ADF&G 2026 中南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/439022245/medium.jpg

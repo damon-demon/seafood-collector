@@ -1,0 +1,92 @@
+name_zh: 狗鲑
+name_en: Chum Salmon
+scientific: Oncorhynchus keta
+aliases: [ 大马哈鱼, 大麻哈鱼, 秋鲑, Chum, Dog Salmon, Keta, calico salmon, 三文鱼 ]
+category: fish
+fish_group: anadromous
+edibility: 3
+edibility_note: 海里银亮的鱼肉色粉橙、脂肪少、味道清淡，熏、烤不错；进河后肉色发白发软，差很多。鱼子大而饱满，是做三文鱼子（ikura）的首选。
+activities: [ shore, boat ]
+summary: 太平洋鲑鱼里分布最广的一种，个头大、力气猛、耐力好；产卵期公鱼体侧出现紫红和墨绿相间的"虎斑"、长出犬牙，所以叫狗鲑。中国东北叫大马哈鱼，日本叫秋鲑，鱼子就是日料里的三文鱼子。
+identification: |
+  海洋期体色银亮，背部金属蓝绿色，背上和尾鳍上没有明显的黑点（可有极细小的斑点），尾鳍上有银色放射状条纹，尾柄较细。常见 8–15 磅，可超过 30 磅。
+  进河时体侧出现紫红和墨绿相间的竖条斑（calico 斑），公鱼上下颌长出很大的犬牙；公鱼的臀鳍和腹鳍尖端常是白色。
+  鳃耙少而粗短（约 18–28 根），和红鲑又多又细的鳃耙不同。
+lookalikes:
+  - name: 红鲑（Sockeye Salmon）
+    species: sockeye-salmon
+    note: 同样没有明显黑点，但个头通常小一点，鳃耙又长又密；进河后整体变成鲜红色、头部橄榄绿，没有狗鲑的竖条斑和大犬牙。
+  - name: 银鲑（Coho Salmon）
+    species: coho-salmon
+    note: 背上和尾鳍上叶有小黑点，牙龈白色，尾柄更粗；狗鲑背上和尾鳍都没有明显黑点。
+  - name: 帝王鲑（Chinook / King Salmon）
+    species: chinook-salmon
+    note: 牙龈和口腔黑色，背上和尾鳍上下两叶都有明显黑点，个头通常更大。
+habitat: 北太平洋两岸都有，北美从阿拉斯加北极海岸到美西北都有洄游，俄勒冈以南很少。幼鱼孵出后很快就下海、不在河里久留，所以多数种群在离海较近的河流下游和支流产卵；但育空河（Yukon）的秋季狗鲑能上溯上千英里。成鱼在海里待 3–5 年，夏末到秋季回到近岸和河口，阿拉斯加不少水系分夏季和秋季两群。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: |
+    海滩、码头和河口：鱼群靠岸时抛投金属亮片、旋转亮片（spinner）或飞蝇，粉红、紫色、荧光绿的颜色效果好。
+    船钓：用 flasher 配粉红或绿色章鱼裙（hoochie）慢速拖钓。
+    河里：用 spinner、大号亮片、飞蝇，或浮标配粉色小 jig、鱼卵饵钓；各州淡水规定另算。
+  gear: 8–10 英尺中重型竿、15–25 磅线，拉力器要顺滑；狗鲑耐力好，中钩后会长时间冲线。准备大抄网、放血刀和冰。
+  best_time: 阿拉斯加夏季群约 6–8 月、秋季群约 8–10 月进河；美西北多在秋季，华盛顿普吉特湾的秋季狗鲑多在 10–12 月。清晨和涨潮前后鱼群最靠岸。
+  tips: 想吃就留海里或河口刚到的银亮鱼；已经出现明显虎斑、长出犬牙的鱼肉质很差，可以放回或拿来熏鱼干。有的水系狗鲑资源很差、全面禁捕，季节和限额以当地州法规为准。
+eating:
+  taste: 肉色比红鲑、帝王鲑浅，脂肪少、口感较紧，味道清淡；鱼子颗粒大、皮薄汁多。
+  prep: |
+    钓上马上切鳃放血、冰鲜。脂肪少，煎烤别过火，熏制或做成鱼干更出味。
+    鱼子用温盐水洗净、去掉外膜，再用酱油、清酒（或味淋）腌制。野生鲑鱼可能有异尖线虫（Anisakis），鱼肉想生吃必须先冷冻（-20°C / -4°F 以下至少 7 天）。
+  recipes: [ 酱油渍三文鱼子, 香煎狗鲑, 炖大马哈鱼, 石狩锅（三文鱼味噌火锅）, 自制烟熏三文鱼 ]
+safety:
+  level: caution
+  notes:
+    - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
+    - 河口和河边常有棕熊，结伴出行、发出声音、带防熊喷雾；涉水注意急流、冷水和湿滑的石头。
+regulations:
+  ak:
+    status: open
+    status_note: 狗鲑（chum、keta）夏季洄游，Juneau（Macaulay 孵化场一带）、Ketchikan、Valdez、Kodiak 有孵化场放流群，岸上就能钓到。海水全年开放。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    min_size: 东南海水 ≥16 英寸算进狗鲑限额；中南、Kodiak 不限大小。
+    bag_limit: 东南每日 6 条、持有 12 条；Cook Inlet、Seward、威廉王子湾与银鲑、粉鲑、红鲑合计每日 6 条；Kodiak 合计每日 5 条。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南：≥16 英寸每日 6 条、持有 12 条，与其他鲑鱼分开算。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 与其他鲑鱼（king 除外）合计每日 6 条（Cook Inlet、Seward 持有 6 条，威廉王子湾持有 12 条）。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 公路沿线合计每日 5 条、持有 5 条；远离公路持有 10 条。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/264986338/medium.jpeg
+  credit: (c) Livan, some rights reserved (CC BY-NC), uploaded by Livan
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/264986338

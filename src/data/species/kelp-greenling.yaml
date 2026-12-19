@@ -5,9 +5,9 @@ aliases: [ 六线鱼, 十线六线鱼, Greenling, 黄鱼（部分钓友叫法）
 category: fish
 fish_group: groundfish
 edibility: 4
-edibility_note: 肉细嫩洁白、味鲜，个头不大但很好吃；北加到美西北岸钓的常客。
+edibility_note: 肉细嫩洁白、味鲜，个头不大但很好吃；北加到阿拉斯加岸钓的常客。
 activities: [ shore, boat, dive ]
-summary: 北加、中加到美西北礁石岸、海藻林里最常见的岸钓鱼之一，雌雄花色完全不同，肉质细嫩，清蒸很好吃。
+summary: 北加、中加到美西北、阿拉斯加礁石岸、海藻林里最常见的岸钓鱼之一，雌雄花色完全不同，肉质细嫩，清蒸很好吃。
 identification: |
   身体修长侧扁，头小嘴小，背鳍长且中间有浅缺刻，体侧有多条侧线（六线鱼科特征）。常见 25–40 cm，最大约 50 cm。
   雄鱼灰褐到橄榄色，头和身体前部有不规则的亮蓝色斑点（斑点周围一圈深色）；雌鱼浅褐到灰色，全身布满红褐或金黄色小斑点，鳍偏黄橙。
@@ -37,6 +37,7 @@ distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
   wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
 how_to:
   methods: 岸钓在礁石岸、防波堤用小钩挂虾、蛤肉、鱿鱼条或贻贝钓底；小铅头钩配 2–3 英寸软饵也很有效；船钓在浅礁上方；潜水用鱼枪。
   gear: 中轻型海竿或岸竿、10–20 磅线，2–1/0 钩，滑动铅或小铅头钩；礁石区多备钩和铅。
@@ -193,6 +194,21 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/marine-area-rules-definitions
       - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
         url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 六线鱼（kelp greenling）在阿拉斯加运动钓里没有单列限额，属于"其他鱼类"，全年开放、不限量，常在近岸礁石、海藻边钓到。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 东南、Cook Inlet、North Gulf Coast、威廉王子湾、Kodiak 都没有限额（"其他鱼类"不限量、不限大小）。
+    other:
+      - 不限量不等于可以浪费：阿拉斯加禁止浪费可食用的渔获。和石斑、lingcod 混钓时，那两类的季节和限额照样适用（如 Resurrection 湾内禁钓 lingcod）。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（未列出的其他鱼类不限量）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G 2026 中南区运动钓鱼法规手册（Cook Inlet、North Gulf Coast、威廉王子湾 Other finfish）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/117750924/medium.jpg

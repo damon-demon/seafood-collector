@@ -26,6 +26,7 @@ lookalikes:
 habitat: 从低潮带到约 250 m 深都有，水流中等的卵石、巨石和礁石底最多，也出现在有遮蔽海湾的泥沙底和码头桩附近；靠吃海底的有机碎屑为生。分布从阿拉斯加湾到墨西哥下加州，美西北的峡湾和海峡里数量多。夏季产卵，有季节性迁移到不同水深的习性。
 distribution:
   wa: [ strait-islands, north-sound, south-sound, hood-canal ]
+  ak: [ southern-southeast, northern-southeast, prince-william-sound, kodiak ]
 how_to:
   methods: 自由潜或水肺潜水，在礁石旁的碎石、沙地和泥底上直接用手捡起，放进网袋。动作轻一点，受惊的海参会收缩、甚至吐出内脏。
   gear: 潜水装备（美西北水温低，建议厚湿衣或干衣）、网袋、手套、潜水旗/浮标、装冷海水的冷藏箱。
@@ -78,6 +79,37 @@ regulations:
         url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
       - title: eRegulations：Marine Preserves, Conservation and Shellfish Protection
         url: https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection
+    verified: 2026-12-19
+  ak:
+    status: open
+    status_note: 大红海参（Apostichopus californicus）在阿拉斯加休闲规定里没有单列，按"其他贝类"处理：东南、中南、Kodiak 都全年开放、不限量。多靠潜水采，极低潮时偶尔能在潮间带最低处找到。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。
+    bag_limit: 不限量、不限大小（东南"未列出的其他贝类"、中南"其他贝类"、Kodiak 5 AAC 64.022(a)(13)）。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+          - pws
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放、不限量。Kachemak 湾 China Poot（Shipwreck Cove）、Peterson Bay（Otter Rock）潮间带禁采一切贝类。
+    other:
+      - 商业潜水渔业的季节和区域与休闲无关；休闲采的不能卖、不能交换。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：贝类
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_shellfish.pdf
+      - title: ADF&G 2026 中南区法规手册：贝类（第 81–83 页）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_shellfish.pdf
+      - title: 5 AAC 64.022 Kodiak 区限额（其他鱼类和贝类不限量）
+        url: https://www.akleg.gov/basis/aac.asp#5.64.022
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/69280081/medium.jpg

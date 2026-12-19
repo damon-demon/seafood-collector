@@ -1,0 +1,109 @@
+name_zh: 黄眼石斑
+name_en: Yelloweye Rockfish
+scientific: Sebastes ruberrimus
+aliases: [ 黄眼岩鱼, yelloweye, red snapper（当地俗称）, 红鲷（俗称） ]
+category: fish
+fish_group: groundfish
+edibility: 4
+edibility_note: 肉白、紧实、略带甜味，是石斑里口感最好的之一；但很多地方禁止或严格限制留鱼。
+activities: [ boat ]
+summary: 美西北到阿拉斯加深水礁区最大、寿命最长的石斑之一，通体橙红、眼睛鲜黄；能活 100 多年、长得极慢，资源被过度捕捞后要几十年才能恢复。多个州禁止或严格限制留鱼，钓到常常必须用深水放流器放回（见各州法规）。
+identification: |
+  成鱼通体橙红到橙黄，鳍尖常发黑，眼睛（虹膜）亮黄色；眼睛上方的头顶有一块锉刀状的粗糙棘脊，下巴光滑。体型粗壮、头大，常见 5–15 磅，最大约 3 英尺（约 90 cm）。
+  幼鱼颜色更深红，体侧有两条白色纵纹（一条沿侧线、一条在下方较短），鳍边常带白色；长大后白纹渐渐消失，有的成鱼侧线仍是浅色。
+  阿拉斯加当地常把它叫作 red snapper，但它是石斑（rockfish），不是真正的鲷鱼。
+lookalikes:
+  - name: 金丝雀石斑（Canary Rockfish）
+    species: canary-rockfish
+    note: 橙色底上有浅灰斑驳，侧线上有一条粗而清楚的灰白带，头部有几道橙色斜纹，下巴和眼上方光滑；个头较小，眼睛不是亮黄色。
+  - name: 红石斑（Vermilion Rockfish）
+    species: vermilion-rockfish
+    note: 红色带深灰斑驳，下巴表面粗糙（有鳞），眼睛不是亮黄色、眼上方没有锉状粗糙区。
+habitat: 岩礁陡坡、巨石堆和礁石洞穴间的深水区，成鱼多在约 50–200 m，幼鱼在较浅的礁石。从阿留申群岛、阿拉斯加湾到加州都有，美西北和阿拉斯加东南部最多；成鱼很少离开自己那片礁石。
+distribution:
+  ak: [ southern-southeast, northern-southeast, cook-inlet, seward, prince-william-sound, kodiak ]
+how_to:
+  methods: 多是在深水礁区钓其他石斑、灵鳕或大比目鱼时钓上来的；很多地方不准留，不建议专门针对它钓。在允许留鱼的地方，按规定数量用铅头软饵、铁板或鱼块沉底钓。
+  gear: 中重型船竿、深水铅，以及深水放流器（descending device）——钓深水礁区一定要带。
+  best_time: 跟着当地底栖鱼的开放季；海况平稳、潮流缓的日子。
+  tips: 从深水拉上来会严重胀气（barotrauma）：眼睛凸出、胃从嘴里翻出、浮在水面游不下去。要放回的鱼马上用深水放流器送回原来的深度附近，这比扎针放气更有效、更安全。不少州要求船上带并使用深水放流器，数量和放流规则以当地州法规为准。
+eating:
+  taste: 肉白、紧实、细嫩，略带甜味，不腥。
+  prep: 放血冰鲜，去鳞去内脏，或切成去皮鱼片；处理时小心背鳍和臀鳍的硬棘。
+  recipes: [ 清蒸石斑, 红烧石斑, 石斑鱼片粥, 香煎石斑, 石斑鱼头豆腐汤 ]
+safety:
+  level: caution
+  notes:
+    - 背鳍、臀鳍和腹鳍的硬棘带轻微毒性，被扎到会肿痛，处理时戴手套。
+    - 深水礁区多在外海，注意海况、雾和冷水，穿救生衣。
+regulations:
+  ak:
+    status: restricted
+    status_note: 黄眼石斑长寿、成熟慢，阿拉斯加各区都严格限制：东南属"底层陆架石斑"（DSR），非居民 2026 年只在 7/1–8/25 能留、全年 1 条；中南属"非中层石斑"，每日最多 1 条，威廉王子湾 1–6 月禁留。深水钓上来会胀气，不留的要用放流器送回深处。
+    license: 运动钓鱼执照（居民 18 岁以上、非居民 16 岁以上）。东南非居民留下的 DSR 要立即记在执照背面或 harvest record 上。
+    bag_limit: 东南居民 DSR 合计每日 1 条、持有 2 条；东南非居民 DSR 每日 1 条、持有 1 条、年度 1 条；Cook Inlet、Seward、威廉王子湾非中层石斑每日最多 1 条（计入石斑合计 3 条）；Kodiak 黄眼每日最多 1 条、持有 2 条。
+    seasons:
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        area: 东南阿拉斯加居民
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 东南 DSR（canary、China、copper、quillback、rosethorn、tiger、yelloweye）居民全年开放，合计每日 1 条、持有 2 条、不限大小。
+      - zones:
+          - ssei
+          - sseo
+          - nse
+          - cseo
+          - yakutat
+        area: 东南阿拉斯加非居民
+        open:
+          - from: 07-01
+            to: 08-25
+        note: 2026 年非居民只在 7/1–8/25 能留 DSR，每日 1 条、持有 1 条、年度 1 条（EO，手册已收录）。在 3–200 海里的联邦水域（EEZ）所有人都按非居民规定。2027 年季节看新 EO。
+      - zones:
+          - cook-inlet-north
+          - cook-inlet-south
+          - north-gulf-coast
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 非中层石斑每日最多 1 条、持有 2 条，计入石斑合计每日 3 条。2026 年 4/1–6/30 EO 禁留黄眼（已到期）；2027 年春季可能再禁，看 EO。
+      - zones:
+          - pws
+        open:
+          - from: 07-01
+            to: 12-31
+        note: 法定每年 1/1–6/30 禁留黄眼；7/1–12/31 非中层石斑每日最多 1 条、持有 1 条。包船船长和船员不能留石斑。
+      - zones:
+          - kodiak
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 黄眼每日最多 1 条、持有 2 条，计入石斑合计（见黑石斑说明里的 2026 年 EO 和 Chiniak/Marmot 湾规定）。
+    other:
+      - 东南和中南的船上必须带可用的深水放流器；不留的石斑要送回捕获深度或 100 英尺（东南取较浅者）。东南 2026 年 4–9 月在规定港口不能在海上把 DSR 切片去头（EO，已到期）。
+      - 全州规定：石斑鱼片要带皮，直到船靠岸卸鱼或岸钓当天结束。
+    sources:
+      - title: ADF&G 2026 东南区法规手册：一般规定、淡水与海水（DSR）
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southeast/2026se_sfregs_general_freshwater_saltwater.pdf
+      - title: ADF&G：东南 2026 年非居民 DSR 季节缩短（NRID 3966）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=3966
+      - title: ADF&G：North Gulf Coast 与 Cook Inlet 2026 年石斑限制（NRID 4002）
+        url: https://www.adfg.alaska.gov/sf/EONR/index.cfm?ADFG=region.NR&Year=2026&NRID=4002
+      - title: 5 AAC 55.022 威廉王子湾限额（州法典）
+        url: https://www.akleg.gov/basis/aac.asp#5.55.022
+      - title: ADF&G 2026 中南区运动钓鱼法规手册
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/southcentral/2026sc_sfregs_complete.pdf
+      - title: ADF&G 2026 西南区法规手册：Kodiak 海水
+        url: https://www.adfg.alaska.gov/static/regulations/fishregulations/PDFs/Southwest/2026sw_sfregs_kodiak_akpen_aleutian_salt.pdf
+    verified: 2026-12-19
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/616141651/medium.jpg
+  credit: (c) hewittdoesit, some rights reserved (CC BY-NC)
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/616141651
