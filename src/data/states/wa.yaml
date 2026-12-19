@@ -16,58 +16,72 @@ license_summary: |
 zones:
   - id: ma1
     name_zh: 1 区 Ilwaco
+    short_zh: 1 区
     name_en: Marine Area 1 (Ilwaco)
     range: 哥伦比亚河口（含 Buoy 10 以下的河口段）至 Leadbetter Point
   - id: ma2
     name_zh: 2 区 Westport–Ocean Shores
+    short_zh: 2 区
     name_en: Marine Area 2 (Westport–Ocean Shores)
     range: Leadbetter Point 至 Queets River 的外海；Willapa Bay（2-1 区）和 Grays Harbor（2-2 区）另有规定
   - id: ma3
     name_zh: 3 区 La Push
+    short_zh: 3 区
     name_en: Marine Area 3 (La Push)
     range: Queets River（47°31.70′N）至 Cape Alava（48°10′N）
   - id: ma4
     name_zh: 4 区 Neah Bay
+    short_zh: 4 区
     name_en: Marine Area 4 (Neah Bay)
     range: Cape Alava 以北，绕过 Cape Flattery 进入海峡至 Sekiu River；以 Tatoosh Island–Bonilla Point 连线分东西，东侧（4 East）按普吉特湾规定
   - id: ma5
     name_zh: 5 区 Sekiu 与 Pillar Point
+    short_zh: 5 区
     name_en: Marine Area 5 (Sekiu and Pillar Point)
     range: Sekiu River 至 Low Point（Lyre River 口）
   - id: ma6
     name_zh: 6 区 胡安德富卡海峡东段
+    short_zh: 6 区
     name_en: Marine Area 6 (East Juan de Fuca Strait)
     range: Low Point 至 Partridge Point–Point Wilson 连线；北界为 Trial Island–Smith Island–Fidalgo 岛一线（含 Port Angeles、Sequim、Discovery Bay）
   - id: ma7
     name_zh: 7 区 圣胡安群岛
+    short_zh: 7 区
     name_en: Marine Area 7 (San Juan Islands)
     range: 6 区北界以北至加拿大边界（含圣胡安群岛、Bellingham、Anacortes 以西水域）
   - id: ma8-1
     name_zh: 8-1 区 Deception Pass、Hope Island 与 Skagit Bay
+    short_zh: 8-1 区
     name_en: Marine Area 8-1 (Deception Pass, Hope Island, and Skagit Bay)
     range: Deception Pass 以东、Whidbey 岛北段东侧的 Skagit Bay 一带
   - id: ma8-2
     name_zh: 8-2 区 Port Susan 与 Port Gardner
+    short_zh: 8-2 区
     name_en: Marine Area 8-2 (Ports Susan and Gardner)
     range: Camano 岛以南、Everett 外的 Port Gardner 与 Port Susan
   - id: ma9
     name_zh: 9 区 Admiralty Inlet
+    short_zh: 9 区
     name_en: Marine Area 9 (Admiralty Inlet)
     range: Partridge Point–Point Wilson 连线以南，至 Hood Canal Bridge 与 Apple Cove Point–Edwards Point 连线（含 Port Townsend、Edmonds、Whidbey 岛西南岸）
   - id: ma10
     name_zh: 10 区 Seattle–Bremerton
+    short_zh: 10 区
     name_en: Marine Area 10 (Seattle–Bremerton)
     range: Apple Cove Point–Edwards Point 连线以南，至 Vashon 岛北端的东西向连线（含 Elliott Bay、Bremerton）
   - id: ma11
     name_zh: 11 区 Tacoma–Vashon
+    short_zh: 11 区
     name_en: Marine Area 11 (Tacoma–Vashon)
     range: Vashon 岛北端连线以南，至最北一座 Tacoma Narrows 大桥（含 Des Moines、Commencement Bay）
   - id: ma12
     name_zh: 12 区 胡德运河
+    short_zh: 12 区
     name_en: Marine Area 12 (Hood Canal)
     range: Hood Canal Bridge 以南的整条胡德运河（含 Dabob Bay、Quilcene Bay）
   - id: ma13
     name_zh: 13 区 南普吉特湾
+    short_zh: 13 区
     name_en: Marine Area 13 (South Puget Sound)
     range: Tacoma Narrows 大桥以南的所有水域（含 Olympia、Carr Inlet、Case Inlet）
 regions:

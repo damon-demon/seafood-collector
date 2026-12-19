@@ -8,14 +8,17 @@ license_summary: 12 岁及以上钓鱼需要俄勒冈钓鱼执照（Angling Lice
 zones:
   - id: north-of-cape-falcon
     name_zh: Cape Falcon 以北
+    short_zh: Falcon 以北
     name_en: North of Cape Falcon (Columbia River Subarea)
     range: 哥伦比亚河口至 Cape Falcon（北纬 45°46′，Manzanita 以北）：Astoria、Seaside、Cannon Beach。大比目鱼和海洋鲑鱼按 Columbia River 分区管理（北到华盛顿州 Leadbetter Point，北纬 46°38′10″）。
   - id: cape-falcon-humbug
     name_zh: Cape Falcon – Humbug Mountain
+    short_zh: Falcon–Humbug
     name_en: Cape Falcon to Humbug Mountain (Central Oregon Coast Subarea)
     range: 北纬 45°46′（Cape Falcon）至 42°40′30″（Port Orford 以南的 Humbug Mountain）：Tillamook、Lincoln City、Newport、Florence、Coos Bay、Bandon、Port Orford。
   - id: south-of-humbug
     name_zh: Humbug Mountain 以南
+    short_zh: Humbug 以南
     name_en: Humbug Mountain to OR/CA Border (Southern Oregon Subarea)
     range: 北纬 42°40′30″ 至俄勒冈/加州州界（北纬 42°）：Gold Beach、Brookings。
 regions:

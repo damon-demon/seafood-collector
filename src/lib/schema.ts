@@ -191,7 +191,18 @@ export const stateSchema = z.object({
   name_en: z.string(),
   agency: z.object({ name: z.string(), url: z.url() }),
   license_summary: z.string(),
-  zones: z.array(z.object({ id: z.string(), name_zh: z.string(), name_en: z.string(), range: z.string() })).min(1),
+  zones: z
+    .array(
+      z.object({
+        id: z.string(),
+        name_zh: z.string(),
+        /** 季节图上的短标签（名字长的州用，如华盛顿 "8-1 区"） */
+        short_zh: z.string().optional(),
+        name_en: z.string(),
+        range: z.string(),
+      }),
+    )
+    .min(1),
   /** IANA 时区，用于潮汐与日出日落显示 */
   timezone: z.string().default('America/Los_Angeles'),
   regions: z

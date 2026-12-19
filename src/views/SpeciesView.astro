@@ -79,14 +79,21 @@ const noEat = reg?.no_eat_periods;
 const seasons = reg?.seasons ?? [];
 const hasActSpecific = seasons.some((s) => s.activities?.length);
 const waterIds = [...new Set(seasons.flatMap((s) => s.waters ?? []))];
+// 只画该物种有分布的管理区（分布区域涉及的管理区）；没写分布就画全部
+const distZones = new Set((d.distribution[view] ?? []).flatMap((r) => state?.regions.find((x) => x.id === r)?.zones ?? []));
+const chartZones = (state?.zones ?? []).filter((z) => distZones.size === 0 || distZones.has(z.id));
+const partial = chartZones.length < (state?.zones.length ?? 0);
 function rowsFor(acts: Activity[]): ChartRow[] {
   if (!state) return [];
-  const rows: ChartRow[] = state.zones.map((z) => ({
-    label: z.name_zh.replace('管理区', ''),
-    segments: seasonSegments(reg, noEat, { zone: z.id, activities: acts }),
-  }));
+  const rows: ChartRow[] = chartZones
+    .map((z) => ({
+      label: z.short_zh ?? z.name_zh.replace('管理区', ''),
+      segments: seasonSegments(reg, noEat, { zone: z.id, activities: acts }),
+    }))
+    .filter((r) => r.segments.some((x) => x.status !== 'unknown'));
+  if (rows.length === 0) return [];
   const same = rows.every((r) => JSON.stringify(r.segments) === JSON.stringify(rows[0].segments));
-  const out = same ? [{ label: '全州', segments: rows[0].segments }] : rows;
+  const out = same ? [{ label: partial ? '分布海区' : '全州', segments: rows[0].segments }] : rows;
   for (const w of waterIds) {
     const info = state.waters?.find((x) => x.id === w);
     out.push({
