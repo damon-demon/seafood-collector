@@ -1,7 +1,7 @@
-name_zh: 加州鱿鱼
+name_zh: 市场鱿鱼
 name_en: Market Squid
 scientific: Doryteuthis opalescens
-aliases: [ 市场鱿鱼, 乳光枪乌贼, 小鱿鱼, Calamari, Opalescent Inshore Squid ]
+aliases: [ 加州鱿鱼, 乳光枪乌贼, 小鱿鱼, Calamari, Opalescent Inshore Squid ]
 category: cephalopod
 edibility: 4
 edibility_note: 个头不大但肉嫩鲜甜，做椒盐鱿鱼一流；也是钓白海鲈、黄尾、石斑的顶级鱼饵。
@@ -20,6 +20,7 @@ lookalikes:
 habitat: 平时在外海中上层活动，产卵季成群游到近岸 20–200 英尺（约 6–60 m）的沙底浅水，夜间会被灯光吸引上浮到码头和船边。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound ]
 how_to:
   methods: 夜间在有灯的码头或船上，用荧光鱿鱼钩串（squid jig）放到灯光下的水层上下抖动；鱿鱼群浮到水面时直接用手持抄网（dip net）捞。
   gear: 轻型钓竿、2–4 个荧光鱿鱼钩串（加小铅坠）、长柄手持抄网、桶、冰；船上加一盏强光集鱼灯。穿旧衣服（会被喷墨）。
@@ -55,6 +56,21 @@ regulations:
       - title: CDFW 海洋无脊椎动物休闲法规（§29.05、§29.10）
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
     verified: 2026-12-11
+  wa:
+    status: open
+    status_note: 全年开放。普吉特湾鱿鱼季大致：Neah Bay 5 月底、Port Angeles 6 月底至 8 月、Edmonds 9 月起，然后西雅图 Elliott Bay，Des Moines 和 Tacoma 11–12 月，南湾 12 月至 1 月。夜里、涨潮、阴天最好。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。华盛顿没有"公共码头免执照"，码头钓鱿鱼也要执照。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 5 夸脱或 10 磅（约 4.5 kg）。Humboldt 鱿鱼（大王鱿鱼）另算，每日 1 只（2026 年新规）。
+    methods: 每人只能用一根线（2026 年新规）；可用 forage fish jig、最多 4 个鱿鱼钩（squid lure）、forage fish 抄网或手持抄网。每人用自己的容器。
+    other:
+      - 部分码头周围是保护区或禁止从码头以外抓贝类，注意现场告示。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WDFW 钓鱿鱼入门（Squid）
+        url: https://wdfw.wa.gov/fishing/basics/squid
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/690640824/medium.jpg
   credit: (c) hewittdoesit, some rights reserved (CC BY-NC)

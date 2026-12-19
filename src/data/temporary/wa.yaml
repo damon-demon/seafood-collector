@@ -1,0 +1,264 @@
+state: wa
+rules:
+- id: willapa-bay-closure-2026-10
+  title: Willapa Bay（2-1 区）临时关闭所有休闲捕捞
+  species:
+  - chinook-salmon
+  - coho-salmon
+  - pink-salmon
+  - dungeness-crab
+  - rock-crab
+  - manila-clam
+  - pacific-littleneck-clam
+  - butter-clam
+  - heart-cockle
+  - softshell-clam
+  - gaper-clam
+  - oyster
+  - bay-mussel
+  - ghost-shrimp
+  - starry-flounder
+  - pacific-herring
+  - surf-smelt
+  effect: closed
+  from: '2026-10-24'
+  zones:
+  - ma2
+  waters:
+  - willapa-bay
+  area: Marine Area 2-1：Leadbetter Point 至 Cape Shoalwater 一线以东的整个 Willapa 湾
+  note: 'WDFW 为三文鱼保育（银鲑捕获量远低于预期，加上低水位使三文鱼滞留在近岸和河口）关闭所有休闲捕捞，公告写"Species affected: All species"，直到另行通知。2026-12-16 起只有流入湾内的几条河（Bear、Naselle、Nemah、North、Willapa 等河段）重开部分捕捞，湾本身仍关闭。注意：截至 2026-12-19，WDFW 螃蟹季节页仍显示 Willapa Bay 开放，螃蟹和贝类是否在关闭范围内未能核实，去之前打 WDFW Coastal Region 360-249-4628 确认。'
+  sources:
+  - {title: WDFW 紧急规定：2-1 区 Willapa Bay 2026-10-24 起关闭所有休闲捕捞, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10'}
+  - {title: WDFW 紧急规定：Willapa Bay 支流 12/16 起重开部分捕捞, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/willapa-bay-tributaries-reopen-gamefish-and-mark-selective-salmon-fisheries-2026-12'}
+  - {title: WDFW Crab：Willapa Bay（2-1 区）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab/seasons-areas/willapa-bay-area-2-1'}
+  verified: '2026-12-19'
+- id: grays-harbor-closure-2026-10
+  title: Grays Harbor（2-2 区）临时关闭所有捕捞（两个船港除外）
+  species:
+  - chinook-salmon
+  - coho-salmon
+  - pink-salmon
+  - dungeness-crab
+  - rock-crab
+  - manila-clam
+  - pacific-littleneck-clam
+  - butter-clam
+  - heart-cockle
+  - softshell-clam
+  - gaper-clam
+  - oyster
+  - bay-mussel
+  - ghost-shrimp
+  - starry-flounder
+  - pacific-herring
+  - surf-smelt
+  effect: closed
+  from: '2026-10-24'
+  zones:
+  - ma2
+  waters:
+  - grays-harbor
+  area: Marine Area 2-2：北防波堤顶端至南防波堤外露端连线以东的 Grays Harbor，含 Humptulips North Bay 和东湾；不含 Westport、Ocean Shores 两个船港
+  note: WDFW 为三文鱼保育关闭所有捕捞（All species），直到另行通知。Westport 和 Ocean Shores 船港照常按手册规定开放（船港银鲑季 8/16–1/31）。截至 2026-12-19，WDFW 螃蟹季节页仍显示 Grays Harbor 开放，螃蟹和贝类是否在关闭范围内未能核实，去之前打 WDFW Coastal Region 360-249-4628 确认。
+  sources:
+  - {title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10'}
+  - {title: WDFW Crab：Grays Harbor（2-2 区）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab/seasons-areas/grays-harbor-area-2-2'}
+  - {title: 2026–27 Washington Sport Fishing Rules（WDFW 法规手册，eRegulations 版）, url: 'https://www.eregulations.com/washington/fishing/'}
+  verified: '2026-12-19'
+- id: long-beach-razor-domoic-2026
+  title: Long Beach 竹蛏因软骨藻酸关闭
+  species:
+  - pacific-razor-clam
+  effect: closed
+  from: '2026-12-16'
+  zones:
+  - ma1
+  locations:
+  - wa/long-beach
+  area: Long Beach 竹蛏海滩（哥伦比亚河北防波堤至 Leadbetter Point）
+  note: 检测显示竹蛏软骨藻酸持续超过 DOH 标准，开挖推迟到另行通知（起始日按 WDFW 2026-12-16 公告记，实际关闭开始日期未能核实）。要重新开放，DOH 需要两轮相隔 7–10 天的样本都低于标准。
+  sources:
+  - {title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天, url: 'https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027'}
+  - {title: WDFW Razor clams（开挖日期与海滩）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams'}
+  verified: '2026-12-19'
+- id: kalaloch-razor-2026-27
+  title: Kalaloch 竹蛏本季不开放
+  species:
+  - pacific-razor-clam
+  effect: closed
+  from: '2026-12-16'
+  zones:
+  - ma3
+  locations:
+  - wa/kalaloch
+  area: Kalaloch 竹蛏海滩（South Beach 营地至 ONP Beach Trail 3）
+  note: WDFW 2026-12-16 公告：Kalaloch 可捕竹蛏数量持续偏低，本季不开放（起始日按公告日记）。
+  sources:
+  - {title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天, url: 'https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027'}
+  verified: '2026-12-19'
+- id: ocean-beaches-doh-biotoxin-2026-12
+  title: 外海岸贝类毒素关闭（DOH）
+  species:
+  - california-mussel
+  - bay-mussel
+  - gooseneck-barnacle
+  - pacific-littleneck-clam
+  - butter-clam
+  - gaper-clam
+  - heart-cockle
+  - manila-clam
+  - softshell-clam
+  - oyster
+  - purple-sea-urchin
+  - red-sea-urchin
+  effect: closed
+  from: '2026-12-19'
+  zones:
+  - ma1
+  - ma2
+  - ma3
+  area: 太平洋沿岸沙滩和礁石海岸：哥伦比亚河口、Long Beach、Grayland/Twin Harbors、Ocean Shores、Copalis、Mocrocks、Kalaloch 以及 Jefferson、Clallam 县外海岸（不含 Willapa 湾、Grays Harbor 湾内）
+  note: 截至 2026-12-19（核实日），DOH 贝类安全地图把上述外海岸毒素区和海滩全部列为关闭。DOH 的"所有贝类"指蛤、象拔蚌、扇贝、贻贝、牡蛎、螺和其他无脊椎动物，不含蟹和虾。关闭起始日期未能核实。竹蛏不在这条里：按 WDFW 公布的开挖日（WDFW 只在 DOH 检测合格后才批准开挖）。DOH 状态可能每天变化，以 DOH 地图为准。
+  sources:
+  - {title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html'}
+  - {title: WA DOH Recreational Shellfish Harvesting, url: 'https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish'}
+  verified: '2026-12-19'
+- id: scallops-doh-statewide
+  title: 全州扇贝毒素关闭（DOH）
+  species:
+  - rock-scallop
+  effect: closed
+  from: '2026-12-19'
+  area: 华盛顿全州所有海域
+  note: DOH 贝类安全地图写明：所有海域的休闲扇贝采集都因贝毒关闭。DOH 说扇贝会长期积累不可预测的高毒素，2024 年胡安德富卡海峡潜水者采的石扇贝闭壳肌和内脏全部超标。起始日期未能核实，按核实日记。
+  sources:
+  - {title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html'}
+  - {title: WA DOH Recreational Shellfish Harvesting, url: 'https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish'}
+  verified: '2026-12-19'
+- id: san-juan-butter-varnish-doh-2026-12
+  title: 圣胡安群岛海滩奶油蛤、紫蛤毒素关闭（DOH）
+  species:
+  - butter-clam
+  - purple-varnish-clam
+  effect: closed
+  from: '2026-12-19'
+  zones:
+  - ma7
+  locations:
+  - wa/spencer-spit
+  area: San Juan 县 118 处公共海滩（含 Spencer Spit 和 North Spencer Spit）
+  note: 截至 2026-12-19（核实日），DOH 把 San Juan 县 118 处公共海滩列为奶油蛤和紫蛤毒素关闭，其他蛤不受影响。DOH 解释：奶油蛤和紫蛤在毒藻爆发结束后还能带毒一年以上。关闭起始日期未能核实。其他海滩以 DOH 地图为准。
+  sources:
+  - {title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html'}
+  - {title: WA DOH Recreational Shellfish Harvesting, url: 'https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish'}
+  verified: '2026-12-19'
+- id: potlatch-varnish-doh-2026-12
+  title: Potlatch 紫蛤毒素关闭（DOH）
+  species:
+  - purple-varnish-clam
+  effect: closed
+  from: '2026-12-19'
+  zones:
+  - ma12
+  locations:
+  - wa/potlatch
+  area: Potlatch 州立公园海滩；DOH 同样关闭 Hoodsport、Lilliwaup、Eagle Creek 等 Mason 县胡德运河西岸多处海滩的紫蛤
+  note: 截至 2026-12-19（核实日），DOH 把 Potlatch 列为紫蛤毒素关闭，其他贝类不受影响（关闭起始日期未能核实）。另外：2026-06-15 起 12 区全部公共海滩的 PSP 紧急关闭已于 2026-12-09 解除，但 WDFW 提醒 DOH 对 12 区仍有部分或全部物种的警告，去之前查 DOH 地图。
+  sources:
+  - {title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html'}
+  - {title: WDFW 紧急规定：9 区与 12 区海滩 2026-12-09 恢复常规季节, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-9-admiralty-inlet-and-marine-area-12-hood-canal-shellfish-beaches-update-2026-12'}
+  verified: '2026-12-19'
+- id: spencer-spit-season-over-2026
+  title: Spencer Spit 蛤、贻贝、牡蛎季节已结束
+  species:
+  - manila-clam
+  - pacific-littleneck-clam
+  - butter-clam
+  - heart-cockle
+  - purple-varnish-clam
+  - softshell-clam
+  - gaper-clam
+  - bay-mussel
+  - oyster
+  effect: closed
+  from: '2026-08-01'
+  to: '2027-02-28'
+  zones:
+  - ma7
+  locations:
+  - wa/spencer-spit
+  area: Spencer Spit 州立公园海滩
+  note: WDFW 海滩页写开放期为 3/1–7/31（未写年份），这里按 2027-03-01 重开处理；去之前确认 WDFW 海滩页和 DOH 地图。
+  sources:
+  - {title: WDFW 海滩页：Spencer Spit State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/220050'}
+  - {title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf'}
+  verified: '2026-12-19'
+- id: dosewallips-clams-closed-2026
+  title: Dosewallips 蛤和贻贝关闭
+  species:
+  - manila-clam
+  - pacific-littleneck-clam
+  - butter-clam
+  - heart-cockle
+  - purple-varnish-clam
+  - softshell-clam
+  - gaper-clam
+  - bay-mussel
+  effect: closed
+  from: '2026-01-01'
+  zones:
+  - ma12
+  locations:
+  - wa/dosewallips
+  area: Dosewallips 州立公园海滩
+  note: 因蛤数量下降，2026 年全年关闭蛤和贻贝；牡蛎全年开放，不受影响。2027 年季节尚未公布；公布前这里按关闭显示，届时以 WDFW 海滩页为准。
+  sources:
+  - {title: WDFW 海滩页：Dosewallips State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270200'}
+  - {title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf'}
+  verified: '2026-12-19'
+- id: potlatch-season-over-2026
+  title: Potlatch 2026 年季节已结束
+  species:
+  - manila-clam
+  - pacific-littleneck-clam
+  - butter-clam
+  - heart-cockle
+  - purple-varnish-clam
+  - softshell-clam
+  - gaper-clam
+  - bay-mussel
+  - oyster
+  effect: closed
+  from: '2026-06-01'
+  zones:
+  - ma12
+  locations:
+  - wa/potlatch
+  area: Potlatch 州立公园与 Potlatch DNR 海滩
+  note: WDFW 2026 年季节只有 4/1–5/31（蛤、贻贝、牡蛎）。2027 年季节尚未公布；公布前这里按关闭显示，届时以 WDFW 海滩页为准。
+  sources:
+  - {title: WDFW 海滩页：Potlatch State Park / Potlatch DNR, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270440'}
+  - {title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf'}
+  verified: '2026-12-19'
+- id: twanoh-season-over-2026
+  title: Twanoh 2026 年季节已结束
+  species:
+  - manila-clam
+  - pacific-littleneck-clam
+  - heart-cockle
+  - butter-clam
+  - bay-mussel
+  - oyster
+  effect: closed
+  from: '2026-10-01'
+  zones:
+  - ma12
+  locations:
+  - wa/twanoh
+  area: Twanoh 州立公园海滩
+  note: WDFW 2026 年季节：蛤和贻贝 5/15–6/15，牡蛎 3/1–9/30，均已结束。2027 年季节尚未公布；公布前这里按关闭显示，届时以 WDFW 海滩页为准。
+  sources:
+  - {title: WDFW 海滩页：Twanoh State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270460'}
+  - {title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf'}
+  verified: '2026-12-19'

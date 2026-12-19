@@ -25,6 +25,7 @@ lookalikes:
 habitat: 外海开阔海岸潮间带中高位、浪冲击最强的岩石缝和岩壁上，常与加州贻贝混生；海峡群岛和外海礁岩也有。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  wa: [ outer-coast, strait-islands ]
 how_to:
   methods: 加州潮间带禁止采集任何藤壶，只能观察拍照。
   gear: 观察用：防滑潮靴、相机。
@@ -64,6 +65,43 @@ regulations:
       - title: CDFW 海洋无脊椎动物休闲法规摘要
         url: https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing/Invertebrate-Fishing-Regs
     verified: 2026-12-11
+  wa:
+    status: open
+    status_note: 外海岸只在 11/1–3/31 开放；普吉特湾一侧（海峡、圣胡安群岛）全年。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 10 磅（约 4.5 kg）整只，或 5 磅（约 2.3 kg）只要柄。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 太平洋沿岸（含 Olympic 国家公园海岸）
+        open:
+          - from: 11-01
+            to: 03-31
+        note: 国家公园海岸同样是 11/1–3/31、每日 10 磅整只或 5 磅柄。截至 2026-12-19 外海沙滩处于 DOH 毒素关闭，采前查 DOH。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+        area: 海峡与圣胡安群岛的公共海滩
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，但保护区、保育区内禁采；DOH 关闭时也不能采。
+    methods: 徒手或用小刀从根部撬下，尽量只取大的、分散着采。
+    other:
+      - 长在浪冲礁石上，采集时最危险的是疯狗浪，背对大海、在退潮最低点前后、浪小的日子去。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/81268996/medium.jpeg
   credit: (c) lisamaree, some rights reserved (CC BY-NC), uploaded by lisamaree

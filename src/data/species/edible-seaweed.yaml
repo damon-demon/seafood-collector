@@ -40,6 +40,7 @@ lookalikes:
 habitat: 礁石海岸潮间带到潮下浅水。紫菜在潮间带中高位的岩石上；海莴苣在潮间带和潮池、港湾；翅藻和海带类在浪大的潮间带低位到浅水；公牛海带在潮下海藻林。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 退潮时用剪刀或小刀在叶片上部剪取，留下基部和固着器（holdfast）让它继续生长；每丛只剪一部分，分散采。只采固着在岩石上、颜色鲜亮的，不捡腐烂的漂流藻。
   gear: 剪刀或小刀、网袋（方便沥水）、防滑潮靴、手套、秤（加州限额按湿重算）。
@@ -84,6 +85,22 @@ regulations:
       - title: CDFW 2026 Ocean Sport Fishing Regulations 手册（§28.60、§30.00、§30.10，海藻汇总表）
         url: https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=239985&inline
     verified: 2026-12-11
+  wa:
+    status: restricted
+    status_note: 州规定全年可采、每日 10 磅（湿重），但所有州立公园海滩禁采（Fort Flagler、Fort Ebey、Fort Worden 三个州立公园 4/16–5/15 除外），Olympic 国家公园海岸也禁采，很多县市公园另有禁令。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    bag_limit: 每日 10 磅（约 4.5 kg）湿重，各种合计。
+    methods: 用剪刀或刀割取，留下固着器（根部）和一部分叶片。
+    other:
+      - 附着有鲱鱼卵的海藻一律不能采。
+      - 州立公园三处开放海滩只能在公园开放时间内采，并遵守公园额外规定。
+      - 吃之前洗净；不要在港口、排污口附近采。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/49101370/medium.jpg
   credit: no rights reserved, uploaded by Peter de Lange

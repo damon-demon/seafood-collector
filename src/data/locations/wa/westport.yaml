@@ -1,0 +1,107 @@
+state: wa
+region: outer-coast
+zone: ma2
+name_zh: Westport 港
+name_en: Westport Marina
+kind: harbor
+activities:
+  - boat
+  - shore
+coords: { lat: 46.9043, lng: -124.1051 }
+summary: Grays Harbor 南口的老牌出海港：夏季三文鱼、3 月中到 10 月中的黑石斑和灵鳕、春夏的大比目鱼、夏末的长鳍金枪鱼。船港内另有秋冬银鲑季。
+species:
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 2 区 2026 年 6/20–9/30，每日 2 条三文鱼中帝王鲑最多 1 条；2027 年季节约 4 月中下旬公布。
+  - id: coho-salmon
+    activities:
+      - boat
+      - shore
+    note: 外海 6/29–9/30；Westport 船港内（防波堤和指定灯标连线以内）8/16–1/31 可从岸上钓，每日 6 条含最多 4 条成鱼，放流帝王鲑，夜间禁钓、防钩挂，只能用单尖无倒刺钩，报告卡代码 2-2W。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 底栖鱼季 3 月第二个周六至 10 月第三个周六，每日 7 条石斑（计入 9 条底栖鱼）。
+  - id: canary-rockfish
+    activities:
+      - boat
+    note: 7 月至 10 月中每日 7 条石斑中最多 5 条 canary。
+  - id: lingcod
+    activities:
+      - boat
+    note: 每日 2 条；部分月份在 Deepwater Lingcod 线以外不能留。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: 按配额开放若干天，2027 年日期待公布。
+  - id: albacore
+    activities:
+      - boat
+    note: 夏末远海航次，无每日限额。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 外海每日 6 只雄蟹、6 英寸；蟹笼 12/1–9/15。
+best_time: 三文鱼 7–9 月；底栖鱼 3 月中至 10 月中（夏季浪小）；大比目鱼 5–6 月和 8 月中以后的开放日；金枪鱼夏末；船港银鲑季 8/16–1/31。
+access: 港区在 Westhaven Dr 一带，船家多在各个浮码头（Float）上船，凌晨 3:30–5:30 报到很常见。
+mpa: { status: none, note: 港口附近没有海洋保护区。注意：2026-10-24 起整个 Grays Harbor（2-2 区）除 Westport 和 Ocean Shores 两个船港外临时关闭所有捕捞，直到另行通知。 }
+hazards:
+  - Grays Harbor 入口沙洲浪况复杂，小船出入要看沙洲状况（bar report）。
+  - 外海涌浪大，容易晕船。
+tips:
+  - 船上钓底栖鱼必须备降压器，船家一般会准备。
+  - 黄眼石斑（yelloweye）全州禁留，钓到要用降压器放回。
+  - 10 月下旬到 3 月中外海底栖鱼关闭，冬季基本没有出海航次。
+operators:
+  - name: Westport Charters
+    url: https://westportcharters.com/
+    phone: (360) 268-0900
+    landing: 2411 Westhaven Dr, Westport（Float 10）
+    boats:
+      - Hula Girl
+    trips:
+      - type: specialty
+        name: Rockfish and Lingcod
+        depart: 05:30
+        targets:
+          - black-rockfish
+          - canary-rockfish
+          - lingcod
+        season: 底栖鱼季（3 月中至 10 月中）
+        note: 5:30 前到 Float 10 报到；每人 7 条石斑加 2 条灵鳕。自带竿不要用编织线。
+      - type: specialty
+        name: Combination Trip – Salmon and Rockfish
+        depart: 04:30
+        targets:
+          - chinook-salmon
+          - coho-salmon
+          - black-rockfish
+        season: 三文鱼开季后（一般 6 月底或 7 月初，官方日期约 4 月中公布）
+        note: 4:30 前报到，同一天钓三文鱼和石斑。
+      - type: specialty
+        name: Deepwater Lingcod
+        depart: 04:30
+        targets:
+          - lingcod
+          - canary-rockfish
+        season: 6 月前两周、9 月前两周（按法规开放期）
+        note: 远海深水，体力消耗大。
+      - type: full-day
+        name: Halibut / Bonus Trip
+        depart: 03:30
+        duration: 一般下午 3 点前回港
+        targets:
+          - pacific-halibut
+          - lingcod
+        season: 大比目鱼开放日
+        note: 约 35 英里外、水深可达 700 英尺；需预付、不可退款（除非有人补位）。
+    note: 1955 年创立；限载 15 人；8 岁以上；每年 1 月 1 日开始接受预订。
+sources:
+  - { title: eRegulations：Marine Area 2, url: 'https://www.eregulations.com/washington/fishing/marine-area-2' }
+  - { title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10' }
+  - { title: WDFW Pacific halibut, url: 'https://wdfw.wa.gov/fishing/regulations/halibut' }
+  - { title: Westport Charters：Trips, url: 'https://westportcharters.com/?page_id=19' }
+  - { title: Westport Charters：Contact, url: 'https://westportcharters.com/?page_id=24' }
+verified: '2026-12-19'
+tide_station: { id: "9441102", name: "Westport, Point Chehalis", distance_km: 0 }

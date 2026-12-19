@@ -1,0 +1,39 @@
+state: wa
+region: outer-coast
+zone: ma2
+name_zh: Copalis 竹蛏海滩
+name_en: Copalis (razor clam beach)
+kind: beach
+activities:
+  - tidepool
+  - shore
+coords: { lat: 47.0297, lng: -124.1732 }
+summary: Grays Harbor 北防波堤到 Copalis River（含 Ocean Shores、Oyhut、Ocean City、Copalis）。2026 年夏季调查竹蛏比往年少，开挖日也少。
+species:
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: 已确认 2026-12-23、12-27 开挖（傍晚低潮）；2027 年计划 1/8、1/9、1/20、1/21、1/24、2/4、2/7、2/19、2/20，以 WDFW 最终确认为准。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 从沙滩钓全年开放。
+best_time: WDFW 公布的开挖日，低潮前 1–2 小时。
+access: 从 Ocean Shores、Ocean City、Copalis 一带的海滩入口上沙滩。
+mpa: { status: none, note: Ocean City 入口（2nd Ave.）以南 0.4 英里起向南 ¼ 英里是竹蛏保护段，全年禁挖。DOH：Oyhut 海滩入口南北各 190 码因面源污染全年禁采贝类。 }
+hazards:
+  - 冬季风暴多，浪高预报超过 11 英尺时要特别小心；夜挖时浪会突然冲上来，不要背对大海。
+  - 离岸流强、水温低，不要下水游泳。
+  - 沙滩开车：只从指定入口上下，限速 25 英里/小时，走高潮线附近的硬沙，秋天软沙多容易陷车，注意涨潮时间。
+tips:
+  - 最好在公布的低潮时间前 1–2 小时开始挖；找沙面上的小凹坑（clam show），或用铲柄拍打湿沙让竹蛏露出位置。
+  - 前 15 个不管大小、碎没碎都要留，所以下铲（或下管）要准，别把蛏子铲碎。
+  - Copalis 不是每个开挖日都开放，出发前确认当天名单。
+sources:
+  - { title: WDFW Razor clams（开挖日期与海滩）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams' }
+  - { title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天, url: 'https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027' }
+  - { title: eRegulations：Razor Clam Rules, url: 'https://www.eregulations.com/washington/fishing/razor-clam-rules' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 海滩页：Copalis, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/600060' }
+verified: '2026-12-19'
+tide_station: { id: "9441156", name: Point Brown, distance_km: 9.5 }

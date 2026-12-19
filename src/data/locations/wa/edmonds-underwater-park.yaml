@@ -1,0 +1,51 @@
+state: wa
+region: north-sound
+zone: ma9
+name_zh: Edmonds 水下公园（Brackett's Landing）
+name_en: Edmonds Underwater Park (Brackett's Landing Shoreline Sanctuary)
+kind: dive-site
+activities:
+  - dive
+coords: { lat: 47.8148, lng: -122.3821 }
+summary: Edmonds 渡轮码头北侧的城市水下公园，有沉船、人工鱼礁和绳索导引，适合新手岸潜：灵鳕、巨型章鱼、海鲫、海葵。整片是保育区，禁止任何捕捞。
+species:
+  - id: octopus
+    activities:
+      - dive
+    no_take: true
+  - id: lingcod
+    activities:
+      - dive
+    no_take: true
+  - id: cabezon
+    activities:
+      - dive
+    no_take: true
+  - id: kelp-greenling
+    activities:
+      - dive
+    no_take: true
+  - id: pile-perch
+    activities:
+      - dive
+    no_take: true
+  - id: striped-seaperch
+    activities:
+      - dive
+    no_take: true
+  - id: giant-red-sea-cucumber
+    activities:
+      - dive
+    no_take: true
+best_time: 全年可潜，冬季能见度通常更好；挑平潮和浪小的日子。
+access: City of Edmonds 的 Brackett's Landing 公园，紧邻渡轮码头。
+mpa: { status: inside, note: Brackett's Landing Shoreline Sanctuary Conservation Area（WAC 220-303-010）：City of Edmonds 所有的海床、潮滩及上方水体，含整个 Edmonds 水下公园，禁止钓鱼、捕捞和持有任何鱼类和贝类。, url: 'https://wdfw.wa.gov/fishing/management/mpa/conservation-areas/bracketts-landing-shoreline-sanctuary' }
+hazards:
+  - 渡轮进出码头附近不要上浮，沿导引绳潜。
+tips:
+  - 想钓鱿鱼或钓鱼去南边的 Edmonds 公共钓鱼码头。
+sources:
+  - { title: WDFW：Brackett's Landing Shoreline Sanctuary Conservation Area, url: 'https://wdfw.wa.gov/fishing/management/mpa/conservation-areas/bracketts-landing-shoreline-sanctuary' }
+  - { title: 'eRegulations：Marine Preserves, Conservation and Shellfish Protection', url: 'https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection' }
+verified: '2026-12-19'
+tide_station: { id: "9447427", name: Edmonds, distance_km: 0.2 }

@@ -36,6 +36,7 @@ habitat: 平时在外海成群活动；冬春游进内湾浅水区产卵（加�
 distribution:
   ca: [ norcal, bayarea ]
   or: [ central-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound ]
 how_to:
   methods: 鱼群进湾时，从码头和岸边用 sabiki 串钩上下抽动，或用抛网（Hawaiian type throw net）、手抄网（dip net）直接捞；船上可以找海鸟、海狮聚集处或用鱼探找鱼群。
   gear: 7–9 英尺轻型竿、6–10 磅线，sabiki 串钩（旧金山湾内要剪到只剩 3 个钩）配 ½–1 盎司铅坠；6–8 英尺抛网或长柄手抄网；带刻度的桶（加州按 10 加仑算）和冰。
@@ -83,6 +84,32 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW Marine Zone（各类海鱼限额摘要）
         url: https://myodfw.com/fishing/marine-zone
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 鲱鱼属于饵鱼（forage fish：鲱鱼、玉筋鱼、胡瓜鱼、鳀鱼、沙丁鱼），全年开放，按重量算限额。6 区 1/16–4/15 在 Ediz Hook–Partridge Point 线以南禁止留鲱鱼；12 区全年关闭。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 普吉特湾所有饵鱼合计每日 10 磅（约 4.5 kg）；外海岸鲱鱼、玉筋鱼、胡瓜鱼合计 10 磅，鳀鱼和沙丁鱼另计 25 磅。
+    methods: 可用饵鱼钩组（sabiki 类）、饵鱼抄网；外海岸 1–4 区可用直径不超过 10 英尺的抛网（只限鳀鱼和沙丁鱼）。
+    other:
+      - 饵鱼钩组（forage fish jig）最多 3 个三本钩或 9 个单钩，钩口宽不超过 ⅜ 英寸；5–11、13 区可以加一根专门钓饵鱼的线。
+      - 5、6 区等表格写明：胡瓜鱼（smelt）钓组每天可用，抄网只能在每周五至周二上午 6 点至晚上 10 点使用。
+      - 12 区（胡德运河）鲭鱼、饵鱼和"其他食用鱼"全年关闭。
+      - 附着鲱鱼卵的海藻不能采。
+    sources:
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area Rules & Definitions
+        url: https://www.eregulations.com/washington/fishing/marine-area-rules-definitions
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/44485075/medium.jpg

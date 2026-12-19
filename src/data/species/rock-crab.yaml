@@ -28,6 +28,7 @@ habitat: 从潮间带礁石缝、海湾码头桩脚到 100 多米深的礁石和
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 码头/防波堤：用 hoop net（拉网）或 crab snare（套蟹器）放鱼头、鸡腿做饵，15–30 分钟收一次。船上：hoop net 或蟹笼（加州蟹笼暂禁到 2027-01-02 上午 8:01，见法规）。赶海：负潮时翻礁石缝，用手或长柄夹抓。潜水：加州只能徒手。
   gear: hoop net 和绳子（加州公共码头每人最多 2 个）、诱饵袋、石蟹量规（加州 4 英寸）、厚手套、冰箱；船上放网需标有身份信息的浮标（加州是 GO ID）。
@@ -127,6 +128,105 @@ regulations:
         url: https://myodfw.com/news/recreational-crabbing-reopens-coastwide
       - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
         url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 华盛顿的石蟹是红石蟹（red rock crab，Cancer productus）。外海岸全年可抓；普吉特湾和珍宝蟹一起按夏季/冬季公布的日子开放（截至 2026-12-19 的开放区同珍宝蟹）。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。红石蟹不需要普吉特湾珍宝蟹附加许可和报告卡。
+    min_size: 5 英寸（约 12.7 cm）背甲宽。
+    bag_limit: 每日 6 只，公母都可以留（软壳蟹必须放回）。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 外海岸（含 Willapa Bay、Grays Harbor、哥伦比亚河口）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 蟹笼 12/1–9/15（Willapa Bay 11/15–9/15，哥伦比亚河全年），其他渔具全年。Willapa Bay、Grays Harbor 目前临时关闭所有捕捞。
+      - zones:
+          - ma4
+        area: 4 区东部
+        waters:
+          - ma4-east
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-01
+            to: 12-31
+        note: 与普吉特湾珍宝蟹同一开放日。
+      - zones:
+          - ma5
+          - ma6
+          - ma9
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-01
+            to: 12-31
+        note: 与珍宝蟹同一开放日（2026 年夏季 7/2–9/7 周四至周一，冬季 10/1–12/31）。
+      - zones:
+          - ma7
+        open:
+          - from: 07-16
+            to: 09-28
+          - from: 10-01
+            to: 12-31
+        note: 与珍宝蟹同一开放日。
+      - zones:
+          - ma8-1
+          - ma8-2
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-10
+            to: 12-31
+        note: 与珍宝蟹同一开放日。
+      - zones:
+          - ma10
+        open:
+          - from: 07-05
+            to: 09-07
+        note: 2026 年夏季只在周日、周一开放；冬季未开放。
+      - zones:
+          - ma11
+        open:
+          - from: 07-05
+            to: 08-17
+        note: 2026 年夏季只在周日、周一开放；冬季未开放。
+      - zones:
+          - ma12
+        area: Ayock Point 以北
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-01
+            to: 12-31
+      - zones:
+          - ma12
+        area: Ayock Point 以南
+        waters:
+          - hood-canal-south
+        open: []
+        note: 与珍宝蟹一起关闭，直到另行通知。
+      - zones:
+          - ma13
+        open: []
+        note: 与珍宝蟹一起关闭，直到另行通知。
+    methods: 渔具、蟹笼规格、下笼时间规定和珍宝蟹相同。
+    sources:
+      - title: WDFW Crab（各区季节与规定）
+        url: https://wdfw.wa.gov/fishing/shellfishing-regulations/crab
+      - title: eRegulations：Crab Rules
+        url: https://www.eregulations.com/washington/fishing/crab-rules
+      - title: WDFW 紧急规定：普吉特湾 2026 夏季蟹季（含 7 区北部 8/15 开放）
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/puget-sound-recreational-crabbing-update-marine-area-7-north-opens-aug-15-2026-08
+      - title: WDFW 紧急规定：普吉特湾部分海域 2026 冬季蟹季
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/some-areas-puget-sound-reopening-late-season-recreational-crab-fishing-2026-09
+      - title: WDFW 紧急规定：8-1、8-2 区冬季蟹季 10/10–12/31
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-8-1-deception-pass-hope-island-and-skagit-bay-and-marine-area-8-2-ports-susan-and-2026-10
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/100280808/medium.jpeg

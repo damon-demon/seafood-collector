@@ -29,7 +29,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/264986338
 habitat: 北太平洋两岸都有，美西主要在华盛顿州和更北的河流产卵，俄勒冈以南很少。幼鱼孵出后几乎马上游到河口和近岸，在那里长几个月再出海；成鱼在海里待约一年半，夏末成群回到近岸、海湾，产卵多在大河干流和离海很近的支流下游，有的甚至在潮间带产卵。
 distribution:
-  {}
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: |
     岸钓：鱼群沿海滩和岬角洄游时，从海滩、码头抛投粉色系的小型金属亮片、小铁板、小号 Buzz Bomb、粉色飞蝇或粉色章鱼裙配小浮漂，慢慢收线；粉鲑对粉色饵特别敏感。
@@ -49,7 +49,159 @@ safety:
     - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
     - 鱼群大时海滩和码头人挤人，注意别人的甩竿和钩子，戴眼镜防护；下海滩看好涨潮。
 regulations:
-  {}
+  wa:
+    status: restricted
+    status_note: 粉鲑（pink / humpy）在华盛顿主要是奇数年（如 2027 年）8–9 月大量洄游，偶数年很少。凡是"其他三文鱼可留"的季节都能留粉鲑。2026-27 手册取消了以往 5、6、7 区等的粉鲑额外 2 条（bonus）限额。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。钓三文鱼必须带三文鱼报告卡（Catch Record Card，年度执照免费附送；16 岁以下也要，领免费青少年执照即可），留下的鱼马上记卡。在哥伦比亚河（含 Buoy 10）钓三文鱼，15 岁以上另需 Columbia River Salmon and Steelhead Endorsement。
+    min_size: 无最小尺寸。
+    bag_limit: 计入该区三文鱼每日限额（多为 2 条，12 区 4 条）。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        open:
+          - from: 06-20
+            to: 09-30
+        note: 2026 年外海三文鱼季 6/20–9/30。2027 年季节约 4 月下旬公布。
+      - zones:
+          - ma2
+        waters:
+          - willapa-bay
+        open:
+          - from: 06-20
+            to: 01-31
+        note: 2026-10-24 起临时关闭所有捕捞。
+      - zones:
+          - ma5
+        open:
+          - from: 07-01
+            to: 10-15
+          - from: 04-09
+            to: 04-30
+        note: 7 月只在单数日。
+      - zones:
+          - ma6
+        open:
+          - from: 07-01
+            to: 10-15
+      - zones:
+          - ma7
+        open:
+          - from: 07-16
+            to: 07-18
+          - from: 08-01
+            to: 09-30
+      - zones:
+          - ma8-1
+          - ma8-2
+        open:
+          - from: 08-01
+            to: 10-11
+      - zones:
+          - ma9
+        open:
+          - from: 07-16
+            to: 07-18
+          - from: 08-01
+            to: 09-30
+      - zones:
+          - ma9
+        waters:
+          - edmonds-fishing-pier
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - ma10
+        open:
+          - from: 06-01
+            to: 11-15
+          - from: 03-31
+            to: 04-30
+      - zones:
+          - ma10
+        waters:
+          - ma10-piers
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - ma11
+        open:
+          - from: 06-01
+            to: 06-30
+          - from: 07-23
+            to: 11-15
+          - from: 03-31
+            to: 04-30
+      - zones:
+          - ma11
+        waters:
+          - ma11-piers
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - ma12
+        area: Ayock Point 以北
+        open:
+          - from: 08-01
+            to: 11-30
+      - zones:
+          - ma12
+        area: Ayock Point 以南
+        waters:
+          - hood-canal-south
+        open:
+          - from: 07-01
+            to: 11-30
+      - zones:
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+    methods: 全州钓三文鱼只能用单尖无倒刺钩（single-point barbless）；5–13 区钓任何鱼都要无倒刺钩。5–13 区必须放流的三文鱼（野生鱼、不开放的种类）不能拉上船，要在水里解钩放走。部分港湾有夜间禁钓（日落后 1 小时至日出前 1 小时）和防钩挂（anti-snagging）规定。
+    other:
+      - 普吉特湾每年 7 月起的夏季三文鱼季节在当年春季（North of Falcon 会议）定下，写进 7 月 1 日生效的新手册；外海岸 2027 年季节约 4 月下旬公布。紧急规定常临时关闭或调整。
+      - 季节表只列出大区的主要时段；湾内小区（如 Elliott Bay、Commencement Bay、Bellingham Bay、Sinclair Inlet、各河口禁钓区）另有规定，以手册为准。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 7
+        url: https://www.eregulations.com/washington/fishing/marine-area-7
+      - title: eRegulations：Marine Area 8
+        url: https://www.eregulations.com/washington/fishing/marine-area-8
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 10
+        url: https://www.eregulations.com/washington/fishing/marine-area-10
+      - title: eRegulations：Marine Area 11
+        url: https://www.eregulations.com/washington/fishing/marine-area-11
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
+      - title: WDFW 紧急捕捞规定（Emergency rules）
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules
+      - title: eRegulations：License Information
+        url: https://www.eregulations.com/washington/fishing/license-information
+      - title: WDFW 紧急规定：2-1 区 Willapa Bay 2026-10-24 起关闭所有休闲捕捞
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
+      - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/555762103/medium.jpg
   credit: (c) LJBRION, some rights reserved (CC BY-NC), uploaded by LJBRION

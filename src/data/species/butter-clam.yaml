@@ -22,6 +22,7 @@ habitat: 有遮蔽的海湾和河口里的泥沙或砂砾滩，潮间带低位�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 负潮时在海湾泥滩找小拇指粗的虹管孔（踩一下会喷水），用铲或耙在孔旁往下挖 20–45 cm。加州规定挖到的都要留下计入限额，不论大小、是否挖破（各州规定不同）。
   gear: 铲或短柄挖蛤叉、耙、水桶（每人一个）、长筒胶靴、手套。
@@ -91,6 +92,68 @@ regulations:
         url: https://myodfw.com/crabbing-clamming/species/clams
       - title: ODFW Where to bay clam in Oregon
         url: https://myodfw.com/articles/where-bay-clam-oregon
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 奶油蛤会把麻痹性贝毒（PSP）保留很长时间，DOH 经常对某个海滩"只关闭奶油蛤"（截至 2026-12-19，圣胡安群岛和 King 县大量海滩、Spencer Spit、Kopachuck、Penrose Point 等都有奶油蛤毒素关闭）。季节按海滩定，当天必查 DOH。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 1½ 英寸（约 3.8 cm），量壳最长处。
+    bag_limit: 与其他蛤（竹蛏、象拔蚌、马蛤除外）合计每日 40 个，且总重不超过 10 磅（约 4.5 kg，带壳）。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+        area: Willapa Bay、Grays Harbor 湾内的公共潮滩（外海沙滩以竹蛏为主）
+        open:
+          - from: 01-01
+            to: 12-31
+        note: DOH 地图上 Willapa Bay 各公共海滩标为"全年开放（竹蛏除外）"。2026-10-24 起 Willapa Bay（2-1 区）和 Grays Harbor（2-2 区）因三文鱼保育临时关闭所有捕捞，见临时规定。
+      - zones:
+          - ma3
+        area: Olympic 国家公园海岸（含 Kalaloch）
+        open:
+          - from: 11-01
+            to: 03-31
+        note: 国家公园规定：小颈蛤、奶油蛤、马尼拉蛤、鸟蛤每日 40 个或 10 磅，11/1–3/31 开放；马蛤每日 7 个，11/1–3/31。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma12
+          - ma13
+        area: 普吉特湾、胡安德富卡海峡、圣胡安群岛和胡德运河的公共海滩
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 普吉特湾、海峡和胡德运河没有统一季节：每个公共海滩各有开放期（有的全年开放，有的只开几周，有的全年关闭），2026 年各海滩季节见 WDFW 海滩页或年度季节一览表；2027 年各海滩季节尚未公布。去之前查该海滩的 WDFW 季节，并在当天查 DOH 贝类安全地图，两者都开放才能采。
+    methods: 只能徒手或用手动的叉、镐、耙、铲挖；每人用自己的容器（工具可以共用）；边挖边数、边量。挖完必须把坑和土堆填平，太小或不要的蛤推回填好的坑里（奶油蛤、马蛤、软壳蛤、象拔蚌自己钻不回去，虹管朝上放回）。
+    other:
+      - 只能在公共海滩采：普吉特湾、胡德运河、Grays Harbor、Willapa Bay 的潮滩大多是私人所有，公共海滩边界多用白色玻璃钢桩或标牌标出。
+      - DOH 毒素/污染关闭随时变化，奶油蛤和紫蛤积累的贝毒可以保持很久，常被单独关闭；DOH 贝类热线 1-800-562-5632。5–9 月水温高时有弧菌（Vibrio）风险，最好煮熟吃。
+      - 海洋保护区、保育区和部分城市公园海滩全年禁采（如 Salt Creek、Rosario Beach、Point Defiance Owen Beach、Saltwater State Park、西雅图各海滨公园等），见法规手册 Shellfish Safety Information 和 Marine Preserves 页。
+      - 不能把贝类或贝壳从一个海滩带到另一个海滩放。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Shellfish & Seaweed Regulations
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-regulations
+      - title: WDFW Clam, mussel, and oyster harvest（按海滩查季节）
+        url: https://wdfw.wa.gov/places-to-go/shellfish-beaches
+      - title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）
+        url: https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+      - title: eRegulations：Shellfish Safety Information（全年关闭与警告海滩）
+        url: https://www.eregulations.com/washington/fishing/shellfish-safety-information
+      - title: WDFW 挖蛤与牡蛎中文说明（2025）
+        url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/2734656/medium.JPG

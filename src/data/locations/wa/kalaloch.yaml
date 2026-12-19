@@ -1,0 +1,38 @@
+state: wa
+region: outer-coast
+zone: ma3
+name_zh: Kalaloch 海滩（Olympic 国家公园）
+name_en: Kalaloch Beach, Olympic National Park
+kind: beach
+activities:
+  - tidepool
+  - shore
+coords: { lat: 47.601, lng: -124.3726 }
+summary: Olympic 国家公园海岸的竹蛏海滩（South Beach 营地至 Beach Trail 3 以南）。按国家公园规定，能采的东西比州规定少得多；本季竹蛏不开放。
+species:
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: 2026-27 季因可捕竹蛏太少不开放。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 国家公园海岸从岸上钓海水鱼需要州执照；每日 12 条，全年。
+best_time: 竹蛏要等 WDFW 宣布开挖（本季不开放）；海鲫全年。
+access: 沿 101 号公路的 Kalaloch 一带，有多个步道口下到海滩。国家公园渔业规定从 5 月 1 日到次年 4 月 30 日为一年度，开放时间为日出前 1 小时到日落后 1 小时。
+mpa: { status: partial, note: 整段海岸属于 Olympic 国家公园，海洋鱼类和贝类按国家公园规定：牡蛎、章鱼、海胆、海参、扇贝、虾、象拔蚌和所有未分类潮间带生物禁采，海藻也禁采；蛤、贻贝、鹅颈藤壶只在 11/1–3/31 开放。, url: 'https://www.nps.gov/olym/planyourvisit/fishing.htm' }
+hazards:
+  - 涨潮会封住岬角，查好潮汐再绕礁石。
+  - 漂木（drift logs）在浪里滚动非常危险，不要在浪区的木头上走。
+  - 冬季风暴浪大。
+tips:
+  - 截至 2026-12-19 DOH 对 Kalaloch 一带全部贝类毒素关闭。
+  - 国家公园海岸贻贝、鹅颈藤壶、小颈蛤等只在 11/1–3/31 开放，而且要 DOH 同时开放。
+sources:
+  - { title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）, url: 'https://www.nps.gov/olym/planyourvisit/fishing.htm' }
+  - { title: WDFW Razor clams（开挖日期与海滩）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams' }
+  - { title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天, url: 'https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027' }
+  - { title: WDFW 海滩页：Kalaloch, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/590100' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+verified: '2026-12-19'
+tide_station: { id: TWC0965, name: Destruction Island, distance_km: 11.1 }

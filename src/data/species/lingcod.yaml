@@ -22,6 +22,7 @@ habitat: 岩礁、礁石边缘和海藻林，从潮下浅水到 100 多米深都
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 船钓（铅头钩/swimbait、铁板、活饵）在礁石上方贴底钓；岸钓在防波堤、礁石岸用铅头钩软饵或整条小鱼；潜水用鱼枪。
   gear: 中重型海竿、30–50 磅 PE 线配 40–60 磅碳线前导；4–12 oz 铅头钩 + 6–9 英寸软饵或铁板；抄网或下巴钳（牙很利）。
@@ -122,6 +123,65 @@ regulations:
         url: https://myodfw.com/sites/default/files/2026-11/27_Fish_regs.pdf
       - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
         url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 外海岸（1–4 区）3 月中至 10 月中开放；普吉特湾（5–11、13 区）只在 5/1–6/15 开放，而且有 26–36 英寸的"窗口尺寸"；12 区（胡德运河）全年关闭。截至 2026-12-19 全州关闭。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 外海岸（1–4 区）无尺寸限制（Olympic 国家公园海岸 22 英寸，约 56 cm）；普吉特湾钩钓必须在 26–36 英寸（约 66–91 cm）之间，鱼叉最大 36 英寸。
+    bag_limit: 外海岸每日 2 条（计入每日 9 条底栖鱼）；普吉特湾每日 1 条（计入每日 15 条底栖鱼）。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        open:
+          - from: 03-13
+            to: 10-16
+        note: 外海底栖鱼季：3 月第二个周六至 10 月第三个周六（2026 年为 3/14–10/17，下一季 2027-03-13 开始；2027 年结束日按规则为 10/16，以 2027-28 手册为准）。1、2 区部分月份在 Deepwater Lingcod 线以外不能留（大比目鱼开放日除外）；3 区和 4 区西部 6–7 月禁止在 20 英寻（120 英尺）线以外钓。4 区东部也是 3 月第二个周六至 10 月第三个周六，Bottomfish Closure 线以外不能留。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 05-01
+            to: 06-15
+        note: 钩钓 5/1–6/15（26–36 英寸，每日 1 条）；鱼叉 5/21–6/15（最大 36 英寸）。7–11、13 区和 6 区 Dungeness Spit 以东不得在 120 英尺以深钓底栖鱼；5 区和 6 区西段在 Bottomfish Closure 线以外禁钓。
+      - zones:
+          - ma12
+        open: []
+        note: 胡德运河全年禁止钓、留、持有灵鳕。
+    methods: 船上钓底栖鱼必须备好降压器（descending device）。5–13 区必须用无倒刺钩。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
+      - title: WDFW Pacific halibut
+        url: https://wdfw.wa.gov/fishing/regulations/halibut
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/4705/medium.jpg

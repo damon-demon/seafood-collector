@@ -1,0 +1,52 @@
+state: wa
+region: strait-islands
+zone: ma6
+name_zh: Salt Creek 休闲区（Tongue Point 潮池）
+name_en: Salt Creek Recreation Area / Tongue Point
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - dive
+coords: { lat: 48.1628, lng: -123.6831 }
+summary: Port Angeles 以西的县立公园，西端的 Tongue Point 是华盛顿最好的礁石潮池之一，也是潜水热点。县法令禁止从这里的潮滩带走任何海洋生物，只能看。
+species:
+  - id: purple-sea-urchin
+    activities:
+      - tidepool
+      - dive
+    no_take: true
+  - id: red-sea-urchin
+    activities:
+      - dive
+    no_take: true
+  - id: california-mussel
+    activities:
+      - tidepool
+    no_take: true
+  - id: gooseneck-barnacle
+    activities:
+      - tidepool
+    no_take: true
+  - id: octopus
+    activities:
+      - tidepool
+      - dive
+    no_take: true
+  - id: kelp-greenling
+    activities:
+      - dive
+    no_take: true
+best_time: −1 英尺以下的负潮（春夏清晨、冬季傍晚）；潜水挑浪小、平潮的日子。
+access: Clallam County 的县立公园。可以从公园西端到 Tongue Point，也可以从 Salt Creek 河口东侧的停车处下到沙滩；Salt Creek 以西是私人土地，留在河东侧。停车收费与否本站未能核实。
+mpa: { status: inside, note: Clallam County Code 23.03.140(5) 禁止从 Salt Creek Recreation Area 潮滩带走任何海洋生物（含蛤和贻贝）；WDFW 也把这里列为蛤、贻贝、牡蛎全年关闭。, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/230040' }
+hazards:
+  - 礁石上海藻很滑，穿防滑鞋。
+  - 注意涨潮回头路被切断，海峡口偶有大浪。
+tips:
+  - 翻看石头后放回原样，不要把潮池生物带离水面太久。
+sources:
+  - { title: WDFW 海滩页：Salt Creek Recreation Area, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/230040' }
+  - { title: eRegulations：Shellfish Safety Information（全年关闭与警告海滩）, url: 'https://www.eregulations.com/washington/fishing/shellfish-safety-information' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+verified: '2026-12-19'
+tide_station: { id: "9443826", name: Crescent Bay, distance_km: 3.1 }

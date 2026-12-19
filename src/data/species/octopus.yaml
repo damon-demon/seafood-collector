@@ -15,6 +15,7 @@ habitat: 潮间带低位的礁石缝、潮池深处，到潮下礁石区、码�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 赶海：负潮时在礁石缝、潮池里找洞口有贝壳堆的地方，徒手抓。码头/防波堤：用钓线挂虾、蟹或鱿鱼块沉底钓，章鱼抱住饵后慢慢拉。潜水：徒手从洞里引出来抓（加州不能用鱼枪）。
   gear: 手套、带盖的桶或网袋（章鱼会越狱）、钓竿配底钓钩组；潜水需手电（夜潜更容易看到出洞觅食的章鱼）。
@@ -63,6 +64,57 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
         url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 巨型太平洋章鱼（giant Pacific octopus）每日 1 只。12 区（胡德运河）全区、所有海洋保护区和保育区、以及多个章鱼保护区禁止；Olympic 国家公园海岸也禁采。其他章鱼种类（如红章鱼）属于未分类无脊椎动物，禁采。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 巨型太平洋章鱼每日 1 只。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma4
+        open:
+          - from: 01-01
+            to: 12-31
+      - zones:
+          - ma3
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Olympic 国家公园海岸禁止采章鱼；国家公园以外的 3 区水域按州规定。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 章鱼保护区（Octopus Protection Areas）禁采：Alki Junkyard、Seacrest Coves 1–3（不含 Seacrest 码头周围 150 英尺）、Days Island、Deception Pass、Les Davis、Redondo Beach、Three Tree Point。
+      - zones:
+          - ma12
+        open: []
+        note: 胡德运河全区禁止采章鱼（也禁海参、海胆）。
+    methods: 只能徒手或用不会刺穿章鱼的工具；禁止用化学品或刺激物（如漂白水）把章鱼逼出洞。在合法的蟹笼/虾笼或钩钓作业中意外抓到的章鱼可以留（算在每日 1 只里）。
+    other:
+      - 大多数热门潜点（Edmonds 水下公园、Keystone、Sund Rock 等）是保育区，章鱼只能看不能抓。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WAC 220-330-090 章鱼规定
+        url: https://app.leg.wa.gov/wac/default.aspx?cite=220-330-090
+      - title: WDFW 章鱼保护区（Octopus protection areas）
+        url: https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/213253019/medium.jpeg

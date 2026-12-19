@@ -1,0 +1,43 @@
+state: wa
+region: hood-canal
+zone: ma12
+name_zh: Quilcene Bay WDFW 潮滩
+name_en: Quilcene Bay Tidelands (WDFW)
+kind: mudflat
+activities:
+  - tidepool
+coords: { lat: 47.8139, lng: -122.8664 }
+summary: 胡德运河北端 Quilcene 湾的 WDFW 公共潮滩，全年开放、不限时段，马尼拉蛤非常多，也有小颈蛤、软壳蛤和少量牡蛎。冬季想挖蛤的首选之一。
+species:
+  - id: manila-clam
+    activities:
+      - tidepool
+    note: 全年开放，最小 1½ 英寸。西北、西南、东北几块离得远但蛤最多，西块蛤少。
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: 在有淡水流入的软泥区。
+  - id: oyster
+    activities:
+      - tidepool
+    note: 牡蛎零星分布在西缘，必须当场开壳、壳留原处。
+best_time: 全年；白天大负潮在春夏，冬季负潮多在晚上。
+access: 从 101 号公路在邮局前转 Rodgers Street，过 Quilcene River 上的临时单车道桥，左转 Muncie Ave，再右转 Linger Longer Road 约 1 英里到左侧 WDFW 停车场（有告示牌和旱厕）；对面空地是私人地，不要停。WDFW 土地停车用 Discover Pass 或执照附带的 Vehicle Access Pass。从南停车场的砾石步道下滩，北停车场下面的泥极黏、危险。4–10 月狗必须拴绳。没有垃圾桶。
+mpa: { status: none, note: 不在保护区。公共潮滩与私人养殖场相邻，界线用白色玻璃钢桩和水泥块标出，有蛤网的是私人养殖区，不要越界。 }
+hazards:
+  - 泥滩很黏，会陷脚，穿高筒胶靴，别走到软泥里。
+  - 涨潮很快，注意回岸路线。
+  - 牡蛎壳边锋利，戴厚手套。
+tips:
+  - 截至 2026-12-19 DOH 显示开放；去之前当天再查一次。
+  - 附近 Herb Beck Marina 有公共厕所、淋浴。
+sources:
+  - { title: WDFW 海滩页：Quilcene Bay Tidelands, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270500' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 紧急规定：9 区与 12 区海滩 2026-12-09 恢复常规季节, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-9-admiralty-inlet-and-marine-area-12-hood-canal-shellfish-beaches-update-2026-12' }
+  - { title: eRegulations：License Information, url: 'https://www.eregulations.com/washington/fishing/license-information' }
+verified: '2026-12-19'
+tide_station: { id: "9445272", name: "Quilcene, Quilcene Bay, Dabob Bay", distance_km: 1.7 }

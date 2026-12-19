@@ -26,6 +26,7 @@ habitat: 外海礁石区的岩缝、岩壁、大石底下和码头桩上，从�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 潜水（自由潜或水肺；加州 Yankee Point 以北也可以用水肺）在礁石缝、岩壁和石头底部找张开的橙色外套膜，用潜水刀或 abalone iron 插进壳底与岩石的粘合处撬下来。
   gear: 潜水刀或合规的 abalone iron（加州法规只允许手、潜水刀和 abalone iron）、厚手套、网袋、潜水灯（照岩缝）、潜水服和配重。
@@ -83,6 +84,22 @@ regulations:
         url: https://myodfw.com/crabbing-clamming/species/clams
       - title: ODA 休闲贝类毒素关闭（2026-12-16 更新，热线 1-800-448-2474）
         url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 法规本身全年开放，但法规手册写明：卫生部（DOH）目前把所有海域列为扇贝休闲采集关闭（扇贝会长期保留贝毒）。实际上现在不能采。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 6 个。
+    methods: 徒手或手动撬具；禁止用锤子或木槌。
+    other:
+      - 粉扇贝和刺扇贝（pink、spiny）每日合计 40 个、最小 2 英寸；weathervane 扇贝每日 12 个、最小 4 英寸。
+      - 采前打 DOH 贝毒热线 1-800-562-5632 确认。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/255234829/medium.jpg

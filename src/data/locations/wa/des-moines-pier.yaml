@@ -1,0 +1,53 @@
+state: wa
+region: south-sound
+zone: ma11
+waters:
+  - ma11-piers
+name_zh: Des Moines 码头
+name_en: Des Moines Marina Pier
+kind: pier
+activities:
+  - shore
+coords: { lat: 47.4025, lng: -122.3302 }
+summary: 西雅图南边 Des Moines 码头区的长码头，冬季是南湾钓鱿鱼的热门点，三文鱼有码头专属季节（全年可留）。
+species:
+  - id: market-squid
+    activities:
+      - shore
+    note: WDFW：Des Moines、Tacoma 一带 11 月底至 12 月最好，晚上涨潮时。
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年：帝王鲑最小 22 英寸，每日 2 条三文鱼中最多 1 条帝王鲑。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年。
+  - id: dungeness-crab
+    activities:
+      - shore
+    note: 11 区冬季没开，关闭到 2027 年夏季；2026 年夏季只在周日、周一（7/5–8/17）。
+  - id: rock-crab
+    activities:
+      - shore
+  - id: pile-perch
+    activities:
+      - shore
+  - id: striped-seaperch
+    activities:
+      - shore
+best_time: 鱿鱼 11 月底至 12 月的夜里；码头三文鱼秋冬。
+access: Des Moines Marina 旁，停车场晚上 10 点至早上 5 点关闭。
+mpa: { status: nearby, note: 码头 100 码内只能在码头上抓贝类。附近的 City of Des Moines Park 保育区和 South 239th Street Park 保育区禁止任何捕捞；Des Moines Beach Park 海滩全年禁采贝类。, url: 'https://wdfw.wa.gov/fishing/management/mpa/conservation-areas/city-of-des-moines-park' }
+hazards:
+  - 夜钓注意停车场关闭时间。
+tips:
+  - 鱿鱼灯下钓：码头灯光会吸引鱿鱼，带发光鱿鱼钩。
+sources:
+  - { title: WDFW 公共钓鱼码头：Des Moines Marina Pier, url: 'https://wdfw.wa.gov/places-to-go/fishing-piers/des-moines-marina-pier' }
+  - { title: eRegulations：Marine Area 11, url: 'https://www.eregulations.com/washington/fishing/marine-area-11' }
+  - { title: WDFW 钓鱿鱼入门（Squid）, url: 'https://wdfw.wa.gov/fishing/basics/squid' }
+  - { title: 'eRegulations：Marine Preserves, Conservation and Shellfish Protection', url: 'https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection' }
+  - { title: eRegulations：Shellfish Safety Information（全年关闭与警告海滩）, url: 'https://www.eregulations.com/washington/fishing/shellfish-safety-information' }
+verified: '2026-12-19'
+tide_station: { id: "9446248", name: "Des Moines, East Passage", distance_km: 0.3 }

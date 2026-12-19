@@ -27,6 +27,7 @@ habitat: 岩石海岸的高、中潮带石缝和石头底下，防波堤、码�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 退潮时翻开潮间带的石头，用手快速按住螃蟹背甲后部拿起；条纹岸蟹跑得快，常在石缝里，可以用手或小网罩住。翻过的石头一定要轻轻翻回原样（下面的生物靠它遮阴）。
   gear: 手套、小网兜、带盖的桶（放湿海藻）、防滑潮靴。
@@ -83,6 +84,18 @@ regulations:
         url: https://myodfw.com/articles/oregon-shellfish-regulations
       - title: ODFW Crabs（珍宝蟹、红石蟹、欧洲青蟹）
         url: https://myodfw.com/crabbing-clamming/species/crabs
+    verified: 2026-12-19
+  wa:
+    status: closed
+    status_note: 岸蟹属于"未分类海洋无脊椎动物"，华盛顿全年禁采；只有珍宝蟹、红石蟹和 Tanner 蟹可以留。
+    license: 禁采。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Crab Rules
+        url: https://www.eregulations.com/washington/fishing/crab-rules
+      - title: WDFW 挖蛤与牡蛎中文说明（2025）
+        url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/3134201/medium.jpg

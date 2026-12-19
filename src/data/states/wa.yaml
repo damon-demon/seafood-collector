@@ -1,0 +1,261 @@
+name_zh: 华盛顿
+name_en: Washington
+timezone: America/Los_Angeles
+agency:
+  name: 华盛顿州鱼类与野生动物局（WDFW）
+  url: https://wdfw.wa.gov/
+license_summary: |
+  16 岁及以上在海水钓鱼、采贝都要执照（手机电子版或打印纸质版随身带）；16 岁以下不需要执照，但抓三文鱼、普吉特湾珍宝蟹等需要报告卡（Catch Record Card，CRC），可免费领青少年执照拿到。执照年度为每年 4 月 1 日至次年 3 月 31 日。
+  · Shellfish/Seaweed License（贝类/海藻执照）：挖蛤、牡蛎、贻贝、竹蛏（razor clam）、螃蟹（含珍宝蟹）、虾、鱿鱼、章鱼、海胆、海参、鹅颈藤壶、海藻都靠它。只钓鱼不够，钓鱼执照（Saltwater）不含贝类。
+  · Combination License（综合执照）：淡水 + 海水钓鱼 + 贝类 + 海藻，一张全包。
+  · Razor Clam License：只能挖竹蛏（年度或 3 天短期）；已有贝类或综合执照就不用再买。
+  · Puget Sound Dungeness Crab Endorsement（普吉特湾珍宝蟹附加许可）+ 免费的夏季/冬季蟹报告卡：在 Marine Area 4 东部及 5–13 区抓珍宝蟹的所有人都必须有，抓到马上记卡，按期申报（逾期不报会被罚款）。
+  · 三文鱼、鲟鱼报告卡随年度执照免费附送；钓大比目鱼（halibut）要另加 Catch Record Card + Halibut。
+  · 免费钓鱼周末（2027 年 6 月 12–13 日）不包括任何贝类和需要报告卡的鱼。华盛顿没有加州那种"公共码头免执照"规定，码头钓鱼、钓鱿鱼一样要执照。
+  · 停车：州立公园和 DNR 土地要 Discover Pass；WDFW 的停车场和下水点可用 Discover Pass 或年度执照附带的 Vehicle Access Pass（贝类/海藻执照和竹蛏执照不附带）。
+zones:
+  - id: ma1
+    name_zh: 1 区 Ilwaco
+    name_en: Marine Area 1 (Ilwaco)
+    range: 哥伦比亚河口（含 Buoy 10 以下的河口段）至 Leadbetter Point
+  - id: ma2
+    name_zh: 2 区 Westport–Ocean Shores
+    name_en: Marine Area 2 (Westport–Ocean Shores)
+    range: Leadbetter Point 至 Queets River 的外海；Willapa Bay（2-1 区）和 Grays Harbor（2-2 区）另有规定
+  - id: ma3
+    name_zh: 3 区 La Push
+    name_en: Marine Area 3 (La Push)
+    range: Queets River（47°31.70′N）至 Cape Alava（48°10′N）
+  - id: ma4
+    name_zh: 4 区 Neah Bay
+    name_en: Marine Area 4 (Neah Bay)
+    range: Cape Alava 以北，绕过 Cape Flattery 进入海峡至 Sekiu River；以 Tatoosh Island–Bonilla Point 连线分东西，东侧（4 East）按普吉特湾规定
+  - id: ma5
+    name_zh: 5 区 Sekiu 与 Pillar Point
+    name_en: Marine Area 5 (Sekiu and Pillar Point)
+    range: Sekiu River 至 Low Point（Lyre River 口）
+  - id: ma6
+    name_zh: 6 区 胡安德富卡海峡东段
+    name_en: Marine Area 6 (East Juan de Fuca Strait)
+    range: Low Point 至 Partridge Point–Point Wilson 连线；北界为 Trial Island–Smith Island–Fidalgo 岛一线（含 Port Angeles、Sequim、Discovery Bay）
+  - id: ma7
+    name_zh: 7 区 圣胡安群岛
+    name_en: Marine Area 7 (San Juan Islands)
+    range: 6 区北界以北至加拿大边界（含圣胡安群岛、Bellingham、Anacortes 以西水域）
+  - id: ma8-1
+    name_zh: 8-1 区 Deception Pass、Hope Island 与 Skagit Bay
+    name_en: Marine Area 8-1 (Deception Pass, Hope Island, and Skagit Bay)
+    range: Deception Pass 以东、Whidbey 岛北段东侧的 Skagit Bay 一带
+  - id: ma8-2
+    name_zh: 8-2 区 Port Susan 与 Port Gardner
+    name_en: Marine Area 8-2 (Ports Susan and Gardner)
+    range: Camano 岛以南、Everett 外的 Port Gardner 与 Port Susan
+  - id: ma9
+    name_zh: 9 区 Admiralty Inlet
+    name_en: Marine Area 9 (Admiralty Inlet)
+    range: Partridge Point–Point Wilson 连线以南，至 Hood Canal Bridge 与 Apple Cove Point–Edwards Point 连线（含 Port Townsend、Edmonds、Whidbey 岛西南岸）
+  - id: ma10
+    name_zh: 10 区 Seattle–Bremerton
+    name_en: Marine Area 10 (Seattle–Bremerton)
+    range: Apple Cove Point–Edwards Point 连线以南，至 Vashon 岛北端的东西向连线（含 Elliott Bay、Bremerton）
+  - id: ma11
+    name_zh: 11 区 Tacoma–Vashon
+    name_en: Marine Area 11 (Tacoma–Vashon)
+    range: Vashon 岛北端连线以南，至最北一座 Tacoma Narrows 大桥（含 Des Moines、Commencement Bay）
+  - id: ma12
+    name_zh: 12 区 胡德运河
+    name_en: Marine Area 12 (Hood Canal)
+    range: Hood Canal Bridge 以南的整条胡德运河（含 Dabob Bay、Quilcene Bay）
+  - id: ma13
+    name_zh: 13 区 南普吉特湾
+    name_en: Marine Area 13 (South Puget Sound)
+    range: Tacoma Narrows 大桥以南的所有水域（含 Olympia、Carr Inlet、Case Inlet）
+regions:
+  - id: outer-coast
+    name_zh: 外海岸
+    description: 哥伦比亚河口到 Cape Flattery 的太平洋海岸（1–4 区）。秋冬挖竹蛏的主战场，Westport、Ilwaco、Neah Bay 出海钓三文鱼、石斑、灵鳕、大比目鱼和长鳍金枪鱼。浪大、离岸流强，冬季风暴多。
+    zones: [ma1, ma2, ma3, ma4]
+    tide_station: { id: "9441102", name: "Westport, Point Chehalis", lat: 46.9043, lng: -124.1051 }
+  - id: strait-islands
+    name_zh: 胡安德富卡海峡与圣胡安群岛
+    description: Sekiu 到 Port Townsend 的海峡南岸和圣胡安群岛（5–7 区）。礁石潮池、夏季钓三文鱼、5 月抓斑点虾，岛上有几处州立公园能挖蛤。
+    zones: [ma5, ma6, ma7]
+    tide_station: { id: "9444090", name: "Port Angeles", lat: 48.125, lng: -123.44 }
+  - id: north-sound
+    name_zh: 北普吉特湾
+    description: Deception Pass、Whidbey 岛、Everett 到 Edmonds（8-1、8-2、9 区）。Edmonds 码头钓鱿鱼、Keystone 和 Edmonds 水下公园潜水、Rosario Beach 看潮池，夏冬两季抓珍宝蟹。
+    zones: [ma8-1, ma8-2, ma9]
+    tide_station: { id: "9444900", name: "Port Townsend", lat: 48.1112, lng: -122.7597 }
+  - id: south-sound
+    name_zh: 中南普吉特湾
+    description: 西雅图、Bremerton、Tacoma 到 Olympia（10、11、13 区）。城市码头多，秋冬夜里钓鱿鱼、码头钓 blackmouth（未成熟帝王鲑）。近年这一带珍宝蟹资源差，10、11 区冬季没开、13 区全年关闭。
+    zones: [ma10, ma11, ma13]
+    tide_station: { id: "9447130", name: "Seattle (Madison St.), Elliott Bay", lat: 47.6026, lng: -122.3393 }
+  - id: hood-canal
+    name_zh: 胡德运河
+    description: Hood Canal Bridge 以南的狭长峡湾（12 区）。全州最出名的挖蛤、拾牡蛎海滩集中在这里，各海滩季节不同；运河南段近年珍宝蟹关闭，章鱼、海胆、海参全区禁采。
+    zones: [ma12]
+    tide_station: { id: "9445478", name: "Union", lat: 47.3583, lng: -123.098 }
+waters:
+  - id: columbia-river
+    name_zh: 哥伦比亚河口（Buoy 10 以下）
+    short_zh: 哥伦比亚河
+    zone: ma1
+    description: 华盛顿一侧的哥伦比亚河口段（Ilwaco 港位于河口内的 Baker Bay）。珍宝蟹限额和尺寸与外海不同（每日 12 只雄蟹、5¾ 英寸），全年可用蟹笼；三文鱼有 Buoy 10 专属季节。
+  - id: willapa-bay
+    name_zh: Willapa Bay（2-1 区）
+    short_zh: Willapa Bay
+    zone: ma2
+    description: Leadbetter Point 至 Cape Shoalwater 一线以东的 Willapa 湾。蟹笼季为 11/15–9/15（外海是 12/1–9/15）；2026-10-24 起因三文鱼保育所有休闲捕捞临时关闭，直到另行通知。
+  - id: grays-harbor
+    name_zh: Grays Harbor（2-2 区）
+    short_zh: Grays Harbor
+    zone: ma2
+    description: 南北防波堤外端连线以东的 Grays Harbor 湾（Westport、Ocean Shores 船港另有规定）。2026-10-24 起除两个船港外所有捕捞临时关闭，直到另行通知。
+  - id: ma4-east
+    name_zh: 4 区东部（Tatoosh–Bonilla 线以东）
+    short_zh: 4 区东部
+    zone: ma4
+    description: Tatoosh Island–Bonilla Point 连线以东的海峡水域，含 Neah Bay 港。螃蟹、虾、底栖鱼按普吉特湾规定（珍宝蟹要 Puget Sound 附加许可和报告卡，石斑只能留 blue/deacon、yellowtail、widow、black）。
+  - id: edmonds-fishing-pier
+    name_zh: Edmonds 公共钓鱼码头
+    short_zh: Edmonds 码头
+    zone: ma9
+    description: Edmonds Public Fishing Pier。三文鱼有码头专属季节（全年可留，每日 2 条、帝王鲑最多 1 条），和 9 区其他水域不同；码头周围水域只能在码头上钓鱼、抓贝类。
+  - id: ma10-piers
+    name_zh: 10 区指定钓鱼码头
+    short_zh: 10 区码头
+    zone: ma10
+    description: Bremerton Boardwalk、Illahee State Park Pier、Seacrest Pier、Waterman Pier。三文鱼有码头专属季节（全年可留，每日 2 条、帝王鲑最多 1 条）。
+  - id: ma11-piers
+    name_zh: 11 区指定钓鱼码头
+    short_zh: 11 区码头
+    zone: ma11
+    description: Des Moines Pier、Les Davis Pier、Point Defiance Boathouse Dock、Redondo Pier。三文鱼有码头专属季节（全年可留，每日 2 条、帝王鲑最多 1 条）。
+  - id: hood-canal-south
+    name_zh: 胡德运河南段（Ayock Point 以南）
+    short_zh: 运河南段
+    zone: ma12
+    description: 从 Ayock Point 向正东画线以南的胡德运河（含 Hoodsport、Potlatch、Twanoh、Union、Belfair）。珍宝蟹自 2026 年起为资源恢复关闭，直到另行通知。
+alerts:
+  - title: WDFW 紧急捕捞规定（Emergency fishing and shellfishing rules）
+    url: https://wdfw.wa.gov/fishing/regulations/emergency-rules
+    note: 季节开关、蟹季、虾季、竹蛏开挖日期都以紧急规定发布，常常提前几天才公布。出发前必看。
+  - title: 华盛顿州卫生部（DOH）贝类安全地图
+    url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+    note: 麻痹性贝毒（PSP）、软骨藻酸、腹泻性贝毒和污染关闭每天都可能变化，挖蛤、拾牡蛎、采贻贝当天先查；也可打 DOH 贝类热线 1-800-562-5632。WDFW 季节开放且 DOH 显示安全，两者都满足才能采。
+  - title: WDFW 竹蛏开挖公告（Razor clams）
+    url: https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams
+    note: 外海竹蛏只在 WDFW 公布的日期和海滩开挖，每次要等两轮毒素检测合格后才确认。
+activities:
+  tidepool:
+    intro: 华盛顿的"赶海"主要是两类：外海岸秋冬挖竹蛏（razor clam），和普吉特湾、胡德运河的沙砾滩上挖蛤（马尼拉蛤、小颈蛤、奶油蛤、马蛤、象拔蚌等）、拾牡蛎。最好的低潮在春夏白天（4–8 月，−2 ft 以下很常见）；秋冬的负潮多在晚上。华盛顿的大部分潮滩是私人土地，只能在公开的公共海滩采，而且每个海滩有自己的开放季节，还要同时看卫生部（DOH）的毒素/污染状态。礁石潮池（Salt Creek、Rosario Beach 等）很多是保护区，以观赏为主。
+    rules:
+      - 16 岁以上要 Shellfish/Seaweed License 或 Combination License（只挖竹蛏也可以买 Razor Clam License）。
+      - 两道关都要过：① WDFW 海滩季节——每个公共海滩季节不同（有的全年开放，有的只开几周，有的全年关闭），在 WDFW "Clam, mussel, and oyster harvest" 页面按海滩查；② DOH 贝类安全地图——毒素或污染关闭随时变化，当天查。
+      - 只能在公共海滩采。普吉特湾、胡德运河、Grays Harbor、Willapa Bay 的潮滩大多是私人所有，公共海滩边界一般用白色玻璃钢桩或标牌标出，不要越界。
+      - 蛤（竹蛏、象拔蚌、马蛤以外）：每日 40 个、总重不超过 10 磅（带壳），各种合计；小颈蛤、马尼拉蛤、奶油蛤最小 1½ 英寸（约 3.8 cm），鸟蛤 2½ 英寸（约 6.4 cm，2026-04-01 起新规），软壳蛤、紫蛤等无尺寸限制。马蛤每日 7 个（必须留前 7 个），象拔蚌每日 1 个（必须留第一个挖到的）。
+      - 挖蛤只能徒手或用手动叉、镐、耙、铲；每人用自己的容器；边挖边数、边量；挖完必须把坑填回去，太小或不要的蛤推回填好的坑里。
+      - 牡蛎：每日 18 个，最小 2½ 英寸（约 6.4 cm，量最长处）；必须在海滩上开壳（shuck），壳留在原来的同一潮位；在海滩上吃掉的也算数；只能徒手或用手持撬具，不能用锤子。
+      - 贻贝每日 10 磅（带壳）；普吉特湾的贻贝季节和该海滩蛤季相同；外海岸（国家公园以外）11/1–3/31。鹅颈藤壶每日 10 磅整只或 5 磅柄。
+      - 螺类（包括玉螺、帽贝、蝾螺等）全部禁采；海星、岸蟹、海葵、海兔等"未分类海洋无脊椎动物"也禁采。鲍鱼（pinto abalone）是濒危物种，严禁采集。
+      - 竹蛏：每人每日前 15 个，不管大小、有没有破都必须留下，不能挑；每人自己的容器；只能用手、铲子或外径不小于 4 英寸（椭圆 4×3 英寸）的 clam tube；只在 WDFW 宣布的日期和海滩开挖。
+      - 不能把贝类或贝壳从一个海滩带到另一个海滩放（防止传播入侵物种，需许可）。州立公园海滩禁止采海藻（Fort Flagler、Fort Ebey、Fort Worden 4/16–5/15 除外），也不能捡贝壳。
+      - 保护区：海洋保护区（marine preserve）、保育区（conservation area）、章鱼保护区等有各自的禁采规定，见 WDFW 海洋保护区页面。
+    gear:
+      - 竹蛏：clam gun（PVC 或不锈钢管，外径 ≥ 4 英寸）或窄铲（clam shovel）、每人一个网袋或桶、防水裤或胶靴、头灯（秋冬多为夜潮）
+      - 普吉特湾挖蛤：短柄铲或四齿园艺叉、耙子、量规（clam gauge）、每人一个网袋或桶、厚手套、胶靴
+      - 牡蛎：牡蛎刀、厚手套（壳边很锋利）、装牡蛎肉的带盖容器和冰箱
+      - 潮汐表（看负潮）、执照（手机或纸质）
+    sources:
+      - title: 2026–27 Washington Sport Fishing Rules（WDFW 法规手册，eRegulations 版）
+        url: https://www.eregulations.com/washington/fishing/
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Razor Clam Rules
+        url: https://www.eregulations.com/washington/fishing/razor-clam-rules
+      - title: WDFW Clam, mussel, and oyster harvest（按海滩查季节）
+        url: https://wdfw.wa.gov/places-to-go/shellfish-beaches
+      - title: WDFW 挖蛤与牡蛎中文说明（2025）
+        url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
+      - title: WA DOH Recreational Shellfish Harvesting
+        url: https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish
+  shore:
+    intro: 华盛顿岸钓的特色是码头：普吉特湾沿岸有几十个公共钓鱼码头，秋冬夜里钓鱿鱼（Edmonds 9 月起，西雅图、Des Moines、Tacoma 11–12 月最旺），冬季部分码头有专门的 blackmouth（未成熟帝王鲑）季节；夏季可以从码头或岸边放蟹笼、蟹圈。外海岸的防波堤（Westport、哥伦比亚河北堤）能钓石斑、灵鳕、海鲫，沙滩上可以钓红尾海鲫。普吉特湾（6–13 区）的石斑全面禁捕，灵鳕只在 5/1–6/15 开放。
+    rules:
+      - 16 岁以上要钓鱼执照（Saltwater 或 Combination）；钓鱿鱼、放蟹笼要 Shellfish/Seaweed 或 Combination 执照。码头不免执照。
+      - 5–13 区所有鱼种都必须用无倒刺钩（barbless，钓饵鱼用的 forage fish jig 除外）；钓三文鱼在全州都只能用单尖无倒刺钩。
+      - 6–13 区：所有石斑（rockfish）禁止钓、留、持有；6 区 Dungeness Spit 以东及 7–11、13 区不得在 120 英尺以深钓底栖鱼；灵鳕只在 5/1–6/15 开放，每日 1 条、26–36 英寸；cabezon 5/1–11/30，每日 1 条、最小 18 英寸。12 区（胡德运河）灵鳕、石斑、cabezon、鳕类、海鲫等都关闭。
+      - 鱿鱼：全年开放，每日 10 磅或 5 夸脱；每人只能用一根线，最多挂 4 个鱿鱼钩，可用抄网；每人自己的容器。
+      - 码头三文鱼：部分码头有专属季节（如 Edmonds 码头 10/1–7/31；Seacrest、Des Moines、Point Defiance 等码头 10/1–4/30），每日 2 条，其中帝王鲑最多 1 条、最小 22 英寸，野生鱼（脂鳍完整）按规定放流。
+      - 从码头或岸上放蟹笼/蟹圈：普吉特湾每人最多 2 个单位渔具；只能在开放日下笼，渔具在开放日可以 24 小时都在水里（船上放的不同）；珍宝蟹必须马上记报告卡。
+      - 很多码头周围 100 码内禁止从码头以外的地方抓贝类（防止潜水员在码头下采），码头附近也常有保护区，留意现场告示。
+    gear:
+      - 鱿鱼：4–6 英尺的鱿鱼竿（或轻型海竿）、发光或带色的鱿鱼钩（squid jig）2–4 个、头灯、夜间保暖衣物、桶
+      - 码头蟹：蟹圈（ring net）或折叠蟹笼、饵罐（鸡肉、鱼头）、蟹量规、卷尺，绳子长度要够到底
+      - 码头三文鱼：7–9 英尺竿、Buzz Bomb 或亮片（单钩无倒刺）、鱼钩去倒刺用的钳子
+    sources:
+      - title: 2026–27 Washington Sport Fishing Rules（eRegulations 版）
+        url: https://www.eregulations.com/washington/fishing/
+      - title: eRegulations：Statewide Gear Rules
+        url: https://www.eregulations.com/washington/fishing/statewide-gear-rules
+      - title: WDFW 钓鱿鱼入门（Squid）
+        url: https://wdfw.wa.gov/fishing/basics/squid
+      - title: WDFW 公共钓鱼码头（Public fishing piers）
+        url: https://wdfw.wa.gov/places-to-go/fishing-piers
+      - title: WDFW 螃蟹法规与各区季节（Crab）
+        url: https://wdfw.wa.gov/fishing/shellfishing-regulations/crab
+  boat:
+    intro: 外海岸的 Westport、Ilwaco、La Push、Neah Bay 是出海港口：夏季三文鱼（帝王鲑、银鲑），3 月中到 10 月中的石斑和灵鳕，春季几天的大比目鱼，7–9 月的长鳍金枪鱼。普吉特湾里自己开小船的人多：夏冬两季抓珍宝蟹、5–6 月几天抓斑点虾、季节开放时拖钓三文鱼。冬季（10 月底到次年 3 月中）外海底栖鱼关闭，多数外海船家休息。
+    rules:
+      - 16 岁以上要钓鱼执照；抓螃蟹、虾要 Shellfish/Seaweed 或 Combination 执照；普吉特湾（4 区东部和 5–13 区）抓珍宝蟹还要 Puget Sound Dungeness Crab Endorsement 和报告卡；钓大比目鱼要 Catch Record Card + Halibut。持证船家可以为乘客出一日执照。
+      - 船上钓底栖鱼或大比目鱼必须备好降压器（descending device），放流的石斑要用它送回海底。黄眼石斑（yelloweye）全州禁止留。
+      - 外海（1–3 区和 4 区西部）底栖鱼季节：3 月第二个周六至 10 月第三个周六；普吉特湾 6–13 区石斑全面禁捕，6 区 Dungeness Spit 以东及 7–11、13 区不得在 120 英尺以深钓底栖鱼。
+      - 大比目鱼：每日 1 条、每年 6 条，只能用钩钓或鱼叉，每人 1 根线最多 2 个钩；开放日每年春季公布（2027 年待公布）。11、12、13 区关闭。
+      - 蟹笼：容积 ≤ 13 立方英尺、网目 ≥ 1½ 英寸、上半部两个直径 ≥ 4¼ 英寸的逃生环、腐烂线（rot cord）；浮标一半红一半白、写上姓名地址。1–13 区日落后 1 小时到日出前 1 小时不能从船上下笼或收笼；关闭日前笼子必须收回。
+      - 虾笼：普吉特湾每人 2 个、每船 4 个；网目、开放日和水深限制见当年虾季公告；浮标黄色。
+      - 普吉特湾三文鱼季节按区和日期细分，非常复杂，以当年法规手册和紧急规定为准；5–13 区不能把应放流的三文鱼拉上船。
+    gear:
+      - 外海：晕船药、防水外套、保暖衣物；多数船家提供竿、饵和清鱼服务
+      - 自驾船抓蟹：2 个蟹笼、饵罐、蟹量规、钩竿、手套、冷藏箱；GPS 标记笼位
+      - 降压器（descending device）
+    sources:
+      - title: 2026–27 Washington Sport Fishing Rules（eRegulations 版）
+        url: https://www.eregulations.com/washington/fishing/
+      - title: eRegulations：Crab Rules
+        url: https://www.eregulations.com/washington/fishing/crab-rules
+      - title: eRegulations：Shrimp Rules
+        url: https://www.eregulations.com/washington/fishing/shrimp-rules
+      - title: WDFW Pacific halibut
+        url: https://wdfw.wa.gov/fishing/regulations/halibut
+      - title: eRegulations：License Information
+        url: https://www.eregulations.com/washington/fishing/license-information
+  dive:
+    intro: 普吉特湾水温常年约 7–12 °C，能见度冬季比夏季好（夏季浮游生物多）。巨型太平洋章鱼、狼鳗、灵鳕、海葵墙是招牌景观，最热门的几个潜点（Edmonds 水下公园、Keystone 防波堤、Sund Rock）都是保育区，禁止任何捕捞，以观赏和拍照为主。允许采集的地方可以徒手抓珍宝蟹（季节开放时）、海胆、海参、扇贝、章鱼（限额每日 1 只，很多区域禁止）。
+    rules:
+      - 潜水采集同样需要 Shellfish/Seaweed 或 Combination 执照；用鱼叉捕鱼需要钓鱼执照，按各区鱼种季节（普吉特湾灵鳕鱼叉季约 5/21–6/15）。
+      - 章鱼：巨型太平洋章鱼每日 1 只，只能徒手或用不穿刺的工具，禁止化学品和刺激物；12 区（胡德运河）全区、所有海洋保护区和保育区、以及 Alki Junkyard、Seacrest Coves 1–3、Deception Pass、Les Davis、Redondo Beach、Three Tree Point、Days Island 等章鱼保护区禁止采。
+      - 海胆：绿海胆、紫海胆每日 18 个、最小 2¼ 英寸；红海胆每日 18 个、3¼–5 英寸；12 区关闭。海参（California / 大红海参）7/1 至 2 月最后一天开放、每日 18 个，8-1、8-2、10、12 区和 9 区南部关闭。
+      - 珍宝蟹潜水只能徒手抓，按所在区的季节、限额（普吉特湾每日 5 只雄蟹、6¼ 英寸）并记报告卡。
+      - 保育区（Brackett's Landing/Edmonds 水下公园、Keystone、Sund Rock、Octopus Hole、Waketickeh Creek 等）禁止捕捞、采集和持有任何鱼类和贝类。
+      - 潜水要挂潜水旗（diver-down flag）；注意潮流——Deception Pass、Keystone 一带潮流极强，要在平潮（slack tide）下水。
+    gear:
+      - 7 mm 湿衣或干衣、头套、手套
+      - 潜水旗/浮标、水下灯（水下常常很暗）
+      - 潮流表（current tables），平潮时间比潮汐时间更重要
+    sources:
+      - title: WDFW 海洋保护区（Marine Protected Areas）
+        url: https://wdfw.wa.gov/fishing/management/mpa
+      - title: WDFW 章鱼保护区（Octopus protection areas）
+        url: https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve
+      - title: WAC 220-330-090 章鱼规定
+        url: https://app.leg.wa.gov/wac/default.aspx?cite=220-330-090
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Marine Preserves, Conservation and Shellfish Protection
+        url: https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection
+mpa:
+  file: mpa-wa.geojson
+  source: WDFW
+  url: https://wdfw.wa.gov/fishing/management/mpa
+verified: 2026-12-19

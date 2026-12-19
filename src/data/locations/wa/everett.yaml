@@ -1,0 +1,83 @@
+state: wa
+region: north-sound
+zone: ma8-2
+name_zh: Everett 港（Port Gardner）
+name_en: Everett Marina, Port Gardner
+kind: harbor
+activities:
+  - boat
+coords: { lat: 47.98, lng: -122.223 }
+summary: Everett 是北普吉特湾的出船中心：夏秋拖钓三文鱼（奇数年粉鲑最多），5–6 月灵鳕，全年比目鱼，夏冬蟹季抓珍宝蟹。普吉特湾里水面平静，适合家庭。
+species:
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 8-2 区 8/1–10/11 开放，每日 2 条，放流帝王鲑和 chum。
+  - id: pink-salmon
+    activities:
+      - boat
+    note: 奇数年（2027）8–9 月是粉鲑大年。
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 8-1、8-2 区一直要放流帝王鲑；要留帝王鲑得去 9、10 区等有帝王鲑开放日的海区。
+  - id: lingcod
+    activities:
+      - boat
+    note: 普吉特湾只在 5/1–6/15 开放，26–36 英寸、每日 1 条。
+  - id: starry-flounder
+    activities:
+      - boat
+    note: 比目鱼全年开放，计入每日 15 条底栖鱼，不能在 120 英尺以深钓。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 8-2 区冬季 10/10–12/31 每天开放；要附加许可和报告卡。
+best_time: 三文鱼 8–10 月；灵鳕 5/1–6/15；蟹按夏冬蟹季；比目鱼全年。
+access: Everett Marina Village（W Marine View Dr 与 18th St 路口西侧），访客停车前 2 小时免费，之后要付费。
+mpa: { status: none, note: 港口附近没有海洋保护区。 }
+hazards:
+  - 普吉特湾水温常年很低，落水危险，穿救生衣。
+tips:
+  - 普吉特湾石斑全面禁捕，钓到要用降压器放回。
+  - 要留帝王鲑的话注意各区开放日期非常分散，以当年手册和紧急规定为准。
+operators:
+  - name: All Star Fishing Charters
+    url: https://allstarfishing.com/
+    booking_url: https://book.peek.com/s/80332002-ebbe-4783-bf4b-5b5f6fc3e964/OEkR
+    phone: (425) 252-4188
+    landing: Everett Marina Village，Anthony's HomePort 餐厅（1726 W Marine View Dr）后面的 guest dock
+    trips:
+      - type: specialty
+        name: Salmon Fishing
+        targets:
+          - coho-salmon
+          - pink-salmon
+          - chinook-salmon
+        season: 三文鱼开放时
+      - type: specialty
+        name: Lingcod Fishing
+        targets:
+          - lingcod
+        season: 灵鳕开放时（普吉特湾 5/1–6/15）
+      - type: specialty
+        name: Bottom Fishing / Flounder
+        targets:
+          - starry-flounder
+        season: 全年
+      - type: specialty
+        name: Dungeness Crabbing
+        targets:
+          - dungeness-crab
+        season: 夏季、冬季蟹季开放时
+        note: 可以和钓鱼组合；船上提供蟹笼。
+    note: 也从 Edmonds（Port of Edmonds，336 Admiral Way）和西雅图 Shilshole Marina（T-U Dock 入口）出发；竿、线、饵、蟹笼都由船家提供。
+sources:
+  - { title: eRegulations：Marine Area 8, url: 'https://www.eregulations.com/washington/fishing/marine-area-8' }
+  - { title: WDFW 紧急规定：8-1、8-2 区冬季蟹季 10/10–12/31, url: 'https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-8-1-deception-pass-hope-island-and-skagit-bay-and-marine-area-8-2-ports-susan-and-2026-10' }
+  - { title: WDFW Crab（各区季节与规定）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab' }
+  - { title: All Star Fishing Charters 官网, url: 'https://allstarfishing.com/' }
+  - { title: All Star Fishing Charters：Everett 上船位置, url: 'https://allstarfishing.com/direction-everett/' }
+  - { title: All Star Fishing Charters：Fishing Schedule, url: 'https://allstarfishing.com/all-star-fishing-schedule/' }
+verified: '2026-12-19'
+tide_station: { id: "9447659", name: Everett, distance_km: 0 }

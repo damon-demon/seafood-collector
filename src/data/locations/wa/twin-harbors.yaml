@@ -1,0 +1,39 @@
+state: wa
+region: outer-coast
+zone: ma2
+name_zh: Twin Harbors 竹蛏海滩
+name_en: Twin Harbors (razor clam beach)
+kind: beach
+activities:
+  - tidepool
+  - shore
+coords: { lat: 46.8269, lng: -124.1055 }
+summary: Willapa Bay 北岸 Toke Point 以西到 Grays Harbor 南防波堤（含 North Cove、Grayland、Westport）。2026-27 季竹蛏数量接近平均，是目前开挖日最多的海滩。
+species:
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: 已确认 2026-12-21 至 27 每天开挖（中午至午夜，低潮 4:13–8:55 p.m.）；2027 年 1/5–10、1/19–25、2/3–8、2/17–22 为计划日期，每次要等毒素检测合格后才确认。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 从沙滩钓全年开放。
+best_time: WDFW 公布的开挖日，低潮前 1–2 小时；负潮越低越好挖。
+access: 从 Grayland、Westport 一带的海滩入口上沙滩；Twin Harbors 州立公园等州立公园停车需要 Discover Pass。不要把车停在海滩入口通道上。
+mpa: { status: none, note: 没有海洋保护区。County Line Rd. 入口中间起向南 ¼ 英里是竹蛏保护段，全年禁挖。Shoalwater Bay 保留地的海滩不属于开放范围。 }
+hazards:
+  - 冬季风暴多，浪高预报超过 11 英尺时要特别小心；夜挖时浪会突然冲上来，不要背对大海。
+  - 离岸流强、水温低，不要下水游泳。
+  - 沙滩开车：只从指定入口上下，限速 25 英里/小时，走高潮线附近的硬沙，秋天软沙多容易陷车，注意涨潮时间。
+tips:
+  - 最好在公布的低潮时间前 1–2 小时开始挖；找沙面上的小凹坑（clam show），或用铲柄拍打湿沙让竹蛏露出位置。
+  - 前 15 个不管大小、碎没碎都要留，所以下铲（或下管）要准，别把蛏子铲碎。
+  - 秋冬是夜潮，带头灯或提灯、防水衣裤和保暖层；每人一个网袋或桶。
+sources:
+  - { title: WDFW Razor clams（开挖日期与海滩）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams' }
+  - { title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天, url: 'https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027' }
+  - { title: eRegulations：Razor Clam Rules, url: 'https://www.eregulations.com/washington/fishing/razor-clam-rules' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 海滩页：Twin Harbors, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/600100' }
+verified: '2026-12-19'
+tide_station: { id: "9441102", name: "Westport, Point Chehalis", distance_km: 8.6 }

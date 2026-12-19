@@ -41,6 +41,7 @@ habitat: 礁石海岸、防波堤、码头桩和海藻林边缘，从潮间带�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ strait-islands, north-sound, south-sound ]
 how_to:
   methods: 码头上贴着桩子垂直放钓（不要抛远），挂贻贝肉、ghost shrimp（沙虾）、pile worm（沙蚕）、小螃蟹或虾肉；礁石区、防波堤可在石缝边放钓。潜水者可在桩子和礁石边用鱼枪。
   gear: 7 英尺左右轻中型竿、8–15 磅线（桩子上贝壳锋利，前导线可稍粗），#4–#1 短柄钩，¼–1 盎司铅坠或 drop-shot 钓组。
@@ -101,6 +102,40 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW Marine Zone（各类海鱼限额摘要）
         url: https://myodfw.com/fishing/marine-zone
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 普吉特湾码头桩柱下常见。12 区（胡德运河）海鲫全年关闭。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 10 条海鲫（shiner perch 另计 15 条）。
+    seasons:
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，每日 10 条海鲫；shiner perch 另计每日 15 条。7–11、13 区和 6 区 Dungeness Spit 以东不得在 120 英尺以深钓底栖鱼；5 区和 6 区西段在 Bottomfish Closure 线以外禁钓。
+    methods: 5–13 区必须用无倒刺钩。
+    sources:
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 10
+        url: https://www.eregulations.com/washington/fishing/marine-area-10
+      - title: eRegulations：Marine Area 11
+        url: https://www.eregulations.com/washington/fishing/marine-area-11
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/318369196/medium.jpg

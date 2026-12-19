@@ -1,0 +1,61 @@
+state: wa
+region: south-sound
+zone: ma10
+waters:
+  - ma10-piers
+name_zh: Seacrest 公园码头（西雅图 Alki）
+name_en: Seacrest Park Pier, West Seattle
+kind: pier
+activities:
+  - shore
+  - dive
+coords: { lat: 47.5892, lng: -122.3806 }
+summary: 西雅图 West Seattle 的城市码头，对着市中心天际线：秋冬夜里钓鱿鱼，三文鱼有码头专属季节（全年可留）。旁边的 Seacrest Coves 是西雅图最热门的岸潜点，也是章鱼保护区。
+species:
+  - id: market-squid
+    activities:
+      - shore
+    note: Edmonds 之后就轮到 Elliott Bay，大致秋末至冬季的夜里最好。
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年：帝王鲑最小 22 英寸，每日 2 条三文鱼中最多 1 条帝王鲑（冬季多为 blackmouth）。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年；秋季最好。
+  - id: dungeness-crab
+    activities:
+      - shore
+    note: 10 区冬季没开，关闭到 2027 年夏季；2026 年夏季只在周日、周一开放。
+  - id: rock-crab
+    activities:
+      - shore
+    note: 与珍宝蟹同一开放日。
+  - id: pile-perch
+    activities:
+      - shore
+  - id: striped-seaperch
+    activities:
+      - shore
+  - id: octopus
+    activities:
+      - dive
+    note: Seacrest Coves 1–3 是章鱼保护区（不含码头周围 150 英尺），禁采章鱼。
+    no_take: true
+best_time: 鱿鱼秋末到冬季的夜里；码头三文鱼秋冬。
+access: 在 Armeni 下水坡道南边，夏天停车难找。全年有小吃和钓具出售，码头旁有租船处和餐厅。
+mpa: { status: nearby, note: Alki Beach Seacrest Coves 1、2、3 章鱼保护区（WAC 220-330-180）从码头一带向西北延伸，禁止采章鱼，但不包括码头周围 150 英尺（水面有浮标标出）。, url: 'https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve/alki-beach-seacrest-coves' }
+hazards:
+  - 冬夜湿冷，码头湿滑；潜水注意船只和下水坡道附近的船。
+tips:
+  - 码头上钓鱼、钓鱿鱼都要执照（华盛顿没有码头免执照）。
+  - 5–13 区必须用无倒刺钩。
+sources:
+  - { title: WDFW 公共钓鱼码头：Seacrest Park Pier, url: 'https://wdfw.wa.gov/places-to-go/fishing-piers/seacrest-park-pier' }
+  - { title: eRegulations：Marine Area 10, url: 'https://www.eregulations.com/washington/fishing/marine-area-10' }
+  - { title: WDFW 钓鱿鱼入门（Squid）, url: 'https://wdfw.wa.gov/fishing/basics/squid' }
+  - { title: WDFW：Alki Beach Seacrest Coves 章鱼保护区, url: 'https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve/alki-beach-seacrest-coves' }
+  - { title: WDFW Crab（各区季节与规定）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab' }
+verified: '2026-12-19'
+tide_station: { id: "9447110", name: "Lockheed Shipyard, Harbor Island", distance_km: 1.5 }

@@ -30,6 +30,7 @@ habitat: 海湾、潟湖、河口里的沙泥滩，从潮间带中低位到浅�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 退潮时到泥滩找密集的小洞，把吸泥枪（slurp gun / yabby pump / shrimp gun）口对准洞口，一边往下压一边往上抽，拉起来把泥喷在旁边，挑出里面的鬼虾；连抽 2–3 下效果更好。也可以用铲子挖，但鬼虾跑得快、洞深，效率低。
   gear: 鬼虾吸泥枪（加州法规允许的 slurp gun）、带孔的桶或饵盒、湿海藻或湿报纸（保活）、高筒潮靴、手套。
@@ -83,6 +84,19 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
         url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 华盛顿法规里叫 sand shrimp（沙虾），常用作钓饵。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 10 打（120 只）。
+    methods: 只能徒手或用手动吸虾枪（suction device / shrimp gun）。挖完填坑。
+    other:
+      - 只能在开放的公共海滩采，保护区内禁采。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/92878063/medium.jpeg

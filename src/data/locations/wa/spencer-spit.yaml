@@ -1,0 +1,59 @@
+state: wa
+region: strait-islands
+zone: ma7
+name_zh: Spencer Spit 州立公园（Lopez 岛）
+name_en: Spencer Spit State Park, Lopez Island
+kind: beach
+activities:
+  - tidepool
+  - shore
+  - boat
+coords: { lat: 48.5355, lng: -122.8552 }
+summary: Lopez 岛东岸的沙嘴，圣胡安群岛少数能开车到的州立公园海滩：小颈蛤、紫蛤、奶油蛤、鸟蛤，沙嘴南侧马蛤很多；也是抓蟹和划小船的好地方。2026 年季节 3/1–7/31。
+species:
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+    note: 2026 年季节 3/1–7/31。北侧泥砾滩最好。
+  - id: gaper-clam
+    activities:
+      - tidepool
+    note: 马蛤每日 7 个（必须留前 7 个），沙嘴南侧最好挖。
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: 最小 2½ 英寸。
+  - id: butter-clam
+    activities:
+      - tidepool
+    note: 截至 2026-12-19 DOH 对奶油蛤毒素关闭。
+  - id: purple-varnish-clam
+    activities:
+      - tidepool
+    note: 截至 2026-12-19 DOH 对紫蛤毒素关闭。
+  - id: dungeness-crab
+    activities:
+      - shore
+      - boat
+    note: 7 区普吉特湾规则：附加许可 + 报告卡，每日 5 只雄蟹、6¼ 英寸；冬季开到 2026-12-31。
+  - id: rock-crab
+    activities:
+      - shore
+      - boat
+best_time: 蛤季内（2026 年为 3–7 月）白天的大负潮；抓蟹按夏冬蟹季。
+access: 坐华盛顿州渡轮到 Lopez 岛，码头约 4 英里（Ferry Rd → Center Rd → Cross Rd → Port Stanley → Bakerview Rd）。州立公园停车需要 Discover Pass。有营地、浮标泊位、步道、厕所。
+mpa: { status: none, note: 公园海滩不在保护区。圣胡安群岛的 UW 海洋保护区（Friday Harbor、False Bay、Argyle Lagoon、Yellow/Low Islands、Shaw Island 部分）禁止抓贝类，不要混淆。 }
+hazards:
+  - 冬季负潮多在夜里，夜挖注意保暖和方向。
+tips:
+  - 2027 年海滩季节 WDFW 还没公布，出发前查海滩页。
+  - 牡蛎在这里不常见。
+sources:
+  - { title: WDFW 海滩页：Spencer Spit State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/220050' }
+  - { title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: eRegulations：Marine Area 7, url: 'https://www.eregulations.com/washington/fishing/marine-area-7' }
+  - { title: WDFW Crab（各区季节与规定）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab' }
+  - { title: eRegulations：License Information, url: 'https://www.eregulations.com/washington/fishing/license-information' }
+verified: '2026-12-19'
+tide_station: { id: "9449932", name: "Armitage Island, Thatcher Pass", distance_km: 4.3 }

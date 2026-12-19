@@ -1,0 +1,41 @@
+state: wa
+region: north-sound
+zone: ma8-1
+name_zh: Rosario Beach（Deception Pass 州立公园）
+name_en: Rosario Beach, Deception Pass State Park
+kind: rocky-intertidal
+activities:
+  - tidepool
+  - dive
+coords: { lat: 48.4172, lng: -122.6664 }
+summary: Fidalgo 岛南端 Deception Pass 州立公园里的礁石潮池和潜点。为保护潮池，Rosario 湾潮滩全年禁采，周边还是章鱼保护区。
+species:
+  - id: octopus
+    activities:
+      - dive
+    note: Deception Pass 章鱼保护区，禁采。
+    no_take: true
+  - id: bay-mussel
+    activities:
+      - tidepool
+    note: Rosario 湾公园北界至 Rosario Head 的潮滩全年禁采蛤、贻贝、牡蛎。
+    no_take: true
+  - id: edible-seaweed
+    activities:
+      - tidepool
+    note: 州立公园海滩禁采海藻。
+    no_take: true
+best_time: 春夏白天的大负潮看潮池；潜水只在平潮（slack）下水。
+access: Deception Pass 州立公园 Rosario 区，停车需要 Discover Pass。
+mpa: { status: inside, note: WDFW：Rosario 湾潮滩从公园北界到 Rosario Head（48.417171N/122.666393W）全年禁采蛤、贻贝、牡蛎，以保护潮池；同时在 Deception Pass 章鱼保护区内；州立公园海滩禁采海藻。公园其他海滩的蛤类按州规定。, url: 'https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve/deception-pass' }
+hazards:
+  - Deception Pass 一带潮流极强，潜水和划船都必须看潮流表。
+  - 礁石滑。
+tips:
+  - 潮池里不要踩海葵和藻垫，翻过的石头放回原位。
+sources:
+  - { title: WDFW 海滩页：Deception Pass State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/240300' }
+  - { title: WDFW：Deception Pass 章鱼保护区, url: 'https://wdfw.wa.gov/fishing/management/mpa/octopus-preserve/deception-pass' }
+  - { title: eRegulations：Shellfish & Seaweed Species Rules, url: 'https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules' }
+verified: '2026-12-19'
+tide_station: { id: "9448614", name: "Deception Pass St. Park, Bowman Bay, Fidalgo I.", distance_km: 1.1 }

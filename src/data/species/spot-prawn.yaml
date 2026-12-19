@@ -31,6 +31,7 @@ lookalikes:
 habitat: 礁石、硬底、海底峡谷和陡坡边缘，水深从几十英尺到 1,500 英尺以上，休闲虾笼多放在约 200–800 英尺（约 60–245 m）；白天躲在石缝里，夜里出来觅食。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  wa: [ strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 出船到深水硬底或峡谷边缘，放下带饵罐的虾笼（prawn trap），浸泡几小时到一整天后收笼；用鱼探和海图找陡坡、礁石边。
   gear: 专用折叠或硬框虾笼（漏斗形入口；加州 Point Conception 以北开口任何方向不得超过 5 英寸）、饵罐（鱼头、鱼骨、沙丁鱼、罐头猫粮等）；沉底绳长度约为水深的 1.3–1.5 倍，加铅块或配重让绳子沉底；浮标；起笼工具。
@@ -66,6 +67,47 @@ regulations:
       - title: CDFW 钓鱼执照与 Ocean Enhancement Validation
         url: https://wildlife.ca.gov/Licensing/Fishing
     verified: 2026-12-14
+  wa:
+    status: restricted
+    status_note: 华盛顿叫 spot shrimp。普吉特湾斑点虾每年只开放几天到几周（按配额），截至 2026-12-19 全部关闭。2026 年 8-1、8-2、9、10、11、13 区因数量少全年未开放。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 普吉特湾每日所有虾合计 10 磅（带头带尾），其中斑点虾最多 80 只。只留斑点虾时可以在现场去头；留了其他虾就要把虾头一起带上岸。
+    seasons:
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma12
+          - ma13
+        area: 普吉特湾（含 4 区东部）
+        open: []
+        note: 2026 年各区虾季已全部结束。2026 年：12 区 5/10、5/24、5/26、6/7、6/21、7/7 上午 9 点至下午 1 点；4 区东部和 5 区 5/24–9/15 每天白天；6 区 5/24、5/26、6/7–8、6/21–22、7/19–20、8/2；7 区按南、东、西分区开几天；8-1、8-2、9、10、11、13 区因资源少不开放斑点虾。2027 年日期一般在 3 月底 4 月初公布，第一次开放在 5 月。
+      - zones:
+          - ma4
+        area: 4 区东部
+        waters:
+          - ma4-east
+        open: []
+        note: 2026 年 5/24–9/15 每天白天开放（所有虾）。2027 年待公布。
+    methods: 普吉特湾每人最多 2 个虾笼、每船最多 4 个；网目至少 1 英寸（只开放非斑点虾时可用 ½ 英寸，并且斑点虾必须马上放回）；虾笼周长和高度有上限，浮标用黄色。每人用自己的容器。每个开放期最后一天日落后 1 小时内要收回所有渔具。
+    other:
+      - 外海岸（1–3 区、4 区西部）虾全年开放，每日 25 磅、斑点虾最多 200 只，但虾场在离岸 30 英里以外，一般人去不了。
+    sources:
+      - title: WDFW Recreational shrimp fishing regulations by marine area（各区虾季）
+        url: https://wdfw.wa.gov/fishing/shellfishing-regulations/shrimp/areas
+      - title: eRegulations：Shrimp Rules
+        url: https://www.eregulations.com/washington/fishing/shrimp-rules
+      - title: WDFW 紧急规定：2026 年 6 月普吉特湾虾季更新
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/puget-sound-shrimp-fishery-update-2026-06
+      - title: WDFW 紧急规定：8-1、8-2、11 区 2026 年不开放斑点虾
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/recreational-shrimp-fisheries-spot-shrimp-will-not-open-marine-area-11-or-marine-areas-8-1-and-8-2-2026-05
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/439022245/medium.jpg
   credit: (c) Josh Houston, some rights reserved (CC BY-NC), uploaded by Josh Houston

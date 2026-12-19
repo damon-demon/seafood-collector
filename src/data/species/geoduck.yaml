@@ -21,6 +21,7 @@ lookalikes:
 habitat: 海湾和近岸的沙、泥沙或沙砾底，从极低潮带一直到潮下几十米甚至更深；能在潮间带挖到的只在少数海湾的最低潮位。加州的象拔蚌远少于华盛顿州 Puget Sound 和加拿大 BC，零星分布。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  wa: [ strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 只有一年里最低的几次大负潮（−1.5 ft 以下）才有机会。找到虹管孔后，在旁边用铲子大开大挖，最好套一根无底的硬管（加州法规允许的"防塌孔硬管"）往下压，边挖边把管里的沙掏出来，直到摸到壳，从壳底下托出来。千万别抓着虹管硬拔——会拉断，拉断的也算在限额里。
   gear: 长柄窄铲、直径约 1 英尺的硬管（PVC 或金属桶去底）、手套、桶、高筒潮靴或防水裤；挖一只常要半小时以上。
@@ -66,6 +67,51 @@ regulations:
       - title: CDPH 2026-10-28 通告：年度贻贝隔离期 10/31 结束，北海峡群岛双壳贝类警告保留
         url: https://www.cdph.ca.gov/Programs/OPA/Pages/SN26-022.aspx
     verified: 2026-12-14
+  wa:
+    status: open
+    status_note: 2026 年起每日限额从 3 个降到 1 个，而且必须留下第一个挖到的。季节按海滩定，象拔蚌住在低潮带深处，要挑大负潮去。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 1 个，不论大小或是否破损，必须留第一个挖到的（2026 年新规）。
+    seasons:
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma12
+          - ma13
+        area: 普吉特湾、胡安德富卡海峡、圣胡安群岛和胡德运河的公共海滩
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 普吉特湾、海峡和胡德运河没有统一季节：每个公共海滩各有开放期（有的全年开放，有的只开几周，有的全年关闭），2026 年各海滩季节见 WDFW 海滩页或年度季节一览表；2027 年各海滩季节尚未公布。去之前查该海滩的 WDFW 季节，并在当天查 DOH 贝类安全地图，两者都开放才能采。
+    methods: 徒手或手动工具；挖象拔蚌用的护筒（cylinder）直径不得超过 24 英寸，且只能手动、不能用机械。禁止把任何工具穿过象拔蚌的虹管（颈部）；不能只持有颈部。挖完必须填坑。
+    other:
+      - 只能在公共海滩采：普吉特湾、胡德运河、Grays Harbor、Willapa Bay 的潮滩大多是私人所有，公共海滩边界多用白色玻璃钢桩或标牌标出。
+      - DOH 毒素/污染关闭随时变化，奶油蛤和紫蛤积累的贝毒可以保持很久，常被单独关闭；DOH 贝类热线 1-800-562-5632。5–9 月水温高时有弧菌（Vibrio）风险，最好煮熟吃。
+      - 海洋保护区、保育区和部分城市公园海滩全年禁采（如 Salt Creek、Rosario Beach、Point Defiance Owen Beach、Saltwater State Park、西雅图各海滨公园等），见法规手册 Shellfish Safety Information 和 Marine Preserves 页。
+      - 不能把贝类或贝壳从一个海滩带到另一个海滩放。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Shellfish & Seaweed Regulations
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-regulations
+      - title: WDFW Clam, mussel, and oyster harvest（按海滩查季节）
+        url: https://wdfw.wa.gov/places-to-go/shellfish-beaches
+      - title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）
+        url: https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+      - title: eRegulations：Shellfish Safety Information（全年关闭与警告海滩）
+        url: https://www.eregulations.com/washington/fishing/shellfish-safety-information
+      - title: WDFW 挖蛤与牡蛎中文说明（2025）
+        url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/45490079/medium.jpg
   credit: (c) Wendy Feltham, some rights reserved (CC BY-NC), uploaded by Wendy Feltham

@@ -18,6 +18,7 @@ habitat: 低潮线以下的礁石区和海藻林，从极低潮时的潮池最�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands ]
 how_to:
   methods: 自由潜或水肺潜水在礁石区找，戴厚手套用潜水刀或海胆耙从底部撬起放进网袋；极低负潮时偶尔能在潮间带最低处捡到小个的。
   gear: 厚手套（能防刺）、潜水刀或海胆耙（urchin rake）、网袋、厚潜水服和配重；处理用厨房剪刀或海胆开壳器、小勺、冰盐水。
@@ -65,6 +66,43 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
         url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
+  wa:
+    status: open
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 壳径 3¼–5 英寸（约 8.3–12.7 cm），不含刺，量最长处；超过 5 英寸的也要放回。
+    bag_limit: 每日 18 个。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 保护区、保育区和海胆/海参排除区（exclusion zones）内禁采；Olympic 国家公园海岸禁采海胆。
+      - zones:
+          - ma12
+        open: []
+        note: 胡德运河全区禁采海胆。
+    methods: 徒手或用工具撬取（潜水或极低潮）。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Marine Preserves, Conservation and Shellfish Protection
+        url: https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/484400937/medium.jpeg

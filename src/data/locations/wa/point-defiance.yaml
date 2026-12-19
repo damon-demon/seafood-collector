@@ -1,0 +1,50 @@
+state: wa
+region: south-sound
+zone: ma11
+waters:
+  - ma11-piers
+name_zh: Point Defiance 码头（Tacoma）
+name_en: Point Defiance Marina Boathouse Pier, Tacoma
+kind: pier
+activities:
+  - shore
+coords: { lat: 47.3068, lng: -122.5175 }
+summary: Tacoma Point Defiance 公园码头区的公共钓鱼码头，冬季钓鱿鱼，三文鱼有码头专属季节（全年可留）；码头只在码头商店营业时间开放。
+species:
+  - id: market-squid
+    activities:
+      - shore
+    note: 只能在码头商店营业时间（日出到日落）钓；11–12 月最好。
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年：帝王鲑最小 22 英寸，每日 2 条三文鱼中最多 1 条帝王鲑。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年。
+  - id: pink-salmon
+    activities:
+      - shore
+    note: 奇数年（2027）夏末。
+  - id: dungeness-crab
+    activities:
+      - shore
+    note: 11 区冬季没开，关闭到 2027 年夏季。
+  - id: starry-flounder
+    activities:
+      - shore
+best_time: 鱿鱼 11–12 月傍晚（码头日落关闭）；码头三文鱼秋冬。
+access: Point Defiance Marina Boathouse 的公共码头，钓鱼和钓鱿鱼只能在码头商店营业时间（日出至日落，一年 363 天）；有钓具店和小吃。
+mpa: { status: nearby, note: 附近的 Point Defiance Owen Beach 海滩全年禁采贝类。 }
+hazards:
+  - 码头日落关闭，不能夜钓。
+tips:
+  - 鱿鱼夜钓更好的话可以去 Des Moines 等全天开放的码头。
+sources:
+  - { title: WDFW 公共钓鱼码头：Point Defiance Marina Boathouse, url: 'https://wdfw.wa.gov/places-to-go/fishing-piers/point-defiance-marina-boathouse' }
+  - { title: eRegulations：Marine Area 11, url: 'https://www.eregulations.com/washington/fishing/marine-area-11' }
+  - { title: WDFW 钓鱿鱼入门（Squid）, url: 'https://wdfw.wa.gov/fishing/basics/squid' }
+  - { title: eRegulations：Shellfish Safety Information（全年关闭与警告海滩）, url: 'https://www.eregulations.com/washington/fishing/shellfish-safety-information' }
+verified: '2026-12-19'
+tide_station: { id: "9446375", name: "Tahlequah, Neil Pt., Dalco Passage, Vashon I.", distance_km: 3.1 }

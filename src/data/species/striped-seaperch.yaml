@@ -36,6 +36,7 @@ habitat: 礁石海岸、防波堤、潮池边的深水沟和海藻林，从潮�
 distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound ]
 how_to:
   methods: 礁石区或防波堤边放钓：短距离抛到石缝、海藻边，挂贻贝肉、沙虫、ghost shrimp、小螃蟹或沙蟹；也可用小型软饵慢拖。潜水者可在礁石区用鱼枪。
   gear: 8–10 英尺中轻型竿（便于越过礁石控鱼）、10–15 磅线，#4–#1 钩，½–1 盎司铅坠，或滑动浮标钓组避免挂底。
@@ -95,6 +96,68 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW Marine Zone（各类海鱼限额摘要）
         url: https://myodfw.com/fishing/marine-zone
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 普吉特湾码头、防波堤边常见。12 区（胡德运河）海鲫全年关闭。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 外海岸每日 12 条海鲫；普吉特湾每日 10 条（shiner perch 另计 15 条）。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 外海岸从岸上
+        activities:
+          - shore
+          - tidepool
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 从沙滩/岸上全年。
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 外海岸从船上
+        activities:
+          - boat
+          - dive
+        open:
+          - from: 03-13
+            to: 10-16
+        note: 外海底栖鱼季：3 月第二个周六至 10 月第三个周六（2026 年为 3/14–10/17，下一季 2027-03-13 开始；2027 年结束日按规则为 10/16，以 2027-28 手册为准）。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，每日 10 条海鲫；shiner perch 另计每日 15 条。7–11、13 区和 6 区 Dungeness Spit 以东不得在 120 英尺以深钓底栖鱼；5 区和 6 区西段在 Bottomfish Closure 线以外禁钓。
+    methods: 5–13 区必须用无倒刺钩。
+    sources:
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/110585555/medium.jpg

@@ -36,6 +36,7 @@ habitat: 礁石潮间带下缘到约 45 m 深的岩礁、海藻林，常在海�
 distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 岸钓在礁石岸、防波堤用小钩挂虾、蛤肉、鱿鱼条或贻贝钓底；小铅头钩配 2–3 英寸软饵也很有效；船钓在浅礁上方；潜水用鱼枪。
   gear: 中轻型海竿或岸竿、10–20 磅线，2–1/0 钩，滑动铅或小铅头钩；礁石区多备钩和铅。
@@ -128,6 +129,70 @@ regulations:
         url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
       - title: ODFW Ocean Endorsement
         url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 六线鱼（greenling）属于底栖鱼（bottomfish），没有单独限额，计入底栖鱼总数。外海岸按底栖鱼季；普吉特湾全年（12 区除外）。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 外海岸计入每日 9 条底栖鱼；普吉特湾和 4 区东部计入每日 15 条（4 区东部 9 条）底栖鱼。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        open:
+          - from: 03-13
+            to: 10-16
+        note: 外海底栖鱼季：3 月第二个周六至 10 月第三个周六（2026 年为 3/14–10/17，下一季 2027-03-13 开始；2027 年结束日按规则为 10/16，以 2027-28 手册为准）。Olympic 国家公园海岸 greenling 每日 9 条（计入 9 条底栖鱼）。
+      - zones:
+          - ma4
+        area: 4 区东部
+        waters:
+          - ma4-east
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 底栖鱼全年开放，每日 9 条。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 底栖鱼全年开放，每日 15 条。7–11、13 区和 6 区 Dungeness Spit 以东不得在 120 英尺以深钓底栖鱼；5 区和 6 区西段在 Bottomfish Closure 线以外禁钓。
+      - zones:
+          - ma12
+        open: []
+        note: 胡德运河只开放比目鱼类（Turner Creek–Toandos 线以北、120 英尺以浅），其他底栖鱼都关闭。
+    methods: 船上必须备降压器。5–13 区必须用无倒刺钩。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
+      - title: eRegulations：Marine Area Rules & Definitions
+        url: https://www.eregulations.com/washington/fishing/marine-area-rules-definitions
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/117750924/medium.jpg

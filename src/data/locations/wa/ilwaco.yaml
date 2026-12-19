@@ -1,0 +1,121 @@
+state: wa
+region: outer-coast
+zone: ma1
+waters:
+  - columbia-river
+name_zh: Ilwaco 港
+name_en: Port of Ilwaco
+kind: harbor
+activities:
+  - boat
+coords: { lat: 46.3033, lng: -124.04 }
+summary: 哥伦比亚河口北岸的渔港，船家跑河口 Buoy 10 和外海的三文鱼、大比目鱼、底栖鱼，还有螃蟹和鲟鱼航次。出港要过哥伦比亚河口沙洲，天气和浪况决定能不能出海。
+species:
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 外海 1 区 2026 年 6/20–9/30；河口 Buoy 10 另有季节，15 岁以上还要 Columbia River Salmon and Steelhead Endorsement。2027 年季节约 4 月下旬公布。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 夏末秋初是银鲑高峰，放流野生银鲑。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 河口段全年开放（每日 12 只雄蟹、5¾ 英寸）；出到外海按外海规定（每日 6 只、6 英寸，蟹笼 12/1–9/15）。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: 按配额开放若干天，2027 年日期待公布。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 外海底栖鱼季 3 月中至 10 月中。
+    waters: []
+  - id: lingcod
+    activities:
+      - boat
+    note: 外海底栖鱼季 3 月中至 10 月中。
+    waters: []
+  - id: albacore
+    activities:
+      - boat
+    note: 夏末暖水靠近时的远海航次。
+    waters: []
+best_time: 三文鱼夏秋（按外海和 Buoy 10 季节）；底栖鱼 3 月中至 10 月中；大比目鱼按开放日；金枪鱼夏末。
+access: Port of Ilwaco 港区沿 Howerton Ave/Howerton Way 一带，船家办公室都在港边。哥伦比亚河口不要自己开小船闯沙洲。
+mpa: { status: none, note: 港口和附近河口没有海洋保护区。 }
+hazards:
+  - 哥伦比亚河口沙洲（Columbia River Bar）浪况复杂，涨落潮交替时最危险，常有临时封港。
+  - 晕船：外海涌浪大，提前吃药。
+tips:
+  - 自己钓 Buoy 10 要看哥伦比亚河专属规定（在手册 Columbia River 部分），和外海 1 区不同。
+  - 冬季（10 月下旬至 3 月中）外海底栖鱼关闭，出海航次很少。
+operators:
+  - name: Coho Charters & Motel
+    url: https://www.cohocharters.com/
+    booking_url: https://charterschedules.com/CohoCharters/requestTrip.php
+    phone: (360) 642-3333
+    landing: 237 Howerton Way SE, Ilwaco
+    trips:
+      - type: specialty
+        name: Salmon Fishing
+        targets:
+          - chinook-salmon
+          - coho-salmon
+        season: 三文鱼季（哥伦比亚河和外海）
+        note: 在哥伦比亚河和太平洋钓帝王鲑、银鲑。
+      - type: specialty
+        name: Halibut Fishing
+        targets:
+          - pacific-halibut
+        season: 大比目鱼开放日
+      - type: specialty
+        name: Bottom Fishing
+        targets:
+          - black-rockfish
+          - lingcod
+        season: 外海底栖鱼季（3 月中至 10 月中）
+      - type: specialty
+        name: Crab Trips
+        targets:
+          - dungeness-crab
+        season: 秋季
+        note: 船上提供蟹笼等装备。
+    note: 1956 年起家族经营，码头边有自营汽车旅馆；另有白鲟（white sturgeon）航次。
+  - name: Pacific Salmon Charters
+    url: https://www.pacificsalmoncharters.com/
+    phone: (360) 642-3466
+    landing: 191 Howerton Ave, Ilwaco
+    trips:
+      - type: specialty
+        name: Salmon
+        targets:
+          - chinook-salmon
+          - coho-salmon
+        season: 三文鱼季
+      - type: specialty
+        name: Halibut
+        targets:
+          - pacific-halibut
+        season: 大比目鱼开放日
+      - type: specialty
+        name: Bottom Fish
+        targets:
+          - black-rockfish
+          - lingcod
+        season: 外海底栖鱼季
+      - type: specialty
+        name: Tuna
+        targets:
+          - albacore
+        season: 夏末
+    note: 官网显示已开始接受 2027 年预订；另有鲟鱼和组合（Combo）航次。
+sources:
+  - { title: eRegulations：Marine Area 1, url: 'https://www.eregulations.com/washington/fishing/marine-area-1' }
+  - { title: WDFW Crab：Columbia River, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab/seasons-areas/columbia-river' }
+  - { title: eRegulations：License Information, url: 'https://www.eregulations.com/washington/fishing/license-information' }
+  - { title: Coho Charters 官网, url: 'https://www.cohocharters.com/salmon-sturgeon-fishing-trips' }
+  - { title: Pacific Salmon Charters 官网, url: 'https://www.pacificsalmoncharters.com/' }
+verified: '2026-12-19'
+tide_station: { id: "9440597", name: "Ilwaco, Baker Bay, Wash.", distance_km: 0 }

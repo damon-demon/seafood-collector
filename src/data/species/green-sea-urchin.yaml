@@ -19,7 +19,7 @@ lookalikes:
     note: 个头大得多（壳可达 15 cm 以上），棘又粗又长，颜色从红到暗紫红；常和绿海胆在同一片礁石。
 habitat: 礁石底、碎石底和海藻（kelp）床，从潮间带低位一直到很深的水里都有，常聚在水流强的海峡和岬角附近；能耐较低的盐度，所以在海湾深处也能生活。北大西洋和北太平洋的冷水里都有，美西主要分布在阿拉斯加到华盛顿州（Puget Sound、San Juan 群岛、Juan de Fuca 海峡），更南很少。
 distribution:
-  {}
+  wa: [ strait-islands, north-sound, south-sound ]
 how_to:
   methods: 潜水（自由潜或水肺）在礁石和海藻床里用手或海胆耙捡起、放进网袋；极低负潮时在潮间带最低处的石头底下偶尔能捡到。
   gear: 厚手套（防刺）、网袋、潜水刀或海胆耙；潜水需厚湿衣或干衣、配重、潜水旗。处理用厨房剪刀、小勺、冰盐水。
@@ -36,7 +36,43 @@ safety:
     - 生吃要非常新鲜并全程冷藏，肠胃弱或免疫力低的人谨慎。
     - 美西北水冷、流急，潜水注意潮流和低温，不要单独下水。
 regulations:
-  {}
+  wa:
+    status: open
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 壳径 2¼ 英寸（约 5.7 cm），不含刺，量最长处。
+    bag_limit: 每日 18 个。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 保护区、保育区和海胆/海参排除区（exclusion zones）内禁采；Olympic 国家公园海岸禁采海胆。
+      - zones:
+          - ma12
+        open: []
+        note: 胡德运河全区禁采海胆。
+    methods: 徒手或用工具撬取。
+    other:
+      - 白海胆（white sea urchin）禁采。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Marine Preserves, Conservation and Shellfish Protection
+        url: https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/60003/medium.jpg
   credit: (c) cyric, some rights reserved (CC BY-NC-SA), uploaded by cyric

@@ -26,6 +26,7 @@ habitat: 只在海湾、潟湖、河口等平静的半咸水到海水里，潮�
 distribution:
   ca: [ norcal, bayarea, central, socal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 退潮时在海湾的石堆、贝壳滩、码头桩附近找，徒手把松动的、或长在小石块/旧壳上的牡蛎拿起来；牢牢粘死在大石头上的，加州法规没有明文允许用刀撬（见法规）。只拿个头大的，小的留着繁殖。
   gear: 厚手套（壳边像刀片）、防割潮靴、网袋或桶。
@@ -85,6 +86,67 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW 俄勒冈贝类法规（Oregon shellfish regulations）
         url: https://myodfw.com/articles/oregon-shellfish-regulations
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 华盛顿公共海滩上的牡蛎主要是太平洋牡蛎（Pacific oyster）。季节按海滩定：胡德运河很多海滩牡蛎季和蛤季不同（如 Dosewallips 2026 年蛤关闭、牡蛎全年开放）。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 2½ 英寸（约 6.4 cm），量壳最长处。
+    bag_limit: 每日 18 个。在海滩上吃掉的也算在限额里。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+        area: Willapa Bay、Grays Harbor 湾内的公共潮滩
+        open:
+          - from: 01-01
+            to: 12-31
+        note: DOH 地图上 Willapa Bay 多处公共海滩标为"蛤、贻贝、牡蛎全年开放（竹蛏除外）"。2026-10-24 起两个湾因三文鱼保育临时关闭所有捕捞，见临时规定。
+      - zones:
+          - ma3
+        area: Olympic 国家公园海岸
+        open: []
+        note: 国家公园海岸禁止采牡蛎。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma12
+          - ma13
+        area: 普吉特湾、海峡、圣胡安群岛和胡德运河的公共海滩
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 普吉特湾、海峡和胡德运河没有统一季节：每个公共海滩各有开放期（有的全年开放，有的只开几周，有的全年关闭），2026 年各海滩季节见 WDFW 海滩页或年度季节一览表；2027 年各海滩季节尚未公布。去之前查该海滩的 WDFW 季节，并在当天查 DOH 贝类安全地图，两者都开放才能采。
+    methods: 只能徒手或用手持的手动撬具（不能用锤子等）。每人用自己的容器。必须在海滩上当场开壳（shuck），把壳留在同一片潮滩、同样的潮位（空壳是小牡蛎附着的地方）；不能把带壳牡蛎带离海滩，也不能在海滩上整只烤。
+    other:
+      - 只能在公共海滩采：普吉特湾、胡德运河、Grays Harbor、Willapa Bay 的潮滩大多是私人所有，公共海滩边界多用白色玻璃钢桩或标牌标出。
+      - DOH 毒素/污染关闭随时变化，奶油蛤和紫蛤积累的贝毒可以保持很久，常被单独关闭；DOH 贝类热线 1-800-562-5632。5–9 月水温高时有弧菌（Vibrio）风险，最好煮熟吃。
+      - 海洋保护区、保育区和部分城市公园海滩全年禁采（如 Salt Creek、Rosario Beach、Point Defiance Owen Beach、Saltwater State Park、西雅图各海滨公园等），见法规手册 Shellfish Safety Information 和 Marine Preserves 页。
+      - 不能把贝类或贝壳从一个海滩带到另一个海滩放。
+      - 5–9 月牡蛎的弧菌（Vibrio parahaemolyticus）风险最高，DOH 建议煮到内部 145°F（63 °C）并保持 15 秒以上；生吃有风险。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: eRegulations：Shellfish & Seaweed Regulations
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-regulations
+      - title: WDFW Clam, mussel, and oyster harvest（按海滩查季节）
+        url: https://wdfw.wa.gov/places-to-go/shellfish-beaches
+      - title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）
+        url: https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+      - title: eRegulations：Shellfish Safety Information（全年关闭与警告海滩）
+        url: https://www.eregulations.com/washington/fishing/shellfish-safety-information
+      - title: WDFW 挖蛤与牡蛎中文说明（2025）
+        url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/514899505/medium.jpg

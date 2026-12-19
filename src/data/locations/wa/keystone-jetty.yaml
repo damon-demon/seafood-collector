@@ -1,0 +1,48 @@
+state: wa
+region: north-sound
+zone: ma9
+name_zh: Keystone 防波堤潜点（Fort Casey）
+name_en: Keystone Jetty / Keystone Conservation Area
+kind: dive-site
+activities:
+  - dive
+coords: { lat: 48.1581, lng: -122.6697 }
+summary: Whidbey 岛 Keystone 渡轮码头旁的防波堤，普吉特湾最受欢迎的岸潜点之一：狼鳗、巨型章鱼、灵鳕、海葵墙。整片是保育区，禁止任何捕捞。
+species:
+  - id: octopus
+    activities:
+      - dive
+    no_take: true
+  - id: lingcod
+    activities:
+      - dive
+    no_take: true
+  - id: cabezon
+    activities:
+      - dive
+    no_take: true
+  - id: kelp-greenling
+    activities:
+      - dive
+    no_take: true
+  - id: striped-seaperch
+    activities:
+      - dive
+    no_take: true
+  - id: pile-perch
+    activities:
+      - dive
+    no_take: true
+best_time: 全年可潜，冬季能见度通常更好；必须挑平潮。
+access: 在 Fort Casey 州立公园范围内，停车需要 Discover Pass。紧邻 Coupeville–Port Townsend 渡轮码头。
+mpa: { status: inside, note: Keystone Conservation Area（WAC 220-303-030）：Keystone 防波堤东侧到旧军用码头最东排桩柱、向外 600 英尺的水域和海床，禁止钓鱼、捕捞任何鱼类和贝类。旁边的 Admiralty Head Marine Preserve 也有限制。, url: 'https://wdfw.wa.gov/fishing/management/mpa/conservation-areas/keystone' }
+hazards:
+  - 潮流强，错过平潮很容易被冲走；离渡轮航道远一点。
+tips:
+  - 想钓鱼的话保育区外按 9 区规定，石斑全面禁捕、底栖鱼不能在 120 英尺以深钓。
+sources:
+  - { title: WDFW：Keystone Conservation Area, url: 'https://wdfw.wa.gov/fishing/management/mpa/conservation-areas/keystone' }
+  - { title: WDFW 海滩页：Keystone Conservation Area, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/250654' }
+  - { title: eRegulations：Marine Area 9, url: 'https://www.eregulations.com/washington/fishing/marine-area-9' }
+verified: '2026-12-19'
+tide_station: { id: "9447905", name: Admiralty Head, distance_km: 0.1 }

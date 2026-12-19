@@ -1,0 +1,61 @@
+state: wa
+region: north-sound
+zone: ma9
+waters:
+  - edmonds-fishing-pier
+name_zh: Edmonds 公共钓鱼码头
+name_en: Edmonds Fishing Pier
+kind: pier
+activities:
+  - shore
+coords: { lat: 47.81, lng: -122.3868 }
+summary: 西雅图以北最热门的钓鱼码头：9 月起夜里钓鱿鱼，三文鱼有码头专属季节（全年可留），蟹季开放时可以放蟹圈。有灯、防雨棚和清鱼台。
+species:
+  - id: market-squid
+    activities:
+      - shore
+    note: 一般 9 月起开始上鱿鱼（Edmonds 是普吉特湾较早的一站），晚上、涨潮、阴天最好；每日 10 磅或 5 夸脱，每人一根线。
+  - id: chinook-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年开放：帝王鲑最小 22 英寸，每日 2 条三文鱼中帝王鲑最多 1 条。
+  - id: coho-salmon
+    activities:
+      - shore
+    note: 码头专属季节全年开放；秋季银鲑沿岸洄游时最好。
+  - id: pink-salmon
+    activities:
+      - shore
+    note: 奇数年（2027）8–9 月。
+  - id: dungeness-crab
+    activities:
+      - shore
+    note: 9 区蟹季：冬季开到 2026-12-31，2027 年夏季日期 6 月公布；要附加许可和报告卡，每日 5 只雄蟹、6¼ 英寸。
+  - id: rock-crab
+    activities:
+      - shore
+  - id: pile-perch
+    activities:
+      - shore
+  - id: striped-seaperch
+    activities:
+      - shore
+  - id: starry-flounder
+    activities:
+      - shore
+best_time: 鱿鱼 9 月至冬季的夜里；三文鱼秋季；蟹按夏冬蟹季。
+access: 在 Edmonds 渡轮码头南边，有停车、无障碍通道、厕所、照明、防雨棚、栏杆和清鱼台。
+mpa: { status: nearby, note: 北边紧邻 Brackett's Landing Shoreline Sanctuary 保育区（Edmonds 水下公园），禁止任何捕捞。Edmonds 码头周围水域只能在码头上钓鱼、抓贝类（不能在码头下潜水采）。, url: 'https://wdfw.wa.gov/fishing/management/mpa/conservation-areas/bracketts-landing-shoreline-sanctuary' }
+hazards:
+  - 冬夜湿冷，码头湿滑。
+tips:
+  - 华盛顿码头不免执照：钓鱼要钓鱼执照，钓鱿鱼、抓蟹要贝类执照。
+  - 5–13 区所有鱼都要用无倒刺钩（饵鱼钩组除外）。
+sources:
+  - { title: WDFW 公共钓鱼码头：Edmonds Pier, url: 'https://wdfw.wa.gov/places-to-go/fishing-piers/edmonds-pier' }
+  - { title: eRegulations：Marine Area 9, url: 'https://www.eregulations.com/washington/fishing/marine-area-9' }
+  - { title: WDFW 钓鱿鱼入门（Squid）, url: 'https://wdfw.wa.gov/fishing/basics/squid' }
+  - { title: 'eRegulations：Marine Preserves, Conservation and Shellfish Protection', url: 'https://www.eregulations.com/washington/fishing/marine-preserves-conservation-and-shellfish-protection' }
+  - { title: WDFW Crab（各区季节与规定）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/crab' }
+verified: '2026-12-19'
+tide_station: { id: "9447427", name: Edmonds, distance_km: 0.5 }

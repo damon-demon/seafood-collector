@@ -1,0 +1,35 @@
+state: wa
+region: hood-canal
+zone: ma12
+name_zh: Dosewallips 州立公园
+name_en: Dosewallips State Park
+kind: mudflat
+activities:
+  - tidepool
+coords: { lat: 47.6871, lng: -122.8955 }
+summary: 胡德运河西岸 Brinnon 的州立公园大潮滩，牡蛎非常好且全年开放；蛤类 2026 年因数量下降关闭。
+species:
+  - id: oyster
+    activities:
+      - tidepool
+    note: 全年开放，每日 18 个、2½ 英寸，必须在海滩开壳、壳留原处。
+  - id: manila-clam
+    activities:
+      - tidepool
+    note: 2026 年因蛤数量下降关闭（贻贝也关闭）；2027 年季节待公布。
+best_time: 牡蛎全年，低潮时；夏季注意弧菌。
+access: 101 号公路 Brinnon，过 Dosewallips River 桥附近转入日间停车场，步道口在停车场东南角；从停车场到海滩的平路可以推轮椅。州立公园停车需要 Discover Pass。有厕所、淋浴、全年营地。
+mpa: { status: partial, note: 海滩南段（Dosewallips State Park South，滩上界桩以南）全年禁采，DOH 认定该段贝类任何时候都不适合食用；只能在北段界桩以内采。 }
+hazards:
+  - 泥滩很黏，会陷脚，穿高筒胶靴，别走到软泥里。
+  - 涨潮很快，注意回岸路线。
+  - 牡蛎壳边锋利，戴厚手套。
+tips:
+  - 想挖蛤可以去附近的 Quilcene Bay 潮滩或 Duckabush（WDFW 列为全年开放）。
+  - 观景台可以看海豹和水鸟。
+sources:
+  - { title: WDFW 海滩页：Dosewallips State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270200' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf' }
+verified: '2026-12-19'
+tide_station: { id: "9445293", name: Pleasant Harbor, distance_km: 2.8 }

@@ -31,6 +31,7 @@ lookalikes:
 habitat: 北太平洋两岸都有，美西从阿拉斯加到加州中部都有洄游。幼鱼在小溪和大河支流里住一年多，下海后在近岸到外海的中上层追饵鱼（鲱鱼、鳀鱼、玉筋鱼）；成鱼约 3 岁回到出生的溪流产卵，夏秋在河口和海湾外集结，秋雨后河水上涨才上溯。
 distribution:
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: |
     船钓：拖钓（trolling）用 flasher 配章鱼裙（hoochie）、小号匙形假饵或切片/整条鲱鱼，银鲑多在中上层（水面下几十英尺内），拖速可以比钓帝王鲑快一点；也可以 mooching（停船漂流饵钓）。
@@ -61,20 +62,17 @@ regulations:
       - zones:
           - north-of-cape-falcon
         area: Leadbetter Point（华盛顿）至 Cape Falcon
-        open:
-          []
+        open: []
         note: 目前关闭。2026 年 6/20 起开放剪鳍银鲑；2027 年 4 月定。
       - zones:
           - cape-falcon-humbug
         area: Cape Falcon 至 Humbug Mountain
-        open:
-          []
+        open: []
         note: 目前关闭。2026 年剪鳍银鲑 6/6–8/18，非选择性银鲑 9/1–9/12、9/20、9/26；2027 年 4 月定。
       - zones:
           - south-of-humbug
         area: Humbug Mountain 至加州州界
-        open:
-          []
+        open: []
         note: 目前关闭。2026 年剪鳍银鲑 6/6–8/18；2027 年 4 月定。
     methods: 只能钓（angling）；每人 1 条线、最多 2 个单尖无倒刺钩。
     other:
@@ -86,6 +84,190 @@ regulations:
         url: https://myodfw.com/oregon-ocean-salmon-sport-regulations
       - title: ODFW 2026 俄勒冈休闲钓鱼法规手册（Marine Zone 第 80–87 页）
         url: https://www.eregulations.com/oregon/fishing/pdf
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: |-
+      华盛顿叫 coho 或 silver。主要季节是夏末到秋季（8–10 月），很多区只能留养殖银鲑（脂鳍被剪）。日期为 2026-27 手册（2026-07-01 至 2027-06-30）。
+      截至 2026-12-19 能留银鲑的地方：13 区（只留养殖鱼）；Edmonds 码头和 10、11 区指定码头（全年）；Westport、Ocean Shores 船港（至 1/31）。10、11 区 3/31–4/30（周三至周六）会再开放。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。钓三文鱼必须带三文鱼报告卡（Catch Record Card，年度执照免费附送；16 岁以下也要，领免费青少年执照即可），留下的鱼马上记卡。在哥伦比亚河（含 Buoy 10）钓三文鱼，15 岁以上另需 Columbia River Salmon and Steelhead Endorsement。
+    min_size: 外海岸（1–4 区）16 英寸（约 41 cm）；普吉特湾无最小尺寸。
+    bag_limit: 各区不同：外海一般每日 2 条三文鱼；普吉特湾多为每日 2 条（12 区 4 条，7 区 Bellingham Bay 3 条）。很多季节放流野生银鲑。
+    seasons:
+      - zones:
+          - ma1
+        open:
+          - from: 06-20
+            to: 09-30
+        note: 2026 年 6/20–9/30，最小 16 英寸，放流野生银鲑。2027 年季节约 4 月下旬公布。
+      - zones:
+          - ma2
+        open:
+          - from: 06-29
+            to: 09-30
+        note: 2026 年 6/29–9/30（6/20–28 要放流银鲑），放流野生银鲑。Westport、Ocean Shores 船港另有 8/16–1/31 季节（每日 6 条含最多 4 条成鱼，放流帝王鲑，夜间禁钓、防钩挂）。
+      - zones:
+          - ma2
+        waters:
+          - grays-harbor
+        open:
+          - from: 06-29
+            to: 09-30
+        note: Buoy 13 线以西随外海；以东大部分全年关闭，东湾（East Grays Harbor）9/16–11/30 每日 2 条（放流帝王鲑）。2026-10-24 起除两个船港外临时关闭。
+      - zones:
+          - ma2
+        waters:
+          - willapa-bay
+        open:
+          - from: 06-29
+            to: 01-31
+        note: 6/29–7/31 随外海；8/1–1/31 每日 6 条含最多 2 条成鱼。2026-10-24 起临时关闭所有捕捞。
+      - zones:
+          - ma3
+          - ma4
+        open:
+          - from: 07-01
+            to: 09-30
+        note: 2026 年 7/1–9/30，最小 16 英寸，放流野生银鲑（6/20–30 要放流银鲑）。4 区 Sail Rock 以东 8/1 起开放。
+      - zones:
+          - ma5
+        open:
+          - from: 07-01
+            to: 10-15
+        note: 7 月只在单数日；7/1–9/24 放流野生银鲑，9/25–10/15 野生银鲑也可留；10/16–4/8 关闭；4/9–4/30 要放流银鲑。
+      - zones:
+          - ma6
+        open:
+          - from: 07-01
+            to: 10-15
+        note: Ediz Hook 以西 7/1 起、Port Angeles Harbor 和 Discovery Bay 8/16 起，至 10/15；9/24 前放流野生银鲑。Dungeness Bay 10/1–10/31 只留养殖银鲑。
+      - zones:
+          - ma7
+        open:
+          - from: 07-16
+            to: 07-18
+          - from: 08-01
+            to: 09-30
+        note: 8 月放流野生银鲑；9 月野生银鲑也可留。Bellingham Bay 8/1–9/30 每日 3 条。
+      - zones:
+          - ma8-1
+          - ma8-2
+        open:
+          - from: 08-01
+            to: 10-11
+        note: 8/1–10/11，每日 2 条，放流帝王鲑和 chum。
+      - zones:
+          - ma9
+        open:
+          - from: 07-16
+            to: 07-18
+          - from: 08-01
+            to: 09-30
+        note: 8/1–9/18 放流野生银鲑，9/19–9/30 野生银鲑也可留。
+      - zones:
+          - ma9
+        waters:
+          - edmonds-fishing-pier
+        open:
+          - from: 01-01
+            to: 12-31
+        note: Edmonds 公共钓鱼码头全年开放，每日 2 条三文鱼。
+      - zones:
+          - ma10
+        open:
+          - from: 06-01
+            to: 11-15
+          - from: 03-31
+            to: 04-30
+        note: 6/1–11/15 开放（7/23–25 以外放流帝王鲑）；11/16–3/30 关闭；3/31–4/30 周三至周六。Shilshole Bay、Elliott Bay 等湾内小区 7–8 月关闭。
+      - zones:
+          - ma10
+        waters:
+          - ma10-piers
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 指定码头全年开放，每日 2 条三文鱼。
+      - zones:
+          - ma11
+        open:
+          - from: 06-01
+            to: 06-30
+          - from: 07-23
+            to: 11-15
+          - from: 03-31
+            to: 04-30
+        note: 7/1–7/22 关闭；11/16–3/30 关闭；3/31–4/30 周三至周六。
+      - zones:
+          - ma11
+        waters:
+          - ma11-piers
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 指定码头全年开放，每日 2 条三文鱼。
+      - zones:
+          - ma12
+        area: Ayock Point 以北
+        open:
+          - from: 08-01
+            to: 10-31
+        note: 每日 4 条；11 月要放流银鲑。2026 年 11/5–11/30 曾因 chum 回流太少紧急关闭全部三文鱼。
+      - zones:
+          - ma12
+        area: Ayock Point 以南
+        waters:
+          - hood-canal-south
+        open:
+          - from: 07-01
+            to: 10-31
+        note: 每日 4 条；11 月要放流银鲑。
+      - zones:
+          - ma13
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，只留养殖银鲑（放流野生银鲑）；每日 2 条；可用双竿。
+    methods: 全州钓三文鱼只能用单尖无倒刺钩（single-point barbless）；5–13 区钓任何鱼都要无倒刺钩。5–13 区必须放流的三文鱼（野生鱼、不开放的种类）不能拉上船，要在水里解钩放走。部分港湾有夜间禁钓（日落后 1 小时至日出前 1 小时）和防钩挂（anti-snagging）规定。
+    other:
+      - '"养殖鱼"（hatchery）指脂鳍被剪掉、有愈合疤痕的帝王鲑或银鲑；脂鳍完整的是野生鱼，很多季节必须放回。'
+      - 普吉特湾每年 7 月起的夏季三文鱼季节在当年春季（North of Falcon 会议）定下，写进 7 月 1 日生效的新手册；外海岸 2027 年季节约 4 月下旬公布。紧急规定常临时关闭或调整。
+      - 季节表只列出大区的主要时段；湾内小区（如 Elliott Bay、Commencement Bay、Bellingham Bay、Sinclair Inlet、各河口禁钓区）另有规定，以手册为准。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 7
+        url: https://www.eregulations.com/washington/fishing/marine-area-7
+      - title: eRegulations：Marine Area 8
+        url: https://www.eregulations.com/washington/fishing/marine-area-8
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 10
+        url: https://www.eregulations.com/washington/fishing/marine-area-10
+      - title: eRegulations：Marine Area 11
+        url: https://www.eregulations.com/washington/fishing/marine-area-11
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
+      - title: WDFW 紧急捕捞规定（Emergency rules）
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules
+      - title: eRegulations：License Information
+        url: https://www.eregulations.com/washington/fishing/license-information
+      - title: WDFW 紧急规定：2-1 区 Willapa Bay 2026-10-24 起关闭所有休闲捕捞
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
+      - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/728795606/medium.jpg

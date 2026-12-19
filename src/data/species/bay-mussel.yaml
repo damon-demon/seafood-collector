@@ -25,6 +25,7 @@ lookalikes:
 habitat: 海湾、港湾、河口里水流平缓的地方：潮间带中高位的岩石、防波堤石头、码头桩、浮码头、绳索和船坞上，常成片成串；能耐一定的低盐。外海浪大的礁石上多是加州贻贝。
 distribution:
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 退潮时在海湾礁石或防波堤上找成串的贻贝，戴手套握住后来回拧动扯断足丝取下，马上拔掉"胡子"（足丝）。挑大的、分散着采，别把一块石头刮光。
   gear: 厚手套、网袋或桶、潮靴；限额按重量算的地方带个秤。
@@ -70,6 +71,55 @@ regulations:
         url: https://www.oregon.gov/oda/Documents/Publications/FoodSafety/CurrentBiotoxinData.pdf
       - title: ODFW/ODA 2026-10-02 新闻：竹蛏全州关闭
         url: https://myodfw.com/news/razor-clam-harvest-coastwide-closure
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 华盛顿法规把 blue、California、Mediterranean 三种贻贝放在一起管理。普吉特湾按海滩季节，外海岸 11/1–3/31。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License（16 岁以下不需要执照）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 10 磅（约 4.5 kg，带壳），各种贻贝合计（blue、California、Mediterranean）。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 外海岸
+        open:
+          - from: 11-01
+            to: 03-31
+        note: 太平洋沿岸（Olympic 国家公园以外）规定为 11/1–3/31；国家公园海岸也是 11/1–3/31。外海岸 DOH 毒素关闭很常见（截至 2026-12-19 外海沙滩全部处于毒素关闭），采前查 DOH。Willapa Bay、Grays Harbor 湾内公共潮滩是否也按外海 11/1–3/31 未能核实，DOH 地图上 Willapa 海滩标为全年开放（竹蛏除外）。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma12
+          - ma13
+        area: 普吉特湾、海峡、圣胡安群岛和胡德运河的公共海滩
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 季节与该海滩的蛤季相同。普吉特湾、海峡和胡德运河没有统一季节：每个公共海滩各有开放期（有的全年开放，有的只开几周，有的全年关闭），2026 年各海滩季节见 WDFW 海滩页或年度季节一览表；2027 年各海滩季节尚未公布。去之前查该海滩的 WDFW 季节，并在当天查 DOH 贝类安全地图，两者都开放才能采。
+    methods: 徒手采。每人用自己的容器。
+    other:
+      - 普吉特湾里贻贝季节和该海滩的蛤季相同，海滩全年关闭的地方贻贝也不能采。
+      - 贻贝是最容易积累麻痹性贝毒（PSP）的贝类之一，DOH 关闭最频繁，煮熟也不能去毒。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WDFW Clam, mussel, and oyster harvest（按海滩查季节）
+        url: https://wdfw.wa.gov/places-to-go/shellfish-beaches
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
+      - title: WA DOH Recreational Shellfish Harvesting
+        url: https://doh.wa.gov/community-and-environment/shellfish/recreational-shellfish
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/143251641/medium.jpg

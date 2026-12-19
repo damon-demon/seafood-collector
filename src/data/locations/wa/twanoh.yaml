@@ -1,0 +1,44 @@
+state: wa
+region: hood-canal
+zone: ma12
+waters:
+  - hood-canal-south
+name_zh: Twanoh 州立公园
+name_en: Twanoh State Park
+kind: bay-shore
+activities:
+  - tidepool
+coords: { lat: 47.3789, lng: -122.9711 }
+summary: 胡德运河南湾（Belfair 以西）的州立公园，牡蛎极好，下方一窄条有马尼拉蛤、小颈蛤和鸟蛤。季节短：2026 年蛤 5/15–6/15、牡蛎 3/1–9/30。
+species:
+  - id: oyster
+    activities:
+      - tidepool
+    note: 2026 年季节 3/1–9/30，已结束；最好的是西端下水坡道附近（日间区）。
+  - id: manila-clam
+    activities:
+      - tidepool
+    note: 2026 年蛤和贻贝季节 5/15–6/15，已结束；在牡蛎床下方的窄带。
+  - id: pacific-littleneck-clam
+    activities:
+      - tidepool
+  - id: heart-cockle
+    activities:
+      - tidepool
+    note: 最小 2½ 英寸。
+best_time: 季节内（春季到初夏）的白天大负潮。
+access: 州立公园停车需要 Discover Pass。有厕所、淋浴、营地、泊位、下水坡道。2026 年夏季海滩因岸线修复工程关闭（预计 2026-09-30 完工）。
+mpa: { status: none, note: 不在保护区。DOH：5–9 月游泳区附近（东边界至涉水池出水口以西 120 码）因船只和游泳者污染禁采；西段开放。游泳区内（绳和浮标围起来的地方）不建议采。 }
+hazards:
+  - 泥滩很黏，会陷脚，穿高筒胶靴，别走到软泥里。
+  - 涨潮很快，注意回岸路线。
+  - 牡蛎壳边锋利，戴厚手套。
+tips:
+  - 牡蛎必须在海滩上开壳，壳留在原来的潮位，是小牡蛎附着的地方。
+  - 2027 年季节待 WDFW 公布。
+sources:
+  - { title: WDFW 海滩页：Twanoh State Park, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270460' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf' }
+verified: '2026-12-19'
+tide_station: { id: "9445441", name: Lynch Cove Dock, distance_km: 6.9 }

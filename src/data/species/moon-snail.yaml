@@ -24,6 +24,7 @@ lookalikes:
 habitat: 海湾、潟湖和较平静海岸的沙滩、沙泥滩，从潮间带低位到潮下较深的沙底；常在沙里半埋着爬行，追踪蛤类。
 distribution:
   ca: [ norcal, bayarea, central, socal ]
+  wa: [ strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 负潮时在海湾的沙泥滩上找沙面上隆起的"小土包"或爬行留下的沟痕，用手扒开沙子拿出来；潜水时在沙底直接捡。加州只能徒手采。
   gear: 潮靴、手套、桶；不需要工具（加州法规也只允许徒手）。
@@ -76,6 +77,16 @@ regulations:
       - title: CDFW 钓鱼执照与费用（Ocean Enhancement Validation）
         url: https://wildlife.ca.gov/Licensing/Fishing
     verified: 2026-12-14
+  wa:
+    status: closed
+    status_note: 华盛顿所有螺类（snails，包括玉螺、蝾螺、帽贝等）全年全州禁采。
+    license: 禁采，执照也不能采。
+    sources:
+      - title: eRegulations：Shellfish & Seaweed Species Rules
+        url: https://www.eregulations.com/washington/fishing/shellfish-seaweed-species-rules
+      - title: WDFW 挖蛤与牡蛎中文说明（2025）
+        url: https://wdfw.wa.gov/sites/default/files/2025-10/9-2-25-clam-and-oyster-handout-chs-final.pdf
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/254156033/medium.jpeg
   credit: (c) Charlotte Seid, some rights reserved (CC BY-NC), uploaded by Charlotte Seid

@@ -1,0 +1,38 @@
+state: wa
+region: outer-coast
+zone: ma1
+name_zh: Long Beach 竹蛏海滩
+name_en: Long Beach (razor clam beach)
+kind: beach
+activities:
+  - tidepool
+  - shore
+coords: { lat: 46.4461, lng: -124.0593 }
+summary: 哥伦比亚河北防波堤到 Leadbetter Point 的长沙滩，含 Seaview、Ocean Park、Oysterville 一带，平常是华盛顿竹蛏最多的海滩之一。目前因软骨藻酸超标关闭，直到另行通知。
+species:
+  - id: pacific-razor-clam
+    activities:
+      - tidepool
+    note: 截至 2026-12-19 因软骨藻酸超标关闭，直到另行通知；12/21–27 和 2027 年初的计划开挖都不含 Long Beach。
+  - id: redtail-surfperch
+    activities:
+      - shore
+    note: 从沙滩钓全年开放，每日 12 条。
+best_time: 竹蛏只在 WDFW 公布的开挖日（一般 10 月至次年 5 月，秋冬傍晚低潮）；海鲫春夏涨潮前后。
+access: 沿岸各城镇都有海滩入口（beach approach），可以开车上沙滩。在州立公园停车需要 Discover Pass。
+mpa: { status: none, note: 没有海洋保护区。Oysterville 入口以北 2.7 英里起有一段 ¼ 英里的竹蛏保护段（有金属桩和告示），全年禁挖。 }
+hazards:
+  - 冬季风暴多，浪高预报超过 11 英尺时要特别小心；夜挖时浪会突然冲上来，不要背对大海。
+  - 离岸流强、水温低，不要下水游泳。
+  - 沙滩开车：只从指定入口上下，限速 25 英里/小时，走高潮线附近的硬沙，秋天软沙多容易陷车，注意涨潮时间。
+tips:
+  - 最好在公布的低潮时间前 1–2 小时开始挖；找沙面上的小凹坑（clam show），或用铲柄拍打湿沙让竹蛏露出位置。
+  - 关闭期间可以去北边的 Twin Harbors（目前开挖日最多）。
+sources:
+  - { title: WDFW Razor clams（开挖日期与海滩）, url: 'https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams' }
+  - { title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天, url: 'https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027' }
+  - { title: eRegulations：Razor Clam Rules, url: 'https://www.eregulations.com/washington/fishing/razor-clam-rules' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 海滩页：Long Beach, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/600200' }
+verified: '2026-12-19'
+tide_station: { id: "9440747", name: Nahcotta, distance_km: 6.8 }

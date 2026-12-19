@@ -1,0 +1,49 @@
+state: wa
+region: hood-canal
+zone: ma12
+waters:
+  - hood-canal-south
+name_zh: Potlatch 州立公园与 Potlatch DNR
+name_en: Potlatch State Park & Potlatch DNR
+kind: bay-shore
+activities:
+  - tidepool
+coords: { lat: 47.3511, lng: -123.1562 }
+summary: 胡德运河南段 Hoodsport 以南的一英里多潮滩，马尼拉蛤、奶油蛤、紫蛤、小颈蛤、软壳蛤都有，牡蛎床很大。季节很短，2026 年只开 4/1–5/31。
+species:
+  - id: manila-clam
+    activities:
+      - tidepool
+    note: 2026 年季节 4/1–5/31，已结束；靠公路一段和南端 Annas Bay 大滩最多。
+  - id: butter-clam
+    activities:
+      - tidepool
+    note: 主停车场前方低潮带最好。
+  - id: purple-varnish-clam
+    activities:
+      - tidepool
+    note: 南岸高潮带非常多；截至 2026-12-19 DOH 对紫蛤毒素关闭。
+  - id: softshell-clam
+    activities:
+      - tidepool
+    note: Enetai Creek 一带有淡水流入的地方。
+  - id: oyster
+    activities:
+      - tidepool
+    note: 公路边一段和 Enetai Creek 南北牡蛎床很大。挖蛤时别把牡蛎埋进泥里。
+best_time: 只在 WDFW 当年的季节内（2026 年为 4–5 月），挑白天大负潮。
+access: 唯一的陆路入口是州立公园主停车场；101 号公路里程碑 335.07 至 335.72 之间路肩全时段禁止停车，公路边空地到海滩之间是私人土地。州立公园停车需要 Discover Pass。Potlatch DNR 在州立公园东侧约 ¾ 英里，用玻璃钢桩分界，两边季节相同。
+mpa: { status: none, note: Potlatch DNR 以东的潮滩属于 Skokomish Tribal Nation，可以散步但严禁采任何贝类。 }
+hazards:
+  - 泥滩很黏，会陷脚，穿高筒胶靴，别走到软泥里。
+  - 涨潮很快，注意回岸路线。
+  - 牡蛎壳边锋利，戴厚手套。
+tips:
+  - 2027 年季节 WDFW 还没公布，往年很短，出发前一定查。
+  - 附近 WDFW Hoodsport Hatchery 海滩（4/1–7/31）和 Eagle Creek（牡蛎全年）可作备选。
+sources:
+  - { title: WDFW 海滩页：Potlatch State Park / Potlatch DNR, url: 'https://wdfw.wa.gov/places-to-go/shellfish-beaches/270440' }
+  - { title: WA DOH 贝类安全地图（Shellfish Safety Map）, url: 'https://fortress.wa.gov/doh/biotoxin/biotoxin.html' }
+  - { title: WDFW 2026 年公共海滩季节一览（Annual Beach Seasons Bar Chart）, url: 'https://wdfw.wa.gov/sites/default/files/fishing/shellfishing/WDFWAnnualBeachSeasonsBarChart.pdf' }
+verified: '2026-12-19'
+tide_station: { id: "9445478", name: Union, distance_km: 4.5 }

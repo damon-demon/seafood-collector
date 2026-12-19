@@ -19,6 +19,7 @@ habitat: 近岸沙底和泥沙底，从海湾、港口浅水到外海约 300 英
 distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: |
     码头/防波堤：放 hoop net（圆形蟹网），或用钓竿抛 crab snare（蟹套索，加州法规叫 crab loop trap）。
@@ -143,6 +144,132 @@ regulations:
         url: https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx
       - title: ODFW Crabs（珍宝蟹、红石蟹、欧洲青蟹）
         url: https://myodfw.com/crabbing-clamming/species/crabs
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: |-
+      华盛顿分两套规则：外海岸（1–3 区、4 区西部、Willapa Bay、Grays Harbor）全年可抓（蟹笼 12/1–9/15）；普吉特湾（4 区东部和 5–13 区）只在夏季和冬季公布的日子开放，需要附加许可和报告卡。
+      截至 2026-12-19：4 区东部、5、6、7、9 区和 12 区北部冬季每天开放至 12/31，8-1、8-2 区 10/10–12/31 每天开放；10、11 区冬季不开放，关闭到 2027 年夏季；12 区 Ayock Point 以南和 13 区为资源恢复关闭，直到另行通知。
+    license: 16 岁及以上要 Shellfish/Seaweed License 或 Combination License。普吉特湾（4 区东部及 5–13 区）所有人（包括 16 岁以下）还必须有 Puget Sound Dungeness Crab Endorsement 和免费的夏季/冬季蟹报告卡（Catch Record Card），留下的蟹马上记卡；劳动节后抓的记冬季卡；逾期不申报会被加收罚款。哥伦比亚河要华盛顿或俄勒冈居民执照之一。
+    min_size: 外海岸 6 英寸（约 15.2 cm）；普吉特湾 6¼ 英寸（约 15.9 cm）；哥伦比亚河 5¾ 英寸（约 14.6 cm）。均为背甲宽，在侧刺正前方量，侧刺不算。
+    bag_limit: 只能留雄蟹、硬壳蟹。外海岸每日 6 只；普吉特湾每日 5 只；哥伦比亚河每日 12 只。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 外海岸：1–3 区、4 区西部、Willapa Bay、Grays Harbor
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 蟹笼只在 12/1–9/15 开放（Willapa Bay 为 11/15–9/15），其他渔具（蟹圈、蟹套索、徒手等）全年开放。Willapa Bay、Grays Harbor 2026-10-24 起因三文鱼保育临时关闭所有捕捞，见临时规定。
+      - zones:
+          - ma1
+        area: 哥伦比亚河口
+        waters:
+          - columbia-river
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，蟹笼和其他渔具都可以；每日 12 只雄蟹、5¾ 英寸。
+      - zones:
+          - ma4
+        area: 4 区 Tatoosh–Bonilla 线以东
+        waters:
+          - ma4-east
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-01
+            to: 12-31
+        note: 按普吉特湾规则。2026 年夏季 7/2–9/7（每周四至周一），冬季 10/1–12/31 每天。
+      - zones:
+          - ma5
+          - ma6
+          - ma9
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-01
+            to: 12-31
+        note: 2026 年夏季：4 区东部、5、6、8-1、8-2、9 区和 12 区北部 7/2–9/7 每周四至周一；7 区南部 7/16–9/28、7 区北部 8/15–9/28 每周四至周一。2027 年夏季日期一般在 6 月公布（通常 7 月开到劳动节前后）。冬季 2026-10-01 至 12-31 每天开放。9 区冬季不含 Hood Canal Bridge 以北至 Olele Point–Foulweather Bluff 线之间的水域。
+      - zones:
+          - ma7
+        open:
+          - from: 07-16
+            to: 09-28
+          - from: 10-01
+            to: 12-31
+        note: 2026 年夏季：4 区东部、5、6、8-1、8-2、9 区和 12 区北部 7/2–9/7 每周四至周一；7 区南部 7/16–9/28、7 区北部 8/15–9/28 每周四至周一。2027 年夏季日期一般在 6 月公布（通常 7 月开到劳动节前后）。冬季 2026-10-01 至 12-31 每天开放（南北两部分都开放）。
+      - zones:
+          - ma8-1
+          - ma8-2
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-10
+            to: 12-31
+        note: 2026 年夏季：4 区东部、5、6、8-1、8-2、9 区和 12 区北部 7/2–9/7 每周四至周一；7 区南部 7/16–9/28、7 区北部 8/15–9/28 每周四至周一。2027 年夏季日期一般在 6 月公布（通常 7 月开到劳动节前后）。冬季 2026-10-10 至 12-31 每天开放（等蟹壳变硬后才开）。
+      - zones:
+          - ma10
+        open:
+          - from: 07-05
+            to: 09-07
+        note: 2026 年夏季 7/5–9/7，只在每周日、周一开放；冬季没有开放，关闭到 2027 年夏季。
+      - zones:
+          - ma11
+        open:
+          - from: 07-05
+            to: 08-17
+        note: 2026 年夏季 7/5–8/17，只在每周日、周一开放；冬季没有开放，关闭到 2027 年夏季。
+      - zones:
+          - ma12
+        area: 胡德运河 Ayock Point 向正东画线以北
+        open:
+          - from: 07-02
+            to: 09-07
+          - from: 10-01
+            to: 12-31
+        note: 2026 年夏季 7/2–9/7（每周四至周一），冬季 10/1–12/31 每天。
+      - zones:
+          - ma12
+        area: 胡德运河 Ayock Point 以南
+        waters:
+          - hood-canal-south
+        open: []
+        note: 为资源恢复关闭（2026 年全年未开放），直到另行通知。
+      - zones:
+          - ma13
+        open: []
+        note: 为资源恢复关闭（2026 年全年未开放），直到另行通知。
+    methods: |-
+      可用蟹笼（pot）、蟹圈（ring net）、星形蟹网（star trap）、可抛式蟹套索（castable snare）、抄网或徒手（含潜水）；手持工具不能刺穿蟹壳。一个蟹笼/蟹圈/星形网/套索算一个单位渔具：普吉特湾和外海岸每人最多 2 个单位，哥伦比亚河每人 3 个。
+      蟹笼：容积不超过 13 立方英尺；网目至少 1½ 英寸；上半部至少两个内径 4¼ 英寸的逃生环（哥伦比亚河为 4 英寸）；必须有腐烂线（rot cord）。浮标一半红一半白，写上姓名和地址。
+      1–13 区日落后 1 小时至日出前 1 小时不能从船上下笼或收笼；关闭日渔具不能留在水里，每个开放期最后一天日落后 1 小时内必须收回。
+    other:
+      - 只能留珍宝蟹、红石蟹（red rock crab）和 Tanner 蟹三种，其他螃蟹都不能拿。欧洲绿蟹（European green crab）是入侵物种，禁止持有，抓到要拍照报告。
+      - 软壳蟹、母蟹、不够尺寸的蟹必须立即放回；在野外要保留蟹的背壳（方便检查尺寸和性别）。
+      - 普吉特湾蟹报告卡要在卡上印的截止日期前网上申报或寄回，即使一只没抓到也要报，否则下次买附加许可时会被加收罚款。
+    sources:
+      - title: WDFW Crab（各区季节与规定）
+        url: https://wdfw.wa.gov/fishing/shellfishing-regulations/crab
+      - title: eRegulations：Crab Rules
+        url: https://www.eregulations.com/washington/fishing/crab-rules
+      - title: WDFW 紧急规定：普吉特湾 2026 夏季蟹季（含 7 区北部 8/15 开放）
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/puget-sound-recreational-crabbing-update-marine-area-7-north-opens-aug-15-2026-08
+      - title: WDFW 紧急规定：普吉特湾部分海域 2026 冬季蟹季
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/some-areas-puget-sound-reopening-late-season-recreational-crab-fishing-2026-09
+      - title: WDFW 紧急规定：8-1、8-2 区冬季蟹季 10/10–12/31
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-8-1-deception-pass-hope-island-and-skagit-bay-and-marine-area-8-2-ports-susan-and-2026-10
+      - title: WDFW Crab：Columbia River
+        url: https://wdfw.wa.gov/fishing/shellfishing-regulations/crab/seasons-areas/columbia-river
+      - title: eRegulations：License Information
+        url: https://www.eregulations.com/washington/fishing/license-information
+      - title: WDFW 紧急规定：2-1 区 Willapa Bay 2026-10-24 起关闭所有休闲捕捞
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-1-willapa-bay-close-all-recreational-fishing-2026-10
+      - title: WDFW 紧急规定：2-2 区 Grays Harbor 2026-10-24 起关闭所有捕捞
+        url: https://wdfw.wa.gov/fishing/regulations/emergency-rules/marine-area-2-2-grays-harbor-closing-all-fishing-2026-10
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/446850127/medium.jpg

@@ -34,6 +34,7 @@ habitat: 岩礁、礁石缝和海藻林底部，潮下浅水到约 270 m，常�
 distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound, hood-canal ]
 how_to:
   methods: 加州禁捕——在加州不要以它为目标，钓其他近岸石斑时可能误钓到，尤其北加浅礁。其他州能否留见当地法规，钓法和铜石斑等近岸石斑一样。
   gear: 船上一定要备好 descending device（放流减压器）；准备去倒刺的钩或单钩，方便快速放生。
@@ -91,6 +92,70 @@ regulations:
         url: https://www.dfw.state.or.us/MRP/finfish/docs/2026_what_can_I_keep.pdf
       - title: ODFW 2026-12-11 新闻：委员会通过 2027 年 groundfish 法规
         url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 羽背石斑（quillback）在普吉特湾最常见，但 4 区东部和 5–13 区全部禁止留（5 区只能留黑/蓝石斑，6–13 区石斑全面禁捕）。外海岸只在部分月份可留：1、2 区 7 月禁留，3 区和 4 区西部 6–7 月禁留；2027 年 3–6 月的子限额待 WDFW 公布。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 外海岸计入每日 7 条石斑。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        area: 1–3 区、4 区西部
+        open:
+          - from: 08-01
+            to: 10-16
+        note: 手册明确可留的是 8/1 至 10 月第三个周六；3 月至 6 月（1、2 区）或 3 月至 5 月（3、4 区）是否可留、限几条，要看 WDFW 公布的 2027 年子限额。7 月（1、2 区）和 6–7 月（3、4 区）必须放流。
+      - zones:
+          - ma4
+        area: 4 区东部
+        waters:
+          - ma4-east
+        open: []
+        note: 只能留蓝/deacon、yellowtail、widow、黑石斑。
+      - zones:
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+          - ma11
+          - ma12
+          - ma13
+        open: []
+        note: 5 区只能留黑或蓝/deacon 石斑；6–13 区禁止钓、留、持有任何石斑。
+    methods: 船上必须备降压器。5–13 区必须用无倒刺钩。
+    other:
+      - 黄眼石斑（yelloweye）全州禁止留。
+      - 船上钓底栖鱼必须备好降压器（descending device），放流的石斑要用它送回海底，减少胀气死亡。
+      - 6–13 区（普吉特湾大部分）所有石斑禁止钓、留、持有——意外钓到要马上用降压器放回。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: WDFW Pacific halibut
+        url: https://wdfw.wa.gov/fishing/regulations/halibut
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area 13
+        url: https://www.eregulations.com/washington/fishing/marine-area-13
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/565607886/medium.jpg

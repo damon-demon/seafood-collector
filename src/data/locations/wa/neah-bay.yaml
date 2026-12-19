@@ -1,0 +1,58 @@
+state: wa
+region: outer-coast
+zone: ma4
+waters:
+  - ma4-east
+name_zh: Neah Bay（Makah 保留地）
+name_en: Neah Bay / Makah Marina
+kind: harbor
+activities:
+  - boat
+coords: { lat: 48.3681, lng: -124.6116 }
+summary: 华盛顿西北角的 Makah 部落渔港，出港就是胡安德富卡海峡口和外海：大比目鱼、灵鳕、黑石斑、夏季三文鱼。港在 Tatoosh–Bonilla 线以东，海峡一侧按普吉特湾规定，绕过 Cape Flattery 到外海按外海规定。
+species:
+  - id: chinook-salmon
+    activities:
+      - boat
+    note: 4 区东部 2026 年 6/20–7/31 可留帝王鲑，8–9 月只留银鲑等；外海一侧 6/20–9/30。帝王鲑最小 24 英寸。
+  - id: coho-salmon
+    activities:
+      - boat
+    note: 7/1–9/30，最小 16 英寸，放流野生银鲑。
+  - id: black-rockfish
+    activities:
+      - boat
+    note: 海峡一侧（4 区东部）全年，只能留蓝/deacon、yellowtail、widow、黑石斑；外海一侧按外海季节。
+  - id: lingcod
+    activities:
+      - boat
+    note: 3 月第二个周六至 10 月第三个周六，每日 2 条。
+  - id: pacific-halibut
+    activities:
+      - boat
+    note: 按配额开放若干天，2027 年日期待公布。
+  - id: dungeness-crab
+    activities:
+      - boat
+    note: 4 区东部按普吉特湾规定：需要附加许可和报告卡，每日 5 只雄蟹、6¼ 英寸；冬季开到 2026-12-31。
+  - id: market-squid
+    activities:
+      - boat
+    note: WDFW：普吉特湾一带的鱿鱼季最早从 Neah Bay 开始（5 月底）。
+best_time: 大比目鱼按开放日（2026 年 4 月底起）；底栖鱼 3 月中至 10 月中；三文鱼 7–9 月。
+access: 进入 Makah 保留地游玩、钓鱼必须购买 Makah Recreation Permit（按车，日历年有效，可网上买或到当地店买，放在车窗上）。在保留地内从岸上钓鱼还要部落发的 sport permit。Makah Marina 有短期停车、浮码头、临时泊位和加油；4–9 月休闲船联系 Port of Neah Bay（360-645-3015）或 Big Salmon Fishing Resort（1-866-787-1900）。
+mpa: { status: none, note: 港内没有海洋保护区。注意 3 区外海有大比目鱼和底栖鱼禁钓的"C"形区（YRCA），坐标见手册 3 区。 }
+hazards:
+  - 海峡口潮流强、雾多，外海风浪大；小船一定看天气。
+tips:
+  - 当地船家名单本站暂未核实，可以通过 Makah 部落官网的码头页面联系。
+  - 尊重部落文化，只在指定的游客设施和区域活动。
+sources:
+  - { title: eRegulations：Marine Area 4, url: 'https://www.eregulations.com/washington/fishing/marine-area-4' }
+  - { title: eRegulations：Marine Area 3, url: 'https://www.eregulations.com/washington/fishing/marine-area-3' }
+  - { title: Makah Tribe：Fishing, url: 'https://makah.com/attractions/fishing/' }
+  - { title: Makah Tribe：Marina & Moorage, url: 'https://makah.com/attractions/marina/' }
+  - { title: Makah Tribe：Recreation Permits, url: 'https://makah.com/attractions/recreation-permits/' }
+  - { title: WDFW 钓鱿鱼入门（Squid）, url: 'https://wdfw.wa.gov/fishing/basics/squid' }
+verified: '2026-12-19'
+tide_station: { id: "9443090", name: NEAH BAY, distance_km: 0.8 }

@@ -29,7 +29,7 @@ lookalikes:
       source_url: https://www.inaturalist.org/photos/505043378
 habitat: 近岸浅水的群游鱼，平时在海湾、海峡和沙滩外的中上层活动，吃小型浮游甲壳类；从阿拉斯加 Prince William Sound 到南加都有，旧金山以南渐少。在潮间带上部的砂砾海滩（细沙混小石子）产卵，卵黏在砂砾上，靠浪和潮水保持湿润；外海沙滩多在夏季产卵，Puget Sound 一带不同海滩一年四季都可能有产卵群。
 distribution:
-  {}
+  wa: [ outer-coast, strait-islands, north-sound, south-sound ]
 how_to:
   methods: |
     海滩捞网：鱼群靠岸产卵时，站在浪退处等浪把鱼带上来，用 A 字形的 jump net（跳网）或长柄抄网（dip net）往浪里一兜，提起来倒进桶里。
@@ -47,7 +47,33 @@ safety:
     - 野生小鱼可能有寄生虫，不要生吃未经冷冻的鱼，熟食要炸透煮透。
     - 站在浪里捞鱼时注意突然涌上的大浪和离岸流，水很冷，别走太深，小孩不要单独下水。
 regulations:
-  {}
+  wa:
+    status: open
+    status_note: 冲浪胡瓜鱼属于饵鱼，全年开放，捞到的胡瓜鱼都必须留下并计入限额（哥伦比亚河的 eulachon 禁捕）。12 区全年关闭。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。Olympic 国家公园海岸捞胡瓜鱼不需要执照。
+    min_size: 无尺寸限制。
+    bag_limit: 与其他饵鱼合计每日 10 磅（约 4.5 kg）。
+    methods: 可用饵鱼钩组或饵鱼抄网（forage fish dip net，网口不超过 36 英寸）。
+    other:
+      - 饵鱼钩组（forage fish jig）最多 3 个三本钩或 9 个单钩，钩口宽不超过 ⅜ 英寸；5–11、13 区可以加一根专门钓饵鱼的线。
+      - 5、6 区等表格写明：胡瓜鱼（smelt）钓组每天可用，抄网只能在每周五至周二上午 6 点至晚上 10 点使用。
+      - 12 区（胡德运河）鲭鱼、饵鱼和"其他食用鱼"全年关闭。
+    sources:
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: eRegulations：Marine Area 12
+        url: https://www.eregulations.com/washington/fishing/marine-area-12
+      - title: eRegulations：Marine Area Rules & Definitions
+        url: https://www.eregulations.com/washington/fishing/marine-area-rules-definitions
+      - title: Olympic National Park：Fishing（含海岸鱼类与贝类规定）
+        url: https://www.nps.gov/olym/planyourvisit/fishing.htm
+    verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/314680432/medium.jpeg
   credit: (c) Cindy Elston, some rights reserved (CC BY-NC), uploaded by Cindy Elston

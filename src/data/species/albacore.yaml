@@ -35,6 +35,7 @@ habitat: 外海表层洄游鱼，追随水温约 60–66°F（约 15–19°C）�
 distribution:
   ca: [ socal, central, bayarea, norcal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast ]
 how_to:
   methods: |
     只能出船：外海慢速拖钓（trolling）羽毛钩、小型 cedar plug、软胶拖饵，有鱼上钩后船停下用活 anchovy/sardine 打窝、飘钓（bait stop），或抛铁板。
@@ -107,6 +108,20 @@ regulations:
         url: https://myodfw.com/fishing/marine-zone
       - title: ODFW Ocean Endorsement
         url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
+  wa:
+    status: open
+    status_note: 外海岸全年开放、没有每日限额。长鳍金枪鱼一般夏末（7–9 月）随暖水靠近，渔场多在离岸几十英里外。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 没有每日限额（蓝鳍、黄鳍、鲣鱼 skipjack 每种每日 2 条）。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/636947875/medium.jpg

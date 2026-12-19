@@ -27,6 +27,7 @@ habitat: 岩礁、海藻林和防波堤附近，从水面到约 50 m 最多，�
 distribution:
   ca: [ norcal, bayarea, central ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands ]
 how_to:
   methods: 船钓在浅礁上方用 shrimp fly（假饵串钩）、小铅头钩软饵、小铁板，鱼群上浮时可以水面附近钓；防波堤和礁石岸钓用软饵或鱿鱼条；潜水用鱼枪。
   gear: 中型海竿、15–30 磅线；1–4 oz 铅头钩配 3–5 英寸软饵，或双钩 shrimp fly + 底部铅坠（加州规定每人最多两个钩）。
@@ -123,6 +124,65 @@ regulations:
         url: https://myodfw.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-20-years-approved-land-purchase
       - title: ODFW Ocean Endorsement
         url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: 黑石斑（black rockfish）是外海岸船钓的主力。外海岸 3 月中至 10 月中；4 区东部全年；5 区 5/1–9/30 只能留最先钓到的几条黑/蓝石斑；6 区以东全面禁捕。截至 2026-12-19 外海岸关闭，4 区东部开放。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 外海岸每日石斑合计 7 条（计入 9 条底栖鱼）；4 区东部每日 7 条，只能留蓝/deacon、yellowtail、widow、黑石斑；5 区 Slip Point 以西每日留最先钓到的 3 条黑或蓝/deacon 石斑，以东只留最先钓到的 1 条。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+        open:
+          - from: 03-13
+            to: 10-16
+        note: 外海底栖鱼季：3 月第二个周六至 10 月第三个周六（2026 年为 3/14–10/17，下一季 2027-03-13 开始；2027 年结束日按规则为 10/16，以 2027-28 手册为准）。3 区和 4 区西部 6–7 月禁止在 20 英寻线以外钓石斑。
+      - zones:
+          - ma4
+        area: 4 区 Tatoosh–Bonilla 线以东
+        waters:
+          - ma4-east
+        open:
+          - from: 01-01
+            to: 12-31
+        note: 全年开放，只能留蓝/deacon、yellowtail、widow、黑石斑，Bottomfish Closure 线以外不能钓。
+      - zones:
+          - ma5
+        open:
+          - from: 05-01
+            to: 09-30
+        note: 钩钓 5/1–9/30；鱼叉 5/1–6/15；Bottomfish Closure 线以外不能钓。
+      - zones:
+          - ma6
+          - ma7
+        open: []
+        note: 禁止钓、留、持有任何石斑。
+    methods: 船上钓底栖鱼必须备好降压器。5–13 区必须用无倒刺钩。
+    other:
+      - 黄眼石斑（yelloweye）全州禁止留。
+      - 船上钓底栖鱼必须备好降压器（descending device），放流的石斑要用它送回海底，减少胀气死亡。
+      - 6–13 区（普吉特湾大部分）所有石斑禁止钓、留、持有——意外钓到要马上用降压器放回。
+    sources:
+      - title: eRegulations：Marine Area 1
+        url: https://www.eregulations.com/washington/fishing/marine-area-1
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 3
+        url: https://www.eregulations.com/washington/fishing/marine-area-3
+      - title: eRegulations：Marine Area 4
+        url: https://www.eregulations.com/washington/fishing/marine-area-4
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 6
+        url: https://www.eregulations.com/washington/fishing/marine-area-6
+      - title: eRegulations：Marine Area 9
+        url: https://www.eregulations.com/washington/fishing/marine-area-9
+      - title: WDFW Pacific halibut
+        url: https://wdfw.wa.gov/fishing/regulations/halibut
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/597537446/medium.jpg

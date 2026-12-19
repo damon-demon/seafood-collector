@@ -27,6 +27,7 @@ habitat: 大陆架上的沙、泥和砾石底，常在礁石边缘附近；北�
 distribution:
   ca: [ norcal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast, strait-islands, north-sound, south-sound ]
 how_to:
   methods: 船钓为主：在沙泥底漂流或下锚，用重铅头钩配大号软饵（swimbait）、铁板，或底钓钩组挂整条鲱鱼、鱿鱼；也可用鱼枪潜水捕捉。加州以北加 Eureka、Trinidad、Crescent City、Shelter Cove、Fort Bragg 一带为主要渔场。
   gear: 重型船竿、50–80 磅 PE 线配粗前导，12–32 oz 铅头钩或铅坠（加州 Point Arguello 以北单个铅坠不超过 4 磅），大号 circle hook；准备 harpoon（鱼叉）或大号 gaff、大冷藏箱。
@@ -128,6 +129,47 @@ regulations:
         url: https://www.eregulations.com/oregon/fishing/pdf
       - title: ODFW Ocean Endorsement
         url: https://myodfw.com/articles/ocean-endorsement
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: |-
+      大比目鱼按配额只开放有限的日子，每年春季公布。2026 年各区约在 4 月初（普吉特湾）或 4 月底（外海岸）开放，按周开放若干天到 6 月底，8/16–9/30 再开放；2026 季已于 9/30 结束。
+      2027 年开放日要等国际太平洋大比目鱼委员会（IPHC）2027-01-25 至 28 年会定配额后，由 WDFW 公布，所以下表暂时全部显示为关闭。11、12、13 区一直关闭。
+    license: 16 岁及以上要 Saltwater 或 Combination 钓鱼执照（16 岁以下不需要）。另需 Catch Record Card + Halibut（加在年度 Combination 或 Saltwater 执照上需付费；短期执照免费附带；免费钓鱼周末也需要）。
+    min_size: 无尺寸限制。
+    bag_limit: 每日 1 条，每年 6 条。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+          - ma4
+          - ma5
+          - ma6
+          - ma7
+          - ma8-1
+          - ma8-2
+          - ma9
+          - ma10
+        open: []
+        note: 2027 年开放日未公布（通常 4–5 月起），请看 WDFW halibut 页面。
+      - zones:
+          - ma11
+          - ma13
+        open: []
+        note: 全年关闭。
+    methods: 只能钩钓或用鱼叉；每人 1 根线、最多 2 个钩。船上必须备降压器。
+    sources:
+      - title: WDFW Pacific halibut
+        url: https://wdfw.wa.gov/fishing/regulations/halibut
+      - title: WDFW Halibut seasons and subarea quotas
+        url: https://wdfw.wa.gov/fishing/regulations/halibut/seasons-quotas
+      - title: eRegulations：Marine Area 2
+        url: https://www.eregulations.com/washington/fishing/marine-area-2
+      - title: eRegulations：Marine Area 5
+        url: https://www.eregulations.com/washington/fishing/marine-area-5
+      - title: eRegulations：Marine Area 11
+        url: https://www.eregulations.com/washington/fishing/marine-area-11
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/11335315/medium.jpeg

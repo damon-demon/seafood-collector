@@ -18,6 +18,7 @@ habitat: 外海开阔、平缓的细沙海滩，潮间带低位到潮下浅水�
 distribution:
   ca: [ norcal ]
   or: [ north-coast, central-coast, south-coast ]
+  wa: [ outer-coast ]
 how_to:
   methods: 负潮时沿着浪退后的湿沙找"show"（小坑、凹痕），在靠海一侧快速下铲或用 clam gun 套住小坑往下抽，几秒内把蛏挖出——慢了它就钻深了。挖到的不论大小、挖破与否都要留下计入限额（加州是前 20 个，各州规定不同）。
   gear: 窄刃竹蛏铲（clam shovel）或 clam gun、每人一个网袋、防水裤或潮靴。
@@ -123,6 +124,46 @@ regulations:
         url: https://myodfw.com/articles/oregon-shellfish-regulations
       - title: ODFW How to razor clam
         url: https://myodfw.com/articles/how-razor-clam
+    verified: 2026-12-19
+  wa:
+    status: restricted
+    status_note: |-
+      外海竹蛏没有固定开放期：WDFW 和卫生部（DOH）先做软骨藻酸（domoic acid）检测，两轮样本（相隔 7–10 天）都低于标准后，才按低潮时间公布几天开挖日，一般每月一轮，在 10 月至次年 5 月之间。只有公布的日期和海滩能挖，其余时间都关闭。
+      2026-27 季现状（截至 2026-12-19）：已确认 12/21–27 开挖（Twin Harbors 每天；Mocrocks 12/22、12/26；Copalis 12/23、12/27），均为中午至午夜的傍晚低潮；2027 年 1/5–10、1/19–25、2/3–8、2/17–22 为计划日期，要等毒素检测合格后才最终确认。Long Beach 因软骨藻酸超标关闭，直到另行通知；Kalaloch 因可捕竹蛏太少本季不开放。Copalis、Mocrocks 今年竹蛏比往年少，Twin Harbors 接近平均。
+    license: 16 岁及以上要 Razor Clam License（年度或 3 天短期）、Shellfish/Seaweed License 或 Combination License 之一；必须是 2026-2027 年度有效执照。
+    min_size: 无尺寸限制。
+    bag_limit: 每人每日挖到的前 15 个，不论大小或是否破损（破的也算），不能挑选、不能放回；每人的限额必须装在自己单独的容器里。
+    seasons:
+      - zones:
+          - ma1
+          - ma2
+          - ma3
+        area: Long Beach、Twin Harbors、Copalis、Mocrocks、Kalaloch 五个外海沙滩
+        open:
+          - from: 10-01
+            to: 05-31
+        note: 这是 WDFW 通常安排开挖的时段（10 月至次年 5 月），不是天天开放：只有公布的开挖日可以挖，秋冬多为傍晚低潮（中午至午夜），春季多为早上低潮。挖之前一定要看 WDFW 竹蛏页面当天是否开放。
+      - zones:
+          - ma4
+        area: 4 区海岸
+        open: []
+        note: WDFW 公布的五个休闲竹蛏海滩都不在 4 区。
+    methods: 只能徒手、用手动铲子，或外径不小于 4 英寸（椭圆管 4×3 英寸）的 clam tube（clam gun）挖。挖到的都算限额，不能把竹蛏放回沙滩或水里。最好在公布的低潮时间前 1–2 小时开始挖。
+    other:
+      - 海滩范围：Long Beach（哥伦比亚河北防波堤至 Leadbetter Point）；Twin Harbors（Toke Point 以西至 Grays Harbor 南防波堤，不含 Shoalwater Bay 保留地）；Copalis（Grays Harbor 北防波堤至 Copalis River）；Mocrocks（Copalis River 至 Quinault Indian Nation 南界）；Kalaloch（Olympic 国家公园 South Beach 营地至 Brown's Point / Beach Trail 3 以南）。
+      - 永久禁挖保护段（有金属桩和告示）：Copalis 海滩 Ocean City 入口（2nd Ave.）以南 0.4 英里起向南 ¼ 英里；Twin Harbors 从 County Line Rd. 入口中间起向南 ¼ 英里；Long Beach 从 Oysterville 入口以北 2.7 英里起向北 ¼ 英里。
+      - 禁止在竹蛏床上（硬沙区上缘向海 150 英尺以西）开车或骑马。沙滩开车要从指定入口上下、限速 25 英里/小时，注意潮水。
+      - 冬季风暴多，浪高预报超过 11 英尺时要特别小心，先看 NOAA 海况预报。
+      - Grays Harbor 以北的海滩与 Quinault、Hoh、Quileute 部落共管，开挖日期由 WDFW 统一公布。
+    sources:
+      - title: WDFW Razor clams（开挖日期与海滩）
+        url: https://wdfw.wa.gov/fishing/shellfishing-regulations/razor-clams
+      - title: WDFW 新闻 2026-12-16：12/21 起七天竹蛏开挖，2027 年初计划 25 天
+        url: https://wdfw.wa.gov/newsroom/news-release/wdfw-approves-seven-days-coastal-razor-clam-digs-beginning-monday-dec-21-25-days-planned-early-2027
+      - title: eRegulations：Razor Clam Rules
+        url: https://www.eregulations.com/washington/fishing/razor-clam-rules
+      - title: WA DOH 贝类安全地图（Shellfish Safety Map）
+        url: https://fortress.wa.gov/doh/biotoxin/biotoxin.html
     verified: 2026-12-19
 image:
   url: https://inaturalist-open-data.s3.amazonaws.com/photos/1976160/medium.JPG
