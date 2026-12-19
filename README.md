@@ -1,9 +1,15 @@
 # 海获图鉴
 
-美国沿海赶海 / 岸钓 / 船钓 / 潜水行程规划网站（中文）。目前有加州、俄勒冈、华盛顿三个州，外加"全美"视图。
+美国沿海赶海 / 岸钓 / 船钓 / 潜水行程规划网站（中文）。覆盖美国本土和阿拉斯加、夏威夷全部 23 个沿海州，外加"全美"视图：
 
-- **州切换**：右上角菜单在 全美 / 各州 之间切换，切过去停在同类页面（物种页 ↔ 物种页、地图 ↔ 地图）。网址 `/<州>/…`（`ca`、`or`、`wa`）和 `/us/…`；根网址 `/` 跳到上次看的视图（默认加州）。旧网址（`/species/…`、`/map/` 等）自动跳到加州对应页面。
-- **全美视图**：物种页列出所有州的物种，卡片上每个州一个小方块显示今天的状态，可按州筛选；物种详情是"各州对照"表；活动页按州分组；地图显示所有州的地点和保护区。
+- 太平洋沿岸：阿拉斯加 `ak`、华盛顿 `wa`、俄勒冈 `or`、加州 `ca`、夏威夷 `hi`
+- 大西洋沿岸：缅因 `me`、新罕布什尔 `nh`、马萨诸塞 `ma`、罗得岛 `ri`、康涅狄格 `ct`、纽约 `ny`、新泽西 `nj`、特拉华 `de`、马里兰 `md`、弗吉尼亚 `va`、北卡 `nc`、南卡 `sc`、佐治亚 `ga`、佛罗里达 `fl`（两侧海岸都算在这里）
+- 墨西哥湾沿岸：亚拉巴马 `al`、密西西比 `ms`、路易斯安那 `la`、得克萨斯 `tx`
+
+不做：五大湖各州（淡水）、宾夕法尼亚（没有海岸线）、波多黎各等属地。
+
+- **州切换**：右上角菜单在 全美 / 各州 之间切换，切过去停在同类页面（物种页 ↔ 物种页、地图 ↔ 地图）。网址 `/<州>/…`（两位州代码，见上）和 `/us/…`；菜单按海岸分组；根网址 `/` 跳到上次看的视图（默认加州）。旧网址（`/species/…`、`/map/` 等）自动跳到加州对应页面。
+- **全美视图**：物种页列出所有州的物种，卡片上标出"N/M 州今日可捕"（悬停看各州），可按州筛选；物种详情是"各州对照"表，地点按州折叠；活动页每州一段简介和地点名单；地图显示所有州的地点，保护区边界勾选后才加载。
 
 - **物种**：图鉴卡片（可食程度、适用活动、今日是否开放、全年季节条），点进去看识别、地点、怎么抓、法规、食用、安全。
 - **赶海 / 岸钓 / 船钓 / 潜水**：该活动在本州的通用规定 + 按区域列出地点，每个地点能抓什么、MPA 情况、最佳时间。
@@ -11,7 +17,7 @@
 - **船家与航次**：出船港口列出船家、半日/全日/多日航次和目标鱼（不含价格，以官网为准）。
 - **临时法规**：有起止日期的临时关闭/限制（如珍宝蟹蟹笼禁令）会自动出现在首页、物种页、地点页，并影响"今日开放"判断；过期后自动消失。
 
-> 法规仅供参考。出发前请以各州官方为准：加州 [CDFW](https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing)、[CDPH 贝毒警告](https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Shellfish-Advisories.aspx)；俄勒冈 [ODFW](https://myodfw.com/)、[ODA 贝类关闭](https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx)；华盛顿 [WDFW](https://wdfw.wa.gov/fishing/regulations)、[DOH 贝类安全](https://doh.wa.gov/community-and-environment/shellfish)。
+> 法规仅供参考。出发前请以各州官方为准（各州页面顶部有该州的官方链接），例如：加州 [CDFW](https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing)、[CDPH 贝毒警告](https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Shellfish-Advisories.aspx)；俄勒冈 [ODFW](https://myodfw.com/)、[ODA 贝类关闭](https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx)；华盛顿 [WDFW](https://wdfw.wa.gov/fishing/regulations)、[DOH 贝类安全](https://doh.wa.gov/community-and-environment/shellfish)。
 
 ## 本地运行
 
@@ -76,3 +82,5 @@ npm run watch    # 检查官方公告页面有没有变化（加 -- --dry-run �
 5. `scripts/watch-sources.json` 加该州的官方公告页（带 `"state"`），`npm run watch -- --dry-run` 确认截取到正文。
 
 数据量大时可以先写到 `staging/`（不进 git），用 `node scripts/merge-state-data.mjs --check <州>` 检查、`node scripts/merge-state-data.mjs <州>` 合并，格式见脚本开头的说明。
+
+多人并行时各合并各的物种：`node scripts/merge-state-data.mjs species --ids=a,b,c`；给已上线的州做补充可以只交 `staging/<州>/species/`、`locations/`，不交 `state.yaml`。
