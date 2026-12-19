@@ -67,3 +67,13 @@
 - 不做按州单独的英文版或州以外的语言。
 - 全美视图不做跨州"今日推荐"之类的排行。
 - 不把物种的共用内容按州复制多份。
+
+## 实现说明（2026-12-19）
+
+- 页面主体在 `src/views/`（SpeciesIndex、SpeciesView、ActivityView、MapView、LocationView），同一个组件按 `view`（`us` 或州 id）出单州或全美版本；路由在 `src/pages/[view]/`。旧网址跳转规则在 `src/lib/views.ts` 的 `legacyTarget`，切换菜单的对应页面在 `alternates`。
+- 浏览器端季节数据：单州页面是一份 `SeasonData`，全美页面是 `{ states: {...} }`；徽章用 `data-sd` 选州，全美卡片 `data-multi` 取最好的状态，另记 `data-today-by` 供按州筛选"今天能抓"。
+- 季节图只画该物种有分布的管理区；管理区可写 `short_zh` 短标签（华盛顿 14 个海区）。
+- 全美物种页的临时变更只显示各州条数（链到州页），避免三州列表太长；全美物种详情页的临时变更放在各州对照表后面。
+- 保护区：加州 CDFW 155 个、俄勒冈 ODFW 49 个、华盛顿 WDFW 41 个；要素带 `level`，地图优先用它分级。
+- 内容：俄勒冈 18 个地点、41 个物种法规；华盛顿 22 个地点、47 个物种法规；新增 11 个物种（共 97 个）。数据经 `staging/` + `scripts/merge-state-data.mjs` 检查后合并。
+- 没做：欧洲青蟹（俄勒冈鼓励多抓、华盛顿禁止持有）暂不单列物种；Neah Bay 船家没找到可靠官网，未列。
