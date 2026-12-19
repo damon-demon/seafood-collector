@@ -1,14 +1,17 @@
 # 海获图鉴
 
-美国沿海赶海 / 岸钓 / 船钓 / 潜水行程规划网站（中文）。目前只有加州。
+美国沿海赶海 / 岸钓 / 船钓 / 潜水行程规划网站（中文）。目前有加州、俄勒冈、华盛顿三个州，外加"全美"视图。
+
+- **州切换**：右上角菜单在 全美 / 各州 之间切换，切过去停在同类页面（物种页 ↔ 物种页、地图 ↔ 地图）。网址 `/<州>/…`（`ca`、`or`、`wa`）和 `/us/…`；根网址 `/` 跳到上次看的视图（默认加州）。旧网址（`/species/…`、`/map/` 等）自动跳到加州对应页面。
+- **全美视图**：物种页列出所有州的物种，卡片上每个州一个小方块显示今天的状态，可按州筛选；物种详情是"各州对照"表；活动页按州分组；地图显示所有州的地点和保护区。
 
 - **物种**：图鉴卡片（可食程度、适用活动、今日是否开放、全年季节条），点进去看识别、地点、怎么抓、法规、食用、安全。
-- **赶海 / 岸钓 / 船钓 / 潜水**：该活动的加州通用规定 + 按区域列出地点，每个地点能抓什么、MPA 情况、最佳时间。
+- **赶海 / 岸钓 / 船钓 / 潜水**：该活动在本州的通用规定 + 按区域列出地点，每个地点能抓什么、MPA 情况、最佳时间。
 - **潮汐**：赶海页显示各区域未来 30 天的负潮（标白天/夜间），地点页显示最近潮汐站的 7 天高低潮。浏览器直接读 NOAA 预报，不用维护。
 - **船家与航次**：出船港口列出船家、半日/全日/多日航次和目标鱼（不含价格，以官网为准）。
 - **临时法规**：有起止日期的临时关闭/限制（如珍宝蟹蟹笼禁令）会自动出现在首页、物种页、地点页，并影响"今日开放"判断；过期后自动消失。
 
-> 法规仅供参考。出发前请以 [CDFW](https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing) 和 [CDPH 贝毒警告](https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Shellfish-Advisories.aspx) 为准。
+> 法规仅供参考。出发前请以各州官方为准：加州 [CDFW](https://wildlife.ca.gov/Fishing/Ocean/Regulations/Sport-Fishing)、[CDPH 贝毒警告](https://www.cdph.ca.gov/Programs/CEH/DRSEM/Pages/EMB/Shellfish/Shellfish-Advisories.aspx)；俄勒冈 [ODFW](https://myodfw.com/)、[ODA 贝类关闭](https://www.oregon.gov/oda/food-safety/shellfish/pages/shellfish-closures.aspx)；华盛顿 [WDFW](https://wdfw.wa.gov/fishing/regulations)、[DOH 贝类安全](https://doh.wa.gov/community-and-environment/shellfish)。
 
 ## 本地运行
 
@@ -32,10 +35,10 @@ npm run watch    # 检查官方公告页面有没有变化（加 -- --dry-run �
 
 | 目录 | 内容 |
 |---|---|
-| `states/ca.yaml` | 加州：法规管理区、区域、四项活动通用规定、外链 |
-| `species/<id>.yaml` | 物种信息 + 各州法规 |
-| `locations/ca/<id>.yaml` | 地点（出船港口另有 `operators` 船家与航次） |
-| `temporary/ca.yaml` | 有起止日期的临时法规变更 |
+| `states/<州>.yaml` | 每个州：法规管理区、区域、四项活动通用规定、顶部官方链接、保护区边界配置 |
+| `species/<id>.yaml` | 物种共用信息 + 各州分布 `distribution.<州>` 和法规 `regulations.<州>` |
+| `locations/<州>/<id>.yaml` | 地点（出船港口另有 `operators` 船家与航次） |
+| `temporary/<州>.yaml` | 有起止日期的临时法规变更 |
 
 新增地点后跑一次 `npm run tides`。改完 `npm test` 通过后 push，GitHub Actions 会自动重新部署。
 
@@ -64,7 +67,12 @@ npm run watch    # 检查官方公告页面有没有变化（加 -- --dry-run �
 
 ## 扩展到其他州
 
-1. 新建 `src/data/states/<州>.yaml`（管理区、区域、活动规定）。
-2. 在物种文件里加 `distribution.<州>` 和 `regulations.<州>`。
-3. 地点放在 `src/data/locations/<州>/`。
-4. 页面目前固定显示加州（`src/lib/data.ts` 的 `CURRENT_STATE`），多州时再加州切换。
+页面代码不用改，只加数据：
+
+1. 新建 `src/data/states/<州>.yaml`（管理区、区域、活动规定、`alerts` 官方链接）和 `src/data/temporary/<州>.yaml`（可以是 `rules: []`）。
+2. 在物种文件里加 `distribution.<州>` 和 `regulations.<州>`；当地特有的物种新建物种文件，共用文字写成不针对某一州的说法。
+3. 地点放在 `src/data/locations/<州>/`，然后 `npm run tides`；新物种跑 `npm run images`。
+4. 保护区边界：在 `scripts/fetch-mpa.mjs` 里加该州的数据源，`npm run mpa <州>`，再在 `states/<州>.yaml` 写 `mpa: { file, source, url }`。找不到可靠数据就不写，地图上会注明。
+5. `scripts/watch-sources.json` 加该州的官方公告页（带 `"state"`），`npm run watch -- --dry-run` 确认截取到正文。
+
+数据量大时可以先写到 `staging/`（不进 git），用 `node scripts/merge-state-data.mjs --check <州>` 检查、`node scripts/merge-state-data.mjs <州>` 合并，格式见脚本开头的说明。

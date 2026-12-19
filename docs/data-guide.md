@@ -26,14 +26,17 @@
 | `how_to` | methods 方法、gear 装备、best_time 最佳季节/潮汐/时段、tips 技巧 |
 | `eating` | taste 口感、prep 处理、recipes 推荐做法（中式优先） |
 | `safety.level` | low 无特别风险 / caution 需注意（刺、汞、寄生虫、偶发毒素）/ danger 可能致命或有固定禁食期 |
-| `safety.no_eat_periods` | 每年固定的卫生禁食期（MM-DD） |
-| `regulations.ca` | 见下 |
+| `distribution.<州>` | 该州能找到它的区域 id（见 `states/<州>.yaml` 的 `regions`）。有分布或有该州法规的物种才会出现在该州页面 |
+| `regulations.<州>` | 见下（每个州一份，格式相同） |
 
-### 法规 `regulations.ca`
+### 法规 `regulations.<州>`
+
+共用文字（简介、识别、怎么抓、吃法）写成不针对某一州的说法；各州特有的说明写在这里的 `status_note`、`other`，或写进地点数据。
+
 - `status`: open 可捕 / restricted 有特殊限制（部分区域关闭、子限额等）/ closed 全州禁捕
 - `license`: 执照/报告卡/验证要求
 - `min_size`, `bag_limit`: 文字描述，含与其他物种合计限额（如"与其他石斑类合计每日 10 条"）
-- `seasons`: 按法规管理区写开放时段。管理区 id：`northern`、`mendocino`、`san-francisco`、`central`、`southern`（见 `states/ca.yaml`）。
+- `seasons`: 按法规管理区写开放时段。管理区 id 见 `states/<州>.yaml` 的 `zones`（加州：`northern`、`mendocino`、`san-francisco`、`central`、`southern`）。
   - `zones` 省略 = 全州适用；`open: []` = 该范围全年关闭；跨年时段写 `{ from: "11-01", to: "06-30" }`。
   - 开放日期每年变化的（如龙虾"10 月第一个周六 ~ 3 月 15 日后第一个周三"），填**当前或即将到来的这一季**的具体日期，并在 `note` 写规则。
   - 有水深限制的（石斑类）写在 `note`，如"仅限 50 英寻以内"。
@@ -41,9 +44,10 @@
   - `waters`（可选）：特殊水域专属规定，如旧金山湾 → `waters: [sf-bay]`（水域定义在 `states/ca.yaml` 的 `waters`）。地点在该水域时，专属条目优先于一般条目。
   - 管理区边界与本物种法规边界不一致时（如珍宝蟹以 Mendocino/Sonoma 县界划分），选最接近的管理区，并用 `area` 写清楚真实边界。
 - `methods`: 允许/禁止的工具和方法（如"潜水只能徒手，不能用矛"）
+- `no_eat_periods`（可选）：该州每年固定的卫生禁食期（MM-DD），如加州贻贝 `[{ from: "05-01", to: "10-31" }]`。季节条上显示为"可捕但禁食"。
 - `other`: 其他要点（报告卡、MPA、带上岸要求等）
 
-## 地点（`locations/ca/<id>.yaml`）
+## 地点（`locations/<州>/<id>.yaml`）
 | 字段 | 说明 |
 |---|---|
 | `region` / `zone` | 展示区域 id / 法规管理区 id |
@@ -102,3 +106,10 @@ rules:
     sources: [{ title: ..., url: ... }]
     verified: 2026-12-14
 ```
+
+## 州（`states/<州>.yaml`）
+
+- `zones`：法规管理区（季节按它判断）；`regions`：页面上按地理分组用的区域，`zones` 列出该区域涉及的管理区；`waters`：有单独法规的特殊水域。
+- `alerts`：顶部"官方公告"链接（全美视图会逐州列出）。
+- `activities.<活动>`：该州这项活动的 `intro` 入门说明（全美活动页只显示第一段）、`rules`、`gear`、`sources`。
+- `mpa`（可选）：地图上的保护区边界 —— `file`（`public/data/` 下的文件名，如 `mpa-or.geojson`）、`source`（如 ODFW）、`url`（保护区官方说明页）。边界文件由 `npm run mpa <州>` 生成，要素属性 `{ name, type, level, type_zh?, url?, ccr? }`，`level` 为 `no-take` / `limited` / `other`。
