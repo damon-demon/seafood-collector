@@ -4,7 +4,7 @@
 // staging/species/<id>.yaml        新物种（完整物种文件）
 // staging/species-edits/<id>.yaml  已有物种的修改版（完整文件；只采用共用文字，distribution / regulations / image 以现有文件为准，
 //                                  所以里面已有各州的内容不能改，新州的分布和法规放 staging/<州>/species/）
-// staging/<州>/state.yaml          -> src/data/states/<州>.yaml
+// staging/<州>/state.yaml          -> src/data/states/<州>.yaml（已上线的州做补充时可以不交，用现有的）
 // staging/<州>/temporary.yaml      -> src/data/temporary/<州>.yaml（可选）
 // staging/<州>/watch.json          -> 追加到 scripts/watch-sources.json（可选；[{ id, name, url, start, end }]，先用 watch-sources.mjs --dry-run --sources 核对）
 // staging/<州>/locations/*.yaml    -> src/data/locations/<州>/
@@ -98,9 +98,11 @@ function checkSpecies() {
 
 function checkState(st) {
   const dir = join(STAGING, st);
-  const stateFile = join(dir, 'state.yaml');
+  // 已上线的州可以只交补充（species/、locations/ 等），不交 state.yaml 时用现有的州文件
+  const staged = join(dir, 'state.yaml');
+  const stateFile = existsSync(staged) ? staged : join(DATA, 'states', `${st}.yaml`);
   if (!existsSync(stateFile)) { err(`staging/${st}`, '缺少 state.yaml'); return null; }
-  const state = validate(stateSchema, load(stateFile), `staging/${st}/state.yaml`);
+  const state = validate(stateSchema, load(stateFile), existsSync(staged) ? `staging/${st}/state.yaml` : `src/data/states/${st}.yaml`);
   if (!state) return null;
   const zones = new Set(state.zones.map((z) => z.id));
   const regions = new Map(state.regions.map((r) => [r.id, r]));
@@ -198,7 +200,8 @@ function mergeSpecies() {
 }
 
 function mergeState(st, dir) {
-  copyFileSync(join(dir, 'state.yaml'), join(DATA, 'states', `${st}.yaml`));
+  const supplement = !existsSync(join(dir, 'state.yaml'));
+  if (!supplement) copyFileSync(join(dir, 'state.yaml'), join(DATA, 'states', `${st}.yaml`));
   if (existsSync(join(dir, 'temporary.yaml'))) copyFileSync(join(dir, 'temporary.yaml'), join(DATA, 'temporary', `${st}.yaml`));
   mkdirSync(join(DATA, 'locations', st), { recursive: true });
   const locs = yamlIn(join(dir, 'locations'));
@@ -217,7 +220,7 @@ function mergeState(st, dir) {
     writeFileSync(WATCH, JSON.stringify([...all, ...add], null, 2) + '\n');
     watchN = add.length;
   }
-  console.log(`✓ ${st}：州文件、${locs.length} 个地点、${sp.length} 个物种法规${existsSync(join(dir, 'temporary.yaml')) ? '、临时规定' : ''}${watchN ? `、${watchN} 个公告页` : ''}`);
+  console.log(`✓ ${st}：${supplement ? '补充' : '州文件'}、${locs.length} 个地点、${sp.length} 个物种法规${existsSync(join(dir, 'temporary.yaml')) ? '、临时规定' : ''}${watchN ? `、${watchN} 个公告页` : ''}`);
 }
 
 let ctx = null;

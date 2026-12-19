@@ -92,3 +92,11 @@
 - `lookalikes` 引用物种 id 时，只能引用已存在的或派你的消息里列出的；其余写 `scientific`。
 - `watch-sources.mjs` 只能带 `--dry-run` 运行（连 `--help` 也要带），否则会写 `.github/watch/`。
 - 有的州政府网站（maine.gov、mass.gov、NJ DEP 等）对脚本返回 403：可以用 eRegulations 上的官方合作版手册、州法典（州议会网站、Cornell LII）、官方 PDF。被权限系统拦下的做法（如从网页存档抓取）不要换方式重试，写"未能核实"并说明去哪里查。
+
+## 补充任务（给已上线的州加物种、改地点）
+
+- 不交 `state.yaml` 时，合并工具用 `src/data/states/<州>.yaml`（区域、管理区、水域 id 以它为准）。确实要改州文件，先把它复制到 `staging/<州>/state.yaml` 再改（整份替换）。
+- 给已有地点加物种：把 `src/data/locations/<州>/<地点>.yaml` 复制到 `staging/<州>/locations/` 再改（整份替换），只加不删，别的字段不动。
+- `staging/<州>/temporary.yaml` 也是整份替换：要加临时规定就先复制现有的再追加；不加就别交这个文件。
+- `watch.json` 是追加：不要重复已有的 id（见 `scripts/watch-sources.json`）。
+- 已有物种在该州已有法规的，交 `staging/<州>/species/<id>.yaml` 会整段替换该州的法规，只在确实要改时才交。
