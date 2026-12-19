@@ -6,7 +6,7 @@ import { execFileSync } from 'node:child_process';
 
 // 这些网站会拒绝脚本访问（403），但浏览器能正常打开
 // 这些网站对脚本返回 403（Cloudflare 等反爬），浏览器能正常打开
-const BOT_BLOCKED = ['www.inaturalist.org', 'codes.findlaw.com', 'windrosecharters.com'];
+const BOT_BLOCKED = ['www.inaturalist.org', 'codes.findlaw.com', 'windrosecharters.com', 'dem.ri.gov'];
 const BOT_BLOCKED_SUFFIX = ['.rezdy.com'];
 
 const DATA = join(import.meta.dirname, '..', 'src', 'data');
