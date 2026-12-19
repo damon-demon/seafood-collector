@@ -23,6 +23,11 @@ lookalikes:
   - name: 硬头鳟（Steelhead）
     scientific: Oncorhynchus mykiss
     note: 头较小、嘴小、牙龈白色，尾鳍几乎不分叉、上面的小黑点呈放射状排列；硬头鳟另有专门规定，很多水域不能留。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/425305836/medium.jpeg
+      credit: (c) Vince Golder, some rights reserved (CC BY-NC), uploaded by Vince Golder
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/425305836
 habitat: 北太平洋两岸都有，美西从阿拉斯加到加州中部都有洄游。幼鱼在小溪和大河支流里住一年多，下海后在近岸到外海的中上层追饵鱼（鲱鱼、鳀鱼、玉筋鱼）；成鱼约 3 岁回到出生的溪流产卵，夏秋在河口和海湾外集结，秋雨后河水上涨才上溯。
 distribution: {}
 how_to:
@@ -45,3 +50,8 @@ safety:
     - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
     - 外海出船注意海况、雾和河口沙洲（bar）通航警告；河口和码头岸钓注意湿滑和人多时的钩子。
 regulations: {}
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/728795606/medium.jpg
+  credit: (c) Samuel Taylor, some rights reserved (CC BY-NC), uploaded by Samuel Taylor
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/728795606

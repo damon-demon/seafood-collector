@@ -22,6 +22,11 @@ lookalikes:
   - name: 哥伦比亚河胡瓜鱼（Eulachon / Columbia River Smelt）
     scientific: Thaleichthys pacificus
     note: 冬末春初成群上溯哥伦比亚河等大河产卵（不在海滩产卵），鳃盖上有一圈圈同心细纹、嘴较大；南部种群是联邦 ESA 受威胁物种，大多数年份禁捕，只在州渔业部门宣布的少数日子开放。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/505043378/medium.jpg
+      credit: (c) LJBRION, some rights reserved (CC BY-NC), uploaded by LJBRION
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/505043378
 habitat: 近岸浅水的群游鱼，平时在海湾、海峡和沙滩外的中上层活动，吃小型浮游甲壳类；从阿拉斯加 Prince William Sound 到南加都有，旧金山以南渐少。在潮间带上部的砂砾海滩（细沙混小石子）产卵，卵黏在砂砾上，靠浪和潮水保持湿润；外海沙滩多在夏季产卵，Puget Sound 一带不同海滩一年四季都可能有产卵群。
 distribution: {}
 how_to:
@@ -41,3 +46,8 @@ safety:
     - 野生小鱼可能有寄生虫，不要生吃未经冷冻的鱼，熟食要炸透煮透。
     - 站在浪里捞鱼时注意突然涌上的大浪和离岸流，水很冷，别走太深，小孩不要单独下水。
 regulations: {}
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/314680432/medium.jpeg
+  credit: (c) Cindy Elston, some rights reserved (CC BY-NC), uploaded by Cindy Elston
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/314680432

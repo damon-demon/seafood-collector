@@ -17,6 +17,11 @@ lookalikes:
   - name: 马贻贝（Horse Mussel，Modiolus 属）
     scientific: Modiolus modiolus
     note: 个头更大，外面一层带毛的褐色壳皮，壳顶不在最尖端；多单个半埋在泥沙、碎石里，不成串挂在码头上。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/4029244/medium.jpg
+      credit: (c) James St. John, some rights reserved (CC BY)
+      license: CC-BY
+      source_url: https://www.inaturalist.org/photos/4029244
 habitat: 海湾、港湾、河口里水流平缓的地方：潮间带中高位的岩石、防波堤石头、码头桩、浮码头、绳索和船坞上，常成片成串；能耐一定的低盐。外海浪大的礁石上多是加州贻贝。
 distribution: {}
 how_to:
@@ -38,3 +43,8 @@ safety:
     - 弧菌（Vibrio）：夏季生吃或半生吃贝类容易感染副溶血性弧菌。采后尽快冷藏，煮到中心 145°F（63°C）以上。
     - 港口、码头、船坞附近的贻贝可能受污水、船只排放和重金属污染，不要采来吃。
 regulations: {}
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/143251641/medium.jpg
+  credit: (c) Janson Jones, some rights reserved (CC BY-NC), uploaded by Janson Jones
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/143251641

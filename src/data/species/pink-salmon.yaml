@@ -22,6 +22,11 @@ lookalikes:
   - name: 狗鲑 / 大马哈鱼（Chum / Dog Salmon）
     scientific: Oncorhynchus keta
     note: 背上和尾鳍没有明显黑点，近产卵时体侧有紫红和橄榄绿相间的竖斑，公鱼长出犬牙；牙龈白色。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/264986338/medium.jpeg
+      credit: (c) Livan, some rights reserved (CC BY-NC), uploaded by Livan
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/264986338
 habitat: 北太平洋两岸都有，美西主要在华盛顿州和更北的河流产卵，俄勒冈以南很少。幼鱼孵出后几乎马上游到河口和近岸，在那里长几个月再出海；成鱼在海里待约一年半，夏末成群回到近岸、海湾，产卵多在大河干流和离海很近的支流下游，有的甚至在潮间带产卵。
 distribution: {}
 how_to:
@@ -43,3 +48,8 @@ safety:
     - 野生鲑鱼可能带异尖线虫等寄生虫，生吃前必须充分冷冻，熟食要彻底加热。
     - 鱼群大时海滩和码头人挤人，注意别人的甩竿和钩子，戴眼镜防护；下海滩看好涨潮。
 regulations: {}
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/555762103/medium.jpg
+  credit: (c) LJBRION, some rights reserved (CC BY-NC), uploaded by LJBRION
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/555762103

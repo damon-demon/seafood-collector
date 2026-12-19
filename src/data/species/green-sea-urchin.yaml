@@ -35,3 +35,8 @@ safety:
     - 生吃要非常新鲜并全程冷藏，肠胃弱或免疫力低的人谨慎。
     - 美西北水冷、流急，潜水注意潮流和低温，不要单独下水。
 regulations: {}
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/60003/medium.jpg
+  credit: (c) cyric, some rights reserved (CC BY-NC-SA), uploaded by cyric
+  license: CC-BY-NC-SA
+  source_url: https://www.inaturalist.org/photos/60003

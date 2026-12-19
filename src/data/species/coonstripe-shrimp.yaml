@@ -17,6 +17,11 @@ lookalikes:
   - name: 驼背虾（Humpback Shrimp，也被叫做 coonstripe）
     scientific: Pandalus hypsinotus
     note: 红褐色斑驳、下头部和尾部有白斑，头胸甲上有明显的隆起（驼背），额角上有 17–21 个刺；个头可到约 7 英寸（19 cm），比条纹虾大。法规上常和条纹虾归为一类。
+    image:
+      url: https://inaturalist-open-data.s3.amazonaws.com/photos/187756230/medium.jpeg
+      credit: (c) Sue, some rights reserved (CC BY-NC), uploaded by Sue
+      license: CC-BY-NC
+      source_url: https://www.inaturalist.org/photos/187756230
 habitat: 沙底和砂砾底、潮流急的海峡和水道，也常在码头、海草床附近；一般比斑点虾浅。阿拉斯加到加州都有记录，华盛顿州 San Juan 群岛、Puget Sound 北部和 Juan de Fuca 海峡最常见。
 distribution: {}
 how_to:
@@ -35,3 +40,8 @@ safety:
     - 生吃有寄生虫和细菌风险，最好先冷冻再生吃；死虾放久了很容易变质。
     - 起笼时别把手脚缠进绳子里；海峡里潮流急、船多，注意航行安全。
 regulations: {}
+image:
+  url: https://inaturalist-open-data.s3.amazonaws.com/photos/176228004/medium.jpeg
+  credit: (c) Em Lim, some rights reserved (CC BY-NC), uploaded by Em Lim
+  license: CC-BY-NC
+  source_url: https://www.inaturalist.org/photos/176228004
