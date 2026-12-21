@@ -1,5 +1,5 @@
-This figure shows preliminary 2026 recreational bluefin tuna landings (with anticipated Large Pelagic Survey (LPS) estimates for September 1 through December 6, 2026, based on reported landings) relative to the Angling category baseline quota. NOAA Fisheries recently took action to modify the baseline Atlantic bluefin tuna quota and subquotas consistent with the quota adopted at the 2025 International Commission for the Conservation of Atlantic Tunas annual meeting. We will continue to monitor landings and consider inseason actions, for Angling and other quota categories, to maximize harvest while ensuring we do not exceed our overall U.S. quota.
-Note: Figure last updated on December 7, 2026. Measurements for the size classes in the figure above are as follows: School (27 to <47 inches); LS/SM - large school/small medium (47 to <73”); Trophy (73+”).
+This figure shows preliminary 2026 recreational bluefin tuna landings (with anticipated Large Pelagic Survey (LPS) estimates for September 1 through December 21, 2026, based on reported landings) relative to the Angling category baseline quota. NOAA Fisheries recently took action to modify the baseline Atlantic bluefin tuna quota and subquotas consistent with the quota adopted at the 2025 International Commission for the Conservation of Atlantic Tunas annual meeting. We will continue to monitor landings and consider inseason actions, for Angling and other quota categories, to maximize harvest while ensuring we do not exceed our overall U.S. quota.
+Note: Figure last updated on December 21, 2026. Measurements for the size classes in the figure above are as follows: School (27 to <47 inches); LS/SM - large school/small medium (47 to <73”); Trophy (73+”).
 Recreational Trophy Status and Landings
 This table includes the current large medium and giant “trophy” (measuring 73 inches curved fork length or greater) bluefin tuna recreational quotas and landings for each trophy area. Note, landings to date are preliminary and not final.
 Trophy Area
@@ -13,7 +13,7 @@ Closed August 4
 Southern New England
 Closed July 3
 2.7 mt
-3.4 mt
+3.3 mt
 South
 Closed
 January 13
