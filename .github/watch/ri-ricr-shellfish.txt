@@ -1,7 +1,5 @@
 250-RICR-90-00-4
 ACTIVE RULE
-New changes for this rule will be effective on 12/29/2026.
-View Details
 Regulation Text
 Overview
 Regulation
@@ -98,7 +96,7 @@ V. Little Narragansett Bay and Pawcatuck River Shellfish Management Area: Closed
 W. Providence and Seekonk Rivers Shellfish Management Area :
 1. Recreational shoredigging: Open daily.
 2. Recreational other than shoredigging: Closed.
-3. Commercial shoredigging: Open sunrise to 4:00 P.M. only on days open to commercial other than shoredigging pursuant to § 4.7.2(W)(4) of this Part.
+3. Commercial shoredigging: Open sunrise to 4:00 P.M. only on days open to commercial other than shoredigging pursuant to § 4.7.2(W)(4) and 4.7.2(W)(5) of this Part.
 4. Commercial other than shoredigging 2026 harvest schedule:
 a. Open only from 7:00 A.M. until 9:00 A.M. on the following dates:
 (1) May 4, 6, 11, 13, 18, 19, 20, 26, and 28.
@@ -111,11 +109,30 @@ b. Open only from 8:00 A.M. until 10:00 A.M. on the following dates:
 (2) October 5, 7, 12, 14, 19, 21, 26, and 28.
 (3) December 14, 15, 16, 17, 18, 21, 22, 23, 28, and 29.
 c. Fishery closure 2026: The area will close once fifty-four (54) days have been open to harvest for the schedule from May 6 through October 31.
-5. On days closed in this area, the taking or possession of bay quahog is prohibited, and all gear used in the taking of bay quahog shall be stowed.
-6. On days open as specified herein, all gear used in the taking of bay quahog shall be stowed except during the scheduled opening.
-7. On days open as specified herein, possession of bay quahog is prohibited forty-five (45) minutes after a scheduled closure.
-8. A vessel in possession of bay quahog harvested in an open area of State waters may transit a closed portion of State waters in possession of that species, provided the operator of the vessel has a valid fishing license, and all gear capable of harvesting shellfish is stowed.
-9. Harvesters shall only harvest by a single method in a calendar day, either from a vessel or by shoredigging.
+5. Commercial other than shoredigging 2027 harvest schedule:
+a. Open only from 9:00 A.M. until 11:00 A.M. as follows:
+(1) February 8 - 11: Open on the 1st day not closed due to water quality impairment as determined by the DEM Office of Water Resources.
+(2) February 15 – 18: Open on the 1st day not closed due to water quality impairment as determined by the DEM Office of Water Resources.
+(3) February 22 – 25: Open on the 1st day not closed due to water quality impairment as determined by the DEM Office of Water Resources.
+b. Open from 8:00a.m. until 10:00a.m. only on the following dates:
+(1) March 1, 3, 8, 10, 15, 17, 22, 24, 29, 31.
+(2) April 5, 7, 12, 14, 19, 21, 26, 28.
+c. Open from 7:00a.m. until 9:00a.m. only on the following dates:
+(1) May 3, 5, 10, 12, 17, 19, 21, 24, 25, 26, 27.
+(2) June 1, 3, 7, 9, 14, 16, 18, 21, 22, 23, 24, 25, 28, 29, 30
+(3) July 1, 2, 5, 7, 9, 12, 14, 16, 19, 21, 23, 26, 28, 30.
+(4) August 2, 4, 6, 9, 11, 13, 16, 18, 20, 23, 25, 27, 30, 31.
+(5) September 1, 2, 3.
+d. Open from 8:00a.m. until 10:00a.m. only on the following dates:
+(1) September 7, 9, 14, 16, 21, 23, 28, 30.
+(2) October 5, 7, 12, 14, 19, 21, 26, 28.
+(3) December: 13, 14, 15, 16, 17, 20, 21, 22, 23, 27, 28, 29.
+e. Fishery closure 2027: The area will close once fifty-seven (57) days have been open to harvest for the schedule ending on October 28, 2027. Notification of such closure will be made on the Division’s listserve. It is the responsibility of the licensed person to comply with possession limits and any closure announcement.
+6. On days closed in this area, the taking or possession of bay quahog is prohibited, and all gear used in the taking of bay quahog shall be stowed.
+7. On days open as specified herein, all gear used in the taking of bay quahog shall be stowed except during the scheduled opening.
+8. On days open as specified herein, possession of bay quahog is prohibited forty-five (45) minutes after a scheduled closure.
+9. A vessel in possession of bay quahog harvested in an open area of State waters may transit a closed portion of State waters in possession of that species, provided the operator of the vessel has a valid fishing license, and all gear capable of harvesting shellfish is stowed.
+10. Harvesters shall only harvest by a single method in a calendar day, either from a vessel or by shoredigging.
 X. Warren River Shellfish Management Area: Closed.
 Y. Town Pond Shellfish Management Area: Closed.
 Z. Jacobs Point Shellfish Management Area: Open daily.
@@ -242,7 +259,7 @@ B. Commercial – all marine waters of the state: Three (3) bushels per person p
 4.11.5 Polluted waters harvest
 A. The prohibition on the harvest and possession of shellfish in waters declared polluted by the Director pursuant to R.I. Gen. Laws § 20-8.1-3 shall not apply to bay scallop.
 4.11.6 Closed area harvest
-A. The taking of bay scallops by dip-netting from a boat is allowed in closed areas of shellfish management areas as specified in § 4.7.2(B) of this Part, unless otherwise specifically prohibited pursuant to this Part.
+A. The taking of bay scallops by dip-netting from a boat is allowed in closed areas of shellfish management areas as specified in § 4.7.2 of this Part, unless otherwise specifically prohibited pursuant to this Part.
 4.11.7 Dredging for bay scallops
 A. Maximum number of single dredges used: Six (6) single dredges.
 B. Maximum width of dredge blades: Twenty-eight inches (28”).
@@ -395,9 +412,9 @@ Amendment
 Regulation Status
 Active
 Effective
-11/29/2026 to 12/29/2026
+12/29/2026
 Additional Information
-dem.ri.gov/online-services/rules-regulations
+https://dem.ri.gov/online-services/rules-regulations
 Regulation Authority:
 R.I. Gen. Laws Chapters 42.17.1
 42-17.6
@@ -405,15 +422,14 @@ and 42-17.7
 and in accordance with R.I. Gen. Laws Chapter 42-35
 Administrative Procedures Act.
 Purpose and Reason:
-1. Revised “other than shoredigging” (i.e., boat harvest) shellfish harvest schedule for Greenwich Bay Sub Areas 1 & 2 for December 2026 to replace the default schedule currently in rule.
-2. Revised “other than shoredigging” (i.e., boat harvest) shellfish harvest default schedule for Bissel Cove/Fox Island Shellfish Management Area.
-3. Revised “other than shoredigging” (i.e., boat harvest) shellfish harvest default schedule for Bristol Harbor Shellfish Management Area.
+1. 2027 “other than shoredigging” (i.e., boat harvest) shellfish harvest schedule for the Providence River Shellfish Management Area.
 To view the official Final Regulation for accessibility and readability, click Download Regulation:
 Download Regulation
-INACTIVE RULE
+ACTIVE RULE
 Amendment
 - effective from 12/29/2026
-ACTIVE RULE
+to Current
+INACTIVE RULE
 Amendment
 - effective from 11/29/2026
 to 12/29/2026
