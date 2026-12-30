@@ -18,12 +18,10 @@ Town of Southampton: Quantuck Canal, Quantuck Bay, and Quogue Canal, including t
 Towns of Riverhead and Southampton: Flanders Bay and its tributaries lying westerly of a line extending southeasterly from Miamogue Point (Riverhead) to the northernmost point of Red Cedar Point (Southampton).
 Town of Southold:
 Great Peconic Bay: James Creek, including tributaries and all that area of Great Peconic Bay within 350 yards in all directions of the easternmost bulkhead corner on the western shore of the entrance to James Creek. Great Peconic Bay lying within 500 yards in all directions of the northernmost tip of Marratooka Point (local name). Halls Creek including its tributaries.
-Cutchogue Harbor: Cutchogue Harbor lying north of a line extending northeast from New Suffolk Point to the northernmost point of land at Horseshoe Cove.
+Cutchogue Harbor: East Creek, Mud Creek, Haywater Cove, Broadwater Cove, and all that area of Cutchogue Harbor within 500 feet in all directions of the mouth of the Inlet to the Haywater Cove Complex (local name).
 Hashamomuck Pond: Hashamomuck Pond including its tributaries.
 Southold Bay: Southold Bay and its tributaries lying westerly of a line extending northerly from Paradise Point to the seaward end of Bay Home Road.
 Pipes Cove: Pipes Cove including its tributaries.
-Shelter Island Sound: Tributaries of Shelter Island Sound including all ponds, creeks, bays and coves lying between Arshamomaque Ave and Cleaves Point.
-Gull Pond: Gull Pond including its tributaries.
 Town of Shelter Island: Coecles Harbor including its tributaries, West Neck Harbor including its tributaries, lying north of a line extending easterly from Shell Beach Point to Wards Point, and Crab Creek in its entirety.
 The extremely heavy rainfall and extraordinary amounts of stormwater runoff and coastal flooding associated with the rainfall event on December 24, 2026, has resulted in conditions which may cause shellfish to be hazardous for use as food. To protect public health, the New York State Department of Environmental Conservation Bureau of Shellfisheries is temporarily closing the following areas noted below to the harvest of shellfish.
 Town of Huntington: Northport Bay, Lloyd Harbor, Centerport Harbor, Duck Island Harbor and Huntington Bay lying southerly of a line extending easterly from the southernmost point of East Beach (north side of the entrance to Lloyd Harbor) to the southernmost point of West Beach (southern tip of Sand City beach).
@@ -31,7 +29,11 @@ Towns of Smithtown and Brookhaven (north shore): Stony Brook Harbor and its trib
 Towns of Hempstead (south shore), Oyster Bay (south shore), and Babylon: All of Hempstead Bay including Middle Bay and East Bay, South Oyster Bay, Great South Bay, and their tributaries, lying westerly of the northbound spans of the Robert Moses Causeway and lying north of Jones Beach Island.
 Towns of Islip and Brookhaven (south shore): Great South Bay, Nicoll Bay, Patchogue Bay, Bellport Bay, and their tributaries lying northerly of a line extending northerly from the northernmost point of land of Captree Island at the base of the northbound span of the Robert Moses Causeway to Dickerson Channel Buoy "6'', then extending easterly to North Channel Buoy "4", then continuing easterly through North Channel Buoys "6'' and "8" to East Channel Buoy "28", then continuing easterly through East Channel Buoys "32", "34", "35", "36", and "37" to Bellport Bay Buoy "1", then continuing southeasterly to the flag pole at Bellport Beach, and continuing along the shoreline to Smiths Point Bridge.
 Recent Rescissions
-None.
+In accordance with the guidelines of the National Shellfish Sanitation Program (NSSP), DEC-Shellfisheries is rescinding portions of the emergency closures that were implemented on December 26, 2026, in response to the extraordinary rainfall event of December 24, 2026 through December 25, 2026. The DEC has determined that conditions that may cause shellfish to be hazardous for use as food are no longer present in those areas.
+Effective at sunrise, Thursday, December 31, 2026 , the following areas are reopened to the harvest of shellfish, except as described in 6NYCRR, Part 41, “Sanitary Condition of Shellfish Lands.”
+Town of Southold:
+Cutchogue Harbor: All the normally certified areas of Cutchogue Harbor EXCEPT for East Creek, Mud Creek, Haywater Cove, Broadwater Cove, and all that area of Cutchogue Harbor within 500 feet in all directions of the mouth of the Inlet to the Haywater Cove Complex (local name).
+Shelter Island Sound: All the normally certified areas of Shelter Island Sound lying between Arshamomaque Ave and Cleaves Point, including Gull Pond.
 Important Links
 Shellfish Closures
 Shellfish Safety
