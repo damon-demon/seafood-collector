@@ -1,7 +1,5 @@
 250-RICR-90-00-3
 ACTIVE RULE
-New changes for this rule will be effective on 01/01/2027.
-View Details
 Regulation Text
 Overview
 Regulation
@@ -58,28 +56,22 @@ A. Minimum size: Eleven inches (11”).
 B. Season, allocation, and possession limit:
 1. January 1 through April 30:
 a. Allocation: Fifteen percent (15%) of the quota.
-b. Possession limit: Five hundred (500) pounds per person and per vessel per week.
+b. Possession limit: One thousand five hundred (1,500) pounds per person and per vessel per week.
 2. May 1 through June 30:
 a. Allocation: Thirty percent (30%) of the quota.
-b. Possession limit: One-hundred (100) pounds per person and per vessel per day.
+b. Possession limit: One hundred (100) pounds per person and per vessel per day.
 3. July 1 through August 15:
 a. Allocation: Twenty-two percent (22%) of the quota.
-b. Possession limit: One-hundred (100) pounds per person and per vessel per day.
+b. Possession limit: One hundred (100) pounds per person and per vessel per day.
 4. August 16 through September 15:
 a. Allocation: Ten percent (10%) of the quota.
-b. Possession limit: One-hundred (100) pounds per person and per vessel per day.
+b. Possession limit: One hundred (100) pounds per person and per vessel per day.
 5. September 16 through October 15:
 a. Allocation: Ten percent (10%) of the quota
 b. Possession limit: One hundred (100) pounds per person and per vessel per day
 6. October 16 through December 31:
 a. Allocation: Thirteen percent (13%) of the quota.
 b. Possession limit: One hundred (100) pounds person and per vessel per day.
-C. Minimum mesh size – otter trawl:
-1. Owners or operators of otter trawl vessels possessing greater than five hundred (500) pounds of black sea bass from January 1 through March 31; or greater than one hundred (100) pounds of black sea bass from April 1 through December 31, may only use nets that have a minimum mesh size of four and one half inches (4 1/2”) diamond mesh (inside measure) applied throughout the codend for at least seventy-five (75) continuous meshes forward of the terminus of the net; or, for trawl nets with codends (including an extension) less than seventy-five (75) meshes, the trawl net must have a minimum mesh size of four and one half inches (4 1/2”) diamond mesh throughout.
-2. Vessels possessing trawl devices while harvesting black sea bass in excess of the possession limits specified herein may have nets onboard the vessel that have a mesh size less than the minimum size specified in the Regulations provided that the net is stowed and is not available for immediate use.
-D. Black sea bass pot construction:
-1. Escape vents: All black sea bass pots must be constructed with two (2) escape openings in the parlor portion of the pot. Openings may be circular, rectangular, or square, and must be a minimum of two and one half inches (2 1/2”) diameter if circular, one and three eighths inches (1 3/8") by five and three quarters inches (5 3/4") if rectangular, two inches (2”) by two inches (2”) if square.
-2. Ghost panels: This panel or door must be a minimum of three inches (3”) by six inches (6”) in dimension.
 3.7 Scup
 3.7.1 Recreational
 A. Private and rental:
@@ -112,12 +104,6 @@ b. Floating fish trap: Sixty percent (60%)
 (BB) May 1 through September 30: During those years in which the Federal Winter I coastwide scup quota is not exhausted prior to April 15, the floating fish trap quota will be available on May 1. The possession limit will be twenty-five thousand (25,000) pounds per floating fish operator per day. Once ninety percent (90%) of the sub-period allocation is projected to be harvested, the possession limit will be five thousand (5,000) pounds per fish trap licensee per day until one hundred percent (100%) of the quota has been harvested.
 (CC) Floating fish trap operator: For purposes of this Section, a fish trap operator shall refer to a resident person or resident corporation currently issued a permit pursuant to R.I. Gen. Laws § 20-5-2. The maximum possession limit per floating fish trap licensee shall be the amount set forth above regardless of the number of authorized trap locations, the number of vessels or the number of licensed fishermen who may be working for or may enter into contract with the floating fish trap operator. While engaged in the operation of a fish trap, any licensed fisherman that may be working for or may enter into contract with the floating fish trap operator waives any individual right to possess scup pursuant to a possession limit set out in these Regulations.
 3. October 1 through December 31 (Federal Winter II): Two thousand (2,000) pounds per person or per vessel per day, decreasing to five hundred (500) pounds per person or per vessel per day once seventy percent (70%) of the Federal Winter II coastwide scup quota has been harvested as determined by NOAA Fisheries.
-C. Minimum mesh size – otter trawl:
-1. Owners or operators of otter trawl vessels possessing greater than one thousand (1,000) pounds of scup from October 1 through April 14; or greater than two thousand (2,000) pounds of scup from April 15 through June 15; or greater than two hundred (200) pounds of scup from June 16 through September 30, may only fish with nets that have a minimum mesh size of five inches (5”) diamond (inside measure) or square mesh with a minimum length of seventy-five (75) meshes from the terminus of the net. For nets with less than seventy-five (75) mesh cod ends, the entire net will be five inches (5”) minimum size diamond or square mesh.
-2. Vessels possessing trawl devices while harvesting scup in excess of the possession limits specified herein may have nets onboard the vessel that have a mesh size less than the minimum size specified in the Regulations provided that the net is stowed and is not available for immediate use.
-D. Scup pot construction:
-1. Pot limits: Each person utilizing pots in the scup fishery shall be authorized to deploy up to one hundred fifty (150) pots regardless of the number of licenses on board the vessel.
-2. Escape vents: All scup pots must be constructed with escape openings. Openings may be circular, rectangular, or square, and must be a minimum of three and one tenth inches (3 1/10”) diameter, two and one quarter inches (2 1/4") by five and three quarter inches (5 3/4") if rectangular or may be constructed of two and one quarter inches (2 1/4") by two and one quarter inches (2 1/4") wire mesh. Escape vents must be attached with biodegradable fasteners which allow vents or panels to fall away from the trap after loss.
 3.8 Striped Bass
 3.8.1 Recreational
 A. Minimum size: Twenty-eight inches (28").
@@ -158,7 +144,7 @@ B. Floating fish traps:
 3. Minimum size: Twenty-six inches (26”).
 4. Season: April 1 through December 31.
 5. Possession limit: Unlimited. Once eighty percent (80%) of the seasonal allocation is projected to be harvested, the possession limit shall be five hundred (500) pounds per floating fish trap licensee per day.
-6. Reporting: All floating fish trap operators shall keep daily records of striped bass landings and report landings to SAFIS no more than twenty four (24) hours after landing.
+6. Reporting: All floating fish trap operators shall keep daily records of striped bass landings and report landings to SAFIS no more than twenty-four (24) hours after landing.
 7. If the floating fish trap operators are found to be out of compliance with the reporting requirements, the operators will be notified, and default to following program:
 a. April 1 through December 31: One hundred percent (100%) of the floating fish trap quota shall be available during this sub-period. Once seventy percent (70%) of the seasonal allocation is projected to be harvested, the possession limit shall be five hundred (500) pounds per floating fish trap licensee per day.
 C. Gill net prohibition for striped bass: No person shall take or possess any striped bass while gillnetting, or while hauling a gillnet.
@@ -209,11 +195,8 @@ a. Allocation: Eleven percent (11%) of the annual quota.
 b. Possession limit:
 (1) Vessels that possess a valid Summer Flounder Exemption Certificate: One hundred (100) pounds per person and per vessel per day.
 (2) Vessels that do not possess a valid Summer Flounder Exemption Certificate: One hundred (100) pounds per person and per vessel per day.
-C. Minimum mesh size – otter trawl:
-1. Owners or operators of otter trawl vessels possessing one hundred (100) pounds or more of summer flounder per day from May 1 through October 31; or two hundred (200) pounds or more of summer flounder per trip from November 1 through April 30, must fish with nets or combinations of nets that have a minimum mesh size of five and one half inches (5 1/2”) diamond, or six inches (6”) square mesh applied throughout the body, extension(s) and cod end portion of the net.
-2. Vessels possessing trawl devices while harvesting summer flounder in excess of the possession limits specified herein may have nets onboard the vessel that have a mesh size less than the minimum size specified in the Regulations provided that the net is stowed and is not available for immediate use.
-D. Summer flounder may be offloaded between the hours of 6:00 A.M. to 8:00 P.M. only.
-E. Control date: A control date of December 31, 2010, is established for the commercial summer flounder fishery in Rhode Island. This control date has been established by the Department for potential future use in establishing eligibility criteria for future access to the fishery.
+C. Summer flounder may be offloaded between the hours of 6:00 A.M. to 8:00 P.M. only.
+D. Control date: A control date of December 31, 2010, is established for the commercial summer flounder fishery in Rhode Island. This control date has been established by the Department for potential future use in establishing eligibility criteria for future access to the fishery.
 3.10 Tautog
 3.10.1 Recreational
 A. Minimum size: Sixteen inches (16”).
@@ -316,7 +299,7 @@ A. Prohibited species. Taking or possessing any of the following shark species i
 B. Shortfin mako: The taking or possession of shortfin mako sharks is prohibited.
 C. Landings requirements: No person fishing recreationally shall possess or land sharks that do not have heads, tails, and fins attached naturally to the carcass. Sharks may be gutted and bled by making an incision at the base of the caudal peduncle provided the tail is not removed. No person fishing recreationally shall fillet a shark at sea or otherwise cut a shark into pieces at sea.
 D. Minimum size:
-1. Smooth dogfish, atlantic sharpnose, finetooth, blacknose, and bonnethead shark: No minimum size
+1. Smooth dogfish, atlantic sharpnose, finetooth, blacknose, and bonnethead shark: No minimum size.
 2. Tiger, blacktip, spinner, bull, lemon, nurse, porbeagle, common thresher, oceanic whitetip, and blue shark: Minimum fork length is fifty-four inches (54”).
 3. Scalloped hammerhead, smooth hammerhead, and great hammerhead shark: Minimum fork length is seventy-eight inches (78”).
 E. Shore-based possession limit:
@@ -414,7 +397,11 @@ d. Seasons and allocations:
 (2) April 1 through April 30: 100,000 lbs.
 (3) May 1 through 31 : 100,000 lbs.
 (4) June 1 through June 30 : 100,000 lbs.
-(5) July 1 through December 31: Closed.
+(5) July 1 through July 31: 100,000 lbs.
+(6) August 1 through August 31: 100,000 lbs.
+(6) September 1 through September 30: 100,000 lbs.
+(7) October 1 through October 31: 100,000 lbs.
+(8) November 1 through December 31: Closed.
 e. All commercial menhaden operations conducted in the Management Area, prior to and after the State’s quota has been reached, are subject to the provisions of § 3.21.2 of this Part.
 2. Daily Possession limit:
 a. Fishery opening – possession limit:
@@ -425,15 +412,16 @@ b. Fishery closure:
 c. Fall opening in the Menhaden Management Area:
 (1) Beginning September 1, the waters of the Menhaden Management Area located south of the Jamestown and Newport Bridges, and south of a line extending from Fogland Point in the town of Little Compton to Sandy Point beach in the town of Portsmouth, and north of the southern boundary of the Management Area, will be open to the harvest of menhaden by purse seine provided that the State's quota has not been exhausted or if the Episodic Event Set Aside Program has been enacted in Rhode Island.
 (2) Possession limit: Twenty-five thousand (25,000) pounds per vessel per day.
-2. Commercial vessel restrictions:
+3. Commercial vessel restrictions:
 a. This Section does not apply to the incidental catch fisheries as defined in § 3.21.2(D)(1)(b) of this Part, or floating fish traps.
 b. The use of purse seines shall be permitted only in accordance with the following terms and conditions:
 (1) All nets shall be less than one hundred (100) fathoms (six hundred feet (600’)) in length and less than fifteen (15) fathoms (ninety feet (90’)) in depth.
 (2) All nets shall be marked with fluorescent-colored float buoys, distinguishable from the other float buoys on the net, at intervals of fifty feet (50’).
 (3) Annually, prior to use, all nets shall be inspected and certified as being in conformance with the provisions of this Section by the DEM Division of Law Enforcement (DLE). Once inspected and certified, a net may be used throughout the duration of the calendar year in which it was inspected, provided that it is not altered with regard to any of the provisions of this Section. Any net that is altered with regard to any of the provisions of this Section must be re-inspected and recertified prior to use.
 c. The possession or taking of menhaden by a fishing vessel engaged in the commercial menhaden fishery is prohibited in the following areas:
-(1) In the Providence River north of a line extending from Rocky Point to the flagpole on Conimicut Point in the city of Warwick to Nayatt Point in the town of Barrington.
-(2) In Greenwich Bay west and north of a line extending from the flagpole on Warwick Point to Sandy Point in the city of Warwick.
+(1) In the Providence River north of a line extending from the flagpole on Conimicut Point in the city of Warwick to Nayatt Point in the town of Barrington.
+(2) North and west of a line extending from Rocky Point to the flagpole on Conimicut Point in the city of Warwick.
+(3) In Greenwich Bay west and north of a line extending from the flagpole at the Warwick Country Club to Sandy Point in the city of Warwick.
 d. The possession or taking of menhaden by a fishing vessel engaged in the commercial menhaden fishery is prohibited on any Saturday, Sunday, official State holiday, or prior to sunrise or following sunset.
 e. Fish storage capacity: A fishing vessel engaged in the commercial menhaden fishery may not have a useable fish storage capacity greater than one hundred twenty thousand (120,000) pounds. Prior to the commencement of fishing, for any vessel not previously certified through this process, each vessel must be inspected by a certified marine surveyor and assessed with regard to its fish storage capacity. Such certification must be kept aboard the vessel at all times. Vessels must either be certified as having a useable storage capacity of one hundred twenty thousand (120,000) pounds or less, or for vessels with a fish storage capacity greater than one hundred twenty thousand (120,000) pounds the excess capacity is rendered unusable in accordance with the specifications set forth in the assessment.
 B. Possession of menhaden in Rhode Island under State Quota Program:
@@ -558,12 +546,6 @@ B. With the exception of the use of gillnets and fyke nets, the taking of winter
 3. In the Narrow River.
 4. In Little Narragansett Bay and the Pawcatuck River north and east of a line extending from Napatree Point in the town of Westerly to the northwestern end of Sandy Point Island in the state of Connecticut.
 5. Gillnets and fyke nets may not be hauled in these areas from one (1) hour after sunset to one (1) hour before sunrise.
-3.29.4 Minimum mesh size
-A. Bottom trawl nets: Six inches (6”) diamond mesh or six and one half inches (6 1/2”) square mesh applied throughout the body and extension of the net, or any combination thereof, and six and one half inches (6 1/2”) diamond mesh or six and one half inches (6 1/2”) square mesh applied to the cod end of the bottom trawl nets.
-B. Gill nets: Six and one half inches (6 1/2”) diamond mesh or six and one half inches (6 1/2”) square mesh applied throughout the net. Vessels may utilize commercial fishing gear with mesh smaller than the sizes referenced in this Section provided they do not possess any winter flounder.
-1. For vessels greater than forty-five feet (45’) in length overall, a diamond mesh cod end is defined as the first fifty (50) meshes counting from the terminus of the net, and a square mesh cod end is defined as the first one hundred (100) bars counting from the terminus of the net.
-2. For vessels forty-five feet (45’) or less in length overall, a diamond mesh cod end is defined as the first twenty-five (25) meshes counting from the terminus of the net, and a square mesh cod end is defined as the first fifty (50) bars counting from the terminus of the net.
-C. Vessels possessing trawl devices while harvesting winter flounder in excess of the possession limits specified herein may have nets onboard the vessel that have a mesh size less than the minimum size specified in the Regulations provided that the net is stowed and not available for immediate use.
 3.30 Witch Flounder
 3.30.1 Recreational
 A. Minimum size: Fourteen inches (14”).
@@ -583,12 +565,12 @@ A. The harvest, landing, or possession of atlantic wolffish in the marine waters
 A. Possession limit: Two hundred (200) pounds per person and per vessel per day
 3.34 Cobia
 3.34.1 Recreational
-A. Minimum size: Forty three inches (43”).
+A. Minimum size: Forty-three inches (43”).
 B. Season: January 1 through December 31.
 C. Possession limit: One (1) fish per person per day.
 D. Maximum per vessel possession limit: The possession limit shall be per person per day, as stated above, with a maximum of two (2) fish per vessel per day.
 3.34.2 Commercial
-A. Minimum size: Thirty seven inches (37”).
+A. Minimum size: Thirty-seven inches (37”).
 B. Season: January 1 through December 31.
 C. Possession limit: Two (2) fish per person and per vessel per day.
 3.35 Spanish Mackerel
@@ -617,9 +599,9 @@ Amendment
 Regulation Status
 Active
 Effective
-05/17/2026 to 01/01/2027
+01/01/2027
 Additional Information
-www.dem.ri.gov/documents/regulations/index.php
+https://www.dem.ri.gov/documents/regulations/index.php
 Regulation Authority:
 R.I. Gen. Laws Title 20
 R.I. Gen. Laws Chapters 42-17.1
@@ -629,16 +611,21 @@ and in accordance with R.I. Gen. Laws Chapter 42-35-18(b)(5)
 Administrative Procedures Act
 as amended
 Purpose and Reason:
-1. Proposed changes to recreational bluefish
-management for 2026 (section 3.17.1(C))
-2. Proposed changes to recreational black sea bass management for 2026 (section 3.6.1(A)(1))
-3. Proposed adoption of regulations for Atlantic bonito and False albacore (section 3.36.1 and 3.36.2)
+1. 2027 commercial black sea bass management:
+Proposal 1: Industry proposal to amend the starting possession limit for black sea bass for the Winter I subperiod (Section 3.6.2(B)(1)(b))
+2. 2027 commercial striped bass management:
+Proposal 1: Industry proposal to amend the start of the commercial general category season; add an additional closed day; designate a twenty-four (24) hour regulatory period in place of a “day”, with sale and possession regulations applicable to this 24-hour period (section 3.8.2(A)(3))
+Proposal 2: Industry proposal to amend the start of the commercial general category season; add an additional closed day of the week (section 3.8.2(A)(3))
+3. 2027 commercial menhaden management:
+Proposal 1: Industry proposal to add additional months to the weekly possession limit provision, with a maximum allocation for each month (section 3.21.2(A)(1)(d))
+4. Non-substantive proposed changes: Division proposal to relocate all regulations pertaining to gear, including pot construction and minimum mesh size, from Part 3 – Finfish, to Part 6 – General Equipment Provisions, in order to house all gear related rules in the same Part. There is no proposed change to this language being moved.
 To view the official Final Regulation for accessibility and readability, click Download Regulation:
 Download Regulation
-INACTIVE RULE
+ACTIVE RULE
 Amendment
 - effective from 01/01/2027
-ACTIVE RULE
+to Current
+INACTIVE RULE
 Amendment
 - effective from 05/17/2026
 to 01/01/2027
